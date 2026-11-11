@@ -210,7 +210,7 @@ Workflow behaviors live as skills in `.claude/skills/` (auto-discovered by Claud
 `research-practice`, `writing-style`, `cleanvibe-update-check`. They are vendored into this repo and kept
 current by the `cleanvibe-update-check` skill.
 
-- **Last cleanvibe update check:** `never`
+- **Last cleanvibe update check:** `2026-11-11` (autonomous-loop v2.0.6 and browser-persistence v2.0.7 not applied: updates.md gives no full text; BLOCKED-ON-EXTERNAL until a fresh cleanvibe project or the page supplies it)
 - **Updates source:** <https://cleanvibe.emmaleonhart.com/updates.md>
 
 ## Long command series run in strict order
