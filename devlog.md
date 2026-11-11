@@ -71,3 +71,7 @@
   non-Latin-script languages with ~260k copied people labels (brh 31,775,
   sat 31,758, got 30,770, chr 30,672, iu 30,666, cu 28,691, luz 28,167,
   my 21,381, tt 21,317, as 2,780, lo 1,806).
+- Extended survey to 15 more obscure-script codes: Aramaic is 98% copied
+  (Unicode floor + 107,601 taxonomy templates); Cree has 33,065 copied people
+  (part of the mass copy); Egyptian, Akkadian and other ancient scripts are
+  small and contain no copies.

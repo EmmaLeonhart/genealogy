@@ -31,6 +31,31 @@ Gothic and Toki Pona are included for comparison.
 `xcl` (Classical Armenian) and
 `gez` (Ge'ez) have essentially no labels (0 and 1).
 
+## Extended survey: more obscure scripts (2026-11-11, 02:43 BCDT)
+
+| Code | Language (script) | Labels | Copied from en | People copied |
+|---|---|---|---|---|
+| arc | Aramaic (Imperial Aramaic/Syriac) | 267,424 | 262,715 (98%) | 216 |
+| mni | Meitei (Meitei Mayek/Bengali) | 254,550 | 152,072 (60%) | 1 |
+| cr | Cree (syllabics/Latin) | 202,407 | 200,172 (99%) | 33,065 |
+| mnc | Manchu (Mongolian) | 6,362 | 89 | 1 |
+| egy | Egyptian (hieroglyphs) | 2,687 | 0 | 0 |
+| akk | Akkadian (cuneiform) | 1,418 | 0 | 0 |
+| bax | Bamum | 44 | 7 | 2 |
+| oj | Ojibwe | 36 | 0 | 0 |
+| syc | Classical Syriac | 24 | 0 | 0 |
+| peo | Old Persian (cuneiform) | 18 | 0 | 0 |
+| osa, sog, vai, sux, lis | Osage, Sogdian, Vai, Sumerian, Lisu | 0–8 | 0 | 0 |
+
+- **Aramaic** carries the same ~108k Wikipedia taxonomy templates as Gothic
+  (107,601), copied as plain English titles, on top of the Unicode floor.
+- **Cree** is part of the five-language people copy (33,065 people). Cree is
+  written in both syllabics and Latin script, so it is borderline rather than
+  clearly wrong.
+- **The truly obscure scripts are small and clean:** Egyptian labels are
+  hieroglyphs (𓅓, 𓆓𓂧𓇋𓈖), Akkadian labels are cuneiform (𒆳, 𒊓𒂉); none are
+  copies. Copying only hit languages that already had a large label footprint.
+
 ## What stands out
 
 1. **A floor of about 152,000 copied labels in nearly every language.** Every

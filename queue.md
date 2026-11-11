@@ -8,8 +8,7 @@ Current step: 3. Research other obscure scripts on Wikidata.
    NEEDS-DECISION (user). If transliterate: start with the Cyrillic pair (tt,
    cu), reusing the Gothic pipeline's language-aware structure.
 
-7. Extend the survey to more obscure scripts with Wikidata language codes:
-   Syriac (syc, arc), Manchu (mnc), Meitei (mni), Lisu (lis), Vai (vai),
-   Osage (osa), Bamum (bax), Egyptian (egy), Akkadian (akk), Sumerian (sux),
-   Old Persian (peo), Sogdian (sog), Cree (cr), Ojibwe syllabics (oj).
-   Same columns as the table; same QLever per-language queries.
+8. Taxonomy templates: ~108k items carry Gothic-namespace (got) or plain
+   English (arc) labels from Wikipedia's Template:Taxonomy pages. Check how
+   many other languages carry them and whether those items have sitelinks to
+   got/arc Wikipedia at all (QLever).
