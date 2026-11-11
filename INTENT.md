@@ -49,11 +49,8 @@ Order of work, as the user gave it (strict order):
 ## Assumptions
 
 - "Automate" means building the pipeline that produces Gothic labels (and mul
-  labels) as reviewable edit batches (QuickStatements format). Running the
-  edits on Wikidata is outward-facing and needs the user's account or a bot
-  approval: **NEEDS-DECISION** (the user decides how and when edits are
-  submitted; a mass edit of this size normally needs a community discussion or
-  bot request first).
+  labels) as QuickStatements batches; the user runs them gradually (settled
+  2026-11-11, see "Settled in chat").
 - Name rules come from Gothic Wikipedia's ~220 article titles about people and
   names (see `data_lake/downloads/`), which are pronunciation-based with
   Wulfila's ai/au vowel conventions.
@@ -74,6 +71,12 @@ Order of work, as the user gave it (strict order):
   can be fixed "across a lot of scripts", which is "going to be less
   controversial because we're fixing something that's really clearly an
   error."
+
+- Delivery: the batches reach Wikidata through QuickStatements, gradually.
+  The user: "they'll be reaching wiki data through quick statements
+  gradually." The user submits them; nothing is submitted from here. The user
+  expected a bot to remove labels duplicated by `mul` over time; about 37k of
+  the 41k Gothic targets still carry a copy identical to `mul`.
 
 ## Open questions
 
