@@ -66,3 +66,8 @@
 - The ~220 copied people in most languages have their name in ~415 languages
   (all of them); Buginese's 50k copied people are a separate copy (US, Japan,
   India, South Korea, Australia).
+- Damage check for the mass copy (`research/masscopy-damage.md`): the copied
+  English names reach ~245 language codes; the clearly wrong ones are 11
+  non-Latin-script languages with ~260k copied people labels (brh 31,775,
+  sat 31,758, got 30,770, chr 30,672, iu 30,666, cu 28,691, luz 28,167,
+  my 21,381, tt 21,317, as 2,780, lo 1,806).

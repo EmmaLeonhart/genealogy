@@ -67,6 +67,14 @@ Order of work, as the user gave it (strict order):
   people and community figures, who already have `tok` labels and are
   excluded from the batches). Generated labels use the regular full-name form.
 
+- Who did the mass copying does not matter. The user: "I don't care who did
+  it." Dropped the API lookup.
+- Next focus (user): for the people in the mass copy, check their other
+  languages "to see the degree that the damage has occurred", so their labels
+  can be fixed "across a lot of scripts", which is "going to be less
+  controversial because we're fixing something that's really clearly an
+  error."
+
 ## Open questions
 
 - Toki Pona target set: which items should get new `tok` labels?
