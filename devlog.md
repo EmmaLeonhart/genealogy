@@ -80,3 +80,8 @@
 - Checked Help:QuickStatements: labels can be removed by setting them to an
   empty string, so removal is possible through QuickStatements too (corrects
   an earlier claim in chat that it was not).
+- Mass-copy fix, steps 1-2: target set of 32,480 people with 259,783
+  wrong-script labels across 11 languages
+  (`data_lake/downloads/masscopy_targets_2026-11-11.csv`); `mul` batch adds
+  398 labels (`output/quickstatements/mul_masscopy_01.txt`), the other 3,236
+  missing `mul` labels are already in the Gothic batches.
