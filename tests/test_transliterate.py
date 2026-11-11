@@ -46,3 +46,30 @@ def test_spelling_fallback(word, gothic):
 def test_rejects_non_latin():
     with pytest.raises(ValueError):
         to_gothic("樣")
+
+
+from gothic.transliterate import pick_language
+
+
+@pytest.mark.parametrize("langs, picked", [
+    (set(), "en"),                 # unknown: CMUdict as before
+    ({"en"}, "en"),
+    ({"en", "fr"}, "en"),          # Canada
+    ({"fr"}, "fr"),                # French alone is not English
+    ({"cs", "sk"}, "cs"),
+    ({"da", "fo", "kl"}, "da"),
+])
+def test_pick_language(langs, picked):
+    assert pick_language(langs) == picked
+
+
+@pytest.mark.parametrize("name, lang, gothic", [
+    ("Matsuo Bashō", "ja", "𐌼𐌰𐍄𐍃𐌿𐍉 𐌱𐌰𐍃𐌾𐍉"),          # exact Gothic Wikipedia title
+    ("Mujica", "es", "𐌼𐌿𐍇𐌹𐌺𐌰"),                       # Gothic Wikipedia: 𐍇𐌰𐌿𐍃𐌴 𐌼𐌿𐍇𐌹𐌺𐌰
+    ("Bismarck", "de", "𐌱𐌹𐍃𐌼𐌰𐍂𐌺"),                    # ck is one 𐌺
+    ("Weichelt", "de", "𐍅𐌰𐌹𐌷𐌰𐌹𐌻𐍄"),                   # German ch -> 𐌷
+    ("Dvořák", "cs", "𐌳𐌱𐍉𐍂𐌶𐌰𐌺"),                      # ř -> 𐍂𐌶 as in Gothic Wikipedia
+    ("Sebastian", "de", "𐍃𐌴𐌱𐌰𐍃𐍄𐌹𐌰𐌽"),                 # no English pronunciation
+])
+def test_language_rules(name, lang, gothic):
+    assert to_gothic(name, lang) == gothic

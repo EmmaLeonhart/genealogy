@@ -26,23 +26,32 @@ discussion or a bot request first.
 
 ## A random sample
 
-| Current `got` label | New `got` label |
-|---|---|
-| Ian Hume | 𐌴𐌹𐌰𐌽 𐌷𐌾𐌿𐌼 |
-| Robert Hoeggen | 𐍂𐌰𐌿𐌱𐌰𐌹𐍂𐍄 𐌷𐍉𐌰𐌹𐌲𐌲𐌰𐌹𐌽 |
-| Kari Ikonen (+ mul) | 𐌺𐌰𐌹𐍂𐌴𐌹 𐌹𐌺𐍉𐌽𐌰𐌹𐌽 |
-| Jana Záhumenská | 𐌳𐌾𐌰𐌽𐌰 𐌶𐌰𐌷𐌿𐌼𐌰𐌹𐌽𐍃𐌺𐌰 |
-| Martina Belušková | 𐌼𐌰𐍂𐍄𐌴𐌹𐌽𐌰 𐌱𐌴𐌻𐌿𐍃𐌺𐍉𐌱𐌰 |
-| Klaus Tröger | 𐌺𐌻𐌰𐍅𐍃 𐍄𐍂𐍉𐌲𐌰𐌹𐍂 |
-| Steffi Weichelt | 𐍃𐍄𐌰𐌹𐍆𐍆𐌴𐌹 𐍅𐌰𐌹𐌺𐌷𐌰𐌹𐌻𐍄 |
-| Sebastian Haardt | 𐍃𐌰𐌹𐌱𐌰𐍃𐍄𐍃𐌰𐌽 𐌷𐌰𐌰𐍂𐌳𐍄 |
+Each name is transliterated with rules for the person's language (from
+citizenship, name language or native language; `rules_language` in
+`batch_summary.csv`). English-language people and people with no known
+language use CMUdict pronunciations; others use spelling rules for their
+language.
+
+| Current `got` label | Language rules | New `got` label |
+|---|---|---|
+| Ian Hume | en | 𐌴𐌹𐌰𐌽 𐌷𐌾𐌿𐌼 |
+| Robert Hoeggen | nb | 𐍂𐍉𐌱𐌰𐌹𐍂𐍄 𐌷𐍉𐌰𐌹𐌲𐌲𐌰𐌹𐌽 |
+| Jana Záhumenská | sk | 𐌾𐌰𐌽𐌰 𐌶𐌰𐌷𐌿𐌼𐌰𐌹𐌽𐍃𐌺𐌰 |
+| Martina Belušková | sk | 𐌼𐌰𐍂𐍄𐌹𐌽𐌰 𐌱𐌴𐌻𐌿𐍃𐌾𐌺𐍉𐌱𐌰 |
+| Steffi Weichelt | de | 𐍃𐍄𐌰𐌹𐍆𐍆𐌹 𐍅𐌰𐌹𐌷𐌰𐌹𐌻𐍄 |
+| Siv Hemmingsen | da | 𐍃𐌹𐌱 𐌷𐌰𐌹𐌼𐌼𐌹𐌲𐌲𐍃𐌰𐌹𐌽 |
+| Hsueh Ching-Hua | zh | 𐌷𐍃𐌿𐌴𐌷 𐍄𐍃𐌹𐌲𐌲-𐌷𐌿𐌰 |
+
+Rules used: en 15,902; de 5,702; zh 2,245; da 1,838; es 1,648; ja 1,452;
+cs 1,338; nb 892; id 813; ms 804; th 753; sk 598; sv 490; others fewer.
 
 ## Known weaknesses
 
-- **Non-English names get English pronunciations** when CMUdict knows the
-  word: Sebastian → 𐍃𐌰𐌹𐌱𐌰𐍃𐍄𐍃𐌰𐌽 (English "Sebastchan"), Jana → 𐌳𐌾𐌰𐌽𐌰 (j as
-  English j). Fix: use the person's language (citizenship or native-language
-  property) to pick spelling rules instead of CMUdict for non-English names.
-- German ch is written 𐌺𐌷 by the spelling fallback (Weichelt), not 𐌷.
+- **English given names on non-English people** follow the person's language:
+  Johnny Børlum (Danish) → 𐌾𐌰𐌿𐌷𐌽𐌽𐌴𐌹, not 𐌳𐌾𐌰𐌿𐌽𐌽𐌴𐌹.
+- **Wade-Giles and other older romanizations** are read as pinyin (Hsueh).
+- **Countries with several official languages** pick one code (Switzerland:
+  de; India: English rules when English is listed).
+- About 10k people have no language on Wikidata and get English rules.
 - The Gothic Wikipedia precedent is itself split on several points (see
   `docs/gothic-transliteration.md`); the majority form is used.

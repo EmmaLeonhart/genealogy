@@ -12,7 +12,7 @@ import sys
 from collections import Counter
 from pathlib import Path
 
-from gothic.transliterate import to_gothic
+from gothic.transliterate import pick_language, to_gothic
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "output"
@@ -27,8 +27,13 @@ def qs_string(s):
     return '"' + s.replace('"', '\\"') + '"'
 
 
-def plan(rows):
-    """Yield (qid, got_label, mul_label_or_None) or ('skip', qid, reason, got)."""
+def plan(rows, languages=None):
+    """Yield (qid, got_label, mul_label_or_None, lang) or ('skip', qid, reason, got).
+
+    languages maps qid -> set of ISO 639-1 codes (citizenship official
+    languages, name language, native language); it picks the spelling rules.
+    """
+    languages = languages or {}
     seen = set()
     for r in rows:
         qid = r["i"].rsplit("/", 1)[1]
@@ -42,42 +47,48 @@ def plan(rows):
         if got != mul and got != en:
             yield ("skip", qid, "got label differs from mul and en; review by hand", got)
             continue
+        lang = pick_language(languages.get(qid, ()))
         try:
-            gothic = to_gothic(got)
+            gothic = to_gothic(got, lang)
         except ValueError:
             yield ("skip", qid, "not a Latin-script name", got)
             continue
         if not is_gothic(gothic):
             yield ("skip", qid, "no letters to transliterate", got)
             continue
-        yield (qid, gothic, None if mul else got)
+        yield (qid, gothic, None if mul else got, lang)
 
 
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
     src = sorted((ROOT / "data_lake/downloads").glob("got_targets_people_names_*.csv"))[-1]
     rows = list(csv.DictReader(open(src, encoding="utf-8")))
+    lang_src = sorted((ROOT / "data_lake/downloads").glob("got_targets_languages_*.csv"))
+    languages = {}
+    if lang_src:
+        for r in csv.DictReader(open(lang_src[-1], encoding="utf-8")):
+            languages[r["i"].rsplit("/", 1)[1]] = set(r["langs"].split())
     qs_dir = OUT / "quickstatements"
     qs_dir.mkdir(parents=True, exist_ok=True)
     for old in qs_dir.glob("*.txt"):
         old.unlink()
     lines, summary, skipped, reasons = [], [], [], Counter()
-    for p in plan(rows):
+    for p in plan(rows, languages):
         if p[0] == "skip":
             _, qid, reason, got = p
             skipped.append((qid, got, reason))
             reasons[reason] += 1
             continue
-        qid, gothic, add_mul = p
+        qid, gothic, add_mul, lang = p
         lines.append(f"{qid}\tLgot\t{qs_string(gothic)}")
         if add_mul:
             lines.append(f"{qid}\tLmul\t{qs_string(add_mul)}")
-        summary.append((qid, gothic, add_mul or ""))
+        summary.append((qid, gothic, add_mul or "", lang))
     for n in range(0, len(lines), CHUNK):
         (qs_dir / f"got_names_{n // CHUNK + 1:02d}.txt").write_text("\n".join(lines[n:n + CHUNK]) + "\n", encoding="utf-8")
     with open(OUT / "batch_summary.csv", "w", newline="", encoding="utf-8") as f:
         w = csv.writer(f)
-        w.writerow(["qid", "new_got_label", "mul_label_added"])
+        w.writerow(["qid", "new_got_label", "mul_label_added", "rules_language"])
         w.writerows(summary)
     with open(OUT / "skipped.csv", "w", newline="", encoding="utf-8") as f:
         w = csv.writer(f)

@@ -33,3 +33,10 @@
   Gothic `got` labels and 3,236 `mul` additions in `output/quickstatements/`
   (not submitted). Sample and known weaknesses in `output/README.md`.
 - Added CI (GitHub Actions, pytest).
+- Transliteration now follows each person's language (citizenship official
+  language, name language, native language; fetched from QLever into
+  `data_lake/downloads/got_targets_languages_2026-11-11.csv`). CMUdict is used
+  only for English-language people and people with no known language; 14
+  languages have their own spelling rules (German ch -> 𐌷, Spanish j -> 𐍇,
+  Czech/Polish diacritics, pinyin, Hepburn...). Fixed ck being doubled.
+  26 tests pass. Batches rebuilt (same counts: 40,486 got, 3,236 mul).

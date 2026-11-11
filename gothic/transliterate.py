@@ -41,6 +41,51 @@ SPELL = [
 ]
 LETTER_VOWELS = set("aeiouy")
 
+# Letters whose diacritic carries the sound (checked before diacritics are stripped).
+DIACRITIC = {"š": "𐍃𐌾", "ś": "𐍃𐌾", "č": "𐍄𐍃", "ć": "𐍄𐍃", "ž": "𐍃𐌾", "ź": "𐍃𐌾",
+             "ż": "𐍃𐌾", "ř": "𐍂𐌶", "ñ": "𐌽𐌾"}
+
+# Per-language spelling rules, tried before the generic SPELL table.
+LANG_RULES = {
+    "de": [("tsch", "𐍄𐍃"), ("sch", "𐍃𐌾"), ("ch", "𐌷"), ("eu", "𐌰𐌿𐌾"), ("äu", "𐌰𐌿𐌾"), ("z", "𐍄𐍃"), ("v", "𐍆")],
+    "nl": [("sch", "𐍃𐌺"), ("ch", "𐌷"), ("oe", "𐌿"), ("ij", "𐌰𐌹"), ("v", "𐍆")],
+    "es": [("ch", "𐍄𐍃"), ("j", "𐍇"), ("ll", "𐌻𐌾"), ("qu", "𐌺"), ("gue", "𐌲𐌴"), ("gui", "𐌲𐌹")],
+    "pt": [("ch", "𐍃𐌾"), ("nh", "𐌽𐌾"), ("lh", "𐌻𐌾"), ("j", "𐍃𐌾"), ("qu", "𐌺")],
+    "it": [("cch", "𐌺𐌺"), ("ch", "𐌺"), ("gh", "𐌲"), ("gli", "𐌻𐌾𐌹"), ("gn", "𐌽𐌾"), ("sci", "𐍃𐌾𐌹"),
+           ("ce", "𐍄𐍃𐌴"), ("ci", "𐍄𐍃"), ("z", "𐍄𐍃")],
+    "pl": [("szcz", "𐍃𐌾𐍄𐍃"), ("sz", "𐍃𐌾"), ("cz", "𐍄𐍃"), ("rz", "𐍃𐌾"), ("ch", "𐌷"), ("c", "𐍄𐍃"), ("w", "𐌱")],
+    "cs": [("ch", "𐌷"), ("c", "𐍄𐍃")],
+    "sk": [("ch", "𐌷"), ("c", "𐍄𐍃")],
+    "sv": [("skj", "𐍃𐌾"), ("sj", "𐍃𐌾"), ("tj", "𐍃𐌾")],
+    "nb": [("skj", "𐍃𐌾"), ("sj", "𐍃𐌾")],
+    "da": [("sj", "𐍃𐌾")],
+    "zh": [("zh", "𐌳𐌾"), ("ch", "𐍄𐍃"), ("sh", "𐍃𐌾"), ("x", "𐍃𐌾"), ("q", "𐍄𐍃"), ("j", "𐌳𐌾"), ("c", "𐍄𐍃")],
+    "ja": [("ts", "𐍄𐍃"), ("ch", "𐍄𐍃"), ("sh", "𐍃𐌾"), ("j", "𐌳𐌾")],
+    "id": [("sy", "𐍃𐌾"), ("c", "𐍄𐍃"), ("j", "𐌳𐌾"), ("y", "𐌾")],
+    "ms": [("sy", "𐍃𐌾"), ("c", "𐍄𐍃"), ("j", "𐌳𐌾"), ("y", "𐌾")],
+}
+LANG_RULES["nn"] = LANG_RULES["no"] = LANG_RULES["nb"]
+# Languages with pure open vowels: e/o are 𐌴/𐍉 everywhere (no closed-syllable ai/au).
+PURE_VOWELS = {"ja", "zh", "id", "ms", "es", "it", "pt", "fi"}
+# Language sets where CMUdict's English pronunciation is the right source.
+ENGLISH_SETS = [{"en"}, {"en", "ch", "es"}, {"en", "mi"}, {"en", "ga"}, {"en", "cy"},
+                {"en", "gd"}, {"en", "fr"}, {"en", "cy", "gd"}]
+
+
+def pick_language(langs):
+    """Choose the transliteration language from a set of ISO 639-1 codes.
+
+    Returns 'en' for English-speaking sets or when nothing is known (keeps
+    CMUdict), else the first code that has spelling rules, else the first code.
+    """
+    langs = set(langs)
+    if not langs or ("en" in langs and any(langs <= s for s in ENGLISH_SETS)):
+        return "en"
+    for code in sorted(langs):
+        if code in LANG_RULES or code in PURE_VOWELS:
+            return code
+    return sorted(langs)[0]
+
 
 @lru_cache(maxsize=1)
 def _cmu():
@@ -102,11 +147,30 @@ def _from_phonemes(phones, spelling):
     return "".join(out)
 
 
-def _from_spelling(w):
-    w = w.lower()
+def _from_spelling(w, lang=None):
+    w = "".join(c if c in DIACRITIC else strip_diacritics(c) for c in w.lower())
+    rules = LANG_RULES.get(lang, [])
+    pure = lang in PURE_VOWELS
     out, i = [], 0
     while i < len(w):
         c = w[i]
+        if c in DIACRITIC:
+            out.append(DIACRITIC[c])
+            i += 1
+            continue
+        hit = next(((src, dst) for src, dst in rules if w.startswith(src, i)), None)
+        if hit:
+            out.append(hit[1])
+            i += len(hit[0])
+            continue
+        if pure and c in "eo" and w[i:i + 2] not in ("ei", "eu", "ou", "oo"):
+            out.append("𐌴" if c == "e" else "𐍉")
+            i += 1
+            continue
+        if c == "c" and w[i + 1:i + 2] == "k":
+            out.append("𐌺")
+            i += 2
+            continue
         if c == "c":
             out.append("𐍃" if i + 1 < len(w) and w[i + 1] in "eiy" else "𐌺")
             i += 1
@@ -136,40 +200,43 @@ def _from_spelling(w):
     return "".join(out)
 
 
-def word_to_gothic(word):
-    """One word (letters, possibly with apostrophe/hyphen parts) to Gothic."""
+def word_to_gothic(word, lang="en"):
+    """One word (letters, possibly with apostrophe/hyphen parts) to Gothic.
+
+    lang 'en' uses CMUdict where it knows the word; other languages use
+    spelling rules (LANG_RULES), since CMUdict gives English pronunciations.
+    """
     if "-" in word:
-        return "-".join(word_to_gothic(p) for p in word.split("-"))
-    plain = strip_diacritics(word)
-    key = plain.lower()
+        return "-".join(word_to_gothic(p, lang) for p in word.split("-"))
+    key = strip_diacritics(word).lower()
     if re.fullmatch(r"[a-z]\.?", key):  # initial: J. -> 𐌾.
         return _from_spelling(key[0]) + ("." if key.endswith(".") else "")
     if not re.search(r"[a-z]", key):
         return word
-    pron = _cmu().get(key)
+    pron = _cmu().get(key) if lang == "en" and key == word.lower() else None
     if pron:
         return _from_phonemes(pron[0], key)
-    return _from_spelling(key)
+    return _from_spelling(word, lang)
 
 
-def to_gothic(name):
-    """Transliterate a full name. Non-Latin text is returned unchanged."""
+def to_gothic(name, lang="en"):
+    """Transliterate a full name; lang is an ISO 639-1 code (see pick_language)."""
     if any(ord(c) > 0x24F and not unicodedata.combining(c) for c in name):
         raise ValueError(f"not a Latin-script name: {name!r}")
-    return re.sub(r"[A-Za-zÀ-ɏ'’.\-]+", lambda m: _word_or_punct(m.group(0)), name)
+    return re.sub(r"[A-Za-zÀ-ɏ'’.\-]+", lambda m: _word_or_punct(m.group(0), lang), name)
 
 
-def _word_or_punct(tok):
+def _word_or_punct(tok, lang="en"):
     # Split off leading/trailing punctuation except an initial's dot.
     m = re.fullmatch(r"([^A-Za-zÀ-ɏ]*)(.*?)([^A-Za-zÀ-ɏ.]*)", tok)
     pre, core, post = m.groups()
     if "'" in core or "’" in core:
         parts = re.split(r"(['’])", core)
-        core_g = "".join(p if p in "'’" else word_to_gothic(p) if p else "" for p in parts)
+        core_g = "".join(p if p in "'’" else word_to_gothic(p, lang) if p else "" for p in parts)
     elif core.endswith(".") and len(core.rstrip(".")) > 1:
-        core_g = word_to_gothic(core.rstrip(".")) + "."
+        core_g = word_to_gothic(core.rstrip("."), lang) + "."
     else:
-        core_g = word_to_gothic(core) if core else ""
+        core_g = word_to_gothic(core, lang) if core else ""
     return pre + core_g + post
 
 
