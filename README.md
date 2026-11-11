@@ -23,6 +23,16 @@ mostly on lexemes. 246,468 of the Gothic descriptions are the same boilerplate,
 Toki Pona labels are mostly real translations ("kiwen jan pi ken ale" for the
 Statue of Liberty).
 
+### Across other scripts
+
+- Gothic, Old Church Slavonic, Cherokee, Inuktitut, Santali, Brahui, Southern
+  Luri, Burmese, Tatar and Cree all received one bulk copy of ~30k people's
+  English names. In the non-Latin-script languages that is about 260k
+  wrong-script labels (`research/masscopy-damage.md`).
+- Nearly every small-script language has ~150k copied labels on
+  Unicode-character items. Ancient scripts (Egyptian, Akkadian) are small and
+  clean (`research/scripts-survey.md`).
+
 ## The plan
 
 Give people, family names and given names real Gothic-script labels,

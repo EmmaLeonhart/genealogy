@@ -49,6 +49,10 @@ Gothic and Toki Pona are included for comparison.
 
 - **Aramaic** carries the same ~108k Wikipedia taxonomy templates as Gothic
   (107,601), copied as plain English titles, on top of the Unicode floor.
+  None of the 173,174 taxonomy-template items has a sitelink to Gothic or
+  Aramaic Wikipedia (they live mainly on Urdu, English, Serbian and Bengali
+  Wikipedia), so these got/arc labels do not come from any page in those
+  languages; they were generated.
 - **Cree** is part of the five-language people copy (33,065 people). Cree is
   written in both syllabics and Latin script, so it is borderline rather than
   clearly wrong.

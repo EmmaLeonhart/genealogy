@@ -75,3 +75,5 @@
   (Unicode floor + 107,601 taxonomy templates); Cree has 33,065 copied people
   (part of the mass copy); Egyptian, Akkadian and other ancient scripts are
   small and contain no copies.
+- Taxonomy templates: 173,174 items, none with a got or arc Wikipedia
+  sitelink, so their got/arc labels are generated, not page titles.

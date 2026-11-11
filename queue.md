@@ -8,7 +8,3 @@ Current step: 3. Research other obscure scripts on Wikidata.
    NEEDS-DECISION (user). If transliterate: start with the Cyrillic pair (tt,
    cu), reusing the Gothic pipeline's language-aware structure.
 
-8. Taxonomy templates: ~108k items carry Gothic-namespace (got) or plain
-   English (arc) labels from Wikipedia's Template:Taxonomy pages. Check how
-   many other languages carry them and whether those items have sitelinks to
-   got/arc Wikipedia at all (QLever).
