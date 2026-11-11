@@ -2,9 +2,6 @@
 
 Current step: 1. Gothic labels for people, family names and given names.
 
-1. Derive the transliteration rules from Gothic Wikipedia's titles
-   (`data_lake/downloads/gotwiki_people_and_names_titles.csv`): write them up
-   in `docs/gothic-transliteration.md` with the examples behind each rule.
 2. Write `gothic/transliterate.py`: Latin name → Gothic script, following those
    rules (English pronunciation via CMUdict where available, spelling rules
    otherwise), with pytest tests built from the Gothic Wikipedia titles.

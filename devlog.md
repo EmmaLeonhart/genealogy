@@ -11,3 +11,10 @@
   transliteration precedent.
 - Work mode started 2026-11-11 01:45 BCDT; private repo
   `wikidata-gothic-script-labels` created.
+
+## 2026-11-11
+
+- Wrote `docs/gothic-transliteration.md`: name transliteration rules derived
+  from Gothic Wikipedia's 220 titles for people and names (sound-based, ai/au
+  vowels, ch 𐍄𐍃, sh 𐍃𐌾, j 𐌳𐌾, ng 𐌲𐌲, v 𐌱; -s off by default because 120 of
+  182 consonant-final words lack it).
