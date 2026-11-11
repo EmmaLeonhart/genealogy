@@ -10,6 +10,13 @@ QLever, 2026-11-11).
   people's labels have this form: jan Sali Teron (Charlize Theron), jan Sasin
   Pipa (Justin Bieber), jan Pite Kaso (Fidel Castro), jan Siwen Apa (Stephen
   Harper). The adaptation follows how the name is said, not spelled.
+- **Mononyms are the exception.** Of the 800 `jan` labels, 671 (84%) adapt
+  the full name, 67 (8%) are a single name (jan Kansi for Gandhi, jan Tante
+  for Dante, jan Misali for Mitch Halley), and 62 keep part of the name or
+  describe the person (jan lon lupa, "person in the hole"). Mononyms go to
+  very famous people and Toki Pona community figures, some self-chosen, so
+  they cannot be generated; everyone else gets the regular full form, which is
+  what the converter produces.
 - A few people use another head noun the community chose (soweli Maja, mama
   Sonja, wan Tansin). These are personal choices and are not automated.
 - **Family-name and given-name items are mostly copies** of the Latin name
