@@ -57,3 +57,6 @@
   Inuktitut and Santali share one bulk copy of ~30k people's English names
   (28,571 people identical in all five). Georgian and Armenian have 35M
   descriptions each but few copied people.
+- Confirmed the ~152k copied floor is Unicode-character items (149,519 in
+  ti/ii/chr), and that Georgian/Armenian/Buginese description counts are
+  ordinary bot descriptions (scientific article, Wikimedia category).

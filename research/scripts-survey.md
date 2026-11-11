@@ -37,8 +37,9 @@ Blank "People copied" = not measured yet. `xcl` (Classical Armenian) and
    small-script language here has 151k–157k labels identical to English. The
    likely source is the ~150k Unicode-character items, which carry the
    character itself as a label in many languages (Gothic's breakdown showed
-   150,446 of them). Not yet confirmed per language: NEEDS-INVESTIGATION
-   (queue).
+   150,446 of them). Confirmed for Tigrinya, Yi and Cherokee: in each,
+   149,519 copied labels are on Unicode-character items, plus the same
+   sinogram, CJKV, Hangul and encoding-standard character items.
 2. **Gothic, Old Church Slavonic, Cherokee, Inuktitut and Santali were filled
    in together.** Each has about 30k people whose label is the English name
    copied verbatim, and 28,571 people carry that identical copy in all five
@@ -51,8 +52,12 @@ Blank "People copied" = not measured yet. `xcl` (Classical Armenian) and
    items (255k) and Unicode characters (130k); the near-identical numbers
    suggest the same bulk alias copy across these languages.
 4. **The big established languages are different.** Georgian and Armenian
-   have 35 million descriptions each (bot-generated, probably on scholarly
-   articles), and only a few hundred copied people labels. Tibetan, Amharic
+   have 35 million descriptions each, and they are ordinary bot descriptions
+   in the real language: Georgian "სამეცნიერო სტატია" (scientific article,
+   27.3M) and "ვიკიპედია:კატეგორიზაცია" (4.7M); Armenian Wikimedia category
+   (5.7M) and "գիտական հոդված" (scientific article, 5.6M). Buginese's 5.8M are
+   "kategori Wikimedia" (5.6M). They have only a few hundred copied people
+   labels. Tibetan, Amharic
    and Thaana also have few copied people.
 5. **Copied share is highest where the language has the least real use:**
    98–99% for Old Church Slavonic, Cherokee, Inuktitut, Tigrinya and Yi.
@@ -61,7 +66,5 @@ Blank "People copied" = not measured yet. `xcl` (Classical Armenian) and
 
 ## Next questions
 
-- Confirm the 152k floor is the Unicode-character items, language by language.
 - Who ran the five-language people copy, and when?
-- What are Georgian's and Armenian's 35M descriptions, and Buginese's 5.8M?
 - What are the real (non-copied) labels in each language?
