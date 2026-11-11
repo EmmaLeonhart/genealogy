@@ -12,23 +12,23 @@ Gothic and Toki Pona are included for comparison.
 | iu | Inuktitut (syllabics) | 198,423 | 195,384 | 98% | 30,666 | 27,902 | 440,876 |
 | sat | Santali (Ol Chiki) | 324,869 | 196,803 | 61% | 31,758 | 265,340 | 422,185 |
 | bug | Buginese (Lontara) | 243,517 | 236,773 | 97% | 50,576 | 5,803,708 | 421,276 |
-| ti | Tigrinya (Ethiopic) | 155,614 | 152,861 | 98% | | 630 | 415,174 |
-| ii | Nuosu Yi (Yi) | 154,318 | 152,826 | 99% | | 13 | 415,195 |
-| zgh | Standard Moroccan Tamazight (Tifinagh) | 159,477 | 151,951 | 95% | | 1,245 | 132,810 |
-| nqo | N'Ko (N'Ko) | 253,565 | 151,871 | 60% | | 35,579 | 155,597 |
-| dz | Dzongkha (Tibetan) | 251,829 | 153,171 | 61% | | 71 | 415,705 |
+| ti | Tigrinya (Ethiopic) | 155,614 | 152,861 | 98% | 227 | 630 | 415,174 |
+| ii | Nuosu Yi (Yi) | 154,318 | 152,826 | 99% | 217 | 13 | 415,195 |
+| zgh | Standard Moroccan Tamazight (Tifinagh) | 159,477 | 151,951 | 95% | 1 | 1,245 | 132,810 |
+| nqo | N'Ko (N'Ko) | 253,565 | 151,871 | 60% | 0 | 35,579 | 155,597 |
+| dz | Dzongkha (Tibetan) | 251,829 | 153,171 | 61% | 223 | 71 | 415,705 |
 | bo | Tibetan (Tibetan) | 290,656 | 153,154 | 53% | 243 | 223,504 | 442,234 |
 | am | Amharic (Ethiopic) | 284,133 | 153,346 | 54% | 310 | 409,750 | 440,370 |
-| shn | Shan (Myanmar) | 288,288 | 156,362 | 54% | | 14,609 | 420,193 |
-| xmf | Mingrelian (Georgian) | 293,671 | 156,378 | 53% | | 458,063 | 416,057 |
-| sa | Sanskrit (Devanagari) | 469,247 | 152,950 | 33% | | 350,617 | 439,313 |
+| shn | Shan (Myanmar) | 288,288 | 156,362 | 54% | 1,311 | 14,609 | 420,193 |
+| xmf | Mingrelian (Georgian) | 293,671 | 156,378 | 53% | 221 | 458,063 | 416,057 |
+| sa | Sanskrit (Devanagari) | 469,247 | 152,950 | 33% | 243 | 350,617 | 439,313 |
 | dv | Dhivehi (Thaana) | 524,349 | 504,343 | 96% | 249 | 3,563,318 | 415,310 |
 | ka | Georgian (Georgian) | 522,838 | 173,019 | 33% | 357 | 35,656,737 | 632,507 |
 | hy | Armenian (Armenian) | 1,072,573 | 307,766 | 29% | 825 | 34,830,964 | 668,737 |
 | cop | Coptic (Coptic) | 124 | 4 | 3% | | 19 | 49 |
 | tok | Toki Pona (Latin) | 9,761 | 1,363 | 14% | | 2,382 | 2,093 |
 
-Blank "People copied" = not measured yet. `xcl` (Classical Armenian) and
+`xcl` (Classical Armenian) and
 `gez` (Ge'ez) have essentially no labels (0 and 1).
 
 ## What stands out
@@ -59,7 +59,14 @@ Blank "People copied" = not measured yet. `xcl` (Classical Armenian) and
    "kategori Wikimedia" (5.6M). They have only a few hundred copied people
    labels. Tibetan, Amharic
    and Thaana also have few copied people.
-5. **Copied share is highest where the language has the least real use:**
+5. **Outside the five-language copy, copied people are few** (about 220 in
+   most languages, which looks like a separate small shared set; Shan 1,311;
+   Buginese 50,576 is its own case).
+6. **The real labels are translation work.** In Cherokee, Inuktitut, Old
+   Church Slavonic and Tigrinya the non-copied labels sampled are mostly
+   property names in the native script (Cherokee ᎤᏂᏥ "mother", Old Church
+   Slavonic вѣра "religion", Tigrinya ሞያ "occupation").
+7. **Copied share is highest where the language has the least real use:**
    98–99% for Old Church Slavonic, Cherokee, Inuktitut, Tigrinya and Yi.
    Coptic is almost empty (124 labels) but what is there is mostly not
    copied.
@@ -67,4 +74,4 @@ Blank "People copied" = not measured yet. `xcl` (Classical Armenian) and
 ## Next questions
 
 - Who ran the five-language people copy, and when?
-- What are the real (non-copied) labels in each language?
+- What is the ~220-person set copied in most languages, and Buginese's 50k?

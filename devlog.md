@@ -60,3 +60,6 @@
 - Confirmed the ~152k copied floor is Unicode-character items (149,519 in
   ti/ii/chr), and that Georgian/Armenian/Buginese description counts are
   ordinary bot descriptions (scientific article, Wikimedia category).
+- Measured copied people labels in the remaining 8 languages (about 220 each,
+  Shan 1,311): the 30k copy is confined to got/cu/chr/iu/sat. Sampled real
+  labels: mostly native-script property names.
