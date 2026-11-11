@@ -46,3 +46,8 @@
   `tokipona/transliterate.py` + 8 tests (34 total pass). Scored against 779
   existing `jan` labels: 16% exact, 58% with at least one identical name word,
   similarity 0.83 (`output/tok_precedent_eval.csv`).
+- Built Toki Pona batches (`tokipona/build_batches.py`): 31,204 `jan ...`
+  labels for people in the Gothic target set with no `tok` label (target set
+  is an assumption pending the user). Fixed vowel pairs (Jae, Weißling) and
+  glides that formed forbidden ji/wu. 35 tests pass; precedent score now 19%
+  exact, 61% one word identical.

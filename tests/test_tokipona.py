@@ -34,3 +34,9 @@ def test_name_items_have_no_jan():
 def test_rejects_non_latin():
     with pytest.raises(ValueError):
         to_toki_pona("王")
+
+
+def test_no_vowel_pairs():
+    for name in ["Jae", "Weißling", "Breitrainer", "Youn"]:
+        out = to_toki_pona(name, lang="de").lower()
+        assert not re.search(r"[aeiou]{2}", out), (name, out)

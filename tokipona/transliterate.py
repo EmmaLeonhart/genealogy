@@ -86,13 +86,12 @@ def _adapt(phones, spelling=""):
             if c:
                 onset = c
                 break
-        if out and not onset and out[-1] in "aeiou":
+        if out and not onset and out[-1][-1] in "aeiou":
             # Vowel hiatus: glide after i/e and o/u, else merge.
-            if out[-1] in "ie":
-                onset = "j"
-            elif out[-1] in "ou":
-                onset = "w"
-            else:
+            glide = "j" if out[-1][-1] in "ie" else "w" if out[-1][-1] in "ou" else ""
+            if glide and glide + val not in ("ji", "wo", "wu"):
+                onset = glide
+            else:  # merge into the previous vowel (ji/wu would be forbidden)
                 cluster = []
                 continue
         out.append(onset + val)

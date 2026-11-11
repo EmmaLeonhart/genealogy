@@ -55,3 +55,31 @@ cs 1,338; nb 892; id 813; ms 804; th 753; sk 598; sv 490; others fewer.
 - About 10k people have no language on Wikidata and get English rules.
 - The Gothic Wikipedia precedent is itself split on several points (see
   `docs/gothic-transliteration.md`); the majority form is used.
+
+# Toki Pona label batches (not submitted)
+
+Built 2026-11-11 by `python -m tokipona.build_batches`. Rules:
+`docs/toki-pona-names.md`, from the 800 existing `jan ...` labels on Wikidata.
+
+- `quickstatements/tok_people_*.txt`: 31,204 `Ltok` lines adding
+  `jan <name>` labels to the people in the Gothic target set that have no
+  `tok` label yet. This target set is an assumption (see `INTENT.md`); the
+  user decides the real one.
+- `tok_batch_summary.csv`: name, new label and the language whose rules were
+  used (en 7,105; de 5,693; zh 2,225; da 1,847; es 1,685; cs 1,307; ...).
+- `tok_precedent_eval.csv`: scored against 779 existing `jan` labels: 151
+  exact (19%), at least one identical name word in 479 (61%), similarity 0.83.
+  The existing labels are hand-made and often keep only one part of the name
+  (jan Loka for Federico García Lorca), so exact agreement is capped.
+
+| Name | Rules | New `tok` label |
+|---|---|---|
+| Cheryl Seinen | nl | jan Seli Seinen |
+| Nadine Julien | en | jan Nasin Sulijan |
+| Joana Eduardo | pt | jan Jowana Etuwato |
+| Konstantin Abramov | ru | jan Konsansin Apamo |
+| Craig Cooper | en | jan Ke Kupa |
+| Muhammad Hafifi Hashim | ms | jan Muwama Apipi Asin |
+
+Family-name and given-name items are not included: their existing `tok`
+labels are plain Latin copies, and whether to adapt them is NEEDS-DECISION.

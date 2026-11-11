@@ -60,6 +60,11 @@ Order of work, as the user gave it (strict order):
 
 ## Open questions
 
+- Toki Pona target set: which items should get new `tok` labels?
+  NEEDS-DECISION (user). Assumed for now: the people in the Gothic target set
+  without a `tok` label (31,204). Family/given-name items' `tok` labels are
+  plain copies like the Gothic ones; adapt them or leave them? NEEDS-DECISION.
+
 - Add the Gothic nominative -s to names (Gothic Wikipedia does it
   inconsistently)? NEEDS-DECISION (user).
 - English j as 𐌳𐌾 or 𐌳𐌶 (both used on Gothic Wikipedia)? NEEDS-DECISION (user).
