@@ -3,18 +3,69 @@
 _Maintained by Claude: a running read of what the user is trying to do. It is
 analysis, not a transcript, and it changes as understanding improves._
 
+Work mode started: 2026-11-11 01:45 BCDT (from `date`), when the user said
+"Yeah so lets automate gothic labels".
+
 ## Current understanding
 
-Not known yet. The only clue so far is the directory name, `gothic-wikidata`.
+Survey and improve labels on Wikidata in small-script and constructed languages,
+starting with Gothic (`got`).
 
-## What supports it
+Session 1 found that Gothic labels on Wikidata are numerous (306,974) but almost
+none of them are Gothic. About 195k are exact copies of the English label
+(Unicode characters, people, names, clubs, asteroids). About 108k are Gothic
+Wikipedia taxonomy-template titles with only the namespace word in Gothic.
+Roughly 1.4k are real Gothic text, mostly on lexemes. Toki Pona (`tok`, 9,761
+labels) is the opposite: 86% differ from English and look like real
+translations.
 
-_Nothing yet._
+The user's goal, in their words: "a large-scale application of a lot of Gothic
+labels to certain individuals. Plus, as well, like turning the currently English
+labels into Gothic." The targets are people, family names and given names.
+
+Order of work, as the user gave it (strict order):
+1. Automate Gothic labels for people, family names and given names.
+2. Then automate Toki Pona labels.
+3. Then research Tibetan, Georgian, Armenian, Ethiopic (Amharic) "and any
+   other really obscure scripts".
+
+## Constraints the user gave in chat
+
+- **Transliterate into Gothic script** rather than delete the copied labels:
+  "imo we transliterate into Gothic script".
+- **Follow Gothic Wikipedia's precedent** for how names are transliterated:
+  "Use Gothic wikipedia precedent".
+- **mul labels:** "These people are eventually gonna have the mul labels take
+  over. I think almost all of them likely have mul labels, and we should apply
+  mul labels to them if they do not have it."
+- **No request floods against Wikimedia.** The user stopped my edit-history
+  script ("stop the fucking mass ip ban generator script") after it hit HTTP
+  429s. Do bulk reads through QLever (qlever.dev), not the Wikidata API. Any
+  Wikidata API use: sequential, throttled, and it stops on the first 429
+  instead of retrying.
+- The user suspects much of the bulk Gothic labelling came from
+  User:Florentyna (unverified; a 2-item partial sample showed Theknightwho).
+
+## Assumptions
+
+- "Automate" means building the pipeline that produces Gothic labels (and mul
+  labels) as reviewable edit batches (QuickStatements format). Running the
+  edits on Wikidata is outward-facing and needs the user's account or a bot
+  approval: **NEEDS-DECISION** (the user decides how and when edits are
+  submitted; a mass edit of this size normally needs a community discussion or
+  bot request first).
+- Name rules come from Gothic Wikipedia's ~220 article titles about people and
+  names (see `data_lake/downloads/`), which are pronunciation-based with
+  Wulfila's ai/au vowel conventions.
 
 ## Open questions
 
-- What is this project for?
+- Add the Gothic nominative -s to names (Gothic Wikipedia does it
+  inconsistently)? NEEDS-DECISION (user).
+- English j as 𐌳𐌾 or 𐌳𐌶 (both used on Gothic Wikipedia)? NEEDS-DECISION (user).
+- Non-English names: pronunciation rules per source language, or transliterate
+  the romanized spelling?
 
 ## Confidence
 
-None yet.
+High on the goal and the order of work; medium on the transliteration details.
