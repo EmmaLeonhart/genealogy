@@ -58,6 +58,15 @@ Order of work, as the user gave it (strict order):
   names (see `data_lake/downloads/`), which are pronunciation-based with
   Wulfila's ai/au vowel conventions.
 
+## Settled in chat
+
+- Toki Pona mononyms are not a concern for automation. The user: "it was a
+  theoretical issue, but it just kind of doesn't happen in reality ... a lot
+  of Tokipona figures gave themselves mononyms, but ... it's not a real
+  concern." The data agrees: 67 of 800 `jan` labels are mononyms (famous
+  people and community figures, who already have `tok` labels and are
+  excluded from the batches). Generated labels use the regular full-name form.
+
 ## Open questions
 
 - Toki Pona target set: which items should get new `tok` labels?
