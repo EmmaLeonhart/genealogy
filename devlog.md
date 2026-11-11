@@ -63,3 +63,6 @@
 - Measured copied people labels in the remaining 8 languages (about 220 each,
   Shan 1,311): the 30k copy is confined to got/cu/chr/iu/sat. Sampled real
   labels: mostly native-script property names.
+- The ~220 copied people in most languages have their name in ~415 languages
+  (all of them); Buginese's 50k copied people are a separate copy (US, Japan,
+  India, South Korea, Australia).

@@ -59,9 +59,12 @@ Gothic and Toki Pona are included for comparison.
    "kategori Wikimedia" (5.6M). They have only a few hundred copied people
    labels. Tibetan, Amharic
    and Thaana also have few copied people.
-5. **Outside the five-language copy, copied people are few** (about 220 in
-   most languages, which looks like a separate small shared set; Shan 1,311;
-   Buginese 50,576 is its own case).
+5. **Outside the five-language copy, copied people are few.** The ~220 in
+   most languages are people whose name was copied into about 415 languages,
+   that is every label language Wikidata has (Richard de Grijs, Virginie
+   Duvat, Mika Schneider; mostly little-known researchers). Buginese's 50,576
+   copied people are a separate bulk copy, mainly citizens of the US (23,954),
+   Japan (10,729), India (4,883), South Korea (2,346) and Australia.
 6. **The real labels are translation work.** In Cherokee, Inuktitut, Old
    Church Slavonic and Tigrinya the non-copied labels sampled are mostly
    property names in the native script (Cherokee ᎤᏂᏥ "mother", Old Church
@@ -74,4 +77,3 @@ Gothic and Toki Pona are included for comparison.
 ## Next questions
 
 - Who ran the five-language people copy, and when?
-- What is the ~220-person set copied in most languages, and Buginese's 50k?
