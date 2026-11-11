@@ -40,3 +40,9 @@
   languages have their own spelling rules (German ch -> 𐌷, Spanish j -> 𐍇,
   Czech/Polish diacritics, pinyin, Hepburn...). Fixed ck being doubled.
   26 tests pass. Batches rebuilt (same counts: 40,486 got, 3,236 mul).
+- Toki Pona: pulled the 1,189 existing `tok` labels on people and names as
+  precedent (800 people use `jan` + adapted name; family/given-name items are
+  mostly copies). Rules in `docs/toki-pona-names.md`. Wrote
+  `tokipona/transliterate.py` + 8 tests (34 total pass). Scored against 779
+  existing `jan` labels: 16% exact, 58% with at least one identical name word,
+  similarity 0.83 (`output/tok_precedent_eval.csv`).
