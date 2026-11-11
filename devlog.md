@@ -85,3 +85,9 @@
   (`data_lake/downloads/masscopy_targets_2026-11-11.csv`); `mul` batch adds
   398 labels (`output/quickstatements/mul_masscopy_01.txt`), the other 3,236
   missing `mul` labels are already in the Gothic batches.
+- Shared name pipeline: `names/phonemes.py` (CMUdict for English, spelling
+  rules for 17 languages incl. Turkish, generic š/č/ž), `names/writers.py`
+  registry, `names/evaluate.py` scorer. Cyrillic writer `names/cyrillic.py`
+  (Tatar һ/җ; Old Church Slavonic є, оу, ꙗ, final ъ/ь). Tatar scores 12% exact,
+  63% a word identical, 0.80 similarity on 400 existing labels. Batches: tt
+  21,257, cu 28,610 (`masscopy/build_labels.py`). 51 tests pass.

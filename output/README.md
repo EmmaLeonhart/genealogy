@@ -83,3 +83,34 @@ Built 2026-11-11 by `python -m tokipona.build_batches`. Rules:
 
 Family-name and given-name items are not included: their existing `tok`
 labels are plain Latin copies, and whether to adapt them is NEEDS-DECISION.
+
+# Mass-copy fix batches (not submitted)
+
+About 32,480 people had their English name copied verbatim into non-Latin-script
+languages (`research/masscopy-damage.md`). These batches replace each copy with
+a transliteration into that language's script and add `mul` where missing.
+Built by `python -m masscopy.build_mul` and `python -m masscopy.build_labels`.
+
+| File | Labels | Notes |
+|---|---|---|
+| `quickstatements/mul_masscopy_01.txt` | 398 `Lmul` | the other 3,236 missing `mul` labels are in the Gothic batches |
+| `quickstatements/tt_masscopy_*.txt` | 21,257 `Ltt` | Tatar Cyrillic; scored on 400 existing tt labels of English speakers: 12% exact, a word identical 63%, similarity 0.80 |
+| `quickstatements/cu_masscopy_*.txt` | 28,610 `Lcu` | Old Church Slavonic Cyrillic (є, оу, final ъ/ь) |
+
+Gothic for these people is covered by the `got_names_*` batches above. Still to
+come: Brahui and Southern Luri (Arabic script), Cherokee, Inuktitut, Santali,
+Assamese, Burmese, Lao.
+
+| Name | Rules | Tatar |
+|---|---|---|
+| Ann-Sofi Bergman | sv | Ан-Софи Бергман |
+| Éva Ráduly | hu | Эва Радули |
+| Bernd Kaluza | de | Бернд Калутса |
+| Anette Holrik | de | Анетте Һолрик |
+
+| Name | Rules | Old Church Slavonic |
+|---|---|---|
+| Chiang Mei Yi | zh | Чиангъ Мєи И |
+| Burroughs | en | Баррозъ |
+| Hoffschulze | de | Хоффшоултсє |
+| Aman Santosa | id | Аманъ Сантоса |
