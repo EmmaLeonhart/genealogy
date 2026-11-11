@@ -38,8 +38,9 @@ Statue of Liberty).
 Give people, family names and given names real Gothic-script labels,
 transliterated by the conventions Gothic Wikipedia uses for names, and make
 sure each has a `mul` label carrying the plain Latin-script name. Output is
-QuickStatements batches for review. Nothing is written to Wikidata from here
-without the owner's go-ahead.
+QuickStatements batches, which the owner submits gradually; nothing is written
+to Wikidata from this repository. Toki Pona labels (`jan` + adapted name) are
+produced the same way for people without one.
 
 ## Layout
 

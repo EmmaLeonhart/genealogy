@@ -77,3 +77,6 @@
   small and contain no copies.
 - Taxonomy templates: 173,174 items, none with a got or arc Wikipedia
   sitelink, so their got/arc labels are generated, not page titles.
+- Checked Help:QuickStatements: labels can be removed by setting them to an
+  empty string, so removal is possible through QuickStatements too (corrects
+  an earlier claim in chat that it was not).
