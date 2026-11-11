@@ -68,8 +68,9 @@ Order of work, as the user gave it (strict order):
 - Add the Gothic nominative -s to names (Gothic Wikipedia does it
   inconsistently)? NEEDS-DECISION (user).
 - English j as 𐌳𐌾 or 𐌳𐌶 (both used on Gothic Wikipedia)? NEEDS-DECISION (user).
-- Non-English names: pronunciation rules per source language, or transliterate
-  the romanized spelling?
+- (Settled by default, 2026-11-11) Non-English names use spelling rules for
+  the person's language (citizenship/name/native language); CMUdict only for
+  English-language people. The user can override.
 
 ## Confidence
 

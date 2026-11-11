@@ -51,3 +51,9 @@
   is an assumption pending the user). Fixed vowel pairs (Jae, Weißling) and
   glides that formed forbidden ji/wu. 35 tests pass; precedent score now 19%
   exact, 61% one word identical.
+- Surveyed 21 small-script languages via QLever (`research/scripts-survey.md`,
+  data in `data_lake/downloads/script_languages_*`). Nearly all have a floor of
+  ~152k labels copied from English; Gothic, Old Church Slavonic, Cherokee,
+  Inuktitut and Santali share one bulk copy of ~30k people's English names
+  (28,571 people identical in all five). Georgian and Armenian have 35M
+  descriptions each but few copied people.

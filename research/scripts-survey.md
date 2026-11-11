@@ -1,0 +1,67 @@
+# Small-script languages on Wikidata: how many labels are real?
+
+Counts from QLever's Wikidata index, 2026-11-11 (02:20–02:26 BCDT). "Copied"
+means the label is character-for-character identical to the English label.
+Gothic and Toki Pona are included for comparison.
+
+| Code | Language (script) | Labels | Copied from en | Copied share | People copied | Descriptions | Aliases |
+|---|---|---|---|---|---|---|---|
+| got | Gothic (Gothic) | 306,974 | 195,144 | 64% | 30,770 | 246,821 | 419,350 |
+| cu | Old Church Slavonic (Cyrillic/Glagolitic) | 199,174 | 194,350 | 98% | 28,691 | 141,798 | 420,281 |
+| chr | Cherokee (Cherokee syllabary) | 199,219 | 195,528 | 98% | 30,672 | 254,569 | 419,440 |
+| iu | Inuktitut (syllabics) | 198,423 | 195,384 | 98% | 30,666 | 27,902 | 440,876 |
+| sat | Santali (Ol Chiki) | 324,869 | 196,803 | 61% | 31,758 | 265,340 | 422,185 |
+| bug | Buginese (Lontara) | 243,517 | 236,773 | 97% | 50,576 | 5,803,708 | 421,276 |
+| ti | Tigrinya (Ethiopic) | 155,614 | 152,861 | 98% | | 630 | 415,174 |
+| ii | Nuosu Yi (Yi) | 154,318 | 152,826 | 99% | | 13 | 415,195 |
+| zgh | Standard Moroccan Tamazight (Tifinagh) | 159,477 | 151,951 | 95% | | 1,245 | 132,810 |
+| nqo | N'Ko (N'Ko) | 253,565 | 151,871 | 60% | | 35,579 | 155,597 |
+| dz | Dzongkha (Tibetan) | 251,829 | 153,171 | 61% | | 71 | 415,705 |
+| bo | Tibetan (Tibetan) | 290,656 | 153,154 | 53% | 243 | 223,504 | 442,234 |
+| am | Amharic (Ethiopic) | 284,133 | 153,346 | 54% | 310 | 409,750 | 440,370 |
+| shn | Shan (Myanmar) | 288,288 | 156,362 | 54% | | 14,609 | 420,193 |
+| xmf | Mingrelian (Georgian) | 293,671 | 156,378 | 53% | | 458,063 | 416,057 |
+| sa | Sanskrit (Devanagari) | 469,247 | 152,950 | 33% | | 350,617 | 439,313 |
+| dv | Dhivehi (Thaana) | 524,349 | 504,343 | 96% | 249 | 3,563,318 | 415,310 |
+| ka | Georgian (Georgian) | 522,838 | 173,019 | 33% | 357 | 35,656,737 | 632,507 |
+| hy | Armenian (Armenian) | 1,072,573 | 307,766 | 29% | 825 | 34,830,964 | 668,737 |
+| cop | Coptic (Coptic) | 124 | 4 | 3% | | 19 | 49 |
+| tok | Toki Pona (Latin) | 9,761 | 1,363 | 14% | | 2,382 | 2,093 |
+
+Blank "People copied" = not measured yet. `xcl` (Classical Armenian) and
+`gez` (Ge'ez) have essentially no labels (0 and 1).
+
+## What stands out
+
+1. **A floor of about 152,000 copied labels in nearly every language.** Every
+   small-script language here has 151k–157k labels identical to English. The
+   likely source is the ~150k Unicode-character items, which carry the
+   character itself as a label in many languages (Gothic's breakdown showed
+   150,446 of them). Not yet confirmed per language: NEEDS-INVESTIGATION
+   (queue).
+2. **Gothic, Old Church Slavonic, Cherokee, Inuktitut and Santali were filled
+   in together.** Each has about 30k people whose label is the English name
+   copied verbatim, and 28,571 people carry that identical copy in all five
+   languages at once. That is one bulk operation, not five independent ones.
+   Which account did it is not yet known; finding out needs a few Wikidata
+   API calls on one item's history (for example Q1000721, Budd Porter), which
+   are waiting on the user's go-ahead.
+3. **The alias counts are nearly the same everywhere** (415k–442k in 15
+   languages, 419k for Gothic). In Gothic most of these sat on family-name
+   items (255k) and Unicode characters (130k); the near-identical numbers
+   suggest the same bulk alias copy across these languages.
+4. **The big established languages are different.** Georgian and Armenian
+   have 35 million descriptions each (bot-generated, probably on scholarly
+   articles), and only a few hundred copied people labels. Tibetan, Amharic
+   and Thaana also have few copied people.
+5. **Copied share is highest where the language has the least real use:**
+   98–99% for Old Church Slavonic, Cherokee, Inuktitut, Tigrinya and Yi.
+   Coptic is almost empty (124 labels) but what is there is mostly not
+   copied.
+
+## Next questions
+
+- Confirm the 152k floor is the Unicode-character items, language by language.
+- Who ran the five-language people copy, and when?
+- What are Georgian's and Armenian's 35M descriptions, and Buginese's 5.8M?
+- What are the real (non-copied) labels in each language?
