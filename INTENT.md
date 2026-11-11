@@ -78,6 +78,14 @@ Order of work, as the user gave it (strict order):
   expected a bot to remove labels duplicated by `mul` over time; about 37k of
   the 41k Gothic targets still carry a copy identical to `mul`.
 
+- Fix for the mass copy (decided 2026-11-11). The user: "for all of these
+  mass copied labels, ... it applies a multi-language label if they're not
+  there, and for all these languages that basically effectively are like
+  totally overridden by these like bad labels, ... we'll be applying labels
+  that are decent to them." Read as: add `mul` where missing, and transliterate
+  into each wrong-script language (not remove). Delivered as QuickStatements
+  batches like the Gothic ones.
+
 ## Open questions
 
 - Toki Pona target set: which items should get new `tok` labels?
