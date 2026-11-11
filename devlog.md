@@ -18,3 +18,11 @@
   from Gothic Wikipedia's 220 titles for people and names (sound-based, ai/au
   vowels, ch 𐍄𐍃, sh 𐍃𐌾, j 𐌳𐌾, ng 𐌲𐌲, v 𐌱; -s off by default because 120 of
   182 consonant-final words lack it).
+- Wrote `gothic/transliterate.py` (CMUdict pronunciations mapped to Gothic,
+  spelling fallback, doubled letters kept, unstressed vowels from spelling) and
+  14 pytest tests.
+- Scored it against Gothic Wikipedia's titles with `gothic/evaluate_precedent.py`:
+  182 names, 22 exact (12%), 25 exact ignoring -s (14%), mean character
+  similarity 0.79. The lowest scores are historical Germanic names that Gothic
+  Wikipedia rebuilds as Gothic forms (Theodemir -> 𐌸𐌹𐌿𐌳𐌰𐌼𐌴𐍂𐍃), which are not
+  the targets. Results in `output/precedent_eval.csv`.
