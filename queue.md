@@ -2,10 +2,7 @@
 
 Current step: 1. Gothic labels for people, family names and given names.
 
-4. Pull the target set from QLever: people, family names and given names with
-   a `got` label equal to a Latin-script label, plus whether each has a `mul`
-   label.
-5. Generate QuickStatements batches: `Lgot` replacements (Gothic script) and
-   `Lmul` additions where missing. Sample them for review in
-   `output/README.md`. Do not submit (NEEDS-DECISION: user).
-6. Set up CI (GitHub Actions running pytest).
+7. Use each person's language to choose transliteration rules, so that
+   non-English names stop getting English pronunciations from CMUdict
+   (Sebastian, Jana). Rebuild the batches and the sample.
+8. German/Dutch ch -> 𐌷 in the spelling fallback; re-score the precedent.

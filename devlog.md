@@ -26,3 +26,10 @@
   similarity 0.79. The lowest scores are historical Germanic names that Gothic
   Wikipedia rebuilds as Gothic forms (Theodemir -> 𐌸𐌹𐌿𐌳𐌰𐌼𐌴𐍂𐍃), which are not
   the targets. Results in `output/precedent_eval.csv`.
+- Pulled the target set (41,121 people, family names and given names with a
+  `got` label) from QLever. About 37k copy an existing `mul` label; 3,236 have
+  no `mul`; 290 already have Gothic script.
+- Built the QuickStatements batches with `gothic/build_batches.py`: 40,486
+  Gothic `got` labels and 3,236 `mul` additions in `output/quickstatements/`
+  (not submitted). Sample and known weaknesses in `output/README.md`.
+- Added CI (GitHub Actions, pytest).
