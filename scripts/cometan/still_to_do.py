@@ -72,6 +72,7 @@ def _cited(claim, sprop, sval):
 
 STMT = re.compile(r'^(-?)(Q\d+)\t(P\d+)\t(Q\d+)((?:\tS\d+\t"[^"]*")*)\s*$')
 TERM = re.compile(r'^(Q\d+)\t([LD])([a-z-]+)\t"(.*)"\s*$')
+BACK = re.compile(r"^Q\d+\tP\d+\tLAST\s*$")
 SRC = re.compile(r'\t(S\d+)\t"([^"]*)"')
 
 
@@ -81,7 +82,7 @@ def blocks(lines):
     for l in lines:
         if l == "CREATE":
             cur = [l]; out.append(cur)
-        elif cur is not None and l.startswith("LAST\t"):
+        elif cur is not None and (l.startswith("LAST\t") or BACK.match(l)):   # a block's back-link stays with it
             cur.append(l)
         else:
             cur = None; out.append([l])

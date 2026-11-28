@@ -5,8 +5,9 @@
 # created. Daily, by .github/workflows/cometan-daily.yml:
 #   1. each chain's next person is looked up on Wikidata by FamilySearch id (haswbstatement:P2889); a hit goes into the
 #      ledger reports/cometan/chain-qids.tsv, so the chain advances once a batch has been run, with no hand step;
-#   2. the reverse links between people who both have items are written with Q numbers. NEVER LAST after a line naming
-#      another item: QuickStatements' new server moves LAST on every command (inochi-no-michikyo research/last-explained.md);
+#   2. the reverse links between people who both have items are written with Q numbers. LAST only on the new person's
+#      own lines, plus ONE back-link as each creation block's last line: QuickStatements' new server moves LAST on every
+#      command (inochi-no-michikyo research/last-explained.md), so only the first line naming another item gets it right;
 #   3. reports/wikidata-cometan-day.txt = reports/wikidata-corrections.txt (on top) + the day's ring, no comment lines:
 #      the one batch published at genealogy.order.life.
 #   4. nobody is created without a FamilySearch or Geni id: the chain stops at such a person;
@@ -100,7 +101,7 @@ def ref(i):
     return (f'\tS2600\t"{a2g[i]}"' if i in a2g else "") + (f'\tS2889\t"{a2f[i]}"' if i in a2f else "")
 
 
-def creation(i, link_prop, link_qid, comment):
+def creation(i, link_prop, link_qid, comment, back_prop=None):
     p = anc[i]
     r = ref(i)
     assert r, f"{i} has no external id: never created"
@@ -116,6 +117,13 @@ def creation(i, link_prop, link_qid, comment):
     if i in a2f: lines.append(f'LAST\tP2889\t"{a2f[i]}"')
     if i in a2g: lines.append(f'LAST\tP2600\t"{a2g[i]}"')
     lines.append(f"LAST\t{link_prop}\t{link_qid}{r}")
+    if back_prop:
+        # The back-link on the same day (Emma, 2026-11-28: "the creations of the day are then immediately followed by
+        # the next day links them in. That's just kind of weird."). On the new server the FIRST line after a CREATE
+        # that names another item still gets LAST right, so it is the block's last line and the next line is a CREATE.
+        # The server drops that line's source (inochi-no-michikyo research/quickstatements-change-2026-11.md), so it is
+        # written without one; the next build finds the link without its FamilySearch source and adds it by Q number.
+        lines.append(f"{link_qid}\t{back_prop}\tLAST")
     return lines
 
 # every relative with an item is known on every chain, and nobody is created twice
@@ -127,8 +135,8 @@ for qid, label_, pre, y, why in TARGETS:
 created = set()
 new_ledger, back = [], []
 
-plan, batch = [], ["# Cometan chains, today's ring. Each item is created linked to an item that already exists;",
-                   "# the reverse links and the next ring come in the next batch, once these QIDs are in the ledger."]
+plan, batch = [], ["# Cometan chains, today's ring. Each item is created linked to an item that already exists,",
+                   "# with its back-link as the block's last line; the next ring comes once these QIDs are in the ledger."]
 for qid, label_, pre, y, why in TARGETS:
     t = find(pre, y)
     p = path_to(t) if t else None
@@ -182,7 +190,8 @@ for qid, label_, pre, y, why in TARGETS:
             if r in PROP:
                 created.add(i)
                 batch += creation(i, PROP[r], known[prev], f"{label_} chain, step {k}: {anc[i]['name']}, "
-                                                            f"{r} is {anc[prev]['name']} ({known[prev]})")
+                                                            f"{r} is {anc[prev]['name']} ({known[prev]})",
+                                  PROP.get(rel(prev, i)))   # i's relation to prev, stated on prev
         break
     # once the chain is created down to the living gap, link Cometan to the nearest dead ancestor on it
     if stop is not None and stop > 0 and chain[stop - 1] in known:
