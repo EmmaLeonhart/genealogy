@@ -1,0 +1,132 @@
+# Drops from a QuickStatements batch every line that Wikidata already shows done, so the published batch at
+# genealogy.order.life holds only what is still to do (Emma, 2026-11-28: "many of the edits that were proposed on
+# genealogy.order.life are things that have been already done"; "any done tasks removed"). Used by
+# chain_quickstatements.py on the corrections and the reverse links before the batch is written. Read-only lookups.
+#   add      Qa  Pp  Qb [Sx "v" ...]  done when Qa has Pp = Qb and, for each cited Sx "v", a reference carrying it
+#   remove  -Qa  Pp  Qb              done when Qa has no Pp = Qb
+#   term     Qa  Lxx|Dxx "text"       done when the label or description is already that text
+#   CREATE block                      done when an item already carries the person's FamilySearch id (P2889)
+# Anything else is kept as it is. A line whose item cannot be read is kept.
+import json, re, time, urllib.parse, urllib.request
+
+UA = {"User-Agent": "genealogy-cometan-daily/1.0 (github.com/EmmaLeonhart/genealogy; read-only lookups)"}
+API = "https://www.wikidata.org/w/api.php"
+
+
+def _get(params):
+    url = f"{API}?{urllib.parse.urlencode(params)}"
+    return json.load(urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=60))
+
+
+def fetch(qids):
+    """qid -> entity (claims, labels, descriptions) for every qid that can be read; redirects followed."""
+    out, qids = {}, sorted(set(qids))
+    for k in range(0, len(qids), 50):
+        chunk = qids[k:k + 50]
+        r = None
+        for wait in (0, 5, 20, 60):   # a read refused under load is read again, so a done line is not kept by mistake
+            time.sleep(wait)
+            try:
+                r = _get({"action": "wbgetentities", "ids": "|".join(chunk), "props": "claims|labels|descriptions",
+                          "redirects": "yes", "format": "json"})
+                if "entities" in r:
+                    break
+            except Exception:
+                r = None
+        if not r or "entities" not in r:
+            print(f"still_to_do: could not read {len(chunk)} items from {chunk[0]}; their lines are kept")
+            continue
+        ents = r.get("entities", {})
+        for q in chunk:
+            e = ents.get(q)
+            if e is None:  # redirected: the API keys it by the target
+                e = next((v for v in ents.values() if v.get("redirects", {}).get("from") == q), None)
+            if e and "missing" not in e:
+                out[q] = e
+        time.sleep(1)
+    return out
+
+
+def by_familysearch(fs_id):
+    try:
+        r = _get({"action": "query", "list": "search", "srsearch": f"haswbstatement:P2889={fs_id}", "srlimit": "1",
+                  "format": "json"})
+    except Exception:
+        return None
+    hits = r.get("query", {}).get("search", [])
+    return hits[0]["title"] if hits else None
+
+
+def _claims(e, prop, value):
+    return [c for c in e.get("claims", {}).get(prop, [])
+            if c.get("mainsnak", {}).get("datavalue", {}).get("value", {}).get("id") == value]
+
+
+def _cited(claim, sprop, sval):
+    for r in claim.get("references", []):
+        for s in r.get("snaks", {}).get(sprop, []):
+            if s.get("datavalue", {}).get("value") == sval:
+                return True
+    return False
+
+
+STMT = re.compile(r'^(-?)(Q\d+)\t(P\d+)\t(Q\d+)((?:\tS\d+\t"[^"]*")*)\s*$')
+TERM = re.compile(r'^(Q\d+)\t([LD])([a-z-]+)\t"(.*)"\s*$')
+SRC = re.compile(r'\t(S\d+)\t"([^"]*)"')
+
+
+def blocks(lines):
+    """The batch cut into units: a CREATE with its LAST lines, or a single line."""
+    out, cur = [], None
+    for l in lines:
+        if l == "CREATE":
+            cur = [l]; out.append(cur)
+        elif cur is not None and l.startswith("LAST\t"):
+            cur.append(l)
+        else:
+            cur = None; out.append([l])
+    return out
+
+
+def still_to_do(lines):
+    """(kept lines, number of lines dropped as done)."""
+    units = blocks([l for l in lines if l.strip()])
+    qids = set()
+    for u in units:
+        m = STMT.match(u[0]) or TERM.match(u[0])
+        if m:
+            qids.update(re.findall(r"Q\d+", u[0]))
+    ent = fetch(qids)
+    kept, dropped = [], 0
+    for u in units:
+        l = u[0]
+        done = False
+        if l == "CREATE":
+            fs = next((m.group(1) for x in u for m in [re.search(r'P2889\t"([^"]+)"', x)] if m), None) or \
+                 next((m.group(1) for x in u for m in [re.search(r'S2889\t"([^"]+)"', x)] if m), None)
+            done = bool(fs and by_familysearch(fs)); time.sleep(1)
+        elif (m := STMT.match(l)):
+            neg, a, p, b, refs = m.groups()
+            if a in ent:
+                hits = _claims(ent[a], p, b)
+                if neg:
+                    done = not hits
+                else:
+                    done = bool(hits) and all(any(_cited(c, s, v) for c in hits) for s, v in SRC.findall(refs))
+        elif (m := TERM.match(l)):
+            q, kind, lang, text = m.groups()
+            if q in ent:
+                terms = ent[q].get("labels" if kind == "L" else "descriptions", {})
+                done = terms.get(lang, {}).get("value") == text
+        if done:
+            dropped += len(u)
+        else:
+            kept += u
+    return kept, dropped
+
+
+if __name__ == "__main__":
+    import sys
+    lines = open(sys.argv[1], encoding="utf-8").read().splitlines()
+    kept, dropped = still_to_do(lines)
+    print(f"{len(lines)} lines, {dropped} already done, {len(kept)} still to do")

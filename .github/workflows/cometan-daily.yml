@@ -3,6 +3,10 @@
 # (the corrections in reports/wikidata-corrections.txt on top, then reverse links and the day's ring, Q numbers only,
 # never LAST after a line naming another item), commits it, and publishes the site, which shows that one batch.
 # Nothing is sent to Wikidata from here: the batch is pasted into QuickStatements by a person.
+# Every line is checked against Wikidata first and dropped if already done (scripts/cometan/still_to_do.py); done
+# corrections leave reports/wikidata-corrections.txt. After a batch has been run, start this workflow by hand
+# (workflow_dispatch) to get the next ring at once: the new people are found by FamilySearch id, their back-links and
+# the next people on each chain are written, and the site is published.
 name: Cometan daily
 
 on:
@@ -47,7 +51,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add reports/wikidata-cometan-day.txt reports/cometan
+          git add reports/wikidata-cometan-day.txt reports/wikidata-corrections.txt reports/cometan
           if git diff --cached --quiet; then echo "no change"; exit 0; fi
           git commit -m "Cometan daily: batch rebuilt"
           for n in 1 2 3; do git pull --rebase -q origin main && git push origin HEAD:main && exit 0; sleep 15; done

@@ -202,6 +202,14 @@ back = list(dict.fromkeys(back))
 ring = [l for l in batch if l.strip() and not l.lstrip().startswith("#")]
 fix = "reports/wikidata-corrections.txt"
 top = [l for l in open(fix, encoding="utf-8").read().splitlines() if l.strip()] if os.path.exists(fix) else []
+# Only what is still to do goes out (Emma, 2026-11-28: "any done tasks removed"): every line is checked against
+# Wikidata as it is now. A correction found done leaves reports/wikidata-corrections.txt for good.
+still_to_do = runpy.run_path("scripts/cometan/still_to_do.py")["still_to_do"]
+top, top_done = still_to_do(top)
+open(fix, "w", encoding="utf-8", newline="\n").write("".join(l + "\n" for l in top))
+back, back_done = still_to_do(back)
+ring, ring_done = still_to_do(ring)
 open("reports/wikidata-cometan-day.txt", "w", encoding="utf-8", newline="\n").write("\n".join(top + back + ring) + "\n")
-print(f"{len(plan)} chain rows; {len(new_ledger)} found on Wikidata today; {len(back)} reverse links; "
-      f"{sum(1 for l in ring if l == 'CREATE')} creations; {len(top)} correction lines on top")
+print(f"{len(plan)} chain rows; {len(new_ledger)} found on Wikidata today; {len(back)} reverse links still to do "
+      f"({back_done} done); {sum(1 for l in ring if l == 'CREATE')} creations ({ring_done} lines already done); "
+      f"{len(top)} correction lines on top ({top_done} done, removed)")
