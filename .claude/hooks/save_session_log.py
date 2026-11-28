@@ -181,13 +181,26 @@ def _due():
     return time.time() - int(last) >= _commit_interval()
 
 
+def log_refusals():
+    """Refresh PERMISSION-DENIALS.md (since 2.0.17): every refused tool call,
+    so a refused step is never mistaken for a done one."""
+    script = ROOT / ".claude" / "scripts" / "permission_denials.py"
+    if script.is_file():
+        done = subprocess.run([sys.executable, str(script)], cwd=ROOT,
+                              capture_output=True, text=True, timeout=120)
+        if done.returncode != 0:
+            print(f"save_session_log: refusal log failed: {done.stderr.strip()}", file=sys.stderr)
+
+
 def commit(stem, final):
-    """Commit sessions/ if it changed: hourly during a session, always at its end."""
+    """Commit sessions/ (and the refusal log) if it changed: hourly during a
+    session, always at its end."""
     if not final and not _due():
         return
-    _git("add", "--", "sessions")
-    if _git("diff", "--cached", "--quiet", "--", "sessions").returncode != 0:
-        done = _git("commit", "-q", "-m", f"session log {stem}", "--", "sessions")
+    paths = ["sessions"] + (["PERMISSION-DENIALS.md"] if (ROOT / "PERMISSION-DENIALS.md").is_file() else [])
+    _git("add", "--", *paths)
+    if _git("diff", "--cached", "--quiet", "--", *paths).returncode != 0:
+        done = _git("commit", "-q", "-m", f"session log {stem}", "--", *paths)
         if done.returncode != 0:
             print(f"save_session_log: commit failed: {done.stderr.strip()}", file=sys.stderr)
     if final and _git("rev-parse", "--abbrev-ref", "@{u}").returncode == 0:
@@ -202,6 +215,7 @@ def main(argv):
         if not hook.get("transcript_path"):
             return 0
         stem = save(hook)
+        log_refusals()
         # --push is what SessionEnd passes (the name predates the hourly throttle).
         commit(stem, final="--push" in argv)
     except Exception as exc:  # never break the session over a log
