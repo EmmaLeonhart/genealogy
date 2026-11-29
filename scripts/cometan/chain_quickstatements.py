@@ -34,8 +34,41 @@ import json, time, urllib.parse, urllib.request
 UA = {"User-Agent": "genealogy-cometan-daily/1.0 (github.com/EmmaLeonhart/genealogy; read-only lookups)"}
 
 
+def recent_creations():
+    """FamilySearch id -> QID for the items the batch account created lately, read from its contributions, which show a
+    new item at once (Wikidata's search index can lag behind a run; Emma, 2026-11-28: "I need to be able to do a run
+    that actually builds on the moon stuff")."""
+    out, qids = {}, []
+    q = urllib.parse.urlencode({"action": "query", "list": "usercontribs", "ucuser": "日巫女", "ucshow": "new",
+                                "ucnamespace": "0", "uclimit": "500", "ucprop": "title", "format": "json"})
+    try:
+        r = json.load(urllib.request.urlopen(urllib.request.Request(f"https://www.wikidata.org/w/api.php?{q}", headers=UA), timeout=60))
+        qids = [c["title"] for c in r.get("query", {}).get("usercontribs", [])]
+    except Exception:
+        return out
+    for k in range(0, len(qids), 50):
+        q = urllib.parse.urlencode({"action": "wbgetentities", "ids": "|".join(qids[k:k + 50]), "props": "claims",
+                                    "format": "json"})
+        try:
+            r = json.load(urllib.request.urlopen(urllib.request.Request(f"https://www.wikidata.org/w/api.php?{q}", headers=UA), timeout=60))
+        except Exception:
+            continue
+        for qid, e in r.get("entities", {}).items():
+            for c in e.get("claims", {}).get("P2889", []):
+                v = c.get("mainsnak", {}).get("datavalue", {}).get("value")
+                if v:
+                    out.setdefault(v, set()).add(qid)
+        time.sleep(1)
+    return {fs: next(iter(s)) for fs, s in out.items() if len(s) == 1}
+
+RECENT = recent_creations()
+
+
 def wd_by_familysearch(fs_id):
-    """The item carrying this FamilySearch id, if exactly one does."""
+    """The item carrying this FamilySearch id, if exactly one does: the account's own fresh creations first, then
+    Wikidata's search."""
+    if fs_id in RECENT:
+        return RECENT[fs_id]
     q = urllib.parse.urlencode({"action": "query", "list": "search", "srsearch": f"haswbstatement:P2889={fs_id}",
                                 "srlimit": "2", "format": "json"})
     try:
