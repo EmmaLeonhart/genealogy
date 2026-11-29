@@ -564,6 +564,7 @@ def order_all() -> int:
         # FamilySearch people go in the files a person runs, never in the unattended half.
         after = order_file(before, first, ring_ids, seed, () if path == AUTO else fs,
                            () if path == AUTO else fs_ring)
+        after = qs_v1.one_back_link_per_create(after)   # LAST on the new server (Emma, 2026-11-28)
         path.write_text(after, encoding="utf-8", newline="\n")
         if path == SRC:
             record_cap_cuts(before, after)

@@ -273,6 +273,9 @@ SUPER_ENTRY_POINTS = Path(__file__).resolve().parents[1] / "reports" / "super-en
 
 def super_entry_points(path=None):
     """The tree keys of the super entry points (`FSL7J5NNV`, `6000000019081884913`)."""
+    import ledgers
+    if ledgers.ONE_ENTRY_POINT and path is None:   # one entry point, Cometan, and no others (Emma, 2026-11-28)
+        return set()
     path = Path(path or SUPER_ENTRY_POINTS)
     if not path.exists():
         return set()
@@ -314,6 +317,40 @@ def _block_end(lines, start, limit):
             continue
         break
     return n
+
+
+def one_back_link_per_create(text):
+    """Each `CREATE` block keeps at most ONE reciprocal `Q… P… LAST`, as its last line.
+
+    ⛔ **QuickStatements' new server (Rust, ported 2026-10-22) moves LAST to the subject of every
+    line naming an item**, so after a CREATE only the first `Q… P… LAST` reaches the new item; the
+    second and later ones land on the previous line's subject (inochi-no-michikyo
+    research/quickstatements-change-2026-11.md: 152 wrong links on 2026-11-25/26). Emma, 2026-11-28:
+    the pipeline restored "with a modification that makes it so that we don't need to do the last
+    thing yet". So a block becomes its own `LAST …` lines, then the first reciprocal (the server
+    drops its source; the next build's backfill cites it), and the other reciprocals are removed:
+    once the new item has a QID they are plain statements between two items, written next build,
+    as a statement whose two ends both have a QID always is.
+    """
+    lines = text.split("\n")
+    out, i = [], 0
+    while i < len(lines):
+        if lines[i].strip() != "CREATE":
+            out.append(lines[i]); i += 1
+            continue
+        end = _block_end(lines, i, len(lines))
+        own, back = [], []
+        for line in lines[i + 1:end]:
+            parts = line.split("\t")
+            if len(parts) >= 3 and _QID.match(parts[0]) and parts[2] == "LAST":
+                back.append(line)
+            else:
+                own.append(line)
+        while own and not own[-1].strip():
+            own.pop()
+        out += ["CREATE"] + own + back[:1]
+        i = end
+    return "\n".join(out)
 
 
 def creation_relatives(lines):

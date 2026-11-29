@@ -136,6 +136,14 @@ def dated_pairs(today: datetime.date | None = None) -> list[tuple[str, str]]:
 #: in to say make them start at September 1". The name stays; it is the bucket's name, not its date.
 JAN1_DATE = datetime.date(2026, 9, 1)
 
+#: ⛔ **ONE ENTRY POINT: COMETAN. Emma, 2026-11-28 (inochi-no-michikyo):** "making that random person an entry
+#: point and restoring the path creation logic with it"; "there's one entry point, and the pipeline's otherwise
+#: identical." While this is set, `entry_points()` is Cometan alone and build-garborg-day.py's `subgraph_roots()`
+#: roots the universe at him; the rosters (entry-points-now/jan1/immediate, entry-points.tsv, blocs) are untouched
+#: and come back by setting it to None. Q142094657 Brandon Reece Taylor (Cometan); Geni id from his own Forest
+#: export (exports/cometan/).
+ONE_ENTRY_POINT: tuple[str, str] | None = ("Q142094657", "6000000124984115974")
+
 
 def _read(path: Path, blank_geni: bool = False) -> list[tuple[str, str]]:
     """`(qid, geni_id)` pairs, in file order, skipping anything malformed.
@@ -180,6 +188,8 @@ def entry_points(today: datetime.date | None = None) -> list[tuple[str, str]]:
     ⛔ The January bucket joins on `JAN1_DATE` and not one day earlier. That is the only thing the
     date does.
     """
+    if ONE_ENTRY_POINT:
+        return [ONE_ENTRY_POINT]
     today = today or datetime.date.today()
     pairs = list(_read(NOW, blank_geni=True))
     # ⛔ The blocs and the per-person trickle each carry their OWN date and are checked
