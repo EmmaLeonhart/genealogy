@@ -4577,12 +4577,32 @@ def wikidata_subgraph(roots=SUBGRAPH_ROOTS, universe=None):
     import wikidata_lockout
 
     universe = set(universe or ()) | set(roots)
+    # ⛔ **WHILE THE MOON WORK IS THE ONLY PART, THE UNIVERSE IS THE MOON ITEMS (2026-11-29).** The first
+    # Moon-rooted run (46236428853) composed 109 creations from the old edited world (Torgrim Holum, Håkan
+    # Persson, ...): the Moon items, edited, reach it through the Moon wives, and the 2026-10-02 rule
+    # ("Anything one hop over from edited items is a part of the universe") then let the walk spread along
+    # every account-edited item. Emma, 2026-11-28: "we're essentially supposed to be running the algorithm as
+    # though, Robert Moon is our only entry point [...] All the Moon people that we have ever created or edited
+    # are our entry points. And we have a chain that is being built to Robert Moon with an E." So in Moon mode
+    # the universe is the Moon entry points and the Cometan chain ledger's items alone; one hop beyond them is
+    # still the ring, but the walk goes on only through Moon items. Session's reading of how the 10-02 rule
+    # applies, recorded as a guess (inochi-no-michikyo devlog 2026-11-29); setting ONLY_ENTRY_POINTS to None
+    # restores the old universe.
+    moon_mode = bool(ledgers.ONLY_ENTRY_POINTS)
+    if moon_mode:
+        universe = {q for q, _g in ledgers.entry_points()} | set(roots)
+        chain = ROOT / "reports" / "cometan" / "chain-qids.tsv"
+        if chain.exists():
+            with open(chain, encoding="utf-8") as fh:
+                universe |= {r["qid"] for r in csv.DictReader(fh, delimiter="\t")
+                             if (r.get("qid") or "").startswith("Q")}
     edited_links = []
     if ACCOUNT_EDITED_LINKS.exists():
         with open(ACCOUNT_EDITED_LINKS, encoding="utf-8") as fh:
             for row in csv.DictReader(fh, delimiter="\t"):
                 edited_links.append((row["qid"], row["value"]))
-                universe.add(row["qid"])
+                if not moon_mode:
+                    universe.add(row["qid"])
     if datetime.date.today() < KLUGE_UNIVERSE_BLOCK_EXPIRES:
         universe -= kluge_blocked_from_universe()
     universe -= wikidata_lockout.PROTECTED_ITEMS
