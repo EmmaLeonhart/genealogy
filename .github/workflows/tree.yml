@@ -89,8 +89,14 @@ jobs:
         with:
           python-version: "3.13"
 
+      # ⛔ 12 GB MORE SWAP (2026-11-28). The rebuild peaked at 15,789 MB of the runner's 15,982 (192 MB left, run
+      # 46207120830), and the next two runs were lost mid-Rebuild ("runner lost communication") -- the tree sits at
+      # the memory edge, and tree.yml has failed since 2026-10-29. Swap on the free disk (62 GB) carries the peak; it
+      # changes nothing that is built. Not a bigger runner and not a slimming mode (the 2026-09-10 refusals concern
+      # merging the Wikidata union tree, which this does not do).
       - name: Room to work
         run: |
+          sudo fallocate -l 12G /extra-swap && sudo chmod 600 /extra-swap && sudo mkswap /extra-swap && sudo swapon /extra-swap || echo "extra swap not added"
           echo "MEMORY"; free -m
           echo "DISK";   df -h / | tail -1
           echo "CORPUS"; find exports -name '*.ged' | wc -l
