@@ -6,12 +6,12 @@ so a description that repeats under a different label costs nothing.
 
 | | |
 |---|---|
-| people | 2,273,972 |
-| with a description | 1,460,122 (64.2%) |
-| **no description at all** | **813,850** (35.8%) |
-| distinct (label, description) | 1,421,275 |
-| colliding pairs | 1,526 |
-| people in a collision | 3,249 |
+| people | 2,340,804 |
+| with a description | 1,505,668 (64.3%) |
+| **no description at all** | **835,136** (35.7%) |
+| distinct (label, description) | 1,466,261 |
+| colliding pairs | 2,037 |
+| people in a collision | 4,288 |
 
 ## The worst collisions
 
@@ -24,15 +24,18 @@ so a description that repeats under a different label costs nothing.
 | 7 | NN | died Munster, Ireland |
 | 7 | NN | born circa 1200 |
 | 6 | NN | born circa 1560 |
-| 6 | NN | born circa 1100 |
 | 6 | NN | born circa 1590 |
+| 6 | NN | Europe - Europe |
 | 6 | NN Lee | born 한국 경북 경주시 |
+| 5 | NN | born circa 1260 |
+| 5 | NN | born circa 1160 |
 | 5 | NN | born circa 1440 |
+| 5 | NN | born circa 1390 |
 | 5 | NN | died Germany |
 | 5 | NN | Egypt - Egypt |
 | 5 | NN | died Scotland |
 | 5 | NN | China - China |
-| 5 | NN | Europe - Europe |
+| 5 | NN | born circa 1100 |
 | 5 | Gaius Servilius | born Rome, Roma, Italy |
 | 5 | NN | born circa 1620 |
 | 5 | NN | born circa 1500 |
@@ -40,20 +43,17 @@ so a description that repeats under a different label costs nothing.
 | 5 | Tatarkanof | died 1770 |
 | 5 | Watanabe | born Bef 1861 |
 | 4 | NN | born circa 1350 |
-| 4 | NN | born circa 1160 |
+| 4 | NN | born circa 1265 |
 | 4 | NN | born circa 1325 |
 | 4 | NN | born circa 1300 |
+| 4 | NN | born circa 900 |
 | 4 | NN | born circa 1565 |
 | 4 | NN | born circa 1340 |
 | 4 | NN | France - France |
 | 4 | NN | died (Iberia), Georgia |
 | 4 | NN | died Armenia |
-| 4 | NN | born circa 1390 |
 | 4 | NN | born circa 1575 |
 | 4 | Marcus Valerius | born Rome, Roma, Italy |
 | 4 | NN | born circa 1510 |
 | 4 | NN | born circa 1230 |
 | 4 | Kone | died Jordanger, Luster, Sogn og Fjordane, Norway |
-| 4 | NN | born circa 1150 |
-| 4 | NN | born circa 1470 |
-| 4 | NN | born circa 1260 |

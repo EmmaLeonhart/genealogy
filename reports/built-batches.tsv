@@ -1,6 +1,6 @@
 batch	entries	shape
-reports/wikidata-placeholder-labels.json	543005	edit objects
-reports/wikidata-en-labels.json	190707	edit objects
+reports/wikidata-placeholder-labels.json	568521	edit objects
+reports/wikidata-en-labels.json	191497	edit objects
 reports/wikidata-four-script-labels.json	151320	edit objects
 reports/wikidata-cjk-transcription-labels.json	101760	edit objects
 reports/wikidata-marker-label-fixes.json	56369	edit objects
@@ -8,10 +8,10 @@ reports/wikidata-orderlife.json	54367	edit objects
 reports/wikidata-ja-labels.json	41952	edit objects
 reports/wikidata-structural-placeholders.json	35162	edit objects
 reports/wikidata-ko-labels.json	33725	edit objects
-reports/wikidata-mul-labels.json	22657	edit objects
+reports/wikidata-mul-labels.json	22660	edit objects
 reports/wikidata-patronymic-fathers.json	21303	edit objects
 reports/wikidata-name-items.json	14275	edit objects
-reports/wikidata-from-diff.qs	8353	8353 statements
+reports/wikidata-from-diff.qs	7648	7648 statements
 reports/wikidata-structural-correspondence.json	7535	edit objects
 reports/wikidata-reciprocals.qs	6775	6775 statements
 reports/wikidata-pipe-labels.qs	4865	4865 statements
@@ -20,7 +20,7 @@ reports/wikidata-nn-labels.json	3525	edit objects
 reports/wikidata-reciprocals-siblings-held.qs	2635	2635 statements
 reports/wikidata-cjk-mul-labels.json	1988	edit objects
 reports/novalue-family-name-backfill-2026-10-04.qs	1917	1917 statements
-reports/wikidata-agreeing-latin-labels.json	1610	edit objects
+reports/wikidata-agreeing-latin-labels.json	1829	edit objects
 reports/given-nn-backfill-2026-10-03.qs	1559	1559 statements
 reports/infovarius-fix-2026-10-04.qs	1514	1514 statements
 reports/wikidata-noble-labels.qs	1442	1442 statements
@@ -31,37 +31,36 @@ reports/wikidata-siblings-oneoff.qs	420	420 statements
 reports/novalue-family-name-backfill-2026-10-05-rechecked.qs	413	413 statements
 reports/wikidata-join-izumo.qs	400	400 statements
 reports/wikidata-geni-qid-p2600.qs	354	354 statements
+reports/entity-resolution-add-p2889-2026-11-14.qs	212	212 statements
 reports/wikidata-p2889-removals.qs	208	208 statements
 reports/wikidata-garborg-label-fixes.qs	148	148 statements
 reports/wikidata-garborg-links.qs	127	127 statements
 reports/wikidata-frisk-geni-ids-named-as.qs	124	124 statements
 reports/wikidata-frisk-geni-ids.qs	124	124 statements
 reports/wikidata-trunk-batch.json	118	edit objects
-reports/wikidata-name-item-cjk.qs	115	115 statements
+reports/wikidata-name-item-cjk.qs	116	116 statements
+reports/entity-resolution-store-duplicates-2026-11-14.qs	111	111 statements
 reports/wikidata-izumo-succession.json	105	edit objects
+reports/entity-resolution-merges-2026-11-14.qs	96	96 statements
 reports/restore-cjk-labels.qs	80	80 statements
 reports/wikidata-samaritan-priests.json	76	edit objects
 reports/wikidata-add-geni-id.json	69	edit objects
 reports/wikidata-add-geni-id.qs	69	69 statements
 reports/gamle-olof-ancestors-cjk-2026-10-06.qs	57	57 statements
-reports/wikidata-court-rank.qs	56	56 statements
 reports/wikidata-p2889-reremovals.qs	55	55 statements
 reports/wikidata-patronymic-pairs.qs	46	5 creations + 41 statements
-reports/wikidata-relationship-sources.qs	40	40 statements
-reports/wikidata-subject-named-as.qs	40	40 statements
 reports/wikidata-datteratter-fixes.qs	39	39 statements
 reports/geni-drift-fix-2026-10-08.qs	36	36 statements
 reports/wikidata-latin-patronymic-fixes.qs	32	2 creations + 30 statements
 reports/patronymic-surname-fix-2026-10-04.qs	27	27 statements
 reports/wikidata-description-case-fix.qs	25	25 statements
 reports/wikidata-samaritan-succession.json	21	edit objects
-reports/wikidata-relationship-sources-auto.qs	20	20 statements
-reports/wikidata-subject-named-as-auto.qs	20	20 statements
 reports/wikidata-wrong-sex-parent-fix.qs	17	17 statements
 reports/familysearch-id-review-removals-2026-10-07e.qs	16	16 statements
 reports/wikidata-edited-not-created.qs	16	16 statements
 reports/wikidata-q141198548-nn.qs	14	14 statements
 reports/wikidata-splice-removals.qs	14	14 statements
+reports/wikidata-subject-named-as.qs	14	14 statements
 reports/wikidata-frisk-geni-ids-removals.qs	13	13 statements
 reports/wikidata-remove-iv-of-p735.qs	13	13 statements
 reports/zipper-review-geni-id-removals-2026-10-04.qs	13	13 statements
@@ -71,6 +70,7 @@ reports/geni-drift-fix2-2026-10-08.qs	12	12 statements
 reports/wikidata-orderlife-identifiers.json	12	edit objects
 reports/familysearch-id-review-removals-2026-10-07.qs	11	11 statements
 reports/wikidata-touched-not-created.qs	11	11 statements
+reports/entity-resolution-cross-source-merges-2026-11-14.qs	10	10 statements
 reports/familysearch-id-review-removals-2026-10-07b.qs	10	10 statements
 reports/wikidata-q272148-undo.qs	9	9 statements
 reports/wikidata-samaritan-links.json	9	edit objects
@@ -99,6 +99,7 @@ reports/wikidata-abram-father.json	2	edit objects
 reports/wikidata-charlemagne-last-bond.qs	2	2 statements
 reports/wikidata-garborg-role-fixes.qs	2	2 statements
 reports/wikidata-q272148-geni-move.qs	2	2 statements
+reports/wikidata-relationship-sources.qs	2	2 statements
 reports/wikidata-remove-collapsed-generation-p2600.qs	2	2 statements
 reports/wikidata-signe-close.qs	2	2 statements
 reports/eickstedt-match-2026-10-08.qs	1	1 statements
@@ -108,4 +109,7 @@ reports/patronymic-surname-fix-2026-10-08.qs	1	1 statements
 reports/wikidata-izumo-beyond-chart.json	1	edit objects
 reports/wikidata-japanese-parentage-oneoff.qs	1	1 statements
 reports/super-entry-points-links-2026-10-07.qs	0	0 statements
+reports/wikidata-court-rank.qs	0	0 statements
 reports/wikidata-join-garborg-links.qs	0	0 statements
+reports/wikidata-relationship-sources-auto.qs	0	0 statements
+reports/wikidata-subject-named-as-auto.qs	0	0 statements

@@ -191,8 +191,13 @@ Q122837798	Lko	"닐스다테르"
 Q2235472	Lko	"엘렌"
 # Q12382759 Lucius -- adding ko (427 bearer(s))
 Q12382759	Lko	"루큐스"
+# Q18699663 Gonçalo -- adding ko (426 bearer(s))
+Q18699663	Lko	"곤사로"
 # Q8274988 Margareta -- adding ko (426 bearer(s))
 Q8274988	Lko	"마르가레타"
+# Q30669817 Treviño -- adding ja, ko (424 bearer(s))
+Q30669817	Lja	"トレヴィニョ"
+Q30669817	Lko	"트레비노"
 # Q21504742 Larsson -- adding ko (418 bearer(s))
 Q21504742	Lko	"라르손"
 # Q16859157 Kristine -- adding ko (416 bearer(s))
@@ -204,7 +209,3 @@ Q2588576	Lzh	"沃尔夫"
 Q2588576	Lko	"월프"
 # Q1114146 Clara -- adding ko (410 bearer(s))
 Q1114146	Lko	"크라라"
-# Q18201530 Sofie -- adding ko (408 bearer(s))
-Q18201530	Lko	"소피에"
-# Q842544 Magdalena -- adding ko (408 bearer(s))
-Q842544	Lko	"막다레나"
