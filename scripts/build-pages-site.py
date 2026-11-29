@@ -60,9 +60,11 @@ BATCHES = (
     # entry point, "the pipeline's otherwise identical"): reports/wikidata-published-batch.txt, the corrections and the
     # day batch with done lines dropped (scripts/compose-published-batch.py). Until the pipeline has written it, the
     # Cometan run's batch stays up.
-    ((ROOT / "reports" / "wikidata-published-batch.txt")
-     if (ROOT / "reports" / "wikidata-published-batch.txt").exists()
-     else (ROOT / "reports" / "wikidata-cometan-day.txt"), "index.html",
+    # HELD (2026-11-29 02:5x): the first pipeline run (46236428853) composed 109 creations from the whole edited
+    # universe (Norwegian, Icelandic, Swedish, Jewish lines), not from the Moon entry points: the account's edited items
+    # count as the universe (2026-10-02), so the entry points narrow nothing. The Cometan batch stays up until the
+    # pipeline's universe is the Moon work.
+    ((ROOT / "reports" / "wikidata-cometan-day.txt"), "index.html",
      "The batch", "the corrections first, then the day's batch from the one entry point, Cometan"),
 )
 
