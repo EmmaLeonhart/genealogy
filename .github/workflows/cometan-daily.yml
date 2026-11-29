@@ -3,7 +3,7 @@
 # (the corrections in reports/wikidata-corrections.txt on top, then reverse links and the day's ring, Q numbers only,
 # never LAST after a line naming another item), commits it, and publishes the site, which shows that one batch.
 # Nothing is sent to Wikidata from here: the batch is pasted into QuickStatements by a person.
-# Every line is checked against Wikidata first and dropped if already done (scripts/cometan/still_to_do.py); done
+# Every line is checked against Wikidata first and dropped if already done (scripts/still_to_do.py); done
 # corrections leave reports/wikidata-corrections.txt. After a batch has been run, start this workflow by hand
 # (workflow_dispatch) to get the next ring at once: the new people are found by FamilySearch id, their back-links and
 # the next people on each chain are written, and the site is published.
@@ -34,6 +34,7 @@ jobs:
           filter: blob:none
           sparse-checkout: |
             /scripts/cometan
+            /scripts/still_to_do.py
             /targets/brandon-reese-taylor
             /reports/cometan
             /reports/wikidata-cometan-day.txt

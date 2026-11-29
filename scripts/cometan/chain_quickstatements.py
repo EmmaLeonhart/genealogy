@@ -246,7 +246,7 @@ fix = "reports/wikidata-corrections.txt"
 top = [l for l in open(fix, encoding="utf-8").read().splitlines() if l.strip()] if os.path.exists(fix) else []
 # Only what is still to do goes out (Emma, 2026-11-28: "any done tasks removed"): every line is checked against
 # Wikidata as it is now. A correction found done leaves reports/wikidata-corrections.txt for good.
-still_to_do = runpy.run_path("scripts/cometan/still_to_do.py")["still_to_do"]
+still_to_do = runpy.run_path("scripts/still_to_do.py")["still_to_do"]
 top, top_done = still_to_do(top)
 open(fix, "w", encoding="utf-8", newline="\n").write("".join(l + "\n" for l in top))
 back, back_done = still_to_do(back)

@@ -72,7 +72,7 @@ def _cited(claim, sprop, sval):
 
 STMT = re.compile(r'^(-?)(Q\d+)\t(P\d+)\t(Q\d+)((?:\tS\d+\t"[^"]*")*)\s*$')
 TERM = re.compile(r'^(Q\d+)\t([LD])([a-z-]+)\t"(.*)"\s*$')
-BACK = re.compile(r"^Q\d+\tP\d+\tLAST\s*$")
+BACK = re.compile(r"^Q\d+\tP\d+\tLAST(?:\t.*)?\s*$")   # a block's back-link, with or without its sources
 SRC = re.compile(r'\t(S\d+)\t"([^"]*)"')
 
 

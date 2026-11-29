@@ -56,8 +56,14 @@ BATCHES = (
     # name items and the FamilySearch batch are no longer published, and Morning batch / Places are disabled. The site
     # posts the new work only: Cometan's chains (Q142094657), planned in Emma's private inochi-no-michikyo repo, whose
     # day's ring is written here as reports/wikidata-cometan-day.txt.
-    (ROOT / "reports" / "wikidata-cometan-day.txt", "index.html",
-     "The batch", "first the correction of the 2026-11-25/26 runs (LAST resolved by the new QuickStatements server), then Cometan's chains"),
+    # ⛔ **FROM 2026-11-28 THE PIPELINE'S BATCH, ONCE IT EXISTS** (Emma: Cometan brought into the pipeline as its one
+    # entry point, "the pipeline's otherwise identical"): reports/wikidata-published-batch.txt, the corrections and the
+    # day batch with done lines dropped (scripts/compose-published-batch.py). Until the pipeline has written it, the
+    # Cometan run's batch stays up.
+    ((ROOT / "reports" / "wikidata-published-batch.txt")
+     if (ROOT / "reports" / "wikidata-published-batch.txt").exists()
+     else (ROOT / "reports" / "wikidata-cometan-day.txt"), "index.html",
+     "The batch", "the corrections first, then the day's batch from the one entry point, Cometan"),
 )
 
 #: The one that must exist. A run with no day batch is a failed run; a run with no name items
