@@ -4278,8 +4278,8 @@ def subgraph_roots():
     is a 252-to-2 collapse of the universe with nothing said, and it is exactly the shape of
     failure this file keeps being bitten by.
     """
-    if ledgers.ONE_ENTRY_POINT:   # Cometan alone (Emma, 2026-11-28; scripts/ledgers.py)
-        return (ledgers.ONE_ENTRY_POINT[0],)
+    if ledgers.ONLY_ENTRY_POINTS:   # the Moon people alone (Emma, 2026-11-28; scripts/ledgers.py)
+        return tuple(q for q, _g in ledgers.entry_points())
     path = ROOT / "reports" / "entry-points-immediate.csv"
     if not path.exists():
         raise SystemExit(
@@ -8697,8 +8697,8 @@ def main():
     # order, which is alphabetical and meaningless. Distance is measured over the same
     # parent/child/spouse edges the tree records.
     ARNE = "6000000003492005116"
-    if ledgers.ONE_ENTRY_POINT:   # one entry point: the ring is ordered by closeness to him (Emma, 2026-11-28)
-        ARNE = ledgers.ONE_ENTRY_POINT[1]
+    if ledgers.ONLY_ENTRY_POINTS:   # the Moon entry points: the ring is ordered by closeness to Robert Moone (2026-11-28)
+        ARNE = ledgers.CHAIN_APEX_GENI
     dist, seen_d = {ARNE: 0}, [ARNE]
     while seen_d:
         nxt = []

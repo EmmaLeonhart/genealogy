@@ -274,7 +274,7 @@ SUPER_ENTRY_POINTS = Path(__file__).resolve().parents[1] / "reports" / "super-en
 def super_entry_points(path=None):
     """The tree keys of the super entry points (`FSL7J5NNV`, `6000000019081884913`)."""
     import ledgers
-    if ledgers.ONE_ENTRY_POINT and path is None:   # one entry point, Cometan, and no others (Emma, 2026-11-28)
+    if ledgers.ONLY_ENTRY_POINTS and path is None:   # the Moon entry points and no others (Emma, 2026-11-28)
         return set()
     path = Path(path or SUPER_ENTRY_POINTS)
     if not path.exists():
