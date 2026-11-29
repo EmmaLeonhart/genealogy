@@ -3,20 +3,20 @@
 Plan items 3 and 4. Occupation is string work, and so are birthplace,
 birth date, death date, death place, burial date and burial place.
 
-One row per person in `reports/derived-facts.csv` — **2,273,972 people**, 
-of whom 96,919 carry a Wikidata item.
+One row per person in `reports/derived-facts.csv` — **2,340,804 people**, 
+of whom 123,873 carry a Wikidata item.
 
 ## What is actually present
 
 | field | people | share |
 | --- | ---: | ---: |
-| sex | 2,268,665 | 99.8% |
-| occupation | 205,272 | 9.0% |
-| birth date | 1,364,069 | 60.0% |
+| sex | 2,335,063 | 99.8% |
+| occupation | 205,473 | 8.8% |
+| birth date | 1,408,122 | 60.2% |
 | birth place | 0 | 0.0% |
-| death date | 1,096,165 | 48.2% |
+| death date | 1,125,317 | 48.1% |
 | death place | 0 | 0.0% |
-| burial date | 120,143 | 5.3% |
+| burial date | 125,688 | 5.4% |
 | burial place | 0 | 0.0% |
 
 ## Addresses, kept as text
@@ -48,27 +48,27 @@ this is ingestion.
 
 ## Dates the grammar could not read
 
-**11,569 date values**, 7,230 distinct, parsed to no year. They keep their raw
+**12,173 date values**, 7,720 distinct, parsed to no year. They keep their raw
 text in the CSV rather than being dropped — a date we cannot read must not
 become a date we guessed.
 
 | raw value | times |
 | --- | ---: |
-| `about 1670` | 29 |
+| `about 1670` | 32 |
 | `ABT 199 B.C.` | 27 |
+| `about 1650` | 25 |
 | `2179 B.C.` | 25 |
 | `about 1680` | 24 |
-| `about 1650` | 24 |
 | `1 MAR 1948 B.C.` | 23 |
+| `about 1700` | 21 |
 | `49 B.C.` | 21 |
 | `ABT 399 B.C.` | 20 |
 | `99 B.C.` | 20 |
 | `14 B.C.` | 20 |
-| `about 1700` | 20 |
 | `39 B.C.` | 19 |
 | `about 1660` | 19 |
 | `ABT 149 B.C.` | 18 |
-| `ABT 179 B.C.` | 17 |
+| `about 1300` | 18 |
 
 `reports/impossible-years.md` has the full account of these: bare modifiers with
 no operand, and cosmological years in the hundreds of millions belonging to

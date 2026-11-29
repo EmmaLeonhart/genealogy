@@ -5,18 +5,18 @@ first thing and is easy. Every individual needs an English,
 Japanese and Chinese label, and the material needs cataloguing a bit
 better too as a bulk operation."*
 
-One row per person in `reports/derived-labels.csv` — **2,273,793 people**.
+One row per person in `reports/derived-labels.csv` — **2,340,632 people**.
 
 ## What each person has to build a label from
 
 | | people | share |
 | --- | ---: | ---: |
-| Latin only | 2,149,896 | 94.6% |
-| CJK only — needs translation for en | 54,461 | 2.4% |
-| no usable name at all | 29,782 | 1.3% |
-| other script only — needs translation for en | 23,659 | 1.0% |
-| mixed-script only — no clean Latin label | 12,693 | 0.6% |
-| Latin and CJK | 3,302 | 0.1% |
+| Latin only | 2,216,296 | 94.7% |
+| CJK only — needs translation for en | 54,498 | 2.3% |
+| no usable name at all | 29,976 | 1.3% |
+| other script only — needs translation for en | 23,841 | 1.0% |
+| mixed-script only — no clean Latin label | 12,718 | 0.5% |
+| Latin and CJK | 3,303 | 0.1% |
 
 **This is the catalogue.** The `en` and `mul` labels come from the Latin name,
 so everyone in a *needs translation* row has no derivable English label at all —
@@ -27,11 +27,11 @@ name in some other script is present, a translation is made.
 
 | script group | name records |
 | --- | ---: |
-| Latin | 2,550,242 |
-| CJK | 133,582 |
-| other | 64,436 |
-| mixed | 37,086 |
-| none | 531 |
+| Latin | 2,612,170 |
+| CJK | 133,633 |
+| other | 64,655 |
+| mixed | 37,132 |
+| none | 532 |
 
 Grouped by **script, never language**, by rule. `CJK` deliberately holds Han,
 Hiragana, Katakana and Hangul together: **the Japanese/Chinese split is not
@@ -39,7 +39,7 @@ attempted here**, because Han characters are shared and a codepoint test would
 mis-assign them. That split is what the cataloguing is *for*, and it needs a
 decision rather than a rule.
 
-## Aliases from married names — 326,607 people
+## Aliases from married names — 326,834 people
 
 A married name plugs into the name to produce an alias.
 
@@ -55,8 +55,8 @@ them.
 
 ## Against Wikidata, where both exist
 
-84,082 people have both a derived Latin label and a Wikidata English
-label. **25,798 match exactly (30.7%).**
+109,632 people have both a derived Latin label and a Wikidata English
+label. **44,759 match exactly (40.8%).**
 
 `reports/display-names.md` has the breakdown of the rest: the failures
 concentrate in royalty, where Geni holds the native birth name and Wikidata the
@@ -64,7 +64,7 @@ English regnal form, and a perfect oracle picking among a person's Latin names
 reaches only 26.8%. Deriving the label is easy; the derived label disagreeing
 with Wikidata's is the normal case, not the exception.
 
-## Name corrections applied — 2
+## Name corrections applied — 3
 
 A Geni export is a snapshot: a profile renamed afterwards keeps its old name
 in every GEDCOM already taken. `reports/label-corrections.tsv` records the
@@ -75,6 +75,7 @@ stays visible in `further_latin_names` rather than being erased.
 | geni | corrected to |
 | --- | --- |
 | `6000000001902786893` | Mononobe no Futohime |
+| `6000000007980337359` | Ture Pederson Båt |
 | `6000000059561790841` | Jacobus Bothniensis |
 
 ## Not done here

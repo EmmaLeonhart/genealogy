@@ -4,14 +4,14 @@ Built by `scripts/build-en-label-batch.py`. **Emits nothing to Wikidata.**
 
 All the `en` labels are done at once, as one step, so Japanese gets transcribed -- then `mul`, then `ja`, then `zh`. This is that step and only that step.
 
-- individuals with no English label: **264999**
-- of those, an `en` is now available: **190707**
-- still without one: **74292**
+- individuals with no English label: **265994**
+- of those, an `en` is now available: **191497**
+- still without one: **74497**
 
 | where the label comes from | people |
 | --- | ---: |
-| relationship label | 168050 |
-| romanised from zh | 17221 |
+| relationship label | 168837 |
+| romanised from zh | 17224 |
 | wikidata's own English label | 5200 |
 | romanised from ja | 236 |
 
