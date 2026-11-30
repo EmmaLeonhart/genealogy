@@ -255,11 +255,12 @@ for qid, label_, pre, y, why in TARGETS:
                                                             f"{r} is {anc[prev]['name']} ({known[prev]})",
                                   PROP.get(rel(prev, i)))   # i's relation to prev, stated on prev
         break
-    # ⛔ NOTHING IS EVER WRITTEN ONTO COMETAN'S OWN ITEM (Emma, 2026-11-30). Until then a chain that reached the living
-    # gap linked Cometan to its nearest dead ancestor with P1038 "relative"; it put William Warbrick (Q142338030) on him
-    # at 2026-11-29 19:35 UTC. Her words: "totally not cool, a high risk to Cometan"; "random-ass connection for no
-    # goddamn reason". The chain stops at the living gap and Cometan's item is left alone; the claim is removed by the
-    # line at the top of the batch (reports/wikidata-corrections.txt).
+    # ⛔ COMETAN'S ITEM LINKS ONLY TO HIS PARENTS, HALF-SIBLINGS AND STEP-PARENTS (Emma, 2026-11-30): "Cometan's item
+    # links to his parents and half siblings and step parents when they are added onto wikidata but no rando
+    # relatives." Until then a chain that reached the living gap linked Cometan to its nearest dead ancestor with P1038
+    # "relative" (William Warbrick, Q142338030, 2026-11-29 19:35 UTC): "totally not cool, a high risk to Cometan". That
+    # rule is gone; the claim is removed by the line at the top of the batch (reports/wikidata-corrections.txt), and
+    # cometan_ok() below lets only those relationships onto his item.
 
 with open(f"{OUT}/chains.tsv", "w", encoding="utf-8", newline="\n") as fh:
     w = csv.DictWriter(fh, fieldnames=list(plan[0]), delimiter="\t")
@@ -270,8 +271,16 @@ with open(LEDGER, "a", encoding="utf-8", newline="\n") as fh:
     for row in new_ledger:
         fh.write("\t".join(row) + "\n")
 back = list(dict.fromkeys(back))
-# Nothing in the batch may touch Cometan's item, whatever produced it (a back-link, a citation): only removals.
-back = [l for l in back if not l.startswith(COMETAN_QID + "\t")]
+# On Cometan's item only father, mother, sibling (his half-siblings) and stepparent statements (Emma, 2026-11-30: "his
+# parents and half siblings and step parents ... but no rando relatives"); any other line with his item as subject is
+# dropped, whatever produced it. A removal (-Q...) is not his item as subject and passes.
+COMETAN_OK = ("P22", "P25", "P3373", "P3448")
+
+def cometan_ok(line):
+    f = line.split("\t")
+    return f[0] != COMETAN_QID or (len(f) > 1 and f[1] in COMETAN_OK)
+
+back = [l for l in back if cometan_ok(l)]
 
 # ---- the backfill on the Moon items that already exist (Emma, 2026-11-29) ------------------------------------------
 # "You need to backfill so much on the individuals that we created. They all need their multi-language labels, their
@@ -343,9 +352,9 @@ open(fix, "w", encoding="utf-8", newline="\n").write("".join(l + "\n" for l in t
 back, back_done = still_to_do(back)
 backfill, backfill_done = still_to_do(backfill)
 ring, ring_done = still_to_do(ring)
-# The guard on Cometan's item, at the last moment: no line whose subject is his item goes out, except a removal.
-backfill = [l for l in backfill if not l.startswith(COMETAN_QID + "\t")]
-ring = [l for l in ring if not l.startswith(COMETAN_QID + "\t")]
+# The guard on Cometan's item, at the last moment: on his item only his parents, half-siblings and step-parents.
+backfill = [l for l in backfill if cometan_ok(l)]
+ring = [l for l in ring if cometan_ok(l)]
 open("reports/wikidata-cometan-day.txt", "w", encoding="utf-8", newline="\n").write(
     "\n".join(top + backfill + back + ring) + "\n")
 print(f"{len(backfill)} backfill lines on the {len(moon)} Moon items ({backfill_done} done)")
