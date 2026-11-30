@@ -757898,6 +757898,72 @@
      ],
      "rank": "normal",
      "type": "statement"
+    },
+    {
+     "id": "Q229202$4507b817-4e12-7669-99f2-6d3bae24857a",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q21243246",
+        "numeric-id": 21243246
+       }
+      },
+      "hash": "a3828b25e0feb90fb5b0b215c8ff9aecbbd3b0c3",
+      "property": "P1343",
+      "snaktype": "value"
+     },
+     "qualifiers": {
+      "P156": [
+       {
+        "datatype": "wikibase-item",
+        "datavalue": {
+         "type": "wikibase-entityid",
+         "value": {
+          "entity-type": "item",
+          "id": "Q3295683",
+          "numeric-id": 3295683
+         }
+        },
+        "hash": "2bb483facac21d7b7f5fe7a7dfb476461a6d7e3e",
+        "property": "P156",
+        "snaktype": "value"
+       }
+      ],
+      "P1810": [
+       {
+        "datatype": "string",
+        "datavalue": {
+         "type": "string",
+         "value": "Margaret Beaufort"
+        },
+        "hash": "1a173b5fe0c77fa7ec29fc2e8a8be2a8addcefdf",
+        "property": "P1810",
+        "snaktype": "value"
+       }
+      ],
+      "P304": [
+       {
+        "datatype": "string",
+        "datavalue": {
+         "type": "string",
+         "value": "109-111"
+        },
+        "hash": "d64674e813eb28201f3f9ad213be5d0418b207f9",
+        "property": "P304",
+        "snaktype": "value"
+       }
+      ]
+     },
+     "qualifiers-order": [
+      "P304",
+      "P1810",
+      "P156"
+     ],
+     "rank": "normal",
+     "type": "statement"
     }
    ],
    "P13591": [
@@ -762916,8 +762982,8 @@
     "value": "Margaret Beaufort"
    }
   },
-  "lastrevid": 2558151270,
-  "modified": "2026-10-17T23:19:08Z",
+  "lastrevid": 2576397797,
+  "modified": "2026-11-30T18:02:54Z",
   "ns": 0,
   "pageid": 223291,
   "sitelinks": {

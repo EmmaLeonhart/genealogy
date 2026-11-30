@@ -685836,6 +685836,66 @@
    ]
   },
   "claims": {
+   "P106": [
+    {
+     "id": "Q18813411$D55E25D5-3F51-4AFB-BC8C-940BCDD8FA47",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q102083",
+        "numeric-id": 102083
+       }
+      },
+      "hash": "c261907ee7f6df3f67fbfdd4fabe906202287403",
+      "property": "P106",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "c72042fe674ab54b8e2dad647147a2871d37807c",
+       "snaks": {
+        "P143": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q48183",
+            "numeric-id": 48183
+           }
+          },
+          "hash": "d38375ffe6fe142663ff55cd783aa4df4301d83d",
+          "property": "P143",
+          "snaktype": "value"
+         }
+        ],
+        "P4656": [
+         {
+          "datatype": "url",
+          "datavalue": {
+           "type": "string",
+           "value": "https://de.wikipedia.org/w/index.php?oldid=218051242"
+          },
+          "hash": "505acf4bbb9f1e8c8b70ac77051ab3f2f2968c6f",
+          "property": "P4656",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P143",
+        "P4656"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
    "P1196": [
     {
      "id": "Q18813411$120acd38-4242-5948-d8db-51b2e72f3d06",
@@ -686680,8 +686740,8 @@
     "value": "Уильям Синклер"
    }
   },
-  "lastrevid": 2552534298,
-  "modified": "2026-10-03T10:08:19Z",
+  "lastrevid": 2576411579,
+  "modified": "2026-11-30T19:02:09Z",
   "ns": 0,
   "pageid": 20355090,
   "sitelinks": {
@@ -1042093,6 +1042153,66 @@
    ]
   },
   "claims": {
+   "P106": [
+    {
+     "id": "Q77251$FE56CE70-FA55-4285-8DD2-6C95112E0EC6",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q2089763",
+        "numeric-id": 2089763
+       }
+      },
+      "hash": "a0abca79bab931fc5543be19cea530a103ba49b3",
+      "property": "P106",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "bc4dc514f1ea6d7a7d00af2253cb0ada31576e97",
+       "snaks": {
+        "P143": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q48183",
+            "numeric-id": 48183
+           }
+          },
+          "hash": "d38375ffe6fe142663ff55cd783aa4df4301d83d",
+          "property": "P143",
+          "snaktype": "value"
+         }
+        ],
+        "P4656": [
+         {
+          "datatype": "url",
+          "datavalue": {
+           "type": "string",
+           "value": "https://de.wikipedia.org/w/index.php?oldid=238668674"
+          },
+          "hash": "cd737dd99b1fa84b625db9a1f3626bf12da2ca29",
+          "property": "P4656",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P143",
+        "P4656"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
    "P11493": [
     {
      "id": "Q77251$066FD762-6106-46BF-89C3-4C4A7AC2E90A",
@@ -1044469,8 +1044589,8 @@
     "value": "威廉一世"
    }
   },
-  "lastrevid": 2569156639,
-  "modified": "2026-11-14T11:11:29Z",
+  "lastrevid": 2576391048,
+  "modified": "2026-11-30T17:24:37Z",
   "ns": 0,
   "pageid": 79834,
   "sitelinks": {

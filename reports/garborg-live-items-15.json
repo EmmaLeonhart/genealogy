@@ -740373,6 +740373,66 @@
    ]
   },
   "claims": {
+   "P106": [
+    {
+     "id": "Q2321295$F1EEFFC2-92B8-437D-80BD-216A46E82095",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q16511993",
+        "numeric-id": 16511993
+       }
+      },
+      "hash": "3978d89a39a463a58b592011f2b5121227767a77",
+      "property": "P106",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "19aca330fb69ac1c1f5858967864d96cb0106138",
+       "snaks": {
+        "P143": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q48183",
+            "numeric-id": 48183
+           }
+          },
+          "hash": "d38375ffe6fe142663ff55cd783aa4df4301d83d",
+          "property": "P143",
+          "snaktype": "value"
+         }
+        ],
+        "P4656": [
+         {
+          "datatype": "url",
+          "datavalue": {
+           "type": "string",
+           "value": "https://de.wikipedia.org/w/index.php?oldid=258231045"
+          },
+          "hash": "06cd8b9f5b8cabd4bf2d59e72c833621e92d6621",
+          "property": "P4656",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P143",
+        "P4656"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
    "P1185": [
     {
      "id": "Q2321295$C72A9CBD-6D19-4598-8C16-53505CA6A548",
@@ -742627,8 +742687,8 @@
     "value": "Софія Данська"
    }
   },
-  "lastrevid": 2575006209,
-  "modified": "2026-11-26T03:00:22Z",
+  "lastrevid": 2576395546,
+  "modified": "2026-11-30T17:50:15Z",
   "ns": 0,
   "pageid": 2242420,
   "sitelinks": {
@@ -762274,6 +762334,124 @@
  "Q2445183": {
   "aliases": {},
   "claims": {
+   "P106": [
+    {
+     "id": "Q2445183$78B404E0-4C0A-42E9-8A7B-39451E710B50",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q102083",
+        "numeric-id": 102083
+       }
+      },
+      "hash": "c261907ee7f6df3f67fbfdd4fabe906202287403",
+      "property": "P106",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "53a0f5bcf9c11c216ae37d2b470f3d1e8d39cd38",
+       "snaks": {
+        "P143": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q48183",
+            "numeric-id": 48183
+           }
+          },
+          "hash": "d38375ffe6fe142663ff55cd783aa4df4301d83d",
+          "property": "P143",
+          "snaktype": "value"
+         }
+        ],
+        "P4656": [
+         {
+          "datatype": "url",
+          "datavalue": {
+           "type": "string",
+           "value": "https://de.wikipedia.org/w/index.php?oldid=272256682"
+          },
+          "hash": "106648fd1b6f0a3e92a89321eec8253d60b0cd80",
+          "property": "P4656",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P143",
+        "P4656"
+       ]
+      }
+     ],
+     "type": "statement"
+    },
+    {
+     "id": "Q2445183$D840B686-AEDD-4A5B-A07D-5E46BEDD29FE",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q1591359",
+        "numeric-id": 1591359
+       }
+      },
+      "hash": "dd73cea5c283c25b30e8259e32ee44293356d2b9",
+      "property": "P106",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "53a0f5bcf9c11c216ae37d2b470f3d1e8d39cd38",
+       "snaks": {
+        "P143": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q48183",
+            "numeric-id": 48183
+           }
+          },
+          "hash": "d38375ffe6fe142663ff55cd783aa4df4301d83d",
+          "property": "P143",
+          "snaktype": "value"
+         }
+        ],
+        "P4656": [
+         {
+          "datatype": "url",
+          "datavalue": {
+           "type": "string",
+           "value": "https://de.wikipedia.org/w/index.php?oldid=272256682"
+          },
+          "hash": "106648fd1b6f0a3e92a89321eec8253d60b0cd80",
+          "property": "P4656",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P143",
+        "P4656"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
    "P1412": [
     {
      "id": "Q2445183$4E9C865B-4939-40BC-BA06-312A932A4468",
@@ -762830,8 +763008,8 @@
     "value": "Torvald Toresson"
    }
   },
-  "lastrevid": 2558263904,
-  "modified": "2026-10-18T05:14:27Z",
+  "lastrevid": 2576395518,
+  "modified": "2026-11-30T17:50:04Z",
   "ns": 0,
   "pageid": 2361778,
   "sitelinks": {
@@ -1120636,6 +1120814,66 @@
    ]
   },
   "claims": {
+   "P106": [
+    {
+     "id": "Q7607263$4ABA9D02-BC9A-47B8-82AF-34A4594D4B88",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q1125062",
+        "numeric-id": 1125062
+       }
+      },
+      "hash": "f4c4f523aa362b4959e9a4eec13ce7dcea2f14be",
+      "property": "P106",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "0599dba1fa56b7e742d889ccb631a3b3a883273b",
+       "snaks": {
+        "P143": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q48183",
+            "numeric-id": 48183
+           }
+          },
+          "hash": "d38375ffe6fe142663ff55cd783aa4df4301d83d",
+          "property": "P143",
+          "snaktype": "value"
+         }
+        ],
+        "P4656": [
+         {
+          "datatype": "url",
+          "datavalue": {
+           "type": "string",
+           "value": "https://de.wikipedia.org/w/index.php?oldid=210202943"
+          },
+          "hash": "74cd0f4dafb451c45016c066ea88c83311540686",
+          "property": "P4656",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P143",
+        "P4656"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
    "P1819": [
     {
      "id": "Q7607263$DE931694-56E3-44FD-BB68-B48347162E69",
@@ -1121160,8 +1121398,8 @@
     "value": "William FitzGeoffrey de Mandeville"
    }
   },
-  "lastrevid": 2545534409,
-  "modified": "2026-09-14T10:02:04Z",
+  "lastrevid": 2576426021,
+  "modified": "2026-11-30T19:53:01Z",
   "ns": 0,
   "pageid": 7526613,
   "sitelinks": {

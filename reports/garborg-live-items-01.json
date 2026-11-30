@@ -900096,6 +900096,66 @@
    ]
   },
   "claims": {
+   "P106": [
+    {
+     "id": "Q5325617$92A29156-A5AA-447F-8E96-F6EC9DA49AA1",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q733786",
+        "numeric-id": 733786
+       }
+      },
+      "hash": "72866deebadfc832fbe40429e98b91d8bd19c091",
+      "property": "P106",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "e421c5df82844d1545389fc5856cd9091b9b32d4",
+       "snaks": {
+        "P143": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q48183",
+            "numeric-id": 48183
+           }
+          },
+          "hash": "d38375ffe6fe142663ff55cd783aa4df4301d83d",
+          "property": "P143",
+          "snaktype": "value"
+         }
+        ],
+        "P4656": [
+         {
+          "datatype": "url",
+          "datavalue": {
+           "type": "string",
+           "value": "https://de.wikipedia.org/w/index.php?oldid=270235341"
+          },
+          "hash": "eb92766c181f0e5e05adc72c8bfa5eab091e2a0f",
+          "property": "P4656",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P143",
+        "P4656"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
    "P10799": [
     {
      "id": "Q5325617$85228E74-940C-4200-9A15-EC1031DF0EC1",
@@ -900964,8 +901024,8 @@
     "value": "Энсвита Фолкстоунская"
    }
   },
-  "lastrevid": 2575226995,
-  "modified": "2026-11-26T19:11:36Z",
+  "lastrevid": 2576423864,
+  "modified": "2026-11-30T19:46:54Z",
   "ns": 0,
   "pageid": 5093325,
   "sitelinks": {
