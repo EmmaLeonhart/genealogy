@@ -32,6 +32,7 @@ caveat that applied when this was a flat directory.
 from __future__ import annotations
 
 import hashlib
+import os
 from collections import defaultdict
 from pathlib import Path
 
@@ -165,6 +166,14 @@ def _corpus_files(root: Path) -> list[Path]:
     Matched on the path relative to `root` rather than absolutely, so a test
     pointing this at a temporary directory gets the same rule.
     """
+    # ⛔ **`GENIMERGE_CORPUS_ONLY`: the corpus narrowed to the work in hand (2026-11-30).** Comma-separated path
+    # prefixes relative to `exports/`; when set, only files under them are corpus. tree.yml sets it while the Moon
+    # work is the only part (genealogy scripts/ledgers.py ONLY_ENTRY_POINTS): Cometan's Geni Forest export and his
+    # RootsMagic FamilySearch trees, about 25 MB of the 6.5 GB. Emma, 2026-11-29: "now that the [Cometan] stuff is
+    # intended as being basically the sole part of the synoptic tree for now ... stuff that doesn't connect to
+    # [Cometan] is kind of not necessarily the most relevant"; the runner ran out of memory on the whole corpus.
+    # Unset, nothing changes (the tests run without it).
+    only = [p.strip().strip("/") for p in os.environ.get("GENIMERGE_CORPUS_ONLY", "").split(",") if p.strip()]
     out = []
     for path in sorted(root.rglob("*.ged")):
         try:
@@ -172,6 +181,8 @@ def _corpus_files(root: Path) -> list[Path]:
         except ValueError:  # pragma: no cover - root is always a parent here
             parts = path.parts
         if EXCLUDED_DIR.name in parts[:-1]:
+            continue
+        if only and not any("/".join(parts).startswith(p) for p in only):
             continue
         out.append(path)
     return out
