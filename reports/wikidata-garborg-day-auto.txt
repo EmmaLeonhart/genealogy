@@ -997,7 +997,7 @@ LAST	Amul	"Rasmus Fuglestad"
 # create a new item
 Q141678703	P22	LAST	S2600	"6000000004307457403"
 CREATE
-#   set the en label to "Arngeir Böðvarsson"
+#   the item just created: set the en label to "Arngeir Böðvarsson"
 LAST	Len	"Arngeir Böðvarsson"
 #   set the en description to "950 Saurbær, Skagafjörður, Northwest, Iceland - Aft 1001 Iceland"
 LAST	Den	"950 Saurbær, Skagafjörður, Northwest, Iceland - Aft 1001 Iceland"
@@ -1851,7 +1851,7 @@ LAST	P40	Q141678757	S2600	"6000000006442486534"
 # create a new item
 Q142292347	P26	LAST	S2600	"6000000006442486534"
 CREATE
-#   set the en label to "Nefsteinn Bårdson Bárðarson"
+#   the item just created: set the en label to "Nefsteinn Bårdson Bárðarson"
 LAST	Len	"Nefsteinn Bårdson Bárðarson"
 #   set the en description to "circa 940 Sogn og Fjordane - Aurland Municipality"
 LAST	Den	"circa 940 Sogn og Fjordane - Aurland Municipality"
@@ -2488,36 +2488,33 @@ LAST	P407	Q9027
 
 # create a new item
 CREATE
-#   the item just created: set the en label to "Amanda Trimble Gheen"
-LAST	Len	"Amanda Trimble Gheen"
-#   set the en description to "18 Jan 1830 - 4 Nov 1904"
-LAST	Den	"18 Jan 1830 - 4 Nov 1904"
-#   set the mul label to "Amanda Trimble Gheen"
-LAST	Lmul	"Amanda Trimble Gheen"
-#   set the ja label to "アマンダ・トリムブレ・グヘエン"
-LAST	Lja	"アマンダ・トリムブレ・グヘエン"
-#   set the zh label to "阿曼达·特里姆布莱·格赫恩"
-LAST	Lzh	"阿曼达·特里姆布莱·格赫恩"
-#   set the ko label to "어맨다 트림브레 긴"
-LAST	Lko	"어맨다 트림브레 긴"
+#   set the en label to "Nathan Alexander Neibaur"
+LAST	Len	"Nathan Alexander Neibaur"
+#   set the en description to "Geni 6000000000688902185"
+LAST	Den	"Geni 6000000000688902185"
+#   set the mul label to "Nathan Alexander Neibaur"
+LAST	Lmul	"Nathan Alexander Neibaur"
+#   set the ja label to "ネイサン・アレクサンダー・ネイバウル"
+LAST	Lja	"ネイサン・アレクサンダー・ネイバウル"
+#   set the zh label to "内森·亚历山大·内伊巴乌尔"
+LAST	Lzh	"内森·亚历山大·内伊巴乌尔"
+#   set the ko label to "나탄 아레그산데르 네이바우르"
+LAST	Lko	"나탄 아레그산데르 네이바우르"
 #   P31 instance of = Q5 human
 LAST	P31	Q5
-#   P21 sex or gender = Q6581072 female
-LAST	P21	Q6581072
-#   P2600 Geni.com profile ID = 6000000006252280271 Amanda Trimble Gheen, qualified P1810 subject named as Amanda Trimble Gheen
-LAST	P2600	"6000000006252280271"	P1810	"Amanda Trimble Gheen"
-#   P569 date of birth = +1830-01-18T00:00:00Z/11
-LAST	P569	+1830-01-18T00:00:00Z/11	S2600	"6000000006252280271"
-#   P570 date of death = +1904-11-04T00:00:00Z/11
-LAST	P570	+1904-11-04T00:00:00Z/11	S2600	"6000000006252280271"
-#   P26 spouse = Q9002343 Heber Chase Kimball Apostle, the Church
-LAST	P26	Q9002343	S2600	"6000000006252280271"
-#   Q9002343 Heber Chase Kimball Apostle, the Church: P26 spouse = the item just created
-#   the item just created: P735 given name = Q453722 Amanda, qualified P1545 series ordinal 1
-LAST	P735	Q453722	P1545	"1"
+#   P21 sex or gender = Q6581097 male
+LAST	P21	Q6581097
+#   P2600 Geni.com profile ID = 6000000000688902185 Nathan Alexander Neibaur, qualified P1810 subject named as Nathan Alexander Neibaur
+LAST	P2600	"6000000000688902185"	P1810	"Nathan Alexander Neibaur"
+#   P22 father = Q4719736 Alexander Neibaur
+LAST	P22	Q4719736	S2600	"6000000000688902185"
+#   P3373 sibling = Q108155388
+LAST	P3373	Q108155388	S2600	"6000000000688902185"
+#   Q4719736 Alexander Neibaur: P40 child = the item just created
+#   Q108155388: P3373 sibling = the item just created
 
 # create a new item
-Q9002343	P26	LAST	S2600	"6000000006252280271"
+Q4719736	P40	LAST	S2600	"6000000000688902185"
 CREATE
 #   set the en label to "Rebekah Neubauer"
 LAST	Len	"Rebekah Neubauer"

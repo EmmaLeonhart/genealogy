@@ -673556,6 +673556,23 @@
       "property": "P2600",
       "snaktype": "value"
      },
+     "qualifiers": {
+      "P1810": [
+       {
+        "datatype": "string",
+        "datavalue": {
+         "type": "string",
+         "value": "William Warbrick"
+        },
+        "hash": "7b5788cbe0f5be2886ff493e2a6036976f7c0cc7",
+        "property": "P1810",
+        "snaktype": "value"
+       }
+      ]
+     },
+     "qualifiers-order": [
+      "P1810"
+     ],
      "rank": "normal",
      "type": "statement"
     }
@@ -673573,6 +673590,23 @@
       "property": "P2889",
       "snaktype": "value"
      },
+     "qualifiers": {
+      "P1810": [
+       {
+        "datatype": "string",
+        "datavalue": {
+         "type": "string",
+         "value": "William Warbrick"
+        },
+        "hash": "7b5788cbe0f5be2886ff493e2a6036976f7c0cc7",
+        "property": "P1810",
+        "snaktype": "value"
+       }
+      ]
+     },
+     "qualifiers-order": [
+      "P1810"
+     ],
      "rank": "normal",
      "type": "statement"
     }
@@ -673784,10 +673818,26 @@
    "en": {
     "language": "en",
     "value": "William Warbrick"
+   },
+   "ja": {
+    "language": "ja",
+    "value": "ウィリアム・ヴァルブリク"
+   },
+   "ko": {
+    "language": "ko",
+    "value": "윌리암 와릅리크"
+   },
+   "mul": {
+    "language": "mul",
+    "value": "William Warbrick"
+   },
+   "zh": {
+    "language": "zh",
+    "value": "威廉·瓦尔布里克"
    }
   },
-  "lastrevid": 2576224431,
-  "modified": "2026-11-30T01:15:44Z",
+  "lastrevid": 2576236018,
+  "modified": "2026-11-30T02:29:19Z",
   "ns": 0,
   "pageid": 135965257,
   "sitelinks": {},
@@ -673922,6 +673972,23 @@
       "property": "P2600",
       "snaktype": "value"
      },
+     "qualifiers": {
+      "P1810": [
+       {
+        "datatype": "string",
+        "datavalue": {
+         "type": "string",
+         "value": "Henry Warbrick"
+        },
+        "hash": "ca9a55daca2507c9fd440f28bc1b37fb40b4ec2b",
+        "property": "P1810",
+        "snaktype": "value"
+       }
+      ]
+     },
+     "qualifiers-order": [
+      "P1810"
+     ],
      "rank": "normal",
      "type": "statement"
     }
@@ -673939,6 +674006,23 @@
       "property": "P2889",
       "snaktype": "value"
      },
+     "qualifiers": {
+      "P1810": [
+       {
+        "datatype": "string",
+        "datavalue": {
+         "type": "string",
+         "value": "Henry Warbrick"
+        },
+        "hash": "ca9a55daca2507c9fd440f28bc1b37fb40b4ec2b",
+        "property": "P1810",
+        "snaktype": "value"
+       }
+      ]
+     },
+     "qualifiers-order": [
+      "P1810"
+     ],
      "rank": "normal",
      "type": "statement"
     }
@@ -673982,6 +674066,74 @@
       "snaktype": "value"
      },
      "rank": "normal",
+     "references": [
+      {
+       "hash": "37beb61bd7961f0ffd447ade65cfae5ac9c5edb1",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000148776563968"
+          },
+          "hash": "bbc5c5df9dd32f9fead5b95b47c45ddcfb7b8038",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ],
+        "P2889": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "GXDJ-JCL"
+          },
+          "hash": "8cba8c626b55fe53e7f0b7f0bb129ab6dcad3d0e",
+          "property": "P2889",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600",
+        "P2889"
+       ]
+      },
+      {
+       "hash": "f241ce585faacee10c4b996133e9962bf9c2e926",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000124983120215"
+          },
+          "hash": "027c3b33ba7b399c4fbca52f5ce2e353998e5e2d",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ],
+        "P2889": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "P791-9LG"
+          },
+          "hash": "b12961931215e799a3ac643828b4e4e74e21d49c",
+          "property": "P2889",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600",
+        "P2889"
+       ]
+      }
+     ],
      "type": "statement"
     }
    ],
@@ -674115,10 +674267,26 @@
    "en": {
     "language": "en",
     "value": "Henry Warbrick"
+   },
+   "ja": {
+    "language": "ja",
+    "value": "ヘンリー・ヴァルブリク"
+   },
+   "ko": {
+    "language": "ko",
+    "value": "헨리 와릅리크"
+   },
+   "mul": {
+    "language": "mul",
+    "value": "Henry Warbrick"
+   },
+   "zh": {
+    "language": "zh",
+    "value": "亨利·瓦尔布里克"
    }
   },
-  "lastrevid": 2576225646,
-  "modified": "2026-11-30T01:22:22Z",
+  "lastrevid": 2576237096,
+  "modified": "2026-11-30T02:35:09Z",
   "ns": 0,
   "pageid": 135971015,
   "sitelinks": {},
