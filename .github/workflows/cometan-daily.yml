@@ -33,8 +33,9 @@ jobs:
         with:
           filter: blob:none
           sparse-checkout: |
-            /scripts/cometan
-            /scripts/still_to_do.py
+            /scripts/
+            /reports/garborg-name-transliterations.tsv
+            /reports/entry-points-moon.tsv
             /targets/brandon-reese-taylor
             /reports/cometan
             /reports/wikidata-cometan-day.txt

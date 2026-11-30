@@ -134,11 +134,39 @@ def ref(i):
     return (f'\tS2600\t"{a2g[i]}"' if i in a2g else "") + (f'\tS2889\t"{a2f[i]}"' if i in a2f else "")
 
 
+# The main pipeline's label code, not a copy of it (Emma, 2026-11-29: "They all need their multi-language labels, their
+# Japanese, Chinese, Korean labels"): build-garborg-day.py's label_in and its transliteration table, imported the way
+# build-familysearch-day.py's garborg() does. Until 2026-11-29 this run wrote a bare Len and nothing else.
+import importlib.util
+_spec = importlib.util.spec_from_file_location("garborg_day", "scripts/build-garborg-day.py")
+GD = importlib.util.module_from_spec(_spec)
+_spec.loader.exec_module(GD)
+TABLE = GD.translit()
+LATIN_RE = re.compile(r"^[\x00-\x7FÀ-ɏḀ-ỿ'’ .,-]+$")
+
+def label_lines(subject, name, have=None):
+    """mul/en/ja/zh/ko label lines for a name, only into empty slots (`have`: the item's current labels). ja/zh/ko
+    come from label_in, which gives nothing unless every token is in the table; mul is Latin-script only."""
+    have = have or {}
+    name = GD.qs(name)
+    if not name:
+        return []
+    out = []
+    if "mul" not in have and LATIN_RE.match(name):
+        out.append(f'{subject}\tLmul\t"{name}"')
+    if "en" not in have:
+        out.append(f'{subject}\tLen\t"{name}"')
+    for lang, v in zip(("ja", "zh", "ko"), GD.label_in(name, TABLE)):
+        if v and lang not in have:
+            out.append(f'{subject}\tL{lang}\t"{v}"')
+    return out
+
+
 def creation(i, link_prop, link_qid, comment, back_prop=None):
     p = anc[i]
     r = ref(i)
     assert r, f"{i} has no external id: never created"
-    lines = [f"# {comment}", "CREATE", f'LAST\tLen\t"{p["name"]}"', "LAST\tP31\tQ5"]
+    lines = [f"# {comment}", "CREATE"] + label_lines("LAST", p["name"]) + ["LAST\tP31\tQ5"]
     desc = life_description(p)
     if desc:
         lines.append(f'LAST\tDen\t"{desc}"')
@@ -147,8 +175,9 @@ def creation(i, link_prop, link_qid, comment, back_prop=None):
     for prop, s in (("P569", p["bt"]), ("P570", p["dt"])):
         d = qs_date(s)
         if d: lines.append(f"LAST\t{prop}\t{d}{r}")
-    if i in a2f: lines.append(f'LAST\tP2889\t"{a2f[i]}"')
-    if i in a2g: lines.append(f'LAST\tP2600\t"{a2g[i]}"')
+    named = GD.qs(p["name"])   # P1810 subject named as on each id, as the main pipeline writes it
+    if i in a2f: lines.append(f'LAST\tP2889\t"{a2f[i]}"' + (f'\tP1810\t"{named}"' if named else ""))
+    if i in a2g: lines.append(f'LAST\tP2600\t"{a2g[i]}"' + (f'\tP1810\t"{named}"' if named else ""))
     lines.append(f"LAST\t{link_prop}\t{link_qid}{r}")
     if back_prop:
         # The back-link on the same day (Emma, 2026-11-28: "the creations of the day are then immediately followed by
@@ -241,6 +270,72 @@ with open(LEDGER, "a", encoding="utf-8", newline="\n") as fh:
     for row in new_ledger:
         fh.write("\t".join(row) + "\n")
 back = list(dict.fromkeys(back))
+
+# ---- the backfill on the Moon items that already exist (Emma, 2026-11-29) ------------------------------------------
+# "You need to backfill so much on the individuals that we created. They all need their multi-language labels, their
+# Japanese, Chinese, Korean labels"; "the source, the named as, the subjects named as stuff"; "if there's [Geni] and
+# family search stuff, we need to cite [Geni] and family search, and we need to have both of them as being identifiers
+# on the person." For every item in the chain ledger and the Moon entry points: labels into empty slots, both ids
+# where the tree knows them, P1810 on each id, and both ids as the source of every statement that has no source.
+anc_of = {q: a for a, q in qid_of.items()}
+moon = list(dict.fromkeys(list(qid_of.values()) + [
+    r["qid"] for r in csv.DictReader(open("reports/entry-points-moon.tsv", encoding="utf-8"), delimiter="\t")
+    if r.get("qid", "").startswith("Q")]))
+CITED = ("P21", "P569", "P570", "P22", "P25", "P26", "P40", "P3373")
+
+def wd_value(dv):
+    v = (dv or {}).get("value")
+    if isinstance(v, dict) and "id" in v:
+        return v["id"]
+    if isinstance(v, dict) and "time" in v:
+        return f'{v["time"]}/{v["precision"]}'
+    return None
+
+backfill = []
+for k in range(0, len(moon), 50):
+    q = urllib.parse.urlencode({"action": "wbgetentities", "ids": "|".join(moon[k:k + 50]), "props": "labels|claims",
+                                "format": "json"})
+    try:
+        ents = json.load(urllib.request.urlopen(urllib.request.Request(
+            f"https://www.wikidata.org/w/api.php?{q}", headers=UA), timeout=60)).get("entities", {})
+    except Exception as e:
+        print(f"backfill: lookup failed ({e}); no backfill this run")
+        ents = {}
+    time.sleep(1)
+    for qid, e in ents.items():
+        if "missing" in e or "redirects" in e:
+            continue
+        labels, claims = e.get("labels", {}), e.get("claims", {})
+        a = anc_of.get(qid)
+        name = anc[a]["name"] if a else (labels.get("en") or labels.get("mul") or {}).get("value", "")
+        backfill += label_lines(qid, name, labels)
+        named = GD.qs(name)
+        have_ids = {p: {c.get("mainsnak", {}).get("datavalue", {}).get("value"): c for c in claims.get(p, [])}
+                    for p in ("P2600", "P2889")}
+        want = {"P2600": a2g.get(a) if a else None, "P2889": a2f.get(a) if a else None}
+        for p in ("P2600", "P2889"):
+            for v, c in have_ids[p].items():      # P1810 on an id that has none
+                if v and named and "P1810" not in (c.get("qualifiers") or {}):
+                    backfill.append(f'{qid}\t{p}\t"{v}"\tP1810\t"{named}"')
+            if want[p] and want[p] not in have_ids[p]:
+                backfill.append(f'{qid}\t{p}\t"{want[p]}"' + (f'\tP1810\t"{named}"' if named else ""))
+        gid = want["P2600"] or next((v for v in have_ids["P2600"] if v), None)
+        fid = want["P2889"] or next((v for v in have_ids["P2889"] if v), None)
+        src = (f'\tS2600\t"{gid}"' if gid else "") + (f'\tS2889\t"{fid}"' if fid else "")
+        if src:
+            for p in CITED:
+                for c in claims.get(p, []):
+                    v = wd_value(c.get("mainsnak", {}).get("datavalue"))
+                    if v and not c.get("references"):
+                        backfill.append(f"{qid}\t{p}\t{v}{src}")
+
+# Emma's OpenAlex id, one line among many in this bulk batch (Emma, 2026-11-28, from personal-branding: "add ...
+# something that adds the OpenAlex to my Wikidata item since I believe it is absent"; 2026-11-29, via pc-manager and in
+# chat: into "the next bulk batch you actually publish"). Her newer words over the 2026-10-02 rule that the session
+# builds nothing for her own item. Cited to the OpenAlex author page.
+backfill.append('Q140568870\tP10283\t"A5136643567"\tS854\t"https://openalex.org/A5136643567"')
+backfill = list(dict.fromkeys(backfill))
+
 ring = [l for l in batch if l.strip() and not l.lstrip().startswith("#")]
 fix = "reports/wikidata-corrections.txt"
 top = [l for l in open(fix, encoding="utf-8").read().splitlines() if l.strip()] if os.path.exists(fix) else []
@@ -250,8 +345,11 @@ still_to_do = runpy.run_path("scripts/still_to_do.py")["still_to_do"]
 top, top_done = still_to_do(top)
 open(fix, "w", encoding="utf-8", newline="\n").write("".join(l + "\n" for l in top))
 back, back_done = still_to_do(back)
+backfill, backfill_done = still_to_do(backfill)
 ring, ring_done = still_to_do(ring)
-open("reports/wikidata-cometan-day.txt", "w", encoding="utf-8", newline="\n").write("\n".join(top + back + ring) + "\n")
+open("reports/wikidata-cometan-day.txt", "w", encoding="utf-8", newline="\n").write(
+    "\n".join(top + backfill + back + ring) + "\n")
+print(f"{len(backfill)} backfill lines on the {len(moon)} Moon items ({backfill_done} done)")
 print(f"{len(plan)} chain rows; {len(new_ledger)} found on Wikidata today; {len(back)} reverse links still to do "
       f"({back_done} done); {sum(1 for l in ring if l == 'CREATE')} creations ({ring_done} lines already done); "
       f"{len(top)} correction lines on top ({top_done} done, removed)")
