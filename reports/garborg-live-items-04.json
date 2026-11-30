@@ -674225,7 +674225,28 @@
       "property": "P214",
       "snaktype": "value"
      },
-     "rank": "normal",
+     "qualifiers": {
+      "P2241": [
+       {
+        "datatype": "wikibase-item",
+        "datavalue": {
+         "type": "wikibase-entityid",
+         "value": {
+          "entity-type": "item",
+          "id": "Q45403344",
+          "numeric-id": 45403344
+         }
+        },
+        "hash": "74bd46d0bbe97d05804856f1f73b6a7480c68cec",
+        "property": "P2241",
+        "snaktype": "value"
+       }
+      ]
+     },
+     "qualifiers-order": [
+      "P2241"
+     ],
+     "rank": "deprecated",
      "type": "statement"
     }
    ],
@@ -678811,8 +678832,8 @@
     "value": "安娜·科穆寧娜"
    }
   },
-  "lastrevid": 2574482282,
-  "modified": "2026-11-24T15:01:05Z",
+  "lastrevid": 2576303137,
+  "modified": "2026-11-30T09:27:22Z",
   "ns": 0,
   "pageid": 178626,
   "sitelinks": {

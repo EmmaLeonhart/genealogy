@@ -5,4 +5,3 @@
 # relationship Geni does not state is left alone rather than cited to Geni.
 # Re-stating property+value attaches the reference; it does not add a second statement.
 
-Q97094241	P26	Q9002343	S2600	"6000000003001660405"

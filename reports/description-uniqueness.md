@@ -6,54 +6,54 @@ so a description that repeats under a different label costs nothing.
 
 | | |
 |---|---|
-| people | 2,340,804 |
-| with a description | 1,505,668 (64.3%) |
-| **no description at all** | **835,136** (35.7%) |
-| distinct (label, description) | 1,466,261 |
-| colliding pairs | 2,037 |
-| people in a collision | 4,288 |
+| people | 42,488 |
+| with a description | 37,751 (88.9%) |
+| **no description at all** | **4,737** (11.1%) |
+| distinct (label, description) | 37,576 |
+| colliding pairs | 141 |
+| people in a collision | 283 |
 
 ## The worst collisions
 
 | count | label | description |
 |---|---|---|
-| 23 | Saru' ibn Urghuwa | 2179 B.C. - 1 Mar 1948 B.C. |
-| 10 | Soter 1 Ptolemy | 344 B.C. - circa 282 B.C. |
-| 8 | Uknf | Europe - Europe |
-| 8 | NN | born circa 1290 |
-| 7 | NN | died Munster, Ireland |
-| 7 | NN | born circa 1200 |
-| 6 | NN | born circa 1560 |
-| 6 | NN | born circa 1590 |
-| 6 | NN | Europe - Europe |
-| 6 | NN Lee | born 한국 경북 경주시 |
-| 5 | NN | born circa 1260 |
-| 5 | NN | born circa 1160 |
-| 5 | NN | born circa 1440 |
-| 5 | NN | born circa 1390 |
-| 5 | NN | died Germany |
-| 5 | NN | Egypt - Egypt |
-| 5 | NN | died Scotland |
-| 5 | NN | China - China |
-| 5 | NN | born circa 1100 |
-| 5 | Gaius Servilius | born Rome, Roma, Italy |
-| 5 | NN | born circa 1620 |
-| 5 | NN | born circa 1500 |
-| 5 | NN | born circa 1630 |
-| 5 | Tatarkanof | died 1770 |
-| 5 | Watanabe | born Bef 1861 |
-| 4 | NN | born circa 1350 |
-| 4 | NN | born circa 1265 |
-| 4 | NN | born circa 1325 |
-| 4 | NN | born circa 1300 |
-| 4 | NN | born circa 900 |
-| 4 | NN | born circa 1565 |
-| 4 | NN | born circa 1340 |
-| 4 | NN | France - France |
-| 4 | NN | died (Iberia), Georgia |
-| 4 | NN | died Armenia |
-| 4 | NN | born circa 1575 |
-| 4 | Marcus Valerius | born Rome, Roma, Italy |
-| 4 | NN | born circa 1510 |
-| 4 | NN | born circa 1230 |
-| 4 | Kone | died Jordanger, Luster, Sogn og Fjordane, Norway |
+| 3 | <Unknown> Concubine Xvi | born circa 1072 |
+| 2 | Isabel | born circa 1180 |
+| 2 | Elizabeth Creswell | 1473 - 1560 |
+| 2 | Yorkshire | born 1285 |
+| 2 | Rostherne | born 1153 |
+| 2 | Raleigh | born 1080 |
+| 2 | Agnes de Harestan | born 1212 |
+| 2 | Robert de Turnham | circa 1140 - 1174 |
+| 2 | Robert Hesketh | born 1260 |
+| 2 | Swinstead | born circa 1198 |
+| 2 | Phillips | born circa 1220 |
+| 2 | Wilhelmus BISSETT | born circa 1250 |
+| 2 | Poitou | born 1107 |
+| 2 | Marche | born 1109 |
+| 2 | John Hollinshead | born circa 1234 |
+| 2 | Joan | born 1178 |
+| 2 | Adam de Minshull | born 1130 |
+| 2 | Ralph de Arcluyd | born 1310 |
+| 2 | Mable de Aurevalle | 1150 - 1190 |
+| 2 | Nathan Baxter | born circa 1410 |
+| 2 | Jenkinson | born circa 1055 |
+| 2 | Galfridus Sweynson Crawford | born circa 1065 |
+| 2 | Robin Offerton | born circa 1263 |
+| 2 | Elena Massey | circa 1352 - 1432 |
+| 2 | Ioannis Laskaris | circa 1201 - 1212 |
+| 2 | Salt-les-Dames | born circa 1020 |
+| 2 | Richard Cholmondeley | 1426 - 1489 |
+| 2 | Margaret Ashcroft | born 1920 |
+| 2 | Hermer | born circa 1076 |
+| 2 | Brecknock | born circa 1180 |
+| 2 | Hugh Chamberlayne | born circa 1085 |
+| 2 | Robert de Bold | 1160 - 1201 |
+| 2 | Bruin | born 1099 |
+| 2 | Bristolton | born 1089 |
+| 2 | Adam | circa 1145 - 1211 |
+| 2 | Alice Marshall | born circa 1273 |
+| 2 | Tibetot | born circa 1150 |
+| 2 | William de Buckland | born circa 1300 |
+| 2 | Robert de Ferrers | 25 Mar 1309 - 28 Aug 1350 |
+| 2 | Thomas Fotheringhay | 1386 - 1480 |

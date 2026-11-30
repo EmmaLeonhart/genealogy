@@ -16,989 +16,795 @@
 # can never resolve anybody. reports/patronymic-items-to-create.tsv resolves
 # them, and leaves out any given name whose label is ambiguous or has no item.
 
-# Benjaminsdotter -- patronymic, 2 bearer(s) in the batches
+# de Clinton -- family, 2 bearer(s) in the batches
 # create a new item
 CREATE
-#   the item just created: set the en label to "Benjaminsdotter"
-LAST	Len	"Benjaminsdotter"
-#   set the mul label to "Benjaminsdotter"
-LAST	Lmul	"Benjaminsdotter"
-#   set the ja label to "ベンヤミンスドッテル"
-LAST	Lja	"ベンヤミンスドッテル"
-#   set the zh label to "本雅明斯多特"
-LAST	Lzh	"本雅明斯多特"
-#   set the ko label to "베나민스도테르"
-LAST	Lko	"베나민스도테르"
-#   set the en description to "patronymic"
-LAST	Den	"patronymic"
-#   P31 instance of = Q110874 patronymic
-LAST	P31	Q110874
-#   P31 instance of = Q130444179
-LAST	P31	Q130444179
-#   P31 instance of = Q10476255
-LAST	P31	Q10476255
-#   P31 instance of = Q141584760
-LAST	P31	Q141584760
-#   P1705 native label = mul:"Benjaminsdotter"
-LAST	P1705	mul:"Benjaminsdotter"
+#   the item just created: set the en label to "de Clinton"
+LAST	Len	"de Clinton"
+#   set the mul label to "de Clinton"
+LAST	Lmul	"de Clinton"
+#   set the ja label to "デ・クリントン"
+LAST	Lja	"デ・クリントン"
+#   set the zh label to "德·克林顿"
+LAST	Lzh	"德·克林顿"
+#   set the ko label to "데 크린톤"
+LAST	Lko	"데 크린톤"
+#   set the en description to "family name"
+LAST	Den	"family name"
+#   P31 instance of = Q101352
+LAST	P31	Q101352
+#   P1705 native label = mul:"de Clinton"
+LAST	P1705	mul:"de Clinton"
 #   P282 writing system = Q8229 Latin script
 LAST	P282	Q8229
 
-# Poppa -- given, 2 bearer(s) in the batches
+# Anglo-Saxon King of England -- family, 1 bearer(s) in the batches
 # create a new item
 CREATE
-#   set the en label to "Poppa"
-LAST	Len	"Poppa"
-#   set the mul label to "Poppa"
-LAST	Lmul	"Poppa"
-#   set the ja label to "ポッパ"
-LAST	Lja	"ポッパ"
-#   set the zh label to "波帕"
-LAST	Lzh	"波帕"
-#   set the ko label to "포파"
-LAST	Lko	"포파"
+#   set the en label to "Anglo-Saxon King of England"
+LAST	Len	"Anglo-Saxon King of England"
+#   set the mul label to "Anglo-Saxon King of England"
+LAST	Lmul	"Anglo-Saxon King of England"
+#   set the ja label to "イングランド王アングロサクスオン"
+LAST	Lja	"イングランド王アングロサクスオン"
+#   set the zh label to "英格兰国王安洛萨克斯翁"
+LAST	Lzh	"英格兰国王安洛萨克斯翁"
+#   set the ko label to "잉글랜드왕 앙로사그손"
+LAST	Lko	"잉글랜드왕 앙로사그손"
+#   set the en description to "family name"
+LAST	Den	"family name"
+#   P31 instance of = Q101352
+LAST	P31	Q101352
+#   P1705 native label = mul:"Anglo-Saxon King of England"
+LAST	P1705	mul:"Anglo-Saxon King of England"
+#   P282 writing system = Q8229 Latin script
+LAST	P282	Q8229
+
+# Ardolf -- given, 1 bearer(s) in the batches
+# create a new item
+CREATE
+#   set the en label to "Ardolf"
+LAST	Len	"Ardolf"
+#   set the mul label to "Ardolf"
+LAST	Lmul	"Ardolf"
+#   set the ja label to "アルドルフ"
+LAST	Lja	"アルドルフ"
+#   set the zh label to "阿尔多尔夫"
+LAST	Lzh	"阿尔多尔夫"
+#   set the ko label to "아르돌프"
+LAST	Lko	"아르돌프"
 #   set the en description to "given name"
 LAST	Den	"given name"
 #   P31 instance of = Q202444 given name
 LAST	P31	Q202444
-#   P1705 native label = mul:"Poppa"
-LAST	P1705	mul:"Poppa"
+#   P1705 native label = mul:"Ardolf"
+LAST	P1705	mul:"Ardolf"
 #   P282 writing system = Q8229 Latin script
 LAST	P282	Q8229
 
-# Ringsson -- patronymic, 2 bearer(s) in the batches
+# Bethoc -- given, 1 bearer(s) in the batches
 # create a new item
 CREATE
-#   set the en label to "Ringsson"
-LAST	Len	"Ringsson"
-#   set the mul label to "Ringsson"
-LAST	Lmul	"Ringsson"
-#   set the ja label to "リングソン"
-LAST	Lja	"リングソン"
-#   set the zh label to "林松"
-LAST	Lzh	"林松"
-#   set the ko label to "링손"
-LAST	Lko	"링손"
-#   set the en description to "patronymic"
-LAST	Den	"patronymic"
-#   P31 instance of = Q110874 patronymic
-LAST	P31	Q110874
-#   P31 instance of = Q130444148
-LAST	P31	Q130444148
-#   P31 instance of = Q10673705
-LAST	P31	Q10673705
-#   P31 instance of = Q141584760
-LAST	P31	Q141584760
-#   P1705 native label = mul:"Ringsson"
-LAST	P1705	mul:"Ringsson"
-#   P282 writing system = Q8229 Latin script
-LAST	P282	Q8229
-#   P144 based on = Q104531201 Ring
-LAST	P144	Q104531201
-#   Q104531201 Ring: P2976 patronym or matronym for this name = the item just created
-Q104531201	P2976	LAST
-
-# Stålesson -- patronymic, 2 bearer(s) in the batches
-# create a new item
-CREATE
-#   the item just created: set the en label to "Stålesson"
-LAST	Len	"Stålesson"
-#   set the mul label to "Stålesson"
-LAST	Lmul	"Stålesson"
-#   set the ja label to "ストーレソン"
-LAST	Lja	"ストーレソン"
-#   set the zh label to "斯托莱松"
-LAST	Lzh	"斯托莱松"
-#   set the ko label to "스토레손"
-LAST	Lko	"스토레손"
-#   set the en description to "patronymic"
-LAST	Den	"patronymic"
-#   P31 instance of = Q110874 patronymic
-LAST	P31	Q110874
-#   P31 instance of = Q130444148
-LAST	P31	Q130444148
-#   P31 instance of = Q10673705
-LAST	P31	Q10673705
-#   P31 instance of = Q141584760
-LAST	P31	Q141584760
-#   P1705 native label = mul:"Stålesson"
-LAST	P1705	mul:"Stålesson"
-#   P282 writing system = Q8229 Latin script
-LAST	P282	Q8229
-#   P144 based on = Q12718743 Ståle
-LAST	P144	Q12718743
-#   Q12718743 Ståle: P2976 patronym or matronym for this name = the item just created
-Q12718743	P2976	LAST
-
-# Unruoch -- given, 2 bearer(s) in the batches
-# create a new item
-CREATE
-#   the item just created: set the en label to "Unruoch"
-LAST	Len	"Unruoch"
-#   set the mul label to "Unruoch"
-LAST	Lmul	"Unruoch"
-#   set the ja label to "ウンルオク"
-LAST	Lja	"ウンルオク"
-#   set the zh label to "温鲁奥克"
-LAST	Lzh	"温鲁奥克"
-#   set the ko label to "운뤄츠"
-LAST	Lko	"운뤄츠"
+#   set the en label to "Bethoc"
+LAST	Len	"Bethoc"
+#   set the mul label to "Bethoc"
+LAST	Lmul	"Bethoc"
+#   set the ja label to "ベトク"
+LAST	Lja	"ベトク"
+#   set the zh label to "贝托克"
+LAST	Lzh	"贝托克"
+#   set the ko label to "베토크"
+LAST	Lko	"베토크"
 #   set the en description to "given name"
 LAST	Den	"given name"
 #   P31 instance of = Q202444 given name
 LAST	P31	Q202444
-#   P1705 native label = mul:"Unruoch"
-LAST	P1705	mul:"Unruoch"
+#   P1705 native label = mul:"Bethoc"
+LAST	P1705	mul:"Bethoc"
 #   P282 writing system = Q8229 Latin script
 LAST	P282	Q8229
 
-# von Pluffow -- family, 2 bearer(s) in the batches
+# Bethóc -- given, 1 bearer(s) in the batches
 # create a new item
 CREATE
-#   set the en label to "von Pluffow"
-LAST	Len	"von Pluffow"
-#   set the mul label to "von Pluffow"
-LAST	Lmul	"von Pluffow"
-#   set the ja label to "ヴォン・プルッフォヴ"
-LAST	Lja	"ヴォン・プルッフォヴ"
-#   set the zh label to "翁·普卢福夫"
-LAST	Lzh	"翁·普卢福夫"
-#   set the ko label to "본 프루포우"
-LAST	Lko	"본 프루포우"
-#   set the en description to "family name"
-LAST	Den	"family name"
-#   P31 instance of = Q101352
-LAST	P31	Q101352
-#   P1705 native label = mul:"von Pluffow"
-LAST	P1705	mul:"von Pluffow"
-#   P282 writing system = Q8229 Latin script
-LAST	P282	Q8229
-
-# Bárðarson -- family, 1 bearer(s) in the batches
-# create a new item
-CREATE
-#   set the en label to "Bárðarson"
-LAST	Len	"Bárðarson"
-#   set the mul label to "Bárðarson"
-LAST	Lmul	"Bárðarson"
-#   set the ja label to "バルダルソン"
-LAST	Lja	"バルダルソン"
-#   set the zh label to "巴尔达尔松"
-LAST	Lzh	"巴尔达尔松"
-#   set the ko label to "바르다르손"
-LAST	Lko	"바르다르손"
-#   set the en description to "family name"
-LAST	Den	"family name"
-#   P31 instance of = Q101352
-LAST	P31	Q101352
-#   P1705 native label = mul:"Bárðarson"
-LAST	P1705	mul:"Bárðarson"
-#   P282 writing system = Q8229 Latin script
-LAST	P282	Q8229
-
-# Cungšan -- given, 1 bearer(s) in the batches
-# create a new item
-CREATE
-#   set the en label to "Cungšan"
-LAST	Len	"Cungšan"
-#   set the mul label to "Cungšan"
-LAST	Lmul	"Cungšan"
-#   set the ja label to "クングシャン"
-LAST	Lja	"クングシャン"
-#   set the zh label to "昆尚"
-LAST	Lzh	"昆尚"
-#   set the ko label to "쿵산"
-LAST	Lko	"쿵산"
+#   set the en label to "Bethóc"
+LAST	Len	"Bethóc"
+#   set the mul label to "Bethóc"
+LAST	Lmul	"Bethóc"
+#   set the ja label to "ベトク"
+LAST	Lja	"ベトク"
+#   set the zh label to "贝托克"
+LAST	Lzh	"贝托克"
+#   set the ko label to "베토크"
+LAST	Lko	"베토크"
 #   set the en description to "given name"
 LAST	Den	"given name"
 #   P31 instance of = Q202444 given name
 LAST	P31	Q202444
-#   P1705 native label = mul:"Cungšan"
-LAST	P1705	mul:"Cungšan"
+#   P1705 native label = mul:"Bethóc"
+LAST	P1705	mul:"Bethóc"
 #   P282 writing system = Q8229 Latin script
 LAST	P282	Q8229
 
-# Dadadotter -- patronymic, 1 bearer(s) in the batches
+# Crínán -- given, 1 bearer(s) in the batches
 # create a new item
 CREATE
-#   set the en label to "Dadadotter"
-LAST	Len	"Dadadotter"
-#   set the mul label to "Dadadotter"
-LAST	Lmul	"Dadadotter"
-#   set the ja label to "ダダドッテル"
-LAST	Lja	"ダダドッテル"
-#   set the zh label to "达达多特"
-LAST	Lzh	"达达多特"
-#   set the ko label to "다다도테르"
-LAST	Lko	"다다도테르"
-#   set the en description to "patronymic"
-LAST	Den	"patronymic"
-#   P31 instance of = Q110874 patronymic
-LAST	P31	Q110874
-#   P31 instance of = Q130444179
-LAST	P31	Q130444179
-#   P31 instance of = Q10476255
-LAST	P31	Q10476255
-#   P31 instance of = Q141584760
-LAST	P31	Q141584760
-#   P1705 native label = mul:"Dadadotter"
-LAST	P1705	mul:"Dadadotter"
-#   P282 writing system = Q8229 Latin script
-LAST	P282	Q8229
-
-# Francs -- family, 1 bearer(s) in the batches
-# create a new item
-CREATE
-#   set the en label to "Francs"
-LAST	Len	"Francs"
-#   set the mul label to "Francs"
-LAST	Lmul	"Francs"
-#   set the ja label to "フランクス"
-LAST	Lja	"フランクス"
-#   set the zh label to "夫兰克斯"
-LAST	Lzh	"夫兰克斯"
-#   set the ko label to "프란크스"
-LAST	Lko	"프란크스"
-#   set the en description to "family name"
-LAST	Den	"family name"
-#   P31 instance of = Q101352
-LAST	P31	Q101352
-#   P1705 native label = mul:"Francs"
-LAST	P1705	mul:"Francs"
-#   P282 writing system = Q8229 Latin script
-LAST	P282	Q8229
-
-# Grønninge-rype -- given, 1 bearer(s) in the batches
-# create a new item
-CREATE
-#   set the en label to "Grønninge-rype"
-LAST	Len	"Grønninge-rype"
-#   set the mul label to "Grønninge-rype"
-LAST	Lmul	"Grønninge-rype"
-#   set the ja label to "グロンニンゲリペ"
-LAST	Lja	"グロンニンゲリペ"
-#   set the zh label to "格罗宁盖里佩"
-LAST	Lzh	"格罗宁盖里佩"
-#   set the ko label to "그뢴닝에리페"
-LAST	Lko	"그뢴닝에리페"
+#   set the en label to "Crínán"
+LAST	Len	"Crínán"
+#   set the mul label to "Crínán"
+LAST	Lmul	"Crínán"
+#   set the ja label to "クリナン"
+LAST	Lja	"クリナン"
+#   set the zh label to "克里南"
+LAST	Lzh	"克里南"
+#   set the ko label to "크리난"
+LAST	Lko	"크리난"
 #   set the en description to "given name"
 LAST	Den	"given name"
 #   P31 instance of = Q202444 given name
 LAST	P31	Q202444
-#   P1705 native label = mul:"Grønninge-rype"
-LAST	P1705	mul:"Grønninge-rype"
+#   P1705 native label = mul:"Crínán"
+LAST	P1705	mul:"Crínán"
 #   P282 writing system = Q8229 Latin script
 LAST	P282	Q8229
 
-# Ha-Levi Nuñez de la Cavalleria -- family, 1 bearer(s) in the batches
+# DeGournay -- family, 1 bearer(s) in the batches
 # create a new item
 CREATE
-#   set the en label to "Ha-Levi Nuñez de la Cavalleria"
-LAST	Len	"Ha-Levi Nuñez de la Cavalleria"
-#   set the mul label to "Ha-Levi Nuñez de la Cavalleria"
-LAST	Lmul	"Ha-Levi Nuñez de la Cavalleria"
-#   set the ja label to "ハレヴィ・ヌニェス・デ・ラ・カヴァレリア"
-LAST	Lja	"ハレヴィ・ヌニェス・デ・ラ・カヴァレリア"
-#   set the zh label to "哈莱维·努涅斯·德·拉·卡瓦莱里阿"
-LAST	Lzh	"哈莱维·努涅斯·德·拉·卡瓦莱里阿"
-#   set the ko label to "하레비 누네즈 데 라 카발레리아"
-LAST	Lko	"하레비 누네즈 데 라 카발레리아"
+#   set the en label to "DeGournay"
+LAST	Len	"DeGournay"
+#   set the mul label to "DeGournay"
+LAST	Lmul	"DeGournay"
+#   set the ja label to "デゴウルナイ"
+LAST	Lja	"デゴウルナイ"
+#   set the zh label to "德戈乌尔纳伊"
+LAST	Lzh	"德戈乌尔纳伊"
+#   set the ko label to "데구르나이"
+LAST	Lko	"데구르나이"
 #   set the en description to "family name"
 LAST	Den	"family name"
 #   P31 instance of = Q101352
 LAST	P31	Q101352
-#   P1705 native label = mul:"Ha-Levi Nuñez de la Cavalleria"
-LAST	P1705	mul:"Ha-Levi Nuñez de la Cavalleria"
+#   P1705 native label = mul:"DeGournay"
+LAST	P1705	mul:"DeGournay"
 #   P282 writing system = Q8229 Latin script
 LAST	P282	Q8229
 
-# Halldórsson -- family, 1 bearer(s) in the batches
+# Dunkeld -- family, 1 bearer(s) in the batches
 # create a new item
 CREATE
-#   set the en label to "Halldórsson"
-LAST	Len	"Halldórsson"
-#   set the mul label to "Halldórsson"
-LAST	Lmul	"Halldórsson"
-#   set the ja label to "ハルドルソン"
-LAST	Lja	"ハルドルソン"
-#   set the zh label to "哈尔多尔松"
-LAST	Lzh	"哈尔多尔松"
-#   set the ko label to "할도르손"
-LAST	Lko	"할도르손"
+#   set the en label to "Dunkeld"
+LAST	Len	"Dunkeld"
+#   set the mul label to "Dunkeld"
+LAST	Lmul	"Dunkeld"
+#   set the ja label to "ドンケルド"
+LAST	Lja	"ドンケルド"
+#   set the zh label to "敦凯尔德"
+LAST	Lzh	"敦凯尔德"
+#   set the ko label to "둔켈드"
+LAST	Lko	"둔켈드"
 #   set the en description to "family name"
 LAST	Den	"family name"
 #   P31 instance of = Q101352
 LAST	P31	Q101352
-#   P1705 native label = mul:"Halldórsson"
-LAST	P1705	mul:"Halldórsson"
+#   P1705 native label = mul:"Dunkeld"
+LAST	P1705	mul:"Dunkeld"
 #   P282 writing system = Q8229 Latin script
 LAST	P282	Q8229
 
-# Hergilsson -- patronymic, 1 bearer(s) in the batches
+# Galicia -- family, 1 bearer(s) in the batches
 # create a new item
 CREATE
-#   set the en label to "Hergilsson"
-LAST	Len	"Hergilsson"
-#   set the mul label to "Hergilsson"
-LAST	Lmul	"Hergilsson"
-#   set the ja label to "ヘルギルソン"
-LAST	Lja	"ヘルギルソン"
-#   set the zh label to "赫尔吉尔松"
-LAST	Lzh	"赫尔吉尔松"
-#   set the ko label to "헤르길손"
-LAST	Lko	"헤르길손"
-#   set the en description to "patronymic"
-LAST	Den	"patronymic"
-#   P31 instance of = Q110874 patronymic
-LAST	P31	Q110874
-#   P31 instance of = Q130444148
-LAST	P31	Q130444148
-#   P31 instance of = Q10673705
-LAST	P31	Q10673705
-#   P31 instance of = Q141584760
-LAST	P31	Q141584760
-#   P1705 native label = mul:"Hergilsson"
-LAST	P1705	mul:"Hergilsson"
-#   P282 writing system = Q8229 Latin script
-LAST	P282	Q8229
-#   P144 based on = Q16427615
-LAST	P144	Q16427615
-#   Q16427615: P2976 patronym or matronym for this name = the item just created
-Q16427615	P2976	LAST
-
-# Hjorleivsson -- patronymic, 1 bearer(s) in the batches
-# create a new item
-CREATE
-#   the item just created: set the en label to "Hjorleivsson"
-LAST	Len	"Hjorleivsson"
-#   set the mul label to "Hjorleivsson"
-LAST	Lmul	"Hjorleivsson"
-#   set the ja label to "ヨルレイヴソン"
-LAST	Lja	"ヨルレイヴソン"
-#   set the zh label to "永尔莱伊夫松"
-LAST	Lzh	"永尔莱伊夫松"
-#   set the ko label to "호레입손"
-LAST	Lko	"호레입손"
-#   set the en description to "patronymic"
-LAST	Den	"patronymic"
-#   P31 instance of = Q110874 patronymic
-LAST	P31	Q110874
-#   P31 instance of = Q130444148
-LAST	P31	Q130444148
-#   P31 instance of = Q10673705
-LAST	P31	Q10673705
-#   P31 instance of = Q141584760
-LAST	P31	Q141584760
-#   P1705 native label = mul:"Hjorleivsson"
-LAST	P1705	mul:"Hjorleivsson"
+#   set the en label to "Galicia"
+LAST	Len	"Galicia"
+#   set the mul label to "Galicia"
+LAST	Lmul	"Galicia"
+#   set the ja label to "ガリシア"
+LAST	Lja	"ガリシア"
+#   set the zh label to "加利西阿"
+LAST	Lzh	"加利西阿"
+#   set the ko label to "가리키아"
+LAST	Lko	"가리키아"
+#   set the en description to "family name"
+LAST	Den	"family name"
+#   P31 instance of = Q101352
+LAST	P31	Q101352
+#   P1705 native label = mul:"Galicia"
+LAST	P1705	mul:"Galicia"
 #   P282 writing system = Q8229 Latin script
 LAST	P282	Q8229
 
-# Jartrud -- given, 1 bearer(s) in the batches
+# Gherbod -- given, 1 bearer(s) in the batches
 # create a new item
 CREATE
-#   set the en label to "Jartrud"
-LAST	Len	"Jartrud"
-#   set the mul label to "Jartrud"
-LAST	Lmul	"Jartrud"
-#   set the ja label to "ヤルトルド"
-LAST	Lja	"ヤルトルド"
-#   set the zh label to "雅尔特鲁德"
-LAST	Lzh	"雅尔特鲁德"
-#   set the ko label to "자르트루드"
-LAST	Lko	"자르트루드"
+#   set the en label to "Gherbod"
+LAST	Len	"Gherbod"
+#   set the mul label to "Gherbod"
+LAST	Lmul	"Gherbod"
+#   set the ja label to "グヘルボド"
+LAST	Lja	"グヘルボド"
+#   set the zh label to "格赫尔博德"
+LAST	Lzh	"格赫尔博德"
+#   set the ko label to "게르보드"
+LAST	Lko	"게르보드"
 #   set the en description to "given name"
 LAST	Den	"given name"
 #   P31 instance of = Q202444 given name
 LAST	P31	Q202444
-#   P1705 native label = mul:"Jartrud"
-LAST	P1705	mul:"Jartrud"
+#   P1705 native label = mul:"Gherbod"
+LAST	P1705	mul:"Gherbod"
 #   P282 writing system = Q8229 Latin script
 LAST	P282	Q8229
 
-# Jonsøn -- family, 1 bearer(s) in the batches
+# Hardrada -- family, 1 bearer(s) in the batches
 # create a new item
 CREATE
-#   set the en label to "Jonsøn"
-LAST	Len	"Jonsøn"
-#   set the mul label to "Jonsøn"
-LAST	Lmul	"Jonsøn"
-#   set the ja label to "ヨンソン"
-LAST	Lja	"ヨンソン"
-#   set the zh label to "永松"
-LAST	Lzh	"永松"
-#   set the ko label to "존쇤"
-LAST	Lko	"존쇤"
+#   set the en label to "Hardrada"
+LAST	Len	"Hardrada"
+#   set the mul label to "Hardrada"
+LAST	Lmul	"Hardrada"
+#   set the ja label to "ハルドラダ"
+LAST	Lja	"ハルドラダ"
+#   set the zh label to "哈尔德拉达"
+LAST	Lzh	"哈尔德拉达"
+#   set the ko label to "하르드라다"
+LAST	Lko	"하르드라다"
 #   set the en description to "family name"
 LAST	Den	"family name"
 #   P31 instance of = Q101352
 LAST	P31	Q101352
-#   P1705 native label = mul:"Jonsøn"
-LAST	P1705	mul:"Jonsøn"
+#   P1705 native label = mul:"Hardrada"
+LAST	P1705	mul:"Hardrada"
 #   P282 writing system = Q8229 Latin script
 LAST	P282	Q8229
 
-# Ku til Tomb -- family, 1 bearer(s) in the batches
+# Humberge -- given, 1 bearer(s) in the batches
 # create a new item
 CREATE
-#   set the en label to "Ku til Tomb"
-LAST	Len	"Ku til Tomb"
-#   set the mul label to "Ku til Tomb"
-LAST	Lmul	"Ku til Tomb"
-#   set the ja label to "ク"
-LAST	Lja	"ク"
-#   set the zh label to "库"
-LAST	Lzh	"库"
-#   set the ko label to "쿠"
-LAST	Lko	"쿠"
-#   set the en description to "family name"
-LAST	Den	"family name"
-#   P31 instance of = Q101352
-LAST	P31	Q101352
-#   P1705 native label = mul:"Ku til Tomb"
-LAST	P1705	mul:"Ku til Tomb"
-#   P282 writing system = Q8229 Latin script
-LAST	P282	Q8229
-
-# Leukardis -- given, 1 bearer(s) in the batches
-# create a new item
-CREATE
-#   set the en label to "Leukardis"
-LAST	Len	"Leukardis"
-#   set the mul label to "Leukardis"
-LAST	Lmul	"Leukardis"
-#   set the ja label to "レウカルディス"
-LAST	Lja	"レウカルディス"
-#   set the zh label to "莱乌卡尔迪斯"
-LAST	Lzh	"莱乌卡尔迪斯"
-#   set the ko label to "류카르디스"
-LAST	Lko	"류카르디스"
+#   set the en label to "Humberge"
+LAST	Len	"Humberge"
+#   set the mul label to "Humberge"
+LAST	Lmul	"Humberge"
+#   set the ja label to "フムベルゲ"
+LAST	Lja	"フムベルゲ"
+#   set the zh label to "胡姆贝尔盖"
+LAST	Lzh	"胡姆贝尔盖"
+#   set the ko label to "훔베르게"
+LAST	Lko	"훔베르게"
 #   set the en description to "given name"
 LAST	Den	"given name"
 #   P31 instance of = Q202444 given name
 LAST	P31	Q202444
-#   P1705 native label = mul:"Leukardis"
-LAST	P1705	mul:"Leukardis"
+#   P1705 native label = mul:"Humberge"
+LAST	P1705	mul:"Humberge"
 #   P282 writing system = Q8229 Latin script
 LAST	P282	Q8229
 
-# Nefsteinn -- given, 1 bearer(s) in the batches
+# King of England -- family, 1 bearer(s) in the batches
 # create a new item
 CREATE
-#   set the en label to "Nefsteinn"
-LAST	Len	"Nefsteinn"
-#   set the mul label to "Nefsteinn"
-LAST	Lmul	"Nefsteinn"
-#   set the ja label to "ネフステイン"
-LAST	Lja	"ネフステイン"
-#   set the zh label to "内夫斯特因"
-LAST	Lzh	"内夫斯特因"
-#   set the ko label to "네프스테인"
-LAST	Lko	"네프스테인"
-#   set the en description to "given name"
-LAST	Den	"given name"
-#   P31 instance of = Q202444 given name
-LAST	P31	Q202444
-#   P1705 native label = mul:"Nefsteinn"
-LAST	P1705	mul:"Nefsteinn"
-#   P282 writing system = Q8229 Latin script
-LAST	P282	Q8229
-
-# Norrala -- family, 1 bearer(s) in the batches
-# create a new item
-CREATE
-#   set the en label to "Norrala"
-LAST	Len	"Norrala"
-#   set the mul label to "Norrala"
-LAST	Lmul	"Norrala"
-#   set the ja label to "ノララ"
-LAST	Lja	"ノララ"
-#   set the zh label to "诺拉拉"
-LAST	Lzh	"诺拉拉"
-#   set the ko label to "노르라라"
-LAST	Lko	"노르라라"
+#   set the en label to "King of England"
+LAST	Len	"King of England"
+#   set the mul label to "King of England"
+LAST	Lmul	"King of England"
+#   set the ja label to "イングランドのキング"
+LAST	Lja	"イングランドのキング"
+#   set the zh label to "英格兰的金"
+LAST	Lzh	"英格兰的金"
+#   set the ko label to "잉글랜드의 킹"
+LAST	Lko	"잉글랜드의 킹"
 #   set the en description to "family name"
 LAST	Den	"family name"
 #   P31 instance of = Q101352
 LAST	P31	Q101352
-#   P1705 native label = mul:"Norrala"
-LAST	P1705	mul:"Norrala"
+#   P1705 native label = mul:"King of England"
+LAST	P1705	mul:"King of England"
 #   P282 writing system = Q8229 Latin script
 LAST	P282	Q8229
 
-# Olfvir -- given, 1 bearer(s) in the batches
+# Lescelina -- given, 1 bearer(s) in the batches
 # create a new item
 CREATE
-#   set the en label to "Olfvir"
-LAST	Len	"Olfvir"
-#   set the mul label to "Olfvir"
-LAST	Lmul	"Olfvir"
-#   set the ja label to "オルフヴィル"
-LAST	Lja	"オルフヴィル"
-#   set the zh label to "奥尔夫维尔"
-LAST	Lzh	"奥尔夫维尔"
-#   set the ko label to "올프비르"
-LAST	Lko	"올프비르"
+#   set the en label to "Lescelina"
+LAST	Len	"Lescelina"
+#   set the mul label to "Lescelina"
+LAST	Lmul	"Lescelina"
+#   set the ja label to "レスセリナ"
+LAST	Lja	"レスセリナ"
+#   set the zh label to "莱斯塞利纳"
+LAST	Lzh	"莱斯塞利纳"
+#   set the ko label to "레스케리나"
+LAST	Lko	"레스케리나"
 #   set the en description to "given name"
 LAST	Den	"given name"
 #   P31 instance of = Q202444 given name
 LAST	P31	Q202444
-#   P1705 native label = mul:"Olfvir"
-LAST	P1705	mul:"Olfvir"
+#   P1705 native label = mul:"Lescelina"
+LAST	P1705	mul:"Lescelina"
 #   P282 writing system = Q8229 Latin script
 LAST	P282	Q8229
 
-# Otryggson -- patronymic, 1 bearer(s) in the batches
+# Nd -- given, 1 bearer(s) in the batches
 # create a new item
 CREATE
-#   set the en label to "Otryggson"
-LAST	Len	"Otryggson"
-#   set the mul label to "Otryggson"
-LAST	Lmul	"Otryggson"
-#   set the ja label to "オトリッグソン"
-LAST	Lja	"オトリッグソン"
-#   set the zh label to "奥特里格松"
-LAST	Lzh	"奥特里格松"
-#   set the ko label to "오트릭손"
-LAST	Lko	"오트릭손"
-#   set the en description to "patronymic"
-LAST	Den	"patronymic"
-#   P31 instance of = Q110874 patronymic
-LAST	P31	Q110874
-#   P31 instance of = Q130444148
-LAST	P31	Q130444148
-#   P31 instance of = Q10673705
-LAST	P31	Q10673705
-#   P31 instance of = Q141584760
-LAST	P31	Q141584760
-#   P1705 native label = mul:"Otryggson"
-LAST	P1705	mul:"Otryggson"
-#   P282 writing system = Q8229 Latin script
-LAST	P282	Q8229
-
-# Resdotter -- patronymic, 1 bearer(s) in the batches
-# create a new item
-CREATE
-#   set the en label to "Resdotter"
-LAST	Len	"Resdotter"
-#   set the mul label to "Resdotter"
-LAST	Lmul	"Resdotter"
-#   set the ja label to "レスドッテル"
-LAST	Lja	"レスドッテル"
-#   set the zh label to "雷斯多特"
-LAST	Lzh	"雷斯多特"
-#   set the ko label to "레스도테르"
-LAST	Lko	"레스도테르"
-#   set the en description to "patronymic"
-LAST	Den	"patronymic"
-#   P31 instance of = Q110874 patronymic
-LAST	P31	Q110874
-#   P31 instance of = Q130444179
-LAST	P31	Q130444179
-#   P31 instance of = Q10476255
-LAST	P31	Q10476255
-#   P31 instance of = Q141584760
-LAST	P31	Q141584760
-#   P1705 native label = mul:"Resdotter"
-LAST	P1705	mul:"Resdotter"
-#   P282 writing system = Q8229 Latin script
-LAST	P282	Q8229
-
-# Riwallon -- given, 1 bearer(s) in the batches
-# create a new item
-CREATE
-#   set the en label to "Riwallon"
-LAST	Len	"Riwallon"
-#   set the mul label to "Riwallon"
-LAST	Lmul	"Riwallon"
-#   set the ja label to "リヴァロン"
-LAST	Lja	"リヴァロン"
-#   set the zh label to "里瓦隆"
-LAST	Lzh	"里瓦隆"
-#   set the ko label to "리왈론"
-LAST	Lko	"리왈론"
+#   set the en label to "Nd"
+LAST	Len	"Nd"
+#   set the mul label to "Nd"
+LAST	Lmul	"Nd"
+#   set the ja label to "ンド"
+LAST	Lja	"ンド"
+#   set the zh label to "恩德"
+LAST	Lzh	"恩德"
+#   set the ko label to "느드"
+LAST	Lko	"느드"
 #   set the en description to "given name"
 LAST	Den	"given name"
 #   P31 instance of = Q202444 given name
 LAST	P31	Q202444
-#   P1705 native label = mul:"Riwallon"
-LAST	P1705	mul:"Riwallon"
+#   P1705 native label = mul:"Nd"
+LAST	P1705	mul:"Nd"
 #   P282 writing system = Q8229 Latin script
 LAST	P282	Q8229
 
-# Skagesdatter -- patronymic, 1 bearer(s) in the batches
+# Turchetil -- given, 1 bearer(s) in the batches
 # create a new item
 CREATE
-#   set the en label to "Skagesdatter"
-LAST	Len	"Skagesdatter"
-#   set the mul label to "Skagesdatter"
-LAST	Lmul	"Skagesdatter"
-#   set the ja label to "スカゲスダッテル"
-LAST	Lja	"スカゲスダッテル"
-#   set the zh label to "斯卡盖斯达特"
-LAST	Lzh	"斯卡盖斯达特"
-#   set the ko label to "스카게스다테르"
-LAST	Lko	"스카게스다테르"
-#   set the en description to "patronymic"
-LAST	Den	"patronymic"
-#   P31 instance of = Q110874 patronymic
-LAST	P31	Q110874
-#   P31 instance of = Q130444179
-LAST	P31	Q130444179
-#   P31 instance of = Q10476255
-LAST	P31	Q10476255
-#   P31 instance of = Q141584760
-LAST	P31	Q141584760
-#   P1705 native label = mul:"Skagesdatter"
-LAST	P1705	mul:"Skagesdatter"
-#   P282 writing system = Q8229 Latin script
-LAST	P282	Q8229
-
-# Skökull -- family, 1 bearer(s) in the batches
-# create a new item
-CREATE
-#   set the en label to "Skökull"
-LAST	Len	"Skökull"
-#   set the mul label to "Skökull"
-LAST	Lmul	"Skökull"
-#   set the ja label to "スコクル"
-LAST	Lja	"スコクル"
-#   set the zh label to "斯科库尔"
-LAST	Lzh	"斯科库尔"
-#   set the ko label to "스쾨쿨"
-LAST	Lko	"스쾨쿨"
-#   set the en description to "family name"
-LAST	Den	"family name"
-#   P31 instance of = Q101352
-LAST	P31	Q101352
-#   P1705 native label = mul:"Skökull"
-LAST	P1705	mul:"Skökull"
-#   P282 writing system = Q8229 Latin script
-LAST	P282	Q8229
-
-# Svenevig -- family, 1 bearer(s) in the batches
-# create a new item
-CREATE
-#   set the en label to "Svenevig"
-LAST	Len	"Svenevig"
-#   set the mul label to "Svenevig"
-LAST	Lmul	"Svenevig"
-#   set the ja label to "スヴェネヴィグ"
-LAST	Lja	"スヴェネヴィグ"
-#   set the zh label to "斯韦内维格"
-LAST	Lzh	"斯韦内维格"
-#   set the ko label to "스베네빅"
-LAST	Lko	"스베네빅"
-#   set the en description to "family name"
-LAST	Den	"family name"
-#   P31 instance of = Q101352
-LAST	P31	Q101352
-#   P1705 native label = mul:"Svenevig"
-LAST	P1705	mul:"Svenevig"
-#   P282 writing system = Q8229 Latin script
-LAST	P282	Q8229
-
-# Szamotulska Nałęcz -- family, 1 bearer(s) in the batches
-# create a new item
-CREATE
-#   set the en label to "Szamotulska Nałęcz"
-LAST	Len	"Szamotulska Nałęcz"
-#   set the mul label to "Szamotulska Nałęcz"
-LAST	Lmul	"Szamotulska Nałęcz"
-#   set the ja label to "スザモトルスカ・ナヴェクズ"
-LAST	Lja	"スザモトルスカ・ナヴェクズ"
-#   set the zh label to "斯扎莫图尔斯卡·纳韦克兹"
-LAST	Lzh	"斯扎莫图尔斯卡·纳韦克兹"
-#   set the ko label to "사모툴스카 나레츠"
-LAST	Lko	"사모툴스카 나레츠"
-#   set the en description to "family name"
-LAST	Den	"family name"
-#   P31 instance of = Q101352
-LAST	P31	Q101352
-#   P1705 native label = mul:"Szamotulska Nałęcz"
-LAST	P1705	mul:"Szamotulska Nałęcz"
-#   P282 writing system = Q8229 Latin script
-LAST	P282	Q8229
-
-# Thorkelsdóttir -- patronymic, 1 bearer(s) in the batches
-# create a new item
-CREATE
-#   set the en label to "Thorkelsdóttir"
-LAST	Len	"Thorkelsdóttir"
-#   set the mul label to "Thorkelsdóttir"
-LAST	Lmul	"Thorkelsdóttir"
-#   set the ja label to "トルケルスドッティル"
-LAST	Lja	"トルケルスドッティル"
-#   set the zh label to "托尔凯尔斯多蒂尔"
-LAST	Lzh	"托尔凯尔斯多蒂尔"
-#   set the ko label to "토르켈스도티르"
-LAST	Lko	"토르켈스도티르"
-#   set the en description to "patronymic"
-LAST	Den	"patronymic"
-#   P31 instance of = Q110874 patronymic
-LAST	P31	Q110874
-#   P31 instance of = Q130444179
-LAST	P31	Q130444179
-#   P31 instance of = Q10476255
-LAST	P31	Q10476255
-#   P31 instance of = Q141584760
-LAST	P31	Q141584760
-#   P1705 native label = mul:"Thorkelsdóttir"
-LAST	P1705	mul:"Thorkelsdóttir"
-#   P282 writing system = Q8229 Latin script
-LAST	P282	Q8229
-
-# Voltekin -- given, 1 bearer(s) in the batches
-# create a new item
-CREATE
-#   set the en label to "Voltekin"
-LAST	Len	"Voltekin"
-#   set the mul label to "Voltekin"
-LAST	Lmul	"Voltekin"
-#   set the ja label to "ヴォルテキン"
-LAST	Lja	"ヴォルテキン"
-#   set the zh label to "沃尔特金"
-LAST	Lzh	"沃尔特金"
-#   set the ko label to "볼테킨"
-LAST	Lko	"볼테킨"
+#   set the en label to "Turchetil"
+LAST	Len	"Turchetil"
+#   set the mul label to "Turchetil"
+LAST	Lmul	"Turchetil"
+#   set the ja label to "トルケティル"
+LAST	Lja	"トルケティル"
+#   set the zh label to "图尔凯蒂尔"
+LAST	Lzh	"图尔凯蒂尔"
+#   set the ko label to "투르체틸"
+LAST	Lko	"투르체틸"
 #   set the en description to "given name"
 LAST	Den	"given name"
 #   P31 instance of = Q202444 given name
 LAST	P31	Q202444
-#   P1705 native label = mul:"Voltekin"
-LAST	P1705	mul:"Voltekin"
+#   P1705 native label = mul:"Turchetil"
+LAST	P1705	mul:"Turchetil"
 #   P282 writing system = Q8229 Latin script
 LAST	P282	Q8229
 
-# Zecharya -- given, 1 bearer(s) in the batches
+# de Blois-Champagne -- family, 1 bearer(s) in the batches
 # create a new item
 CREATE
-#   set the en label to "Zecharya"
-LAST	Len	"Zecharya"
-#   set the mul label to "Zecharya"
-LAST	Lmul	"Zecharya"
-#   set the ja label to "ゼカリア"
-LAST	Lja	"ゼカリア"
-#   set the zh label to "泽卡里阿"
-LAST	Lzh	"泽卡里阿"
-#   set the ko label to "제차랴"
-LAST	Lko	"제차랴"
-#   set the en description to "given name"
-LAST	Den	"given name"
-#   P31 instance of = Q202444 given name
-LAST	P31	Q202444
-#   P1705 native label = mul:"Zecharya"
-LAST	P1705	mul:"Zecharya"
-#   P282 writing system = Q8229 Latin script
-LAST	P282	Q8229
-
-# von Friaul -- family, 1 bearer(s) in the batches
-# create a new item
-CREATE
-#   set the en label to "von Friaul"
-LAST	Len	"von Friaul"
-#   set the mul label to "von Friaul"
-LAST	Lmul	"von Friaul"
-#   set the ja label to "ヴォン・フリアウル"
-LAST	Lja	"ヴォン・フリアウル"
-#   set the zh label to "翁·夫里奥尔"
-LAST	Lzh	"翁·夫里奥尔"
-#   set the ko label to "본 프리아울"
-LAST	Lko	"본 프리아울"
+#   set the en label to "de Blois-Champagne"
+LAST	Len	"de Blois-Champagne"
+#   set the mul label to "de Blois-Champagne"
+LAST	Lmul	"de Blois-Champagne"
+#   set the ja label to "デ・ブロイスカムパグネ"
+LAST	Lja	"デ・ブロイスカムパグネ"
+#   set the zh label to "德·布洛伊斯卡姆帕格内"
+LAST	Lzh	"德·布洛伊斯卡姆帕格内"
+#   set the ko label to "데 브로이삼팍네"
+LAST	Lko	"데 브로이삼팍네"
 #   set the en description to "family name"
 LAST	Den	"family name"
 #   P31 instance of = Q101352
 LAST	P31	Q101352
-#   P1705 native label = mul:"von Friaul"
-LAST	P1705	mul:"von Friaul"
+#   P1705 native label = mul:"de Blois-Champagne"
+LAST	P1705	mul:"de Blois-Champagne"
 #   P282 writing system = Q8229 Latin script
 LAST	P282	Q8229
 
-# von Lothringen -- family, 1 bearer(s) in the batches
+# de Castilla y León -- family, 1 bearer(s) in the batches
 # create a new item
 CREATE
-#   set the en label to "von Lothringen"
-LAST	Len	"von Lothringen"
-#   set the mul label to "von Lothringen"
-LAST	Lmul	"von Lothringen"
-#   set the ja label to "ヴォン・ロートリンゲン"
-LAST	Lja	"ヴォン・ロートリンゲン"
-#   set the zh label to "翁·洛特林根"
-LAST	Lzh	"翁·洛特林根"
-#   set the ko label to "본 로트리엔"
-LAST	Lko	"본 로트리엔"
+#   set the en label to "de Castilla y León"
+LAST	Len	"de Castilla y León"
+#   set the mul label to "de Castilla y León"
+LAST	Lmul	"de Castilla y León"
+#   set the ja label to "デ・カスティーリャ・イ・レオン"
+LAST	Lja	"デ・カスティーリャ・イ・レオン"
+#   set the zh label to "德·卡斯蒂拉·伊·莱昂"
+LAST	Lzh	"德·卡斯蒂拉·伊·莱昂"
+#   set the ko label to "데 카스틸라 이 레온"
+LAST	Lko	"데 카스틸라 이 레온"
 #   set the en description to "family name"
 LAST	Den	"family name"
 #   P31 instance of = Q101352
 LAST	P31	Q101352
-#   P1705 native label = mul:"von Lothringen"
-LAST	P1705	mul:"von Lothringen"
+#   P1705 native label = mul:"de Castilla y León"
+LAST	P1705	mul:"de Castilla y León"
 #   P282 writing system = Q8229 Latin script
 LAST	P282	Q8229
 
-# Özursdóttir -- patronymic, 1 bearer(s) in the batches
+# de Château-du-Loir -- family, 1 bearer(s) in the batches
 # create a new item
 CREATE
-#   set the en label to "Özursdóttir"
-LAST	Len	"Özursdóttir"
-#   set the mul label to "Özursdóttir"
-LAST	Lmul	"Özursdóttir"
-#   set the ja label to "オズルスドッティル"
-LAST	Lja	"オズルスドッティル"
-#   set the zh label to "奥祖尔斯多蒂尔"
-LAST	Lzh	"奥祖尔斯多蒂尔"
-#   set the ko label to "외주르스도티르"
-LAST	Lko	"외주르스도티르"
-#   set the en description to "patronymic"
-LAST	Den	"patronymic"
-#   P31 instance of = Q110874 patronymic
-LAST	P31	Q110874
-#   P31 instance of = Q130444179
-LAST	P31	Q130444179
-#   P31 instance of = Q10476255
-LAST	P31	Q10476255
-#   P31 instance of = Q141584760
-LAST	P31	Q141584760
-#   P1705 native label = mul:"Özursdóttir"
-LAST	P1705	mul:"Özursdóttir"
-#   P282 writing system = Q8229 Latin script
-LAST	P282	Q8229
-
-# Þorleifsdóttir -- patronymic, 1 bearer(s) in the batches
-# create a new item
-CREATE
-#   set the en label to "Þorleifsdóttir"
-LAST	Len	"Þorleifsdóttir"
-#   set the mul label to "Þorleifsdóttir"
-LAST	Lmul	"Þorleifsdóttir"
-#   set the ja label to "トルレイフスドッティル"
-LAST	Lja	"トルレイフスドッティル"
-#   set the zh label to "托尔莱伊夫斯多蒂尔"
-LAST	Lzh	"托尔莱伊夫斯多蒂尔"
-#   set the ko label to "토레이프스도티르"
-LAST	Lko	"토레이프스도티르"
-#   set the en description to "patronymic"
-LAST	Den	"patronymic"
-#   P31 instance of = Q110874 patronymic
-LAST	P31	Q110874
-#   P31 instance of = Q130444179
-LAST	P31	Q130444179
-#   P31 instance of = Q10476255
-LAST	P31	Q10476255
-#   P31 instance of = Q141584760
-LAST	P31	Q141584760
-#   P1705 native label = mul:"Þorleifsdóttir"
-LAST	P1705	mul:"Þorleifsdóttir"
-#   P282 writing system = Q8229 Latin script
-LAST	P282	Q8229
-
-# Þormóðardóttir -- patronymic, 1 bearer(s) in the batches
-# create a new item
-CREATE
-#   set the en label to "Þormóðardóttir"
-LAST	Len	"Þormóðardóttir"
-#   set the mul label to "Þormóðardóttir"
-LAST	Lmul	"Þormóðardóttir"
-#   set the ja label to "トルモダルドッティル"
-LAST	Lja	"トルモダルドッティル"
-#   set the zh label to "托尔莫达尔多蒂尔"
-LAST	Lzh	"托尔莫达尔多蒂尔"
-#   set the ko label to "토르모다르도티르"
-LAST	Lko	"토르모다르도티르"
-#   set the en description to "patronymic"
-LAST	Den	"patronymic"
-#   P31 instance of = Q110874 patronymic
-LAST	P31	Q110874
-#   P31 instance of = Q130444179
-LAST	P31	Q130444179
-#   P31 instance of = Q10476255
-LAST	P31	Q10476255
-#   P31 instance of = Q141584760
-LAST	P31	Q141584760
-#   P1705 native label = mul:"Þormóðardóttir"
-LAST	P1705	mul:"Þormóðardóttir"
-#   P282 writing system = Q8229 Latin script
-LAST	P282	Q8229
-
-# Þórisson -- family, 1 bearer(s) in the batches
-# create a new item
-CREATE
-#   set the en label to "Þórisson"
-LAST	Len	"Þórisson"
-#   set the mul label to "Þórisson"
-LAST	Lmul	"Þórisson"
-#   set the ja label to "トリソン"
-LAST	Lja	"トリソン"
-#   set the zh label to "托里松"
-LAST	Lzh	"托里松"
-#   set the ko label to "토리손"
-LAST	Lko	"토리손"
+#   set the en label to "de Château-du-Loir"
+LAST	Len	"de Château-du-Loir"
+#   set the mul label to "de Château-du-Loir"
+LAST	Lmul	"de Château-du-Loir"
+#   set the ja label to "デ・カテアウドロイル"
+LAST	Lja	"デ・カテアウドロイル"
+#   set the zh label to "德·卡特奥杜洛伊尔"
+LAST	Lzh	"德·卡特奥杜洛伊尔"
+#   set the ko label to "데 차테아우두로이르"
+LAST	Lko	"데 차테아우두로이르"
 #   set the en description to "family name"
 LAST	Den	"family name"
 #   P31 instance of = Q101352
 LAST	P31	Q101352
-#   P1705 native label = mul:"Þórisson"
-LAST	P1705	mul:"Þórisson"
+#   P1705 native label = mul:"de Château-du-Loir"
+LAST	P1705	mul:"de Château-du-Loir"
 #   P282 writing system = Q8229 Latin script
 LAST	P282	Q8229
 
-# Þóru -- given, 1 bearer(s) in the batches
+# de Conteville -- family, 1 bearer(s) in the batches
 # create a new item
 CREATE
-#   set the en label to "Þóru"
-LAST	Len	"Þóru"
-#   set the mul label to "Þóru"
-LAST	Lmul	"Þóru"
-#   set the ja label to "トル"
-LAST	Lja	"トル"
-#   set the zh label to "托鲁"
-LAST	Lzh	"托鲁"
-#   set the ko label to "토루"
-LAST	Lko	"토루"
+#   set the en label to "de Conteville"
+LAST	Len	"de Conteville"
+#   set the mul label to "de Conteville"
+LAST	Lmul	"de Conteville"
+#   set the ja label to "デ・コンテヴィレ"
+LAST	Lja	"デ・コンテヴィレ"
+#   set the zh label to "德·孔特维莱"
+LAST	Lzh	"德·孔特维莱"
+#   set the ko label to "데 콘테빌레"
+LAST	Lko	"데 콘테빌레"
+#   set the en description to "family name"
+LAST	Den	"family name"
+#   P31 instance of = Q101352
+LAST	P31	Q101352
+#   P1705 native label = mul:"de Conteville"
+LAST	P1705	mul:"de Conteville"
+#   P282 writing system = Q8229 Latin script
+LAST	P282	Q8229
+
+# de Flandre -- family, 1 bearer(s) in the batches
+# create a new item
+CREATE
+#   set the en label to "de Flandre"
+LAST	Len	"de Flandre"
+#   set the mul label to "de Flandre"
+LAST	Lmul	"de Flandre"
+#   set the ja label to "デ・フランドレ"
+LAST	Lja	"デ・フランドレ"
+#   set the zh label to "德·夫兰德雷"
+LAST	Lzh	"德·夫兰德雷"
+#   set the ko label to "데 프란드레"
+LAST	Lko	"데 프란드레"
+#   set the en description to "family name"
+LAST	Den	"family name"
+#   P31 instance of = Q101352
+LAST	P31	Q101352
+#   P1705 native label = mul:"de Flandre"
+LAST	P1705	mul:"de Flandre"
+#   P282 writing system = Q8229 Latin script
+LAST	P282	Q8229
+
+# de Guines -- family, 1 bearer(s) in the batches
+# create a new item
+CREATE
+#   set the en label to "de Guines"
+LAST	Len	"de Guines"
+#   set the mul label to "de Guines"
+LAST	Lmul	"de Guines"
+#   set the ja label to "デ・グイネス"
+LAST	Lja	"デ・グイネス"
+#   set the zh label to "德·古伊内斯"
+LAST	Lzh	"德·古伊内斯"
+#   set the ko label to "데 귀네스"
+LAST	Lko	"데 귀네스"
+#   set the en description to "family name"
+LAST	Den	"family name"
+#   P31 instance of = Q101352
+LAST	P31	Q101352
+#   P1705 native label = mul:"de Guines"
+LAST	P1705	mul:"de Guines"
+#   P282 writing system = Q8229 Latin script
+LAST	P282	Q8229
+
+# de Gévaudan-Brioude -- family, 1 bearer(s) in the batches
+# create a new item
+CREATE
+#   set the en label to "de Gévaudan-Brioude"
+LAST	Len	"de Gévaudan-Brioude"
+#   set the mul label to "de Gévaudan-Brioude"
+LAST	Lmul	"de Gévaudan-Brioude"
+#   set the ja label to "デ・ゲヴァウダンブリオウデ"
+LAST	Lja	"デ・ゲヴァウダンブリオウデ"
+#   set the zh label to "德·盖瓦乌丹布里奥乌德"
+LAST	Lzh	"德·盖瓦乌丹布里奥乌德"
+#   set the ko label to "데 게바우단브리우데"
+LAST	Lko	"데 게바우단브리우데"
+#   set the en description to "family name"
+LAST	Den	"family name"
+#   P31 instance of = Q101352
+LAST	P31	Q101352
+#   P1705 native label = mul:"de Gévaudan-Brioude"
+LAST	P1705	mul:"de Gévaudan-Brioude"
+#   P282 writing system = Q8229 Latin script
+LAST	P282	Q8229
+
+# de Mousson -- family, 1 bearer(s) in the batches
+# create a new item
+CREATE
+#   set the en label to "de Mousson"
+LAST	Len	"de Mousson"
+#   set the mul label to "de Mousson"
+LAST	Lmul	"de Mousson"
+#   set the ja label to "デ・モウソン"
+LAST	Lja	"デ・モウソン"
+#   set the zh label to "德·莫乌松"
+LAST	Lzh	"德·莫乌松"
+#   set the ko label to "데 무손"
+LAST	Lko	"데 무손"
+#   set the en description to "family name"
+LAST	Den	"family name"
+#   P31 instance of = Q101352
+LAST	P31	Q101352
+#   P1705 native label = mul:"de Mousson"
+LAST	P1705	mul:"de Mousson"
+#   P282 writing system = Q8229 Latin script
+LAST	P282	Q8229
+
+# de Poitou -- family, 1 bearer(s) in the batches
+# create a new item
+CREATE
+#   set the en label to "de Poitou"
+LAST	Len	"de Poitou"
+#   set the mul label to "de Poitou"
+LAST	Lmul	"de Poitou"
+#   set the ja label to "デ・ポワトゥー"
+LAST	Lja	"デ・ポワトゥー"
+#   set the zh label to "德·波伊托乌"
+LAST	Lzh	"德·波伊托乌"
+#   set the ko label to "데 포이투"
+LAST	Lko	"데 포이투"
+#   set the en description to "family name"
+LAST	Den	"family name"
+#   P31 instance of = Q101352
+LAST	P31	Q101352
+#   P1705 native label = mul:"de Poitou"
+LAST	P1705	mul:"de Poitou"
+#   P282 writing system = Q8229 Latin script
+LAST	P282	Q8229
+
+# de Portugal -- family, 1 bearer(s) in the batches
+# create a new item
+CREATE
+#   set the en label to "de Portugal"
+LAST	Len	"de Portugal"
+#   set the mul label to "de Portugal"
+LAST	Lmul	"de Portugal"
+#   set the ja label to "デ・ポルトゥガル"
+LAST	Lja	"デ・ポルトゥガル"
+#   set the zh label to "德·波尔图加尔"
+LAST	Lzh	"德·波尔图加尔"
+#   set the ko label to "데 포르투갈"
+LAST	Lko	"데 포르투갈"
+#   set the en description to "family name"
+LAST	Den	"family name"
+#   P31 instance of = Q101352
+LAST	P31	Q101352
+#   P1705 native label = mul:"de Portugal"
+LAST	P1705	mul:"de Portugal"
+#   P282 writing system = Q8229 Latin script
+LAST	P282	Q8229
+
+# de Saint Omer -- family, 1 bearer(s) in the batches
+# create a new item
+CREATE
+#   set the en label to "de Saint Omer"
+LAST	Len	"de Saint Omer"
+#   set the mul label to "de Saint Omer"
+LAST	Lmul	"de Saint Omer"
+#   set the ja label to "デ・セイント・オメル"
+LAST	Lja	"デ・セイント・オメル"
+#   set the zh label to "德·圣·奥梅尔"
+LAST	Lzh	"德·圣·奥梅尔"
+#   set the ko label to "데 사인트 오메르"
+LAST	Lko	"데 사인트 오메르"
+#   set the en description to "family name"
+LAST	Den	"family name"
+#   P31 instance of = Q101352
+LAST	P31	Q101352
+#   P1705 native label = mul:"de Saint Omer"
+LAST	P1705	mul:"de Saint Omer"
+#   P282 writing system = Q8229 Latin script
+LAST	P282	Q8229
+
+# de St Vaast -- family, 1 bearer(s) in the batches
+# create a new item
+CREATE
+#   set the en label to "de St Vaast"
+LAST	Len	"de St Vaast"
+#   set the mul label to "de St Vaast"
+LAST	Lmul	"de St Vaast"
+#   set the ja label to "デ・セント・ヴォースト"
+LAST	Lja	"デ・セント・ヴォースト"
+#   set the zh label to "德·圣·沃斯特"
+LAST	Lzh	"德·圣·沃斯特"
+#   set the ko label to "데 스트 바아스트"
+LAST	Lko	"데 스트 바아스트"
+#   set the en description to "family name"
+LAST	Den	"family name"
+#   P31 instance of = Q101352
+LAST	P31	Q101352
+#   P1705 native label = mul:"de St Vaast"
+LAST	P1705	mul:"de St Vaast"
+#   P282 writing system = Q8229 Latin script
+LAST	P282	Q8229
+
+# de Valèntia de Barcelona et Urgell -- family, 1 bearer(s) in the batches
+# create a new item
+CREATE
+#   set the en label to "de Valèntia de Barcelona et Urgell"
+LAST	Len	"de Valèntia de Barcelona et Urgell"
+#   set the mul label to "de Valèntia de Barcelona et Urgell"
+LAST	Lmul	"de Valèntia de Barcelona et Urgell"
+#   set the ja label to "デ・ヴァレンティア・デ・バルセロナ・エト・ウルゲル"
+LAST	Lja	"デ・ヴァレンティア・デ・バルセロナ・エト・ウルゲル"
+#   set the zh label to "德·瓦伦蒂阿·德·巴尔塞洛纳·埃特·乌尔盖尔"
+LAST	Lzh	"德·瓦伦蒂阿·德·巴尔塞洛纳·埃特·乌尔盖尔"
+#   set the ko label to "데 바렌티아 데 바르케로나 에트 우르겔"
+LAST	Lko	"데 바렌티아 데 바르케로나 에트 우르겔"
+#   set the en description to "family name"
+LAST	Den	"family name"
+#   P31 instance of = Q101352
+LAST	P31	Q101352
+#   P1705 native label = mul:"de Valèntia de Barcelona et Urgell"
+LAST	P1705	mul:"de Valèntia de Barcelona et Urgell"
+#   P282 writing system = Q8229 Latin script
+LAST	P282	Q8229
+
+# de Vaudémont -- family, 1 bearer(s) in the batches
+# create a new item
+CREATE
+#   set the en label to "de Vaudémont"
+LAST	Len	"de Vaudémont"
+#   set the mul label to "de Vaudémont"
+LAST	Lmul	"de Vaudémont"
+#   set the ja label to "デ・ヴァウデモント"
+LAST	Lja	"デ・ヴァウデモント"
+#   set the zh label to "德·瓦乌德蒙特"
+LAST	Lzh	"德·瓦乌德蒙特"
+#   set the ko label to "데 바우데몬트"
+LAST	Lko	"데 바우데몬트"
+#   set the en description to "family name"
+LAST	Den	"family name"
+#   P31 instance of = Q101352
+LAST	P31	Q101352
+#   P1705 native label = mul:"de Vaudémont"
+LAST	P1705	mul:"de Vaudémont"
+#   P282 writing system = Q8229 Latin script
+LAST	P282	Q8229
+
+# d’Amiens -- family, 1 bearer(s) in the batches
+# create a new item
+CREATE
+#   set the en label to "d’Amiens"
+LAST	Len	"d’Amiens"
+#   set the mul label to "d’Amiens"
+LAST	Lmul	"d’Amiens"
+#   set the ja label to "ドアミエンス"
+LAST	Lja	"ドアミエンス"
+#   set the zh label to "德阿米恩斯"
+LAST	Lzh	"德阿米恩斯"
+#   set the ko label to "다미엔스"
+LAST	Lko	"다미엔스"
+#   set the en description to "family name"
+LAST	Den	"family name"
+#   P31 instance of = Q101352
+LAST	P31	Q101352
+#   P1705 native label = mul:"d’Amiens"
+LAST	P1705	mul:"d’Amiens"
+#   P282 writing system = Q8229 Latin script
+LAST	P282	Q8229
+
+# inconnues -- given, 1 bearer(s) in the batches
+# create a new item
+CREATE
+#   set the en label to "inconnues"
+LAST	Len	"inconnues"
+#   set the mul label to "inconnues"
+LAST	Lmul	"inconnues"
+#   set the ja label to "インコンヌエス"
+LAST	Lja	"インコンヌエス"
+#   set the zh label to "因科努埃斯"
+LAST	Lzh	"因科努埃斯"
+#   set the ko label to "인콘눼스"
+LAST	Lko	"인콘눼스"
 #   set the en description to "given name"
 LAST	Den	"given name"
 #   P31 instance of = Q202444 given name
 LAST	P31	Q202444
-#   P1705 native label = mul:"Þóru"
-LAST	P1705	mul:"Þóru"
+#   P1705 native label = mul:"inconnues"
+LAST	P1705	mul:"inconnues"
 #   P282 writing system = Q8229 Latin script
 LAST	P282	Q8229
 
-# þórkildr -- given, 1 bearer(s) in the batches
+# ingen Gilledoman -- family, 1 bearer(s) in the batches
 # create a new item
 CREATE
-#   set the en label to "þórkildr"
-LAST	Len	"þórkildr"
-#   set the mul label to "þórkildr"
-LAST	Lmul	"þórkildr"
-#   set the ja label to "トルキルドル"
-LAST	Lja	"トルキルドル"
-#   set the zh label to "托尔基尔德尔"
-LAST	Lzh	"托尔基尔德尔"
-#   set the ko label to "토르킬드르"
-LAST	Lko	"토르킬드르"
+#   set the en label to "ingen Gilledoman"
+LAST	Len	"ingen Gilledoman"
+#   set the mul label to "ingen Gilledoman"
+LAST	Lmul	"ingen Gilledoman"
+#   set the ja label to "インゲン・ギレドマン"
+LAST	Lja	"インゲン・ギレドマン"
+#   set the zh label to "因根·吉莱多曼"
+LAST	Lzh	"因根·吉莱多曼"
+#   set the ko label to "이엔 길레도만"
+LAST	Lko	"이엔 길레도만"
+#   set the en description to "family name"
+LAST	Den	"family name"
+#   P31 instance of = Q101352
+LAST	P31	Q101352
+#   P1705 native label = mul:"ingen Gilledoman"
+LAST	P1705	mul:"ingen Gilledoman"
+#   P282 writing system = Q8229 Latin script
+LAST	P282	Q8229
+
+# maîtresses -- given, 1 bearer(s) in the batches
+# create a new item
+CREATE
+#   set the en label to "maîtresses"
+LAST	Len	"maîtresses"
+#   set the mul label to "maîtresses"
+LAST	Lmul	"maîtresses"
+#   set the ja label to "マイトレッセス"
+LAST	Lja	"マイトレッセス"
+#   set the zh label to "马伊特雷塞斯"
+LAST	Lzh	"马伊特雷塞斯"
+#   set the ko label to "마이트레세스"
+LAST	Lko	"마이트레세스"
 #   set the en description to "given name"
 LAST	Den	"given name"
 #   P31 instance of = Q202444 given name
 LAST	P31	Q202444
-#   P1705 native label = mul:"þórkildr"
-LAST	P1705	mul:"þórkildr"
+#   P1705 native label = mul:"maîtresses"
+LAST	P1705	mul:"maîtresses"
 #   P282 writing system = Q8229 Latin script
 LAST	P282	Q8229
 
-# 5572 more name items are needed and wait for a later
-# run -- 40 a day is the cap, not a limit of the data:
-#   Laurentii (patronymic), 13 bearer(s)
-#   Cronhielm af Hakunge (family), 12 bearer(s)
-#   Sør Kolnes (family), 9 bearer(s)
-#   Hamilton af Hageby (family), 7 bearer(s)
-#   Wachtmeister af Björkö (family), 7 bearer(s)
-#   Dimberg (family), 6 bearer(s)
-#   Dokken (family), 6 bearer(s)
-#   Magni (patronymic), 6 bearer(s)
-#   Wrangel af Sage och Waschel (family), 6 bearer(s)
-#   de Cambrai (family), 6 bearer(s)
-#   Ådneson (patronymic), 5 bearer(s)
-#   Bohemia (family), 5 bearer(s)
-#   ... and 5560 more
+# van Antoing -- family, 1 bearer(s) in the batches
+# create a new item
+CREATE
+#   set the en label to "van Antoing"
+LAST	Len	"van Antoing"
+#   set the mul label to "van Antoing"
+LAST	Lmul	"van Antoing"
+#   set the ja label to "ヴァン・アントイング"
+LAST	Lja	"ヴァン・アントイング"
+#   set the zh label to "万·安托因"
+LAST	Lzh	"万·安托因"
+#   set the ko label to "반 안토잉"
+LAST	Lko	"반 안토잉"
+#   set the en description to "family name"
+LAST	Den	"family name"
+#   P31 instance of = Q101352
+LAST	P31	Q101352
+#   P1705 native label = mul:"van Antoing"
+LAST	P1705	mul:"van Antoing"
+#   P282 writing system = Q8229 Latin script
+LAST	P282	Q8229
+
+# Ælflæda -- given, 1 bearer(s) in the batches
+# create a new item
+CREATE
+#   set the en label to "Ælflæda"
+LAST	Len	"Ælflæda"
+#   set the mul label to "Ælflæda"
+LAST	Lmul	"Ælflæda"
+#   set the ja label to "エルフレダ"
+LAST	Lja	"エルフレダ"
+#   set the zh label to "埃尔夫莱达"
+LAST	Lzh	"埃尔夫莱达"
+#   set the ko label to "앨프래다"
+LAST	Lko	"앨프래다"
+#   set the en description to "given name"
+LAST	Den	"given name"
+#   P31 instance of = Q202444 given name
+LAST	P31	Q202444
+#   P1705 native label = mul:"Ælflæda"
+LAST	P1705	mul:"Ælflæda"
+#   P282 writing system = Q8229 Latin script
+LAST	P282	Q8229
 
