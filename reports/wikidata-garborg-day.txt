@@ -934,7 +934,7 @@ LAST	P1705	mul:"Ælflæda"
 #   P282 writing system = Q8229 Latin script
 LAST	P282	Q8229
 
-# ▶ THE OTHER INDIVIDUALS, ONE AT A TIME: 1 people, each followed by up to 8 edits on items that already exist (1 relationship statements, 0 pairs sent both ways together; 7 properties)
+# ▶ THE OTHER INDIVIDUALS, ONE AT A TIME: 3 people, each followed by up to 3 edits on items that already exist (1 relationship statements, 0 pairs sent both ways together; 6 properties)
 
 # create a new item
 CREATE
@@ -972,17 +972,77 @@ LAST	P735	Q2235472
 LAST	P734	Q16479600
 Q142339698	P26	LAST	S2600	"6000000148776599526"
 Q142339698	P40	Q142340143	S2600	"6000000148776599553"
-#   add a mul alias "Henry Moone"
-Q142338127	Amul	"Henry Moone"
 #   Q142338033 Robert Moone: P735 given name = Q4927937 Robert
 Q142338033	P735	Q4927937
 #   Q142338127 Henry Moone: P735 given name = Q1158477
 Q142338127	P735	Q1158477
+
+# create a new item
+CREATE
+#   set the en label to "John Prescott"
+LAST	Len	"John Prescott"
+#   set the en description to "1879 Chorley, Lancashire, England, United Kingdom - 19 Feb 1879 Chorley, Lancashire, England, United Kingdom"
+LAST	Den	"1879 Chorley, Lancashire, England, United Kingdom - 19 Feb 1879 Chorley, Lancashire, England, United Kingdom"
+#   set the mul label to "John Prescott"
+LAST	Lmul	"John Prescott"
+#   set the ja label to "ジョン・プレスコット"
+LAST	Lja	"ジョン・プレスコット"
+#   set the zh label to "约翰·普雷斯科特"
+LAST	Lzh	"约翰·普雷斯科特"
+#   set the ko label to "존 프레스코트"
+LAST	Lko	"존 프레스코트"
+#   P31 instance of = Q5 human
+LAST	P31	Q5
+#   P21 sex or gender = Q6581097 male
+LAST	P21	Q6581097
+#   P2600 Geni.com profile ID = 6000000148776599234 John Prescott, qualified P1810 subject named as John Prescott
+LAST	P2600	"6000000148776599234"	P1810	"John Prescott"
+#   P569 date of birth = +1879-00-00T00:00:00Z/9
+LAST	P569	+1879-00-00T00:00:00Z/9	S2600	"6000000148776599234"
+#   P570 date of death = +1879-02-19T00:00:00Z/11
+LAST	P570	+1879-02-19T00:00:00Z/11	S2600	"6000000148776599234"
+#   P25 mother = Q142340143 Elizabeth Moon
+LAST	P25	Q142340143	S2600	"6000000148776599234"
+#   Q142340143 Elizabeth Moon: P40 child = the item just created
+#   the item just created: P735 given name = Q4925477 John
+LAST	P735	Q4925477
 #   Q142340143 Elizabeth Moon: P735 given name = Q385468 Elizabeth
+Q142340143	P40	LAST	S2600	"6000000148776599234"
 Q142340143	P735	Q385468
 #   P734 family name = Q16877383 Moon
 Q142340143	P734	Q16877383
 #   Q142339698 John Moon: P735 given name = Q4925477 John
 Q142339698	P735	Q4925477
+
+# create a new item
+CREATE
+#   set the en label to "Joseph Prescott"
+LAST	Len	"Joseph Prescott"
+#   set the en description to "1854 Wheelton, Lancashire, England - 11 Apr 1930 South Hill, Chorley, Lancashire, England"
+LAST	Den	"1854 Wheelton, Lancashire, England - 11 Apr 1930 South Hill, Chorley, Lancashire, England"
+#   set the mul label to "Joseph Prescott"
+LAST	Lmul	"Joseph Prescott"
+#   set the ja label to "ジョーゼフ・プレスコット"
+LAST	Lja	"ジョーゼフ・プレスコット"
+#   set the zh label to "约瑟夫·普雷斯科特"
+LAST	Lzh	"约瑟夫·普雷斯科特"
+#   set the ko label to "조세프 프레스코트"
+LAST	Lko	"조세프 프레스코트"
+#   P31 instance of = Q5 human
+LAST	P31	Q5
+#   P21 sex or gender = Q6581097 male
+LAST	P21	Q6581097
+#   P2600 Geni.com profile ID = 6000000148776564470 Joseph Prescott, qualified P1810 subject named as Joseph Prescott
+LAST	P2600	"6000000148776564470"	P1810	"Joseph Prescott"
+#   P569 date of birth = +1854-00-00T00:00:00Z/9
+LAST	P569	+1854-00-00T00:00:00Z/9	S2600	"6000000148776564470"
+#   P570 date of death = +1930-04-11T00:00:00Z/11
+LAST	P570	+1930-04-11T00:00:00Z/11	S2600	"6000000148776564470"
+#   P26 spouse = Q142340143 Elizabeth Moon
+LAST	P26	Q142340143	S2600	"6000000148776564470"
+#   Q142340143 Elizabeth Moon: P26 spouse = the item just created
+#   the item just created: P735 given name = Q15297160 Joseph
+LAST	P735	Q15297160
 #   P734 family name = Q16877383 Moon
+Q142340143	P26	LAST	S2600	"6000000148776564470"
 Q142339698	P734	Q16877383
