@@ -639228,6 +639228,61 @@
       "snaktype": "value"
      },
      "rank": "normal",
+     "references": [
+      {
+       "hash": "8d3f2b52e9588552595bdb4ba3cda5e6c38ed287",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000144077151851"
+          },
+          "hash": "a838103f8f7ecb3fc50cb505b3298d57e7ce4e6d",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ],
+        "P2889": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "LDY2-VHZ"
+          },
+          "hash": "f13da3dd29292390d0e0316456dd817729a5d813",
+          "property": "P2889",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600",
+        "P2889"
+       ]
+      },
+      {
+       "hash": "cafe606cb31dbff5ca53e5b087a077ab78dc3e2a",
+       "snaks": {
+        "P2889": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "LD37-3D6"
+          },
+          "hash": "5459c1a65deb81f85907c22fadb48c0c71fa18f6",
+          "property": "P2889",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2889"
+       ]
+      }
+     ],
      "type": "statement"
     }
    ],
@@ -639379,12 +639434,372 @@
     "value": "亨利·穆恩"
    }
   },
-  "lastrevid": 2576294859,
-  "modified": "2026-11-30T08:47:46Z",
+  "lastrevid": 2576313632,
+  "modified": "2026-11-30T10:26:09Z",
   "ns": 0,
   "pageid": 135972105,
   "sitelinks": {},
   "title": "Q142338127",
+  "type": "item"
+ },
+ "Q142340143": {
+  "aliases": {},
+  "claims": {
+   "P21": [
+    {
+     "id": "Q142340143$A7AF95ED-BB19-4E4D-B4C1-47E279199E30",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q6581072",
+        "numeric-id": 6581072
+       }
+      },
+      "hash": "5760796ff6ebc63aae12cdcbf509b07ebf0bd201",
+      "property": "P21",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "87c56e569982e4eb716767d99349a12972416a19",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000148776564425"
+          },
+          "hash": "a755725d7e0e9e2f3f3d9a0987713af950fe0701",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ],
+        "P2889": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "LDHS-WTQ"
+          },
+          "hash": "9c342f61cde41a8cc00e0ce179981755d01b07f1",
+          "property": "P2889",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600",
+        "P2889"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
+   "P22": [
+    {
+     "id": "Q142340143$86AE8586-2C39-4FD4-9E52-EE416F6E83C8",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142339698",
+        "numeric-id": 142339698
+       }
+      },
+      "hash": "3789456fd60e57501123f32f86aeca39c2b41c8f",
+      "property": "P22",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "87c56e569982e4eb716767d99349a12972416a19",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000148776564425"
+          },
+          "hash": "a755725d7e0e9e2f3f3d9a0987713af950fe0701",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ],
+        "P2889": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "LDHS-WTQ"
+          },
+          "hash": "9c342f61cde41a8cc00e0ce179981755d01b07f1",
+          "property": "P2889",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600",
+        "P2889"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
+   "P2600": [
+    {
+     "id": "Q142340143$39FC5071-AA7C-48E2-B53E-8F2D1CC45E56",
+     "mainsnak": {
+      "datatype": "external-id",
+      "datavalue": {
+       "type": "string",
+       "value": "6000000148776564425"
+      },
+      "hash": "a755725d7e0e9e2f3f3d9a0987713af950fe0701",
+      "property": "P2600",
+      "snaktype": "value"
+     },
+     "qualifiers": {
+      "P1810": [
+       {
+        "datatype": "string",
+        "datavalue": {
+         "type": "string",
+         "value": "Elizabeth Moon"
+        },
+        "hash": "4433afd8285147a113d13ca20dc0fe2c88a3bad6",
+        "property": "P1810",
+        "snaktype": "value"
+       }
+      ]
+     },
+     "qualifiers-order": [
+      "P1810"
+     ],
+     "rank": "normal",
+     "type": "statement"
+    }
+   ],
+   "P2889": [
+    {
+     "id": "Q142340143$712C63C8-0DEC-400C-83A3-074260A44FB9",
+     "mainsnak": {
+      "datatype": "external-id",
+      "datavalue": {
+       "type": "string",
+       "value": "LDHS-WTQ"
+      },
+      "hash": "9c342f61cde41a8cc00e0ce179981755d01b07f1",
+      "property": "P2889",
+      "snaktype": "value"
+     },
+     "qualifiers": {
+      "P1810": [
+       {
+        "datatype": "string",
+        "datavalue": {
+         "type": "string",
+         "value": "Elizabeth Moon"
+        },
+        "hash": "4433afd8285147a113d13ca20dc0fe2c88a3bad6",
+        "property": "P1810",
+        "snaktype": "value"
+       }
+      ]
+     },
+     "qualifiers-order": [
+      "P1810"
+     ],
+     "rank": "normal",
+     "type": "statement"
+    }
+   ],
+   "P31": [
+    {
+     "id": "Q142340143$18B3DB7B-05F2-44AC-90DE-76FB29471904",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q5",
+        "numeric-id": 5
+       }
+      },
+      "hash": "ad7d38a03cdd40cdc373de0dc4e7b7fcbccb31d9",
+      "property": "P31",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "type": "statement"
+    }
+   ],
+   "P569": [
+    {
+     "id": "Q142340143$3E6406CE-B228-412F-9416-BEB3690762CD",
+     "mainsnak": {
+      "datatype": "time",
+      "datavalue": {
+       "type": "time",
+       "value": {
+        "after": 0,
+        "before": 0,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+        "precision": 9,
+        "time": "+1856-00-00T00:00:00Z",
+        "timezone": 0
+       }
+      },
+      "hash": "1f476b4a87200ff2e7c5fd5f9fa27095a75ae377",
+      "property": "P569",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "87c56e569982e4eb716767d99349a12972416a19",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000148776564425"
+          },
+          "hash": "a755725d7e0e9e2f3f3d9a0987713af950fe0701",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ],
+        "P2889": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "LDHS-WTQ"
+          },
+          "hash": "9c342f61cde41a8cc00e0ce179981755d01b07f1",
+          "property": "P2889",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600",
+        "P2889"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
+   "P570": [
+    {
+     "id": "Q142340143$BAAA354A-DA5A-4203-A9F5-417F3160663A",
+     "mainsnak": {
+      "datatype": "time",
+      "datavalue": {
+       "type": "time",
+       "value": {
+        "after": 0,
+        "before": 0,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+        "precision": 9,
+        "time": "+1935-00-00T00:00:00Z",
+        "timezone": 0
+       }
+      },
+      "hash": "16e8c07c53539cca902966d7f400e75d2779fc81",
+      "property": "P570",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "87c56e569982e4eb716767d99349a12972416a19",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000148776564425"
+          },
+          "hash": "a755725d7e0e9e2f3f3d9a0987713af950fe0701",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ],
+        "P2889": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "LDHS-WTQ"
+          },
+          "hash": "9c342f61cde41a8cc00e0ce179981755d01b07f1",
+          "property": "P2889",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600",
+        "P2889"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ]
+  },
+  "descriptions": {
+   "en": {
+    "language": "en",
+    "value": "17 May 1856 Daisy Hill Farm, Euxton, Lancashire, England, United Kingdom - 26 Jun 1935 Stoney Cottages, 147 Town Lane, Whittle-le-Woods, Lancashire, England, United Kingdom"
+   }
+  },
+  "id": "Q142340143",
+  "labels": {
+   "en": {
+    "language": "en",
+    "value": "Elizabeth Moon"
+   },
+   "ja": {
+    "language": "ja",
+    "value": "エリザベス・ムーン"
+   },
+   "ko": {
+    "language": "ko",
+    "value": "에리자베트 문"
+   },
+   "mul": {
+    "language": "mul",
+    "value": "Elizabeth Moon"
+   },
+   "zh": {
+    "language": "zh",
+    "value": "伊丽莎白·穆恩"
+   }
+  },
+  "lastrevid": 2576313714,
+  "modified": "2026-11-30T10:26:51Z",
+  "ns": 0,
+  "pageid": 135974300,
+  "sitelinks": {},
+  "title": "Q142340143",
   "type": "item"
  },
  "Q14351935": {

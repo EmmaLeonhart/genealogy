@@ -934,52 +934,11 @@ LAST	P1705	mul:"Ælflæda"
 #   P282 writing system = Q8229 Latin script
 LAST	P282	Q8229
 
-# ▶ THE OTHER INDIVIDUALS, ONE AT A TIME: 2 people, each followed by up to 3 edits on items that already exist (0 relationship statements, 0 pairs sent both ways together; 5 properties)
+# ▶ THE OTHER INDIVIDUALS, ONE AT A TIME: 1 people, each followed by up to 8 edits on items that already exist (1 relationship statements, 0 pairs sent both ways together; 7 properties)
 
 # create a new item
 CREATE
-#   the item just created: set the en label to "Elizabeth Moon"
-LAST	Len	"Elizabeth Moon"
-#   set the en description to "17 May 1856 Euxton, Lancashire, England - 26 Jun 1935 Wheelton, Lancashire, England"
-LAST	Den	"17 May 1856 Euxton, Lancashire, England - 26 Jun 1935 Wheelton, Lancashire, England"
-#   set the mul label to "Elizabeth Moon"
-LAST	Lmul	"Elizabeth Moon"
-#   set the ja label to "エリザベス・ムーン"
-LAST	Lja	"エリザベス・ムーン"
-#   set the zh label to "伊丽莎白·穆恩"
-LAST	Lzh	"伊丽莎白·穆恩"
-#   set the ko label to "에리자베트 문"
-LAST	Lko	"에리자베트 문"
-#   P31 instance of = Q5 human
-LAST	P31	Q5
-#   P21 sex or gender = Q6581072 female
-LAST	P21	Q6581072
-#   P2600 Geni.com profile ID = 6000000148776564425 Elizabeth Moon, qualified P1810 subject named as Elizabeth Moon
-LAST	P2600	"6000000148776564425"	P1810	"Elizabeth Moon"
-#   P569 date of birth = +1856-05-17T00:00:00Z/11
-LAST	P569	+1856-05-17T00:00:00Z/11	S2600	"6000000148776564425"
-#   P570 date of death = +1935-06-26T00:00:00Z/11
-LAST	P570	+1935-06-26T00:00:00Z/11	S2600	"6000000148776564425"
-#   P22 father = Q142339698 John Moon
-LAST	P22	Q142339698	S2600	"6000000148776564425"
-#   Q142339698 John Moon: P40 child = the item just created
-#   the item just created: P735 given name = Q385468 Elizabeth
-LAST	P735	Q385468
-#   P734 family name = Q16877383 Moon
-LAST	P734	Q16877383
-#   add a mul alias "Elizabeth Prescott"
-LAST	Amul	"Elizabeth Prescott"
-#   add a mul alias "Henry Moone"
-Q142339698	P40	LAST	S2600	"6000000148776564425"
-Q142338127	Amul	"Henry Moone"
-#   Q142338033 Robert Moone: P735 given name = Q4927937 Robert
-Q142338033	P735	Q4927937
-#   Q142338127 Henry Moone: P735 given name = Q1158477
-Q142338127	P735	Q1158477
-
-# create a new item
-CREATE
-#   set the en label to "Ellen Barrow"
+#   the item just created: set the en label to "Ellen Barrow"
 LAST	Len	"Ellen Barrow"
 #   set the en description to "3 Nov 1812 Westby-in-the-Fylde, Lancashire, England - 1891 Chorley, Lancashire"
 LAST	Den	"3 Nov 1812 Westby-in-the-Fylde, Lancashire, England - 1891 Chorley, Lancashire"
@@ -1003,13 +962,27 @@ LAST	P569	+1812-11-03T00:00:00Z/11	S2600	"6000000148776599526"
 LAST	P570	+1891-00-00T00:00:00Z/9	S2600	"6000000148776599526"
 #   P26 spouse = Q142339698 John Moon
 LAST	P26	Q142339698	S2600	"6000000148776599526"
+#   P40 child = Q142340143 Elizabeth Moon
+LAST	P40	Q142340143	S2600	"6000000148776599526"
 #   Q142339698 John Moon: P26 spouse = the item just created
+#   Q142340143 Elizabeth Moon: P25 mother = the item just created
 #   the item just created: P735 given name = Q2235472 Ellen
 LAST	P735	Q2235472
 #   P734 family name = Q16479600 Barrow
 LAST	P734	Q16479600
-#   Q142339698 John Moon: P735 given name = Q4925477 John
 Q142339698	P26	LAST	S2600	"6000000148776599526"
+Q142339698	P40	Q142340143	S2600	"6000000148776599553"
+#   add a mul alias "Henry Moone"
+Q142338127	Amul	"Henry Moone"
+#   Q142338033 Robert Moone: P735 given name = Q4927937 Robert
+Q142338033	P735	Q4927937
+#   Q142338127 Henry Moone: P735 given name = Q1158477
+Q142338127	P735	Q1158477
+#   Q142340143 Elizabeth Moon: P735 given name = Q385468 Elizabeth
+Q142340143	P735	Q385468
+#   P734 family name = Q16877383 Moon
+Q142340143	P734	Q16877383
+#   Q142339698 John Moon: P735 given name = Q4925477 John
 Q142339698	P735	Q4925477
 #   P734 family name = Q16877383 Moon
 Q142339698	P734	Q16877383
