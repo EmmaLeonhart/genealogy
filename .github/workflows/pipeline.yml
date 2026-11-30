@@ -954,7 +954,10 @@ jobs:
           fi
           sha=$(gh api "repos/${GITHUB_REPOSITORY}/commits?path=reports/wikidata-garborg-day-manual.txt&per_page=1" --jq '.[0].sha')
           echo "watching for Geni $geni (batch $sha)"
-          gh workflow run ring-watch.yml --repo "$GITHUB_REPOSITORY" --ref main -f geni="$geni" -f batch_sha="$sha"
+          # ring-watch.yml is disabled since the scale-back (2026-10-08); its refusal failed every run's last step
+          # (46236428853, 46314139492). Not a failure of the run.
+          gh workflow run ring-watch.yml --repo "$GITHUB_REPOSITORY" --ref main -f geni="$geni" -f batch_sha="$sha" \
+            || echo "ring-watch.yml is disabled (the scale-back of 2026-10-08): no watcher started"
 
       - name: Open the issue
         if: ${{ !inputs.batch_only }}

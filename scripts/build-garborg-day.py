@@ -8137,6 +8137,13 @@ def main():
                                        set(any_wikidata_item) | {
                                            g for g, v in known_pair.items()
                                            if not set(str(v[1]).split(";")) <= INFERRED_SOURCES})
+        # ⛔ **NO PRIORITY ANCESTOR RING WHILE THE MOON WORK IS THE ONLY PART (2026-11-30).** Run 46314139492
+        # composed 6 people from the Moon universe and then this ring added 500 more from the old
+        # PRIORITY_ANCESTOR_SEEDS (Scandinavian lines, none on the Moon work). Emma, 2026-11-28: "All of the Moon
+        # people that we created, they are our only entry points." The ring comes back when ONLY_ENTRY_POINTS is None.
+        if ledgers.ONLY_ENTRY_POINTS:
+            print(f"priority ancestor ring: {len(_ring)} on the boundary, none taken (Moon entry points only)")
+            _ring = {}
         # ⛔ **AT MOST `RING_CAP` RING PEOPLE A RUN. Ruled 2026-10-02 (Emma):** *"We're going to
         # cap out the ring"*, 500 a run; the rings are capped, not stopped. One batch on
         # 2026-10-02 held 1,275 once the locality gate stopped holding ring people back. The
