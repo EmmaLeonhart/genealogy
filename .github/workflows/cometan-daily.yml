@@ -34,6 +34,7 @@ jobs:
           filter: blob:none
           sparse-checkout: |
             /scripts/
+            /src/
             /reports/garborg-name-transliterations.tsv
             /reports/entry-points-moon.tsv
             /targets/brandon-reese-taylor
@@ -47,6 +48,8 @@ jobs:
           python-version: "3.13"
 
       - name: Rebuild the batch
+        env:
+          PYTHONPATH: src   # genimerge, for the main pipeline's label code (build-garborg-day.py)
         run: python scripts/cometan/chain_quickstatements.py
 
       - name: Commit what changed
