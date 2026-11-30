@@ -255,11 +255,11 @@ for qid, label_, pre, y, why in TARGETS:
                                                             f"{r} is {anc[prev]['name']} ({known[prev]})",
                                   PROP.get(rel(prev, i)))   # i's relation to prev, stated on prev
         break
-    # once the chain is created down to the living gap, link Cometan to the nearest dead ancestor on it
-    if stop is not None and stop > 0 and chain[stop - 1] in known:
-        anc_q = known[chain[stop - 1]]
-        batch += [f"# {label_} chain: living gap after {anc[chain[stop - 1]]['name']}; Cometan linked as a relative",
-                  f"{COMETAN_QID}\tP1038\t{anc_q}"]
+    # ⛔ NOTHING IS EVER WRITTEN ONTO COMETAN'S OWN ITEM (Emma, 2026-11-30). Until then a chain that reached the living
+    # gap linked Cometan to its nearest dead ancestor with P1038 "relative"; it put William Warbrick (Q142338030) on him
+    # at 2026-11-29 19:35 UTC. Her words: "totally not cool, a high risk to Cometan"; "random-ass connection for no
+    # goddamn reason". The chain stops at the living gap and Cometan's item is left alone; the claim is removed by the
+    # line at the top of the batch (reports/wikidata-corrections.txt).
 
 with open(f"{OUT}/chains.tsv", "w", encoding="utf-8", newline="\n") as fh:
     w = csv.DictWriter(fh, fieldnames=list(plan[0]), delimiter="\t")
@@ -270,6 +270,8 @@ with open(LEDGER, "a", encoding="utf-8", newline="\n") as fh:
     for row in new_ledger:
         fh.write("\t".join(row) + "\n")
 back = list(dict.fromkeys(back))
+# Nothing in the batch may touch Cometan's item, whatever produced it (a back-link, a citation): only removals.
+back = [l for l in back if not l.startswith(COMETAN_QID + "\t")]
 
 # ---- the backfill on the Moon items that already exist (Emma, 2026-11-29) ------------------------------------------
 # "You need to backfill so much on the individuals that we created. They all need their multi-language labels, their
@@ -341,6 +343,9 @@ open(fix, "w", encoding="utf-8", newline="\n").write("".join(l + "\n" for l in t
 back, back_done = still_to_do(back)
 backfill, backfill_done = still_to_do(backfill)
 ring, ring_done = still_to_do(ring)
+# The guard on Cometan's item, at the last moment: no line whose subject is his item goes out, except a removal.
+backfill = [l for l in backfill if not l.startswith(COMETAN_QID + "\t")]
+ring = [l for l in ring if not l.startswith(COMETAN_QID + "\t")]
 open("reports/wikidata-cometan-day.txt", "w", encoding="utf-8", newline="\n").write(
     "\n".join(top + backfill + back + ring) + "\n")
 print(f"{len(backfill)} backfill lines on the {len(moon)} Moon items ({backfill_done} done)")
