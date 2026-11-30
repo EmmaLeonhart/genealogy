@@ -63,8 +63,12 @@ def _claims(e, prop, value):
 
 
 def _cited(claim, sprop, sval):
+    # QuickStatements writes a source as S2889; Wikidata keys the reference snak as P2889. Until 2026-11-30 this looked
+    # up "S2889", found nothing, and so kept every cited line as not done (Emma, 2026-11-29: corrections "that have
+    # really, really long been done").
+    pprop = "P" + sprop[1:] if sprop.startswith("S") else sprop
     for r in claim.get("references", []):
-        for s in r.get("snaks", {}).get(sprop, []):
+        for s in r.get("snaks", {}).get(pprop, []):
             if s.get("datavalue", {}).get("value") == sval:
                 return True
     return False
@@ -72,6 +76,7 @@ def _cited(claim, sprop, sval):
 
 STMT = re.compile(r'^(-?)(Q\d+)\t(P\d+)\t(Q\d+)((?:\tS\d+\t"[^"]*")*)\s*$')
 TERM = re.compile(r'^(Q\d+)\t([LD])([a-z-]+)\t"(.*)"\s*$')
+VAL = re.compile(r'^(Q\d+)\t(P\d+)\t("[^"]*"|[+-]\d{4,}-\d\d-\d\dT00:00:00Z/\d+)((?:\t[PS]\d+\t"[^"]*")*)\s*$')
 BACK = re.compile(r"^Q\d+\tP\d+\tLAST(?:\t.*)?\s*$")   # a block's back-link, with or without its sources
 SRC = re.compile(r'\t(S\d+)\t"([^"]*)"')
 
@@ -94,7 +99,7 @@ def still_to_do(lines):
     units = blocks([l for l in lines if l.strip()])
     qids = set()
     for u in units:
-        m = STMT.match(u[0]) or TERM.match(u[0])
+        m = STMT.match(u[0]) or TERM.match(u[0]) or VAL.match(u[0])
         if m:
             qids.update(re.findall(r"Q\d+", u[0]))
     ent = fetch(qids)
@@ -114,6 +119,23 @@ def still_to_do(lines):
                     done = not hits
                 else:
                     done = bool(hits) and all(any(_cited(c, s, v) for c in hits) for s, v in SRC.findall(refs))
+        elif (m := VAL.match(l)):   # a string or a date value, with qualifiers and sources (the Moon backfill)
+            a, p, val, rest = m.groups()
+            if a in ent:
+                if val.startswith('"'):
+                    want = val[1:-1]
+                    hits = [c for c in ent[a].get("claims", {}).get(p, [])
+                            if c.get("mainsnak", {}).get("datavalue", {}).get("value") == want]
+                else:
+                    t, prec = val.split("/")
+                    hits = [c for c in ent[a].get("claims", {}).get(p, [])
+                            if (dv := c.get("mainsnak", {}).get("datavalue", {}).get("value") or {})
+                            and isinstance(dv, dict) and dv.get("time") == t and str(dv.get("precision")) == prec]
+                quals = re.findall(r'\t(P\d+)\t"([^"]*)"', rest)
+                done = bool(hits) and all(
+                    any(any(q.get("datavalue", {}).get("value") == v for q in (c.get("qualifiers") or {}).get(qp, []))
+                        for c in hits) for qp, v in quals) and \
+                    all(any(_cited(c, s, v) for c in hits) for s, v in SRC.findall(rest))
         elif (m := TERM.match(l)):
             q, kind, lang, text = m.groups()
             if q in ent:
