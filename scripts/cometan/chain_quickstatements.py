@@ -292,18 +292,13 @@ def wd_value(dv):
     return None
 
 backfill = []
-for k in range(0, len(moon), 50):
-    q = urllib.parse.urlencode({"action": "wbgetentities", "ids": "|".join(moon[k:k + 50]), "props": "labels|claims",
-                                "format": "json"})
-    try:
-        ents = json.load(urllib.request.urlopen(urllib.request.Request(
-            f"https://www.wikidata.org/w/api.php?{q}", headers=UA), timeout=60)).get("entities", {})
-    except Exception as e:
-        print(f"backfill: lookup failed ({e}); no backfill this run")
-        ents = {}
-    time.sleep(1)
+# still_to_do's reader: it reads a refused chunk again after 5, 20 and 60 s (a plain read got HTTP 429 on 2026-11-30).
+_fetch = runpy.run_path("scripts/still_to_do.py")["fetch"]
+if True:
+    ents = _fetch(moon)
+    print(f"backfill: {len(ents)} of {len(moon)} Moon items read")
     for qid, e in ents.items():
-        if "missing" in e or "redirects" in e:
+        if "redirects" in e:
             continue
         labels, claims = e.get("labels", {}), e.get("claims", {})
         a = anc_of.get(qid)
