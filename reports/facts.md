@@ -3,20 +3,20 @@
 Plan items 3 and 4. Occupation is string work, and so are birthplace,
 birth date, death date, death place, burial date and burial place.
 
-One row per person in `reports/derived-facts.csv` — **2,340,804 people**, 
-of whom 123,873 carry a Wikidata item.
+One row per person in `reports/derived-facts.csv` — **42,488 people**, 
+of whom 2,638 carry a Wikidata item.
 
 ## What is actually present
 
 | field | people | share |
 | --- | ---: | ---: |
-| sex | 2,335,063 | 99.8% |
-| occupation | 205,473 | 8.8% |
-| birth date | 1,408,122 | 60.2% |
+| sex | 39,922 | 94.0% |
+| occupation | 46 | 0.1% |
+| birth date | 37,071 | 87.3% |
 | birth place | 0 | 0.0% |
-| death date | 1,125,317 | 48.1% |
+| death date | 24,201 | 57.0% |
 | death place | 0 | 0.0% |
-| burial date | 125,688 | 5.4% |
+| burial date | 5,511 | 13.0% |
 | burial place | 0 | 0.0% |
 
 ## Addresses, kept as text
@@ -48,27 +48,25 @@ this is ingestion.
 
 ## Dates the grammar could not read
 
-**12,173 date values**, 7,720 distinct, parsed to no year. They keep their raw
+**13 date values**, 13 distinct, parsed to no year. They keep their raw
 text in the CSV rather than being dropped — a date we cannot read must not
 become a date we guessed.
 
 | raw value | times |
 | --- | ---: |
-| `about 1670` | 32 |
-| `ABT 199 B.C.` | 27 |
-| `about 1650` | 25 |
-| `2179 B.C.` | 25 |
-| `about 1680` | 24 |
-| `1 MAR 1948 B.C.` | 23 |
-| `about 1700` | 21 |
-| `49 B.C.` | 21 |
-| `ABT 399 B.C.` | 20 |
-| `99 B.C.` | 20 |
-| `14 B.C.` | 20 |
-| `39 B.C.` | 19 |
-| `about 1660` | 19 |
-| `ABT 149 B.C.` | 18 |
-| `about 1300` | 18 |
+| `ABT 1054 B.C.` | 1 |
+| `ABT 1079 B.C.` | 1 |
+| `13 DEC 40 B.C.` | 1 |
+| `13 JUL 13 B.C.` | 1 |
+| `1280 B.C.` | 1 |
+| `BET 1272 B.C. AND 1216 B.C.` | 1 |
+| `ABT 1160 B.C.` | 1 |
+| `ABT 1140 B.C.` | 1 |
+| `1282 B.C.` | 1 |
+| `1274 B.C.` | 1 |
+| `1200 B.C.` | 1 |
+| `ABT 1083 B.C.` | 1 |
+| `BET 1061 B.C. AND 1006 B.C.` | 1 |
 
 `reports/impossible-years.md` has the full account of these: bare modifiers with
 no operand, and cosmological years in the hundreds of millions belonging to

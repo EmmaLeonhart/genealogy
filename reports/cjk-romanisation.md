@@ -2,21 +2,15 @@
 
 Built by `scripts/build-cjk-romanisation.py`. **Nothing is transliterated** — every reading is read off a Wikidata name item that carries both the Han form and the Latin form, so it is a published reading of that character *as a name*.
 
-- people with a CJK name and no Latin label: **49,506**
-- culture settled: **47,824**
-- romanised: **20,613** — zh **20,377**, ko **0**, ja **236**
+- people with a CJK name and no Latin label: **0**
+- culture settled: **0**
+- romanised: **0** — zh **0**, ko **0**, ja **0**
 
 ## How culture was settled, in the specified order of evidence
 
 | evidence | people |
 | --- | ---: |
-| neighbours' script | 32,499 |
-| a Chinese clan seat (郡望) | 11,911 |
-| unclassified | 1,764 |
-| a Japanese given-name ending | 1,048 |
-| a simplified-only Chinese character | 416 |
-| a character that exists only in Japanese | 186 |
-| **total** | **47,824** |
+| **total** | **0** |
 
 ## Japanese is separated on purpose
 
