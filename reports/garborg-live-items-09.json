@@ -11789,6 +11789,10 @@
     "language": "id",
     "value": "Aminah binti Affan"
    },
+   "ks": {
+    "language": "ks",
+    "value": "آمِنہ بِنٛت عَفان"
+   },
    "nl": {
     "language": "nl",
     "value": "Aminah bint Affan"
@@ -11798,8 +11802,8 @@
     "value": "Amna bint Affan"
    }
   },
-  "lastrevid": 2547191190,
-  "modified": "2026-09-17T23:47:18Z",
+  "lastrevid": 2576049124,
+  "modified": "2026-11-29T12:16:01Z",
   "ns": 0,
   "pageid": 102102804,
   "sitelinks": {
@@ -56224,6 +56228,12 @@
      "language": "be-tarask",
      "value": "Марцін Янавіч Хршчановіч"
     }
+   ],
+   "pl": [
+    {
+     "language": "pl",
+     "value": "Marcin Chrszczonowicz"
+    }
    ]
   },
   "claims": {
@@ -56462,7 +56472,7 @@
       "snaktype": "value"
      },
      "qualifiers": {
-      "P1326": [
+      "P12506": [
        {
         "datatype": "time",
         "datavalue": {
@@ -56476,8 +56486,24 @@
           "timezone": 0
          }
         },
-        "hash": "3c3684ff172945e0a6a9e431a61d41c970546802",
-        "property": "P1326",
+        "hash": "f566f314af60d2fa17815da381751c03dd6f5322",
+        "property": "P12506",
+        "snaktype": "value"
+       }
+      ],
+      "P1365": [
+       {
+        "datatype": "wikibase-item",
+        "datavalue": {
+         "type": "wikibase-entityid",
+         "value": {
+          "entity-type": "item",
+          "id": "Q52990899",
+          "numeric-id": 52990899
+         }
+        },
+        "hash": "332ee009ca3772b78b8130c43bddc41971704bae",
+        "property": "P1365",
         "snaktype": "value"
        }
       ],
@@ -56496,11 +56522,52 @@
         "property": "P1366",
         "snaktype": "value"
        }
+      ],
+      "P8554": [
+       {
+        "datatype": "time",
+        "datavalue": {
+         "type": "time",
+         "value": {
+          "after": 0,
+          "before": 0,
+          "calendarmodel": "http://www.wikidata.org/entity/Q1985786",
+          "precision": 10,
+          "time": "+1563-03-00T00:00:00Z",
+          "timezone": 0
+         }
+        },
+        "hash": "c4ef1cc87e296f2cf418f3117342e676d0938696",
+        "property": "P8554",
+        "snaktype": "value"
+       }
+      ],
+      "P8555": [
+       {
+        "datatype": "time",
+        "datavalue": {
+         "type": "time",
+         "value": {
+          "after": 0,
+          "before": 0,
+          "calendarmodel": "http://www.wikidata.org/entity/Q1985786",
+          "precision": 11,
+          "time": "+1561-08-23T00:00:00Z",
+          "timezone": 0
+         }
+        },
+        "hash": "50b39c9282bb30ea8bf31e8ac72d43753cb28f64",
+        "property": "P8555",
+        "snaktype": "value"
+       }
       ]
      },
      "qualifiers-order": [
       "P1366",
-      "P1326"
+      "P8555",
+      "P8554",
+      "P12506",
+      "P1365"
      ],
      "rank": "normal",
      "references": [
@@ -56531,6 +56598,43 @@
            "value": "34–35"
           },
           "hash": "04e874a2e5a10a7be94790d197b2105bed7731fb",
+          "property": "P304",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P248",
+        "P304"
+       ]
+      },
+      {
+       "hash": "34d2f0c8c8547c34c03085a530f30f98a7002fd2",
+       "snaks": {
+        "P248": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q124156481",
+            "numeric-id": 124156481
+           }
+          },
+          "hash": "79801ede36b639723392617f67fd1bda2730107b",
+          "property": "P248",
+          "snaktype": "value"
+         }
+        ],
+        "P304": [
+         {
+          "datatype": "string",
+          "datavalue": {
+           "type": "string",
+           "value": "63"
+          },
+          "hash": "48ecbf8a215ec32e2092bafe20ae681654587c34",
           "property": "P304",
           "snaktype": "value"
          }
@@ -56659,11 +56763,11 @@
   "descriptions": {
    "be": {
     "language": "be",
-    "value": "(пам. 1560-я) староста дарсунішкаўскі"
+    "value": "(пам. 1560-я) староста дарсунішскі"
    },
    "be-tarask": {
     "language": "be-tarask",
-    "value": "(пам. 1560-я) староста дарсунішкаўскі"
+    "value": "(пам. 1560-я) староста дарсуніскі"
    }
   },
   "id": "Q120986393",
@@ -56689,8 +56793,8 @@
     "value": "Marcin Chrzczonowicz"
    }
   },
-  "lastrevid": 2547667065,
-  "modified": "2026-09-19T05:25:16Z",
+  "lastrevid": 2576050682,
+  "modified": "2026-11-29T12:20:54Z",
   "ns": 0,
   "pageid": 115430334,
   "sitelinks": {},

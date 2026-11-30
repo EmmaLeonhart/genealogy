@@ -2,75 +2,39 @@
 
 # create a new item
 CREATE
-#   the item just created: set the mul label to "NN"
-LAST	Lmul	"NN"
-#   set the en label to "NN"
-LAST	Len	"NN"
-#   set the en description to "Geni 6000000012207317348"
-LAST	Den	"Geni 6000000012207317348"
-#   P31 instance of = Q5 human
-LAST	P31	Q5
-#   P21 sex or gender = Q6581072 female
-LAST	P21	Q6581072
-#   P2600 Geni.com profile ID = 6000000012207317348
-LAST	P2600	"6000000012207317348"
-#   P40 child = Q141633861 Øystein Askilsen Fintland
-LAST	P40	Q141633861	S2600	"6000000012207317348"
-#   Q141633861 Øystein Askilsen Fintland: P25 mother = the item just created
-
-# create a new item
-Q141633861	P25	LAST	S2600	"6000000012207317348"
-CREATE
-#   the item just created: set the en label to "Torgrim Holum"
-LAST	Len	"Torgrim Holum"
-#   set the en description to "born 1460"
-LAST	Den	"born 1460"
-#   set the mul label to "Torgrim Holum"
-LAST	Lmul	"Torgrim Holum"
-#   set the ja label to "トルグリム・ホルム"
-LAST	Lja	"トルグリム・ホルム"
-#   set the zh label to "托尔格里姆·霍卢姆"
-LAST	Lzh	"托尔格里姆·霍卢姆"
-#   set the ko label to "토륵림 호룸"
-LAST	Lko	"토륵림 호룸"
+#   set the en label to "Billung"
+LAST	Len	"Billung"
+#   set the en description to "circa 714 Schleswig-Holstein - Italy"
+LAST	Den	"circa 714 Schleswig-Holstein - Italy"
+#   set the mul label to "Billung"
+LAST	Lmul	"Billung"
+#   set the ja label to "ビルング"
+LAST	Lja	"ビルング"
+#   set the zh label to "比伦"
+LAST	Lzh	"比伦"
+#   set the ko label to "빌룽"
+LAST	Lko	"빌룽"
 #   P31 instance of = Q5 human
 LAST	P31	Q5
 #   P21 sex or gender = Q6581097 male
 LAST	P21	Q6581097
-#   P2600 Geni.com profile ID = 6000000014196617000 Torgrim Holum, qualified P1810 subject named as Torgrim Holum
-LAST	P2600	"6000000014196617000"	P1810	"Torgrim Holum"
-#   P569 date of birth = +1460-00-00T00:00:00Z/9
-LAST	P569	+1460-00-00T00:00:00Z/9	S2600	"6000000014196617000"
-#   P40 child = Q141625666 Tallak Torgrimson Holum
-LAST	P40	Q141625666	S2600	"6000000014196617000"
-#   Q141625666 Tallak Torgrimson Holum: P22 father = the item just created
-#   the item just created: P735 given name = Q19572144 Torgrim
-LAST	P735	Q19572144
+#   P2600 Geni.com profile ID = 6000000008630628552 Billung, qualified P1810 subject named as Billung of the Obotrites
+LAST	P2600	"6000000008630628552"	P1810	"Billung of the Obotrites"
+#   P569 date of birth = +0714-00-00T00:00:00Z/9, qualified P1480 sourcing circumstances Q5727902 circa
+LAST	P569	+0714-00-00T00:00:00Z/9	P1480	Q5727902	S2600	"6000000008630628552"
+#   P19 place of birth = Q1194 Schleswig-Holstein, qualified P1932 object named as Venden, Schleswig-Holstein, Germany
+LAST	P19	Q1194	P1932	"Venden, Schleswig-Holstein, Germany"	S2600	"6000000008630628552"
+#   P3373 sibling = Q16272585
+LAST	P3373	Q16272585	S2600	"6000000008630628552"
+#   P40 child = Q141678713 Billung [II]
+LAST	P40	Q141678713	S2600	"6000000008630628552"
+#   Q16272585: P3373 sibling = the item just created
+#   Q141678713 Billung [II]: P22 father = the item just created
+#   the item just created: P735 given name = Q26896756 Billung
+LAST	P735	Q26896756
 
 # create a new item
-Q141625666	P22	LAST	S2600	"6000000014196617000"
-CREATE
-#   set the mul label to "NN"
-LAST	Lmul	"NN"
-#   set the en label to "NN"
-LAST	Len	"NN"
-#   set the en description to "Geni 6000000006442486534"
-LAST	Den	"Geni 6000000006442486534"
-#   P31 instance of = Q5 human
-LAST	P31	Q5
-#   P21 sex or gender = Q6581072 female
-LAST	P21	Q6581072
-#   P2600 Geni.com profile ID = 6000000006442486534 NN
-LAST	P2600	"6000000006442486534"
-#   P26 spouse = Q142292347 Gor Thorrasson Sea King
-LAST	P26	Q142292347	S2600	"6000000006442486534"
-#   P40 child = Q141678757 Heytir Gorsson Sea King (*485)
-LAST	P40	Q141678757	S2600	"6000000006442486534"
-#   Q142292347 Gor Thorrasson Sea King: P26 spouse = the item just created
-#   Q141678757 Heytir Gorsson Sea King (*485): P25 mother = the item just created
-
-# create a new item
-Q142292347	P26	LAST	S2600	"6000000006442486534"
+Q16272585	P3373	LAST	S2600	"6000000008630628552"
 CREATE
 #   set the en label to "Håkan Persson"
 LAST	Len	"Håkan Persson"
@@ -105,102 +69,105 @@ LAST	P734	Q27876648
 # create a new item
 Q141654712	P22	LAST	S2600	"6000000017592169913"
 CREATE
-#   the item just created: set the en label to "Zecharya Mendel Klausner"
-LAST	Len	"Zecharya Mendel Klausner"
-#   set the en description to "circa 1590 - 1672"
-LAST	Den	"circa 1590 - 1672"
-#   set the mul label to "Zecharya Mendel Klausner"
-LAST	Lmul	"Zecharya Mendel Klausner"
-#   set the ja label to "ゼカリア・メンデル・クラウスナー"
-LAST	Lja	"ゼカリア・メンデル・クラウスナー"
-#   set the zh label to "泽卡里阿·芒代尔·克劳斯纳"
-LAST	Lzh	"泽卡里阿·芒代尔·克劳斯纳"
-#   set the ko label to "제차랴 멘델 크라우스네르"
-LAST	Lko	"제차랴 멘델 크라우스네르"
+#   set the en label to "Hjorvard Helgesson"
+LAST	Len	"Hjorvard Helgesson"
+#   set the en description to "circa 385 Sarpsborg - circa 450"
+LAST	Den	"circa 385 Sarpsborg - circa 450"
+#   set the mul label to "Hjorvard Helgesson"
+LAST	Lmul	"Hjorvard Helgesson"
+#   set the ja label to "ヨルヴァルド・ヘルゲソン"
+LAST	Lja	"ヨルヴァルド・ヘルゲソン"
+#   set the zh label to "永尔瓦尔德·黑尔格松"
+LAST	Lzh	"永尔瓦尔德·黑尔格松"
+#   set the ko label to "호르바르드 헬게손"
+LAST	Lko	"호르바르드 헬게손"
 #   P31 instance of = Q5 human
 LAST	P31	Q5
 #   P21 sex or gender = Q6581097 male
 LAST	P21	Q6581097
-#   P2600 Geni.com profile ID = 6000000038912670152 Zecharya Mendel Klausner, qualified P1810 subject named as Zecharya Mendel Klausner of Krakow
-LAST	P2600	"6000000038912670152"	P1810	"Zecharya Mendel Klausner of Krakow"
-#   P569 date of birth = +1590-00-00T00:00:00Z/9, qualified P1480 sourcing circumstances Q5727902 circa
-LAST	P569	+1590-00-00T00:00:00Z/9	P1480	Q5727902	S2600	"6000000038912670152"
-#   P570 date of death = +1672-00-00T00:00:00Z/9
-LAST	P570	+1672-00-00T00:00:00Z/9	S2600	"6000000038912670152"
-#   P40 child = Q141678735 Arye-Leib Fishles Klausner [der Hoicher
-LAST	P40	Q141678735	S2600	"6000000038912670152"
-#   Q141678735 Arye-Leib Fishles Klausner [der Hoicher: P22 father = the item just created
-#   the item just created: P735 given name = Q20088019, qualified P1545 series ordinal 2, P3831 object of statement has role Q245025 middle name
-LAST	P735	Q20088019	P1545	"2"	P3831	Q245025
-#   P734 family name = Q21449729 Klausner
-LAST	P734	Q21449729
-#   add a mul alias "Kalusziner"
-LAST	Amul	"Kalusziner"
+#   P2600 Geni.com profile ID = 6000000020296029454 Hjorvard Helgesson, qualified P1810 subject named as Hjorvard Helgesson
+LAST	P2600	"6000000020296029454"	P1810	"Hjorvard Helgesson"
+#   P569 date of birth = +0385-00-00T00:00:00Z/9, qualified P1480 sourcing circumstances Q5727902 circa
+LAST	P569	+0385-00-00T00:00:00Z/9	P1480	Q5727902	S2600	"6000000020296029454"
+#   P570 date of death = +0450-00-00T00:00:00Z/9, qualified P1480 sourcing circumstances Q5727902 circa
+LAST	P570	+0450-00-00T00:00:00Z/9	P1480	Q5727902	S2600	"6000000020296029454"
+#   P22 father = Q141610375 Helge Hjorvardsson
+LAST	P22	Q141610375	S2600	"6000000020296029454"
+#   P25 mother = Q141610366 Svåva Eylimisdotter
+LAST	P25	Q141610366	S2600	"6000000020296029454"
+#   P3373 sibling = Q141562405 Hervor Helgesdatter
+LAST	P3373	Q141562405	S2600	"6000000020296029454"
+#   P40 child = Q141678694 Svadi Hjøvardsson Hjovardsson
+LAST	P40	Q141678694	S2600	"6000000020296029454"
+#   Q141610375 Helge Hjorvardsson: P40 child = the item just created
+#   Q141610366 Svåva Eylimisdotter: P40 child = the item just created
+#   Q141562405 Hervor Helgesdatter: P3373 sibling = the item just created
+#   Q141678694 Svadi Hjøvardsson Hjovardsson: P22 father = the item just created
+#   the item just created: P5056 patronym or matronym = Q141584080, qualified P144 based on Q141610375 Helge Hjorvardsson
+LAST	P5056	Q141584080	P144	Q141610375
+#   P734 family name = Q108474139
+LAST	P734	Q108474139
 
 # create a new item
-Q141678735	P22	LAST	S2600	"6000000038912670152"
+Q141610375	P40	LAST	S2600	"6000000020296029454"
 CREATE
-#   set the en label to "Eystein"
-LAST	Len	"Eystein"
-#   set the en description to "circa 300 - circa 350"
-LAST	Den	"circa 300 - circa 350"
-#   set the mul label to "Eystein"
-LAST	Lmul	"Eystein"
-#   set the ja label to "エイステイン"
-LAST	Lja	"エイステイン"
-#   set the zh label to "埃伊斯特因"
-LAST	Lzh	"埃伊斯特因"
-#   set the ko label to "에이스테인"
-LAST	Lko	"에이스테인"
+#   set the en label to "Voltekin von Güntersberg"
+LAST	Len	"Voltekin von Güntersberg"
+#   set the en description to "died circa 1336"
+LAST	Den	"died circa 1336"
+#   set the mul label to "Voltekin von Güntersberg"
+LAST	Lmul	"Voltekin von Güntersberg"
+#   add a mul alias "Voltekin Walter von Güntersberg"
+LAST	Amul	"Voltekin Walter von Güntersberg"
+#   set the ja label to "ヴォルテキン・ヴォン・ギンテルスベルグ"
+LAST	Lja	"ヴォルテキン・ヴォン・ギンテルスベルグ"
+#   set the zh label to "沃尔特金·翁·金特尔斯贝尔格"
+LAST	Lzh	"沃尔特金·翁·金特尔斯贝尔格"
+#   set the ko label to "볼테킨 본 귄테르스베륵"
+LAST	Lko	"볼테킨 본 귄테르스베륵"
 #   P31 instance of = Q5 human
 LAST	P31	Q5
 #   P21 sex or gender = Q6581097 male
 LAST	P21	Q6581097
-#   P2600 Geni.com profile ID = 6000000020296204805 Eystein, qualified P1810 subject named as Eystein Hardråde King of Hedmark
-LAST	P2600	"6000000020296204805"	P1810	"Eystein Hardråde King of Hedmark"
-#   P569 date of birth = +0300-00-00T00:00:00Z/9, qualified P1480 sourcing circumstances Q5727902 circa
-LAST	P569	+0300-00-00T00:00:00Z/9	P1480	Q5727902	S2600	"6000000020296204805"
-#   P570 date of death = +0350-00-00T00:00:00Z/9, qualified P1480 sourcing circumstances Q5727902 circa
-LAST	P570	+0350-00-00T00:00:00Z/9	P1480	Q5727902	S2600	"6000000020296204805"
-#   P40 child = Q141678764 Åshild Øysteindatter Øysteinsdatter
-LAST	P40	Q141678764	S2600	"6000000020296204805"
-#   Q141678764 Åshild Øysteindatter Øysteinsdatter: P22 father = the item just created
-#   the item just created: P735 given name = Q5423028 Eystein
-LAST	P735	Q5423028
-#   add a mul alias "Hardråde"
-LAST	Amul	"Hardråde"
+#   P2600 Geni.com profile ID = 6000000015838409805 Voltekin [? Walter] von Güntersberg, qualified P1810 subject named as Voltekin [? Walter] von Güntersberg
+LAST	P2600	"6000000015838409805"	P1810	"Voltekin [? Walter] von Güntersberg"
+#   P570 date of death = +1336-00-00T00:00:00Z/9, qualified P1480 sourcing circumstances Q5727902 circa
+LAST	P570	+1336-00-00T00:00:00Z/9	P1480	Q5727902	S2600	"6000000015838409805"
+#   P40 child = Q141519216 Henning von Güntersberg
+LAST	P40	Q141519216	S2600	"6000000015838409805"
+#   Q141519216 Henning von Güntersberg: P22 father = the item just created
 
 # create a new item
-Q141678764	P22	LAST	S2600	"6000000020296204805"
+Q141519216	P22	LAST	S2600	"6000000015838409805"
 CREATE
-#   set the en label to "Askil Fintland"
-LAST	Len	"Askil Fintland"
-#   set the en description to "born circa 1410 Fintland"
-LAST	Den	"born circa 1410 Fintland"
-#   set the mul label to "Askil Fintland"
-LAST	Lmul	"Askil Fintland"
-#   set the ja label to "アスキル・フィントランド"
-LAST	Lja	"アスキル・フィントランド"
-#   set the zh label to "阿斯基尔·芬特兰德"
-LAST	Lzh	"阿斯基尔·芬特兰德"
-#   set the ko label to "아스킬 핀트란드"
-LAST	Lko	"아스킬 핀트란드"
+#   set the en label to "wife"
+LAST	Len	"wife"
+#   set the en description to "Geni 6000000008947306016"
+LAST	Den	"Geni 6000000008947306016"
+#   set the mul label to "wife"
+LAST	Lmul	"wife"
+#   set the ja label to "ヴィフェ"
+LAST	Lja	"ヴィフェ"
+#   set the zh label to "维费"
+LAST	Lzh	"维费"
+#   set the ko label to "위페"
+LAST	Lko	"위페"
 #   P31 instance of = Q5 human
 LAST	P31	Q5
-#   P21 sex or gender = Q6581097 male
-LAST	P21	Q6581097
-#   P2600 Geni.com profile ID = 6000000017165888536 Askil Fintland, qualified P1810 subject named as Askil Fintland
-LAST	P2600	"6000000017165888536"	P1810	"Askil Fintland"
-#   P569 date of birth = +1410-00-00T00:00:00Z/9, qualified P1480 sourcing circumstances Q5727902 circa
-LAST	P569	+1410-00-00T00:00:00Z/9	P1480	Q5727902	S2600	"6000000017165888536"
-#   P40 child = Q141633861 Øystein Askilsen Fintland
-LAST	P40	Q141633861	S2600	"6000000017165888536"
-#   Q141633861 Øystein Askilsen Fintland: P22 father = the item just created
-#   the item just created: P734 family name = Q141569057
-LAST	P734	Q141569057
+#   P21 sex or gender = Q6581072 female
+LAST	P21	Q6581072
+#   P2600 Geni.com profile ID = 6000000008947306016 wife, Zvi Hirsch, qualified P1810 subject named as wife, Zvi Hirsch
+LAST	P2600	"6000000008947306016"	P1810	"wife, Zvi Hirsch"
+#   P40 child = Q141678668 Ephraim Fischel HaCohen [of Lvov] ABD Lukow
+LAST	P40	Q141678668	S2600	"6000000008947306016"
+#   Q141678668 Ephraim Fischel HaCohen [of Lvov] ABD Lukow: P25 mother = the item just created
+#   the item just created: P735 given name = Q231342 Zvi, qualified P1545 series ordinal 1
+LAST	P735	Q231342	P1545	"1"
+#   P735 given name = Q21146930 Hirsch, qualified P1545 series ordinal 2, P3831 object of statement has role Q245025 middle name
+LAST	P735	Q21146930	P1545	"2"	P3831	Q245025
 
 # create a new item
-Q141633861	P22	LAST	S2600	"6000000017165888536"
+Q141678668	P25	LAST	S2600	"6000000008947306016"
 CREATE
 #   set the en label to "Þóru Roaldsdatter Hauld"
 LAST	Len	"Þóru Roaldsdatter Hauld"
@@ -238,271 +205,152 @@ LAST	Amul	"Þóra „hlaðhönd“ Hróaldsdóttir"
 # create a new item
 Q141564774	P26	LAST	S2600	"6000000001169154735"
 CREATE
-#   set the en label to "Billung"
-LAST	Len	"Billung"
-#   set the en description to "circa 714 Schleswig-Holstein - Italy"
-LAST	Den	"circa 714 Schleswig-Holstein - Italy"
-#   set the mul label to "Billung"
-LAST	Lmul	"Billung"
-#   set the ja label to "ビルング"
-LAST	Lja	"ビルング"
-#   set the zh label to "比伦"
-LAST	Lzh	"比伦"
-#   set the ko label to "빌룽"
-LAST	Lko	"빌룽"
-#   P31 instance of = Q5 human
-LAST	P31	Q5
-#   P21 sex or gender = Q6581097 male
-LAST	P21	Q6581097
-#   P2600 Geni.com profile ID = 6000000008630628552 Billung, qualified P1810 subject named as Billung of the Obotrites
-LAST	P2600	"6000000008630628552"	P1810	"Billung of the Obotrites"
-#   P569 date of birth = +0714-00-00T00:00:00Z/9, qualified P1480 sourcing circumstances Q5727902 circa
-LAST	P569	+0714-00-00T00:00:00Z/9	P1480	Q5727902	S2600	"6000000008630628552"
-#   P19 place of birth = Q1194 Schleswig-Holstein, qualified P1932 object named as Venden, Schleswig-Holstein, Germany
-LAST	P19	Q1194	P1932	"Venden, Schleswig-Holstein, Germany"	S2600	"6000000008630628552"
-#   P3373 sibling = Q16272585
-LAST	P3373	Q16272585	S2600	"6000000008630628552"
-#   P40 child = Q141678713 Billung [II]
-LAST	P40	Q141678713	S2600	"6000000008630628552"
-#   Q16272585: P3373 sibling = the item just created
-#   Q141678713 Billung [II]: P22 father = the item just created
-#   the item just created: P735 given name = Q26896756 Billung
-LAST	P735	Q26896756
-
-# create a new item
-Q16272585	P3373	LAST	S2600	"6000000008630628552"
-CREATE
-#   set the en label to "þórdís Özursdóttir"
-LAST	Len	"þórdís Özursdóttir"
-#   set the en description to "born 920 Hof, Hof i Alptafirdi, Nordur-Mula, Iceland"
-LAST	Den	"born 920 Hof, Hof i Alptafirdi, Nordur-Mula, Iceland"
-#   set the mul label to "þórdís Özursdóttir"
-LAST	Lmul	"þórdís Özursdóttir"
-#   set the ja label to "トルディス・オズルスドッティル"
-LAST	Lja	"トルディス・オズルスドッティル"
-#   set the zh label to "托尔迪斯·奥祖尔斯多蒂尔"
-LAST	Lzh	"托尔迪斯·奥祖尔斯多蒂尔"
-#   set the ko label to "토르디스 외주르스도티르"
-LAST	Lko	"토르디스 외주르스도티르"
+#   set the en label to "Ekki vitað O"
+LAST	Len	"Ekki vitað O"
+#   set the en description to "Geni 6000000009441818725"
+LAST	Den	"Geni 6000000009441818725"
+#   set the mul label to "Ekki vitað O"
+LAST	Lmul	"Ekki vitað O"
+#   set the ja label to "エッキ・ヴィタド・O"
+LAST	Lja	"エッキ・ヴィタド・O"
+#   set the zh label to "埃基·维塔德·O"
+LAST	Lzh	"埃基·维塔德·O"
+#   set the ko label to "에키 비타드 O"
+LAST	Lko	"에키 비타드 O"
 #   P31 instance of = Q5 human
 LAST	P31	Q5
 #   P21 sex or gender = Q6581072 female
 LAST	P21	Q6581072
-#   P2600 Geni.com profile ID = 6000000006803447594 þórdís Özursdóttir, qualified P1810 subject named as þórdís Özursdóttir
-LAST	P2600	"6000000006803447594"	P1810	"þórdís Özursdóttir"
-#   P569 date of birth = +0920-00-00T00:00:00Z/9
-LAST	P569	+0920-00-00T00:00:00Z/9	S2600	"6000000006803447594"
-#   P40 child = Q141633780 Hall Thórsteinsson
-LAST	P40	Q141633780	S2600	"6000000006803447594"
-#   Q141633780 Hall Thórsteinsson: P25 mother = the item just created
-#   the item just created: P734 family name = Q108474139
-LAST	P734	Q108474139
+#   P2600 Geni.com profile ID = 6000000009441818725 Ekki vitað O
+LAST	P2600	"6000000009441818725"
+#   P26 spouse = Q141654534 Helgi Bjørnsson
+LAST	P26	Q141654534	S2600	"6000000009441818725"
+#   P40 child = Q141653597 Helgi Helgason
+LAST	P40	Q141653597	S2600	"6000000009441818725"
+#   Q141654534 Helgi Bjørnsson: P26 spouse = the item just created
+#   Q141653597 Helgi Helgason: P25 mother = the item just created
+#   the item just created: P735 given name = Q141619371
+LAST	P735	Q141619371
 
 # create a new item
-Q141633780	P25	LAST	S2600	"6000000006803447594"
+Q141654534	P26	LAST	S2600	"6000000009441818725"
 CREATE
-#   set the en label to "Karin Resdotter"
-LAST	Len	"Karin Resdotter"
-#   set the en description to "1645 Gammelbyn 9 - 12 Apr 1713 Innansjön"
-LAST	Den	"1645 Gammelbyn 9 - 12 Apr 1713 Innansjön"
-#   set the mul label to "Karin Resdotter"
-LAST	Lmul	"Karin Resdotter"
-#   add a mul alias "Karin Persson"
-LAST	Amul	"Karin Persson"
-#   set the ja label to "カーリン・レスドッテル"
-LAST	Lja	"カーリン・レスドッテル"
-#   set the zh label to "卡琳·雷斯多特"
-LAST	Lzh	"卡琳·雷斯多特"
-#   set the ko label to "카린 레스도테르"
-LAST	Lko	"카린 레스도테르"
+#   set the en label to "Hanne Jørgine Mathilde Breda"
+LAST	Len	"Hanne Jørgine Mathilde Breda"
+#   set the en description to "Geni 6000000018262334458"
+LAST	Den	"Geni 6000000018262334458"
+#   set the mul label to "Hanne Jørgine Mathilde Breda"
+LAST	Lmul	"Hanne Jørgine Mathilde Breda"
+#   set the ja label to "ハンネ・ヨルギネ・マティルデ・ブレダ"
+LAST	Lja	"ハンネ・ヨルギネ・マティルデ・ブレダ"
+#   set the zh label to "汉妮·约尔吉内·玛蒂尔德·布雷达"
+LAST	Lzh	"汉妮·约尔吉内·玛蒂尔德·布雷达"
+#   set the ko label to "한네 죄르기네 마틸데 브레다"
+LAST	Lko	"한네 죄르기네 마틸데 브레다"
 #   P31 instance of = Q5 human
 LAST	P31	Q5
 #   P21 sex or gender = Q6581072 female
 LAST	P21	Q6581072
-#   P2600 Geni.com profile ID = 6000000077279493455 Karin Resdotter, qualified P1810 subject named as Karin Resdotter
-LAST	P2600	"6000000077279493455"	P1810	"Karin Resdotter"
-#   P569 date of birth = +1645-00-00T00:00:00Z/9
-LAST	P569	+1645-00-00T00:00:00Z/9	S2600	"6000000077279493455"
-#   P570 date of death = +1713-04-12T00:00:00Z/11
-LAST	P570	+1713-04-12T00:00:00Z/11	S2600	"6000000077279493455"
-#   P40 child = Q141654712 Israel Håkansson
-LAST	P40	Q141654712	S2600	"6000000077279493455"
-#   Q141654712 Israel Håkansson: P25 mother = the item just created
-#   the item just created: P735 given name = Q1814118 Karin
-LAST	P735	Q1814118
-#   P734 family name = Q27876648 Persson, qualified P3831 object of statement has role Q28418670 married name
-LAST	P734	Q27876648	P3831	Q28418670
+#   P2600 Geni.com profile ID = 6000000018262334458 Hanne Jørgine Mathilde Breda, qualified P1810 subject named as Hanne Jørgine Mathilde Breda
+LAST	P2600	"6000000018262334458"	P1810	"Hanne Jørgine Mathilde Breda"
+#   P26 spouse = Q61081993
+LAST	P26	Q61081993	S2600	"6000000018262334458"
+#   P40 child = Q19720209 Oscar Wilhelm Eugen Storm
+LAST	P40	Q19720209	S2600	"6000000018262334458"
+#   Q61081993: P26 spouse = the item just created
+#   Q19720209 Oscar Wilhelm Eugen Storm: P25 mother = the item just created
 
 # create a new item
-Q141654712	P25	LAST	S2600	"6000000077279493455"
+Q61081993	P26	LAST	S2600	"6000000018262334458"
 CREATE
-#   set the en label to "Hrómundur Þórisson"
-LAST	Len	"Hrómundur Þórisson"
-#   set the en description to "circa 875 Norway - Norðtunga, Mýrasýsla, Western, Iceland"
-LAST	Den	"circa 875 Norway - Norðtunga, Mýrasýsla, Western, Iceland"
-#   set the mul label to "Hrómundur Þórisson"
-LAST	Lmul	"Hrómundur Þórisson"
-#   set the ja label to "ロムンドル・トリソン"
-LAST	Lja	"ロムンドル・トリソン"
-#   set the zh label to "罗蒙杜尔·托里松"
-LAST	Lzh	"罗蒙杜尔·托里松"
-#   set the ko label to "흐로문두르 토리손"
-LAST	Lko	"흐로문두르 토리손"
+#   set the en label to "Stefan Olsson"
+LAST	Len	"Stefan Olsson"
+#   set the en description to "1669 - 1 Dec 1717 Vebomark 3 Lövånger"
+LAST	Den	"1669 - 1 Dec 1717 Vebomark 3 Lövånger"
+#   set the mul label to "Stefan Olsson"
+LAST	Lmul	"Stefan Olsson"
+#   set the ja label to "ステファン・オルッソン"
+LAST	Lja	"ステファン・オルッソン"
+#   set the zh label to "斯特凡·奥尔松"
+LAST	Lzh	"斯特凡·奥尔松"
+#   set the ko label to "스테판 올손"
+LAST	Lko	"스테판 올손"
 #   P31 instance of = Q5 human
 LAST	P31	Q5
 #   P21 sex or gender = Q6581097 male
 LAST	P21	Q6581097
-#   P2600 Geni.com profile ID = 6000000001169179958 Hrómundur Þórisson, qualified P1810 subject named as Hrómundur 'háleygski' Þórisson
-LAST	P2600	"6000000001169179958"	P1810	"Hrómundur 'háleygski' Þórisson"
-LAST	P2889	"LC72-91C"	P1810	"Hrómundur Þorisson"
-#   P569 date of birth = +0875-00-00T00:00:00Z/9, qualified P1480 sourcing circumstances Q5727902 circa
-LAST	P569	+0875-00-00T00:00:00Z/9	P1480	Q5727902	S2600	"6000000001169179958"
-#   P19 place of birth = Q20 Norway, qualified P1932 object named as Norway
-LAST	P19	Q20	P1932	"Norway"	S2889	"LC72-91C"
-#   P40 child = Q141654541 Gunnlaugur Romunddtr
-LAST	P40	Q141654541	S2600	"6000000001169179958"	S2889	"LC72-91C"
-#   Q141654541 Gunnlaugur Romunddtr: P22 father = the item just created
-#   the item just created: add a mul alias "háleygski Þórisson"
-LAST	Amul	"háleygski Þórisson"
+#   P2600 Geni.com profile ID = 6000000017592147485 Stefan Olsson, qualified P1810 subject named as Stefan Olsson
+LAST	P2600	"6000000017592147485"	P1810	"Stefan Olsson"
+#   P569 date of birth = +1669-00-00T00:00:00Z/9
+LAST	P569	+1669-00-00T00:00:00Z/9	S2600	"6000000017592147485"
+#   P570 date of death = +1717-12-01T00:00:00Z/11
+LAST	P570	+1717-12-01T00:00:00Z/11	S2600	"6000000017592147485"
+#   P40 child = Q141649462 Olof Stephansson
+LAST	P40	Q141649462	S2600	"6000000017592147485"
+#   Q141649462 Olof Stephansson: P22 father = the item just created
+#   the item just created: P735 given name = Q4927100 Stephen
+LAST	P735	Q4927100
+#   P734 family name = Q21497082 Olsson
+LAST	P734	Q21497082
 
 # create a new item
-Q141654541	P22	LAST	S2600	"6000000001169179958"	S2889	"LC72-91C"
+Q141649462	P22	LAST	S2600	"6000000017592147485"
 CREATE
-#   set the en label to "Erik von Pluffow"
-LAST	Len	"Erik von Pluffow"
-#   set the en description to "born Bet 851 and 854"
-LAST	Den	"born Bet 851 and 854"
-#   set the mul label to "Erik von Pluffow"
-LAST	Lmul	"Erik von Pluffow"
-#   set the ja label to "エリック・ヴォン・プルッフォヴ"
-LAST	Lja	"エリック・ヴォン・プルッフォヴ"
-#   set the zh label to "埃里克·翁·普卢福夫"
-LAST	Lzh	"埃里克·翁·普卢福夫"
-#   set the ko label to "에릭 본 프루포우"
-LAST	Lko	"에릭 본 프루포우"
+#   set the en label to "Thoreus Laurentii"
+LAST	Len	"Thoreus Laurentii"
+#   set the en description to "Geni 6000000008268235518"
+LAST	Den	"Geni 6000000008268235518"
+#   set the mul label to "Thoreus Laurentii"
+LAST	Lmul	"Thoreus Laurentii"
+#   set the ja label to "トレウス・ラウレンティイ"
+LAST	Lja	"トレウス・ラウレンティイ"
+#   set the zh label to "托雷乌斯·拉乌伦蒂伊"
+LAST	Lzh	"托雷乌斯·拉乌伦蒂伊"
+#   set the ko label to "토류스 라우렌티이"
+LAST	Lko	"토류스 라우렌티이"
 #   P31 instance of = Q5 human
 LAST	P31	Q5
 #   P21 sex or gender = Q6581097 male
 LAST	P21	Q6581097
-#   P2600 Geni.com profile ID = 6000000017637199281 Erik von Pluffow, qualified P1810 subject named as Erik von Pluffow
-LAST	P2600	"6000000017637199281"	P1810	"Erik von Pluffow"
-#   P569 date of birth = +0851-00-00T00:00:00Z/9, qualified P1319 earliest date +0851-00-00T00:00:00Z/9, P1326 latest date +0854-00-00T00:00:00Z/9
-LAST	P569	+0851-00-00T00:00:00Z/9	P1319	+0851-00-00T00:00:00Z/9	P1326	+0854-00-00T00:00:00Z/9	S2600	"6000000017637199281"
-#   P40 child = Q141640514 Antonia Eriksdotter von Pluffow
-LAST	P40	Q141640514	S2600	"6000000017637199281"
-#   Q141640514 Antonia Eriksdotter von Pluffow: P22 father = the item just created
-#   the item just created: P735 given name = Q750186 Erik
-LAST	P735	Q750186
+#   P2600 Geni.com profile ID = 6000000008268235518 Thoreus Laurentii, qualified P1810 subject named as Thoreus Laurentii
+LAST	P2600	"6000000008268235518"	P1810	"Thoreus Laurentii"
+#   P40 child = Q141610272 Tolla Toresdotter
+LAST	P40	Q141610272	S2600	"6000000008268235518"
+#   Q141610272 Tolla Toresdotter: P22 father = the item just created
 
 # create a new item
-Q141640514	P22	LAST	S2600	"6000000017637199281"
+Q141610272	P22	LAST	S2600	"6000000008268235518"
 CREATE
-#   set the en label to "Bárður Atlason"
-LAST	Len	"Bárður Atlason"
-#   set the en description to "1050 Canada - Aft 1126 Selárdalur, , Vestur-Bardastrandarsýsla, Iceland"
-LAST	Den	"1050 Canada - Aft 1126 Selárdalur, , Vestur-Bardastrandarsýsla, Iceland"
-#   set the mul label to "Bárður Atlason"
-LAST	Lmul	"Bárður Atlason"
-#   set the ja label to "バルドル・アトラソン"
-LAST	Lja	"バルドル・アトラソン"
-#   set the zh label to "巴尔杜尔·阿特拉松"
-LAST	Lzh	"巴尔杜尔·阿特拉松"
-#   set the ko label to "바르두르 아트라손"
-LAST	Lko	"바르두르 아트라손"
-#   P31 instance of = Q5 human
-LAST	P31	Q5
-#   P21 sex or gender = Q6581097 male
-LAST	P21	Q6581097
-#   P2600 Geni.com profile ID = 6000000006820728064 Bárður Atlason, qualified P1810 subject named as Bárður Svarti Atlason Atlason
-LAST	P2600	"6000000006820728064"	P1810	"Bárður Svarti Atlason Atlason"
-#   P569 date of birth = +1050-00-00T00:00:00Z/9
-LAST	P569	+1050-00-00T00:00:00Z/9	S2600	"6000000006820728064"
-#   P570 date of death = +1126-00-00T00:00:00Z/9, qualified P1319 earliest date +1126-00-00T00:00:00Z/9
-LAST	P570	+1126-00-00T00:00:00Z/9	P1319	+1126-00-00T00:00:00Z/9	S2600	"6000000006820728064"
-#   P19 place of birth = Q16 Canada, qualified P1932 object named as ca
-LAST	P19	Q16	P1932	"ca"	S2600	"6000000006820728064"
-#   P26 spouse = Q141584011 Birna Aronsdóttir
-LAST	P26	Q141584011	S2600	"6000000006820728064"
-#   P40 child = Q141583259 Aron Bårdarson
-LAST	P40	Q141583259	S2600	"6000000006820728064"
-#   Q141584011 Birna Aronsdóttir: P26 spouse = the item just created
-#   Q141583259 Aron Bårdarson: P22 father = the item just created
-#   the item just created: add a mul alias "Svarti Atlason"
-LAST	Amul	"Svarti Atlason"
-#   add a mul alias "the Black"
-LAST	Amul	"the Black"
-
-# create a new item
-Q141584011	P26	LAST	S2600	"6000000006820728064"
-CREATE
-#   set the en label to "Guðrún Dadadotter"
-LAST	Len	"Guðrún Dadadotter"
-#   set the en description to "born circa 1060"
-LAST	Den	"born circa 1060"
-#   set the mul label to "Guðrún Dadadotter"
-LAST	Lmul	"Guðrún Dadadotter"
-#   set the ja label to "グドルン・ダダドッテル"
-LAST	Lja	"グドルン・ダダドッテル"
-#   set the zh label to "居兹伦·达达多特"
-LAST	Lzh	"居兹伦·达达多特"
-#   set the ko label to "구드룬 다다도테르"
-LAST	Lko	"구드룬 다다도테르"
+#   the item just created: set the en label to "Helena"
+LAST	Len	"Helena"
+#   set the en description to "1510 - Aft 1540 Remsta 2"
+LAST	Den	"1510 - Aft 1540 Remsta 2"
+#   set the mul label to "Helena"
+LAST	Lmul	"Helena"
+#   set the ja label to "ヘレナ"
+LAST	Lja	"ヘレナ"
+#   set the zh label to "海伦娜"
+LAST	Lzh	"海伦娜"
+#   set the ko label to "헬레나"
+LAST	Lko	"헬레나"
 #   P31 instance of = Q5 human
 LAST	P31	Q5
 #   P21 sex or gender = Q6581072 female
 LAST	P21	Q6581072
-#   P2600 Geni.com profile ID = 6000000010222375435 Guðrún Dadadotter, qualified P1810 subject named as Guðrún Dadadotter
-LAST	P2600	"6000000010222375435"	P1810	"Guðrún Dadadotter"
-#   P569 date of birth = +1060-00-00T00:00:00Z/9, qualified P1480 sourcing circumstances Q5727902 circa
-LAST	P569	+1060-00-00T00:00:00Z/9	P1480	Q5727902	S2600	"6000000010222375435"
-#   P26 spouse = Q141583205 Arnór Asbjørnsson
-LAST	P26	Q141583205	S2600	"6000000010222375435"
-#   P40 child = Q15624091 Kolbeinn Arnórsson
-LAST	P40	Q15624091	S2600	"6000000010222375435"
-#   Q141583205 Arnór Asbjørnsson: P26 spouse = the item just created
-#   Q15624091 Kolbeinn Arnórsson: P25 mother = the item just created
-#   the item just created: P735 given name = Q2709132 Guðrún
-LAST	P735	Q2709132
-#   P734 family name = Q108474139
-LAST	P734	Q108474139
+#   P2600 Geni.com profile ID = 6000000048242279890 Helena, qualified P1810 subject named as Helena
+LAST	P2600	"6000000048242279890"	P1810	"Helena"
+#   P569 date of birth = +1510-00-00T00:00:00Z/9
+LAST	P569	+1510-00-00T00:00:00Z/9	S2600	"6000000048242279890"
+#   P570 date of death = +1540-00-00T00:00:00Z/9, qualified P1319 earliest date +1540-00-00T00:00:00Z/9
+LAST	P570	+1540-00-00T00:00:00Z/9	P1319	+1540-00-00T00:00:00Z/9	S2600	"6000000048242279890"
+#   P40 child = Q141678661 Kjällbjörn Eriksson [Nerbelius]
+LAST	P40	Q141678661	S2600	"6000000048242279890"
+#   Q141678661 Kjällbjörn Eriksson [Nerbelius]: P25 mother = the item just created
+#   the item just created: P735 given name = Q1035239 Helena
+LAST	P735	Q1035239
 
 # create a new item
-Q141583205	P26	LAST	S2600	"6000000010222375435"
-CREATE
-#   set the en label to "Rasmus Lauritsen Fuglestad"
-LAST	Len	"Rasmus Lauritsen Fuglestad"
-#   set the en description to "Geni 6000000004307457403"
-LAST	Den	"Geni 6000000004307457403"
-#   set the mul label to "Rasmus Lauritsen Fuglestad"
-LAST	Lmul	"Rasmus Lauritsen Fuglestad"
-#   set the ja label to "ラスマス・ラウリトセン・フグレスタド"
-LAST	Lja	"ラスマス・ラウリトセン・フグレスタド"
-#   set the zh label to "拉斯穆斯·拉乌里特森·富格莱斯塔德"
-LAST	Lzh	"拉斯穆斯·拉乌里特森·富格莱斯塔德"
-#   set the ko label to "라스무스 라우리트센 푸그레스타드"
-LAST	Lko	"라스무스 라우리트센 푸그레스타드"
-#   P31 instance of = Q5 human
-LAST	P31	Q5
-#   P21 sex or gender = Q6581097 male
-LAST	P21	Q6581097
-#   P2600 Geni.com profile ID = 6000000004307457403 Rasmus Lauritsen Fuglestad, qualified P1810 subject named as Rasmus Lauritsen Fuglestad
-LAST	P2600	"6000000004307457403"	P1810	"Rasmus Lauritsen Fuglestad"
-#   P40 child = Q141678703 Lauritz Rasmussen??? Fuglestad
-LAST	P40	Q141678703	S2600	"6000000004307457403"
-#   Q141678703 Lauritz Rasmussen??? Fuglestad: P22 father = the item just created
-#   the item just created: P735 given name = Q1785744 Rasmus
-LAST	P735	Q1785744
-#   P5056 patronym or matronym = Q141336975
-LAST	P5056	Q141336975
-#   P734 family name = Q27888895
-LAST	P734	Q27888895
-#   add a mul alias "Rasmus Larsen"
-LAST	Amul	"Rasmus Larsen"
-#   add a mul alias "Rasmus Fuglestad"
-LAST	Amul	"Rasmus Fuglestad"
-
-# create a new item
-Q141678703	P22	LAST	S2600	"6000000004307457403"
+Q141678661	P25	LAST	S2600	"6000000048242279890"
 CREATE
 #   set the en label to "Olof Olofsson"
 LAST	Len	"Olof Olofsson"
@@ -554,173 +402,6 @@ LAST	P734	Q108474139
 # create a new item
 Q141216403	P40	LAST	S2600	"6000000227891365414"
 CREATE
-#   set the en label to "Sirke Lipshitz"
-LAST	Len	"Sirke Lipshitz"
-#   set the en description to "born circa 1590"
-LAST	Den	"born circa 1590"
-#   set the mul label to "Sirke Lipshitz"
-LAST	Lmul	"Sirke Lipshitz"
-#   add a mul alias "Sirke Klausner"
-LAST	Amul	"Sirke Klausner"
-#   set the ja label to "シルケ・リプスヒトズ"
-LAST	Lja	"シルケ・リプスヒトズ"
-#   set the zh label to "西尔凯·利普斯希特兹"
-LAST	Lzh	"西尔凯·利普斯希特兹"
-#   set the ko label to "시르케 리프시츠"
-LAST	Lko	"시르케 리프시츠"
-#   P31 instance of = Q5 human
-LAST	P31	Q5
-#   P21 sex or gender = Q6581072 female
-LAST	P21	Q6581072
-#   P2600 Geni.com profile ID = 6000000007074885293 Sirke Lipshitz, qualified P1810 subject named as Sirke Lipshitz
-LAST	P2600	"6000000007074885293"	P1810	"Sirke Lipshitz"
-#   P569 date of birth = +1590-00-00T00:00:00Z/9, qualified P1480 sourcing circumstances Q5727902 circa
-LAST	P569	+1590-00-00T00:00:00Z/9	P1480	Q5727902	S2600	"6000000007074885293"
-#   P40 child = Q141678735 Arye-Leib Fishles Klausner [der Hoicher
-LAST	P40	Q141678735	S2600	"6000000007074885293"
-#   Q141678735 Arye-Leib Fishles Klausner [der Hoicher: P25 mother = the item just created
-#   the item just created: P734 family name = Q37481037 Lipshitz, qualified P3831 object of statement has role Q2507958 birth name
-LAST	P734	Q37481037	P3831	Q2507958
-#   P734 family name = Q21449729 Klausner, qualified P3831 object of statement has role Q28418670 married name
-LAST	P734	Q21449729	P3831	Q28418670
-
-# create a new item
-Q141678735	P25	LAST	S2600	"6000000007074885293"
-CREATE
-#   set the en label to "Jens Jonsøn"
-LAST	Len	"Jens Jonsøn"
-#   set the en description to "circa 1635 Askerne sogn - circa 1686"
-LAST	Den	"circa 1635 Askerne sogn - circa 1686"
-#   set the mul label to "Jens Jonsøn"
-LAST	Lmul	"Jens Jonsøn"
-#   set the ja label to "イェンス・ヨンソン"
-LAST	Lja	"イェンス・ヨンソン"
-#   set the zh label to "延斯·永松"
-LAST	Lzh	"延斯·永松"
-#   set the ko label to "젠스 존쇤"
-LAST	Lko	"젠스 존쇤"
-#   P31 instance of = Q5 human
-LAST	P31	Q5
-#   P21 sex or gender = Q6581097 male
-LAST	P21	Q6581097
-#   P2600 Geni.com profile ID = 4578695741500122504 Jens Jonsøn, qualified P1810 subject named as Jens Jonsøn
-LAST	P2600	"4578695741500122504"	P1810	"Jens Jonsøn"
-#   P569 date of birth = +1635-00-00T00:00:00Z/9, qualified P1480 sourcing circumstances Q5727902 circa
-LAST	P569	+1635-00-00T00:00:00Z/9	P1480	Q5727902	S2600	"4578695741500122504"
-#   P570 date of death = +1686-00-00T00:00:00Z/9, qualified P1480 sourcing circumstances Q5727902 circa
-LAST	P570	+1686-00-00T00:00:00Z/9	P1480	Q5727902	S2600	"4578695741500122504"
-#   P40 child = Q141678737 Elisabeth Jensdatter Kingo, 6 S., 5 D
-LAST	P40	Q141678737	S2600	"4578695741500122504"
-#   Q141678737 Elisabeth Jensdatter Kingo, 6 S., 5 D: P22 father = the item just created
-#   the item just created: P735 given name = Q2246251 Jens
-LAST	P735	Q2246251
-#   add a mul alias "Jens Jensen"
-LAST	Amul	"Jens Jensen"
-
-# create a new item
-Q141678737	P22	LAST	S2600	"4578695741500122504"
-CREATE
-#   set the en label to "Auðun Bjarnason Skökull"
-LAST	Len	"Auðun Bjarnason Skökull"
-#   set the en description to "circa 860 - circa 920"
-LAST	Den	"circa 860 - circa 920"
-#   set the mul label to "Auðun Bjarnason Skökull"
-LAST	Lmul	"Auðun Bjarnason Skökull"
-#   set the ja label to "アウドン・ビャルナソン・スコクル"
-LAST	Lja	"アウドン・ビャルナソン・スコクル"
-#   set the zh label to "奥敦·巴尔纳松·斯科库尔"
-LAST	Lzh	"奥敦·巴尔纳松·斯科库尔"
-#   set the ko label to "아우둔 바르나손 스쾨쿨"
-LAST	Lko	"아우둔 바르나손 스쾨쿨"
-#   P31 instance of = Q5 human
-LAST	P31	Q5
-#   P21 sex or gender = Q6581097 male
-LAST	P21	Q6581097
-#   P2600 Geni.com profile ID = 6000000001827562083 Auðun Bjarnason Skökull, qualified P1810 subject named as Auðun Bjarnason Skökull
-LAST	P2600	"6000000001827562083"	P1810	"Auðun Bjarnason Skökull"
-#   P569 date of birth = +0860-00-00T00:00:00Z/9, qualified P1480 sourcing circumstances Q5727902 circa
-LAST	P569	+0860-00-00T00:00:00Z/9	P1480	Q5727902	S2600	"6000000001827562083"
-#   P570 date of death = +0920-00-00T00:00:00Z/9, qualified P1480 sourcing circumstances Q5727902 circa
-LAST	P570	+0920-00-00T00:00:00Z/9	P1480	Q5727902	S2600	"6000000001827562083"
-#   P26 spouse = Q141625743 Tordis Thorgrimsdottir
-LAST	P26	Q141625743	S2600	"6000000001827562083"
-#   P40 child = Q141624492 Thora Audunarsdottir Mosháls
-LAST	P40	Q141624492	S2600	"6000000001827562083"
-#   Q141625743 Tordis Thorgrimsdottir: P26 spouse = the item just created
-#   Q141624492 Thora Audunarsdottir Mosháls: P22 father = the item just created
-#   the item just created: add a mul alias "Auðun Bjarnarson"
-LAST	Amul	"Auðun Bjarnarson"
-
-# create a new item
-Q141625743	P26	LAST	S2600	"6000000001827562083"
-CREATE
-#   set the en label to "Þórunn Grønninge-rype"
-LAST	Len	"Þórunn Grønninge-rype"
-#   set the en description to "born circa 800"
-LAST	Den	"born circa 800"
-#   set the mul label to "Þórunn Grønninge-rype"
-LAST	Lmul	"Þórunn Grønninge-rype"
-#   set the ja label to "トルン・グロンニンゲリペ"
-LAST	Lja	"トルン・グロンニンゲリペ"
-#   set the zh label to "托伦·格罗宁盖里佩"
-LAST	Lzh	"托伦·格罗宁盖里佩"
-#   set the ko label to "토룬 그뢴닝에리페"
-LAST	Lko	"토룬 그뢴닝에리페"
-#   P31 instance of = Q5 human
-LAST	P31	Q5
-#   P21 sex or gender = Q6581072 female
-LAST	P21	Q6581072
-#   P2600 Geni.com profile ID = 6000000006906066396 Þórunn Grønninge-rype, qualified P1810 subject named as Þórunn græningarúpa Grønninge-rype
-LAST	P2600	"6000000006906066396"	P1810	"Þórunn græningarúpa Grønninge-rype"
-#   P569 date of birth = +0800-00-00T00:00:00Z/9, qualified P1480 sourcing circumstances Q5727902 circa
-LAST	P569	+0800-00-00T00:00:00Z/9	P1480	Q5727902	S2600	"6000000006906066396"
-#   P26 spouse = Q141633773 Hrappur Bjarnarson
-LAST	P26	Q141633773	S2600	"6000000006906066396"
-#   P40 child = Q141632233 Örlygur Hrappsson
-LAST	P40	Q141632233	S2600	"6000000006906066396"
-#   Q141633773 Hrappur Bjarnarson: P26 spouse = the item just created
-#   Q141632233 Örlygur Hrappsson: P25 mother = the item just created
-#   the item just created: P735 given name = Q1158710 Þórunn, qualified P1545 series ordinal 1
-LAST	P735	Q1158710	P1545	"1"
-#   add a mul alias "græningarúpa"
-LAST	Amul	"græningarúpa"
-
-# create a new item
-Q141633773	P26	LAST	S2600	"6000000006906066396"
-CREATE
-#   set the en label to "Else Hansdatter Kingo"
-LAST	Len	"Else Hansdatter Kingo"
-#   set the en description to "1635 - 1692"
-LAST	Den	"1635 - 1692"
-#   set the mul label to "Else Hansdatter Kingo"
-LAST	Lmul	"Else Hansdatter Kingo"
-#   set the ja label to "エルゼ・ハンスダッテル・キンゴ"
-LAST	Lja	"エルゼ・ハンスダッテル・キンゴ"
-#   set the zh label to "埃尔塞·汉斯达特·金戈"
-LAST	Lzh	"埃尔塞·汉斯达特·金戈"
-#   set the ko label to "엘세 한스다테르 키오"
-LAST	Lko	"엘세 한스다테르 키오"
-#   P31 instance of = Q5 human
-LAST	P31	Q5
-#   P21 sex or gender = Q6581072 female
-LAST	P21	Q6581072
-#   P2600 Geni.com profile ID = 6000000002717447808 Else Hansdatter Kingo, qualified P1810 subject named as Else Hansdatter Kingo
-LAST	P2600	"6000000002717447808"	P1810	"Else Hansdatter Kingo"
-#   P569 date of birth = +1635-00-00T00:00:00Z/9
-LAST	P569	+1635-00-00T00:00:00Z/9	S2600	"6000000002717447808"
-#   P570 date of death = +1692-00-00T00:00:00Z/9
-LAST	P570	+1692-00-00T00:00:00Z/9	S2600	"6000000002717447808"
-#   P40 child = Q141678737 Elisabeth Jensdatter Kingo, 6 S., 5 D
-LAST	P40	Q141678737	S2600	"6000000002717447808"
-#   Q141678737 Elisabeth Jensdatter Kingo, 6 S., 5 D: P25 mother = the item just created
-#   the item just created: P735 given name = Q11857606
-LAST	P735	Q11857606
-#   P5056 patronym or matronym = Q141223482
-LAST	P5056	Q141223482
-
-# create a new item
-Q141678737	P25	LAST	S2600	"6000000002717447808"
-CREATE
 #   set the en label to "Mariet Danielsdotter"
 LAST	Len	"Mariet Danielsdotter"
 #   set the en description to "born circa 1638 Skellefteå Municipality"
@@ -763,156 +444,272 @@ LAST	Amul	"Margareta Olofsdotter"
 # create a new item
 Q141559858	P40	LAST	S2600	"6000000227892225285"
 CREATE
-#   set the en label to "Thoreus Laurentii"
-LAST	Len	"Thoreus Laurentii"
-#   set the en description to "Geni 6000000008268235518"
-LAST	Den	"Geni 6000000008268235518"
-#   set the mul label to "Thoreus Laurentii"
-LAST	Lmul	"Thoreus Laurentii"
-#   set the ja label to "トレウス・ラウレンティイ"
-LAST	Lja	"トレウス・ラウレンティイ"
-#   set the zh label to "托雷乌斯·拉乌伦蒂伊"
-LAST	Lzh	"托雷乌斯·拉乌伦蒂伊"
-#   set the ko label to "토류스 라우렌티이"
-LAST	Lko	"토류스 라우렌티이"
+#   set the en label to "þórkildr Hvide"
+LAST	Len	"þórkildr Hvide"
+#   set the en description to "born circa 986"
+LAST	Den	"born circa 986"
+#   set the mul label to "þórkildr Hvide"
+LAST	Lmul	"þórkildr Hvide"
+#   set the ja label to "トルキルドル・ヴィーデ"
+LAST	Lja	"トルキルドル・ヴィーデ"
+#   set the zh label to "托尔基尔德尔·维德"
+LAST	Lzh	"托尔基尔德尔·维德"
+#   set the ko label to "토르킬드르 흐비데"
+LAST	Lko	"토르킬드르 흐비데"
 #   P31 instance of = Q5 human
 LAST	P31	Q5
 #   P21 sex or gender = Q6581097 male
 LAST	P21	Q6581097
-#   P2600 Geni.com profile ID = 6000000008268235518 Thoreus Laurentii, qualified P1810 subject named as Thoreus Laurentii
-LAST	P2600	"6000000008268235518"	P1810	"Thoreus Laurentii"
-#   P40 child = Q141610272 Tolla Toresdotter
-LAST	P40	Q141610272	S2600	"6000000008268235518"
-#   Q141610272 Tolla Toresdotter: P22 father = the item just created
+#   P2600 Geni.com profile ID = 6000000000945065547 þórkildr Hvide, qualified P1810 subject named as þórkildr Lejre Hvide
+LAST	P2600	"6000000000945065547"	P1810	"þórkildr Lejre Hvide"
+#   P569 date of birth = +0986-00-00T00:00:00Z/9, qualified P1480 sourcing circumstances Q5727902 circa
+LAST	P569	+0986-00-00T00:00:00Z/9	P1480	Q5727902	S2600	"6000000000945065547"
+#   P26 spouse = Q141621917 NN hustru
+LAST	P26	Q141621917	S2600	"6000000000945065547"
+#   P40 child = Q101248742 Ingibjörg Thorkildsdatter
+LAST	P40	Q101248742	S2600	"6000000000945065547"
+#   Q141621917 NN hustru: P26 spouse = the item just created
+#   Q101248742 Ingibjörg Thorkildsdatter: P22 father = the item just created
+#   the item just created: P734 family name = Q55222347 Hvide
+LAST	P734	Q55222347
+#   add a mul alias "Lejre Hvide"
+LAST	Amul	"Lejre Hvide"
+#   add a mul alias "Torkel Leijra"
+LAST	Amul	"Torkel Leijra"
 
 # create a new item
-Q141610272	P22	LAST	S2600	"6000000008268235518"
+Q141621917	P26	LAST	S2600	"6000000000945065547"
 CREATE
-#   set the en label to "Hjorvard Helgesson"
-LAST	Len	"Hjorvard Helgesson"
-#   set the en description to "circa 385 Sarpsborg - circa 450"
-LAST	Den	"circa 385 Sarpsborg - circa 450"
-#   set the mul label to "Hjorvard Helgesson"
-LAST	Lmul	"Hjorvard Helgesson"
-#   set the ja label to "ヨルヴァルド・ヘルゲソン"
-LAST	Lja	"ヨルヴァルド・ヘルゲソン"
-#   set the zh label to "永尔瓦尔德·黑尔格松"
-LAST	Lzh	"永尔瓦尔德·黑尔格松"
-#   set the ko label to "호르바르드 헬게손"
-LAST	Lko	"호르바르드 헬게손"
-#   P31 instance of = Q5 human
-LAST	P31	Q5
-#   P21 sex or gender = Q6581097 male
-LAST	P21	Q6581097
-#   P2600 Geni.com profile ID = 6000000020296029454 Hjorvard Helgesson, qualified P1810 subject named as Hjorvard Helgesson
-LAST	P2600	"6000000020296029454"	P1810	"Hjorvard Helgesson"
-#   P569 date of birth = +0385-00-00T00:00:00Z/9, qualified P1480 sourcing circumstances Q5727902 circa
-LAST	P569	+0385-00-00T00:00:00Z/9	P1480	Q5727902	S2600	"6000000020296029454"
-#   P570 date of death = +0450-00-00T00:00:00Z/9, qualified P1480 sourcing circumstances Q5727902 circa
-LAST	P570	+0450-00-00T00:00:00Z/9	P1480	Q5727902	S2600	"6000000020296029454"
-#   P22 father = Q141610375 Helge Hjorvardsson
-LAST	P22	Q141610375	S2600	"6000000020296029454"
-#   P25 mother = Q141610366 Svåva Eylimisdotter
-LAST	P25	Q141610366	S2600	"6000000020296029454"
-#   P3373 sibling = Q141562405 Hervor Helgesdatter
-LAST	P3373	Q141562405	S2600	"6000000020296029454"
-#   P40 child = Q141678694 Svadi Hjøvardsson Hjovardsson
-LAST	P40	Q141678694	S2600	"6000000020296029454"
-#   Q141610375 Helge Hjorvardsson: P40 child = the item just created
-#   Q141610366 Svåva Eylimisdotter: P40 child = the item just created
-#   Q141562405 Hervor Helgesdatter: P3373 sibling = the item just created
-#   Q141678694 Svadi Hjøvardsson Hjovardsson: P22 father = the item just created
-#   the item just created: P5056 patronym or matronym = Q141584080, qualified P144 based on Q141610375 Helge Hjorvardsson
-LAST	P5056	Q141584080	P144	Q141610375
-#   P734 family name = Q108474139
-LAST	P734	Q108474139
-
-# create a new item
-Q141610375	P40	LAST	S2600	"6000000020296029454"
-CREATE
-#   set the en label to "Małgorzata Szamotulska h. Nałęcz"
-LAST	Len	"Małgorzata Szamotulska h. Nałęcz"
-#   set the en description to "born circa 1320"
-LAST	Den	"born circa 1320"
-#   set the mul label to "Małgorzata Szamotulska h. Nałęcz"
-LAST	Lmul	"Małgorzata Szamotulska h. Nałęcz"
-#   set the ja label to "マウゴジャータ・スザモトルスカ・h・ナヴェクズ"
-LAST	Lja	"マウゴジャータ・スザモトルスカ・h・ナヴェクズ"
-#   set the zh label to "马乌戈热塔·斯扎莫图尔斯卡·h·纳韦克兹"
-LAST	Lzh	"马乌戈热塔·斯扎莫图尔斯卡·h·纳韦克兹"
-#   set the ko label to "말고자타 사모툴스카 h 나레츠"
-LAST	Lko	"말고자타 사모툴스카 h 나레츠"
+#   set the en label to "Sirke Lipshitz"
+LAST	Len	"Sirke Lipshitz"
+#   set the en description to "born circa 1590"
+LAST	Den	"born circa 1590"
+#   set the mul label to "Sirke Lipshitz"
+LAST	Lmul	"Sirke Lipshitz"
+#   add a mul alias "Sirke Klausner"
+LAST	Amul	"Sirke Klausner"
+#   set the ja label to "シルケ・リプスヒトズ"
+LAST	Lja	"シルケ・リプスヒトズ"
+#   set the zh label to "西尔凯·利普斯希特兹"
+LAST	Lzh	"西尔凯·利普斯希特兹"
+#   set the ko label to "시르케 리프시츠"
+LAST	Lko	"시르케 리프시츠"
 #   P31 instance of = Q5 human
 LAST	P31	Q5
 #   P21 sex or gender = Q6581072 female
 LAST	P21	Q6581072
-#   P2600 Geni.com profile ID = 6000000013630690423 Małgorzata Szamotulska h. Nałęcz, qualified P1810 subject named as Małgorzata Szamotulska h. Nałęcz
-LAST	P2600	"6000000013630690423"	P1810	"Małgorzata Szamotulska h. Nałęcz"
-#   P569 date of birth = +1320-00-00T00:00:00Z/9, qualified P1480 sourcing circumstances Q5727902 circa
-LAST	P569	+1320-00-00T00:00:00Z/9	P1480	Q5727902	S2600	"6000000013630690423"
-#   P26 spouse = Q141528193 Betkin von der Osten Ritter
-LAST	P26	Q141528193	S2600	"6000000013630690423"
-#   P40 child = Q141517750 Margarethe von der Osten
-LAST	P40	Q141517750	S2600	"6000000013630690423"
-#   P40 child = Q141539009 Ulryk Orlik von der Osten Sr.
-LAST	P40	Q141539009	S2600	"6000000013630690423"
-#   P40 child = Q141564729 Arnold von der Osten
-LAST	P40	Q141564729	S2600	"6000000013630690423"
-#   Q141528193 Betkin von der Osten Ritter: P26 spouse = the item just created
-#   Q141517750 Margarethe von der Osten: P25 mother = the item just created
-#   Q141539009 Ulryk Orlik von der Osten Sr.: P25 mother = the item just created
-#   Q141564729 Arnold von der Osten: P25 mother = the item just created
-#   the item just created: P735 given name = Q15891793 Małgorzata
-LAST	P735	Q15891793
-#   add a mul alias "von Satzkow"
-LAST	Amul	"von Satzkow"
+#   P2600 Geni.com profile ID = 6000000007074885293 Sirke Lipshitz, qualified P1810 subject named as Sirke Lipshitz
+LAST	P2600	"6000000007074885293"	P1810	"Sirke Lipshitz"
+#   P569 date of birth = +1590-00-00T00:00:00Z/9, qualified P1480 sourcing circumstances Q5727902 circa
+LAST	P569	+1590-00-00T00:00:00Z/9	P1480	Q5727902	S2600	"6000000007074885293"
+#   P40 child = Q141678735 Arye-Leib Fishles Klausner [der Hoicher
+LAST	P40	Q141678735	S2600	"6000000007074885293"
+#   Q141678735 Arye-Leib Fishles Klausner [der Hoicher: P25 mother = the item just created
+#   the item just created: P734 family name = Q37481037 Lipshitz, qualified P3831 object of statement has role Q2507958 birth name
+LAST	P734	Q37481037	P3831	Q2507958
+#   P734 family name = Q21449729 Klausner, qualified P3831 object of statement has role Q28418670 married name
+LAST	P734	Q21449729	P3831	Q28418670
 
 # create a new item
-Q141528193	P26	LAST	S2600	"6000000013630690423"
+Q141678735	P25	LAST	S2600	"6000000007074885293"
 CREATE
-#   set the en label to "Nefsteinn Bårdson Bárðarson"
-LAST	Len	"Nefsteinn Bårdson Bárðarson"
-#   set the en description to "circa 940 Sogn og Fjordane - Aurland Municipality"
-LAST	Den	"circa 940 Sogn og Fjordane - Aurland Municipality"
-#   set the mul label to "Nefsteinn Bårdson Bárðarson"
-LAST	Lmul	"Nefsteinn Bårdson Bárðarson"
-#   set the ja label to "ネフステイン・ボールドソン・バルダルソン"
-LAST	Lja	"ネフステイン・ボールドソン・バルダルソン"
-#   set the zh label to "内夫斯特因·博尔德松·巴尔达尔松"
-LAST	Lzh	"内夫斯特因·博尔德松·巴尔达尔松"
-#   set the ko label to "네프스테인 보르드손 바르다르손"
-LAST	Lko	"네프스테인 보르드손 바르다르손"
+#   the item just created: set the mul label to "NN Holum"
+LAST	Lmul	"NN Holum"
+#   set the en label to "NN Holum"
+LAST	Len	"NN Holum"
+#   set the en description to "Geni 6000000014237551087"
+LAST	Den	"Geni 6000000014237551087"
+#   P31 instance of = Q5 human
+LAST	P31	Q5
+#   P21 sex or gender = Q6581072 female
+LAST	P21	Q6581072
+#   P2600 Geni.com profile ID = 6000000014237551087 NN Holum
+LAST	P2600	"6000000014237551087"
+#   P40 child = Q141625666 Tallak Torgrimson Holum
+LAST	P40	Q141625666	S2600	"6000000014237551087"
+#   Q141625666 Tallak Torgrimson Holum: P25 mother = the item just created
+
+# create a new item
+Q141625666	P25	LAST	S2600	"6000000014237551087"
+CREATE
+#   set the en label to "Olaug Osmundsdatter Svenevig"
+LAST	Len	"Olaug Osmundsdatter Svenevig"
+#   set the en description to "Svennevig - 1655"
+LAST	Den	"Svennevig - 1655"
+#   set the mul label to "Olaug Osmundsdatter Svenevig"
+LAST	Lmul	"Olaug Osmundsdatter Svenevig"
+#   set the ja label to "オラウグ・オスムンドスダッテル・スヴェネヴィグ"
+LAST	Lja	"オラウグ・オスムンドスダッテル・スヴェネヴィグ"
+#   set the zh label to "奥拉乌格·奥斯蒙德斯达特·斯韦内维格"
+LAST	Lzh	"奥拉乌格·奥斯蒙德斯达特·斯韦内维格"
+#   set the ko label to "오라욱 오스문드스다테르 스베네빅"
+LAST	Lko	"오라욱 오스문드스다테르 스베네빅"
+#   P31 instance of = Q5 human
+LAST	P31	Q5
+#   P21 sex or gender = Q6581072 female
+LAST	P21	Q6581072
+#   P2600 Geni.com profile ID = 4427840596290032936 Olaug Osmundsdatter Svenevig, qualified P1810 subject named as Olaug Osmundsdatter Svenevig
+LAST	P2600	"4427840596290032936"	P1810	"Olaug Osmundsdatter Svenevig"
+#   P570 date of death = +1655-00-00T00:00:00Z/9
+LAST	P570	+1655-00-00T00:00:00Z/9	S2600	"4427840596290032936"
+#   P40 child = Q141620121 Torborg Tronsdatter Bringsjord
+LAST	P40	Q141620121	S2600	"4427840596290032936"
+#   Q141620121 Torborg Tronsdatter Bringsjord: P25 mother = the item just created
+#   the item just created: P735 given name = Q11993398 Olaug
+LAST	P735	Q11993398
+#   P5056 patronym or matronym = Q141440449
+LAST	P5056	Q141440449
+#   add a mul alias "Olu"
+LAST	Amul	"Olu"
+#   add a mul alias "Olaug Svenevig"
+LAST	Amul	"Olaug Svenevig"
+
+# create a new item
+Q141620121	P25	LAST	S2600	"4427840596290032936"
+CREATE
+#   set the en label to "Þorgils Arisson Røykanes"
+LAST	Len	"Þorgils Arisson Røykanes"
+#   set the en description to "born 970"
+LAST	Den	"born 970"
+#   set the mul label to "Þorgils Arisson Røykanes"
+LAST	Lmul	"Þorgils Arisson Røykanes"
+#   set the ja label to "トルギルス・アリソン・ロイカネス"
+LAST	Lja	"トルギルス・アリソン・ロイカネス"
+#   set the zh label to "托尔吉尔斯·阿里松·罗伊卡内斯"
+LAST	Lzh	"托尔吉尔斯·阿里松·罗伊卡内斯"
+#   set the ko label to "토르길스 아리손 뢰이카네스"
+LAST	Lko	"토르길스 아리손 뢰이카네스"
 #   P31 instance of = Q5 human
 LAST	P31	Q5
 #   P21 sex or gender = Q6581097 male
 LAST	P21	Q6581097
-#   P2600 Geni.com profile ID = 6000000003820973115 Nefsteinn Bårdson Bárðarson, qualified P1810 subject named as Nefsteinn Bårdson Bárðarson
-LAST	P2600	"6000000003820973115"	P1810	"Nefsteinn Bårdson Bárðarson"
-LAST	P2889	"GYQM-9CQ"	P1810	"Nefsteinn Bårdson Nevstein"
-#   P569 date of birth = +0940-00-00T00:00:00Z/9, qualified P1480 sourcing circumstances Q5727902 circa
-LAST	P569	+0940-00-00T00:00:00Z/9	P1480	Q5727902	S2600	"6000000003820973115"
-#   P19 place of birth = Q50626 Sogn og Fjordane, qualified P1932 object named as Sogn og Fjordane, Norway
-LAST	P19	Q50626	P1932	"Sogn og Fjordane, Norway"	S2889	"GYQM-9CQ"
-#   P20 place of death = Q486700 Aurland Municipality, qualified P1932 object named as Aurland
-LAST	P20	Q486700	P1932	"Aurland"	S2600	"6000000003820973115"
-#   P26 spouse = Q141560669 Rannveig Thordsdotter Sr.
-LAST	P26	Q141560669	S2600	"6000000003820973115"	S2889	"GYQM-9CQ"
-#   P40 child = Q141632400 Bård Nefsteinsson
-LAST	P40	Q141632400	S2600	"6000000003820973115"	S2889	"GYQM-9CQ"
-#   P40 child = Q141515097 Helge Rannveigsson
-LAST	P40	Q141515097	S2600	"6000000003820973115"
-#   P40 child = Q141624421 Halldor Rannveigsson av Sogn
-LAST	P40	Q141624421	S2600	"6000000003820973115"
-#   Q141560669 Rannveig Thordsdotter Sr.: P26 spouse = the item just created
-#   Q141632400 Bård Nefsteinsson: P22 father = the item just created
-#   Q141515097 Helge Rannveigsson: P22 father = the item just created
-#   the item just created: P5056 patronym or matronym = Q141612221
-LAST	P5056	Q141612221
-#   add a mul alias "Nefsteinn Bárðarson"
-LAST	Amul	"Nefsteinn Bárðarson"
+#   P2600 Geni.com profile ID = 6000000000583224968 Þorgils Arisson Røykanes, qualified P1810 subject named as Þorgils Arisson Røykanes
+LAST	P2600	"6000000000583224968"	P1810	"Þorgils Arisson Røykanes"
+#   P569 date of birth = +0970-00-00T00:00:00Z/9
+LAST	P569	+0970-00-00T00:00:00Z/9	S2600	"6000000000583224968"
+#   P26 spouse = Q141624562 Gríma Hallkelsdóttir
+LAST	P26	Q141624562	S2600	"6000000000583224968"
+#   P26 spouse = Q135529148 Helga Einarsdóttir
+LAST	P26	Q135529148	S2600	"6000000000583224968"
+#   P40 child = Q141621768 Ari den Sterke
+LAST	P40	Q141621768	S2600	"6000000000583224968"
+#   P40 child = Q135529147 Valgerður Þorgilsdóttir
+LAST	P40	Q135529147	S2600	"6000000000583224968"
+#   Q141624562 Gríma Hallkelsdóttir: P26 spouse = the item just created
+#   Q135529148 Helga Einarsdóttir: P26 spouse = the item just created
+#   Q141621768 Ari den Sterke: P22 father = the item just created
+#   Q135529147 Valgerður Þorgilsdóttir: P22 father = the item just created
+#   the item just created: P735 given name = Q16421414 Þorgils
+LAST	P735	Q16421414
 
 # create a new item
-Q141560669	P26	LAST	S2600	"6000000003820973115"	S2889	"GYQM-9CQ"
+Q141624562	P26	LAST	S2600	"6000000000583224968"
+CREATE
+#   set the en label to "Hörður Ketil"
+LAST	Len	"Hörður Ketil"
+#   set the en description to "circa 900 Yrjar (Austråt) og Gimsar - Iceland"
+LAST	Den	"circa 900 Yrjar (Austråt) og Gimsar - Iceland"
+#   set the mul label to "Hörður Ketil"
+LAST	Lmul	"Hörður Ketil"
+#   set the ja label to "ホルドル・ケティル"
+LAST	Lja	"ホルドル・ケティル"
+#   set the zh label to "霍尔杜尔·凯蒂尔"
+LAST	Lzh	"霍尔杜尔·凯蒂尔"
+#   set the ko label to "회르두르 케틸"
+LAST	Lko	"회르두르 케틸"
+#   P31 instance of = Q5 human
+LAST	P31	Q5
+#   P21 sex or gender = Q6581097 male
+LAST	P21	Q6581097
+#   P2600 Geni.com profile ID = 6000000007329393664 Hörður Ketil, qualified P1810 subject named as Hörður Ketil Jernskjegg
+LAST	P2600	"6000000007329393664"	P1810	"Hörður Ketil Jernskjegg"
+#   P569 date of birth = +0900-00-00T00:00:00Z/9, qualified P1480 sourcing circumstances Q5727902 circa
+LAST	P569	+0900-00-00T00:00:00Z/9	P1480	Q5727902	S2600	"6000000007329393664"
+#   P20 place of death = Q189 Iceland, qualified P1932 object named as Iceland
+LAST	P20	Q189	P1932	"Iceland"	S2600	"6000000007329393664"
+#   P40 child = Q141625760 Reidar Hordsson
+LAST	P40	Q141625760	S2600	"6000000007329393664"
+#   Q141625760 Reidar Hordsson: P22 father = the item just created
+#   the item just created: P735 given name = Q19827695 Ketil, qualified P1545 series ordinal 2, P3831 object of statement has role Q245025 middle name
+LAST	P735	Q19827695	P1545	"2"	P3831	Q245025
+#   add a mul alias "Jernskjegg"
+LAST	Amul	"Jernskjegg"
+
+# create a new item
+Q141625760	P22	LAST	S2600	"6000000007329393664"
+CREATE
+#   set the en label to "Bárður Atlason"
+LAST	Len	"Bárður Atlason"
+#   set the en description to "1050 Canada - Aft 1126 Selárdalur, , Vestur-Bardastrandarsýsla, Iceland"
+LAST	Den	"1050 Canada - Aft 1126 Selárdalur, , Vestur-Bardastrandarsýsla, Iceland"
+#   set the mul label to "Bárður Atlason"
+LAST	Lmul	"Bárður Atlason"
+#   set the ja label to "バルドル・アトラソン"
+LAST	Lja	"バルドル・アトラソン"
+#   set the zh label to "巴尔杜尔·阿特拉松"
+LAST	Lzh	"巴尔杜尔·阿特拉松"
+#   set the ko label to "바르두르 아트라손"
+LAST	Lko	"바르두르 아트라손"
+#   P31 instance of = Q5 human
+LAST	P31	Q5
+#   P21 sex or gender = Q6581097 male
+LAST	P21	Q6581097
+#   P2600 Geni.com profile ID = 6000000006820728064 Bárður Atlason, qualified P1810 subject named as Bárður Svarti Atlason Atlason
+LAST	P2600	"6000000006820728064"	P1810	"Bárður Svarti Atlason Atlason"
+#   P569 date of birth = +1050-00-00T00:00:00Z/9
+LAST	P569	+1050-00-00T00:00:00Z/9	S2600	"6000000006820728064"
+#   P570 date of death = +1126-00-00T00:00:00Z/9, qualified P1319 earliest date +1126-00-00T00:00:00Z/9
+LAST	P570	+1126-00-00T00:00:00Z/9	P1319	+1126-00-00T00:00:00Z/9	S2600	"6000000006820728064"
+#   P19 place of birth = Q16 Canada, qualified P1932 object named as ca
+LAST	P19	Q16	P1932	"ca"	S2600	"6000000006820728064"
+#   P26 spouse = Q141584011 Birna Aronsdóttir
+LAST	P26	Q141584011	S2600	"6000000006820728064"
+#   P40 child = Q141583259 Aron Bårdarson
+LAST	P40	Q141583259	S2600	"6000000006820728064"
+#   Q141584011 Birna Aronsdóttir: P26 spouse = the item just created
+#   Q141583259 Aron Bårdarson: P22 father = the item just created
+#   the item just created: add a mul alias "Svarti Atlason"
+LAST	Amul	"Svarti Atlason"
+#   add a mul alias "the Black"
+LAST	Amul	"the Black"
+
+# create a new item
+Q141584011	P26	LAST	S2600	"6000000006820728064"
+CREATE
+#   set the en label to "Elisabeth Eriksdotter"
+LAST	Len	"Elisabeth Eriksdotter"
+#   set the en description to "circa 1642 Vallen 6 - 5 Dec 1725 Trehörningen ,Vallen 6"
+LAST	Den	"circa 1642 Vallen 6 - 5 Dec 1725 Trehörningen ,Vallen 6"
+#   set the mul label to "Elisabeth Eriksdotter"
+LAST	Lmul	"Elisabeth Eriksdotter"
+#   set the ja label to "エリーザベト・エリクスドッテル"
+LAST	Lja	"エリーザベト・エリクスドッテル"
+#   set the zh label to "伊丽莎白·埃里克斯多塔"
+LAST	Lzh	"伊丽莎白·埃里克斯多塔"
+#   set the ko label to "에리사베트 에리크스도테르"
+LAST	Lko	"에리사베트 에리크스도테르"
+#   P31 instance of = Q5 human
+LAST	P31	Q5
+#   P21 sex or gender = Q6581072 female
+LAST	P21	Q6581072
+#   P2600 Geni.com profile ID = 6000000000383817646 Elisabeth Eriksdotter, qualified P1810 subject named as Elisabeth Eriksdotter
+LAST	P2600	"6000000000383817646"	P1810	"Elisabeth Eriksdotter"
+#   P569 date of birth = +1642-00-00T00:00:00Z/9, qualified P1480 sourcing circumstances Q5727902 circa
+LAST	P569	+1642-00-00T00:00:00Z/9	P1480	Q5727902	S2600	"6000000000383817646"
+#   P570 date of death = +1725-12-05T00:00:00Z/11
+LAST	P570	+1725-12-05T00:00:00Z/11	S2600	"6000000000383817646"
+#   P40 child = Q141658895 Karin Eriksdotter
+LAST	P40	Q141658895	S2600	"6000000000383817646"
+#   Q141658895 Karin Eriksdotter: P25 mother = the item just created
+#   the item just created: P735 given name = Q63611044 Elisabeth
+LAST	P735	Q63611044
+#   P734 family name = Q108474139
+LAST	P734	Q108474139
+#   add a mul alias "Elsa Ersdotter"
+LAST	Amul	"Elsa Ersdotter"
+
+# create a new item
+Q141658895	P25	LAST	S2600	"6000000000383817646"
 CREATE
 #   set the en label to "Ingunn Þorsteinsdóttir"
 LAST	Len	"Ingunn Þorsteinsdóttir"
@@ -948,34 +745,77 @@ LAST	P734	Q108474139
 # create a new item
 Q141584008	P26	LAST	S2600	"6000000003645906433"
 CREATE
-#   set the en label to "Voltekin von Güntersberg"
-LAST	Len	"Voltekin von Güntersberg"
-#   set the en description to "died circa 1336"
-LAST	Den	"died circa 1336"
-#   set the mul label to "Voltekin von Güntersberg"
-LAST	Lmul	"Voltekin von Güntersberg"
-#   add a mul alias "Voltekin Walter von Güntersberg"
-LAST	Amul	"Voltekin Walter von Güntersberg"
-#   set the ja label to "ヴォルテキン・ヴォン・ギンテルスベルグ"
-LAST	Lja	"ヴォルテキン・ヴォン・ギンテルスベルグ"
-#   set the zh label to "沃尔特金·翁·金特尔斯贝尔格"
-LAST	Lzh	"沃尔特金·翁·金特尔斯贝尔格"
-#   set the ko label to "볼테킨 본 귄테르스베륵"
-LAST	Lko	"볼테킨 본 귄테르스베륵"
+#   set the en label to "Jens Jonsøn"
+LAST	Len	"Jens Jonsøn"
+#   set the en description to "circa 1635 Askerne sogn - circa 1686"
+LAST	Den	"circa 1635 Askerne sogn - circa 1686"
+#   set the mul label to "Jens Jonsøn"
+LAST	Lmul	"Jens Jonsøn"
+#   set the ja label to "イェンス・ヨンソン"
+LAST	Lja	"イェンス・ヨンソン"
+#   set the zh label to "延斯·永松"
+LAST	Lzh	"延斯·永松"
+#   set the ko label to "젠스 존쇤"
+LAST	Lko	"젠스 존쇤"
 #   P31 instance of = Q5 human
 LAST	P31	Q5
 #   P21 sex or gender = Q6581097 male
 LAST	P21	Q6581097
-#   P2600 Geni.com profile ID = 6000000015838409805 Voltekin [? Walter] von Güntersberg, qualified P1810 subject named as Voltekin [? Walter] von Güntersberg
-LAST	P2600	"6000000015838409805"	P1810	"Voltekin [? Walter] von Güntersberg"
-#   P570 date of death = +1336-00-00T00:00:00Z/9, qualified P1480 sourcing circumstances Q5727902 circa
-LAST	P570	+1336-00-00T00:00:00Z/9	P1480	Q5727902	S2600	"6000000015838409805"
-#   P40 child = Q141519216 Henning von Güntersberg
-LAST	P40	Q141519216	S2600	"6000000015838409805"
-#   Q141519216 Henning von Güntersberg: P22 father = the item just created
+#   P2600 Geni.com profile ID = 4578695741500122504 Jens Jonsøn, qualified P1810 subject named as Jens Jonsøn
+LAST	P2600	"4578695741500122504"	P1810	"Jens Jonsøn"
+#   P569 date of birth = +1635-00-00T00:00:00Z/9, qualified P1480 sourcing circumstances Q5727902 circa
+LAST	P569	+1635-00-00T00:00:00Z/9	P1480	Q5727902	S2600	"4578695741500122504"
+#   P570 date of death = +1686-00-00T00:00:00Z/9, qualified P1480 sourcing circumstances Q5727902 circa
+LAST	P570	+1686-00-00T00:00:00Z/9	P1480	Q5727902	S2600	"4578695741500122504"
+#   P40 child = Q141678737 Elisabeth Jensdatter Kingo, 6 S., 5 D
+LAST	P40	Q141678737	S2600	"4578695741500122504"
+#   Q141678737 Elisabeth Jensdatter Kingo, 6 S., 5 D: P22 father = the item just created
+#   the item just created: P735 given name = Q2246251 Jens
+LAST	P735	Q2246251
+#   add a mul alias "Jens Jensen"
+LAST	Amul	"Jens Jensen"
 
 # create a new item
-Q141519216	P22	LAST	S2600	"6000000015838409805"
+Q141678737	P22	LAST	S2600	"4578695741500122504"
+CREATE
+#   set the en label to "Miriam Mirl Teomim"
+LAST	Len	"Miriam Mirl Teomim"
+#   set the en description to "9 Jan 1575 Vienna, Wien, Austria - 21 Feb 1639"
+LAST	Den	"9 Jan 1575 Vienna, Wien, Austria - 21 Feb 1639"
+#   set the mul label to "Miriam Mirl Teomim"
+LAST	Lmul	"Miriam Mirl Teomim"
+#   add a mul alias "Miriam Mirl Wallerstein"
+LAST	Amul	"Miriam Mirl Wallerstein"
+#   set the ja label to "ミリアム・ミルル・テオミム"
+LAST	Lja	"ミリアム・ミルル・テオミム"
+#   set the zh label to "米丽亚姆·米尔尔·特奥米姆"
+LAST	Lzh	"米丽亚姆·米尔尔·特奥米姆"
+#   set the ko label to "미리암 밀 테오밈"
+LAST	Lko	"미리암 밀 테오밈"
+#   P31 instance of = Q5 human
+LAST	P31	Q5
+#   P21 sex or gender = Q6581072 female
+LAST	P21	Q6581072
+#   P2600 Geni.com profile ID = 383702242840007537 Miriam Mirl Teomim, qualified P1810 subject named as Miriam Mirl Teomim
+LAST	P2600	"383702242840007537"	P1810	"Miriam Mirl Teomim"
+#   P569 date of birth = +1575-01-09T00:00:00Z/11
+LAST	P569	+1575-01-09T00:00:00Z/11	S2600	"383702242840007537"
+#   P570 date of death = +1639-02-21T00:00:00Z/11
+LAST	P570	+1639-02-21T00:00:00Z/11	S2600	"383702242840007537"
+#   P40 child = Q142292320 Rachel Heller Heller Wallerstein
+LAST	P40	Q142292320	S2600	"383702242840007537"
+#   Q142292320 Rachel Heller Heller Wallerstein: P25 mother = the item just created
+#   the item just created: P735 given name = Q1938195 Miriam, qualified P1545 series ordinal 1
+LAST	P735	Q1938195	P1545	"1"
+#   P735 given name = Q102046962, qualified P1545 series ordinal 2, P3831 object of statement has role Q245025 middle name
+LAST	P735	Q102046962	P1545	"2"	P3831	Q245025
+#   P734 family name = Q21488957 Wallerstein, qualified P3831 object of statement has role Q28418670 married name
+LAST	P734	Q21488957	P3831	Q28418670
+#   add a mul alias "Sara"
+LAST	Amul	"Sara"
+
+# create a new item
+Q142292320	P25	LAST	S2600	"383702242840007537"
 CREATE
 #   set the en label to "Naftali Zvi Hirsch Fischel"
 LAST	Len	"Naftali Zvi Hirsch Fischel"
@@ -1016,292 +856,34 @@ LAST	Amul	"President Eretz Hakodesh [The Holy Land]"
 # create a new item
 Q141678668	P22	LAST	S2600	"4435440"
 CREATE
-#   set the en label to "Þorsteinn Böðvarsson"
-LAST	Len	"Þorsteinn Böðvarsson"
-#   set the en description to "born 820 Hof, Hof i Alptafirdi, Nordur-Mula, Iceland"
-LAST	Den	"born 820 Hof, Hof i Alptafirdi, Nordur-Mula, Iceland"
-#   set the mul label to "Þorsteinn Böðvarsson"
-LAST	Lmul	"Þorsteinn Böðvarsson"
-#   set the ja label to "トルステイン・ボドヴァルソン"
-LAST	Lja	"トルステイン・ボドヴァルソン"
-#   set the zh label to "托尔斯特因·博德瓦尔松"
-LAST	Lzh	"托尔斯特因·博德瓦尔松"
-#   set the ko label to "토르스테인 뵈드바르손"
-LAST	Lko	"토르스테인 뵈드바르손"
+#   set the en label to "Askil Fintland"
+LAST	Len	"Askil Fintland"
+#   set the en description to "born circa 1410 Fintland"
+LAST	Den	"born circa 1410 Fintland"
+#   set the mul label to "Askil Fintland"
+LAST	Lmul	"Askil Fintland"
+#   set the ja label to "アスキル・フィントランド"
+LAST	Lja	"アスキル・フィントランド"
+#   set the zh label to "阿斯基尔·芬特兰德"
+LAST	Lzh	"阿斯基尔·芬特兰德"
+#   set the ko label to "아스킬 핀트란드"
+LAST	Lko	"아스킬 핀트란드"
 #   P31 instance of = Q5 human
 LAST	P31	Q5
 #   P21 sex or gender = Q6581097 male
 LAST	P21	Q6581097
-#   P2600 Geni.com profile ID = 6000000006803576196 Þorsteinn Böðvarsson, qualified P1810 subject named as Þorsteinn Böðvarsson
-LAST	P2600	"6000000006803576196"	P1810	"Þorsteinn Böðvarsson"
-#   P569 date of birth = +0820-00-00T00:00:00Z/9
-LAST	P569	+0820-00-00T00:00:00Z/9	S2600	"6000000006803576196"
-#   P40 child = Q141633780 Hall Thórsteinsson
-LAST	P40	Q141633780	S2600	"6000000006803576196"
-#   Q141633780 Hall Thórsteinsson: P22 father = the item just created
-#   the item just created: P735 given name = Q16282077
-LAST	P735	Q16282077
-#   P5056 patronym or matronym = Q38370471
-LAST	P5056	Q38370471
-#   P734 family name = Q108474139
-LAST	P734	Q108474139
+#   P2600 Geni.com profile ID = 6000000017165888536 Askil Fintland, qualified P1810 subject named as Askil Fintland
+LAST	P2600	"6000000017165888536"	P1810	"Askil Fintland"
+#   P569 date of birth = +1410-00-00T00:00:00Z/9, qualified P1480 sourcing circumstances Q5727902 circa
+LAST	P569	+1410-00-00T00:00:00Z/9	P1480	Q5727902	S2600	"6000000017165888536"
+#   P40 child = Q141633861 Øystein Askilsen Fintland
+LAST	P40	Q141633861	S2600	"6000000017165888536"
+#   Q141633861 Øystein Askilsen Fintland: P22 father = the item just created
+#   the item just created: P734 family name = Q141569057
+LAST	P734	Q141569057
 
 # create a new item
-Q141633780	P22	LAST	S2600	"6000000006803576196"
-CREATE
-#   set the en label to "wife"
-LAST	Len	"wife"
-#   set the en description to "Geni 6000000008947306016"
-LAST	Den	"Geni 6000000008947306016"
-#   set the mul label to "wife"
-LAST	Lmul	"wife"
-#   set the ja label to "ヴィフェ"
-LAST	Lja	"ヴィフェ"
-#   set the zh label to "维费"
-LAST	Lzh	"维费"
-#   set the ko label to "위페"
-LAST	Lko	"위페"
-#   P31 instance of = Q5 human
-LAST	P31	Q5
-#   P21 sex or gender = Q6581072 female
-LAST	P21	Q6581072
-#   P2600 Geni.com profile ID = 6000000008947306016 wife, Zvi Hirsch, qualified P1810 subject named as wife, Zvi Hirsch
-LAST	P2600	"6000000008947306016"	P1810	"wife, Zvi Hirsch"
-#   P40 child = Q141678668 Ephraim Fischel HaCohen [of Lvov] ABD Lukow
-LAST	P40	Q141678668	S2600	"6000000008947306016"
-#   Q141678668 Ephraim Fischel HaCohen [of Lvov] ABD Lukow: P25 mother = the item just created
-#   the item just created: P735 given name = Q231342 Zvi, qualified P1545 series ordinal 1
-LAST	P735	Q231342	P1545	"1"
-#   P735 given name = Q21146930 Hirsch, qualified P1545 series ordinal 2, P3831 object of statement has role Q245025 middle name
-LAST	P735	Q21146930	P1545	"2"	P3831	Q245025
-
-# create a new item
-Q141678668	P25	LAST	S2600	"6000000008947306016"
-CREATE
-#   the item just created: set the mul label to "NN Holum"
-LAST	Lmul	"NN Holum"
-#   set the en label to "NN Holum"
-LAST	Len	"NN Holum"
-#   set the en description to "Geni 6000000014237551087"
-LAST	Den	"Geni 6000000014237551087"
-#   P31 instance of = Q5 human
-LAST	P31	Q5
-#   P21 sex or gender = Q6581072 female
-LAST	P21	Q6581072
-#   P2600 Geni.com profile ID = 6000000014237551087 NN Holum
-LAST	P2600	"6000000014237551087"
-#   P40 child = Q141625666 Tallak Torgrimson Holum
-LAST	P40	Q141625666	S2600	"6000000014237551087"
-#   Q141625666 Tallak Torgrimson Holum: P25 mother = the item just created
-
-# create a new item
-Q141625666	P25	LAST	S2600	"6000000014237551087"
-CREATE
-#   set the en label to "Hanne Jørgine Mathilde Breda"
-LAST	Len	"Hanne Jørgine Mathilde Breda"
-#   set the en description to "Geni 6000000018262334458"
-LAST	Den	"Geni 6000000018262334458"
-#   set the mul label to "Hanne Jørgine Mathilde Breda"
-LAST	Lmul	"Hanne Jørgine Mathilde Breda"
-#   set the ja label to "ハンネ・ヨルギネ・マティルデ・ブレダ"
-LAST	Lja	"ハンネ・ヨルギネ・マティルデ・ブレダ"
-#   set the zh label to "汉妮·约尔吉内·玛蒂尔德·布雷达"
-LAST	Lzh	"汉妮·约尔吉内·玛蒂尔德·布雷达"
-#   set the ko label to "한네 죄르기네 마틸데 브레다"
-LAST	Lko	"한네 죄르기네 마틸데 브레다"
-#   P31 instance of = Q5 human
-LAST	P31	Q5
-#   P21 sex or gender = Q6581072 female
-LAST	P21	Q6581072
-#   P2600 Geni.com profile ID = 6000000018262334458 Hanne Jørgine Mathilde Breda, qualified P1810 subject named as Hanne Jørgine Mathilde Breda
-LAST	P2600	"6000000018262334458"	P1810	"Hanne Jørgine Mathilde Breda"
-#   P26 spouse = Q61081993
-LAST	P26	Q61081993	S2600	"6000000018262334458"
-#   P40 child = Q19720209 Oscar Wilhelm Eugen Storm
-LAST	P40	Q19720209	S2600	"6000000018262334458"
-#   Q61081993: P26 spouse = the item just created
-#   Q19720209 Oscar Wilhelm Eugen Storm: P25 mother = the item just created
-
-# create a new item
-Q61081993	P26	LAST	S2600	"6000000018262334458"
-CREATE
-#   the item just created: set the en label to "Endre Helgesen Hovland"
-LAST	Len	"Endre Helgesen Hovland"
-#   set the en description to "circa 1530 Hovland - 1563 Bjordal"
-LAST	Den	"circa 1530 Hovland - 1563 Bjordal"
-#   set the mul label to "Endre Helgesen Hovland"
-LAST	Lmul	"Endre Helgesen Hovland"
-#   add a mul alias "Endre Helgesen Bjordal"
-LAST	Amul	"Endre Helgesen Bjordal"
-#   set the ja label to "エンドレ・ヘルゲセン・ホヴランド"
-LAST	Lja	"エンドレ・ヘルゲセン・ホヴランド"
-#   set the zh label to "恩德雷·赫尔盖森·霍夫兰德"
-LAST	Lzh	"恩德雷·赫尔盖森·霍夫兰德"
-#   set the ko label to "엔드레 헬게센 호브란드"
-LAST	Lko	"엔드레 헬게센 호브란드"
-#   P31 instance of = Q5 human
-LAST	P31	Q5
-#   P21 sex or gender = Q6581097 male
-LAST	P21	Q6581097
-#   P2600 Geni.com profile ID = 6000000005609325974 Endre Helgesen Hovland, qualified P1810 subject named as Endre Helgesen Hovland
-LAST	P2600	"6000000005609325974"	P1810	"Endre Helgesen Hovland"
-#   P569 date of birth = +1530-00-00T00:00:00Z/9, qualified P1480 sourcing circumstances Q5727902 circa
-LAST	P569	+1530-00-00T00:00:00Z/9	P1480	Q5727902	S2600	"6000000005609325974"
-#   P570 date of death = +1563-00-00T00:00:00Z/9
-LAST	P570	+1563-00-00T00:00:00Z/9	S2600	"6000000005609325974"
-#   P40 child = Q141633236 Helge Endresen Bjordal
-LAST	P40	Q141633236	S2600	"6000000005609325974"
-#   Q141633236 Helge Endresen Bjordal: P22 father = the item just created
-#   the item just created: P735 given name = Q280861 Endre
-LAST	P735	Q280861
-#   P5056 patronym or matronym = Q141283711
-LAST	P5056	Q141283711
-#   P734 family name = Q21506695 Hovland, qualified P3831 object of statement has role Q2507958 birth name
-LAST	P734	Q21506695	P3831	Q2507958
-#   add a mul alias "Bjordal"
-LAST	Amul	"Bjordal"
-#   add a mul alias "Endre Bjordal"
-LAST	Amul	"Endre Bjordal"
-
-# create a new item
-Q141633236	P22	LAST	S2600	"6000000005609325974"
-CREATE
-#   set the en label to "Þorgils Arisson Røykanes"
-LAST	Len	"Þorgils Arisson Røykanes"
-#   set the en description to "born 970"
-LAST	Den	"born 970"
-#   set the mul label to "Þorgils Arisson Røykanes"
-LAST	Lmul	"Þorgils Arisson Røykanes"
-#   set the ja label to "トルギルス・アリソン・ロイカネス"
-LAST	Lja	"トルギルス・アリソン・ロイカネス"
-#   set the zh label to "托尔吉尔斯·阿里松·罗伊卡内斯"
-LAST	Lzh	"托尔吉尔斯·阿里松·罗伊卡内斯"
-#   set the ko label to "토르길스 아리손 뢰이카네스"
-LAST	Lko	"토르길스 아리손 뢰이카네스"
-#   P31 instance of = Q5 human
-LAST	P31	Q5
-#   P21 sex or gender = Q6581097 male
-LAST	P21	Q6581097
-#   P2600 Geni.com profile ID = 6000000000583224968 Þorgils Arisson Røykanes, qualified P1810 subject named as Þorgils Arisson Røykanes
-LAST	P2600	"6000000000583224968"	P1810	"Þorgils Arisson Røykanes"
-#   P569 date of birth = +0970-00-00T00:00:00Z/9
-LAST	P569	+0970-00-00T00:00:00Z/9	S2600	"6000000000583224968"
-#   P26 spouse = Q141624562 Gríma Hallkelsdóttir
-LAST	P26	Q141624562	S2600	"6000000000583224968"
-#   P26 spouse = Q135529148 Helga Einarsdóttir
-LAST	P26	Q135529148	S2600	"6000000000583224968"
-#   P40 child = Q141621768 Ari den Sterke
-LAST	P40	Q141621768	S2600	"6000000000583224968"
-#   P40 child = Q135529147 Valgerður Þorgilsdóttir
-LAST	P40	Q135529147	S2600	"6000000000583224968"
-#   Q141624562 Gríma Hallkelsdóttir: P26 spouse = the item just created
-#   Q135529148 Helga Einarsdóttir: P26 spouse = the item just created
-#   Q141621768 Ari den Sterke: P22 father = the item just created
-#   Q135529147 Valgerður Þorgilsdóttir: P22 father = the item just created
-#   the item just created: P735 given name = Q16421414 Þorgils
-LAST	P735	Q16421414
-
-# create a new item
-Q141624562	P26	LAST	S2600	"6000000000583224968"
-CREATE
-#   set the en label to "Karin Olofsdotter"
-LAST	Len	"Karin Olofsdotter"
-#   set the en description to "1682 Lovvattnet, Lovanger (AC) - 24 Nov 1745 Näset 3"
-LAST	Den	"1682 Lovvattnet, Lovanger (AC) - 24 Nov 1745 Näset 3"
-#   set the mul label to "Karin Olofsdotter"
-LAST	Lmul	"Karin Olofsdotter"
-#   set the ja label to "カーリン・オロフスドッテル"
-LAST	Lja	"カーリン・オロフスドッテル"
-#   set the zh label to "卡琳·奥洛夫斯多特"
-LAST	Lzh	"卡琳·奥洛夫斯多特"
-#   set the ko label to "카린 오로프스도테르"
-LAST	Lko	"카린 오로프스도테르"
-#   P31 instance of = Q5 human
-LAST	P31	Q5
-#   P21 sex or gender = Q6581072 female
-LAST	P21	Q6581072
-#   P2600 Geni.com profile ID = 6000000000341810554 Karin Olofsdotter, qualified P1810 subject named as Karin Olofsdotter
-LAST	P2600	"6000000000341810554"	P1810	"Karin Olofsdotter"
-#   P569 date of birth = +1682-00-00T00:00:00Z/9
-LAST	P569	+1682-00-00T00:00:00Z/9	S2600	"6000000000341810554"
-#   P570 date of death = +1745-11-24T00:00:00Z/11
-LAST	P570	+1745-11-24T00:00:00Z/11	S2600	"6000000000341810554"
-#   P40 child = Q141649462 Olof Stephansson
-LAST	P40	Q141649462	S2600	"6000000000341810554"
-#   Q141649462 Olof Stephansson: P25 mother = the item just created
-#   the item just created: P735 given name = Q1814118 Karin
-LAST	P735	Q1814118
-#   P5056 patronym or matronym = Q141250201
-LAST	P5056	Q141250201
-#   P734 family name = Q108474139
-LAST	P734	Q108474139
-
-# create a new item
-Q141649462	P25	LAST	S2600	"6000000000341810554"
-CREATE
-#   the item just created: set the en label to "Nachman Shrentzel"
-LAST	Len	"Nachman Shrentzel"
-#   set the en description to "Aft 1542 - Bet 24 Sep 1615 and 11 Sep 1616"
-LAST	Den	"Aft 1542 - Bet 24 Sep 1615 and 11 Sep 1616"
-#   set the mul label to "Nachman Shrentzel"
-LAST	Lmul	"Nachman Shrentzel"
-#   set the ja label to "ナフマン・スレントゼル"
-LAST	Lja	"ナフマン・スレントゼル"
-#   set the zh label to "纳克曼·斯伦特泽尔"
-LAST	Lzh	"纳克曼·斯伦特泽尔"
-#   set the ko label to "나츠만 스렌첼"
-LAST	Lko	"나츠만 스렌첼"
-#   P31 instance of = Q5 human
-LAST	P31	Q5
-#   P21 sex or gender = Q6581097 male
-LAST	P21	Q6581097
-#   P2600 Geni.com profile ID = 6000000007744085342 Nachman Shrentzel, qualified P1810 subject named as Nachman Shrentzel
-LAST	P2600	"6000000007744085342"	P1810	"Nachman Shrentzel"
-#   P569 date of birth = +1542-00-00T00:00:00Z/9, qualified P1319 earliest date +1542-00-00T00:00:00Z/9
-LAST	P569	+1542-00-00T00:00:00Z/9	P1319	+1542-00-00T00:00:00Z/9	S2600	"6000000007744085342"
-#   P570 date of death = +1615-09-24T00:00:00Z/11, qualified P1319 earliest date +1615-09-24T00:00:00Z/11, P1326 latest date +1616-00-00T00:00:00Z/9
-LAST	P570	+1615-09-24T00:00:00Z/11	P1319	+1615-09-24T00:00:00Z/11	P1326	+1616-00-00T00:00:00Z/9	S2600	"6000000007744085342"
-#   P40 child = Q141678761 Eliezer Lipmann Schrentzel [ReMa Gd.father]
-LAST	P40	Q141678761	S2600	"6000000007744085342"
-#   Q141678761 Eliezer Lipmann Schrentzel [ReMa Gd.father]: P22 father = the item just created
-#   the item just created: P735 given name = Q106107496 Nachman
-LAST	P735	Q106107496
-#   P734 family name = Q141625870
-LAST	P734	Q141625870
-#   add a mul alias "[KREIS-38]"
-LAST	Amul	"[KREIS-38]"
-
-# create a new item
-Q141678761	P22	LAST	S2600	"6000000007744085342"
-CREATE
-#   set the en label to "Magle Larsdatter Fuglestad"
-LAST	Len	"Magle Larsdatter Fuglestad"
-#   set the en description to "Geni 6000000004307839150"
-LAST	Den	"Geni 6000000004307839150"
-#   set the mul label to "Magle Larsdatter Fuglestad"
-LAST	Lmul	"Magle Larsdatter Fuglestad"
-#   set the ja label to "マグレ・ラーシュダッテル・フグレスタド"
-LAST	Lja	"マグレ・ラーシュダッテル・フグレスタド"
-#   set the zh label to "马格莱·拉尔斯达特·富格莱斯塔德"
-LAST	Lzh	"马格莱·拉尔斯达特·富格莱斯塔德"
-#   set the ko label to "마그레 라르스다테르 푸그레스타드"
-LAST	Lko	"마그레 라르스다테르 푸그레스타드"
-#   P31 instance of = Q5 human
-LAST	P31	Q5
-#   P21 sex or gender = Q6581072 female
-LAST	P21	Q6581072
-#   P2600 Geni.com profile ID = 6000000004307839150 Magle Larsdatter Fuglestad, qualified P1810 subject named as Magle Larsdatter Fuglestad
-LAST	P2600	"6000000004307839150"	P1810	"Magle Larsdatter Fuglestad"
-#   P40 child = Q141678703 Lauritz Rasmussen??? Fuglestad
-LAST	P40	Q141678703	S2600	"6000000004307839150"
-#   Q141678703 Lauritz Rasmussen??? Fuglestad: P25 mother = the item just created
-#   the item just created: P5056 patronym or matronym = Q141314142
-LAST	P5056	Q141314142
-#   P734 family name = Q27888895
-LAST	P734	Q27888895
-
-# create a new item
-Q141678703	P25	LAST	S2600	"6000000004307839150"
+Q141633861	P22	LAST	S2600	"6000000017165888536"
 CREATE
 #   set the en label to "Erik Larsson"
 LAST	Len	"Erik Larsson"
@@ -1380,67 +962,40 @@ LAST	Amul	"Sigrid Thorlaksdottir"
 # create a new item
 Q141583259	P26	LAST	S2600	"6000000018086389424"
 CREATE
-#   set the en label to "Þrándur"
-LAST	Len	"Þrándur"
-#   set the en description to "born 810 Canada"
-LAST	Den	"born 810 Canada"
-#   set the mul label to "Þrándur"
-LAST	Lmul	"Þrándur"
-#   set the ja label to "トランドル"
-LAST	Lja	"トランドル"
-#   set the zh label to "特兰杜尔"
-LAST	Lzh	"特兰杜尔"
-#   set the ko label to "트란두르"
-LAST	Lko	"트란두르"
+#   set the en label to "Rasmus Lauritsen Fuglestad"
+LAST	Len	"Rasmus Lauritsen Fuglestad"
+#   set the en description to "Geni 6000000004307457403"
+LAST	Den	"Geni 6000000004307457403"
+#   set the mul label to "Rasmus Lauritsen Fuglestad"
+LAST	Lmul	"Rasmus Lauritsen Fuglestad"
+#   set the ja label to "ラスマス・ラウリトセン・フグレスタド"
+LAST	Lja	"ラスマス・ラウリトセン・フグレスタド"
+#   set the zh label to "拉斯穆斯·拉乌里特森·富格莱斯塔德"
+LAST	Lzh	"拉斯穆斯·拉乌里特森·富格莱斯塔德"
+#   set the ko label to "라스무스 라우리트센 푸그레스타드"
+LAST	Lko	"라스무스 라우리트센 푸그레스타드"
 #   P31 instance of = Q5 human
 LAST	P31	Q5
 #   P21 sex or gender = Q6581097 male
 LAST	P21	Q6581097
-#   P2600 Geni.com profile ID = 6000000010222381696 Þrándur Trand näsa, qualified P1810 subject named as Þrándur 'nefja' Trand näsa
-LAST	P2600	"6000000010222381696"	P1810	"Þrándur 'nefja' Trand näsa"
-#   P569 date of birth = +0810-00-00T00:00:00Z/9
-LAST	P569	+0810-00-00T00:00:00Z/9	S2600	"6000000010222381696"
-#   P19 place of birth = Q16 Canada, qualified P1932 object named as ca
-LAST	P19	Q16	P1932	"ca"	S2600	"6000000010222381696"
-#   P40 child = Q141640455 Thorstein Thrandurson
-LAST	P40	Q141640455	S2600	"6000000010222381696"
-#   Q141640455 Thorstein Thrandurson: P22 father = the item just created
-#   the item just created: add a mul alias "nefja"
-LAST	Amul	"nefja"
+#   P2600 Geni.com profile ID = 6000000004307457403 Rasmus Lauritsen Fuglestad, qualified P1810 subject named as Rasmus Lauritsen Fuglestad
+LAST	P2600	"6000000004307457403"	P1810	"Rasmus Lauritsen Fuglestad"
+#   P40 child = Q141678703 Lauritz Rasmussen??? Fuglestad
+LAST	P40	Q141678703	S2600	"6000000004307457403"
+#   Q141678703 Lauritz Rasmussen??? Fuglestad: P22 father = the item just created
+#   the item just created: P735 given name = Q1785744 Rasmus
+LAST	P735	Q1785744
+#   P5056 patronym or matronym = Q141336975
+LAST	P5056	Q141336975
+#   P734 family name = Q27888895
+LAST	P734	Q27888895
+#   add a mul alias "Rasmus Larsen"
+LAST	Amul	"Rasmus Larsen"
+#   add a mul alias "Rasmus Fuglestad"
+LAST	Amul	"Rasmus Fuglestad"
 
 # create a new item
-Q141640455	P22	LAST	S2600	"6000000010222381696"
-CREATE
-#   the item just created: set the en label to "Helena"
-LAST	Len	"Helena"
-#   set the en description to "1510 - Aft 1540 Remsta 2"
-LAST	Den	"1510 - Aft 1540 Remsta 2"
-#   set the mul label to "Helena"
-LAST	Lmul	"Helena"
-#   set the ja label to "ヘレナ"
-LAST	Lja	"ヘレナ"
-#   set the zh label to "海伦娜"
-LAST	Lzh	"海伦娜"
-#   set the ko label to "헬레나"
-LAST	Lko	"헬레나"
-#   P31 instance of = Q5 human
-LAST	P31	Q5
-#   P21 sex or gender = Q6581072 female
-LAST	P21	Q6581072
-#   P2600 Geni.com profile ID = 6000000048242279890 Helena, qualified P1810 subject named as Helena
-LAST	P2600	"6000000048242279890"	P1810	"Helena"
-#   P569 date of birth = +1510-00-00T00:00:00Z/9
-LAST	P569	+1510-00-00T00:00:00Z/9	S2600	"6000000048242279890"
-#   P570 date of death = +1540-00-00T00:00:00Z/9, qualified P1319 earliest date +1540-00-00T00:00:00Z/9
-LAST	P570	+1540-00-00T00:00:00Z/9	P1319	+1540-00-00T00:00:00Z/9	S2600	"6000000048242279890"
-#   P40 child = Q141678661 Kjällbjörn Eriksson [Nerbelius]
-LAST	P40	Q141678661	S2600	"6000000048242279890"
-#   Q141678661 Kjällbjörn Eriksson [Nerbelius]: P25 mother = the item just created
-#   the item just created: P735 given name = Q1035239 Helena
-LAST	P735	Q1035239
-
-# create a new item
-Q141678661	P25	LAST	S2600	"6000000048242279890"
+Q141678703	P22	LAST	S2600	"6000000004307457403"
 CREATE
 #   set the en label to "Arngeir Böðvarsson"
 LAST	Len	"Arngeir Böðvarsson"
@@ -1478,138 +1033,166 @@ LAST	P734	Q108474139
 # create a new item
 Q141584886	P22	LAST	S2600	"6000000001476409065"
 CREATE
-#   set the en label to "Trond Stålesson Bringsjord"
-LAST	Len	"Trond Stålesson Bringsjord"
-#   set the en description to "died 1646"
-LAST	Den	"died 1646"
-#   set the mul label to "Trond Stålesson Bringsjord"
-LAST	Lmul	"Trond Stålesson Bringsjord"
-#   set the ja label to "トロンド・ストーレソン・ブリングショルド"
-LAST	Lja	"トロンド・ストーレソン・ブリングショルド"
-#   set the zh label to "特隆德·斯托莱松·布林肖尔德"
-LAST	Lzh	"特隆德·斯托莱松·布林肖尔德"
-#   set the ko label to "트론드 스토레손 브링소르드"
-LAST	Lko	"트론드 스토레손 브링소르드"
+#   set the en label to "Erik von Pluffow"
+LAST	Len	"Erik von Pluffow"
+#   set the en description to "born Bet 851 and 854"
+LAST	Den	"born Bet 851 and 854"
+#   set the mul label to "Erik von Pluffow"
+LAST	Lmul	"Erik von Pluffow"
+#   set the ja label to "エリック・ヴォン・プルッフォヴ"
+LAST	Lja	"エリック・ヴォン・プルッフォヴ"
+#   set the zh label to "埃里克·翁·普卢福夫"
+LAST	Lzh	"埃里克·翁·普卢福夫"
+#   set the ko label to "에릭 본 프루포우"
+LAST	Lko	"에릭 본 프루포우"
 #   P31 instance of = Q5 human
 LAST	P31	Q5
 #   P21 sex or gender = Q6581097 male
 LAST	P21	Q6581097
-#   P2600 Geni.com profile ID = 6000000012419773797 Trond Stålesson Bringsjord, qualified P1810 subject named as Trond Stålesson Bringsjord
-LAST	P2600	"6000000012419773797"	P1810	"Trond Stålesson Bringsjord"
-#   P570 date of death = +1646-00-00T00:00:00Z/9
-LAST	P570	+1646-00-00T00:00:00Z/9	S2600	"6000000012419773797"
-#   P40 child = Q141620121 Torborg Tronsdatter Bringsjord
-LAST	P40	Q141620121	S2600	"6000000012419773797"
-#   Q141620121 Torborg Tronsdatter Bringsjord: P22 father = the item just created
-#   the item just created: P735 given name = Q646303 Trond
-LAST	P735	Q646303
-#   add a mul alias "Trond Stålesson"
-LAST	Amul	"Trond Stålesson"
-#   add a mul alias "Trond Bringsjord"
-LAST	Amul	"Trond Bringsjord"
+#   P2600 Geni.com profile ID = 6000000017637199281 Erik von Pluffow, qualified P1810 subject named as Erik von Pluffow
+LAST	P2600	"6000000017637199281"	P1810	"Erik von Pluffow"
+#   P569 date of birth = +0851-00-00T00:00:00Z/9, qualified P1319 earliest date +0851-00-00T00:00:00Z/9, P1326 latest date +0854-00-00T00:00:00Z/9
+LAST	P569	+0851-00-00T00:00:00Z/9	P1319	+0851-00-00T00:00:00Z/9	P1326	+0854-00-00T00:00:00Z/9	S2600	"6000000017637199281"
+#   P40 child = Q141640514 Antonia Eriksdotter von Pluffow
+LAST	P40	Q141640514	S2600	"6000000017637199281"
+#   Q141640514 Antonia Eriksdotter von Pluffow: P22 father = the item just created
+#   the item just created: P735 given name = Q750186 Erik
+LAST	P735	Q750186
 
 # create a new item
-Q141620121	P22	LAST	S2600	"6000000012419773797"
+Q141640514	P22	LAST	S2600	"6000000017637199281"
 CREATE
-#   set the en label to "Stefan Olsson"
-LAST	Len	"Stefan Olsson"
-#   set the en description to "1669 - 1 Dec 1717 Vebomark 3 Lövånger"
-LAST	Den	"1669 - 1 Dec 1717 Vebomark 3 Lövånger"
-#   set the mul label to "Stefan Olsson"
-LAST	Lmul	"Stefan Olsson"
-#   set the ja label to "ステファン・オルッソン"
-LAST	Lja	"ステファン・オルッソン"
-#   set the zh label to "斯特凡·奥尔松"
-LAST	Lzh	"斯特凡·奥尔松"
-#   set the ko label to "스테판 올손"
-LAST	Lko	"스테판 올손"
-#   P31 instance of = Q5 human
-LAST	P31	Q5
-#   P21 sex or gender = Q6581097 male
-LAST	P21	Q6581097
-#   P2600 Geni.com profile ID = 6000000017592147485 Stefan Olsson, qualified P1810 subject named as Stefan Olsson
-LAST	P2600	"6000000017592147485"	P1810	"Stefan Olsson"
-#   P569 date of birth = +1669-00-00T00:00:00Z/9
-LAST	P569	+1669-00-00T00:00:00Z/9	S2600	"6000000017592147485"
-#   P570 date of death = +1717-12-01T00:00:00Z/11
-LAST	P570	+1717-12-01T00:00:00Z/11	S2600	"6000000017592147485"
-#   P40 child = Q141649462 Olof Stephansson
-LAST	P40	Q141649462	S2600	"6000000017592147485"
-#   Q141649462 Olof Stephansson: P22 father = the item just created
-#   the item just created: P735 given name = Q4927100 Stephen
-LAST	P735	Q4927100
-#   P734 family name = Q21497082 Olsson
-LAST	P734	Q21497082
-
-# create a new item
-Q141649462	P22	LAST	S2600	"6000000017592147485"
-CREATE
-#   set the en label to "Olaug Osmundsdatter Svenevig"
-LAST	Len	"Olaug Osmundsdatter Svenevig"
-#   set the en description to "Svennevig - 1655"
-LAST	Den	"Svennevig - 1655"
-#   set the mul label to "Olaug Osmundsdatter Svenevig"
-LAST	Lmul	"Olaug Osmundsdatter Svenevig"
-#   set the ja label to "オラウグ・オスムンドスダッテル・スヴェネヴィグ"
-LAST	Lja	"オラウグ・オスムンドスダッテル・スヴェネヴィグ"
-#   set the zh label to "奥拉乌格·奥斯蒙德斯达特·斯韦内维格"
-LAST	Lzh	"奥拉乌格·奥斯蒙德斯达特·斯韦内维格"
-#   set the ko label to "오라욱 오스문드스다테르 스베네빅"
-LAST	Lko	"오라욱 오스문드스다테르 스베네빅"
+#   set the en label to "Karin Olofsdotter"
+LAST	Len	"Karin Olofsdotter"
+#   set the en description to "1682 Lovvattnet, Lovanger (AC) - 24 Nov 1745 Näset 3"
+LAST	Den	"1682 Lovvattnet, Lovanger (AC) - 24 Nov 1745 Näset 3"
+#   set the mul label to "Karin Olofsdotter"
+LAST	Lmul	"Karin Olofsdotter"
+#   set the ja label to "カーリン・オロフスドッテル"
+LAST	Lja	"カーリン・オロフスドッテル"
+#   set the zh label to "卡琳·奥洛夫斯多特"
+LAST	Lzh	"卡琳·奥洛夫斯多特"
+#   set the ko label to "카린 오로프스도테르"
+LAST	Lko	"카린 오로프스도테르"
 #   P31 instance of = Q5 human
 LAST	P31	Q5
 #   P21 sex or gender = Q6581072 female
 LAST	P21	Q6581072
-#   P2600 Geni.com profile ID = 4427840596290032936 Olaug Osmundsdatter Svenevig, qualified P1810 subject named as Olaug Osmundsdatter Svenevig
-LAST	P2600	"4427840596290032936"	P1810	"Olaug Osmundsdatter Svenevig"
-#   P570 date of death = +1655-00-00T00:00:00Z/9
-LAST	P570	+1655-00-00T00:00:00Z/9	S2600	"4427840596290032936"
-#   P40 child = Q141620121 Torborg Tronsdatter Bringsjord
-LAST	P40	Q141620121	S2600	"4427840596290032936"
-#   Q141620121 Torborg Tronsdatter Bringsjord: P25 mother = the item just created
-#   the item just created: P735 given name = Q11993398 Olaug
-LAST	P735	Q11993398
-#   P5056 patronym or matronym = Q141440449
-LAST	P5056	Q141440449
-#   add a mul alias "Olu"
-LAST	Amul	"Olu"
-#   add a mul alias "Olaug Svenevig"
-LAST	Amul	"Olaug Svenevig"
+#   P2600 Geni.com profile ID = 6000000000341810554 Karin Olofsdotter, qualified P1810 subject named as Karin Olofsdotter
+LAST	P2600	"6000000000341810554"	P1810	"Karin Olofsdotter"
+#   P569 date of birth = +1682-00-00T00:00:00Z/9
+LAST	P569	+1682-00-00T00:00:00Z/9	S2600	"6000000000341810554"
+#   P570 date of death = +1745-11-24T00:00:00Z/11
+LAST	P570	+1745-11-24T00:00:00Z/11	S2600	"6000000000341810554"
+#   P40 child = Q141649462 Olof Stephansson
+LAST	P40	Q141649462	S2600	"6000000000341810554"
+#   Q141649462 Olof Stephansson: P25 mother = the item just created
+#   the item just created: P735 given name = Q1814118 Karin
+LAST	P735	Q1814118
+#   P5056 patronym or matronym = Q141250201
+LAST	P5056	Q141250201
+#   P734 family name = Q108474139
+LAST	P734	Q108474139
 
 # create a new item
-Q141620121	P25	LAST	S2600	"4427840596290032936"
+Q141649462	P25	LAST	S2600	"6000000000341810554"
 CREATE
-#   set the en label to "Óblauður Oblaud Otryggson Hjorleivsson"
-LAST	Len	"Óblauður Oblaud Otryggson Hjorleivsson"
-#   set the en description to "born circa 795"
-LAST	Den	"born circa 795"
-#   set the mul label to "Óblauður Oblaud Otryggson Hjorleivsson"
-LAST	Lmul	"Óblauður Oblaud Otryggson Hjorleivsson"
-#   set the ja label to "オブラウドル・オブラウド・オトリッグソン・ヨルレイヴソン"
-LAST	Lja	"オブラウドル・オブラウド・オトリッグソン・ヨルレイヴソン"
-#   set the zh label to "奥布拉乌杜尔·奥布拉乌德·奥特里格松·永尔莱伊夫松"
-LAST	Lzh	"奥布拉乌杜尔·奥布拉乌德·奥特里格松·永尔莱伊夫松"
-#   set the ko label to "옵라우두르 옵라우드 오트릭손 호레입손"
-LAST	Lko	"옵라우두르 옵라우드 오트릭손 호레입손"
+#   set the en label to "Cungšan"
+LAST	Len	"Cungšan"
+#   set the en description to "1419 - 1467"
+LAST	Den	"1419 - 1467"
+#   set the mul label to "Cungšan"
+LAST	Lmul	"Cungšan"
+#   set the ja label to "クングシャン"
+LAST	Lja	"クングシャン"
+#   set the zh label to "昆尚"
+LAST	Lzh	"昆尚"
+#   set the ko label to "쿵산"
+LAST	Lko	"쿵산"
 #   P31 instance of = Q5 human
 LAST	P31	Q5
 #   P21 sex or gender = Q6581097 male
 LAST	P21	Q6581097
-#   P2600 Geni.com profile ID = 6000000003852076897 Óblauður Oblaud Otryggson Hjorleivsson, qualified P1810 subject named as Óblauður Oblaud Otryggson Hjorleivsson
-LAST	P2600	"6000000003852076897"	P1810	"Óblauður Oblaud Otryggson Hjorleivsson"
-#   P569 date of birth = +0795-00-00T00:00:00Z/9, qualified P1480 sourcing circumstances Q5727902 circa
-LAST	P569	+0795-00-00T00:00:00Z/9	P1480	Q5727902	S2600	"6000000003852076897"
-#   P26 spouse = Q141573635 NN Æsa
-LAST	P26	Q141573635	S2600	"6000000003852076897"
-#   P40 child = Q141569766 Högni, Högne Oblaudsson den Hvite
-LAST	P40	Q141569766	S2600	"6000000003852076897"
-#   Q141573635 NN Æsa: P26 spouse = the item just created
-#   Q141569766 Högni, Högne Oblaudsson den Hvite: P22 father = the item just created
+#   P2600 Geni.com profile ID = 6000000011042796391 Cungšan, qualified P1810 subject named as Cungšan
+LAST	P2600	"6000000011042796391"	P1810	"Cungšan"
+#   P569 date of birth = +1419-00-00T00:00:00Z/9
+LAST	P569	+1419-00-00T00:00:00Z/9	S2600	"6000000011042796391"
+#   P570 date of death = +1467-00-00T00:00:00Z/9
+LAST	P570	+1467-00-00T00:00:00Z/9	S2600	"6000000011042796391"
+#   P40 child = Q141636856 Sibeoci Fiyanggū
+LAST	P40	Q141636856	S2600	"6000000011042796391"
+#   Q141636856 Sibeoci Fiyanggū: P22 father = the item just created
+#   the item just created: add a mul alias "董山"
+
+# create a new item
+Q141636856	P22	LAST	S2600	"6000000011042796391"
+CREATE
+#   set the en label to "Ísgerður Þormóðardóttir"
+LAST	Len	"Ísgerður Þormóðardóttir"
+#   set the en description to "born circa 865"
+LAST	Den	"born circa 865"
+#   set the mul label to "Ísgerður Þormóðardóttir"
+LAST	Lmul	"Ísgerður Þormóðardóttir"
+#   set the ja label to "イスゲルドル・トルモダルドッティル"
+LAST	Lja	"イスゲルドル・トルモダルドッティル"
+#   set the zh label to "伊斯盖尔杜尔·托尔莫达尔多蒂尔"
+LAST	Lzh	"伊斯盖尔杜尔·托尔莫达尔多蒂尔"
+#   set the ko label to "이스게르두르 토르모다르도티르"
+LAST	Lko	"이스게르두르 토르모다르도티르"
+#   P31 instance of = Q5 human
+LAST	P31	Q5
+#   P21 sex or gender = Q6581072 female
+LAST	P21	Q6581072
+#   P2600 Geni.com profile ID = 304903496180002973 Ísgerður Þormóðardóttir, qualified P1810 subject named as Ísgerður Þormóðardóttir
+LAST	P2600	"304903496180002973"	P1810	"Ísgerður Þormóðardóttir"
+#   P569 date of birth = +0865-00-00T00:00:00Z/9, qualified P1480 sourcing circumstances Q5727902 circa
+LAST	P569	+0865-00-00T00:00:00Z/9	P1480	Q5727902	S2600	"304903496180002973"
+#   P26 spouse = Q141632233 Örlygur Hrappsson
+LAST	P26	Q141632233	S2600	"304903496180002973"
+#   P40 child = Q141628158 Vélaug Örlygsdottir
+LAST	P40	Q141628158	S2600	"304903496180002973"
+#   Q141632233 Örlygur Hrappsson: P26 spouse = the item just created
+#   Q141628158 Vélaug Örlygsdottir: P25 mother = the item just created
 #   the item just created: P734 family name = Q108474139
 LAST	P734	Q108474139
 
 # create a new item
-Q141573635	P26	LAST	S2600	"6000000003852076897"
+Q141632233	P26	LAST	S2600	"304903496180002973"
+CREATE
+#   the item just created: set the en label to "Nachman Shrentzel"
+LAST	Len	"Nachman Shrentzel"
+#   set the en description to "Aft 1542 - Bet 24 Sep 1615 and 11 Sep 1616"
+LAST	Den	"Aft 1542 - Bet 24 Sep 1615 and 11 Sep 1616"
+#   set the mul label to "Nachman Shrentzel"
+LAST	Lmul	"Nachman Shrentzel"
+#   set the ja label to "ナフマン・スレントゼル"
+LAST	Lja	"ナフマン・スレントゼル"
+#   set the zh label to "纳克曼·斯伦特泽尔"
+LAST	Lzh	"纳克曼·斯伦特泽尔"
+#   set the ko label to "나츠만 스렌첼"
+LAST	Lko	"나츠만 스렌첼"
+#   P31 instance of = Q5 human
+LAST	P31	Q5
+#   P21 sex or gender = Q6581097 male
+LAST	P21	Q6581097
+#   P2600 Geni.com profile ID = 6000000007744085342 Nachman Shrentzel, qualified P1810 subject named as Nachman Shrentzel
+LAST	P2600	"6000000007744085342"	P1810	"Nachman Shrentzel"
+#   P569 date of birth = +1542-00-00T00:00:00Z/9, qualified P1319 earliest date +1542-00-00T00:00:00Z/9
+LAST	P569	+1542-00-00T00:00:00Z/9	P1319	+1542-00-00T00:00:00Z/9	S2600	"6000000007744085342"
+#   P570 date of death = +1615-09-24T00:00:00Z/11, qualified P1319 earliest date +1615-09-24T00:00:00Z/11, P1326 latest date +1616-00-00T00:00:00Z/9
+LAST	P570	+1615-09-24T00:00:00Z/11	P1319	+1615-09-24T00:00:00Z/11	P1326	+1616-00-00T00:00:00Z/9	S2600	"6000000007744085342"
+#   P40 child = Q141678761 Eliezer Lipmann Schrentzel [ReMa Gd.father]
+LAST	P40	Q141678761	S2600	"6000000007744085342"
+#   Q141678761 Eliezer Lipmann Schrentzel [ReMa Gd.father]: P22 father = the item just created
+#   the item just created: P735 given name = Q106107496 Nachman
+LAST	P735	Q106107496
+#   P734 family name = Q141625870
+LAST	P734	Q141625870
+#   add a mul alias "[KREIS-38]"
+LAST	Amul	"[KREIS-38]"
+
+# create a new item
+Q141678761	P22	LAST	S2600	"6000000007744085342"
 CREATE
 #   set the en label to "Erik"
 LAST	Len	"Erik"
@@ -1644,44 +1227,208 @@ LAST	Amul	"Erik i Remsta, Norrala"
 # create a new item
 Q141678661	P22	LAST	S2600	"6000000048242327834"
 CREATE
-#   set the en label to "Miriam Mirl Teomim"
-LAST	Len	"Miriam Mirl Teomim"
-#   set the en description to "9 Jan 1575 Vienna, Wien, Austria - 21 Feb 1639"
-LAST	Den	"9 Jan 1575 Vienna, Wien, Austria - 21 Feb 1639"
-#   set the mul label to "Miriam Mirl Teomim"
-LAST	Lmul	"Miriam Mirl Teomim"
-#   add a mul alias "Miriam Mirl Wallerstein"
-LAST	Amul	"Miriam Mirl Wallerstein"
-#   set the ja label to "ミリアム・ミルル・テオミム"
-LAST	Lja	"ミリアム・ミルル・テオミム"
-#   set the zh label to "米丽亚姆·米尔尔·特奥米姆"
-LAST	Lzh	"米丽亚姆·米尔尔·特奥米姆"
-#   set the ko label to "미리암 밀 테오밈"
-LAST	Lko	"미리암 밀 테오밈"
+#   set the en label to "Eystein"
+LAST	Len	"Eystein"
+#   set the en description to "circa 300 - circa 350"
+LAST	Den	"circa 300 - circa 350"
+#   set the mul label to "Eystein"
+LAST	Lmul	"Eystein"
+#   set the ja label to "エイステイン"
+LAST	Lja	"エイステイン"
+#   set the zh label to "埃伊斯特因"
+LAST	Lzh	"埃伊斯特因"
+#   set the ko label to "에이스테인"
+LAST	Lko	"에이스테인"
+#   P31 instance of = Q5 human
+LAST	P31	Q5
+#   P21 sex or gender = Q6581097 male
+LAST	P21	Q6581097
+#   P2600 Geni.com profile ID = 6000000020296204805 Eystein, qualified P1810 subject named as Eystein Hardråde King of Hedmark
+LAST	P2600	"6000000020296204805"	P1810	"Eystein Hardråde King of Hedmark"
+#   P569 date of birth = +0300-00-00T00:00:00Z/9, qualified P1480 sourcing circumstances Q5727902 circa
+LAST	P569	+0300-00-00T00:00:00Z/9	P1480	Q5727902	S2600	"6000000020296204805"
+#   P570 date of death = +0350-00-00T00:00:00Z/9, qualified P1480 sourcing circumstances Q5727902 circa
+LAST	P570	+0350-00-00T00:00:00Z/9	P1480	Q5727902	S2600	"6000000020296204805"
+#   P40 child = Q141678764 Åshild Øysteindatter Øysteinsdatter
+LAST	P40	Q141678764	S2600	"6000000020296204805"
+#   Q141678764 Åshild Øysteindatter Øysteinsdatter: P22 father = the item just created
+#   the item just created: P735 given name = Q5423028 Eystein
+LAST	P735	Q5423028
+#   add a mul alias "Hardråde"
+LAST	Amul	"Hardråde"
+
+# create a new item
+Q141678764	P22	LAST	S2600	"6000000020296204805"
+CREATE
+#   set the en label to "Karin Resdotter"
+LAST	Len	"Karin Resdotter"
+#   set the en description to "1645 Gammelbyn 9 - 12 Apr 1713 Innansjön"
+LAST	Den	"1645 Gammelbyn 9 - 12 Apr 1713 Innansjön"
+#   set the mul label to "Karin Resdotter"
+LAST	Lmul	"Karin Resdotter"
+#   add a mul alias "Karin Persson"
+LAST	Amul	"Karin Persson"
+#   set the ja label to "カーリン・レスドッテル"
+LAST	Lja	"カーリン・レスドッテル"
+#   set the zh label to "卡琳·雷斯多特"
+LAST	Lzh	"卡琳·雷斯多特"
+#   set the ko label to "카린 레스도테르"
+LAST	Lko	"카린 레스도테르"
 #   P31 instance of = Q5 human
 LAST	P31	Q5
 #   P21 sex or gender = Q6581072 female
 LAST	P21	Q6581072
-#   P2600 Geni.com profile ID = 383702242840007537 Miriam Mirl Teomim, qualified P1810 subject named as Miriam Mirl Teomim
-LAST	P2600	"383702242840007537"	P1810	"Miriam Mirl Teomim"
-#   P569 date of birth = +1575-01-09T00:00:00Z/11
-LAST	P569	+1575-01-09T00:00:00Z/11	S2600	"383702242840007537"
-#   P570 date of death = +1639-02-21T00:00:00Z/11
-LAST	P570	+1639-02-21T00:00:00Z/11	S2600	"383702242840007537"
-#   P40 child = Q142292320 Rachel Heller Heller Wallerstein
-LAST	P40	Q142292320	S2600	"383702242840007537"
-#   Q142292320 Rachel Heller Heller Wallerstein: P25 mother = the item just created
-#   the item just created: P735 given name = Q1938195 Miriam, qualified P1545 series ordinal 1
-LAST	P735	Q1938195	P1545	"1"
-#   P735 given name = Q102046962, qualified P1545 series ordinal 2, P3831 object of statement has role Q245025 middle name
-LAST	P735	Q102046962	P1545	"2"	P3831	Q245025
-#   P734 family name = Q21488957 Wallerstein, qualified P3831 object of statement has role Q28418670 married name
-LAST	P734	Q21488957	P3831	Q28418670
-#   add a mul alias "Sara"
-LAST	Amul	"Sara"
+#   P2600 Geni.com profile ID = 6000000077279493455 Karin Resdotter, qualified P1810 subject named as Karin Resdotter
+LAST	P2600	"6000000077279493455"	P1810	"Karin Resdotter"
+#   P569 date of birth = +1645-00-00T00:00:00Z/9
+LAST	P569	+1645-00-00T00:00:00Z/9	S2600	"6000000077279493455"
+#   P570 date of death = +1713-04-12T00:00:00Z/11
+LAST	P570	+1713-04-12T00:00:00Z/11	S2600	"6000000077279493455"
+#   P40 child = Q141654712 Israel Håkansson
+LAST	P40	Q141654712	S2600	"6000000077279493455"
+#   Q141654712 Israel Håkansson: P25 mother = the item just created
+#   the item just created: P735 given name = Q1814118 Karin
+LAST	P735	Q1814118
+#   P734 family name = Q27876648 Persson, qualified P3831 object of statement has role Q28418670 married name
+LAST	P734	Q27876648	P3831	Q28418670
 
 # create a new item
-Q142292320	P25	LAST	S2600	"383702242840007537"
+Q141654712	P25	LAST	S2600	"6000000077279493455"
+CREATE
+#   set the en label to "Guðrún Dadadotter"
+LAST	Len	"Guðrún Dadadotter"
+#   set the en description to "born circa 1060"
+LAST	Den	"born circa 1060"
+#   set the mul label to "Guðrún Dadadotter"
+LAST	Lmul	"Guðrún Dadadotter"
+#   set the ja label to "グドルン・ダダドッテル"
+LAST	Lja	"グドルン・ダダドッテル"
+#   set the zh label to "居兹伦·达达多特"
+LAST	Lzh	"居兹伦·达达多特"
+#   set the ko label to "구드룬 다다도테르"
+LAST	Lko	"구드룬 다다도테르"
+#   P31 instance of = Q5 human
+LAST	P31	Q5
+#   P21 sex or gender = Q6581072 female
+LAST	P21	Q6581072
+#   P2600 Geni.com profile ID = 6000000010222375435 Guðrún Dadadotter, qualified P1810 subject named as Guðrún Dadadotter
+LAST	P2600	"6000000010222375435"	P1810	"Guðrún Dadadotter"
+#   P569 date of birth = +1060-00-00T00:00:00Z/9, qualified P1480 sourcing circumstances Q5727902 circa
+LAST	P569	+1060-00-00T00:00:00Z/9	P1480	Q5727902	S2600	"6000000010222375435"
+#   P26 spouse = Q141583205 Arnór Asbjørnsson
+LAST	P26	Q141583205	S2600	"6000000010222375435"
+#   P40 child = Q15624091 Kolbeinn Arnórsson
+LAST	P40	Q15624091	S2600	"6000000010222375435"
+#   Q141583205 Arnór Asbjørnsson: P26 spouse = the item just created
+#   Q15624091 Kolbeinn Arnórsson: P25 mother = the item just created
+#   the item just created: P735 given name = Q2709132 Guðrún
+LAST	P735	Q2709132
+#   P734 family name = Q108474139
+LAST	P734	Q108474139
+
+# create a new item
+Q141583205	P26	LAST	S2600	"6000000010222375435"
+CREATE
+#   the item just created: set the en label to "Endre Helgesen Hovland"
+LAST	Len	"Endre Helgesen Hovland"
+#   set the en description to "circa 1530 Hovland - 1563 Bjordal"
+LAST	Den	"circa 1530 Hovland - 1563 Bjordal"
+#   set the mul label to "Endre Helgesen Hovland"
+LAST	Lmul	"Endre Helgesen Hovland"
+#   add a mul alias "Endre Helgesen Bjordal"
+LAST	Amul	"Endre Helgesen Bjordal"
+#   set the ja label to "エンドレ・ヘルゲセン・ホヴランド"
+LAST	Lja	"エンドレ・ヘルゲセン・ホヴランド"
+#   set the zh label to "恩德雷·赫尔盖森·霍夫兰德"
+LAST	Lzh	"恩德雷·赫尔盖森·霍夫兰德"
+#   set the ko label to "엔드레 헬게센 호브란드"
+LAST	Lko	"엔드레 헬게센 호브란드"
+#   P31 instance of = Q5 human
+LAST	P31	Q5
+#   P21 sex or gender = Q6581097 male
+LAST	P21	Q6581097
+#   P2600 Geni.com profile ID = 6000000005609325974 Endre Helgesen Hovland, qualified P1810 subject named as Endre Helgesen Hovland
+LAST	P2600	"6000000005609325974"	P1810	"Endre Helgesen Hovland"
+#   P569 date of birth = +1530-00-00T00:00:00Z/9, qualified P1480 sourcing circumstances Q5727902 circa
+LAST	P569	+1530-00-00T00:00:00Z/9	P1480	Q5727902	S2600	"6000000005609325974"
+#   P570 date of death = +1563-00-00T00:00:00Z/9
+LAST	P570	+1563-00-00T00:00:00Z/9	S2600	"6000000005609325974"
+#   P40 child = Q141633236 Helge Endresen Bjordal
+LAST	P40	Q141633236	S2600	"6000000005609325974"
+#   Q141633236 Helge Endresen Bjordal: P22 father = the item just created
+#   the item just created: P735 given name = Q280861 Endre
+LAST	P735	Q280861
+#   P5056 patronym or matronym = Q141283711
+LAST	P5056	Q141283711
+#   P734 family name = Q21506695 Hovland, qualified P3831 object of statement has role Q2507958 birth name
+LAST	P734	Q21506695	P3831	Q2507958
+#   add a mul alias "Bjordal"
+LAST	Amul	"Bjordal"
+#   add a mul alias "Endre Bjordal"
+LAST	Amul	"Endre Bjordal"
+
+# create a new item
+Q141633236	P22	LAST	S2600	"6000000005609325974"
+CREATE
+#   set the en label to "Magle Larsdatter Fuglestad"
+LAST	Len	"Magle Larsdatter Fuglestad"
+#   set the en description to "Geni 6000000004307839150"
+LAST	Den	"Geni 6000000004307839150"
+#   set the mul label to "Magle Larsdatter Fuglestad"
+LAST	Lmul	"Magle Larsdatter Fuglestad"
+#   set the ja label to "マグレ・ラーシュダッテル・フグレスタド"
+LAST	Lja	"マグレ・ラーシュダッテル・フグレスタド"
+#   set the zh label to "马格莱·拉尔斯达特·富格莱斯塔德"
+LAST	Lzh	"马格莱·拉尔斯达特·富格莱斯塔德"
+#   set the ko label to "마그레 라르스다테르 푸그레스타드"
+LAST	Lko	"마그레 라르스다테르 푸그레스타드"
+#   P31 instance of = Q5 human
+LAST	P31	Q5
+#   P21 sex or gender = Q6581072 female
+LAST	P21	Q6581072
+#   P2600 Geni.com profile ID = 6000000004307839150 Magle Larsdatter Fuglestad, qualified P1810 subject named as Magle Larsdatter Fuglestad
+LAST	P2600	"6000000004307839150"	P1810	"Magle Larsdatter Fuglestad"
+#   P40 child = Q141678703 Lauritz Rasmussen??? Fuglestad
+LAST	P40	Q141678703	S2600	"6000000004307839150"
+#   Q141678703 Lauritz Rasmussen??? Fuglestad: P25 mother = the item just created
+#   the item just created: P5056 patronym or matronym = Q141314142
+LAST	P5056	Q141314142
+#   P734 family name = Q27888895
+LAST	P734	Q27888895
+
+# create a new item
+Q141678703	P25	LAST	S2600	"6000000004307839150"
+CREATE
+#   set the en label to "Þrándur"
+LAST	Len	"Þrándur"
+#   set the en description to "born 810 Canada"
+LAST	Den	"born 810 Canada"
+#   set the mul label to "Þrándur"
+LAST	Lmul	"Þrándur"
+#   set the ja label to "トランドル"
+LAST	Lja	"トランドル"
+#   set the zh label to "特兰杜尔"
+LAST	Lzh	"特兰杜尔"
+#   set the ko label to "트란두르"
+LAST	Lko	"트란두르"
+#   P31 instance of = Q5 human
+LAST	P31	Q5
+#   P21 sex or gender = Q6581097 male
+LAST	P21	Q6581097
+#   P2600 Geni.com profile ID = 6000000010222381696 Þrándur Trand näsa, qualified P1810 subject named as Þrándur 'nefja' Trand näsa
+LAST	P2600	"6000000010222381696"	P1810	"Þrándur 'nefja' Trand näsa"
+#   P569 date of birth = +0810-00-00T00:00:00Z/9
+LAST	P569	+0810-00-00T00:00:00Z/9	S2600	"6000000010222381696"
+#   P19 place of birth = Q16 Canada, qualified P1932 object named as ca
+LAST	P19	Q16	P1932	"ca"	S2600	"6000000010222381696"
+#   P40 child = Q141640455 Thorstein Thrandurson
+LAST	P40	Q141640455	S2600	"6000000010222381696"
+#   Q141640455 Thorstein Thrandurson: P22 father = the item just created
+#   the item just created: add a mul alias "nefja"
+LAST	Amul	"nefja"
+
+# create a new item
+Q141640455	P22	LAST	S2600	"6000000010222381696"
 CREATE
 #   set the en label to "Hildegarde of the Francs"
 LAST	Len	"Hildegarde of the Francs"
@@ -1716,6 +1463,339 @@ LAST	Amul	"Bertha of the Obotrites"
 # create a new item
 Q141678713	P25	LAST	S2600	"6000000000437474196"
 CREATE
+#   set the en label to "Auðun Bjarnason Skökull"
+LAST	Len	"Auðun Bjarnason Skökull"
+#   set the en description to "circa 860 - circa 920"
+LAST	Den	"circa 860 - circa 920"
+#   set the mul label to "Auðun Bjarnason Skökull"
+LAST	Lmul	"Auðun Bjarnason Skökull"
+#   set the ja label to "アウドン・ビャルナソン・スコクル"
+LAST	Lja	"アウドン・ビャルナソン・スコクル"
+#   set the zh label to "奥敦·巴尔纳松·斯科库尔"
+LAST	Lzh	"奥敦·巴尔纳松·斯科库尔"
+#   set the ko label to "아우둔 바르나손 스쾨쿨"
+LAST	Lko	"아우둔 바르나손 스쾨쿨"
+#   P31 instance of = Q5 human
+LAST	P31	Q5
+#   P21 sex or gender = Q6581097 male
+LAST	P21	Q6581097
+#   P2600 Geni.com profile ID = 6000000001827562083 Auðun Bjarnason Skökull, qualified P1810 subject named as Auðun Bjarnason Skökull
+LAST	P2600	"6000000001827562083"	P1810	"Auðun Bjarnason Skökull"
+#   P569 date of birth = +0860-00-00T00:00:00Z/9, qualified P1480 sourcing circumstances Q5727902 circa
+LAST	P569	+0860-00-00T00:00:00Z/9	P1480	Q5727902	S2600	"6000000001827562083"
+#   P570 date of death = +0920-00-00T00:00:00Z/9, qualified P1480 sourcing circumstances Q5727902 circa
+LAST	P570	+0920-00-00T00:00:00Z/9	P1480	Q5727902	S2600	"6000000001827562083"
+#   P26 spouse = Q141625743 Tordis Thorgrimsdottir
+LAST	P26	Q141625743	S2600	"6000000001827562083"
+#   P40 child = Q141624492 Thora Audunarsdottir Mosháls
+LAST	P40	Q141624492	S2600	"6000000001827562083"
+#   Q141625743 Tordis Thorgrimsdottir: P26 spouse = the item just created
+#   Q141624492 Thora Audunarsdottir Mosháls: P22 father = the item just created
+#   the item just created: add a mul alias "Auðun Bjarnarson"
+LAST	Amul	"Auðun Bjarnarson"
+
+# create a new item
+Q141625743	P26	LAST	S2600	"6000000001827562083"
+CREATE
+#   set the en label to "Else Marie Johansdatter Storm"
+LAST	Len	"Else Marie Johansdatter Storm"
+#   set the en description to "Geni 6000000031305130571"
+LAST	Den	"Geni 6000000031305130571"
+#   set the mul label to "Else Marie Johansdatter Storm"
+LAST	Lmul	"Else Marie Johansdatter Storm"
+#   set the ja label to "エルゼ・マリー・ヨハンスダッテル・ストーム"
+LAST	Lja	"エルゼ・マリー・ヨハンスダッテル・ストーム"
+#   set the zh label to "埃尔塞·玛丽·约汉斯达特·斯托姆"
+LAST	Lzh	"埃尔塞·玛丽·约汉斯达特·斯托姆"
+#   set the ko label to "엘세 마리에 조한스다테르 스토름"
+LAST	Lko	"엘세 마리에 조한스다테르 스토름"
+#   P31 instance of = Q5 human
+LAST	P31	Q5
+#   P21 sex or gender = Q6581072 female
+LAST	P21	Q6581072
+#   P2600 Geni.com profile ID = 6000000031305130571 Else Marie Johansdatter Storm, qualified P1810 subject named as Else Marie Johansdatter Storm
+LAST	P2600	"6000000031305130571"	P1810	"Else Marie Johansdatter Storm"
+#   P40 child = Q61081993
+LAST	P40	Q61081993	S2600	"6000000031305130571"
+#   Q61081993: P25 mother = the item just created
+
+# create a new item
+Q61081993	P25	LAST	S2600	"6000000031305130571"
+CREATE
+#   set the en label to "Þórunn Grønninge-rype"
+LAST	Len	"Þórunn Grønninge-rype"
+#   set the en description to "born circa 800"
+LAST	Den	"born circa 800"
+#   set the mul label to "Þórunn Grønninge-rype"
+LAST	Lmul	"Þórunn Grønninge-rype"
+#   set the ja label to "トルン・グロンニンゲリペ"
+LAST	Lja	"トルン・グロンニンゲリペ"
+#   set the zh label to "托伦·格罗宁盖里佩"
+LAST	Lzh	"托伦·格罗宁盖里佩"
+#   set the ko label to "토룬 그뢴닝에리페"
+LAST	Lko	"토룬 그뢴닝에리페"
+#   P31 instance of = Q5 human
+LAST	P31	Q5
+#   P21 sex or gender = Q6581072 female
+LAST	P21	Q6581072
+#   P2600 Geni.com profile ID = 6000000006906066396 Þórunn Grønninge-rype, qualified P1810 subject named as Þórunn græningarúpa Grønninge-rype
+LAST	P2600	"6000000006906066396"	P1810	"Þórunn græningarúpa Grønninge-rype"
+#   P569 date of birth = +0800-00-00T00:00:00Z/9, qualified P1480 sourcing circumstances Q5727902 circa
+LAST	P569	+0800-00-00T00:00:00Z/9	P1480	Q5727902	S2600	"6000000006906066396"
+#   P26 spouse = Q141633773 Hrappur Bjarnarson
+LAST	P26	Q141633773	S2600	"6000000006906066396"
+#   P40 child = Q141632233 Örlygur Hrappsson
+LAST	P40	Q141632233	S2600	"6000000006906066396"
+#   Q141633773 Hrappur Bjarnarson: P26 spouse = the item just created
+#   Q141632233 Örlygur Hrappsson: P25 mother = the item just created
+#   the item just created: P735 given name = Q1158710 Þórunn, qualified P1545 series ordinal 1
+LAST	P735	Q1158710	P1545	"1"
+#   add a mul alias "græningarúpa"
+LAST	Amul	"græningarúpa"
+
+# create a new item
+Q141633773	P26	LAST	S2600	"6000000006906066396"
+CREATE
+#   set the en label to "Else Hansdatter Kingo"
+LAST	Len	"Else Hansdatter Kingo"
+#   set the en description to "1635 - 1692"
+LAST	Den	"1635 - 1692"
+#   set the mul label to "Else Hansdatter Kingo"
+LAST	Lmul	"Else Hansdatter Kingo"
+#   set the ja label to "エルゼ・ハンスダッテル・キンゴ"
+LAST	Lja	"エルゼ・ハンスダッテル・キンゴ"
+#   set the zh label to "埃尔塞·汉斯达特·金戈"
+LAST	Lzh	"埃尔塞·汉斯达特·金戈"
+#   set the ko label to "엘세 한스다테르 키오"
+LAST	Lko	"엘세 한스다테르 키오"
+#   P31 instance of = Q5 human
+LAST	P31	Q5
+#   P21 sex or gender = Q6581072 female
+LAST	P21	Q6581072
+#   P2600 Geni.com profile ID = 6000000002717447808 Else Hansdatter Kingo, qualified P1810 subject named as Else Hansdatter Kingo
+LAST	P2600	"6000000002717447808"	P1810	"Else Hansdatter Kingo"
+#   P569 date of birth = +1635-00-00T00:00:00Z/9
+LAST	P569	+1635-00-00T00:00:00Z/9	S2600	"6000000002717447808"
+#   P570 date of death = +1692-00-00T00:00:00Z/9
+LAST	P570	+1692-00-00T00:00:00Z/9	S2600	"6000000002717447808"
+#   P40 child = Q141678737 Elisabeth Jensdatter Kingo, 6 S., 5 D
+LAST	P40	Q141678737	S2600	"6000000002717447808"
+#   Q141678737 Elisabeth Jensdatter Kingo, 6 S., 5 D: P25 mother = the item just created
+#   the item just created: P735 given name = Q11857606
+LAST	P735	Q11857606
+#   P5056 patronym or matronym = Q141223482
+LAST	P5056	Q141223482
+
+# create a new item
+Q141678737	P25	LAST	S2600	"6000000002717447808"
+CREATE
+#   the item just created: set the en label to "Zecharya Mendel Klausner"
+LAST	Len	"Zecharya Mendel Klausner"
+#   set the en description to "circa 1590 - 1672"
+LAST	Den	"circa 1590 - 1672"
+#   set the mul label to "Zecharya Mendel Klausner"
+LAST	Lmul	"Zecharya Mendel Klausner"
+#   set the ja label to "ゼカリア・メンデル・クラウスナー"
+LAST	Lja	"ゼカリア・メンデル・クラウスナー"
+#   set the zh label to "泽卡里阿·芒代尔·克劳斯纳"
+LAST	Lzh	"泽卡里阿·芒代尔·克劳斯纳"
+#   set the ko label to "제차랴 멘델 크라우스네르"
+LAST	Lko	"제차랴 멘델 크라우스네르"
+#   P31 instance of = Q5 human
+LAST	P31	Q5
+#   P21 sex or gender = Q6581097 male
+LAST	P21	Q6581097
+#   P2600 Geni.com profile ID = 6000000038912670152 Zecharya Mendel Klausner, qualified P1810 subject named as Zecharya Mendel Klausner of Krakow
+LAST	P2600	"6000000038912670152"	P1810	"Zecharya Mendel Klausner of Krakow"
+#   P569 date of birth = +1590-00-00T00:00:00Z/9, qualified P1480 sourcing circumstances Q5727902 circa
+LAST	P569	+1590-00-00T00:00:00Z/9	P1480	Q5727902	S2600	"6000000038912670152"
+#   P570 date of death = +1672-00-00T00:00:00Z/9
+LAST	P570	+1672-00-00T00:00:00Z/9	S2600	"6000000038912670152"
+#   P40 child = Q141678735 Arye-Leib Fishles Klausner [der Hoicher
+LAST	P40	Q141678735	S2600	"6000000038912670152"
+#   Q141678735 Arye-Leib Fishles Klausner [der Hoicher: P22 father = the item just created
+#   the item just created: P735 given name = Q20088019, qualified P1545 series ordinal 2, P3831 object of statement has role Q245025 middle name
+LAST	P735	Q20088019	P1545	"2"	P3831	Q245025
+#   P734 family name = Q21449729 Klausner
+LAST	P734	Q21449729
+#   add a mul alias "Kalusziner"
+LAST	Amul	"Kalusziner"
+
+# create a new item
+Q141678735	P22	LAST	S2600	"6000000038912670152"
+CREATE
+#   set the en label to "Þorsteinn Böðvarsson"
+LAST	Len	"Þorsteinn Böðvarsson"
+#   set the en description to "born 820 Hof, Hof i Alptafirdi, Nordur-Mula, Iceland"
+LAST	Den	"born 820 Hof, Hof i Alptafirdi, Nordur-Mula, Iceland"
+#   set the mul label to "Þorsteinn Böðvarsson"
+LAST	Lmul	"Þorsteinn Böðvarsson"
+#   set the ja label to "トルステイン・ボドヴァルソン"
+LAST	Lja	"トルステイン・ボドヴァルソン"
+#   set the zh label to "托尔斯特因·博德瓦尔松"
+LAST	Lzh	"托尔斯特因·博德瓦尔松"
+#   set the ko label to "토르스테인 뵈드바르손"
+LAST	Lko	"토르스테인 뵈드바르손"
+#   P31 instance of = Q5 human
+LAST	P31	Q5
+#   P21 sex or gender = Q6581097 male
+LAST	P21	Q6581097
+#   P2600 Geni.com profile ID = 6000000006803576196 Þorsteinn Böðvarsson, qualified P1810 subject named as Þorsteinn Böðvarsson
+LAST	P2600	"6000000006803576196"	P1810	"Þorsteinn Böðvarsson"
+#   P569 date of birth = +0820-00-00T00:00:00Z/9
+LAST	P569	+0820-00-00T00:00:00Z/9	S2600	"6000000006803576196"
+#   P40 child = Q141633780 Hall Thórsteinsson
+LAST	P40	Q141633780	S2600	"6000000006803576196"
+#   Q141633780 Hall Thórsteinsson: P22 father = the item just created
+#   the item just created: P735 given name = Q16282077
+LAST	P735	Q16282077
+#   P5056 patronym or matronym = Q38370471
+LAST	P5056	Q38370471
+#   P734 family name = Q108474139
+LAST	P734	Q108474139
+
+# create a new item
+Q141633780	P22	LAST	S2600	"6000000006803576196"
+CREATE
+#   the item just created: set the mul label to "NN"
+LAST	Lmul	"NN"
+#   set the en label to "NN"
+LAST	Len	"NN"
+#   set the en description to "Geni 6000000012207317348"
+LAST	Den	"Geni 6000000012207317348"
+#   P31 instance of = Q5 human
+LAST	P31	Q5
+#   P21 sex or gender = Q6581072 female
+LAST	P21	Q6581072
+#   P2600 Geni.com profile ID = 6000000012207317348
+LAST	P2600	"6000000012207317348"
+#   P40 child = Q141633861 Øystein Askilsen Fintland
+LAST	P40	Q141633861	S2600	"6000000012207317348"
+#   Q141633861 Øystein Askilsen Fintland: P25 mother = the item just created
+
+# create a new item
+Q141633861	P25	LAST	S2600	"6000000012207317348"
+CREATE
+#   the item just created: set the en label to "Torgrim Holum"
+LAST	Len	"Torgrim Holum"
+#   set the en description to "born 1460"
+LAST	Den	"born 1460"
+#   set the mul label to "Torgrim Holum"
+LAST	Lmul	"Torgrim Holum"
+#   set the ja label to "トルグリム・ホルム"
+LAST	Lja	"トルグリム・ホルム"
+#   set the zh label to "托尔格里姆·霍卢姆"
+LAST	Lzh	"托尔格里姆·霍卢姆"
+#   set the ko label to "토륵림 호룸"
+LAST	Lko	"토륵림 호룸"
+#   P31 instance of = Q5 human
+LAST	P31	Q5
+#   P21 sex or gender = Q6581097 male
+LAST	P21	Q6581097
+#   P2600 Geni.com profile ID = 6000000014196617000 Torgrim Holum, qualified P1810 subject named as Torgrim Holum
+LAST	P2600	"6000000014196617000"	P1810	"Torgrim Holum"
+#   P569 date of birth = +1460-00-00T00:00:00Z/9
+LAST	P569	+1460-00-00T00:00:00Z/9	S2600	"6000000014196617000"
+#   P40 child = Q141625666 Tallak Torgrimson Holum
+LAST	P40	Q141625666	S2600	"6000000014196617000"
+#   Q141625666 Tallak Torgrimson Holum: P22 father = the item just created
+#   the item just created: P735 given name = Q19572144 Torgrim
+LAST	P735	Q19572144
+
+# create a new item
+Q141625666	P22	LAST	S2600	"6000000014196617000"
+CREATE
+#   set the en label to "þórdís Özursdóttir"
+LAST	Len	"þórdís Özursdóttir"
+#   set the en description to "born 920 Hof, Hof i Alptafirdi, Nordur-Mula, Iceland"
+LAST	Den	"born 920 Hof, Hof i Alptafirdi, Nordur-Mula, Iceland"
+#   set the mul label to "þórdís Özursdóttir"
+LAST	Lmul	"þórdís Özursdóttir"
+#   set the ja label to "トルディス・オズルスドッティル"
+LAST	Lja	"トルディス・オズルスドッティル"
+#   set the zh label to "托尔迪斯·奥祖尔斯多蒂尔"
+LAST	Lzh	"托尔迪斯·奥祖尔斯多蒂尔"
+#   set the ko label to "토르디스 외주르스도티르"
+LAST	Lko	"토르디스 외주르스도티르"
+#   P31 instance of = Q5 human
+LAST	P31	Q5
+#   P21 sex or gender = Q6581072 female
+LAST	P21	Q6581072
+#   P2600 Geni.com profile ID = 6000000006803447594 þórdís Özursdóttir, qualified P1810 subject named as þórdís Özursdóttir
+LAST	P2600	"6000000006803447594"	P1810	"þórdís Özursdóttir"
+#   P569 date of birth = +0920-00-00T00:00:00Z/9
+LAST	P569	+0920-00-00T00:00:00Z/9	S2600	"6000000006803447594"
+#   P40 child = Q141633780 Hall Thórsteinsson
+LAST	P40	Q141633780	S2600	"6000000006803447594"
+#   Q141633780 Hall Thórsteinsson: P25 mother = the item just created
+#   the item just created: P734 family name = Q108474139
+LAST	P734	Q108474139
+
+# create a new item
+Q141633780	P25	LAST	S2600	"6000000006803447594"
+CREATE
+#   set the en label to "þórðr Halldórsson"
+LAST	Len	"þórðr Halldórsson"
+#   set the en description to "born circa 980"
+LAST	Den	"Geni 6000000003827855766"
+#   set the mul label to "þórðr Halldórsson"
+LAST	Lmul	"þórðr Halldórsson"
+#   set the ja label to "トルドル・ハルドルソン"
+LAST	Lja	"トルドル・ハルドルソン"
+#   set the zh label to "托尔德尔·哈尔多尔松"
+LAST	Lzh	"托尔德尔·哈尔多尔松"
+#   set the ko label to "토르드르 할도르손"
+LAST	Lko	"토르드르 할도르손"
+#   P31 instance of = Q5 human
+LAST	P31	Q5
+#   P21 sex or gender = Q6581097 male
+LAST	P21	Q6581097
+#   P2600 Geni.com profile ID = 6000000003827855766 þórðr Halldórsson, qualified P1810 subject named as þórðr Halldórsson
+LAST	P2600	"6000000003827855766"	P1810	"þórðr Halldórsson"
+#   P569 date of birth = +0980-00-00T00:00:00Z/9, qualified P1480 sourcing circumstances Q5727902 circa
+LAST	P569	+0980-00-00T00:00:00Z/9	P1480	Q5727902	S2600	"6000000003827855766"
+#   P26 spouse = Q141632421 Thórgerd Thórdis Sidu-Hallsdóttir
+LAST	P26	Q141632421	S2600	"6000000003827855766"
+#   P40 child = Q141628398 Ospak Thórdarson
+LAST	P40	Q141628398	S2600	"6000000003827855766"
+#   Q141632421 Thórgerd Thórdis Sidu-Hallsdóttir: P26 spouse = the item just created
+#   Q141628398 Ospak Thórdarson: P22 father = the item just created
+
+# create a new item
+Q141632421	P26	LAST	S2600	"6000000003827855766"
+CREATE
+#   set the en label to "Óblauður Oblaud Otryggson Hjorleivsson"
+LAST	Len	"Óblauður Oblaud Otryggson Hjorleivsson"
+#   set the en description to "born circa 795"
+LAST	Den	"born circa 795"
+#   set the mul label to "Óblauður Oblaud Otryggson Hjorleivsson"
+LAST	Lmul	"Óblauður Oblaud Otryggson Hjorleivsson"
+#   set the ja label to "オブラウドル・オブラウド・オトリッグソン・ヨルレイヴソン"
+LAST	Lja	"オブラウドル・オブラウド・オトリッグソン・ヨルレイヴソン"
+#   set the zh label to "奥布拉乌杜尔·奥布拉乌德·奥特里格松·永尔莱伊夫松"
+LAST	Lzh	"奥布拉乌杜尔·奥布拉乌德·奥特里格松·永尔莱伊夫松"
+#   set the ko label to "옵라우두르 옵라우드 오트릭손 호레입손"
+LAST	Lko	"옵라우두르 옵라우드 오트릭손 호레입손"
+#   P31 instance of = Q5 human
+LAST	P31	Q5
+#   P21 sex or gender = Q6581097 male
+LAST	P21	Q6581097
+#   P2600 Geni.com profile ID = 6000000003852076897 Óblauður Oblaud Otryggson Hjorleivsson, qualified P1810 subject named as Óblauður Oblaud Otryggson Hjorleivsson
+LAST	P2600	"6000000003852076897"	P1810	"Óblauður Oblaud Otryggson Hjorleivsson"
+#   P569 date of birth = +0795-00-00T00:00:00Z/9, qualified P1480 sourcing circumstances Q5727902 circa
+LAST	P569	+0795-00-00T00:00:00Z/9	P1480	Q5727902	S2600	"6000000003852076897"
+#   P26 spouse = Q141573635 NN Æsa
+LAST	P26	Q141573635	S2600	"6000000003852076897"
+#   P40 child = Q141569766 Högni, Högne Oblaudsson den Hvite
+LAST	P40	Q141569766	S2600	"6000000003852076897"
+#   Q141573635 NN Æsa: P26 spouse = the item just created
+#   Q141569766 Högni, Högne Oblaudsson den Hvite: P22 father = the item just created
+#   the item just created: P734 family name = Q108474139
+LAST	P734	Q108474139
+
+# create a new item
+Q141573635	P26	LAST	S2600	"6000000003852076897"
+CREATE
 #   set the en label to "Þjóðhildur Þorkelsdóttir"
 LAST	Len	"Þjóðhildur Þorkelsdóttir"
 #   set the en description to "born circa 870 Norway"
@@ -1749,41 +1829,71 @@ LAST	P734	Q108474139
 # create a new item
 Q141637260	P25	LAST	S2600	"6000000006803853117"
 CREATE
-#   set the en label to "þórkildr Hvide"
-LAST	Len	"þórkildr Hvide"
-#   set the en description to "born circa 986"
-LAST	Den	"born circa 986"
-#   set the mul label to "þórkildr Hvide"
-LAST	Lmul	"þórkildr Hvide"
-#   set the ja label to "トルキルドル・ヴィーデ"
-LAST	Lja	"トルキルドル・ヴィーデ"
-#   set the zh label to "托尔基尔德尔·维德"
-LAST	Lzh	"托尔基尔德尔·维德"
-#   set the ko label to "토르킬드르 흐비데"
-LAST	Lko	"토르킬드르 흐비데"
+#   set the mul label to "NN"
+LAST	Lmul	"NN"
+#   set the en label to "NN"
+LAST	Len	"NN"
+#   set the en description to "Geni 6000000006442486534"
+LAST	Den	"Geni 6000000006442486534"
+#   P31 instance of = Q5 human
+LAST	P31	Q5
+#   P21 sex or gender = Q6581072 female
+LAST	P21	Q6581072
+#   P2600 Geni.com profile ID = 6000000006442486534 NN
+LAST	P2600	"6000000006442486534"
+#   P26 spouse = Q142292347 Gor Thorrasson Sea King
+LAST	P26	Q142292347	S2600	"6000000006442486534"
+#   P40 child = Q141678757 Heytir Gorsson Sea King (*485)
+LAST	P40	Q141678757	S2600	"6000000006442486534"
+#   Q142292347 Gor Thorrasson Sea King: P26 spouse = the item just created
+#   Q141678757 Heytir Gorsson Sea King (*485): P25 mother = the item just created
+
+# create a new item
+Q142292347	P26	LAST	S2600	"6000000006442486534"
+CREATE
+#   set the en label to "Nefsteinn Bårdson Bárðarson"
+LAST	Len	"Nefsteinn Bårdson Bárðarson"
+#   set the en description to "circa 940 Sogn og Fjordane - Aurland Municipality"
+LAST	Den	"circa 940 Sogn og Fjordane - Aurland Municipality"
+#   set the mul label to "Nefsteinn Bårdson Bárðarson"
+LAST	Lmul	"Nefsteinn Bårdson Bárðarson"
+#   set the ja label to "ネフステイン・ボールドソン・バルダルソン"
+LAST	Lja	"ネフステイン・ボールドソン・バルダルソン"
+#   set the zh label to "内夫斯特因·博尔德松·巴尔达尔松"
+LAST	Lzh	"内夫斯特因·博尔德松·巴尔达尔松"
+#   set the ko label to "네프스테인 보르드손 바르다르손"
+LAST	Lko	"네프스테인 보르드손 바르다르손"
 #   P31 instance of = Q5 human
 LAST	P31	Q5
 #   P21 sex or gender = Q6581097 male
 LAST	P21	Q6581097
-#   P2600 Geni.com profile ID = 6000000000945065547 þórkildr Hvide, qualified P1810 subject named as þórkildr Lejre Hvide
-LAST	P2600	"6000000000945065547"	P1810	"þórkildr Lejre Hvide"
-#   P569 date of birth = +0986-00-00T00:00:00Z/9, qualified P1480 sourcing circumstances Q5727902 circa
-LAST	P569	+0986-00-00T00:00:00Z/9	P1480	Q5727902	S2600	"6000000000945065547"
-#   P26 spouse = Q141621917 NN hustru
-LAST	P26	Q141621917	S2600	"6000000000945065547"
-#   P40 child = Q101248742 Ingibjörg Thorkildsdatter
-LAST	P40	Q101248742	S2600	"6000000000945065547"
-#   Q141621917 NN hustru: P26 spouse = the item just created
-#   Q101248742 Ingibjörg Thorkildsdatter: P22 father = the item just created
-#   the item just created: P734 family name = Q55222347 Hvide
-LAST	P734	Q55222347
-#   add a mul alias "Lejre Hvide"
-LAST	Amul	"Lejre Hvide"
-#   add a mul alias "Torkel Leijra"
-LAST	Amul	"Torkel Leijra"
+#   P2600 Geni.com profile ID = 6000000003820973115 Nefsteinn Bårdson Bárðarson, qualified P1810 subject named as Nefsteinn Bårdson Bárðarson
+LAST	P2600	"6000000003820973115"	P1810	"Nefsteinn Bårdson Bárðarson"
+LAST	P2889	"GYQM-9CQ"	P1810	"Nefsteinn Bårdson Nevstein"
+#   P569 date of birth = +0940-00-00T00:00:00Z/9, qualified P1480 sourcing circumstances Q5727902 circa
+LAST	P569	+0940-00-00T00:00:00Z/9	P1480	Q5727902	S2600	"6000000003820973115"
+#   P19 place of birth = Q50626 Sogn og Fjordane, qualified P1932 object named as Sogn og Fjordane, Norway
+LAST	P19	Q50626	P1932	"Sogn og Fjordane, Norway"	S2889	"GYQM-9CQ"
+#   P20 place of death = Q486700 Aurland Municipality, qualified P1932 object named as Aurland
+LAST	P20	Q486700	P1932	"Aurland"	S2600	"6000000003820973115"
+#   P26 spouse = Q141560669 Rannveig Thordsdotter Sr.
+LAST	P26	Q141560669	S2600	"6000000003820973115"	S2889	"GYQM-9CQ"
+#   P40 child = Q141632400 Bård Nefsteinsson
+LAST	P40	Q141632400	S2600	"6000000003820973115"	S2889	"GYQM-9CQ"
+#   P40 child = Q141515097 Helge Rannveigsson
+LAST	P40	Q141515097	S2600	"6000000003820973115"
+#   P40 child = Q141624421 Halldor Rannveigsson av Sogn
+LAST	P40	Q141624421	S2600	"6000000003820973115"
+#   Q141560669 Rannveig Thordsdotter Sr.: P26 spouse = the item just created
+#   Q141632400 Bård Nefsteinsson: P22 father = the item just created
+#   Q141515097 Helge Rannveigsson: P22 father = the item just created
+#   the item just created: P5056 patronym or matronym = Q141612221
+LAST	P5056	Q141612221
+#   add a mul alias "Nefsteinn Bárðarson"
+LAST	Amul	"Nefsteinn Bárðarson"
 
 # create a new item
-Q141621917	P26	LAST	S2600	"6000000000945065547"
+Q141560669	P26	LAST	S2600	"6000000003820973115"	S2889	"GYQM-9CQ"
 CREATE
 #   the item just created: set the en label to "Salomón García Ha-Levi Nuñez de la Cavalleria"
 LAST	Len	"Salomón García Ha-Levi Nuñez de la Cavalleria"
@@ -1822,74 +1932,6 @@ LAST	Amul	"Schlomo Ben Jitzchaq Ha-Levi"
 # create a new item
 Q141648372	P26	LAST	S2600	"6000000010826948396"
 CREATE
-#   set the en label to "Hörður Ketil"
-LAST	Len	"Hörður Ketil"
-#   set the en description to "circa 900 Yrjar (Austråt) og Gimsar - Iceland"
-LAST	Den	"circa 900 Yrjar (Austråt) og Gimsar - Iceland"
-#   set the mul label to "Hörður Ketil"
-LAST	Lmul	"Hörður Ketil"
-#   set the ja label to "ホルドル・ケティル"
-LAST	Lja	"ホルドル・ケティル"
-#   set the zh label to "霍尔杜尔·凯蒂尔"
-LAST	Lzh	"霍尔杜尔·凯蒂尔"
-#   set the ko label to "회르두르 케틸"
-LAST	Lko	"회르두르 케틸"
-#   P31 instance of = Q5 human
-LAST	P31	Q5
-#   P21 sex or gender = Q6581097 male
-LAST	P21	Q6581097
-#   P2600 Geni.com profile ID = 6000000007329393664 Hörður Ketil, qualified P1810 subject named as Hörður Ketil Jernskjegg
-LAST	P2600	"6000000007329393664"	P1810	"Hörður Ketil Jernskjegg"
-#   P569 date of birth = +0900-00-00T00:00:00Z/9, qualified P1480 sourcing circumstances Q5727902 circa
-LAST	P569	+0900-00-00T00:00:00Z/9	P1480	Q5727902	S2600	"6000000007329393664"
-#   P20 place of death = Q189 Iceland, qualified P1932 object named as Iceland
-LAST	P20	Q189	P1932	"Iceland"	S2600	"6000000007329393664"
-#   P40 child = Q141625760 Reidar Hordsson
-LAST	P40	Q141625760	S2600	"6000000007329393664"
-#   Q141625760 Reidar Hordsson: P22 father = the item just created
-#   the item just created: P735 given name = Q19827695 Ketil, qualified P1545 series ordinal 2, P3831 object of statement has role Q245025 middle name
-LAST	P735	Q19827695	P1545	"2"	P3831	Q245025
-#   add a mul alias "Jernskjegg"
-LAST	Amul	"Jernskjegg"
-
-# create a new item
-Q141625760	P22	LAST	S2600	"6000000007329393664"
-CREATE
-#   set the en label to "Elisabeth Eriksdotter"
-LAST	Len	"Elisabeth Eriksdotter"
-#   set the en description to "circa 1642 Vallen 6 - 5 Dec 1725 Trehörningen ,Vallen 6"
-LAST	Den	"circa 1642 Vallen 6 - 5 Dec 1725 Trehörningen ,Vallen 6"
-#   set the mul label to "Elisabeth Eriksdotter"
-LAST	Lmul	"Elisabeth Eriksdotter"
-#   set the ja label to "エリーザベト・エリクスドッテル"
-LAST	Lja	"エリーザベト・エリクスドッテル"
-#   set the zh label to "伊丽莎白·埃里克斯多塔"
-LAST	Lzh	"伊丽莎白·埃里克斯多塔"
-#   set the ko label to "에리사베트 에리크스도테르"
-LAST	Lko	"에리사베트 에리크스도테르"
-#   P31 instance of = Q5 human
-LAST	P31	Q5
-#   P21 sex or gender = Q6581072 female
-LAST	P21	Q6581072
-#   P2600 Geni.com profile ID = 6000000000383817646 Elisabeth Eriksdotter, qualified P1810 subject named as Elisabeth Eriksdotter
-LAST	P2600	"6000000000383817646"	P1810	"Elisabeth Eriksdotter"
-#   P569 date of birth = +1642-00-00T00:00:00Z/9, qualified P1480 sourcing circumstances Q5727902 circa
-LAST	P569	+1642-00-00T00:00:00Z/9	P1480	Q5727902	S2600	"6000000000383817646"
-#   P570 date of death = +1725-12-05T00:00:00Z/11
-LAST	P570	+1725-12-05T00:00:00Z/11	S2600	"6000000000383817646"
-#   P40 child = Q141658895 Karin Eriksdotter
-LAST	P40	Q141658895	S2600	"6000000000383817646"
-#   Q141658895 Karin Eriksdotter: P25 mother = the item just created
-#   the item just created: P735 given name = Q63611044 Elisabeth
-LAST	P735	Q63611044
-#   P734 family name = Q108474139
-LAST	P734	Q108474139
-#   add a mul alias "Elsa Ersdotter"
-LAST	Amul	"Elsa Ersdotter"
-
-# create a new item
-Q141658895	P25	LAST	S2600	"6000000000383817646"
-CREATE
 #   set the en label to "Niels Borke"
 LAST	Len	"Niels Borke"
 #   set the en description to "born circa 1460"
@@ -1919,155 +1961,113 @@ LAST	P735	Q2001572
 # create a new item
 Q141678707	P22	LAST	S2600	"6000000019437612912"
 CREATE
-#   set the en label to "Ísgerður Þormóðardóttir"
-LAST	Len	"Ísgerður Þormóðardóttir"
-#   set the en description to "born circa 865"
-LAST	Den	"born circa 865"
-#   set the mul label to "Ísgerður Þormóðardóttir"
-LAST	Lmul	"Ísgerður Þormóðardóttir"
-#   set the ja label to "イスゲルドル・トルモダルドッティル"
-LAST	Lja	"イスゲルドル・トルモダルドッティル"
-#   set the zh label to "伊斯盖尔杜尔·托尔莫达尔多蒂尔"
-LAST	Lzh	"伊斯盖尔杜尔·托尔莫达尔多蒂尔"
-#   set the ko label to "이스게르두르 토르모다르도티르"
-LAST	Lko	"이스게르두르 토르모다르도티르"
-#   P31 instance of = Q5 human
-LAST	P31	Q5
-#   P21 sex or gender = Q6581072 female
-LAST	P21	Q6581072
-#   P2600 Geni.com profile ID = 304903496180002973 Ísgerður Þormóðardóttir, qualified P1810 subject named as Ísgerður Þormóðardóttir
-LAST	P2600	"304903496180002973"	P1810	"Ísgerður Þormóðardóttir"
-#   P569 date of birth = +0865-00-00T00:00:00Z/9, qualified P1480 sourcing circumstances Q5727902 circa
-LAST	P569	+0865-00-00T00:00:00Z/9	P1480	Q5727902	S2600	"304903496180002973"
-#   P26 spouse = Q141632233 Örlygur Hrappsson
-LAST	P26	Q141632233	S2600	"304903496180002973"
-#   P40 child = Q141628158 Vélaug Örlygsdottir
-LAST	P40	Q141628158	S2600	"304903496180002973"
-#   Q141632233 Örlygur Hrappsson: P26 spouse = the item just created
-#   Q141628158 Vélaug Örlygsdottir: P25 mother = the item just created
-#   the item just created: P734 family name = Q108474139
-LAST	P734	Q108474139
-
-# create a new item
-Q141632233	P26	LAST	S2600	"304903496180002973"
-CREATE
-#   set the en label to "Else Marie Johansdatter Storm"
-LAST	Len	"Else Marie Johansdatter Storm"
-#   set the en description to "Geni 6000000031305130571"
-LAST	Den	"Geni 6000000031305130571"
-#   set the mul label to "Else Marie Johansdatter Storm"
-LAST	Lmul	"Else Marie Johansdatter Storm"
-#   set the ja label to "エルゼ・マリー・ヨハンスダッテル・ストーム"
-LAST	Lja	"エルゼ・マリー・ヨハンスダッテル・ストーム"
-#   set the zh label to "埃尔塞·玛丽·约汉斯达特·斯托姆"
-LAST	Lzh	"埃尔塞·玛丽·约汉斯达特·斯托姆"
-#   set the ko label to "엘세 마리에 조한스다테르 스토름"
-LAST	Lko	"엘세 마리에 조한스다테르 스토름"
-#   P31 instance of = Q5 human
-LAST	P31	Q5
-#   P21 sex or gender = Q6581072 female
-LAST	P21	Q6581072
-#   P2600 Geni.com profile ID = 6000000031305130571 Else Marie Johansdatter Storm, qualified P1810 subject named as Else Marie Johansdatter Storm
-LAST	P2600	"6000000031305130571"	P1810	"Else Marie Johansdatter Storm"
-#   P40 child = Q61081993
-LAST	P40	Q61081993	S2600	"6000000031305130571"
-#   Q61081993: P25 mother = the item just created
-
-# create a new item
-Q61081993	P25	LAST	S2600	"6000000031305130571"
-CREATE
-#   set the en label to "Ekki vitað O"
-LAST	Len	"Ekki vitað O"
-#   set the en description to "Geni 6000000009441818725"
-LAST	Den	"Geni 6000000009441818725"
-#   set the mul label to "Ekki vitað O"
-LAST	Lmul	"Ekki vitað O"
-#   set the ja label to "エッキ・ヴィタド・O"
-LAST	Lja	"エッキ・ヴィタド・O"
-#   set the zh label to "埃基·维塔德·O"
-LAST	Lzh	"埃基·维塔德·O"
-#   set the ko label to "에키 비타드 O"
-LAST	Lko	"에키 비타드 O"
-#   P31 instance of = Q5 human
-LAST	P31	Q5
-#   P21 sex or gender = Q6581072 female
-LAST	P21	Q6581072
-#   P2600 Geni.com profile ID = 6000000009441818725 Ekki vitað O
-LAST	P2600	"6000000009441818725"
-#   P26 spouse = Q141654534 Helgi Bjørnsson
-LAST	P26	Q141654534	S2600	"6000000009441818725"
-#   P40 child = Q141653597 Helgi Helgason
-LAST	P40	Q141653597	S2600	"6000000009441818725"
-#   Q141654534 Helgi Bjørnsson: P26 spouse = the item just created
-#   Q141653597 Helgi Helgason: P25 mother = the item just created
-#   the item just created: P735 given name = Q141619371
-LAST	P735	Q141619371
-
-# create a new item
-Q141654534	P26	LAST	S2600	"6000000009441818725"
-CREATE
-#   set the en label to "Cungšan"
-LAST	Len	"Cungšan"
-#   set the en description to "1419 - 1467"
-LAST	Den	"1419 - 1467"
-#   set the mul label to "Cungšan"
-LAST	Lmul	"Cungšan"
-#   set the ja label to "クングシャン"
-LAST	Lja	"クングシャン"
-#   set the zh label to "昆尚"
-LAST	Lzh	"昆尚"
-#   set the ko label to "쿵산"
-LAST	Lko	"쿵산"
+#   set the en label to "Hrómundur Þórisson"
+LAST	Len	"Hrómundur Þórisson"
+#   set the en description to "circa 875 Norway - Norðtunga, Mýrasýsla, Western, Iceland"
+LAST	Den	"circa 875 Norway - Norðtunga, Mýrasýsla, Western, Iceland"
+#   set the mul label to "Hrómundur Þórisson"
+LAST	Lmul	"Hrómundur Þórisson"
+#   set the ja label to "ロムンドル・トリソン"
+LAST	Lja	"ロムンドル・トリソン"
+#   set the zh label to "罗蒙杜尔·托里松"
+LAST	Lzh	"罗蒙杜尔·托里松"
+#   set the ko label to "흐로문두르 토리손"
+LAST	Lko	"흐로문두르 토리손"
 #   P31 instance of = Q5 human
 LAST	P31	Q5
 #   P21 sex or gender = Q6581097 male
 LAST	P21	Q6581097
-#   P2600 Geni.com profile ID = 6000000011042796391 Cungšan, qualified P1810 subject named as Cungšan
-LAST	P2600	"6000000011042796391"	P1810	"Cungšan"
-#   P569 date of birth = +1419-00-00T00:00:00Z/9
-LAST	P569	+1419-00-00T00:00:00Z/9	S2600	"6000000011042796391"
-#   P570 date of death = +1467-00-00T00:00:00Z/9
-LAST	P570	+1467-00-00T00:00:00Z/9	S2600	"6000000011042796391"
-#   P40 child = Q141636856 Sibeoci Fiyanggū
-LAST	P40	Q141636856	S2600	"6000000011042796391"
-#   Q141636856 Sibeoci Fiyanggū: P22 father = the item just created
-#   the item just created: add a mul alias "董山"
+#   P2600 Geni.com profile ID = 6000000001169179958 Hrómundur Þórisson, qualified P1810 subject named as Hrómundur 'háleygski' Þórisson
+LAST	P2600	"6000000001169179958"	P1810	"Hrómundur 'háleygski' Þórisson"
+LAST	P2889	"LC72-91C"	P1810	"Hrómundur Þorisson"
+#   P569 date of birth = +0875-00-00T00:00:00Z/9, qualified P1480 sourcing circumstances Q5727902 circa
+LAST	P569	+0875-00-00T00:00:00Z/9	P1480	Q5727902	S2600	"6000000001169179958"
+#   P19 place of birth = Q20 Norway, qualified P1932 object named as Norway
+LAST	P19	Q20	P1932	"Norway"	S2889	"LC72-91C"
+#   P40 child = Q141654541 Gunnlaugur Romunddtr
+LAST	P40	Q141654541	S2600	"6000000001169179958"	S2889	"LC72-91C"
+#   Q141654541 Gunnlaugur Romunddtr: P22 father = the item just created
+#   the item just created: add a mul alias "háleygski Þórisson"
+LAST	Amul	"háleygski Þórisson"
 
 # create a new item
-Q141636856	P22	LAST	S2600	"6000000011042796391"
+Q141654541	P22	LAST	S2600	"6000000001169179958"	S2889	"LC72-91C"
 CREATE
-#   set the en label to "þórðr Halldórsson"
-LAST	Len	"þórðr Halldórsson"
-#   set the en description to "born circa 980"
-LAST	Den	"Geni 6000000003827855766"
-#   set the mul label to "þórðr Halldórsson"
-LAST	Lmul	"þórðr Halldórsson"
-#   set the ja label to "トルドル・ハルドルソン"
-LAST	Lja	"トルドル・ハルドルソン"
-#   set the zh label to "托尔德尔·哈尔多尔松"
-LAST	Lzh	"托尔德尔·哈尔多尔松"
-#   set the ko label to "토르드르 할도르손"
-LAST	Lko	"토르드르 할도르손"
+#   set the en label to "Małgorzata Szamotulska h. Nałęcz"
+LAST	Len	"Małgorzata Szamotulska h. Nałęcz"
+#   set the en description to "born circa 1320"
+LAST	Den	"born circa 1320"
+#   set the mul label to "Małgorzata Szamotulska h. Nałęcz"
+LAST	Lmul	"Małgorzata Szamotulska h. Nałęcz"
+#   set the ja label to "マウゴジャータ・スザモトルスカ・h・ナヴェクズ"
+LAST	Lja	"マウゴジャータ・スザモトルスカ・h・ナヴェクズ"
+#   set the zh label to "马乌戈热塔·斯扎莫图尔斯卡·h·纳韦克兹"
+LAST	Lzh	"马乌戈热塔·斯扎莫图尔斯卡·h·纳韦克兹"
+#   set the ko label to "말고자타 사모툴스카 h 나레츠"
+LAST	Lko	"말고자타 사모툴스카 h 나레츠"
+#   P31 instance of = Q5 human
+LAST	P31	Q5
+#   P21 sex or gender = Q6581072 female
+LAST	P21	Q6581072
+#   P2600 Geni.com profile ID = 6000000013630690423 Małgorzata Szamotulska h. Nałęcz, qualified P1810 subject named as Małgorzata Szamotulska h. Nałęcz
+LAST	P2600	"6000000013630690423"	P1810	"Małgorzata Szamotulska h. Nałęcz"
+#   P569 date of birth = +1320-00-00T00:00:00Z/9, qualified P1480 sourcing circumstances Q5727902 circa
+LAST	P569	+1320-00-00T00:00:00Z/9	P1480	Q5727902	S2600	"6000000013630690423"
+#   P26 spouse = Q141528193 Betkin von der Osten Ritter
+LAST	P26	Q141528193	S2600	"6000000013630690423"
+#   P40 child = Q141517750 Margarethe von der Osten
+LAST	P40	Q141517750	S2600	"6000000013630690423"
+#   P40 child = Q141539009 Ulryk Orlik von der Osten Sr.
+LAST	P40	Q141539009	S2600	"6000000013630690423"
+#   P40 child = Q141564729 Arnold von der Osten
+LAST	P40	Q141564729	S2600	"6000000013630690423"
+#   Q141528193 Betkin von der Osten Ritter: P26 spouse = the item just created
+#   Q141517750 Margarethe von der Osten: P25 mother = the item just created
+#   Q141539009 Ulryk Orlik von der Osten Sr.: P25 mother = the item just created
+#   Q141564729 Arnold von der Osten: P25 mother = the item just created
+#   the item just created: P735 given name = Q15891793 Małgorzata
+LAST	P735	Q15891793
+#   add a mul alias "von Satzkow"
+LAST	Amul	"von Satzkow"
+
+# create a new item
+Q141528193	P26	LAST	S2600	"6000000013630690423"
+CREATE
+#   set the en label to "Trond Stålesson Bringsjord"
+LAST	Len	"Trond Stålesson Bringsjord"
+#   set the en description to "died 1646"
+LAST	Den	"died 1646"
+#   set the mul label to "Trond Stålesson Bringsjord"
+LAST	Lmul	"Trond Stålesson Bringsjord"
+#   set the ja label to "トロンド・ストーレソン・ブリングショルド"
+LAST	Lja	"トロンド・ストーレソン・ブリングショルド"
+#   set the zh label to "特隆德·斯托莱松·布林肖尔德"
+LAST	Lzh	"特隆德·斯托莱松·布林肖尔德"
+#   set the ko label to "트론드 스토레손 브링소르드"
+LAST	Lko	"트론드 스토레손 브링소르드"
 #   P31 instance of = Q5 human
 LAST	P31	Q5
 #   P21 sex or gender = Q6581097 male
 LAST	P21	Q6581097
-#   P2600 Geni.com profile ID = 6000000003827855766 þórðr Halldórsson, qualified P1810 subject named as þórðr Halldórsson
-LAST	P2600	"6000000003827855766"	P1810	"þórðr Halldórsson"
-#   P569 date of birth = +0980-00-00T00:00:00Z/9, qualified P1480 sourcing circumstances Q5727902 circa
-LAST	P569	+0980-00-00T00:00:00Z/9	P1480	Q5727902	S2600	"6000000003827855766"
-#   P26 spouse = Q141632421 Thórgerd Thórdis Sidu-Hallsdóttir
-LAST	P26	Q141632421	S2600	"6000000003827855766"
-#   P40 child = Q141628398 Ospak Thórdarson
-LAST	P40	Q141628398	S2600	"6000000003827855766"
-#   Q141632421 Thórgerd Thórdis Sidu-Hallsdóttir: P26 spouse = the item just created
-#   Q141628398 Ospak Thórdarson: P22 father = the item just created
+#   P2600 Geni.com profile ID = 6000000012419773797 Trond Stålesson Bringsjord, qualified P1810 subject named as Trond Stålesson Bringsjord
+LAST	P2600	"6000000012419773797"	P1810	"Trond Stålesson Bringsjord"
+#   P570 date of death = +1646-00-00T00:00:00Z/9
+LAST	P570	+1646-00-00T00:00:00Z/9	S2600	"6000000012419773797"
+#   P40 child = Q141620121 Torborg Tronsdatter Bringsjord
+LAST	P40	Q141620121	S2600	"6000000012419773797"
+#   Q141620121 Torborg Tronsdatter Bringsjord: P22 father = the item just created
+#   the item just created: P735 given name = Q646303 Trond
+LAST	P735	Q646303
+#   add a mul alias "Trond Stålesson"
+LAST	Amul	"Trond Stålesson"
+#   add a mul alias "Trond Bringsjord"
+LAST	Amul	"Trond Bringsjord"
 
 # ▶ NAME ITEMS: 45, each followed by the links to the people who bear it
 
 # Poppa -- given, 2 bearer(s) in the batches
 # create a new item
-Q141632421	P26	LAST	S2600	"6000000003827855766"
+Q141620121	P22	LAST	S2600	"6000000012419773797"
 CREATE
 #   set the en label to "Poppa"
 LAST	Len	"Poppa"
@@ -2110,10 +2110,54 @@ LAST	P1705	mul:"Unruoch"
 #   P282 writing system = Q8229 Latin script
 LAST	P282	Q8229
 
+# Cungšan -- given, 1 bearer(s) in the batches
+# create a new item
+CREATE
+#   set the en label to "Cungšan"
+LAST	Len	"Cungšan"
+#   set the mul label to "Cungšan"
+LAST	Lmul	"Cungšan"
+#   set the ja label to "クングシャン"
+LAST	Lja	"クングシャン"
+#   set the zh label to "昆尚"
+LAST	Lzh	"昆尚"
+#   set the ko label to "쿵산"
+LAST	Lko	"쿵산"
+#   set the en description to "given name"
+LAST	Den	"given name"
+#   P31 instance of = Q202444 given name
+LAST	P31	Q202444
+#   P1705 native label = mul:"Cungšan"
+LAST	P1705	mul:"Cungšan"
+#   P282 writing system = Q8229 Latin script
+LAST	P282	Q8229
+
+# Grønninge-rype -- given, 1 bearer(s) in the batches
+# create a new item
+CREATE
+#   set the en label to "Grønninge-rype"
+LAST	Len	"Grønninge-rype"
+#   set the mul label to "Grønninge-rype"
+LAST	Lmul	"Grønninge-rype"
+#   set the ja label to "グロンニンゲリペ"
+LAST	Lja	"グロンニンゲリペ"
+#   set the zh label to "格罗宁盖里佩"
+LAST	Lzh	"格罗宁盖里佩"
+#   set the ko label to "그뢴닝에리페"
+LAST	Lko	"그뢴닝에리페"
+#   set the en description to "given name"
+LAST	Den	"given name"
+#   P31 instance of = Q202444 given name
+LAST	P31	Q202444
+#   P1705 native label = mul:"Grønninge-rype"
+LAST	P1705	mul:"Grønninge-rype"
+#   P282 writing system = Q8229 Latin script
+LAST	P282	Q8229
+
 # Jartrud -- given, 1 bearer(s) in the batches
 # create a new item
 CREATE
-#   the item just created: set the en label to "Jartrud"
+#   set the en label to "Jartrud"
 LAST	Len	"Jartrud"
 #   set the mul label to "Jartrud"
 LAST	Lmul	"Jartrud"
@@ -2151,6 +2195,28 @@ LAST	Den	"given name"
 LAST	P31	Q202444
 #   P1705 native label = mul:"Leukardis"
 LAST	P1705	mul:"Leukardis"
+#   P282 writing system = Q8229 Latin script
+LAST	P282	Q8229
+
+# Nefsteinn -- given, 1 bearer(s) in the batches
+# create a new item
+CREATE
+#   set the en label to "Nefsteinn"
+LAST	Len	"Nefsteinn"
+#   set the mul label to "Nefsteinn"
+LAST	Lmul	"Nefsteinn"
+#   set the ja label to "ネフステイン"
+LAST	Lja	"ネフステイン"
+#   set the zh label to "内夫斯特因"
+LAST	Lzh	"内夫斯特因"
+#   set the ko label to "네프스테인"
+LAST	Lko	"네프스테인"
+#   set the en description to "given name"
+LAST	Den	"given name"
+#   P31 instance of = Q202444 given name
+LAST	P31	Q202444
+#   P1705 native label = mul:"Nefsteinn"
+LAST	P1705	mul:"Nefsteinn"
 #   P282 writing system = Q8229 Latin script
 LAST	P282	Q8229
 
@@ -2198,6 +2264,28 @@ LAST	P1705	mul:"Riwallon"
 #   P282 writing system = Q8229 Latin script
 LAST	P282	Q8229
 
+# Voltekin -- given, 1 bearer(s) in the batches
+# create a new item
+CREATE
+#   set the en label to "Voltekin"
+LAST	Len	"Voltekin"
+#   set the mul label to "Voltekin"
+LAST	Lmul	"Voltekin"
+#   set the ja label to "ヴォルテキン"
+LAST	Lja	"ヴォルテキン"
+#   set the zh label to "沃尔特金"
+LAST	Lzh	"沃尔特金"
+#   set the ko label to "볼테킨"
+LAST	Lko	"볼테킨"
+#   set the en description to "given name"
+LAST	Den	"given name"
+#   P31 instance of = Q202444 given name
+LAST	P31	Q202444
+#   P1705 native label = mul:"Voltekin"
+LAST	P1705	mul:"Voltekin"
+#   P282 writing system = Q8229 Latin script
+LAST	P282	Q8229
+
 # Zecharya -- given, 1 bearer(s) in the batches
 # create a new item
 CREATE
@@ -2220,25 +2308,47 @@ LAST	P1705	mul:"Zecharya"
 #   P282 writing system = Q8229 Latin script
 LAST	P282	Q8229
 
-# Ramborg -- given, 5 bearer(s) in the batches
+# Þóru -- given, 1 bearer(s) in the batches
 # create a new item
 CREATE
-#   the item just created: set the en label to "Ramborg"
-LAST	Len	"Ramborg"
-#   set the mul label to "Ramborg"
-LAST	Lmul	"Ramborg"
-#   set the ja label to "ラムボルグ"
-LAST	Lja	"ラムボルグ"
-#   set the zh label to "拉姆博尔格"
-LAST	Lzh	"拉姆博尔格"
-#   set the ko label to "람보륵"
-LAST	Lko	"람보륵"
+#   set the en label to "Þóru"
+LAST	Len	"Þóru"
+#   set the mul label to "Þóru"
+LAST	Lmul	"Þóru"
+#   set the ja label to "トル"
+LAST	Lja	"トル"
+#   set the zh label to "托鲁"
+LAST	Lzh	"托鲁"
+#   set the ko label to "토루"
+LAST	Lko	"토루"
 #   set the en description to "given name"
 LAST	Den	"given name"
 #   P31 instance of = Q202444 given name
 LAST	P31	Q202444
-#   P1705 native label = mul:"Ramborg"
-LAST	P1705	mul:"Ramborg"
+#   P1705 native label = mul:"Þóru"
+LAST	P1705	mul:"Þóru"
+#   P282 writing system = Q8229 Latin script
+LAST	P282	Q8229
+
+# þórkildr -- given, 1 bearer(s) in the batches
+# create a new item
+CREATE
+#   set the en label to "þórkildr"
+LAST	Len	"þórkildr"
+#   set the mul label to "þórkildr"
+LAST	Lmul	"þórkildr"
+#   set the ja label to "トルキルドル"
+LAST	Lja	"トルキルドル"
+#   set the zh label to "托尔基尔德尔"
+LAST	Lzh	"托尔基尔德尔"
+#   set the ko label to "토르킬드르"
+LAST	Lko	"토르킬드르"
+#   set the en description to "given name"
+LAST	Den	"given name"
+#   P31 instance of = Q202444 given name
+LAST	P31	Q202444
+#   P1705 native label = mul:"þórkildr"
+LAST	P1705	mul:"þórkildr"
 #   P282 writing system = Q8229 Latin script
 LAST	P282	Q8229
 
@@ -2300,6 +2410,64 @@ LAST	P282	Q8229
 #   P144 based on = Q104531201 Ring
 LAST	P144	Q104531201
 
+# Stålesson -- patronymic, 2 bearer(s) in the batches
+# create a new item
+CREATE
+#   the item just created: set the en label to "Stålesson"
+LAST	Len	"Stålesson"
+#   set the mul label to "Stålesson"
+LAST	Lmul	"Stålesson"
+#   set the ja label to "ストーレソン"
+LAST	Lja	"ストーレソン"
+#   set the zh label to "斯托莱松"
+LAST	Lzh	"斯托莱松"
+#   set the ko label to "스토레손"
+LAST	Lko	"스토레손"
+#   set the en description to "patronymic"
+LAST	Den	"patronymic"
+#   P31 instance of = Q110874 patronymic
+LAST	P31	Q110874
+#   P31 instance of = Q130444148
+LAST	P31	Q130444148
+#   P31 instance of = Q10673705
+LAST	P31	Q10673705
+#   P31 instance of = Q141584760
+LAST	P31	Q141584760
+#   P1705 native label = mul:"Stålesson"
+LAST	P1705	mul:"Stålesson"
+#   P282 writing system = Q8229 Latin script
+LAST	P282	Q8229
+#   P144 based on = Q12718743 Ståle
+LAST	P144	Q12718743
+
+# Dadadotter -- patronymic, 1 bearer(s) in the batches
+# create a new item
+CREATE
+#   set the en label to "Dadadotter"
+LAST	Len	"Dadadotter"
+#   set the mul label to "Dadadotter"
+LAST	Lmul	"Dadadotter"
+#   set the ja label to "ダダドッテル"
+LAST	Lja	"ダダドッテル"
+#   set the zh label to "达达多特"
+LAST	Lzh	"达达多特"
+#   set the ko label to "다다도테르"
+LAST	Lko	"다다도테르"
+#   set the en description to "patronymic"
+LAST	Den	"patronymic"
+#   P31 instance of = Q110874 patronymic
+LAST	P31	Q110874
+#   P31 instance of = Q130444179
+LAST	P31	Q130444179
+#   P31 instance of = Q10476255
+LAST	P31	Q10476255
+#   P31 instance of = Q141584760
+LAST	P31	Q141584760
+#   P1705 native label = mul:"Dadadotter"
+LAST	P1705	mul:"Dadadotter"
+#   P282 writing system = Q8229 Latin script
+LAST	P282	Q8229
+
 # Hergilsson -- patronymic, 1 bearer(s) in the batches
 # create a new item
 CREATE
@@ -2330,6 +2498,90 @@ LAST	P282	Q8229
 #   P144 based on = Q16427615
 LAST	P144	Q16427615
 
+# Hjorleivsson -- patronymic, 1 bearer(s) in the batches
+# create a new item
+CREATE
+#   the item just created: set the en label to "Hjorleivsson"
+LAST	Len	"Hjorleivsson"
+#   set the mul label to "Hjorleivsson"
+LAST	Lmul	"Hjorleivsson"
+#   set the ja label to "ヨルレイヴソン"
+LAST	Lja	"ヨルレイヴソン"
+#   set the zh label to "永尔莱伊夫松"
+LAST	Lzh	"永尔莱伊夫松"
+#   set the ko label to "호레입손"
+LAST	Lko	"호레입손"
+#   set the en description to "patronymic"
+LAST	Den	"patronymic"
+#   P31 instance of = Q110874 patronymic
+LAST	P31	Q110874
+#   P31 instance of = Q130444148
+LAST	P31	Q130444148
+#   P31 instance of = Q10673705
+LAST	P31	Q10673705
+#   P31 instance of = Q141584760
+LAST	P31	Q141584760
+#   P1705 native label = mul:"Hjorleivsson"
+LAST	P1705	mul:"Hjorleivsson"
+#   P282 writing system = Q8229 Latin script
+LAST	P282	Q8229
+
+# Otryggson -- patronymic, 1 bearer(s) in the batches
+# create a new item
+CREATE
+#   set the en label to "Otryggson"
+LAST	Len	"Otryggson"
+#   set the mul label to "Otryggson"
+LAST	Lmul	"Otryggson"
+#   set the ja label to "オトリッグソン"
+LAST	Lja	"オトリッグソン"
+#   set the zh label to "奥特里格松"
+LAST	Lzh	"奥特里格松"
+#   set the ko label to "오트릭손"
+LAST	Lko	"오트릭손"
+#   set the en description to "patronymic"
+LAST	Den	"patronymic"
+#   P31 instance of = Q110874 patronymic
+LAST	P31	Q110874
+#   P31 instance of = Q130444148
+LAST	P31	Q130444148
+#   P31 instance of = Q10673705
+LAST	P31	Q10673705
+#   P31 instance of = Q141584760
+LAST	P31	Q141584760
+#   P1705 native label = mul:"Otryggson"
+LAST	P1705	mul:"Otryggson"
+#   P282 writing system = Q8229 Latin script
+LAST	P282	Q8229
+
+# Resdotter -- patronymic, 1 bearer(s) in the batches
+# create a new item
+CREATE
+#   set the en label to "Resdotter"
+LAST	Len	"Resdotter"
+#   set the mul label to "Resdotter"
+LAST	Lmul	"Resdotter"
+#   set the ja label to "レスドッテル"
+LAST	Lja	"レスドッテル"
+#   set the zh label to "雷斯多特"
+LAST	Lzh	"雷斯多特"
+#   set the ko label to "레스도테르"
+LAST	Lko	"레스도테르"
+#   set the en description to "patronymic"
+LAST	Den	"patronymic"
+#   P31 instance of = Q110874 patronymic
+LAST	P31	Q110874
+#   P31 instance of = Q130444179
+LAST	P31	Q130444179
+#   P31 instance of = Q10476255
+LAST	P31	Q10476255
+#   P31 instance of = Q141584760
+LAST	P31	Q141584760
+#   P1705 native label = mul:"Resdotter"
+LAST	P1705	mul:"Resdotter"
+#   P282 writing system = Q8229 Latin script
+LAST	P282	Q8229
+
 # Skagesdatter -- patronymic, 1 bearer(s) in the batches
 # create a new item
 CREATE
@@ -2358,40 +2610,10 @@ LAST	P1705	mul:"Skagesdatter"
 #   P282 writing system = Q8229 Latin script
 LAST	P282	Q8229
 
-# Stålesson -- patronymic, 1 bearer(s) in the batches
-# create a new item
-CREATE
-#   set the en label to "Stålesson"
-LAST	Len	"Stålesson"
-#   set the mul label to "Stålesson"
-LAST	Lmul	"Stålesson"
-#   set the ja label to "ストーレソン"
-LAST	Lja	"ストーレソン"
-#   set the zh label to "斯托莱松"
-LAST	Lzh	"斯托莱松"
-#   set the ko label to "스토레손"
-LAST	Lko	"스토레손"
-#   set the en description to "patronymic"
-LAST	Den	"patronymic"
-#   P31 instance of = Q110874 patronymic
-LAST	P31	Q110874
-#   P31 instance of = Q130444148
-LAST	P31	Q130444148
-#   P31 instance of = Q10673705
-LAST	P31	Q10673705
-#   P31 instance of = Q141584760
-LAST	P31	Q141584760
-#   P1705 native label = mul:"Stålesson"
-LAST	P1705	mul:"Stålesson"
-#   P282 writing system = Q8229 Latin script
-LAST	P282	Q8229
-#   P144 based on = Q12718743 Ståle
-LAST	P144	Q12718743
-
 # Thorkelsdóttir -- patronymic, 1 bearer(s) in the batches
 # create a new item
 CREATE
-#   the item just created: set the en label to "Thorkelsdóttir"
+#   set the en label to "Thorkelsdóttir"
 LAST	Len	"Thorkelsdóttir"
 #   set the mul label to "Thorkelsdóttir"
 LAST	Lmul	"Thorkelsdóttir"
@@ -2416,243 +2638,19 @@ LAST	P1705	mul:"Thorkelsdóttir"
 #   P282 writing system = Q8229 Latin script
 LAST	P282	Q8229
 
-# Laurentii -- patronymic, 13 bearer(s) in the batches
+# Özursdóttir -- patronymic, 1 bearer(s) in the batches
 # create a new item
 CREATE
-#   set the en label to "Laurentii"
-LAST	Len	"Laurentii"
-#   set the mul label to "Laurentii"
-LAST	Lmul	"Laurentii"
-#   set the ja label to "ラウレンティイ"
-LAST	Lja	"ラウレンティイ"
-#   set the zh label to "拉乌伦蒂伊"
-LAST	Lzh	"拉乌伦蒂伊"
-#   set the ko label to "라우렌티이"
-LAST	Lko	"라우렌티이"
-#   set the en description to "patronymic"
-LAST	Den	"patronymic"
-#   P31 instance of = Q110874 patronymic
-LAST	P31	Q110874
-#   P31 instance of = Q141584748
-LAST	P31	Q141584748
-#   P1705 native label = mul:"Laurentii"
-LAST	P1705	mul:"Laurentii"
-#   P282 writing system = Q8229 Latin script
-LAST	P282	Q8229
-#   P144 based on = Q15635267 Laurentius
-LAST	P144	Q15635267
-
-# Magni -- patronymic, 6 bearer(s) in the batches
-# create a new item
-CREATE
-#   set the en label to "Magni"
-LAST	Len	"Magni"
-#   set the mul label to "Magni"
-LAST	Lmul	"Magni"
-#   set the ja label to "マグニ"
-LAST	Lja	"マグニ"
-#   set the zh label to "马格尼"
-LAST	Lzh	"马格尼"
-#   set the ko label to "막니"
-LAST	Lko	"막니"
-#   set the en description to "patronymic"
-LAST	Den	"patronymic"
-#   P31 instance of = Q110874 patronymic
-LAST	P31	Q110874
-#   P31 instance of = Q141584748
-LAST	P31	Q141584748
-#   P1705 native label = mul:"Magni"
-LAST	P1705	mul:"Magni"
-#   P282 writing system = Q8229 Latin script
-LAST	P282	Q8229
-#   P144 based on = Q18109457 Magnus
-LAST	P144	Q18109457
-
-# Ådneson -- patronymic, 5 bearer(s) in the batches
-# create a new item
-CREATE
-#   set the en label to "Ådneson"
-LAST	Len	"Ådneson"
-#   set the mul label to "Ådneson"
-LAST	Lmul	"Ådneson"
-#   set the ja label to "オードネソン"
-LAST	Lja	"オードネソン"
-#   set the zh label to "奥德内松"
-LAST	Lzh	"奥德内松"
-#   set the ko label to "아드네손"
-LAST	Lko	"아드네손"
-#   set the en description to "patronymic"
-LAST	Den	"patronymic"
-#   P31 instance of = Q110874 patronymic
-LAST	P31	Q110874
-#   P31 instance of = Q130444148
-LAST	P31	Q130444148
-#   P31 instance of = Q10673705
-LAST	P31	Q10673705
-#   P31 instance of = Q141584760
-LAST	P31	Q141584760
-#   P1705 native label = mul:"Ådneson"
-LAST	P1705	mul:"Ådneson"
-#   P282 writing system = Q8229 Latin script
-LAST	P282	Q8229
-
-# Danielis -- patronymic, 5 bearer(s) in the batches
-# create a new item
-CREATE
-#   set the en label to "Danielis"
-LAST	Len	"Danielis"
-#   set the mul label to "Danielis"
-LAST	Lmul	"Danielis"
-#   set the ja label to "ダニエリス"
-LAST	Lja	"ダニエリス"
-#   set the zh label to "达尼埃利斯"
-LAST	Lzh	"达尼埃利斯"
-#   set the ko label to "다니에리스"
-LAST	Lko	"다니에리스"
-#   set the en description to "patronymic"
-LAST	Den	"patronymic"
-#   P31 instance of = Q110874 patronymic
-LAST	P31	Q110874
-#   P31 instance of = Q141584748
-LAST	P31	Q141584748
-#   P1705 native label = mul:"Danielis"
-LAST	P1705	mul:"Danielis"
-#   P282 writing system = Q8229 Latin script
-LAST	P282	Q8229
-#   P144 based on = Q14516546
-LAST	P144	Q14516546
-
-# Finnsson -- patronymic, 5 bearer(s) in the batches
-# create a new item
-CREATE
-#   the item just created: set the en label to "Finnsson"
-LAST	Len	"Finnsson"
-#   set the mul label to "Finnsson"
-LAST	Lmul	"Finnsson"
-#   set the ja label to "フィンソン"
-LAST	Lja	"フィンソン"
-#   set the zh label to "芬松"
-LAST	Lzh	"芬松"
-#   set the ko label to "핀손"
-LAST	Lko	"핀손"
-#   set the en description to "patronymic"
-LAST	Den	"patronymic"
-#   P31 instance of = Q110874 patronymic
-LAST	P31	Q110874
-#   P31 instance of = Q130444148
-LAST	P31	Q130444148
-#   P31 instance of = Q10673705
-LAST	P31	Q10673705
-#   P31 instance of = Q141584760
-LAST	P31	Q141584760
-#   P1705 native label = mul:"Finnsson"
-LAST	P1705	mul:"Finnsson"
-#   P282 writing system = Q8229 Latin script
-LAST	P282	Q8229
-#   P144 based on = Q1940938 Finn
-LAST	P144	Q1940938
-
-# Gertsson -- patronymic, 5 bearer(s) in the batches
-# create a new item
-CREATE
-#   the item just created: set the en label to "Gertsson"
-LAST	Len	"Gertsson"
-#   set the mul label to "Gertsson"
-LAST	Lmul	"Gertsson"
-#   set the ja label to "ゲルトソン"
-LAST	Lja	"ゲルトソン"
-#   set the zh label to "盖尔特松"
-LAST	Lzh	"盖尔特松"
-#   set the ko label to "게르트손"
-LAST	Lko	"게르트손"
-#   set the en description to "patronymic"
-LAST	Den	"patronymic"
-#   P31 instance of = Q110874 patronymic
-LAST	P31	Q110874
-#   P31 instance of = Q130444148
-LAST	P31	Q130444148
-#   P31 instance of = Q10673705
-LAST	P31	Q10673705
-#   P31 instance of = Q141584760
-LAST	P31	Q141584760
-#   P1705 native label = mul:"Gertsson"
-LAST	P1705	mul:"Gertsson"
-#   P282 writing system = Q8229 Latin script
-LAST	P282	Q8229
-#   P144 based on = Q5553169 Gert
-LAST	P144	Q5553169
-#   the item just created: P144 based on = Q7996169 Gerhard
-LAST	P144	Q7996169
-#   the item just created: P144 based on = Q21146848 Gerdt
-LAST	P144	Q21146848
-
-# Matthiæ -- patronymic, 5 bearer(s) in the batches
-# create a new item
-CREATE
-#   set the en label to "Matthiæ"
-LAST	Len	"Matthiæ"
-#   set the mul label to "Matthiæ"
-LAST	Lmul	"Matthiæ"
-#   set the ja label to "マッティエ"
-LAST	Lja	"マッティエ"
-#   set the zh label to "马蒂埃"
-LAST	Lzh	"马蒂埃"
-#   set the ko label to "마티애"
-LAST	Lko	"마티애"
-#   set the en description to "patronymic"
-LAST	Den	"patronymic"
-#   P31 instance of = Q110874 patronymic
-LAST	P31	Q110874
-#   P31 instance of = Q141584748
-LAST	P31	Q141584748
-#   P1705 native label = mul:"Matthiæ"
-LAST	P1705	mul:"Matthiæ"
-#   P282 writing system = Q8229 Latin script
-LAST	P282	Q8229
-#   P144 based on = Q4927273 Matthias
-LAST	P144	Q4927273
-
-# Mogensen -- patronymic, 5 bearer(s) in the batches
-# create a new item
-CREATE
-#   the item just created: set the en label to "Mogensen"
-LAST	Len	"Mogensen"
-#   set the mul label to "Mogensen"
-LAST	Lmul	"Mogensen"
-#   set the ja label to "モーエンセン"
-LAST	Lja	"モーエンセン"
-#   set the zh label to "莫根森"
-LAST	Lzh	"莫根森"
-#   set the ko label to "모겐센"
-LAST	Lko	"모겐센"
-#   set the en description to "patronymic"
-LAST	Den	"patronymic"
-#   P31 instance of = Q110874 patronymic
-LAST	P31	Q110874
-#   P31 instance of = Q130444148
-LAST	P31	Q130444148
-#   P31 instance of = Q141584760
-LAST	P31	Q141584760
-#   P1705 native label = mul:"Mogensen"
-LAST	P1705	mul:"Mogensen"
-#   P282 writing system = Q8229 Latin script
-LAST	P282	Q8229
-#   P144 based on = Q937447 Mogens
-LAST	P144	Q937447
-
-# Sunesdotter -- patronymic, 5 bearer(s) in the batches
-# create a new item
-CREATE
-#   set the en label to "Sunesdotter"
-LAST	Len	"Sunesdotter"
-#   set the mul label to "Sunesdotter"
-LAST	Lmul	"Sunesdotter"
-#   set the ja label to "スーネスドッテル"
-LAST	Lja	"スーネスドッテル"
-#   set the zh label to "苏内斯多特"
-LAST	Lzh	"苏内斯多特"
-#   set the ko label to "수네스도테르"
-LAST	Lko	"수네스도테르"
+#   set the en label to "Özursdóttir"
+LAST	Len	"Özursdóttir"
+#   set the mul label to "Özursdóttir"
+LAST	Lmul	"Özursdóttir"
+#   set the ja label to "オズルスドッティル"
+LAST	Lja	"オズルスドッティル"
+#   set the zh label to "奥祖尔斯多蒂尔"
+LAST	Lzh	"奥祖尔斯多蒂尔"
+#   set the ko label to "외주르스도티르"
+LAST	Lko	"외주르스도티르"
 #   set the en description to "patronymic"
 LAST	Den	"patronymic"
 #   P31 instance of = Q110874 patronymic
@@ -2663,14 +2661,110 @@ LAST	P31	Q130444179
 LAST	P31	Q10476255
 #   P31 instance of = Q141584760
 LAST	P31	Q141584760
-#   P1705 native label = mul:"Sunesdotter"
-LAST	P1705	mul:"Sunesdotter"
+#   P1705 native label = mul:"Özursdóttir"
+LAST	P1705	mul:"Özursdóttir"
 #   P282 writing system = Q8229 Latin script
 LAST	P282	Q8229
-#   P144 based on = Q920329 Sune
-LAST	P144	Q920329
-#   the item just created: P144 based on = Q117385404 Suno
-LAST	P144	Q117385404
+
+# Þorleifsdóttir -- patronymic, 1 bearer(s) in the batches
+# create a new item
+CREATE
+#   set the en label to "Þorleifsdóttir"
+LAST	Len	"Þorleifsdóttir"
+#   set the mul label to "Þorleifsdóttir"
+LAST	Lmul	"Þorleifsdóttir"
+#   set the ja label to "トルレイフスドッティル"
+LAST	Lja	"トルレイフスドッティル"
+#   set the zh label to "托尔莱伊夫斯多蒂尔"
+LAST	Lzh	"托尔莱伊夫斯多蒂尔"
+#   set the ko label to "토레이프스도티르"
+LAST	Lko	"토레이프스도티르"
+#   set the en description to "patronymic"
+LAST	Den	"patronymic"
+#   P31 instance of = Q110874 patronymic
+LAST	P31	Q110874
+#   P31 instance of = Q130444179
+LAST	P31	Q130444179
+#   P31 instance of = Q10476255
+LAST	P31	Q10476255
+#   P31 instance of = Q141584760
+LAST	P31	Q141584760
+#   P1705 native label = mul:"Þorleifsdóttir"
+LAST	P1705	mul:"Þorleifsdóttir"
+#   P282 writing system = Q8229 Latin script
+LAST	P282	Q8229
+
+# Þormóðardóttir -- patronymic, 1 bearer(s) in the batches
+# create a new item
+CREATE
+#   set the en label to "Þormóðardóttir"
+LAST	Len	"Þormóðardóttir"
+#   set the mul label to "Þormóðardóttir"
+LAST	Lmul	"Þormóðardóttir"
+#   set the ja label to "トルモダルドッティル"
+LAST	Lja	"トルモダルドッティル"
+#   set the zh label to "托尔莫达尔多蒂尔"
+LAST	Lzh	"托尔莫达尔多蒂尔"
+#   set the ko label to "토르모다르도티르"
+LAST	Lko	"토르모다르도티르"
+#   set the en description to "patronymic"
+LAST	Den	"patronymic"
+#   P31 instance of = Q110874 patronymic
+LAST	P31	Q110874
+#   P31 instance of = Q130444179
+LAST	P31	Q130444179
+#   P31 instance of = Q10476255
+LAST	P31	Q10476255
+#   P31 instance of = Q141584760
+LAST	P31	Q141584760
+#   P1705 native label = mul:"Þormóðardóttir"
+LAST	P1705	mul:"Þormóðardóttir"
+#   P282 writing system = Q8229 Latin script
+LAST	P282	Q8229
+
+# von Pluffow -- family, 2 bearer(s) in the batches
+# create a new item
+CREATE
+#   set the en label to "von Pluffow"
+LAST	Len	"von Pluffow"
+#   set the mul label to "von Pluffow"
+LAST	Lmul	"von Pluffow"
+#   set the ja label to "ヴォン・プルッフォヴ"
+LAST	Lja	"ヴォン・プルッフォヴ"
+#   set the zh label to "翁·普卢福夫"
+LAST	Lzh	"翁·普卢福夫"
+#   set the ko label to "본 프루포우"
+LAST	Lko	"본 프루포우"
+#   set the en description to "family name"
+LAST	Den	"family name"
+#   P31 instance of = Q101352
+LAST	P31	Q101352
+#   P1705 native label = mul:"von Pluffow"
+LAST	P1705	mul:"von Pluffow"
+#   P282 writing system = Q8229 Latin script
+LAST	P282	Q8229
+
+# Bárðarson -- family, 1 bearer(s) in the batches
+# create a new item
+CREATE
+#   set the en label to "Bárðarson"
+LAST	Len	"Bárðarson"
+#   set the mul label to "Bárðarson"
+LAST	Lmul	"Bárðarson"
+#   set the ja label to "バルダルソン"
+LAST	Lja	"バルダルソン"
+#   set the zh label to "巴尔达尔松"
+LAST	Lzh	"巴尔达尔松"
+#   set the ko label to "바르다르손"
+LAST	Lko	"바르다르손"
+#   set the en description to "family name"
+LAST	Den	"family name"
+#   P31 instance of = Q101352
+LAST	P31	Q101352
+#   P1705 native label = mul:"Bárðarson"
+LAST	P1705	mul:"Bárðarson"
+#   P282 writing system = Q8229 Latin script
+LAST	P282	Q8229
 
 # Francs -- family, 1 bearer(s) in the batches
 # create a new item
@@ -2691,6 +2785,50 @@ LAST	Den	"family name"
 LAST	P31	Q101352
 #   P1705 native label = mul:"Francs"
 LAST	P1705	mul:"Francs"
+#   P282 writing system = Q8229 Latin script
+LAST	P282	Q8229
+
+# Ha-Levi Nuñez de la Cavalleria -- family, 1 bearer(s) in the batches
+# create a new item
+CREATE
+#   set the en label to "Ha-Levi Nuñez de la Cavalleria"
+LAST	Len	"Ha-Levi Nuñez de la Cavalleria"
+#   set the mul label to "Ha-Levi Nuñez de la Cavalleria"
+LAST	Lmul	"Ha-Levi Nuñez de la Cavalleria"
+#   set the ja label to "ハレヴィ・ヌニェス・デ・ラ・カヴァレリア"
+LAST	Lja	"ハレヴィ・ヌニェス・デ・ラ・カヴァレリア"
+#   set the zh label to "哈莱维·努涅斯·德·拉·卡瓦莱里阿"
+LAST	Lzh	"哈莱维·努涅斯·德·拉·卡瓦莱里阿"
+#   set the ko label to "하레비 누네즈 데 라 카발레리아"
+LAST	Lko	"하레비 누네즈 데 라 카발레리아"
+#   set the en description to "family name"
+LAST	Den	"family name"
+#   P31 instance of = Q101352
+LAST	P31	Q101352
+#   P1705 native label = mul:"Ha-Levi Nuñez de la Cavalleria"
+LAST	P1705	mul:"Ha-Levi Nuñez de la Cavalleria"
+#   P282 writing system = Q8229 Latin script
+LAST	P282	Q8229
+
+# Halldórsson -- family, 1 bearer(s) in the batches
+# create a new item
+CREATE
+#   set the en label to "Halldórsson"
+LAST	Len	"Halldórsson"
+#   set the mul label to "Halldórsson"
+LAST	Lmul	"Halldórsson"
+#   set the ja label to "ハルドルソン"
+LAST	Lja	"ハルドルソン"
+#   set the zh label to "哈尔多尔松"
+LAST	Lzh	"哈尔多尔松"
+#   set the ko label to "할도르손"
+LAST	Lko	"할도르손"
+#   set the en description to "family name"
+LAST	Den	"family name"
+#   P31 instance of = Q101352
+LAST	P31	Q101352
+#   P1705 native label = mul:"Halldórsson"
+LAST	P1705	mul:"Halldórsson"
 #   P282 writing system = Q8229 Latin script
 LAST	P282	Q8229
 
@@ -2760,6 +2898,72 @@ LAST	P1705	mul:"Norrala"
 #   P282 writing system = Q8229 Latin script
 LAST	P282	Q8229
 
+# Skökull -- family, 1 bearer(s) in the batches
+# create a new item
+CREATE
+#   set the en label to "Skökull"
+LAST	Len	"Skökull"
+#   set the mul label to "Skökull"
+LAST	Lmul	"Skökull"
+#   set the ja label to "スコクル"
+LAST	Lja	"スコクル"
+#   set the zh label to "斯科库尔"
+LAST	Lzh	"斯科库尔"
+#   set the ko label to "스쾨쿨"
+LAST	Lko	"스쾨쿨"
+#   set the en description to "family name"
+LAST	Den	"family name"
+#   P31 instance of = Q101352
+LAST	P31	Q101352
+#   P1705 native label = mul:"Skökull"
+LAST	P1705	mul:"Skökull"
+#   P282 writing system = Q8229 Latin script
+LAST	P282	Q8229
+
+# Svenevig -- family, 1 bearer(s) in the batches
+# create a new item
+CREATE
+#   set the en label to "Svenevig"
+LAST	Len	"Svenevig"
+#   set the mul label to "Svenevig"
+LAST	Lmul	"Svenevig"
+#   set the ja label to "スヴェネヴィグ"
+LAST	Lja	"スヴェネヴィグ"
+#   set the zh label to "斯韦内维格"
+LAST	Lzh	"斯韦内维格"
+#   set the ko label to "스베네빅"
+LAST	Lko	"스베네빅"
+#   set the en description to "family name"
+LAST	Den	"family name"
+#   P31 instance of = Q101352
+LAST	P31	Q101352
+#   P1705 native label = mul:"Svenevig"
+LAST	P1705	mul:"Svenevig"
+#   P282 writing system = Q8229 Latin script
+LAST	P282	Q8229
+
+# Szamotulska Nałęcz -- family, 1 bearer(s) in the batches
+# create a new item
+CREATE
+#   set the en label to "Szamotulska Nałęcz"
+LAST	Len	"Szamotulska Nałęcz"
+#   set the mul label to "Szamotulska Nałęcz"
+LAST	Lmul	"Szamotulska Nałęcz"
+#   set the ja label to "スザモトルスカ・ナヴェクズ"
+LAST	Lja	"スザモトルスカ・ナヴェクズ"
+#   set the zh label to "斯扎莫图尔斯卡·纳韦克兹"
+LAST	Lzh	"斯扎莫图尔斯卡·纳韦克兹"
+#   set the ko label to "사모툴스카 나레츠"
+LAST	Lko	"사모툴스카 나레츠"
+#   set the en description to "family name"
+LAST	Den	"family name"
+#   P31 instance of = Q101352
+LAST	P31	Q101352
+#   P1705 native label = mul:"Szamotulska Nałęcz"
+LAST	P1705	mul:"Szamotulska Nałęcz"
+#   P282 writing system = Q8229 Latin script
+LAST	P282	Q8229
+
 # von Friaul -- family, 1 bearer(s) in the batches
 # create a new item
 CREATE
@@ -2804,245 +3008,25 @@ LAST	P1705	mul:"von Lothringen"
 #   P282 writing system = Q8229 Latin script
 LAST	P282	Q8229
 
-# von Pluffow -- family, 1 bearer(s) in the batches
+# Þórisson -- family, 1 bearer(s) in the batches
 # create a new item
 CREATE
-#   set the en label to "von Pluffow"
-LAST	Len	"von Pluffow"
-#   set the mul label to "von Pluffow"
-LAST	Lmul	"von Pluffow"
-#   set the ja label to "ヴォン・プルッフォヴ"
-LAST	Lja	"ヴォン・プルッフォヴ"
-#   set the zh label to "翁·普卢福夫"
-LAST	Lzh	"翁·普卢福夫"
-#   set the ko label to "본 프루포우"
-LAST	Lko	"본 프루포우"
+#   set the en label to "Þórisson"
+LAST	Len	"Þórisson"
+#   set the mul label to "Þórisson"
+LAST	Lmul	"Þórisson"
+#   set the ja label to "トリソン"
+LAST	Lja	"トリソン"
+#   set the zh label to "托里松"
+LAST	Lzh	"托里松"
+#   set the ko label to "토리손"
+LAST	Lko	"토리손"
 #   set the en description to "family name"
 LAST	Den	"family name"
 #   P31 instance of = Q101352
 LAST	P31	Q101352
-#   P1705 native label = mul:"von Pluffow"
-LAST	P1705	mul:"von Pluffow"
-#   P282 writing system = Q8229 Latin script
-LAST	P282	Q8229
-
-# Cronhielm af Hakunge -- family, 12 bearer(s) in the batches
-# create a new item
-CREATE
-#   the item just created: set the en label to "Cronhielm af Hakunge"
-LAST	Len	"Cronhielm af Hakunge"
-#   set the mul label to "Cronhielm af Hakunge"
-LAST	Lmul	"Cronhielm af Hakunge"
-#   set the ja label to "クロンヒエルム・アフ・ハクンゲ"
-LAST	Lja	"クロンヒエルム・アフ・ハクンゲ"
-#   set the zh label to "克龙希埃尔姆·阿夫·哈昆盖"
-LAST	Lzh	"克龙希埃尔姆·阿夫·哈昆盖"
-#   set the ko label to "크론히엘므 아프 하쿠에"
-LAST	Lko	"크론히엘므 아프 하쿠에"
-#   set the en description to "family name"
-LAST	Den	"family name"
-#   P31 instance of = Q101352
-LAST	P31	Q101352
-#   P1705 native label = mul:"Cronhielm af Hakunge"
-LAST	P1705	mul:"Cronhielm af Hakunge"
-#   P282 writing system = Q8229 Latin script
-LAST	P282	Q8229
-
-# Sør Kolnes -- family, 9 bearer(s) in the batches
-# create a new item
-CREATE
-#   set the en label to "Sør Kolnes"
-LAST	Len	"Sør Kolnes"
-#   set the mul label to "Sør Kolnes"
-LAST	Lmul	"Sør Kolnes"
-#   set the ja label to "ソル・コルネス"
-LAST	Lja	"ソル・コルネス"
-#   set the zh label to "索尔·科内斯"
-LAST	Lzh	"索尔·科内斯"
-#   set the ko label to "쇠르 콜네스"
-LAST	Lko	"쇠르 콜네스"
-#   set the en description to "family name"
-LAST	Den	"family name"
-#   P31 instance of = Q101352
-LAST	P31	Q101352
-#   P1705 native label = mul:"Sør Kolnes"
-LAST	P1705	mul:"Sør Kolnes"
-#   P282 writing system = Q8229 Latin script
-LAST	P282	Q8229
-
-# Hamilton af Hageby -- family, 7 bearer(s) in the batches
-# create a new item
-CREATE
-#   set the en label to "Hamilton af Hageby"
-LAST	Len	"Hamilton af Hageby"
-#   set the mul label to "Hamilton af Hageby"
-LAST	Lmul	"Hamilton af Hageby"
-#   set the ja label to "ハミルトン・アフ・ハゲビ"
-LAST	Lja	"ハミルトン・アフ・ハゲビ"
-#   set the zh label to "汉密尔顿·阿夫·哈盖比"
-LAST	Lzh	"汉密尔顿·阿夫·哈盖比"
-#   set the ko label to "하밀톤 아프 하게비"
-LAST	Lko	"하밀톤 아프 하게비"
-#   set the en description to "family name"
-LAST	Den	"family name"
-#   P31 instance of = Q101352
-LAST	P31	Q101352
-#   P1705 native label = mul:"Hamilton af Hageby"
-LAST	P1705	mul:"Hamilton af Hageby"
-#   P282 writing system = Q8229 Latin script
-LAST	P282	Q8229
-
-# Wachtmeister af Björkö -- family, 7 bearer(s) in the batches
-# create a new item
-CREATE
-#   set the en label to "Wachtmeister af Björkö"
-LAST	Len	"Wachtmeister af Björkö"
-#   set the mul label to "Wachtmeister af Björkö"
-LAST	Lmul	"Wachtmeister af Björkö"
-#   set the ja label to "ヴァクトメイステル・アフ・ビョルコ"
-LAST	Lja	"ヴァクトメイステル・アフ・ビョルコ"
-#   set the zh label to "瓦克特梅伊斯特尔·阿夫·博尔科"
-LAST	Lzh	"瓦克特梅伊斯特尔·阿夫·博尔科"
-#   set the ko label to "와츠트메이스테르 아프 뵈르쾨"
-LAST	Lko	"와츠트메이스테르 아프 뵈르쾨"
-#   set the en description to "family name"
-LAST	Den	"family name"
-#   P31 instance of = Q101352
-LAST	P31	Q101352
-#   P1705 native label = mul:"Wachtmeister af Björkö"
-LAST	P1705	mul:"Wachtmeister af Björkö"
-#   P282 writing system = Q8229 Latin script
-LAST	P282	Q8229
-
-# Dimberg -- family, 6 bearer(s) in the batches
-# create a new item
-CREATE
-#   set the en label to "Dimberg"
-LAST	Len	"Dimberg"
-#   set the mul label to "Dimberg"
-LAST	Lmul	"Dimberg"
-#   set the ja label to "ディムベルグ"
-LAST	Lja	"ディムベルグ"
-#   set the zh label to "迪姆贝尔格"
-LAST	Lzh	"迪姆贝尔格"
-#   set the ko label to "딤베륵"
-LAST	Lko	"딤베륵"
-#   set the en description to "family name"
-LAST	Den	"family name"
-#   P31 instance of = Q101352
-LAST	P31	Q101352
-#   P1705 native label = mul:"Dimberg"
-LAST	P1705	mul:"Dimberg"
-#   P282 writing system = Q8229 Latin script
-LAST	P282	Q8229
-
-# Dokken -- family, 6 bearer(s) in the batches
-# create a new item
-CREATE
-#   set the en label to "Dokken"
-LAST	Len	"Dokken"
-#   set the mul label to "Dokken"
-LAST	Lmul	"Dokken"
-#   set the ja label to "ドッケン"
-LAST	Lja	"ドッケン"
-#   set the zh label to "多肯"
-LAST	Lzh	"多肯"
-#   set the ko label to "도켄"
-LAST	Lko	"도켄"
-#   set the en description to "family name"
-LAST	Den	"family name"
-#   P31 instance of = Q101352
-LAST	P31	Q101352
-#   P1705 native label = mul:"Dokken"
-LAST	P1705	mul:"Dokken"
-#   P282 writing system = Q8229 Latin script
-LAST	P282	Q8229
-
-# Wrangel af Sage och Waschel -- family, 6 bearer(s) in the batches
-# create a new item
-CREATE
-#   the item just created: set the en label to "Wrangel af Sage och Waschel"
-LAST	Len	"Wrangel af Sage och Waschel"
-#   set the mul label to "Wrangel af Sage och Waschel"
-LAST	Lmul	"Wrangel af Sage och Waschel"
-#   set the ja label to "ウランゲル・アフ・セイジ・オク・ヴァシェル"
-LAST	Lja	"ウランゲル・アフ・セイジ・オク・ヴァシェル"
-#   set the zh label to "弗兰格尔·阿夫·塞奇·奥克·瓦谢尔"
-LAST	Lzh	"弗兰格尔·阿夫·塞奇·奥克·瓦谢尔"
-#   set the ko label to "우라엘 아프 사게 오츠 와셀"
-LAST	Lko	"우라엘 아프 사게 오츠 와셀"
-#   set the en description to "family name"
-LAST	Den	"family name"
-#   P31 instance of = Q101352
-LAST	P31	Q101352
-#   P1705 native label = mul:"Wrangel af Sage och Waschel"
-LAST	P1705	mul:"Wrangel af Sage och Waschel"
-#   P282 writing system = Q8229 Latin script
-LAST	P282	Q8229
-
-# de Cambrai -- family, 6 bearer(s) in the batches
-# create a new item
-CREATE
-#   set the en label to "de Cambrai"
-LAST	Len	"de Cambrai"
-#   set the mul label to "de Cambrai"
-LAST	Lmul	"de Cambrai"
-#   set the ja label to "デ・カムブライ"
-LAST	Lja	"デ・カムブライ"
-#   set the zh label to "德·卡姆布拉伊"
-LAST	Lzh	"德·卡姆布拉伊"
-#   set the ko label to "데 캄브라이"
-LAST	Lko	"데 캄브라이"
-#   set the en description to "family name"
-LAST	Den	"family name"
-#   P31 instance of = Q101352
-LAST	P31	Q101352
-#   P1705 native label = mul:"de Cambrai"
-LAST	P1705	mul:"de Cambrai"
-#   P282 writing system = Q8229 Latin script
-LAST	P282	Q8229
-
-# Bohemia -- family, 5 bearer(s) in the batches
-# create a new item
-CREATE
-#   set the en label to "Bohemia"
-LAST	Len	"Bohemia"
-#   set the mul label to "Bohemia"
-LAST	Lmul	"Bohemia"
-#   set the ja label to "ベーメン"
-LAST	Lja	"ベーメン"
-#   set the zh label to "博赫米阿"
-LAST	Lzh	"博赫米阿"
-#   set the ko label to "보헤미아"
-LAST	Lko	"보헤미아"
-#   set the en description to "family name"
-LAST	Den	"family name"
-#   P31 instance of = Q101352
-LAST	P31	Q101352
-#   P1705 native label = mul:"Bohemia"
-LAST	P1705	mul:"Bohemia"
-#   P282 writing system = Q8229 Latin script
-LAST	P282	Q8229
-
-# Isse -- family, 5 bearer(s) in the batches
-# create a new item
-CREATE
-#   the item just created: set the en label to "Isse"
-LAST	Len	"Isse"
-#   set the mul label to "Isse"
-LAST	Lmul	"Isse"
-#   set the ja label to "イッセ"
-LAST	Lja	"イッセ"
-#   set the zh label to "伊塞"
-LAST	Lzh	"伊塞"
-#   set the ko label to "이세"
-LAST	Lko	"이세"
-#   set the en description to "family name"
-LAST	Den	"family name"
-#   P31 instance of = Q101352
-LAST	P31	Q101352
-#   P1705 native label = mul:"Isse"
-LAST	P1705	mul:"Isse"
+#   P1705 native label = mul:"Þórisson"
+LAST	P1705	mul:"Þórisson"
 #   P282 writing system = Q8229 Latin script
 LAST	P282	Q8229
 
