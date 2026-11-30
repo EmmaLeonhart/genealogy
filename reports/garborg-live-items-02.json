@@ -673616,6 +673616,41 @@
       "snaktype": "value"
      },
      "rank": "normal",
+     "references": [
+      {
+       "hash": "37beb61bd7961f0ffd447ade65cfae5ac9c5edb1",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000148776563968"
+          },
+          "hash": "bbc5c5df9dd32f9fead5b95b47c45ddcfb7b8038",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ],
+        "P2889": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "GXDJ-JCL"
+          },
+          "hash": "8cba8c626b55fe53e7f0b7f0bb129ab6dcad3d0e",
+          "property": "P2889",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600",
+        "P2889"
+       ]
+      }
+     ],
      "type": "statement"
     }
    ],
@@ -673751,8 +673786,8 @@
     "value": "William Warbrick"
    }
   },
-  "lastrevid": 2576170750,
-  "modified": "2026-11-29T20:43:24Z",
+  "lastrevid": 2576224431,
+  "modified": "2026-11-30T01:15:44Z",
   "ns": 0,
   "pageid": 135965257,
   "sitelinks": {},
@@ -673929,6 +673964,27 @@
      "type": "statement"
     }
    ],
+   "P40": [
+    {
+     "id": "Q142337058$EEB6BD35-ED7D-4A9B-92D1-F55AF590A764",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142338030",
+        "numeric-id": 142338030
+       }
+      },
+      "hash": "0eafe9239a79d01748e2d232e56a00a1e4f4e557",
+      "property": "P40",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "type": "statement"
+    }
+   ],
    "P569": [
     {
      "id": "Q142337058$A147C0F8-6DE1-41F1-88B2-5F4BF5FEC9BA",
@@ -674061,8 +674117,8 @@
     "value": "Henry Warbrick"
    }
   },
-  "lastrevid": 2576170746,
-  "modified": "2026-11-29T20:43:23Z",
+  "lastrevid": 2576225646,
+  "modified": "2026-11-30T01:22:22Z",
   "ns": 0,
   "pageid": 135971015,
   "sitelinks": {},
