@@ -324,11 +324,10 @@ if True:
                     if v and not c.get("references"):
                         backfill.append(f"{qid}\t{p}\t{v}{src}")
 
-# Emma's OpenAlex id, one line among many in this bulk batch (Emma, 2026-11-28, from personal-branding: "add ...
-# something that adds the OpenAlex to my Wikidata item since I believe it is absent"; 2026-11-29, via pc-manager and in
-# chat: into "the next bulk batch you actually publish"). Her newer words over the 2026-10-02 rule that the session
-# builds nothing for her own item. Cited to the OpenAlex author page.
-backfill.append('Q140568870\tP10283\t"A5136643567"\tS854\t"https://openalex.org/A5136643567"')
+# Emma's OpenAlex id went out once, in the batch of 2026-11-30 02:03 UTC, and is live (P10283 "A5136643567" on
+# Q140568870, checked 2026-11-29 19:5x BCDT). The line is gone for good: it carried a source (S854), and "External
+# identifiers do not have sources" (Emma, 2026-11-29); she ran it without one, so a filter that wants the source would
+# have sent it back every day. Nothing here writes to her item again (the 2026-10-02 rule stands).
 backfill = list(dict.fromkeys(backfill))
 
 ring = [l for l in batch if l.strip() and not l.lstrip().startswith("#")]
