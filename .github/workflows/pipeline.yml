@@ -139,7 +139,11 @@ jobs:
       # NOTICEBOARD_RESUMES): before that date (UTC) the page is not read.
       - id: check
         run: |
-          pacific_slot() { case "$(TZ=America/Los_Angeles date -d "@${NOW:-$(date +%s)}" +%Z):$1" in "PDT:0 13 * * *"|"PDT:0 1 * * *"|"PST:0 14 * * *"|"PST:0 2 * * *") return 0;; esac; return 1; }
+          # 2026-12-02: the slot no longer comes from `TZ=America/Los_Angeles date +%Z`. From 2026-12-01 every
+          # scheduled run stopped here, all four crons called "the other slot", because the runner no longer
+          # answered PST or PDT. The US rule (second Sunday of March 10:00 UTC to first Sunday of November
+          # 09:00 UTC) is worked out in UTC instead, so the runner's zone files do not matter.
+          pacific_slot() { local n=${NOW:-$(date +%s)} y d s e z; y=$(date -u -d "@$n" +%Y); for d in 08 09 10 11 12 13 14; do [ "$(date -u -d "$y-03-$d" +%w)" = 0 ] && s=$(date -u -d "$y-03-$d 10:00" +%s); done; for d in 01 02 03 04 05 06 07; do [ "$(date -u -d "$y-11-$d" +%w)" = 0 ] && e=$(date -u -d "$y-11-$d 09:00" +%s); done; if [ "$n" -ge "$s" ] && [ "$n" -lt "$e" ]; then z=PDT; else z=PST; fi; echo "Pacific time is $z; cron '$1'"; case "$z:$1" in "PDT:0 13 * * *"|"PDT:0 1 * * *"|"PST:0 14 * * *"|"PST:0 2 * * *") return 0;; esac; return 1; }
           if [[ "${{ github.event_name }}" == "schedule" ]] && ! pacific_slot "${{ github.event.schedule }}"; then
             echo "cron '${{ github.event.schedule }}' is the other daylight-saving slot: not 06:00 or 18:00 Pacific today"
             echo "run=false" >> "$GITHUB_OUTPUT"

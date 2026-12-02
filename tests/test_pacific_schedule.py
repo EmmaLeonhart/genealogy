@@ -12,7 +12,7 @@ from pathlib import Path
 import pytest
 
 REPO = Path(__file__).resolve().parents[1]
-WORKFLOWS = ["pipeline.yml", "wikidata-edits.yml"]
+WORKFLOWS = ["pipeline.yml"]  # wikidata-edits.yml is gone
 SLOTS = {"0 13 * * *", "0 1 * * *", "0 14 * * *", "0 2 * * *"}
 FN = re.compile(r"^\s*(pacific_slot\(\) \{.*\})\s*$", re.M)
 
@@ -42,6 +42,9 @@ CASES = [
     ("2026-11-03 01:00:00", "0 1 * * *", False),    # 17:00 PST
     ("2027-03-15 13:00:00", "0 13 * * *", True),    # PDT again
     ("2027-03-15 14:00:00", "0 14 * * *", False),
+    ("2026-12-01 18:54:45", "0 2 * * *", True),     # the runs of 2026-12-01/02, all stopped
+    ("2026-12-02 12:19:08", "0 14 * * *", True),
+    ("2026-12-02 22:25:00", "0 1 * * *", False),
 ]
 
 
