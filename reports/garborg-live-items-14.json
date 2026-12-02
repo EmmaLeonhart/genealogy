@@ -6209,25 +6209,6 @@
       }
      ],
      "type": "statement"
-    },
-    {
-     "id": "Q104550158$2d426497-498d-417b-5c63-da37418cbbeb",
-     "mainsnak": {
-      "datatype": "wikibase-item",
-      "datavalue": {
-       "type": "wikibase-entityid",
-       "value": {
-        "entity-type": "item",
-        "id": "Q42900520",
-        "numeric-id": 42900520
-       }
-      },
-      "hash": "2a46508fe4ca1a6ec146c3fb0d8f7da855740fcc",
-      "property": "P40",
-      "snaktype": "value"
-     },
-     "rank": "normal",
-     "type": "statement"
     }
    ],
    "P5056": [
@@ -6389,8 +6370,8 @@
     "value": "埃尔纳尔德·福布斯"
    }
   },
-  "lastrevid": 2575032179,
-  "modified": "2026-11-26T04:59:20Z",
+  "lastrevid": 2576831858,
+  "modified": "2026-12-02T01:06:33Z",
   "ns": 0,
   "pageid": 99968088,
   "sitelinks": {},
@@ -58919,6 +58900,38 @@
       "snaktype": "value"
      },
      "qualifiers": {
+      "P1365": [
+       {
+        "datatype": "wikibase-item",
+        "datavalue": {
+         "type": "wikibase-entityid",
+         "value": {
+          "entity-type": "item",
+          "id": "Q3920691",
+          "numeric-id": 3920691
+         }
+        },
+        "hash": "9334e888df32d5c8a2b57e8f81efb164286909ce",
+        "property": "P1365",
+        "snaktype": "value"
+       }
+      ],
+      "P1366": [
+       {
+        "datatype": "wikibase-item",
+        "datavalue": {
+         "type": "wikibase-entityid",
+         "value": {
+          "entity-type": "item",
+          "id": "Q134614965",
+          "numeric-id": 134614965
+         }
+        },
+        "hash": "2877c8ee87be2c33770a5e03317f3a59c8b24ef8",
+        "property": "P1366",
+        "snaktype": "value"
+       }
+      ],
       "P585": [
        {
         "datatype": "time",
@@ -58928,24 +58941,26 @@
           "after": 0,
           "before": 0,
           "calendarmodel": "http://www.wikidata.org/entity/Q1985786",
-          "precision": 9,
-          "time": "+1560-00-00T00:00:00Z",
+          "precision": 11,
+          "time": "+1560-05-14T00:00:00Z",
           "timezone": 0
          }
         },
-        "hash": "4da1be384a7022e79161c132f11829c9109f8c21",
+        "hash": "b97a33e8ac399e0626d30b31e3c4e57509c0d3f9",
         "property": "P585",
         "snaktype": "value"
        }
       ]
      },
      "qualifiers-order": [
-      "P585"
+      "P585",
+      "P1365",
+      "P1366"
      ],
      "rank": "normal",
      "references": [
       {
-       "hash": "587f830db9ca54fddcde2e57ceb622c2fe29105e",
+       "hash": "2b5ace976a032ab972161d076130b1db986b9cec",
        "snaks": {
         "P248": [
          {
@@ -58954,11 +58969,11 @@
            "type": "wikibase-entityid",
            "value": {
             "entity-type": "item",
-            "id": "Q125352562",
-            "numeric-id": 125352562
+            "id": "Q124156481",
+            "numeric-id": 124156481
            }
           },
-          "hash": "9516223e6d215c33e9bf76cab180c8ab26835d31",
+          "hash": "79801ede36b639723392617f67fd1bda2730107b",
           "property": "P248",
           "snaktype": "value"
          }
@@ -58968,9 +58983,9 @@
           "datatype": "string",
           "datavalue": {
            "type": "string",
-           "value": "124, 626"
+           "value": "81"
           },
-          "hash": "2658775e8e5f1f8b21358210829d88934f6c9d90",
+          "hash": "19877733b887abe757b6cdfa4bfe32902f3073e7",
           "property": "P304",
           "snaktype": "value"
          }
@@ -59291,6 +59306,25 @@
       "snaktype": "somevalue"
      },
      "qualifiers": {
+      "P1319": [
+       {
+        "datatype": "time",
+        "datavalue": {
+         "type": "time",
+         "value": {
+          "after": 0,
+          "before": 0,
+          "calendarmodel": "http://www.wikidata.org/entity/Q1985786",
+          "precision": 11,
+          "time": "+1560-05-14T00:00:00Z",
+          "timezone": 0
+         }
+        },
+        "hash": "87b3b2fa5c812777a2b88701eb780084f945ac2a",
+        "property": "P1319",
+        "snaktype": "value"
+       }
+      ],
       "P1326": [
        {
         "datatype": "time",
@@ -59301,23 +59335,24 @@
           "before": 0,
           "calendarmodel": "http://www.wikidata.org/entity/Q1985786",
           "precision": 11,
-          "time": "+1570-03-04T00:00:00Z",
+          "time": "+1561-10-14T00:00:00Z",
           "timezone": 0
          }
         },
-        "hash": "e788f0b8662240fbf11773d90171cc92ada3d0dc",
+        "hash": "edaf14bd9192bff8e8bfcd7d39cad15edcc5e235",
         "property": "P1326",
         "snaktype": "value"
        }
       ]
      },
      "qualifiers-order": [
+      "P1319",
       "P1326"
      ],
      "rank": "normal",
      "references": [
       {
-       "hash": "00e114d7064d17b9fe4017da05294ef679628a83",
+       "hash": "2b5ace976a032ab972161d076130b1db986b9cec",
        "snaks": {
         "P248": [
          {
@@ -59326,11 +59361,11 @@
            "type": "wikibase-entityid",
            "value": {
             "entity-type": "item",
-            "id": "Q125352562",
-            "numeric-id": 125352562
+            "id": "Q124156481",
+            "numeric-id": 124156481
            }
           },
-          "hash": "9516223e6d215c33e9bf76cab180c8ab26835d31",
+          "hash": "79801ede36b639723392617f67fd1bda2730107b",
           "property": "P248",
           "snaktype": "value"
          }
@@ -59340,9 +59375,9 @@
           "datatype": "string",
           "datavalue": {
            "type": "string",
-           "value": "124"
+           "value": "81"
           },
-          "hash": "0ca71d6bb3015b0fc48f8d0158ff43738d2c256a",
+          "hash": "19877733b887abe757b6cdfa4bfe32902f3073e7",
           "property": "P304",
           "snaktype": "value"
          }
@@ -59378,11 +59413,11 @@
   "descriptions": {
    "be": {
     "language": "be",
-    "value": "(XVI ст.) кухмістр літоўскі"
+    "value": "(пам. каля 1560) кухмістр літоўскі"
    },
    "be-tarask": {
     "language": "be-tarask",
-    "value": "(XVI ст.) кухмістар літоўскі"
+    "value": "(пам. каля 1560) кухмістар літоўскі"
    },
    "uk": {
     "language": "uk",
@@ -59416,8 +59451,8 @@
     "value": "Войцех Ясенський"
    }
   },
-  "lastrevid": 2547829668,
-  "modified": "2026-09-20T00:28:14Z",
+  "lastrevid": 2577059907,
+  "modified": "2026-12-02T19:09:22Z",
   "ns": 0,
   "pageid": 117639088,
   "sitelinks": {},
@@ -144747,6 +144782,105 @@
       }
      ],
      "type": "statement"
+    },
+    {
+     "id": "Q1413806$8E77B0BB-0F54-453C-B5AF-BB651FE783EE",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q1776279",
+        "numeric-id": 1776279
+       }
+      },
+      "hash": "f1b957336a842a93cab62d16b68d4508bc1ac57c",
+      "property": "P20",
+      "snaktype": "value"
+     },
+     "qualifiers": {
+      "P7452": [
+       {
+        "datatype": "wikibase-item",
+        "datavalue": {
+         "type": "wikibase-entityid",
+         "value": {
+          "entity-type": "item",
+          "id": "Q71536040",
+          "numeric-id": 71536040
+         }
+        },
+        "hash": "f9f842b41f249e5504d48025c7ad6d7b5bfc7496",
+        "property": "P7452",
+        "snaktype": "value"
+       }
+      ]
+     },
+     "qualifiers-order": [
+      "P7452"
+     ],
+     "rank": "preferred",
+     "references": [
+      {
+       "hash": "2a37f166b1b9ea12a1cbeab1ad8d52235653e8e4",
+       "snaks": {
+        "P13627": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "1043120254"
+          },
+          "hash": "ad22e4a116c32f8f36cffab7d952f793f6246268",
+          "property": "P13627",
+          "snaktype": "value"
+         }
+        ],
+        "P248": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q64211354",
+            "numeric-id": 64211354
+           }
+          },
+          "hash": "f6fa8d81f109271767ff98ab93273b6e3bd40275",
+          "property": "P248",
+          "snaktype": "value"
+         }
+        ],
+        "P813": [
+         {
+          "datatype": "time",
+          "datavalue": {
+           "type": "time",
+           "value": {
+            "after": 0,
+            "before": 0,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+            "precision": 11,
+            "time": "+2026-12-01T00:00:00Z",
+            "timezone": 0
+           }
+          },
+          "hash": "0ceb4688ced855a8b99c3b86584eac603eb47dec",
+          "property": "P813",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P248",
+        "P13627",
+        "P813"
+       ]
+      }
+     ],
+     "type": "statement"
     }
    ],
    "P21": [
@@ -145852,8 +145986,8 @@
     "value": "卡塔琳娜·翁·霍雅"
    }
   },
-  "lastrevid": 2571931583,
-  "modified": "2026-11-19T08:53:20Z",
+  "lastrevid": 2576645172,
+  "modified": "2026-12-01T12:10:50Z",
   "ns": 0,
   "pageid": 1352695,
   "sitelinks": {
@@ -636059,6 +636193,62 @@
      "type": "statement"
     }
    ],
+   "P25": [
+    {
+     "id": "Q142338030$4D94B740-9601-47E7-A45D-01550C9CDD09",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142352907",
+        "numeric-id": 142352907
+       }
+      },
+      "hash": "86300c8b457722bcb430cbc735fd09df56b1417b",
+      "property": "P25",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "f241ce585faacee10c4b996133e9962bf9c2e926",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000124983120215"
+          },
+          "hash": "027c3b33ba7b399c4fbca52f5ce2e353998e5e2d",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ],
+        "P2889": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "P791-9LG"
+          },
+          "hash": "b12961931215e799a3ac643828b4e4e74e21d49c",
+          "property": "P2889",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600",
+        "P2889"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
    "P2600": [
     {
      "id": "Q142338030$213D9C35-A35A-4D04-A6FB-3693A46BF569",
@@ -636296,8 +636486,8 @@
     "value": "威廉·瓦尔布里克"
    }
   },
-  "lastrevid": 2576236724,
-  "modified": "2026-11-30T02:33:47Z",
+  "lastrevid": 2576978790,
+  "modified": "2026-12-02T12:58:17Z",
   "ns": 0,
   "pageid": 135972010,
   "sitelinks": {},
@@ -856971,6 +857161,85 @@
       }
      ],
      "type": "statement"
+    },
+    {
+     "id": "Q37086$79620B3B-1BFC-410B-80D4-03BF4A9F78D1",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q739037",
+        "numeric-id": 739037
+       }
+      },
+      "hash": "7090a3e636f5003fac300df895d2acf37de21b06",
+      "property": "P20",
+      "snaktype": "value"
+     },
+     "qualifiers": {
+      "P7452": [
+       {
+        "datatype": "wikibase-item",
+        "datavalue": {
+         "type": "wikibase-entityid",
+         "value": {
+          "entity-type": "item",
+          "id": "Q71536040",
+          "numeric-id": 71536040
+         }
+        },
+        "hash": "f9f842b41f249e5504d48025c7ad6d7b5bfc7496",
+        "property": "P7452",
+        "snaktype": "value"
+       }
+      ]
+     },
+     "qualifiers-order": [
+      "P7452"
+     ],
+     "rank": "preferred",
+     "references": [
+      {
+       "hash": "a360297d67de1136397fbb6ad9a33ee64f5d640f",
+       "snaks": {
+        "P143": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q11920",
+            "numeric-id": 11920
+           }
+          },
+          "hash": "5a343e7e758a4282a01316d3e959b6e653b767fc",
+          "property": "P143",
+          "snaktype": "value"
+         }
+        ],
+        "P4656": [
+         {
+          "datatype": "url",
+          "datavalue": {
+           "type": "string",
+           "value": "https://it.wikipedia.org/w/index.php?oldid=150745731"
+          },
+          "hash": "2d2f981bee67fa2fa2acdd9a5f0530f62ee9fbf6",
+          "property": "P4656",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P143",
+        "P4656"
+       ]
+      }
+     ],
+     "type": "statement"
     }
    ],
    "P21": [
@@ -859749,8 +860018,8 @@
     "value": "狄奥多一世"
    }
   },
-  "lastrevid": 2574099903,
-  "modified": "2026-11-23T16:53:14Z",
+  "lastrevid": 2577054422,
+  "modified": "2026-12-02T18:47:57Z",
   "ns": 0,
   "pageid": 39658,
   "sitelinks": {
@@ -860021,6 +860290,14 @@
     {
      "language": "en",
      "value": "Æbbe"
+    },
+    {
+     "language": "en",
+     "value": "Saint Abb"
+    },
+    {
+     "language": "en",
+     "value": "Aebbe"
     }
    ],
    "nl": [
@@ -861632,8 +861909,8 @@
     "value": "Æbbe of Coldingham"
    }
   },
-  "lastrevid": 2544765323,
-  "modified": "2026-09-12T22:50:29Z",
+  "lastrevid": 2576724368,
+  "modified": "2026-12-01T17:21:31Z",
   "ns": 0,
   "pageid": 3543577,
   "sitelinks": {
@@ -995421,7 +995698,7 @@
    },
    "hi": {
     "language": "hi",
-    "value": "१०८४ से ११०५ तक पवित्र रोमन सम्राट"
+    "value": "पवित्र रोमन सम्राट (शा. 1084–1105)"
    },
    "hr": {
     "language": "hr",
@@ -995600,7 +995877,7 @@
    },
    "hi": {
     "language": "hi",
-    "value": "हेनरी चतुर्थ"
+    "value": "हाइनरिश चतुर्थ"
    },
    "hr": {
     "language": "hr",
@@ -995791,8 +996068,8 @@
     "value": "亨利四世"
    }
   },
-  "lastrevid": 2575525967,
-  "modified": "2026-11-27T16:15:38Z",
+  "lastrevid": 2576658852,
+  "modified": "2026-12-01T13:17:23Z",
   "ns": 0,
   "pageid": 62882,
   "sitelinks": {

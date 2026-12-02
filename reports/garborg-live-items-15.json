@@ -113491,6 +113491,66 @@
    ]
   },
   "claims": {
+   "P106": [
+    {
+     "id": "Q139719231$C81AA097-FD2C-4910-B2E3-E57AC13C2302",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q2259532",
+        "numeric-id": 2259532
+       }
+      },
+      "hash": "35ac62d487fc8ce399191b002b93e1e9a4ab77e2",
+      "property": "P106",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "911f9ac0ad114f7fa5e00a916e644c9bd7e8a8f8",
+       "snaks": {
+        "P143": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q48183",
+            "numeric-id": 48183
+           }
+          },
+          "hash": "d38375ffe6fe142663ff55cd783aa4df4301d83d",
+          "property": "P143",
+          "snaktype": "value"
+         }
+        ],
+        "P4656": [
+         {
+          "datatype": "url",
+          "datavalue": {
+           "type": "string",
+           "value": "https://de.wikipedia.org/w/index.php?oldid=267196108"
+          },
+          "hash": "58519132a407be99b6b30e746912fe3999ce98e7",
+          "property": "P4656",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P143",
+        "P4656"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
    "P20": [
     {
      "id": "Q139719231$8404CF8C-D14E-4D78-9D4D-242005135B2D",
@@ -114171,8 +114231,8 @@
     "value": "克努特·克努特森·博尔戈"
    }
   },
-  "lastrevid": 2554854212,
-  "modified": "2026-10-08T04:01:57Z",
+  "lastrevid": 2576477747,
+  "modified": "2026-11-30T22:55:21Z",
   "ns": 0,
   "pageid": 133175239,
   "sitelinks": {
@@ -639646,6 +639706,95 @@
      "type": "statement"
     }
    ],
+   "P40": [
+    {
+     "id": "Q142340143$FAFB8F0B-1053-4F29-B4CF-5FEE60D08040",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142352907",
+        "numeric-id": 142352907
+       }
+      },
+      "hash": "3a84d51d6d0f83c3dc161e73508b8be781cd22e3",
+      "property": "P40",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "87c56e569982e4eb716767d99349a12972416a19",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000148776564425"
+          },
+          "hash": "a755725d7e0e9e2f3f3d9a0987713af950fe0701",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ],
+        "P2889": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "LDHS-WTQ"
+          },
+          "hash": "9c342f61cde41a8cc00e0ce179981755d01b07f1",
+          "property": "P2889",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600",
+        "P2889"
+       ]
+      },
+      {
+       "hash": "a155c7945d592c65eee8694be2bc7b687fda8df9",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000148776563944"
+          },
+          "hash": "7378d5d1b77289275ad614216a7020071a49bae9",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ],
+        "P2889": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "LD1S-3F4"
+          },
+          "hash": "db18453332a1125c21f6a742cd429431e44b6578",
+          "property": "P2889",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600",
+        "P2889"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
    "P569": [
     {
      "id": "Q142340143$3E6406CE-B228-412F-9416-BEB3690762CD",
@@ -639794,8 +639943,8 @@
     "value": "伊丽莎白·穆恩"
    }
   },
-  "lastrevid": 2576313714,
-  "modified": "2026-11-30T10:26:51Z",
+  "lastrevid": 2576978649,
+  "modified": "2026-12-02T12:57:40Z",
   "ns": 0,
   "pageid": 135974300,
   "sitelinks": {},
@@ -647287,7 +647436,7 @@
    },
    "hi": {
     "language": "hi",
-    "value": "लोथार प्रथम"
+    "value": "लोटार प्रथम"
    },
    "hr": {
     "language": "hr",
@@ -647470,8 +647619,8 @@
     "value": "洛泰爾一世"
    }
   },
-  "lastrevid": 2573379011,
-  "modified": "2026-11-21T21:43:21Z",
+  "lastrevid": 2576712022,
+  "modified": "2026-12-01T16:32:53Z",
   "ns": 0,
   "pageid": 152183,
   "sitelinks": {
@@ -653815,6 +653964,10 @@
     "language": "gl",
     "value": "rei de Francia Oriental ou Xermania"
    },
+   "hi": {
+    "language": "hi",
+    "value": "पूर्वी फ़्रांकिया के राजा (शा. 843–876)"
+   },
    "hu": {
     "language": "hu",
     "value": "keleti frank király"
@@ -653960,7 +654113,7 @@
    },
    "hi": {
     "language": "hi",
-    "value": "लुडविग जर्मन"
+    "value": "लूडविग जर्मन"
    },
    "hr": {
     "language": "hr",
@@ -654107,8 +654260,8 @@
     "value": "日耳曼人路易"
    }
   },
-  "lastrevid": 2571785536,
-  "modified": "2026-11-19T02:27:22Z",
+  "lastrevid": 2577033120,
+  "modified": "2026-12-02T17:06:49Z",
   "ns": 0,
   "pageid": 153855,
   "sitelinks": {
@@ -658940,6 +659093,12 @@
     {
      "language": "gl",
      "value": "Henrique III"
+    }
+   ],
+   "hi": [
+    {
+     "language": "hi",
+     "value": "हाइनरिश धर्मी"
     }
    ],
    "hr": [
@@ -665544,6 +665703,10 @@
     "language": "he",
     "value": "קיסר האימפריה הרומית הקדושה"
    },
+   "hi": {
+    "language": "hi",
+    "value": "पवित्र रोमन सम्राट (शा. 1046–1056)"
+   },
    "hr": {
     "language": "hr",
     "value": "car Svetog Rimskog Carstva"
@@ -665694,6 +665857,10 @@
    "he": {
     "language": "he",
     "value": "היינריך השלישי, קיסר האימפריה הרומית הקדושה"
+   },
+   "hi": {
+    "language": "hi",
+    "value": "हाइनरिश तृतीय"
    },
    "hr": {
     "language": "hr",
@@ -665884,8 +666051,8 @@
     "value": "亨利三世"
    }
   },
-  "lastrevid": 2575526427,
-  "modified": "2026-11-27T16:17:32Z",
+  "lastrevid": 2576658598,
+  "modified": "2026-12-01T13:16:19Z",
   "ns": 0,
   "pageid": 154420,
   "sitelinks": {
@@ -880000,8 +880167,8 @@
     "value": "佛蘭德的阿黛勒"
    }
   },
-  "lastrevid": 2568193353,
-  "modified": "2026-11-12T07:06:38Z",
+  "lastrevid": 2576880359,
+  "modified": "2026-12-02T05:01:37Z",
   "ns": 0,
   "pageid": 337751,
   "sitelinks": {
@@ -880048,7 +880215,7 @@
    "fawiki": {
     "badges": [],
     "site": "fawiki",
-    "title": "آدلا فلاندرز"
+    "title": "آدلا فلاندر"
    },
    "fiwiki": {
     "badges": [],

@@ -7264,25 +7264,6 @@
       }
      ],
      "type": "statement"
-    },
-    {
-     "id": "Q104550167$9b3a8bf4-4c79-d852-eff1-93b251bed906",
-     "mainsnak": {
-      "datatype": "wikibase-item",
-      "datavalue": {
-       "type": "wikibase-entityid",
-       "value": {
-        "entity-type": "item",
-        "id": "Q42900520",
-        "numeric-id": 42900520
-       }
-      },
-      "hash": "2a46508fe4ca1a6ec146c3fb0d8f7da855740fcc",
-      "property": "P40",
-      "snaktype": "value"
-     },
-     "rank": "normal",
-     "type": "statement"
     }
    ],
    "P5056": [
@@ -7524,8 +7505,8 @@
     "value": "卡琳·马特斯多特·布约尔恩拉姆"
    }
   },
-  "lastrevid": 2575032183,
-  "modified": "2026-11-26T04:59:22Z",
+  "lastrevid": 2576831861,
+  "modified": "2026-12-02T01:06:34Z",
   "ns": 0,
   "pageid": 99968097,
   "sitelinks": {},
@@ -68332,6 +68313,66 @@
    ]
   },
   "claims": {
+   "P106": [
+    {
+     "id": "Q12306503$9595E79E-7172-4EFB-8CE6-A91D27120011",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q14515331",
+        "numeric-id": 14515331
+       }
+      },
+      "hash": "050a44e856feb45ecf5d14a5c002b01c880fe7a0",
+      "property": "P106",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "c5e0565cbd08a25382c52b77dde3658b2a58ad47",
+       "snaks": {
+        "P143": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q48183",
+            "numeric-id": 48183
+           }
+          },
+          "hash": "d38375ffe6fe142663ff55cd783aa4df4301d83d",
+          "property": "P143",
+          "snaktype": "value"
+         }
+        ],
+        "P4656": [
+         {
+          "datatype": "url",
+          "datavalue": {
+           "type": "string",
+           "value": "https://de.wikipedia.org/w/index.php?oldid=270021484"
+          },
+          "hash": "c3b19f2e2ad522ca6a9ae8f5f290822b3ebe34a5",
+          "property": "P4656",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P143",
+        "P4656"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
    "P1819": [
     {
      "id": "Q12306503$C885874D-2936-41AE-90DA-48E9A21F825B",
@@ -69190,8 +69231,8 @@
     "value": "Claus Limbek"
    }
   },
-  "lastrevid": 2575036406,
-  "modified": "2026-11-26T05:16:38Z",
+  "lastrevid": 2576430715,
+  "modified": "2026-11-30T20:05:47Z",
   "ns": 0,
   "pageid": 13518661,
   "sitelinks": {
@@ -612576,6 +612617,23 @@
      "type": "statement"
     }
    ],
+   "P227": [
+    {
+     "id": "Q141670519$DC375D32-D4A7-44C7-BE06-4BD0CF13594F",
+     "mainsnak": {
+      "datatype": "external-id",
+      "datavalue": {
+       "type": "string",
+       "value": "115676031"
+      },
+      "hash": "80d551d667547c32d8a3f8e8eb450dadaa636ae7",
+      "property": "P227",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "type": "statement"
+    }
+   ],
    "P25": [
     {
      "id": "Q141670519$30BE4B3F-F79E-4F9E-9AB4-375938D10712",
@@ -613097,8 +613155,8 @@
     "value": "亚当·格哈德·拉森·萨克利尼乌斯"
    }
   },
-  "lastrevid": 2555297124,
-  "modified": "2026-10-09T10:26:53Z",
+  "lastrevid": 2576481738,
+  "modified": "2026-11-30T23:08:16Z",
   "ns": 0,
   "pageid": 135244698,
   "sitelinks": {},

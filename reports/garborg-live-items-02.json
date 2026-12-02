@@ -22896,6 +22896,124 @@
  "Q108554162": {
   "aliases": {},
   "claims": {
+   "P106": [
+    {
+     "id": "Q108554162$47C02B2A-ED86-4BED-B62E-CF7649CDE175",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q189290",
+        "numeric-id": 189290
+       }
+      },
+      "hash": "2d6b623d4bfadf4a13d4602180bde083af86d51d",
+      "property": "P106",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "7b73f79abfd72785aa3c28565473448d19dafb3f",
+       "snaks": {
+        "P143": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q48183",
+            "numeric-id": 48183
+           }
+          },
+          "hash": "d38375ffe6fe142663ff55cd783aa4df4301d83d",
+          "property": "P143",
+          "snaktype": "value"
+         }
+        ],
+        "P4656": [
+         {
+          "datatype": "url",
+          "datavalue": {
+           "type": "string",
+           "value": "https://de.wikipedia.org/w/index.php?oldid=215631075"
+          },
+          "hash": "02c14acde8b66a056da4a6875d08f5570521592c",
+          "property": "P4656",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P143",
+        "P4656"
+       ]
+      }
+     ],
+     "type": "statement"
+    },
+    {
+     "id": "Q108554162$CAAF225A-1EF2-4D7F-8B29-E4E14E2D07E4",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q66495020",
+        "numeric-id": 66495020
+       }
+      },
+      "hash": "039ee3caa1a6339abd8688bc94ea6e6c6e63912d",
+      "property": "P106",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "7b73f79abfd72785aa3c28565473448d19dafb3f",
+       "snaks": {
+        "P143": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q48183",
+            "numeric-id": 48183
+           }
+          },
+          "hash": "d38375ffe6fe142663ff55cd783aa4df4301d83d",
+          "property": "P143",
+          "snaktype": "value"
+         }
+        ],
+        "P4656": [
+         {
+          "datatype": "url",
+          "datavalue": {
+           "type": "string",
+           "value": "https://de.wikipedia.org/w/index.php?oldid=215631075"
+          },
+          "hash": "02c14acde8b66a056da4a6875d08f5570521592c",
+          "property": "P4656",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P143",
+        "P4656"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
    "P1412": [
     {
      "id": "Q108554162$B6DC7607-CA7A-4B40-BFC6-AF0B4AC7B800",
@@ -23984,8 +24102,8 @@
     "value": "Georg Ludwig von Bülow"
    }
   },
-  "lastrevid": 2550937608,
-  "modified": "2026-09-29T17:27:09Z",
+  "lastrevid": 2576432163,
+  "modified": "2026-11-30T20:10:52Z",
   "ns": 0,
   "pageid": 103790134,
   "sitelinks": {
@@ -629138,6 +629256,23 @@
      "type": "statement"
     }
    ],
+   "P227": [
+    {
+     "id": "Q141653842$1E770230-4CE2-456F-9821-6E1C4E2052AB",
+     "mainsnak": {
+      "datatype": "external-id",
+      "datavalue": {
+       "type": "string",
+       "value": "1083048678"
+      },
+      "hash": "c156cbbbca388a12674a587567c49be133af1f80",
+      "property": "P227",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "type": "statement"
+    }
+   ],
    "P25": [
     {
      "id": "Q141653842$814C4F90-0AE9-48F8-8D40-23371FCB30C1",
@@ -629505,8 +629640,8 @@
     "value": "延斯·斯腾森·比勒"
    }
   },
-  "lastrevid": 2553743432,
-  "modified": "2026-10-06T03:29:04Z",
+  "lastrevid": 2576619693,
+  "modified": "2026-12-01T10:33:06Z",
   "ns": 0,
   "pageid": 135229257,
   "sitelinks": {},
@@ -674515,6 +674650,74 @@
       "snaktype": "value"
      },
      "rank": "normal",
+     "references": [
+      {
+       "hash": "6164f431910d6d1383ab0e598753aec3eabf3762",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000148776599553"
+          },
+          "hash": "57b06ab1807e9082ab179e278c9b87a7ce8aacb5",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ],
+        "P2889": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "LDHM-TWC"
+          },
+          "hash": "f45a63a59de5c0844cf1be567f0b7d708c989d4e",
+          "property": "P2889",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600",
+        "P2889"
+       ]
+      },
+      {
+       "hash": "87c56e569982e4eb716767d99349a12972416a19",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000148776564425"
+          },
+          "hash": "a755725d7e0e9e2f3f3d9a0987713af950fe0701",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ],
+        "P2889": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "LDHS-WTQ"
+          },
+          "hash": "9c342f61cde41a8cc00e0ce179981755d01b07f1",
+          "property": "P2889",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600",
+        "P2889"
+       ]
+      }
+     ],
      "type": "statement"
     }
    ],
@@ -674666,8 +674869,8 @@
     "value": "约翰·穆恩"
    }
   },
-  "lastrevid": 2576313730,
-  "modified": "2026-11-30T10:26:58Z",
+  "lastrevid": 2576777923,
+  "modified": "2026-12-01T21:01:29Z",
   "ns": 0,
   "pageid": 135973789,
   "sitelinks": {},
@@ -705398,6 +705601,10 @@
     "language": "he",
     "value": "פרידריך הראשון, מלך בפרוסיה"
    },
+   "hi": {
+    "language": "hi",
+    "value": "फ़्रीडरिश प्रथम"
+   },
    "hsb": {
     "language": "hsb",
     "value": "Friedrich I."
@@ -705599,8 +705806,8 @@
     "value": "腓特烈一世"
    }
   },
-  "lastrevid": 2575337061,
-  "modified": "2026-11-27T01:30:34Z",
+  "lastrevid": 2577034410,
+  "modified": "2026-12-02T17:11:04Z",
   "ns": 0,
   "pageid": 153222,
   "sitelinks": {
@@ -740642,13 +740849,17 @@
     "language": "fr",
     "value": "Boudewijn III van Gent"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Boudewijn III van Gent"
+   },
    "nl": {
     "language": "nl",
     "value": "Boudewijn III van Gent"
    }
   },
-  "lastrevid": 2552004642,
-  "modified": "2026-10-02T02:49:13Z",
+  "lastrevid": 2576604245,
+  "modified": "2026-12-01T09:28:49Z",
   "ns": 0,
   "pageid": 1843869,
   "sitelinks": {
@@ -858245,6 +858456,10 @@
    ]
   },
   "descriptions": {
+   "ar": {
+    "language": "ar",
+    "value": "دوق ليتوانيا الحاكم من 1345 إلى 1377"
+   },
    "be": {
     "language": "be",
     "value": "вялікі князь літоўскі (1345—1377)"
@@ -858505,8 +858720,8 @@
     "value": "阿爾基爾達斯"
    }
   },
-  "lastrevid": 2557079967,
-  "modified": "2026-10-14T23:59:07Z",
+  "lastrevid": 2576667724,
+  "modified": "2026-12-01T13:56:52Z",
   "ns": 0,
   "pageid": 322726,
   "sitelinks": {

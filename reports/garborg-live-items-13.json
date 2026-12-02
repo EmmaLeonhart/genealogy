@@ -94519,6 +94519,63 @@
         "P6706",
         "P1810"
        ]
+      },
+      {
+       "hash": "061ea7ef9a4b170868327d0de0e6db2415d05cba",
+       "snaks": {
+        "P248": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q136450325",
+            "numeric-id": 136450325
+           }
+          },
+          "hash": "69299389a9d996309dfd0fc9baab81dcff51212f",
+          "property": "P248",
+          "snaktype": "value"
+         }
+        ],
+        "P813": [
+         {
+          "datatype": "time",
+          "datavalue": {
+           "type": "time",
+           "value": {
+            "after": 0,
+            "before": 0,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+            "precision": 11,
+            "time": "+2026-12-02T00:00:00Z",
+            "timezone": 0
+           }
+          },
+          "hash": "353849535703a75156e303acd477c33f3d7c2fba",
+          "property": "P813",
+          "snaktype": "value"
+         }
+        ],
+        "P8313": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "Gustavus_Hesselius"
+          },
+          "hash": "0913bcbeb1b40fa82181482e518ebce813244a8b",
+          "property": "P8313",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P248",
+        "P8313",
+        "P813"
+       ]
       }
      ],
      "type": "statement"
@@ -95826,8 +95883,8 @@
     "value": "Gustaf Hesselius"
    }
   },
-  "lastrevid": 2574162072,
-  "modified": "2026-11-23T20:45:20Z",
+  "lastrevid": 2577056219,
+  "modified": "2026-12-02T18:53:52Z",
   "ns": 0,
   "pageid": 132621,
   "sitelinks": {
@@ -217073,630 +217130,6 @@
   "title": "Q141492557",
   "type": "item"
  },
- "Q141492653": {
-  "aliases": {
-   "mul": [
-    {
-     "language": "mul",
-     "value": "Anders Roos"
-    }
-   ]
-  },
-  "claims": {
-   "P21": [
-    {
-     "id": "Q141492653$386D0BD5-899C-40BC-9D17-020DD198996A",
-     "mainsnak": {
-      "datatype": "wikibase-item",
-      "datavalue": {
-       "type": "wikibase-entityid",
-       "value": {
-        "entity-type": "item",
-        "id": "Q6581097",
-        "numeric-id": 6581097
-       }
-      },
-      "hash": "85ad4b1c7348f7a5aac521135040d74e91fb5939",
-      "property": "P21",
-      "snaktype": "value"
-     },
-     "rank": "normal",
-     "type": "statement"
-    }
-   ],
-   "P22": [
-    {
-     "id": "Q141492653$964DFE5E-48C8-40EE-BA5B-BE7706DC5AF1",
-     "mainsnak": {
-      "datatype": "wikibase-item",
-      "datavalue": {
-       "type": "wikibase-entityid",
-       "value": {
-        "entity-type": "item",
-        "id": "Q141498425",
-        "numeric-id": 141498425
-       }
-      },
-      "hash": "4cc96dcd65a7356d94b1b120ff1b2a1dc875b15a",
-      "property": "P22",
-      "snaktype": "value"
-     },
-     "rank": "normal",
-     "references": [
-      {
-       "hash": "7dbbb783057d4d5ffcec86e9c4c68566eacda20f",
-       "snaks": {
-        "P2600": [
-         {
-          "datatype": "external-id",
-          "datavalue": {
-           "type": "string",
-           "value": "6000000002757673776"
-          },
-          "hash": "f668ec80886dabd08171e49fb1ef84096f3ae2b7",
-          "property": "P2600",
-          "snaktype": "value"
-         }
-        ]
-       },
-       "snaks-order": [
-        "P2600"
-       ]
-      }
-     ],
-     "type": "statement"
-    }
-   ],
-   "P25": [
-    {
-     "id": "Q141492653$E58A0BCE-5A97-4B74-B453-59CA89C13D4A",
-     "mainsnak": {
-      "datatype": "wikibase-item",
-      "datavalue": {
-       "type": "wikibase-entityid",
-       "value": {
-        "entity-type": "item",
-        "id": "Q141498499",
-        "numeric-id": 141498499
-       }
-      },
-      "hash": "1dbd2d123b856b7b97c9243b4455a8dc27320f91",
-      "property": "P25",
-      "snaktype": "value"
-     },
-     "rank": "normal",
-     "references": [
-      {
-       "hash": "17662b66fe3a28a525f99dfe278ea188cacbdac7",
-       "snaks": {
-        "P2600": [
-         {
-          "datatype": "external-id",
-          "datavalue": {
-           "type": "string",
-           "value": "6000000002757975331"
-          },
-          "hash": "7958fc2aaa04de6df95113fe17d77239a3f5907d",
-          "property": "P2600",
-          "snaktype": "value"
-         }
-        ]
-       },
-       "snaks-order": [
-        "P2600"
-       ]
-      }
-     ],
-     "type": "statement"
-    }
-   ],
-   "P26": [
-    {
-     "id": "Q141492653$7CD274F2-0E6A-4F37-BF8D-3DE9821034C7",
-     "mainsnak": {
-      "datatype": "wikibase-item",
-      "datavalue": {
-       "type": "wikibase-entityid",
-       "value": {
-        "entity-type": "item",
-        "id": "Q141492817",
-        "numeric-id": 141492817
-       }
-      },
-      "hash": "bb34f6f76acdeeda841d1fabab0e1e2075daa22f",
-      "property": "P26",
-      "snaktype": "value"
-     },
-     "rank": "normal",
-     "references": [
-      {
-       "hash": "7e3efb965391396ed4bdae321c156bfb15079bda",
-       "snaks": {
-        "P2600": [
-         {
-          "datatype": "external-id",
-          "datavalue": {
-           "type": "string",
-           "value": "6000000002759813645"
-          },
-          "hash": "9a6b69a2e1ae317abeec87fcde0090d33eee18fc",
-          "property": "P2600",
-          "snaktype": "value"
-         }
-        ]
-       },
-       "snaks-order": [
-        "P2600"
-       ]
-      }
-     ],
-     "type": "statement"
-    }
-   ],
-   "P2600": [
-    {
-     "id": "Q141492653$572BC22C-F2AC-4FE9-AF1B-BF258B8E004B",
-     "mainsnak": {
-      "datatype": "external-id",
-      "datavalue": {
-       "type": "string",
-       "value": "6000000002759813645"
-      },
-      "hash": "9a6b69a2e1ae317abeec87fcde0090d33eee18fc",
-      "property": "P2600",
-      "snaktype": "value"
-     },
-     "qualifiers": {
-      "P1810": [
-       {
-        "datatype": "string",
-        "datavalue": {
-         "type": "string",
-         "value": "Anders Eriksson Roos Sr."
-        },
-        "hash": "01a48888a9edabfb040417b44ccca6209b382ca4",
-        "property": "P1810",
-        "snaktype": "value"
-       }
-      ]
-     },
-     "qualifiers-order": [
-      "P1810"
-     ],
-     "rank": "normal",
-     "type": "statement"
-    }
-   ],
-   "P2949": [
-    {
-     "id": "Q141492653$D692B3AA-0E61-4D3E-A977-C9359F8999FB",
-     "mainsnak": {
-      "datatype": "external-id",
-      "datavalue": {
-       "type": "string",
-       "value": "Roos-2626"
-      },
-      "hash": "8dbdd3c929570b54f90294226a1cadff9ab8c3bc",
-      "property": "P2949",
-      "snaktype": "value"
-     },
-     "qualifiers": {
-      "P1810": [
-       {
-        "datatype": "string",
-        "datavalue": {
-         "type": "string",
-         "value": "Anders Roos (1750 - 1810)"
-        },
-        "hash": "8d49fe4e6a92fbfecaf0225ef35d826156914299",
-        "property": "P1810",
-        "snaktype": "value"
-       }
-      ]
-     },
-     "qualifiers-order": [
-      "P1810"
-     ],
-     "rank": "normal",
-     "type": "statement"
-    }
-   ],
-   "P31": [
-    {
-     "id": "Q141492653$5FD68EBF-C3D4-4EC4-B861-9CA33D2FADF5",
-     "mainsnak": {
-      "datatype": "wikibase-item",
-      "datavalue": {
-       "type": "wikibase-entityid",
-       "value": {
-        "entity-type": "item",
-        "id": "Q5",
-        "numeric-id": 5
-       }
-      },
-      "hash": "ad7d38a03cdd40cdc373de0dc4e7b7fcbccb31d9",
-      "property": "P31",
-      "snaktype": "value"
-     },
-     "rank": "normal",
-     "type": "statement"
-    }
-   ],
-   "P3373": [
-    {
-     "id": "Q141492653$8A9EC49A-8C1C-4239-9B84-B9C82AB7A8D0",
-     "mainsnak": {
-      "datatype": "wikibase-item",
-      "datavalue": {
-       "type": "wikibase-entityid",
-       "value": {
-        "entity-type": "item",
-        "id": "Q141679870",
-        "numeric-id": 141679870
-       }
-      },
-      "hash": "ff4cf433d6589750eddab956d7bca6f5eb206ec9",
-      "property": "P3373",
-      "snaktype": "value"
-     },
-     "rank": "normal",
-     "references": [
-      {
-       "hash": "ebb7c753e05be15d7034aeb6e11e31f8dbcb2d5e",
-       "snaks": {
-        "P2600": [
-         {
-          "datatype": "external-id",
-          "datavalue": {
-           "type": "string",
-           "value": "6000000002759871379"
-          },
-          "hash": "3150939cd97799b56bdec7126fc066b1929a1ad0",
-          "property": "P2600",
-          "snaktype": "value"
-         }
-        ]
-       },
-       "snaks-order": [
-        "P2600"
-       ]
-      }
-     ],
-     "type": "statement"
-    }
-   ],
-   "P40": [
-    {
-     "id": "Q141492653$D59F710F-F3FD-4913-924B-B5FF70B58915",
-     "mainsnak": {
-      "datatype": "wikibase-item",
-      "datavalue": {
-       "type": "wikibase-entityid",
-       "value": {
-        "entity-type": "item",
-        "id": "Q141223542",
-        "numeric-id": 141223542
-       }
-      },
-      "hash": "46b8a6fe5493bac58f5e428f71094e443aaa7fe8",
-      "property": "P40",
-      "snaktype": "value"
-     },
-     "rank": "normal",
-     "references": [
-      {
-       "hash": "7e3efb965391396ed4bdae321c156bfb15079bda",
-       "snaks": {
-        "P2600": [
-         {
-          "datatype": "external-id",
-          "datavalue": {
-           "type": "string",
-           "value": "6000000002759813645"
-          },
-          "hash": "9a6b69a2e1ae317abeec87fcde0090d33eee18fc",
-          "property": "P2600",
-          "snaktype": "value"
-         }
-        ]
-       },
-       "snaks-order": [
-        "P2600"
-       ]
-      }
-     ],
-     "type": "statement"
-    },
-    {
-     "id": "Q141492653$917EA456-C48A-4EAD-9E17-5020169F4689",
-     "mainsnak": {
-      "datatype": "wikibase-item",
-      "datavalue": {
-       "type": "wikibase-entityid",
-       "value": {
-        "entity-type": "item",
-        "id": "Q141551052",
-        "numeric-id": 141551052
-       }
-      },
-      "hash": "53105bcec346e70723acd6d1a576d078f99188cf",
-      "property": "P40",
-      "snaktype": "value"
-     },
-     "rank": "normal",
-     "references": [
-      {
-       "hash": "44e443bfbc8c03369464ea047d23f26543b48906",
-       "snaks": {
-        "P2600": [
-         {
-          "datatype": "external-id",
-          "datavalue": {
-           "type": "string",
-           "value": "6000000002769119074"
-          },
-          "hash": "d6d4aa564292e74646c41437fb410c9c7b195f47",
-          "property": "P2600",
-          "snaktype": "value"
-         }
-        ]
-       },
-       "snaks-order": [
-        "P2600"
-       ]
-      }
-     ],
-     "type": "statement"
-    },
-    {
-     "id": "Q141492653$063AD8B0-235C-4F28-92D3-272510753901",
-     "mainsnak": {
-      "datatype": "wikibase-item",
-      "datavalue": {
-       "type": "wikibase-entityid",
-       "value": {
-        "entity-type": "item",
-        "id": "Q141559567",
-        "numeric-id": 141559567
-       }
-      },
-      "hash": "abe3e829f5af2e9dd1eb071aeab8361958b349e8",
-      "property": "P40",
-      "snaktype": "value"
-     },
-     "rank": "normal",
-     "references": [
-      {
-       "hash": "30571e36365919dfd96255bdea8ca5c544d45194",
-       "snaks": {
-        "P2600": [
-         {
-          "datatype": "external-id",
-          "datavalue": {
-           "type": "string",
-           "value": "6000000206876614850"
-          },
-          "hash": "d9e2218851e9d547027d3af811443692bb10f759",
-          "property": "P2600",
-          "snaktype": "value"
-         }
-        ]
-       },
-       "snaks-order": [
-        "P2600"
-       ]
-      }
-     ],
-     "type": "statement"
-    },
-    {
-     "id": "Q141492653$EBB6190D-333C-406E-8577-670910694B4F",
-     "mainsnak": {
-      "datatype": "wikibase-item",
-      "datavalue": {
-       "type": "wikibase-entityid",
-       "value": {
-        "entity-type": "item",
-        "id": "Q141629314",
-        "numeric-id": 141629314
-       }
-      },
-      "hash": "0a4902656b55a0c4303cb09eb8d781a7ddd0ffe5",
-      "property": "P40",
-      "snaktype": "value"
-     },
-     "rank": "normal",
-     "type": "statement"
-    }
-   ],
-   "P5056": [
-    {
-     "id": "Q141492653$426439AA-60F0-452D-ABD1-29EDA5A41BB9",
-     "mainsnak": {
-      "datatype": "wikibase-item",
-      "datavalue": {
-       "type": "wikibase-entityid",
-       "value": {
-        "entity-type": "item",
-        "id": "Q130232913",
-        "numeric-id": 130232913
-       }
-      },
-      "hash": "b2bb958dbfb0587196f0a6f612648448ca99b21c",
-      "property": "P5056",
-      "snaktype": "value"
-     },
-     "rank": "normal",
-     "type": "statement"
-    }
-   ],
-   "P569": [
-    {
-     "id": "Q141492653$C25BB1A5-B37F-4948-92F2-70C7FD9F1BF1",
-     "mainsnak": {
-      "datatype": "time",
-      "datavalue": {
-       "type": "time",
-       "value": {
-        "after": 0,
-        "before": 0,
-        "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
-        "precision": 11,
-        "time": "+1750-10-27T00:00:00Z",
-        "timezone": 0
-       }
-      },
-      "hash": "f17a3bf954105ee04efee81feaa7c317602bb2c7",
-      "property": "P569",
-      "snaktype": "value"
-     },
-     "rank": "normal",
-     "references": [
-      {
-       "hash": "7e3efb965391396ed4bdae321c156bfb15079bda",
-       "snaks": {
-        "P2600": [
-         {
-          "datatype": "external-id",
-          "datavalue": {
-           "type": "string",
-           "value": "6000000002759813645"
-          },
-          "hash": "9a6b69a2e1ae317abeec87fcde0090d33eee18fc",
-          "property": "P2600",
-          "snaktype": "value"
-         }
-        ]
-       },
-       "snaks-order": [
-        "P2600"
-       ]
-      }
-     ],
-     "type": "statement"
-    }
-   ],
-   "P570": [
-    {
-     "id": "Q141492653$D733BF8E-F88A-4ACA-8C98-E1D961F3D461",
-     "mainsnak": {
-      "datatype": "time",
-      "datavalue": {
-       "type": "time",
-       "value": {
-        "after": 0,
-        "before": 0,
-        "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
-        "precision": 11,
-        "time": "+1810-06-26T00:00:00Z",
-        "timezone": 0
-       }
-      },
-      "hash": "a5ac54c175e9e7506ab83f641cf7fe4b63598664",
-      "property": "P570",
-      "snaktype": "value"
-     },
-     "rank": "normal",
-     "references": [
-      {
-       "hash": "7e3efb965391396ed4bdae321c156bfb15079bda",
-       "snaks": {
-        "P2600": [
-         {
-          "datatype": "external-id",
-          "datavalue": {
-           "type": "string",
-           "value": "6000000002759813645"
-          },
-          "hash": "9a6b69a2e1ae317abeec87fcde0090d33eee18fc",
-          "property": "P2600",
-          "snaktype": "value"
-         }
-        ]
-       },
-       "snaks-order": [
-        "P2600"
-       ]
-      }
-     ],
-     "type": "statement"
-    }
-   ],
-   "P734": [
-    {
-     "id": "Q141492653$0E109D67-F79A-4655-A78C-6778FCE5A198",
-     "mainsnak": {
-      "datatype": "wikibase-item",
-      "datavalue": {
-       "type": "wikibase-entityid",
-       "value": {
-        "entity-type": "item",
-        "id": "Q10656802",
-        "numeric-id": 10656802
-       }
-      },
-      "hash": "e15445dcaf9679c09fc7802edf5d4194425a35b0",
-      "property": "P734",
-      "snaktype": "value"
-     },
-     "rank": "normal",
-     "type": "statement"
-    }
-   ],
-   "P735": [
-    {
-     "id": "Q141492653$DB318AB6-02B3-4422-824E-9E3807A2EBDA",
-     "mainsnak": {
-      "datatype": "wikibase-item",
-      "datavalue": {
-       "type": "wikibase-entityid",
-       "value": {
-        "entity-type": "item",
-        "id": "Q8843357",
-        "numeric-id": 8843357
-       }
-      },
-      "hash": "3f8d7c58c7dfeb801c0c141db75ca3f1369acae5",
-      "property": "P735",
-      "snaktype": "value"
-     },
-     "rank": "normal",
-     "type": "statement"
-    }
-   ]
-  },
-  "descriptions": {},
-  "id": "Q141492653",
-  "labels": {
-   "en": {
-    "language": "en",
-    "value": "Anders Eriksson Roos Sr."
-   },
-   "ja": {
-    "language": "ja",
-    "value": "アンデルス・エリクソン・ルース1世"
-   },
-   "ko": {
-    "language": "ko",
-    "value": "안데르스 에리크손 루스 1세"
-   },
-   "mul": {
-    "language": "mul",
-    "value": "Anders Eriksson Roos I"
-   },
-   "zh": {
-    "language": "zh",
-    "value": "安德斯·埃里克松·罗奥斯一世"
-   }
-  },
-  "lastrevid": 2555309033,
-  "modified": "2026-10-09T11:25:57Z",
-  "ns": 0,
-  "pageid": 135051818,
-  "sitelinks": {},
-  "title": "Q141492653",
-  "type": "item"
- },
  "Q141492669": {
   "aliases": {},
   "claims": {
@@ -256559,6 +255992,23 @@
      "type": "statement"
     }
    ],
+   "P227": [
+    {
+     "id": "Q141514941$0163F084-72A7-4395-A57F-8DC21CD65EA7",
+     "mainsnak": {
+      "datatype": "external-id",
+      "datavalue": {
+       "type": "string",
+       "value": "105539172X"
+      },
+      "hash": "d214914332f69a727c06e538f998214afe9bbb14",
+      "property": "P227",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "type": "statement"
+    }
+   ],
    "P25": [
     {
      "id": "Q141514941$6BBB2D2F-B9ED-4CAE-A010-8F0C25F3A93D",
@@ -256843,8 +256293,8 @@
     "value": "埃里克·蒙特利乌斯"
    }
   },
-  "lastrevid": 2548123285,
-  "modified": "2026-09-21T11:33:46Z",
+  "lastrevid": 2576487067,
+  "modified": "2026-11-30T23:29:13Z",
   "ns": 0,
   "pageid": 135074334,
   "sitelinks": {},
@@ -713069,6 +712519,67 @@
       }
      ],
      "type": "statement"
+    },
+    {
+     "id": "Q156749$09ed3b89-4e18-6641-7666-45aa724323f1",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q28028315",
+        "numeric-id": 28028315
+       }
+      },
+      "hash": "c1896666cdbaf7f00980fe80f0816f1ac03f35b1",
+      "property": "P6379",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "ef64821d7eafc90ac14dc683ea8ca58b386f0d9e",
+       "snaks": {
+        "P813": [
+         {
+          "datatype": "time",
+          "datavalue": {
+           "type": "time",
+           "value": {
+            "after": 0,
+            "before": 0,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+            "precision": 11,
+            "time": "+2026-12-02T00:00:00Z",
+            "timezone": 0
+           }
+          },
+          "hash": "353849535703a75156e303acd477c33f3d7c2fba",
+          "property": "P813",
+          "snaktype": "value"
+         }
+        ],
+        "P854": [
+         {
+          "datatype": "url",
+          "datavalue": {
+           "type": "string",
+           "value": "https://www.unesco.org/en/memory-world/ae-nordenskiold-collection"
+          },
+          "hash": "c6c512af5a30779ece5fd0b0a198f3c37d10a073",
+          "property": "P854",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P854",
+        "P813"
+       ]
+      }
+     ],
+     "type": "statement"
     }
    ],
    "P6394": [
@@ -715777,8 +715288,8 @@
     "value": "諾登舍爾德"
    }
   },
-  "lastrevid": 2574541103,
-  "modified": "2026-11-24T19:41:47Z",
+  "lastrevid": 2576991872,
+  "modified": "2026-12-02T13:54:47Z",
   "ns": 0,
   "pageid": 157842,
   "sitelinks": {
@@ -828357,53 +827868,6 @@
      "type": "statement"
     }
    ],
-   "P53": [
-    {
-     "id": "Q2335581$0FF701AF-66E6-4703-8549-1A9CFBEE7E29",
-     "mainsnak": {
-      "datatype": "wikibase-item",
-      "datavalue": {
-       "type": "wikibase-entityid",
-       "value": {
-        "entity-type": "item",
-        "id": "Q913138",
-        "numeric-id": 913138
-       }
-      },
-      "hash": "a6e6310ee61487c3a0500dfd3075e767c8a787b5",
-      "property": "P53",
-      "snaktype": "value"
-     },
-     "rank": "normal",
-     "references": [
-      {
-       "hash": "288ab581e7d2d02995a26dfa8b091d96e78457fc",
-       "snaks": {
-        "P143": [
-         {
-          "datatype": "wikibase-item",
-          "datavalue": {
-           "type": "wikibase-entityid",
-           "value": {
-            "entity-type": "item",
-            "id": "Q206855",
-            "numeric-id": 206855
-           }
-          },
-          "hash": "6a164248fc96bfa583bbb495cb63ae6401ec203c",
-          "property": "P143",
-          "snaktype": "value"
-         }
-        ]
-       },
-       "snaks-order": [
-        "P143"
-       ]
-      }
-     ],
-     "type": "statement"
-    }
-   ],
    "P569": [
     {
      "id": "Q2335581$fbfbabdb-4305-b5c1-7ad0-118fcbc37ac4",
@@ -828647,8 +828111,8 @@
     "value": "朗費爾"
    }
   },
-  "lastrevid": 2553760624,
-  "modified": "2026-10-06T04:21:26Z",
+  "lastrevid": 2576633626,
+  "modified": "2026-12-01T11:26:49Z",
   "ns": 0,
   "pageid": 2256333,
   "sitelinks": {
@@ -833399,6 +832863,63 @@
        "snaks-order": [
         "P143"
        ]
+      },
+      {
+       "hash": "56eb1f6a3ac778b105c27a50f069386494a673c0",
+       "snaks": {
+        "P248": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q15842315",
+            "numeric-id": 15842315
+           }
+          },
+          "hash": "939442af6f54ef012cb61703b4d07cfc0a104e84",
+          "property": "P248",
+          "snaktype": "value"
+         }
+        ],
+        "P813": [
+         {
+          "datatype": "time",
+          "datavalue": {
+           "type": "time",
+           "value": {
+            "after": 0,
+            "before": 0,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+            "precision": 11,
+            "time": "+2026-12-01T00:00:00Z",
+            "timezone": 0
+           }
+          },
+          "hash": "0ceb4688ced855a8b99c3b86584eac603eb47dec",
+          "property": "P813",
+          "snaktype": "value"
+         }
+        ],
+        "P8748": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "118658522"
+          },
+          "hash": "49055769a4f59409c66dad130f9f7b50b1e39d0a",
+          "property": "P8748",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P248",
+        "P8748",
+        "P813"
+       ]
       }
      ],
      "type": "statement"
@@ -835013,8 +834534,8 @@
     "value": "都靈的伯莎"
    }
   },
-  "lastrevid": 2567491098,
-  "modified": "2026-11-10T09:09:40Z",
+  "lastrevid": 2576751623,
+  "modified": "2026-12-01T19:00:03Z",
   "ns": 0,
   "pageid": 231120,
   "sitelinks": {
@@ -887258,7 +886779,7 @@
    },
    "nb": {
     "language": "nb",
-    "value": "Norsk konge"
+    "value": "Norges konge fra 1103 til 1130"
    },
    "nl": {
     "language": "nl",
@@ -887524,8 +887045,8 @@
     "value": "挪威的西居爾一世"
    }
   },
-  "lastrevid": 2558236984,
-  "modified": "2026-10-18T03:52:03Z",
+  "lastrevid": 2576814513,
+  "modified": "2026-12-01T23:54:57Z",
   "ns": 0,
   "pageid": 301058,
   "sitelinks": {
@@ -1049898,6 +1049419,2197 @@
    }
   },
   "title": "Q5667373",
+  "type": "item"
+ },
+ "Q56875709": {
+  "aliases": {
+   "en": [
+    {
+     "language": "en",
+     "value": "Anders Roos the Elder"
+    },
+    {
+     "language": "en",
+     "value": "Anders Roos"
+    },
+    {
+     "language": "en",
+     "value": "Anders Eriksson Roos Sr."
+    }
+   ],
+   "fi": [
+    {
+     "language": "fi",
+     "value": "Anders Roos"
+    }
+   ],
+   "mul": [
+    {
+     "language": "mul",
+     "value": "Anders Eriksson Roos I"
+    },
+    {
+     "language": "mul",
+     "value": "Anders d.ä. Roos"
+    }
+   ],
+   "sv": [
+    {
+     "language": "sv",
+     "value": "Anders Roos"
+    },
+    {
+     "language": "sv",
+     "value": "Anders d.ä. Roos"
+    }
+   ]
+  },
+  "claims": {
+   "P103": [
+    {
+     "id": "Q56875709$EED5EA31-A643-48E9-9691-0241EACE98E5",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q9027",
+        "numeric-id": 9027
+       }
+      },
+      "hash": "2dd49e1c74be87010f7ff148724c6bff9cb700d2",
+      "property": "P103",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "f2cfec0c099d2dd8ca3762d194cf06686f340947",
+       "snaks": {
+        "P248": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q10429758",
+            "numeric-id": 10429758
+           }
+          },
+          "hash": "196d25ea3f37784c637fb136de3554d9702a7d86",
+          "property": "P248",
+          "snaktype": "value"
+         }
+        ],
+        "P3595": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6911"
+          },
+          "hash": "9a536bb643228dafbb1f165aad2908682f3d0b98",
+          "property": "P3595",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P248",
+        "P3595"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
+   "P106": [
+    {
+     "id": "Q56875709$29afd105-453e-459a-0bbb-8bda5cd9c2ef",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q215536",
+        "numeric-id": 215536
+       }
+      },
+      "hash": "cb5daf02b5943bc2f5f297329263bc9a7de33ec6",
+      "property": "P106",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "2d46bcfdb3309ad13daa14302c3508be35065266",
+       "snaks": {
+        "P3595": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6911"
+          },
+          "hash": "9a536bb643228dafbb1f165aad2908682f3d0b98",
+          "property": "P3595",
+          "snaktype": "value"
+         }
+        ],
+        "P813": [
+         {
+          "datatype": "time",
+          "datavalue": {
+           "type": "time",
+           "value": {
+            "after": 0,
+            "before": 0,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+            "precision": 11,
+            "time": "+2018-10-04T00:00:00Z",
+            "timezone": 0
+           }
+          },
+          "hash": "e059dbc7f1a92289a427f47caf1922bc27ba360c",
+          "property": "P813",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P3595",
+        "P813"
+       ]
+      }
+     ],
+     "type": "statement"
+    },
+    {
+     "id": "Q56875709$be0fa166-4416-cf9c-22d9-8b96c71b9559",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q500251",
+        "numeric-id": 500251
+       }
+      },
+      "hash": "8f0486ae57dbf6de9cfc706f188b58de6b3dbd4d",
+      "property": "P106",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "2d46bcfdb3309ad13daa14302c3508be35065266",
+       "snaks": {
+        "P3595": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6911"
+          },
+          "hash": "9a536bb643228dafbb1f165aad2908682f3d0b98",
+          "property": "P3595",
+          "snaktype": "value"
+         }
+        ],
+        "P813": [
+         {
+          "datatype": "time",
+          "datavalue": {
+           "type": "time",
+           "value": {
+            "after": 0,
+            "before": 0,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+            "precision": 11,
+            "time": "+2018-10-04T00:00:00Z",
+            "timezone": 0
+           }
+          },
+          "hash": "e059dbc7f1a92289a427f47caf1922bc27ba360c",
+          "property": "P813",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P3595",
+        "P813"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
+   "P10713": [
+    {
+     "id": "Q56875709$7C7C137A-238F-4731-BBAF-580B88A0B1F8",
+     "mainsnak": {
+      "datatype": "external-id",
+      "datavalue": {
+       "type": "string",
+       "value": "5266-1416928957872"
+      },
+      "hash": "f25be3ce2a79fcf731648813189a9b88a439c60c",
+      "property": "P10713",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "16e908fd54fffb30c5cb67b7d676acf601871ba0",
+       "snaks": {
+        "P248": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q10429758",
+            "numeric-id": 10429758
+           }
+          },
+          "hash": "196d25ea3f37784c637fb136de3554d9702a7d86",
+          "property": "P248",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P248"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
+   "P1412": [
+    {
+     "id": "Q56875709$9044DA6F-1D2C-4EBB-9D00-1661E40A0A73",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q1412",
+        "numeric-id": 1412
+       }
+      },
+      "hash": "7fca318196fc58af865cca037117cfcace9cac3a",
+      "property": "P1412",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "type": "statement"
+    },
+    {
+     "id": "Q56875709$4143ACF9-58B9-4F2E-8B13-10F7837F9B90",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q9027",
+        "numeric-id": 9027
+       }
+      },
+      "hash": "50dd1fe81f0a7432ddc87828d330bfbdb0a8f59e",
+      "property": "P1412",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "type": "statement"
+    }
+   ],
+   "P19": [
+    {
+     "id": "Q56875709$c08dda7d-453d-070e-1067-591077cd873a",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q1679567",
+        "numeric-id": 1679567
+       }
+      },
+      "hash": "5f6a38e3503facb8d2a78b67e148ffdcc7654ffa",
+      "property": "P19",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "2d46bcfdb3309ad13daa14302c3508be35065266",
+       "snaks": {
+        "P3595": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6911"
+          },
+          "hash": "9a536bb643228dafbb1f165aad2908682f3d0b98",
+          "property": "P3595",
+          "snaktype": "value"
+         }
+        ],
+        "P813": [
+         {
+          "datatype": "time",
+          "datavalue": {
+           "type": "time",
+           "value": {
+            "after": 0,
+            "before": 0,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+            "precision": 11,
+            "time": "+2018-10-04T00:00:00Z",
+            "timezone": 0
+           }
+          },
+          "hash": "e059dbc7f1a92289a427f47caf1922bc27ba360c",
+          "property": "P813",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P3595",
+        "P813"
+       ]
+      },
+      {
+       "hash": "31041f0003fee5c52caff9476cb21c653c495b15",
+       "snaks": {
+        "P248": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q3503516",
+            "numeric-id": 3503516
+           }
+          },
+          "hash": "3c7d9717bf545bb641328c7b35cca3225747b440",
+          "property": "P248",
+          "snaktype": "value"
+         }
+        ],
+        "P4854": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "RoosAnders"
+          },
+          "hash": "90425b044ecfd9162411f8fcb95be0b1b6a871a3",
+          "property": "P4854",
+          "snaktype": "value"
+         }
+        ],
+        "P813": [
+         {
+          "datatype": "time",
+          "datavalue": {
+           "type": "time",
+           "value": {
+            "after": 0,
+            "before": 0,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+            "precision": 11,
+            "time": "+2026-11-25T00:00:00Z",
+            "timezone": 0
+           }
+          },
+          "hash": "7959877b0ef59aba50e3a3f44bc0c30e9a9d017e",
+          "property": "P813",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P248",
+        "P4854",
+        "P813"
+       ]
+      },
+      {
+       "hash": "e161ed554c16758664b4d87642ac91bbf6f54d86",
+       "snaks": {
+        "P2180": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6911"
+          },
+          "hash": "2fee077ebd2eb1be4520c5e461be67a61c2d3e66",
+          "property": "P2180",
+          "snaktype": "value"
+         }
+        ],
+        "P248": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q4349956",
+            "numeric-id": 4349956
+           }
+          },
+          "hash": "d70ffa325094b7d0630731b0678702ce4a4cf6a1",
+          "property": "P248",
+          "snaktype": "value"
+         }
+        ],
+        "P813": [
+         {
+          "datatype": "time",
+          "datavalue": {
+           "type": "time",
+           "value": {
+            "after": 0,
+            "before": 0,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+            "precision": 11,
+            "time": "+2026-11-25T00:00:00Z",
+            "timezone": 0
+           }
+          },
+          "hash": "7959877b0ef59aba50e3a3f44bc0c30e9a9d017e",
+          "property": "P813",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P248",
+        "P2180",
+        "P813"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
+   "P20": [
+    {
+     "id": "Q56875709$b40a9a8e-4614-0df8-a0e5-aea2f5b762f2",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q207891",
+        "numeric-id": 207891
+       }
+      },
+      "hash": "52c06859d6ffc103cd2eeb3a0702ad142c3e2ab8",
+      "property": "P20",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "2d46bcfdb3309ad13daa14302c3508be35065266",
+       "snaks": {
+        "P3595": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6911"
+          },
+          "hash": "9a536bb643228dafbb1f165aad2908682f3d0b98",
+          "property": "P3595",
+          "snaktype": "value"
+         }
+        ],
+        "P813": [
+         {
+          "datatype": "time",
+          "datavalue": {
+           "type": "time",
+           "value": {
+            "after": 0,
+            "before": 0,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+            "precision": 11,
+            "time": "+2018-10-04T00:00:00Z",
+            "timezone": 0
+           }
+          },
+          "hash": "e059dbc7f1a92289a427f47caf1922bc27ba360c",
+          "property": "P813",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P3595",
+        "P813"
+       ]
+      },
+      {
+       "hash": "31041f0003fee5c52caff9476cb21c653c495b15",
+       "snaks": {
+        "P248": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q3503516",
+            "numeric-id": 3503516
+           }
+          },
+          "hash": "3c7d9717bf545bb641328c7b35cca3225747b440",
+          "property": "P248",
+          "snaktype": "value"
+         }
+        ],
+        "P4854": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "RoosAnders"
+          },
+          "hash": "90425b044ecfd9162411f8fcb95be0b1b6a871a3",
+          "property": "P4854",
+          "snaktype": "value"
+         }
+        ],
+        "P813": [
+         {
+          "datatype": "time",
+          "datavalue": {
+           "type": "time",
+           "value": {
+            "after": 0,
+            "before": 0,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+            "precision": 11,
+            "time": "+2026-11-25T00:00:00Z",
+            "timezone": 0
+           }
+          },
+          "hash": "7959877b0ef59aba50e3a3f44bc0c30e9a9d017e",
+          "property": "P813",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P248",
+        "P4854",
+        "P813"
+       ]
+      },
+      {
+       "hash": "e161ed554c16758664b4d87642ac91bbf6f54d86",
+       "snaks": {
+        "P2180": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6911"
+          },
+          "hash": "2fee077ebd2eb1be4520c5e461be67a61c2d3e66",
+          "property": "P2180",
+          "snaktype": "value"
+         }
+        ],
+        "P248": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q4349956",
+            "numeric-id": 4349956
+           }
+          },
+          "hash": "d70ffa325094b7d0630731b0678702ce4a4cf6a1",
+          "property": "P248",
+          "snaktype": "value"
+         }
+        ],
+        "P813": [
+         {
+          "datatype": "time",
+          "datavalue": {
+           "type": "time",
+           "value": {
+            "after": 0,
+            "before": 0,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+            "precision": 11,
+            "time": "+2026-11-25T00:00:00Z",
+            "timezone": 0
+           }
+          },
+          "hash": "7959877b0ef59aba50e3a3f44bc0c30e9a9d017e",
+          "property": "P813",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P248",
+        "P2180",
+        "P813"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
+   "P21": [
+    {
+     "id": "Q56875709$3fbaa44c-4e40-7add-24aa-88175ef8b7e5",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q6581097",
+        "numeric-id": 6581097
+       }
+      },
+      "hash": "85ad4b1c7348f7a5aac521135040d74e91fb5939",
+      "property": "P21",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "c040d072efae29b21bf5d94a5b10c826556306e2",
+       "snaks": {
+        "P248": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q105657727",
+            "numeric-id": 105657727
+           }
+          },
+          "hash": "969e8a193c03423180141ba52aaf4cdc80c419a7",
+          "property": "P248",
+          "snaktype": "value"
+         }
+        ],
+        "P813": [
+         {
+          "datatype": "time",
+          "datavalue": {
+           "type": "time",
+           "value": {
+            "after": 0,
+            "before": 0,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+            "precision": 11,
+            "time": "+2021-03-23T00:00:00Z",
+            "timezone": 0
+           }
+          },
+          "hash": "0364a54733478744c50427f35cfffbc317c1492a",
+          "property": "P813",
+          "snaktype": "value"
+         }
+        ],
+        "P9324": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "p1503"
+          },
+          "hash": "9a6d6e3c8124ecfd5add4f9cb09ed62a8d87bbac",
+          "property": "P9324",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P248",
+        "P9324",
+        "P813"
+       ]
+      },
+      {
+       "hash": "48866b491edd323218898fc3f53925414166e8cb",
+       "snaks": {
+        "P2180": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6911"
+          },
+          "hash": "2fee077ebd2eb1be4520c5e461be67a61c2d3e66",
+          "property": "P2180",
+          "snaktype": "value"
+         }
+        ],
+        "P248": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q4349956",
+            "numeric-id": 4349956
+           }
+          },
+          "hash": "d70ffa325094b7d0630731b0678702ce4a4cf6a1",
+          "property": "P248",
+          "snaktype": "value"
+         }
+        ],
+        "P813": [
+         {
+          "datatype": "time",
+          "datavalue": {
+           "type": "time",
+           "value": {
+            "after": 0,
+            "before": 0,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+            "precision": 11,
+            "time": "+2021-02-28T00:00:00Z",
+            "timezone": 0
+           }
+          },
+          "hash": "00f7271f7c702c843f5354b031dfc76187ff9d97",
+          "property": "P813",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P248",
+        "P813",
+        "P2180"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
+   "P2180": [
+    {
+     "id": "Q56875709$BEAD780C-E36A-4103-81A0-81D6EDA61608",
+     "mainsnak": {
+      "datatype": "external-id",
+      "datavalue": {
+       "type": "string",
+       "value": "6911"
+      },
+      "hash": "2fee077ebd2eb1be4520c5e461be67a61c2d3e66",
+      "property": "P2180",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "type": "statement"
+    }
+   ],
+   "P22": [
+    {
+     "id": "Q56875709$E9B65EAB-87C6-468B-909E-148B7DC32847",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q141498425",
+        "numeric-id": 141498425
+       }
+      },
+      "hash": "4cc96dcd65a7356d94b1b120ff1b2a1dc875b15a",
+      "property": "P22",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "7dbbb783057d4d5ffcec86e9c4c68566eacda20f",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000002757673776"
+          },
+          "hash": "f668ec80886dabd08171e49fb1ef84096f3ae2b7",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
+   "P25": [
+    {
+     "id": "Q56875709$756314A9-D0E8-402F-B071-E597A538D36E",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q141498499",
+        "numeric-id": 141498499
+       }
+      },
+      "hash": "1dbd2d123b856b7b97c9243b4455a8dc27320f91",
+      "property": "P25",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "17662b66fe3a28a525f99dfe278ea188cacbdac7",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000002757975331"
+          },
+          "hash": "7958fc2aaa04de6df95113fe17d77239a3f5907d",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
+   "P26": [
+    {
+     "id": "Q56875709$E6AAF078-5437-457A-93D1-C1EBDAE1E17D",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q141492817",
+        "numeric-id": 141492817
+       }
+      },
+      "hash": "bb34f6f76acdeeda841d1fabab0e1e2075daa22f",
+      "property": "P26",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "7e3efb965391396ed4bdae321c156bfb15079bda",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000002759813645"
+          },
+          "hash": "9a6b69a2e1ae317abeec87fcde0090d33eee18fc",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
+   "P2600": [
+    {
+     "id": "Q56875709$BCF4D132-D3A9-4FCB-88CC-1E3A37BD43DB",
+     "mainsnak": {
+      "datatype": "external-id",
+      "datavalue": {
+       "type": "string",
+       "value": "6000000002759813645"
+      },
+      "hash": "9a6b69a2e1ae317abeec87fcde0090d33eee18fc",
+      "property": "P2600",
+      "snaktype": "value"
+     },
+     "qualifiers": {
+      "P1810": [
+       {
+        "datatype": "string",
+        "datavalue": {
+         "type": "string",
+         "value": "Anders Eriksson Roos Sr."
+        },
+        "hash": "01a48888a9edabfb040417b44ccca6209b382ca4",
+        "property": "P1810",
+        "snaktype": "value"
+       }
+      ]
+     },
+     "qualifiers-order": [
+      "P1810"
+     ],
+     "rank": "normal",
+     "type": "statement"
+    }
+   ],
+   "P27": [
+    {
+     "id": "Q56875709$FF376F98-768E-4206-B0B9-CF0F31C7D618",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q34",
+        "numeric-id": 34
+       }
+      },
+      "hash": "5af2cec61c799b4b41456740d23a788824009a7b",
+      "property": "P27",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "type": "statement"
+    },
+    {
+     "id": "Q56875709$eb4f41a4-41f8-95fe-c927-57c72cf7947e",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q62633",
+        "numeric-id": 62633
+       }
+      },
+      "hash": "ee3a89a955f232b7ae3e41f2d28911175bb7e42c",
+      "property": "P27",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "type": "statement"
+    }
+   ],
+   "P2949": [
+    {
+     "id": "Q56875709$464661AA-FA5C-4772-9B08-C9C1533377A8",
+     "mainsnak": {
+      "datatype": "external-id",
+      "datavalue": {
+       "type": "string",
+       "value": "Roos-2626"
+      },
+      "hash": "8dbdd3c929570b54f90294226a1cadff9ab8c3bc",
+      "property": "P2949",
+      "snaktype": "value"
+     },
+     "qualifiers": {
+      "P1810": [
+       {
+        "datatype": "string",
+        "datavalue": {
+         "type": "string",
+         "value": "Anders Roos (1750 - 1810)"
+        },
+        "hash": "8d49fe4e6a92fbfecaf0225ef35d826156914299",
+        "property": "P1810",
+        "snaktype": "value"
+       }
+      ]
+     },
+     "qualifiers-order": [
+      "P1810"
+     ],
+     "rank": "normal",
+     "type": "statement"
+    }
+   ],
+   "P31": [
+    {
+     "id": "Q56875709$8FF1038F-56F1-432F-82C4-591BF38FF73C",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q5",
+        "numeric-id": 5
+       }
+      },
+      "hash": "ad7d38a03cdd40cdc373de0dc4e7b7fcbccb31d9",
+      "property": "P31",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "c040d072efae29b21bf5d94a5b10c826556306e2",
+       "snaks": {
+        "P248": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q105657727",
+            "numeric-id": 105657727
+           }
+          },
+          "hash": "969e8a193c03423180141ba52aaf4cdc80c419a7",
+          "property": "P248",
+          "snaktype": "value"
+         }
+        ],
+        "P813": [
+         {
+          "datatype": "time",
+          "datavalue": {
+           "type": "time",
+           "value": {
+            "after": 0,
+            "before": 0,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+            "precision": 11,
+            "time": "+2021-03-23T00:00:00Z",
+            "timezone": 0
+           }
+          },
+          "hash": "0364a54733478744c50427f35cfffbc317c1492a",
+          "property": "P813",
+          "snaktype": "value"
+         }
+        ],
+        "P9324": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "p1503"
+          },
+          "hash": "9a6d6e3c8124ecfd5add4f9cb09ed62a8d87bbac",
+          "property": "P9324",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P248",
+        "P9324",
+        "P813"
+       ]
+      },
+      {
+       "hash": "48866b491edd323218898fc3f53925414166e8cb",
+       "snaks": {
+        "P2180": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6911"
+          },
+          "hash": "2fee077ebd2eb1be4520c5e461be67a61c2d3e66",
+          "property": "P2180",
+          "snaktype": "value"
+         }
+        ],
+        "P248": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q4349956",
+            "numeric-id": 4349956
+           }
+          },
+          "hash": "d70ffa325094b7d0630731b0678702ce4a4cf6a1",
+          "property": "P248",
+          "snaktype": "value"
+         }
+        ],
+        "P813": [
+         {
+          "datatype": "time",
+          "datavalue": {
+           "type": "time",
+           "value": {
+            "after": 0,
+            "before": 0,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+            "precision": 11,
+            "time": "+2021-02-28T00:00:00Z",
+            "timezone": 0
+           }
+          },
+          "hash": "00f7271f7c702c843f5354b031dfc76187ff9d97",
+          "property": "P813",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P248",
+        "P813",
+        "P2180"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
+   "P3373": [
+    {
+     "id": "Q56875709$CE2A7220-7330-4C7A-A48C-7A7314B0CB48",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q141679870",
+        "numeric-id": 141679870
+       }
+      },
+      "hash": "ff4cf433d6589750eddab956d7bca6f5eb206ec9",
+      "property": "P3373",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "ebb7c753e05be15d7034aeb6e11e31f8dbcb2d5e",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000002759871379"
+          },
+          "hash": "3150939cd97799b56bdec7126fc066b1929a1ad0",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
+   "P3595": [
+    {
+     "id": "Q56875709$66B51756-5676-41AB-8323-005FC0551533",
+     "mainsnak": {
+      "datatype": "external-id",
+      "datavalue": {
+       "type": "string",
+       "value": "6911"
+      },
+      "hash": "9a536bb643228dafbb1f165aad2908682f3d0b98",
+      "property": "P3595",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "abdb35c19af75d5bb390a2bd58b1d24b0a179eeb",
+       "snaks": {
+        "P248": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q10429758",
+            "numeric-id": 10429758
+           }
+          },
+          "hash": "196d25ea3f37784c637fb136de3554d9702a7d86",
+          "property": "P248",
+          "snaktype": "value"
+         }
+        ],
+        "P813": [
+         {
+          "datatype": "time",
+          "datavalue": {
+           "type": "time",
+           "value": {
+            "after": 0,
+            "before": 0,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+            "precision": 11,
+            "time": "+2018-10-04T00:00:00Z",
+            "timezone": 0
+           }
+          },
+          "hash": "e059dbc7f1a92289a427f47caf1922bc27ba360c",
+          "property": "P813",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P248",
+        "P813"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
+   "P40": [
+    {
+     "id": "Q56875709$4d02c5d7-4d53-e853-3415-1384c55a55fc",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q97324721",
+        "numeric-id": 97324721
+       }
+      },
+      "hash": "78f0664c96fce510ef5a9af0367e6aa48ead09f1",
+      "property": "P40",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "e161ed554c16758664b4d87642ac91bbf6f54d86",
+       "snaks": {
+        "P2180": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6911"
+          },
+          "hash": "2fee077ebd2eb1be4520c5e461be67a61c2d3e66",
+          "property": "P2180",
+          "snaktype": "value"
+         }
+        ],
+        "P248": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q4349956",
+            "numeric-id": 4349956
+           }
+          },
+          "hash": "d70ffa325094b7d0630731b0678702ce4a4cf6a1",
+          "property": "P248",
+          "snaktype": "value"
+         }
+        ],
+        "P813": [
+         {
+          "datatype": "time",
+          "datavalue": {
+           "type": "time",
+           "value": {
+            "after": 0,
+            "before": 0,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+            "precision": 11,
+            "time": "+2026-11-25T00:00:00Z",
+            "timezone": 0
+           }
+          },
+          "hash": "7959877b0ef59aba50e3a3f44bc0c30e9a9d017e",
+          "property": "P813",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P248",
+        "P2180",
+        "P813"
+       ]
+      }
+     ],
+     "type": "statement"
+    },
+    {
+     "id": "Q56875709$9A9101EC-69C6-43E8-8B19-1419B11E11D9",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q141223542",
+        "numeric-id": 141223542
+       }
+      },
+      "hash": "46b8a6fe5493bac58f5e428f71094e443aaa7fe8",
+      "property": "P40",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "7e3efb965391396ed4bdae321c156bfb15079bda",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000002759813645"
+          },
+          "hash": "9a6b69a2e1ae317abeec87fcde0090d33eee18fc",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600"
+       ]
+      }
+     ],
+     "type": "statement"
+    },
+    {
+     "id": "Q56875709$40F73126-1E11-4A5D-81AD-8CE014A3F27B",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q141551052",
+        "numeric-id": 141551052
+       }
+      },
+      "hash": "53105bcec346e70723acd6d1a576d078f99188cf",
+      "property": "P40",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "44e443bfbc8c03369464ea047d23f26543b48906",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000002769119074"
+          },
+          "hash": "d6d4aa564292e74646c41437fb410c9c7b195f47",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600"
+       ]
+      }
+     ],
+     "type": "statement"
+    },
+    {
+     "id": "Q56875709$7A48BCA1-DD77-4989-B5C2-878342F779BD",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q141559567",
+        "numeric-id": 141559567
+       }
+      },
+      "hash": "abe3e829f5af2e9dd1eb071aeab8361958b349e8",
+      "property": "P40",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "30571e36365919dfd96255bdea8ca5c544d45194",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000206876614850"
+          },
+          "hash": "d9e2218851e9d547027d3af811443692bb10f759",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600"
+       ]
+      }
+     ],
+     "type": "statement"
+    },
+    {
+     "id": "Q56875709$F7DC28A2-07D0-459C-A96A-B4E4F1A276AE",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q141629314",
+        "numeric-id": 141629314
+       }
+      },
+      "hash": "0a4902656b55a0c4303cb09eb8d781a7ddd0ffe5",
+      "property": "P40",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "type": "statement"
+    }
+   ],
+   "P4854": [
+    {
+     "id": "Q56875709$16c99f98-4ab5-b48d-1235-0f79557a5658",
+     "mainsnak": {
+      "datatype": "external-id",
+      "datavalue": {
+       "type": "string",
+       "value": "RoosAnders"
+      },
+      "hash": "90425b044ecfd9162411f8fcb95be0b1b6a871a3",
+      "property": "P4854",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "type": "statement"
+    }
+   ],
+   "P5056": [
+    {
+     "id": "Q56875709$4E816185-9EA6-45D0-86E9-9729DEDC1A5A",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q130232913",
+        "numeric-id": 130232913
+       }
+      },
+      "hash": "b2bb958dbfb0587196f0a6f612648448ca99b21c",
+      "property": "P5056",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "type": "statement"
+    }
+   ],
+   "P569": [
+    {
+     "id": "Q56875709$a7a56112-4e78-173d-1bb1-5a09e19c624f",
+     "mainsnak": {
+      "datatype": "time",
+      "datavalue": {
+       "type": "time",
+       "value": {
+        "after": 0,
+        "before": 0,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+        "precision": 11,
+        "time": "+1750-10-27T00:00:00Z",
+        "timezone": 0
+       }
+      },
+      "hash": "f17a3bf954105ee04efee81feaa7c317602bb2c7",
+      "property": "P569",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "2d46bcfdb3309ad13daa14302c3508be35065266",
+       "snaks": {
+        "P3595": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6911"
+          },
+          "hash": "9a536bb643228dafbb1f165aad2908682f3d0b98",
+          "property": "P3595",
+          "snaktype": "value"
+         }
+        ],
+        "P813": [
+         {
+          "datatype": "time",
+          "datavalue": {
+           "type": "time",
+           "value": {
+            "after": 0,
+            "before": 0,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+            "precision": 11,
+            "time": "+2018-10-04T00:00:00Z",
+            "timezone": 0
+           }
+          },
+          "hash": "e059dbc7f1a92289a427f47caf1922bc27ba360c",
+          "property": "P813",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P3595",
+        "P813"
+       ]
+      },
+      {
+       "hash": "124f9c3cac81cc2d2e6cd374b5bbb79ce3b529bd",
+       "snaks": {
+        "P10713": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "5266-1416928957872"
+          },
+          "hash": "f25be3ce2a79fcf731648813189a9b88a439c60c",
+          "property": "P10713",
+          "snaktype": "value"
+         }
+        ],
+        "P1476": [
+         {
+          "datatype": "monolingualtext",
+          "datavalue": {
+           "type": "monolingualtext",
+           "value": {
+            "language": "sv",
+            "text": "Anders d.ä. Roos"
+           }
+          },
+          "hash": "5949b133b6d84f7bae8f16505cc445af4562312d",
+          "property": "P1476",
+          "snaktype": "value"
+         }
+        ],
+        "P248": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q10429758",
+            "numeric-id": 10429758
+           }
+          },
+          "hash": "196d25ea3f37784c637fb136de3554d9702a7d86",
+          "property": "P248",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P248",
+        "P10713",
+        "P1476"
+       ]
+      },
+      {
+       "hash": "7e3efb965391396ed4bdae321c156bfb15079bda",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000002759813645"
+          },
+          "hash": "9a6b69a2e1ae317abeec87fcde0090d33eee18fc",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
+   "P570": [
+    {
+     "id": "Q56875709$EEAE3BE2-D006-4ECB-98A4-15BBEC049D3A",
+     "mainsnak": {
+      "datatype": "time",
+      "datavalue": {
+       "type": "time",
+       "value": {
+        "after": 0,
+        "before": 0,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+        "precision": 9,
+        "time": "+1810-01-01T00:00:00Z",
+        "timezone": 0
+       }
+      },
+      "hash": "9ebb7d2aad84ad27c038c1bfae781f2cb2aa2ca9",
+      "property": "P570",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "6c6e119cd1fc1125689aee2dff411e1f4c5e6955",
+       "snaks": {
+        "P1810": [
+         {
+          "datatype": "string",
+          "datavalue": {
+           "type": "string",
+           "value": "Anders vanhempi Roos"
+          },
+          "hash": "6988f33e609ec1d5d88873a3ba2fffb151222215",
+          "property": "P1810",
+          "snaktype": "value"
+         }
+        ],
+        "P2180": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6911"
+          },
+          "hash": "2fee077ebd2eb1be4520c5e461be67a61c2d3e66",
+          "property": "P2180",
+          "snaktype": "value"
+         }
+        ],
+        "P248": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q4349956",
+            "numeric-id": 4349956
+           }
+          },
+          "hash": "d70ffa325094b7d0630731b0678702ce4a4cf6a1",
+          "property": "P248",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P248",
+        "P2180",
+        "P1810"
+       ]
+      }
+     ],
+     "type": "statement"
+    },
+    {
+     "id": "Q56875709$13B28A30-D38B-4807-AE0A-5694C51D9FD3",
+     "mainsnak": {
+      "datatype": "time",
+      "datavalue": {
+       "type": "time",
+       "value": {
+        "after": 0,
+        "before": 0,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+        "precision": 11,
+        "time": "+1810-06-26T00:00:00Z",
+        "timezone": 0
+       }
+      },
+      "hash": "a5ac54c175e9e7506ab83f641cf7fe4b63598664",
+      "property": "P570",
+      "snaktype": "value"
+     },
+     "qualifiers": {
+      "P7452": [
+       {
+        "datatype": "wikibase-item",
+        "datavalue": {
+         "type": "wikibase-entityid",
+         "value": {
+          "entity-type": "item",
+          "id": "Q71536040",
+          "numeric-id": 71536040
+         }
+        },
+        "hash": "f9f842b41f249e5504d48025c7ad6d7b5bfc7496",
+        "property": "P7452",
+        "snaktype": "value"
+       }
+      ]
+     },
+     "qualifiers-order": [
+      "P7452"
+     ],
+     "rank": "preferred",
+     "references": [
+      {
+       "hash": "31041f0003fee5c52caff9476cb21c653c495b15",
+       "snaks": {
+        "P248": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q3503516",
+            "numeric-id": 3503516
+           }
+          },
+          "hash": "3c7d9717bf545bb641328c7b35cca3225747b440",
+          "property": "P248",
+          "snaktype": "value"
+         }
+        ],
+        "P4854": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "RoosAnders"
+          },
+          "hash": "90425b044ecfd9162411f8fcb95be0b1b6a871a3",
+          "property": "P4854",
+          "snaktype": "value"
+         }
+        ],
+        "P813": [
+         {
+          "datatype": "time",
+          "datavalue": {
+           "type": "time",
+           "value": {
+            "after": 0,
+            "before": 0,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+            "precision": 11,
+            "time": "+2026-11-25T00:00:00Z",
+            "timezone": 0
+           }
+          },
+          "hash": "7959877b0ef59aba50e3a3f44bc0c30e9a9d017e",
+          "property": "P813",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P248",
+        "P4854",
+        "P813"
+       ]
+      },
+      {
+       "hash": "7e3efb965391396ed4bdae321c156bfb15079bda",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000002759813645"
+          },
+          "hash": "9a6b69a2e1ae317abeec87fcde0090d33eee18fc",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
+   "P734": [
+    {
+     "id": "Q56875709$D504A202-9550-4673-9E56-5AF0D59977C3",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q10656802",
+        "numeric-id": 10656802
+       }
+      },
+      "hash": "e15445dcaf9679c09fc7802edf5d4194425a35b0",
+      "property": "P734",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "16e908fd54fffb30c5cb67b7d676acf601871ba0",
+       "snaks": {
+        "P248": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q10429758",
+            "numeric-id": 10429758
+           }
+          },
+          "hash": "196d25ea3f37784c637fb136de3554d9702a7d86",
+          "property": "P248",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P248"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
+   "P735": [
+    {
+     "id": "Q56875709$EA6402C0-B72D-4D22-96BA-5C21BDCD6EC3",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q8843357",
+        "numeric-id": 8843357
+       }
+      },
+      "hash": "3f8d7c58c7dfeb801c0c141db75ca3f1369acae5",
+      "property": "P735",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "type": "statement"
+    }
+   ],
+   "P8017": [
+    {
+     "id": "Q56875709$539224A5-59A1-49AA-81C8-82098777DA31",
+     "mainsnak": {
+      "datatype": "wikibase-form",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "form",
+        "id": "L252248-F2"
+       }
+      },
+      "hash": "e9506d738021ed26e87293dc5d4f55808b36dd4f",
+      "property": "P8017",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "type": "statement"
+    }
+   ],
+   "P9324": [
+    {
+     "id": "Q56875709$7FD7AEDC-FF69-48A8-97C2-CACC33E2408B",
+     "mainsnak": {
+      "datatype": "external-id",
+      "datavalue": {
+       "type": "string",
+       "value": "p1503"
+      },
+      "hash": "9a6d6e3c8124ecfd5add4f9cb09ed62a8d87bbac",
+      "property": "P9324",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "type": "statement"
+    }
+   ],
+   "P937": [
+    {
+     "id": "Q56875709$42398D00-2A1D-49D1-B07F-18A55DF24F34",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q18658776",
+        "numeric-id": 18658776
+       }
+      },
+      "hash": "8234d7891350ec4d180ff4fc9e0f9e9b55be7eb2",
+      "property": "P937",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "f2cfec0c099d2dd8ca3762d194cf06686f340947",
+       "snaks": {
+        "P248": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q10429758",
+            "numeric-id": 10429758
+           }
+          },
+          "hash": "196d25ea3f37784c637fb136de3554d9702a7d86",
+          "property": "P248",
+          "snaktype": "value"
+         }
+        ],
+        "P3595": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6911"
+          },
+          "hash": "9a536bb643228dafbb1f165aad2908682f3d0b98",
+          "property": "P3595",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P248",
+        "P3595"
+       ]
+      }
+     ],
+     "type": "statement"
+    },
+    {
+     "id": "Q56875709$23240085-D026-4AAA-94C0-274356096E55",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q1679567",
+        "numeric-id": 1679567
+       }
+      },
+      "hash": "60a73f560a34d069b1eac35e651d7c7caf71d63b",
+      "property": "P937",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "f2cfec0c099d2dd8ca3762d194cf06686f340947",
+       "snaks": {
+        "P248": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q10429758",
+            "numeric-id": 10429758
+           }
+          },
+          "hash": "196d25ea3f37784c637fb136de3554d9702a7d86",
+          "property": "P248",
+          "snaktype": "value"
+         }
+        ],
+        "P3595": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6911"
+          },
+          "hash": "9a536bb643228dafbb1f165aad2908682f3d0b98",
+          "property": "P3595",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P248",
+        "P3595"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ]
+  },
+  "descriptions": {
+   "as": {
+    "language": "as",
+    "value": "ফিনিছ বণিক আৰু জাহাজ মালিক"
+   },
+   "bn": {
+    "language": "bn",
+    "value": "ফিনিশ ব্যবসায়ী ও জাহাজ মালিক"
+   },
+   "en": {
+    "language": "en",
+    "value": "Finnish merchant and shipowner"
+   },
+   "fi": {
+    "language": "fi",
+    "value": "suomalainen kauppias ja laivanvarustaja"
+   },
+   "nl": {
+    "language": "nl",
+    "value": "reder"
+   },
+   "sv": {
+    "language": "sv",
+    "value": "finländsk köpman och skeppsredare"
+   }
+  },
+  "id": "Q56875709",
+  "labels": {
+   "en": {
+    "language": "en",
+    "value": "Anders Roos Sr."
+   },
+   "fi": {
+    "language": "fi",
+    "value": "Anders Roos vanhempi"
+   },
+   "ja": {
+    "language": "ja",
+    "value": "アンデルス・エリクソン・ルース1世"
+   },
+   "ko": {
+    "language": "ko",
+    "value": "안데르스 에리크손 루스 1세"
+   },
+   "mul": {
+    "language": "mul",
+    "value": "Anders Roos"
+   },
+   "sv": {
+    "language": "sv",
+    "value": "Anders Roos den äldre"
+   },
+   "zh": {
+    "language": "zh",
+    "value": "安德斯·埃里克松·罗奥斯一世"
+   }
+  },
+  "lastrevid": 2576976855,
+  "modified": "2026-12-02T12:45:13Z",
+  "ns": 0,
+  "pageid": 56792573,
+  "sitelinks": {
+   "svwiki": {
+    "badges": [],
+    "site": "svwiki",
+    "title": "Anders Roos"
+   }
+  },
+  "title": "Q56875709",
   "type": "item"
  },
  "Q5718797": {

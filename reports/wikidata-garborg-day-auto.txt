@@ -220,11 +220,104 @@ LAST	P1705	mul:"Galicia"
 #   P282 writing system = Q8229 Latin script
 LAST	P282	Q8229
 
-# ▶ THE OTHER INDIVIDUALS, ONE AT A TIME: 3 people, each followed by up to 2 edits on items that already exist (0 relationship statements, 0 pairs sent both ways together; 6 properties)
+# ▶ THE OTHER INDIVIDUALS, ONE AT A TIME: 4 people, each followed by up to 4 edits on items that already exist (3 relationship statements, 1 pairs sent both ways together; 13 properties)
 
 # create a new item
 CREATE
-#   the item just created: set the en label to "Ellen Barrow"
+#   the item just created: set the en label to "Agnes Prescott"
+LAST	Len	"Agnes Prescott"
+#   set the en description to "21 Aug 1892 Wheelton, Lancashire, England - 15 Aug 1941 Amounderness, Lancashire, England, United Kingdom"
+LAST	Den	"21 Aug 1892 Wheelton, Lancashire, England - 15 Aug 1941 Amounderness, Lancashire, England, United Kingdom"
+#   set the mul label to "Agnes Prescott"
+LAST	Lmul	"Agnes Prescott"
+#   set the ja label to "アグネス・プレスコット"
+LAST	Lja	"アグネス・プレスコット"
+#   set the zh label to "阿格尼丝·普雷斯科特"
+LAST	Lzh	"阿格尼丝·普雷斯科特"
+#   set the ko label to "악네스 프레스코트"
+LAST	Lko	"악네스 프레스코트"
+#   P31 instance of = Q5 human
+LAST	P31	Q5
+#   P21 sex or gender = Q6581072 female
+LAST	P21	Q6581072
+#   P2600 Geni.com profile ID = 6000000148776599323 Agnes Prescott, qualified P1810 subject named as Agnes Prescott
+LAST	P2600	"6000000148776599323"	P1810	"Agnes Prescott"
+#   P569 date of birth = +1892-08-21T00:00:00Z/11
+LAST	P569	+1892-08-21T00:00:00Z/11	S2600	"6000000148776599323"
+#   P570 date of death = +1941-08-15T00:00:00Z/11
+LAST	P570	+1941-08-15T00:00:00Z/11	S2600	"6000000148776599323"
+#   P25 mother = Q142340143 Elizabeth Moon
+LAST	P25	Q142340143	S2600	"6000000148776599323"
+#   P3373 sibling = Q142352907 Mary Prescott
+LAST	P3373	Q142352907	S2600	"6000000148776599323"
+#   Q142340143 Elizabeth Moon: P40 child = the item just created
+#   Q142352907 Mary Prescott: P3373 sibling = the item just created
+#   the item just created: P735 given name = Q394431 Agnes
+LAST	P735	Q394431
+#   add a mul alias "Agnes McMellon"
+LAST	Amul	"Agnes McMellon"
+#   Q142338030 William Warbrick: P26 spouse = Q142339699 Hilda Cottam
+Q142340143	P40	LAST	S2600	"6000000148776599323"
+Q142338030	P26	Q142339699	S2600	"6000000124983120215"
+#   Q142352907 Mary Prescott: P26 spouse = Q142337058 Henry Warbrick
+Q142352907	P26	Q142337058	S2600	"6000000148776563944"
+#   Q142337058 Henry Warbrick: P26 spouse = Q142352907 Mary Prescott
+Q142337058	P26	Q142352907	S2600	"6000000148776563968"
+#   add a mul alias "William Edward Warbrick"
+Q142331314	Amul	"William Edward Warbrick"
+#   P735 given name = Q12344159 William
+Q142338030	P735	Q12344159
+
+# create a new item
+CREATE
+#   set the en label to "Elizabeth Warbrick"
+LAST	Len	"Elizabeth Warbrick"
+#   set the en description to "11 Oct 1926 South Hill, Chorley, Lancashire, England - 3 Oct 2012 Clayton Green, Lancashire, England"
+LAST	Den	"11 Oct 1926 South Hill, Chorley, Lancashire, England - 3 Oct 2012 Clayton Green, Lancashire, England"
+#   set the mul label to "Elizabeth Warbrick"
+LAST	Lmul	"Elizabeth Warbrick"
+#   set the ja label to "エリザベス・ヴァルブリク"
+LAST	Lja	"エリザベス・ヴァルブリク"
+#   set the zh label to "伊丽莎白·瓦尔布里克"
+LAST	Lzh	"伊丽莎白·瓦尔布里克"
+#   set the ko label to "에리자베트 와릅리크"
+LAST	Lko	"에리자베트 와릅리크"
+#   P31 instance of = Q5 human
+LAST	P31	Q5
+#   P21 sex or gender = Q6581072 female
+LAST	P21	Q6581072
+#   P2600 Geni.com profile ID = 6000000148776564345 Elizabeth Warbrick, qualified P1810 subject named as Elizabeth Betty Warbrick
+LAST	P2600	"6000000148776564345"	P1810	"Elizabeth Betty Warbrick"
+#   P569 date of birth = +1926-10-11T00:00:00Z/11
+LAST	P569	+1926-10-11T00:00:00Z/11	S2600	"6000000148776564345"
+#   P570 date of death = +2012-10-03T00:00:00Z/11
+LAST	P570	+2012-10-03T00:00:00Z/11	S2600	"6000000148776564345"
+#   P22 father = Q142337058 Henry Warbrick
+LAST	P22	Q142337058	S2600	"6000000148776564345"
+#   P25 mother = Q142352907 Mary Prescott
+LAST	P25	Q142352907	S2600	"6000000148776564345"
+#   P3373 sibling = Q142338030 William Warbrick
+LAST	P3373	Q142338030	S2600	"6000000148776564345"
+#   Q142337058 Henry Warbrick: P40 child = the item just created
+#   Q142352907 Mary Prescott: P40 child = the item just created
+#   Q142338030 William Warbrick: P3373 sibling = the item just created
+#   the item just created: P735 given name = Q385468 Elizabeth
+LAST	P735	Q385468
+#   add a mul alias "Betty Warbrick"
+LAST	Amul	"Betty Warbrick"
+#   Q142338033 Robert Moone: P735 given name = Q4927937 Robert
+Q142337058	P40	LAST	S2600	"6000000148776564345"
+Q142338033	P735	Q4927937
+#   Q142338127 Henry Moone: P735 given name = Q1158477
+Q142338127	P735	Q1158477
+#   P735 given name = Q734578 Mary
+Q142352907	P735	Q734578
+#   P735 given name = Q1158477
+Q142337058	P735	Q1158477
+
+# create a new item
+CREATE
+#   set the en label to "Ellen Barrow"
 LAST	Len	"Ellen Barrow"
 #   set the en description to "3 Nov 1812 Westby-in-the-Fylde, Lancashire, England - 1891 Chorley, Lancashire"
 LAST	Den	"3 Nov 1812 Westby-in-the-Fylde, Lancashire, England - 1891 Chorley, Lancashire"
@@ -256,43 +349,12 @@ LAST	P40	Q142340143	S2600	"6000000148776599526"
 LAST	P735	Q2235472
 #   P734 family name = Q16479600 Barrow
 LAST	P734	Q16479600
-#   Q142338033 Robert Moone: P735 given name = Q4927937 Robert
+#   Q142331314 William Edward Warbrick: P735 given name = Q12344159 William, qualified P1545 series ordinal 1
 Q142339698	P26	LAST	S2600	"6000000148776599526"
-Q142338033	P735	Q4927937
-#   Q142338127 Henry Moone: P735 given name = Q1158477
-Q142338127	P735	Q1158477
-
-# create a new item
-CREATE
-#   set the en label to "John Prescott"
-LAST	Len	"John Prescott"
-#   set the en description to "1879 Chorley, Lancashire, England, United Kingdom - 19 Feb 1879 Chorley, Lancashire, England, United Kingdom"
-LAST	Den	"1879 Chorley, Lancashire, England, United Kingdom - 19 Feb 1879 Chorley, Lancashire, England, United Kingdom"
-#   set the mul label to "John Prescott"
-LAST	Lmul	"John Prescott"
-#   set the ja label to "ジョン・プレスコット"
-LAST	Lja	"ジョン・プレスコット"
-#   set the zh label to "约翰·普雷斯科特"
-LAST	Lzh	"约翰·普雷斯科特"
-#   set the ko label to "존 프레스코트"
-LAST	Lko	"존 프레스코트"
-#   P31 instance of = Q5 human
-LAST	P31	Q5
-#   P21 sex or gender = Q6581097 male
-LAST	P21	Q6581097
-#   P2600 Geni.com profile ID = 6000000148776599234 John Prescott, qualified P1810 subject named as John Prescott
-LAST	P2600	"6000000148776599234"	P1810	"John Prescott"
-#   P569 date of birth = +1879-00-00T00:00:00Z/9
-LAST	P569	+1879-00-00T00:00:00Z/9	S2600	"6000000148776599234"
-#   P570 date of death = +1879-02-19T00:00:00Z/11
-LAST	P570	+1879-02-19T00:00:00Z/11	S2600	"6000000148776599234"
-#   P25 mother = Q142340143 Elizabeth Moon
-LAST	P25	Q142340143	S2600	"6000000148776599234"
-#   Q142340143 Elizabeth Moon: P40 child = the item just created
-#   the item just created: P735 given name = Q4925477 John
-LAST	P735	Q4925477
+Q142331314	P735	Q12344159	P1545	"1"
+#   P735 given name = Q278835 Edward, qualified P1545 series ordinal 2, P3831 object of statement has role Q245025 middle name
+Q142331314	P735	Q278835	P1545	"2"	P3831	Q245025
 #   Q142340143 Elizabeth Moon: P735 given name = Q385468 Elizabeth
-Q142340143	P40	LAST	S2600	"6000000148776599234"
 Q142340143	P735	Q385468
 #   P734 family name = Q16877383 Moon
 Q142340143	P734	Q16877383
@@ -323,11 +385,16 @@ LAST	P569	+1854-00-00T00:00:00Z/9	S2600	"6000000148776564470"
 LAST	P570	+1930-04-11T00:00:00Z/11	S2600	"6000000148776564470"
 #   P26 spouse = Q142340143 Elizabeth Moon
 LAST	P26	Q142340143	S2600	"6000000148776564470"
+#   P40 child = Q142352907 Mary Prescott
+LAST	P40	Q142352907	S2600	"6000000148776564470"
 #   Q142340143 Elizabeth Moon: P26 spouse = the item just created
+#   Q142352907 Mary Prescott: P22 father = the item just created
 #   the item just created: P735 given name = Q15297160 Joseph
 LAST	P735	Q15297160
-#   Q142339698 John Moon: P735 given name = Q4925477 John
+#   Q142328209 James Warbrick: P735 given name = Q677191 James
 Q142340143	P26	LAST	S2600	"6000000148776564470"
+Q142328209	P735	Q677191
+#   Q142339698 John Moon: P735 given name = Q4925477 John
 Q142339698	P735	Q4925477
 #   P734 family name = Q16877383 Moon
 Q142339698	P734	Q16877383
