@@ -639858,6 +639858,331 @@
   "title": "Q142339699",
   "type": "item"
  },
+ "Q142365699": {
+  "aliases": {},
+  "claims": {
+   "P21": [
+    {
+     "id": "Q142365699$cd1684b7-4c6d-a852-0184-a23389bd67e3",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q6581072",
+        "numeric-id": 6581072
+       }
+      },
+      "hash": "5760796ff6ebc63aae12cdcbf509b07ebf0bd201",
+      "property": "P21",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "type": "statement"
+    }
+   ],
+   "P22": [
+    {
+     "id": "Q142365699$af5f200b-4e79-f0e7-93e0-a9f7e1041b63",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142360576",
+        "numeric-id": 142360576
+       }
+      },
+      "hash": "ad772cbc37af5aa7dc72a83e9d5a3d3b2b5c6445",
+      "property": "P22",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "330b880b94b048ee9dc73a78a83cfa3e2b542ea0",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000148794522113"
+          },
+          "hash": "7b8802d7c5f6e4b6d032f90823fb824d4fe45197",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ],
+        "P2889": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "L4QD-988"
+          },
+          "hash": "319d82bbbe6ab8b4bbb422e63d1f510e19c07a0c",
+          "property": "P2889",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2889",
+        "P2600"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
+   "P2600": [
+    {
+     "id": "Q142365699$ce175295-4292-dfc8-fcbc-1db6acda1bc2",
+     "mainsnak": {
+      "datatype": "external-id",
+      "datavalue": {
+       "type": "string",
+       "value": "6000000148794522113"
+      },
+      "hash": "7b8802d7c5f6e4b6d032f90823fb824d4fe45197",
+      "property": "P2600",
+      "snaktype": "value"
+     },
+     "qualifiers": {
+      "P1810": [
+       {
+        "datatype": "string",
+        "datavalue": {
+         "type": "string",
+         "value": "Elizabeth Airey"
+        },
+        "hash": "0a23d02e8e300f267d970da71471c70aeeb2fd0e",
+        "property": "P1810",
+        "snaktype": "value"
+       }
+      ]
+     },
+     "qualifiers-order": [
+      "P1810"
+     ],
+     "rank": "normal",
+     "type": "statement"
+    }
+   ],
+   "P2889": [
+    {
+     "id": "Q142365699$d499aa15-42bd-2bce-7895-80cfc38b0964",
+     "mainsnak": {
+      "datatype": "external-id",
+      "datavalue": {
+       "type": "string",
+       "value": "L4QD-988"
+      },
+      "hash": "319d82bbbe6ab8b4bbb422e63d1f510e19c07a0c",
+      "property": "P2889",
+      "snaktype": "value"
+     },
+     "qualifiers": {
+      "P1810": [
+       {
+        "datatype": "string",
+        "datavalue": {
+         "type": "string",
+         "value": "Elizabeth Airey"
+        },
+        "hash": "0a23d02e8e300f267d970da71471c70aeeb2fd0e",
+        "property": "P1810",
+        "snaktype": "value"
+       }
+      ]
+     },
+     "qualifiers-order": [
+      "P1810"
+     ],
+     "rank": "normal",
+     "type": "statement"
+    }
+   ],
+   "P31": [
+    {
+     "id": "Q142365699$9f60b17e-4449-b4f9-032e-b99a60237da8",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q5",
+        "numeric-id": 5
+       }
+      },
+      "hash": "ad7d38a03cdd40cdc373de0dc4e7b7fcbccb31d9",
+      "property": "P31",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "type": "statement"
+    }
+   ],
+   "P569": [
+    {
+     "id": "Q142365699$2ef3dc2f-44a9-7f03-e11e-4291640a27ba",
+     "mainsnak": {
+      "datatype": "time",
+      "datavalue": {
+       "type": "time",
+       "value": {
+        "after": 0,
+        "before": 0,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+        "precision": 9,
+        "time": "+1760-00-00T00:00:00Z",
+        "timezone": 0
+       }
+      },
+      "hash": "65f1d9f2b741adb78f3b23c73f148276b87c9c83",
+      "property": "P569",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "330b880b94b048ee9dc73a78a83cfa3e2b542ea0",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000148794522113"
+          },
+          "hash": "7b8802d7c5f6e4b6d032f90823fb824d4fe45197",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ],
+        "P2889": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "L4QD-988"
+          },
+          "hash": "319d82bbbe6ab8b4bbb422e63d1f510e19c07a0c",
+          "property": "P2889",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2889",
+        "P2600"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
+   "P570": [
+    {
+     "id": "Q142365699$6cd7fb67-43cd-5cdc-a6f7-05960be26997",
+     "mainsnak": {
+      "datatype": "time",
+      "datavalue": {
+       "type": "time",
+       "value": {
+        "after": 0,
+        "before": 0,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+        "precision": 9,
+        "time": "+1834-00-00T00:00:00Z",
+        "timezone": 0
+       }
+      },
+      "hash": "800bbea0443ebae20d418386e853dafd00fecd43",
+      "property": "P570",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "330b880b94b048ee9dc73a78a83cfa3e2b542ea0",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000148794522113"
+          },
+          "hash": "7b8802d7c5f6e4b6d032f90823fb824d4fe45197",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ],
+        "P2889": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "L4QD-988"
+          },
+          "hash": "319d82bbbe6ab8b4bbb422e63d1f510e19c07a0c",
+          "property": "P2889",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2889",
+        "P2600"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ]
+  },
+  "descriptions": {
+   "en": {
+    "language": "en",
+    "value": "1760 England, Kingdom of Great Britain - 3 Sep 1834 Bigland Scarr, Cartmel, Lancashire, England, United Kingdom"
+   }
+  },
+  "id": "Q142365699",
+  "labels": {
+   "en": {
+    "language": "en",
+    "value": "Elizabeth Airey"
+   },
+   "ja": {
+    "language": "ja",
+    "value": "エリザベス・アイレイ"
+   },
+   "ko": {
+    "language": "ko",
+    "value": "에리자베트 아이레이"
+   },
+   "mul": {
+    "language": "mul",
+    "value": "Elizabeth Airey"
+   },
+   "zh": {
+    "language": "zh",
+    "value": "伊丽莎白·艾雷伊"
+   }
+  },
+  "lastrevid": 2577156616,
+  "modified": "2026-12-03T01:30:39Z",
+  "ns": 0,
+  "pageid": 135999639,
+  "sitelinks": {},
+  "title": "Q142365699",
+  "type": "item"
+ },
  "Q1427539": {
   "aliases": {
    "fr": [
