@@ -9,6 +9,21 @@
 # Anything else is kept as it is. A line whose item cannot be read is kept.
 import json, re, time, urllib.parse, urllib.request
 
+# ⛔ EVERY STORED Q CARRIES ITS NAMESPACE (Emma, 2026-11-29, via inochi-no-michikyo; "the call is no good" to a bare-Q
+# exception for batch files). A batch file stores an item field as wd:Qn (-wd:Qn on a removal); the scripts work on
+# bare lines, so a line is made bare on reading (bare) and namespaced on writing (wd). Only whole tab-separated fields
+# are touched, never quoted text. QuickStatements gets the bare form only at the sending step (build-pages-site.py).
+_BARE_FIELD = re.compile(r"-?Q\d+")
+_WD_FIELD = re.compile(r"-?wd:Q\d+")
+
+
+def wd(line):
+    return "\t".join(f.replace("Q", "wd:Q", 1) if _BARE_FIELD.fullmatch(f) else f for f in line.split("\t"))
+
+
+def bare(line):
+    return "\t".join(f.replace("wd:", "", 1) if _WD_FIELD.fullmatch(f) else f for f in line.split("\t"))
+
 UA = {"User-Agent": "genealogy-cometan-daily/1.0 (github.com/EmmaLeonhart/genealogy; read-only lookups)"}
 API = "https://www.wikidata.org/w/api.php"
 
@@ -96,7 +111,7 @@ def blocks(lines):
 
 def still_to_do(lines):
     """(kept lines, number of lines dropped as done)."""
-    units = blocks([l for l in lines if l.strip()])
+    units = blocks([bare(l) for l in lines if l.strip()])
     qids = set()
     for u in units:
         m = STMT.match(u[0]) or TERM.match(u[0]) or VAL.match(u[0])

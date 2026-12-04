@@ -355,9 +355,10 @@ fix = "reports/wikidata-corrections.txt"
 top = [l for l in open(fix, encoding="utf-8").read().splitlines() if l.strip()] if os.path.exists(fix) else []
 # Only what is still to do goes out (Emma, 2026-11-28: "any done tasks removed"): every line is checked against
 # Wikidata as it is now. A correction found done leaves reports/wikidata-corrections.txt for good.
-still_to_do = runpy.run_path("scripts/still_to_do.py")["still_to_do"]
+_std = runpy.run_path("scripts/still_to_do.py")
+still_to_do, wd = _std["still_to_do"], _std["wd"]   # wd: every stored Q namespaced on writing (2026-11-29)
 top, top_done = still_to_do(top)
-open(fix, "w", encoding="utf-8", newline="\n").write("".join(l + "\n" for l in top))
+open(fix, "w", encoding="utf-8", newline="\n").write("".join(wd(l) + "\n" for l in top))
 back, back_done = still_to_do(back)
 backfill, backfill_done = still_to_do(backfill)
 ring, ring_done = still_to_do(ring)
@@ -365,11 +366,11 @@ ring, ring_done = still_to_do(ring)
 backfill = [l for l in backfill if cometan_ok(l)]
 ring = [l for l in ring if cometan_ok(l)]
 open("reports/wikidata-cometan-day.txt", "w", encoding="utf-8", newline="\n").write(
-    "\n".join(top + backfill + back + ring) + "\n")
+    "\n".join(wd(l) for l in top + backfill + back + ring) + "\n")
 # The chain's part alone, for the main pipeline (2026-12-04: the chain step brought into the pipeline, which runs this
 # script before compose-published-batch.py; the corrections are composed there, so they are not repeated here).
 open(f"{OUT}/chain-ring.txt", "w", encoding="utf-8", newline="\n").write(
-    "\n".join(backfill + back + ring) + "\n")
+    "\n".join(wd(l) for l in backfill + back + ring) + "\n")
 print(f"{len(backfill)} backfill lines on the {len(moon)} Moon items ({backfill_done} done)")
 print(f"{len(plan)} chain rows; {len(new_ledger)} found on Wikidata today; {len(back)} reverse links still to do "
       f"({back_done} done); {sum(1 for l in ring if l == 'CREATE')} creations ({ring_done} lines already done); "

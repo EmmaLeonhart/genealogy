@@ -43,6 +43,7 @@ import gzip
 import html
 import io
 import pathlib
+import re
 import sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -166,9 +167,7 @@ def render(source, name, title, note, tpl):
     text = source.read_text(encoding="utf-8", errors="replace")
     # The batch file stores wd:Qn (every stored Q carries its namespace); QuickStatements takes a bare Q, so the
     # prefix comes off here, at the sending step, and is never written back to the file.
-    text = text.replace("\twd:Q", "\tQ").replace("\nwd:Q", "\nQ")
-    if text.startswith("wd:Q"):
-        text = text[3:]
+    text = re.sub(r"(^|\t)(-?)wd:(Q\d+)(?=\t|$)", r"\1\2\3", text, flags=re.M)
     stmts = sum(1 for l in text.splitlines()
                 if l.strip() and not l.lstrip().startswith("#"))
     creates = sum(1 for l in text.splitlines() if l.strip() == "CREATE")

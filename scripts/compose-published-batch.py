@@ -6,7 +6,6 @@
 # Every line is checked against Wikidata as it is now and dropped if already done (scripts/still_to_do.py; Emma,
 # 2026-11-28: "any done tasks removed"); a correction found done leaves the corrections file for good.
 #   PYTHONPATH= python scripts/compose-published-batch.py
-import re
 import runpy
 from pathlib import Path
 
@@ -15,16 +14,17 @@ FIX = ROOT / "reports" / "wikidata-corrections.txt"
 DAY = ROOT / "reports" / "wikidata-garborg-day-manual.txt"
 OUT = ROOT / "reports" / "wikidata-published-batch.txt"
 
-still_to_do = runpy.run_path(str(ROOT / "scripts" / "still_to_do.py"))["still_to_do"]
+_std = runpy.run_path(str(ROOT / "scripts" / "still_to_do.py"))
+still_to_do, bare, wd = _std["still_to_do"], _std["bare"], _std["wd"]
 
 
 def read(p):
-    return [l for l in p.read_text(encoding="utf-8").splitlines() if l.strip() and not l.lstrip().startswith("#")] \
+    return [bare(l) for l in p.read_text(encoding="utf-8").splitlines() if l.strip() and not l.lstrip().startswith("#")] \
         if p.exists() else []
 
 
 fix, fix_done = still_to_do(read(FIX))
-FIX.write_text("".join(l + "\n" for l in fix), encoding="utf-8", newline="\n")
+FIX.write_text("".join(wd(l) + "\n" for l in fix), encoding="utf-8", newline="\n")
 day, day_done = still_to_do(read(DAY))
 
 
@@ -85,13 +85,8 @@ kept = [b for b in chain_blocks if not (ids_of(b) & day_ids)]
 chain = pre + [l for b in kept for l in b]
 print(f"chain: {len(chain)} lines, {len(kept)} creations ({len(chain_blocks) - len(kept)} already in the day batch)")
 day = chain + day
-# Every stored Q carries its namespace (Emma, 2026-11-29, via inochi-no-michikyo: "the call is no good" to a bare-Q
-# exception for batch files): an item field is written wd:Qn here, and build-pages-site.py strips it at the one
-# sending step, when it renders the copyable text. Only whole tab-separated fields are touched, never quoted text.
-def wd(line):
-    return "\t".join("wd:" + f if re.fullmatch(r"Q\d+", f) else f for f in line.split("\t"))
-
-
+# Every stored Q carries its namespace (wd and bare in still_to_do.py): written wd:Qn here, and build-pages-site.py
+# strips it at the one sending step, when it renders the copyable text.
 OUT.write_text("\n".join(wd(l) for l in fix + day) + "\n", encoding="utf-8", newline="\n")
 print(f"{OUT.name}: {len(fix)} correction lines ({fix_done} done, removed) + {len(day)} day-batch lines "
       f"({day_done} already done, dropped); {sum(1 for l in day if l == 'CREATE')} creations")
