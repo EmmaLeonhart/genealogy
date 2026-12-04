@@ -10,11 +10,10 @@
 name: Cometan daily
 
 on:
-  schedule:
-    - cron: "41 14 * * *"   # daily, 14:41 UTC (morning in Vancouver)
-    # Hourly, gated below (Emma's yes in chat, 2026-12-02): rebuild only when the account has edited in the last hour,
-    # so a batch she has just run drops off the page.
-    - cron: "11 * * * *"
+  # ⛔ SCHEDULE REMOVED 2026-12-04: genealogy.order.life posts the main pipeline's batch now (Emma: "this is exactly
+  # what I've wanted"), so this run's batch is not shown, and its writes to reports/wikidata-corrections.txt and its
+  # site publishing only fight the pipeline. Its chain rules move into the pipeline (inochi-no-michikyo queue), then
+  # this file and scripts/cometan go.
   workflow_dispatch:
 
 permissions:
