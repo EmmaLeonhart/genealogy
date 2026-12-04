@@ -66,7 +66,9 @@ AUTOMATIC_TRIGGERS = {"push", "pull_request_target"}
 #
 # It is a NAMED exemption rather than a relaxed rule: every other workflow still fails this test
 # if it gains `push:`, which is what stops the ban eroding one file at a time.
-RUNS_ON_PUSH = {"pipeline.yml", "tree.yml"}
+# `pipeline.yml` left this set on 2026-12-04: its push trigger is dropped for one 03:00 Pacific run a day (Emma,
+# 2026-11-29), so the ban covers it again.
+RUNS_ON_PUSH = {"tree.yml"}
 
 
 def _triggers(text: str) -> set[str]:

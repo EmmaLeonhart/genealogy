@@ -1,7 +1,7 @@
-"""The scheduled pipeline and edit runs start at 06:00 and 18:00 Pacific (queue item, 2026-09-26).
+"""The scheduled pipeline run starts at 03:00 Pacific (Emma, 2026-11-29; it was 06:00 and 18:00 from 2026-09-26).
 
-GitHub cron is UTC and ignores daylight saving, so both workflows schedule all four UTC slots and
-a one-line `pacific_slot` keeps the two that are 06:00 and 18:00 Pacific on the day. This runs
+GitHub cron is UTC and ignores daylight saving, so the workflow schedules both UTC slots and
+a one-line `pacific_slot` keeps the one that is 03:00 Pacific on the day. This runs
 that line with bash on both sides of the November and March switches.
 """
 import re
@@ -13,7 +13,7 @@ import pytest
 
 REPO = Path(__file__).resolve().parents[1]
 WORKFLOWS = ["pipeline.yml"]  # wikidata-edits.yml is gone
-SLOTS = {"0 13 * * *", "0 1 * * *", "0 14 * * *", "0 2 * * *"}
+SLOTS = {"0 10 * * *", "0 11 * * *"}
 FN = re.compile(r"^\s*(pacific_slot\(\) \{.*\})\s*$", re.M)
 
 
@@ -22,7 +22,7 @@ def _src(name):
 
 
 @pytest.mark.parametrize("name", WORKFLOWS)
-def test_all_four_utc_slots_are_scheduled_and_gated(name):
+def test_both_utc_slots_are_scheduled_and_gated(name):
     crons = re.findall(r'^\s*- cron: "([^"]+)"', _src(name), re.M)
     assert sorted(crons) == sorted(SLOTS)
     assert len(FN.findall(_src(name))) == 1
@@ -31,20 +31,14 @@ def test_all_four_utc_slots_are_scheduled_and_gated(name):
 
 # (UTC instant the cron fires, cron, runs?)
 CASES = [
-    ("2026-09-28 13:05:00", "0 13 * * *", True),    # 06:05 PDT
-    ("2026-09-28 14:00:00", "0 14 * * *", False),   # 07:00 PDT
-    ("2026-09-29 01:00:00", "0 1 * * *", True),     # 18:00 PDT
-    ("2026-09-29 02:00:00", "0 2 * * *", False),    # 19:00 PDT
-    ("2026-09-28 14:40:00", "0 13 * * *", True),    # a late start still runs
-    ("2026-11-02 14:00:00", "0 14 * * *", True),    # 06:00 PST
-    ("2026-11-02 13:00:00", "0 13 * * *", False),   # 05:00 PST
-    ("2026-11-03 02:00:00", "0 2 * * *", True),     # 18:00 PST
-    ("2026-11-03 01:00:00", "0 1 * * *", False),    # 17:00 PST
-    ("2027-03-15 13:00:00", "0 13 * * *", True),    # PDT again
-    ("2027-03-15 14:00:00", "0 14 * * *", False),
-    ("2026-12-01 18:54:45", "0 2 * * *", True),     # the runs of 2026-12-01/02, all stopped
-    ("2026-12-02 12:19:08", "0 14 * * *", True),
-    ("2026-12-02 22:25:00", "0 1 * * *", False),
+    ("2026-09-28 10:05:00", "0 10 * * *", True),    # 03:05 PDT
+    ("2026-09-28 11:00:00", "0 11 * * *", False),   # 04:00 PDT
+    ("2026-09-28 11:40:00", "0 10 * * *", True),    # a late start still runs
+    ("2026-11-02 11:00:00", "0 11 * * *", True),    # 03:00 PST
+    ("2026-11-02 10:00:00", "0 10 * * *", False),   # 02:00 PST
+    ("2026-12-05 11:00:00", "0 11 * * *", True),    # PST in December
+    ("2027-03-15 10:00:00", "0 10 * * *", True),    # PDT again
+    ("2027-03-15 11:00:00", "0 11 * * *", False),
 ]
 
 

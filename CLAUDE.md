@@ -256,7 +256,7 @@ worklist, so new holders arrive on their own.
 
 **⛔ SO DO NOT DO CI/CD's WORK BY HAND.** Composing a batch, regenerating an inventory or
 rebuilding the site in a session is duplicated effort at best and a merge conflict at worst —
-`pipeline.yml` runs on push and does all three. The exception is a defect: fix the generator,
+`pipeline.yml` runs daily at 03:00 Pacific and does all three. The exception is a defect: fix the generator,
 push, and let the pipeline run it.
 
 **⛔ AND THE EDITS ARE LIVE.** `EDITS_HELD` was lifted the same evening. The schedule sends
@@ -1033,8 +1033,9 @@ noticed by Emma rather than by me: *"hold the fuck on, have you been requesting 
 
 ## CI and the pipeline → [ci-and-pipeline](docs/rules/ci-and-pipeline.md)
 
-- **The repo is public; CI runs on a schedule, on dispatch and on PRs.** Only `pipeline.yml` runs
-  on push, and a burst of pushes does not queue — the pending run is cancelled.
+- **The repo is public; CI runs on a schedule, on dispatch and on PRs.** Only `tree.yml` runs on push (exports only).
+  **`pipeline.yml` runs once a day at 03:00 Pacific, plus a `workflow_dispatch` at the end of every session, never
+  watched (Emma, 2026-11-29; push trigger dropped 2026-12-04).** The push-cancellation notes below are history.
 - **⛔ AND THE 45-MINUTE PATH TICK PUSHES, SO THE PIPELINE CAN NEVER REACH THE FRONT.** Measured
   2026-09-17: **0 green pipeline runs in 20 — 16 cancelled, 2 failed, 2 running.** Every stamp
   commit is a push, a push cancels the PENDING run, and the campaign ticks every 45 minutes. So
