@@ -51,6 +51,39 @@ def no_names(lines):
 
 day, n_names = no_names(day)
 print(f"name items dropped: {n_names}")
+
+# ⛔ THE CHAIN (2026-12-04, the Cometan run brought into the pipeline): reports/cometan/chain-ring.txt, written by the
+# pipeline's chain step (scripts/cometan/chain_quickstatements.py), already checked against Wikidata there. It goes
+# after the corrections and before the day batch; a chain creation whose FamilySearch or Geni id the day batch already
+# creates is left out, so nobody is created twice.
+CHAIN = ROOT / "reports" / "cometan" / "chain-ring.txt"
+
+
+def ids_of(block):
+    return {l.split("\t")[2] for l in block if l.startswith(("LAST\tP2889\t", "LAST\tP2600\t"))}
+
+
+def blocks_of(lines):
+    pre, bs = [], []
+    for l in lines:
+        if l == "CREATE":
+            bs.append([l])
+        elif bs:
+            bs[-1].append(l)
+        else:
+            pre.append(l)
+    return pre, bs
+
+
+chain = read(CHAIN)
+chain, _ = no_names(chain)
+_, day_blocks = blocks_of(day)
+day_ids = set().union(*(ids_of(b) for b in day_blocks)) if day_blocks else set()
+pre, chain_blocks = blocks_of(chain)
+kept = [b for b in chain_blocks if not (ids_of(b) & day_ids)]
+chain = pre + [l for b in kept for l in b]
+print(f"chain: {len(chain)} lines, {len(kept)} creations ({len(chain_blocks) - len(kept)} already in the day batch)")
+day = chain + day
 OUT.write_text("\n".join(fix + day) + "\n", encoding="utf-8", newline="\n")
 print(f"{OUT.name}: {len(fix)} correction lines ({fix_done} done, removed) + {len(day)} day-batch lines "
       f"({day_done} already done, dropped); {sum(1 for l in day if l == 'CREATE')} creations")

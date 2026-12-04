@@ -366,6 +366,10 @@ backfill = [l for l in backfill if cometan_ok(l)]
 ring = [l for l in ring if cometan_ok(l)]
 open("reports/wikidata-cometan-day.txt", "w", encoding="utf-8", newline="\n").write(
     "\n".join(top + backfill + back + ring) + "\n")
+# The chain's part alone, for the main pipeline (2026-12-04: the chain step brought into the pipeline, which runs this
+# script before compose-published-batch.py; the corrections are composed there, so they are not repeated here).
+open(f"{OUT}/chain-ring.txt", "w", encoding="utf-8", newline="\n").write(
+    "\n".join(backfill + back + ring) + "\n")
 print(f"{len(backfill)} backfill lines on the {len(moon)} Moon items ({backfill_done} done)")
 print(f"{len(plan)} chain rows; {len(new_ledger)} found on Wikidata today; {len(back)} reverse links still to do "
       f"({back_done} done); {sum(1 for l in ring if l == 'CREATE')} creations ({ring_done} lines already done); "

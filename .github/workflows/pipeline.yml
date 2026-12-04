@@ -678,6 +678,15 @@ jobs:
       # ⛔ THE ONE PUBLISHED BATCH (Emma, 2026-11-26: "there should be only one batch at all that's ever
       # published"; 2026-11-28: Cometan brought into the pipeline as its one entry point). The corrections on
       # top, then the day batch a person runs, each line checked against Wikidata and dropped if done.
+      # ⛔ THE CHAIN STEP (2026-12-04, the Cometan run brought into the pipeline): the next person on each chain to
+      # Robert Moone and down to Cometan, written to reports/cometan/chain-ring.txt and composed into the one batch
+      # below. Formerly cometan-daily.yml's own run.
+      - name: The chain to Robert Moone and Cometan
+        continue-on-error: true
+        env:
+          PYTHONPATH: src
+        run: python scripts/cometan/chain_quickstatements.py
+
       - name: Compose the one published batch
         run: python scripts/compose-published-batch.py
 
