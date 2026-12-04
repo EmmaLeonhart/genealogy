@@ -10659,6 +10659,63 @@
         "P13226",
         "P813"
        ]
+      },
+      {
+       "hash": "5403ce2b30d5215352db30c754043d33381d4989",
+       "snaks": {
+        "P248": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q1202222",
+            "numeric-id": 1202222
+           }
+          },
+          "hash": "feb50d85f98ce31b4fa9fda26cd9b5433763580f",
+          "property": "P248",
+          "snaktype": "value"
+         }
+        ],
+        "P7902": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "117441635"
+          },
+          "hash": "a9ef434e724fa0e9f464810cbe2542f24dee80f2",
+          "property": "P7902",
+          "snaktype": "value"
+         }
+        ],
+        "P813": [
+         {
+          "datatype": "time",
+          "datavalue": {
+           "type": "time",
+           "value": {
+            "after": 0,
+            "before": 0,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+            "precision": 11,
+            "time": "+2026-12-04T00:00:00Z",
+            "timezone": 0
+           }
+          },
+          "hash": "7bb78464c90fcbae8be5f94b4d704b97dd6228a4",
+          "property": "P813",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P248",
+        "P7902",
+        "P813"
+       ]
       }
      ],
      "type": "statement"
@@ -10870,6 +10927,84 @@
        "snaks-order": [
         "P248",
         "P13226",
+        "P813"
+       ]
+      }
+     ],
+     "type": "statement"
+    },
+    {
+     "id": "Q1082333$8424F4E0-9F21-4A3A-9E1A-61C07BD2B647",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q36180",
+        "numeric-id": 36180
+       }
+      },
+      "hash": "70541c2eb72d85fa5f74008b4ee33b004a1ff7eb",
+      "property": "P106",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "5403ce2b30d5215352db30c754043d33381d4989",
+       "snaks": {
+        "P248": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q1202222",
+            "numeric-id": 1202222
+           }
+          },
+          "hash": "feb50d85f98ce31b4fa9fda26cd9b5433763580f",
+          "property": "P248",
+          "snaktype": "value"
+         }
+        ],
+        "P7902": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "117441635"
+          },
+          "hash": "a9ef434e724fa0e9f464810cbe2542f24dee80f2",
+          "property": "P7902",
+          "snaktype": "value"
+         }
+        ],
+        "P813": [
+         {
+          "datatype": "time",
+          "datavalue": {
+           "type": "time",
+           "value": {
+            "after": 0,
+            "before": 0,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+            "precision": 11,
+            "time": "+2026-12-04T00:00:00Z",
+            "timezone": 0
+           }
+          },
+          "hash": "7bb78464c90fcbae8be5f94b4d704b97dd6228a4",
+          "property": "P813",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P248",
+        "P7902",
         "P813"
        ]
       }
@@ -12742,8 +12877,8 @@
     "value": "克里斯蒂安·威廉·斯内尔"
    }
   },
-  "lastrevid": 2574864438,
-  "modified": "2026-11-25T16:23:55Z",
+  "lastrevid": 2577604095,
+  "modified": "2026-12-04T05:00:28Z",
   "ns": 0,
   "pageid": 1030385,
   "sitelinks": {

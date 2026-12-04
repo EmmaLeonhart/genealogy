@@ -2298,6 +2298,10 @@
     {
      "language": "da",
      "value": "Henrik I af England"
+    },
+    {
+     "language": "da",
+     "value": "Henry Beauclerc"
     }
    ],
    "de": [
@@ -9141,6 +9145,63 @@
         "P4342",
         "P813"
        ]
+      },
+      {
+       "hash": "f34b93d7c2e5f11c08c83159fc2b26106c167bee",
+       "snaks": {
+        "P248": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q136450325",
+            "numeric-id": 136450325
+           }
+          },
+          "hash": "69299389a9d996309dfd0fc9baab81dcff51212f",
+          "property": "P248",
+          "snaktype": "value"
+         }
+        ],
+        "P813": [
+         {
+          "datatype": "time",
+          "datavalue": {
+           "type": "time",
+           "value": {
+            "after": 0,
+            "before": 0,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+            "precision": 11,
+            "time": "+2026-12-04T00:00:00Z",
+            "timezone": 0
+           }
+          },
+          "hash": "7bb78464c90fcbae8be5f94b4d704b97dd6228a4",
+          "property": "P813",
+          "snaktype": "value"
+         }
+        ],
+        "P8313": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "Henry_1._-_konge_af_England_og_hertug_af_Normandiet"
+          },
+          "hash": "4e453c069d654919dea37ee0605e6bd10f8fcb73",
+          "property": "P8313",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P248",
+        "P8313",
+        "P813"
+       ]
       }
      ],
      "type": "statement"
@@ -10384,7 +10445,102 @@
       "property": "P8313",
       "snaktype": "value"
      },
+     "qualifiers": {
+      "P2241": [
+       {
+        "datatype": "wikibase-item",
+        "datavalue": {
+         "type": "wikibase-entityid",
+         "value": {
+          "entity-type": "item",
+          "id": "Q45403344",
+          "numeric-id": 45403344
+         }
+        },
+        "hash": "74bd46d0bbe97d05804856f1f73b6a7480c68cec",
+        "property": "P2241",
+        "snaktype": "value"
+       }
+      ]
+     },
+     "qualifiers-order": [
+      "P2241"
+     ],
+     "rank": "deprecated",
+     "type": "statement"
+    },
+    {
+     "id": "Q101384$3C3A8542-C092-452D-9E8F-31AB9721793E",
+     "mainsnak": {
+      "datatype": "external-id",
+      "datavalue": {
+       "type": "string",
+       "value": "Henry_1._-_konge_af_England_og_hertug_af_Normandiet"
+      },
+      "hash": "4e453c069d654919dea37ee0605e6bd10f8fcb73",
+      "property": "P8313",
+      "snaktype": "value"
+     },
      "rank": "normal",
+     "references": [
+      {
+       "hash": "f34b93d7c2e5f11c08c83159fc2b26106c167bee",
+       "snaks": {
+        "P248": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q136450325",
+            "numeric-id": 136450325
+           }
+          },
+          "hash": "69299389a9d996309dfd0fc9baab81dcff51212f",
+          "property": "P248",
+          "snaktype": "value"
+         }
+        ],
+        "P813": [
+         {
+          "datatype": "time",
+          "datavalue": {
+           "type": "time",
+           "value": {
+            "after": 0,
+            "before": 0,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+            "precision": 11,
+            "time": "+2026-12-04T00:00:00Z",
+            "timezone": 0
+           }
+          },
+          "hash": "7bb78464c90fcbae8be5f94b4d704b97dd6228a4",
+          "property": "P813",
+          "snaktype": "value"
+         }
+        ],
+        "P8313": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "Henry_1._-_konge_af_England_og_hertug_af_Normandiet"
+          },
+          "hash": "4e453c069d654919dea37ee0605e6bd10f8fcb73",
+          "property": "P8313",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P248",
+        "P8313",
+        "P813"
+       ]
+      }
+     ],
      "type": "statement"
     }
    ],
@@ -11509,8 +11665,8 @@
     "value": "亨利一世"
    }
   },
-  "lastrevid": 2576742901,
-  "modified": "2026-12-01T18:28:43Z",
+  "lastrevid": 2577602281,
+  "modified": "2026-12-04T04:53:11Z",
   "ns": 0,
   "pageid": 103975,
   "sitelinks": {
@@ -671748,6 +671904,63 @@
         "P227",
         "P813"
        ]
+      },
+      {
+       "hash": "ea11f0b628101e7b24b70a411cc5264361a52b9f",
+       "snaks": {
+        "P1710": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "2963"
+          },
+          "hash": "c93be6b4690ef71a2edcd12e7b92ddfe401e8501",
+          "property": "P1710",
+          "snaktype": "value"
+         }
+        ],
+        "P248": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q1228663",
+            "numeric-id": 1228663
+           }
+          },
+          "hash": "99f377e6845086ca7293af74d02687f0a766976e",
+          "property": "P248",
+          "snaktype": "value"
+         }
+        ],
+        "P813": [
+         {
+          "datatype": "time",
+          "datavalue": {
+           "type": "time",
+           "value": {
+            "after": 0,
+            "before": 0,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+            "precision": 11,
+            "time": "+2026-12-04T00:00:00Z",
+            "timezone": 0
+           }
+          },
+          "hash": "7bb78464c90fcbae8be5f94b4d704b97dd6228a4",
+          "property": "P813",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P248",
+        "P1710",
+        "P813"
+       ]
       }
      ],
      "type": "statement"
@@ -673333,8 +673546,8 @@
     "value": "明斯特貝格的烏爾蘇拉"
    }
   },
-  "lastrevid": 2571581935,
-  "modified": "2026-11-18T17:39:19Z",
+  "lastrevid": 2577653316,
+  "modified": "2026-12-04T08:44:42Z",
   "ns": 0,
   "pageid": 19562935,
   "sitelinks": {
