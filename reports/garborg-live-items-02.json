@@ -673940,6 +673940,44 @@
      ],
      "type": "statement"
     }
+   ],
+   "P735": [
+    {
+     "id": "Q142331314$77458BDE-F310-4B44-8E9C-650A751E5FC5",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q12344159",
+        "numeric-id": 12344159
+       }
+      },
+      "hash": "820ea5eec164349d0b281cdc1ade5db9cf8e7565",
+      "property": "P735",
+      "snaktype": "value"
+     },
+     "qualifiers": {
+      "P1545": [
+       {
+        "datatype": "string",
+        "datavalue": {
+         "type": "string",
+         "value": "1"
+        },
+        "hash": "2a1ced1dca90648ea7e306acbadd74fc81a10722",
+        "property": "P1545",
+        "snaktype": "value"
+       }
+      ]
+     },
+     "qualifiers-order": [
+      "P1545"
+     ],
+     "rank": "normal",
+     "type": "statement"
+    }
    ]
   },
   "descriptions": {
@@ -673971,8 +674009,8 @@
     "value": "威廉·瓦尔布里克"
    }
   },
-  "lastrevid": 2576236018,
-  "modified": "2026-11-30T02:29:19Z",
+  "lastrevid": 2577862234,
+  "modified": "2026-12-04T21:07:58Z",
   "ns": 0,
   "pageid": 135965257,
   "sitelinks": {},
@@ -674389,6 +674427,27 @@
      ],
      "type": "statement"
     }
+   ],
+   "P735": [
+    {
+     "id": "Q142337058$DD58C6F8-5E80-4188-AB24-B40AB397A450",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q1158477",
+        "numeric-id": 1158477
+       }
+      },
+      "hash": "0e40cc0ce2281d353bdc57a1cc87335dd72b78c1",
+      "property": "P735",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "type": "statement"
+    }
    ]
   },
   "descriptions": {
@@ -674420,8 +674479,8 @@
     "value": "亨利·瓦尔布里克"
    }
   },
-  "lastrevid": 2576237096,
-  "modified": "2026-11-30T02:35:09Z",
+  "lastrevid": 2577862030,
+  "modified": "2026-12-04T21:07:24Z",
   "ns": 0,
   "pageid": 135971015,
   "sitelinks": {},
@@ -674838,6 +674897,48 @@
      ],
      "type": "statement"
     }
+   ],
+   "P734": [
+    {
+     "id": "Q142339698$B8C9FD58-F7CE-4B48-A102-FE7EA3B54090",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q16877383",
+        "numeric-id": 16877383
+       }
+      },
+      "hash": "e21bbbf4e62f907a09fcba3192f89ae71d711502",
+      "property": "P734",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "type": "statement"
+    }
+   ],
+   "P735": [
+    {
+     "id": "Q142339698$455899C9-86D9-42FE-A18C-BBED8125A792",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q4925477",
+        "numeric-id": 4925477
+       }
+      },
+      "hash": "0d15462b37a6aad7cc30b7c7ab66c5784437c94a",
+      "property": "P735",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "type": "statement"
+    }
    ]
   },
   "descriptions": {
@@ -674869,8 +674970,8 @@
     "value": "约翰·穆恩"
    }
   },
-  "lastrevid": 2576777923,
-  "modified": "2026-12-01T21:01:29Z",
+  "lastrevid": 2577856487,
+  "modified": "2026-12-04T20:52:10Z",
   "ns": 0,
   "pageid": 135973789,
   "sitelinks": {},
@@ -883024,6 +883125,66 @@
      "type": "statement"
     }
    ],
+   "P19": [
+    {
+     "id": "Q384370$54F7722C-6738-468D-8FDF-4424A1F88CAB",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q35505",
+        "numeric-id": 35505
+       }
+      },
+      "hash": "3748ae05e9384bdd64f0140f1859ea12f5c5ce85",
+      "property": "P19",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "470a3ef53c5138e4c6b2d61a70f255abb19b149f",
+       "snaks": {
+        "P143": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q8449",
+            "numeric-id": 8449
+           }
+          },
+          "hash": "e17507043402fe54ae6c4d65cc51f46cec987de9",
+          "property": "P143",
+          "snaktype": "value"
+         }
+        ],
+        "P4656": [
+         {
+          "datatype": "url",
+          "datavalue": {
+           "type": "string",
+           "value": "https://es.wikipedia.org/w/index.php?oldid=164709721"
+          },
+          "hash": "553db844928361d3059529954a4a5a6a378e674d",
+          "property": "P4656",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P143",
+        "P4656"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
    "P21": [
     {
      "id": "q384370$9ADBF15B-74F7-42CE-803A-45FFFF697056",
@@ -883720,8 +883881,8 @@
     "value": "Ölve hnuva"
    }
   },
-  "lastrevid": 2553762552,
-  "modified": "2026-10-06T04:28:27Z",
+  "lastrevid": 2577808774,
+  "modified": "2026-12-04T17:49:24Z",
   "ns": 0,
   "pageid": 365715,
   "sitelinks": {

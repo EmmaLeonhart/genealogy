@@ -6,10 +6,10 @@ so a description that repeats under a different label costs nothing.
 
 | | |
 |---|---|
-| people | 42,488 |
-| with a description | 37,751 (88.9%) |
-| **no description at all** | **4,737** (11.1%) |
-| distinct (label, description) | 37,576 |
+| people | 42,482 |
+| with a description | 37,745 (88.8%) |
+| **no description at all** | **4,737** (11.2%) |
+| distinct (label, description) | 37,570 |
 | colliding pairs | 141 |
 | people in a collision | 283 |
 

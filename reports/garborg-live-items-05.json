@@ -706513,6 +706513,66 @@
      "type": "statement"
     }
    ],
+   "P19": [
+    {
+     "id": "Q2472709$2695EFB0-871D-4BB2-8919-7042363CF11B",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q35505",
+        "numeric-id": 35505
+       }
+      },
+      "hash": "3748ae05e9384bdd64f0140f1859ea12f5c5ce85",
+      "property": "P19",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "6b4eb1dda80079feff6c44fe7706b61f178c4b82",
+       "snaks": {
+        "P143": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q8449",
+            "numeric-id": 8449
+           }
+          },
+          "hash": "e17507043402fe54ae6c4d65cc51f46cec987de9",
+          "property": "P143",
+          "snaktype": "value"
+         }
+        ],
+        "P4656": [
+         {
+          "datatype": "url",
+          "datavalue": {
+           "type": "string",
+           "value": "https://es.wikipedia.org/w/index.php?oldid=163159956"
+          },
+          "hash": "38e6001034a8ae047b0289b90914f0ba3f3a061c",
+          "property": "P4656",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P143",
+        "P4656"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
    "P21": [
     {
      "id": "Q2472709$FF3748DB-9898-4F46-9574-E437F0BE035C",
@@ -707163,8 +707223,8 @@
     "value": "Þórólfur Kveld-Úlfsson"
    }
   },
-  "lastrevid": 2558263638,
-  "modified": "2026-10-18T05:13:36Z",
+  "lastrevid": 2577808771,
+  "modified": "2026-12-04T17:49:23Z",
   "ns": 0,
   "pageid": 2388226,
   "sitelinks": {
@@ -891637,8 +891697,8 @@
     "value": "克里斯蒂娜·派珀"
    }
   },
-  "lastrevid": 2568214703,
-  "modified": "2026-11-12T08:30:16Z",
+  "lastrevid": 2577821908,
+  "modified": "2026-12-04T18:39:25Z",
   "ns": 0,
   "pageid": 4753710,
   "sitelinks": {
@@ -891715,7 +891775,9 @@
     "title": "Christina Piper"
    },
    "ukwiki": {
-    "badges": [],
+    "badges": [
+     "Q17437798"
+    ],
     "site": "ukwiki",
     "title": "Христина Піпер"
    }

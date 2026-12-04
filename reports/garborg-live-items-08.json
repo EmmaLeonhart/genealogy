@@ -1012734,6 +1012734,66 @@
      "type": "statement"
     }
    ],
+   "P19": [
+    {
+     "id": "Q6069928$53D0E242-580A-4475-81DB-370F518FAD88",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q1492",
+        "numeric-id": 1492
+       }
+      },
+      "hash": "1073a2e269fbfa5c47e3a9f33cdd3a29b9c9c51d",
+      "property": "P19",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "416e4f7873ba87dc24fd9f942c2473bf3fb0d2bc",
+       "snaks": {
+        "P143": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q8449",
+            "numeric-id": 8449
+           }
+          },
+          "hash": "e17507043402fe54ae6c4d65cc51f46cec987de9",
+          "property": "P143",
+          "snaktype": "value"
+         }
+        ],
+        "P4656": [
+         {
+          "datatype": "url",
+          "datavalue": {
+           "type": "string",
+           "value": "https://es.wikipedia.org/w/index.php?oldid=171379030"
+          },
+          "hash": "1edfb74e0ff06ba44a50de3764570c6691393780",
+          "property": "P4656",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P143",
+        "P4656"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
    "P20": [
     {
      "id": "Q6069928$ECC48914-6DF2-4FA6-BE4A-4551D7DC5B05",
@@ -1013470,8 +1013530,8 @@
     "value": "彼得·雷蒙迪"
    }
   },
-  "lastrevid": 2577300248,
-  "modified": "2026-12-03T11:48:40Z",
+  "lastrevid": 2577805249,
+  "modified": "2026-12-04T17:35:56Z",
   "ns": 0,
   "pageid": 5857628,
   "sitelinks": {

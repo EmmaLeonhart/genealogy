@@ -645348,6 +645348,66 @@
    ]
   },
   "claims": {
+   "P19": [
+    {
+     "id": "Q15709603$ED80E123-B734-480A-9174-53E95FA46F1A",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q35505",
+        "numeric-id": 35505
+       }
+      },
+      "hash": "3748ae05e9384bdd64f0140f1859ea12f5c5ce85",
+      "property": "P19",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "77414af23a3ecf9077e6fc6f969ed3207fd2aa4c",
+       "snaks": {
+        "P143": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q8449",
+            "numeric-id": 8449
+           }
+          },
+          "hash": "e17507043402fe54ae6c4d65cc51f46cec987de9",
+          "property": "P143",
+          "snaktype": "value"
+         }
+        ],
+        "P4656": [
+         {
+          "datatype": "url",
+          "datavalue": {
+           "type": "string",
+           "value": "https://es.wikipedia.org/w/index.php?oldid=162885608"
+          },
+          "hash": "f0059cd19d6bd9d401cf219063acd2002aed549c",
+          "property": "P4656",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P143",
+        "P4656"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
    "P21": [
     {
      "id": "Q15709603$1821DA59-409E-4D99-BB8E-B59741D1B3E1",
@@ -645710,8 +645770,8 @@
     "value": "Atli Úlfsson"
    }
   },
-  "lastrevid": 2553768507,
-  "modified": "2026-10-06T04:53:09Z",
+  "lastrevid": 2577813383,
+  "modified": "2026-12-04T18:06:16Z",
   "ns": 0,
   "pageid": 17344649,
   "sitelinks": {

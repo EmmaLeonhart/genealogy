@@ -891957,6 +891957,66 @@
      "type": "statement"
     }
    ],
+   "P19": [
+    {
+     "id": "Q5493526$07B3A851-0E8A-4BDC-8DFD-6D56AF27A677",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q35505",
+        "numeric-id": 35505
+       }
+      },
+      "hash": "3748ae05e9384bdd64f0140f1859ea12f5c5ce85",
+      "property": "P19",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "9707d0069109e7d4276b4615f3f93f166a1b6ebb",
+       "snaks": {
+        "P143": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q8449",
+            "numeric-id": 8449
+           }
+          },
+          "hash": "e17507043402fe54ae6c4d65cc51f46cec987de9",
+          "property": "P143",
+          "snaktype": "value"
+         }
+        ],
+        "P4656": [
+         {
+          "datatype": "url",
+          "datavalue": {
+           "type": "string",
+           "value": "https://es.wikipedia.org/w/index.php?oldid=174199113"
+          },
+          "hash": "ebe9c1956c169d3f331b57a53776538b78daf281",
+          "property": "P4656",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P143",
+        "P4656"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
    "P20": [
     {
      "id": "Q5493526$93B67CD4-F223-4E64-B6A0-EA7F667E8615",
@@ -892737,8 +892797,8 @@
     "value": "Hårek av Tjøtta"
    }
   },
-  "lastrevid": 2557926758,
-  "modified": "2026-10-17T08:35:12Z",
+  "lastrevid": 2577809035,
+  "modified": "2026-12-04T17:50:26Z",
   "ns": 0,
   "pageid": 5255347,
   "sitelinks": {

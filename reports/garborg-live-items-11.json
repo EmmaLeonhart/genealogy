@@ -650101,6 +650101,27 @@
      ],
      "type": "statement"
     }
+   ],
+   "P735": [
+    {
+     "id": "Q142352907$F08EC905-F61B-4B18-B92E-E48FD3D1E03B",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q734578",
+        "numeric-id": 734578
+       }
+      },
+      "hash": "ba56da980a1115f846dd1e4d2f27aa699e2f2b7f",
+      "property": "P735",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "type": "statement"
+    }
    ]
   },
   "descriptions": {
@@ -650132,8 +650153,8 @@
     "value": "玛丽·普雷斯科特"
    }
   },
-  "lastrevid": 2576978739,
-  "modified": "2026-12-02T12:58:04Z",
+  "lastrevid": 2577861931,
+  "modified": "2026-12-04T21:07:07Z",
   "ns": 0,
   "pageid": 135987168,
   "sitelinks": {},
@@ -865791,6 +865812,66 @@
      "type": "statement"
     }
    ],
+   "P20": [
+    {
+     "id": "Q426907$CF9E633C-5DFC-487F-9DAA-FE78F159D202",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q90",
+        "numeric-id": 90
+       }
+      },
+      "hash": "b2af99b1abd130dacec4a9ee9d3b1dda38cd9528",
+      "property": "P20",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "238bf4320a8ef5cb800cec30a96daffb841fdc69",
+       "snaks": {
+        "P143": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q8449",
+            "numeric-id": 8449
+           }
+          },
+          "hash": "e17507043402fe54ae6c4d65cc51f46cec987de9",
+          "property": "P143",
+          "snaktype": "value"
+         }
+        ],
+        "P4656": [
+         {
+          "datatype": "url",
+          "datavalue": {
+           "type": "string",
+           "value": "https://es.wikipedia.org/w/index.php?oldid=170424720"
+          },
+          "hash": "785e190e319649bdf8fc2a2d49acbc92c5213c38",
+          "property": "P4656",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P143",
+        "P4656"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
    "P21": [
     {
      "id": "q426907$71382FB8-E972-45E4-8C34-80E239823790",
@@ -866573,8 +866654,8 @@
     "value": "Roger de Montgommery"
    }
   },
-  "lastrevid": 2553998240,
-  "modified": "2026-10-06T15:41:11Z",
+  "lastrevid": 2577867960,
+  "modified": "2026-12-04T21:23:22Z",
   "ns": 0,
   "pageid": 402919,
   "sitelinks": {

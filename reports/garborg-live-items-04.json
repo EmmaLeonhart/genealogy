@@ -816361,6 +816361,10 @@
     "language": "ca",
     "value": "emperador carolingi del 800 al 814"
    },
+   "co": {
+    "language": "co",
+    "value": "rè di i Franchi"
+   },
    "cs": {
     "language": "cs",
     "value": "franský král a římský císař"
@@ -817205,8 +817209,8 @@
     "value": "查理曼"
    }
   },
-  "lastrevid": 2577365130,
-  "modified": "2026-12-03T15:21:08Z",
+  "lastrevid": 2577788379,
+  "modified": "2026-12-04T16:53:45Z",
   "ns": 0,
   "pageid": 4031,
   "sitelinks": {
@@ -969599,6 +969603,66 @@
      "type": "statement"
     }
    ],
+   "P20": [
+    {
+     "id": "Q576388$C62BF477-EE71-4515-9C2C-AF607C9D588C",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q87",
+        "numeric-id": 87
+       }
+      },
+      "hash": "5b5ab82fd82db10d74fa9f1ffeb5c26d93bf4f8c",
+      "property": "P20",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "8f448bf8872f0680c7ec436cc7b50470bda5cdce",
+       "snaks": {
+        "P143": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q8449",
+            "numeric-id": 8449
+           }
+          },
+          "hash": "e17507043402fe54ae6c4d65cc51f46cec987de9",
+          "property": "P143",
+          "snaktype": "value"
+         }
+        ],
+        "P4656": [
+         {
+          "datatype": "url",
+          "datavalue": {
+           "type": "string",
+           "value": "https://es.wikipedia.org/w/index.php?oldid=172629341"
+          },
+          "hash": "b310749776d096d8cf1ad51b0e57235bfa2e302c",
+          "property": "P4656",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P143",
+        "P4656"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
    "P21": [
     {
      "id": "q576388$64D33815-3A8E-4334-9A79-27025DDCF9F2",
@@ -970824,8 +970888,8 @@
     "value": "馬科斯·安東尼·安提魯斯"
    }
   },
-  "lastrevid": 2554003442,
-  "modified": "2026-10-06T15:51:03Z",
+  "lastrevid": 2577836446,
+  "modified": "2026-12-04T19:29:02Z",
   "ns": 0,
   "pageid": 542085,
   "sitelinks": {

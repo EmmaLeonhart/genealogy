@@ -639617,6 +639617,49 @@
      "type": "statement"
     }
    ],
+   "P26": [
+    {
+     "id": "Q142340143$06C63D8A-1783-40C0-A039-F401682AA6B7",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142383657",
+        "numeric-id": 142383657
+       }
+      },
+      "hash": "9fad0d385958673af9f18b67f34e13631e2820d8",
+      "property": "P26",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "c4231f5688bd54d84eca286f5d4d4bdc56cdfddb",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000148776564470"
+          },
+          "hash": "c35f9fe3af395866897c3e81def1e3a4033d226e",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
    "P2600": [
     {
      "id": "Q142340143$39FC5071-AA7C-48E2-B53E-8F2D1CC45E56",
@@ -639793,6 +639836,47 @@
       }
      ],
      "type": "statement"
+    },
+    {
+     "id": "Q142340143$683BA0B8-F72C-40AC-9C32-E42D91A2CFA3",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142383713",
+        "numeric-id": 142383713
+       }
+      },
+      "hash": "86b20843ae431313f339c31464405d65d5b8e3d4",
+      "property": "P40",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "ca76a9c330bcdaa52f66e1144d6a01da8450bae5",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000148776599323"
+          },
+          "hash": "616ee20fad04fb055c8fad13e5ccb6594bfbf4f4",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600"
+       ]
+      }
+     ],
+     "type": "statement"
     }
    ],
    "P569": [
@@ -639943,8 +640027,8 @@
     "value": "伊丽莎白·穆恩"
    }
   },
-  "lastrevid": 2576978649,
-  "modified": "2026-12-02T12:57:40Z",
+  "lastrevid": 2577860600,
+  "modified": "2026-12-04T21:02:55Z",
   "ns": 0,
   "pageid": 135974300,
   "sitelinks": {},
@@ -1055130,6 +1055214,66 @@
      "type": "statement"
     }
    ],
+   "P19": [
+    {
+     "id": "Q6149119$8AA1EAC4-6BB2-4FC0-BD7C-D9B901E0317D",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q35505",
+        "numeric-id": 35505
+       }
+      },
+      "hash": "3748ae05e9384bdd64f0140f1859ea12f5c5ce85",
+      "property": "P19",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "82e705cce2ab9f809a1b2afd2eb6abe929ea6a57",
+       "snaks": {
+        "P143": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q8449",
+            "numeric-id": 8449
+           }
+          },
+          "hash": "e17507043402fe54ae6c4d65cc51f46cec987de9",
+          "property": "P143",
+          "snaktype": "value"
+         }
+        ],
+        "P4656": [
+         {
+          "datatype": "url",
+          "datavalue": {
+           "type": "string",
+           "value": "https://es.wikipedia.org/w/index.php?oldid=164085685"
+          },
+          "hash": "88d738ff053d9548e532b0e4c37bfe4a6b650445",
+          "property": "P4656",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P143",
+        "P4656"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
    "P21": [
     {
      "id": "Q6149119$21D7E756-1144-4FB9-A255-70D12613C02D",
@@ -1055858,8 +1056002,8 @@
     "value": "Tore på Steig"
    }
   },
-  "lastrevid": 2574073640,
-  "modified": "2026-11-23T15:22:44Z",
+  "lastrevid": 2577811778,
+  "modified": "2026-12-04T18:00:11Z",
   "ns": 0,
   "pageid": 5943627,
   "sitelinks": {
