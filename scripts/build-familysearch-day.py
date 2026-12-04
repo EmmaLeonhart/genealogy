@@ -713,7 +713,15 @@ def build(args):
             block.append(f"LAST\tP21\t{G.SEX[rec['sex']]}")
         # ⛔ NOT OPTIONAL, AND IT IS THE POINT. An item created without this cannot be joined
         # by anyone later, including the person doing the merge it exists for.
-        block.append(f'LAST\t{FS_PROP}\t"{fs}"')
+        # P1810 *subject named as* on it: the name FamilySearch gives the person, as the Cometan run wrote it and as
+        # fs_named_as does for live ids (Emma, 2026-10-01: every P2889 carries P1810; carried into the pipeline
+        # 2026-12-04 with the Cometan run's retirement). The record's own first name string, slashes dropped; never a
+        # marker name or "private".
+        fs_name = next((n for n, t in rec["names"] if not t), "") or next((n for n, _t in rec["names"]), "")
+        fs_name = " ".join(fs_name.replace("/", " ").split())
+        named = (f'\tP1810\t"{qs(fs_name)}"' if fs_name and "private" not in fs_name.casefold()
+                 and not G._carries_marker(re.sub(r"[-–]", " ", fs_name)) else "")
+        block.append(f'LAST\t{FS_PROP}\t"{fs}"{named}')
 
         ref = f'\tS{FS_PROP[1:]}\t"{fs}"'
         for prop, raw in (("P569", rec["birth_date"]), ("P570", rec["death_date"])):
