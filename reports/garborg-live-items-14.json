@@ -843745,9 +843745,9 @@
      "type": "statement"
     }
    ],
-   "P410": [
+   "P39": [
     {
-     "id": "Q357534$08ebf494-5271-4653-b485-37a74ff20a6d",
+     "id": "Q357534$E0CD3443-C1D8-452C-B45C-A991A5CD8635",
      "mainsnak": {
       "datatype": "wikibase-item",
       "datavalue": {
@@ -843758,10 +843758,34 @@
         "numeric-id": 474485
        }
       },
-      "hash": "7343640bfc7ce2c4d1dc1832c84c3a5e227c82a1",
-      "property": "P410",
+      "hash": "d39cbef4306c0b326ac10e81621a433586905acb",
+      "property": "P39",
       "snaktype": "value"
      },
+     "qualifiers": {
+      "P580": [
+       {
+        "datatype": "time",
+        "datavalue": {
+         "type": "time",
+         "value": {
+          "after": 0,
+          "before": 0,
+          "calendarmodel": "http://www.wikidata.org/entity/Q1985786",
+          "precision": 11,
+          "time": "+1422-01-22T00:00:00Z",
+          "timezone": 0
+         }
+        },
+        "hash": "424ff5cb33879816cd31a709041dbd2c0a4289f9",
+        "property": "P580",
+        "snaktype": "value"
+       }
+      ]
+     },
+     "qualifiers-order": [
+      "P580"
+     ],
      "rank": "normal",
      "references": [
       {
@@ -843786,6 +843810,121 @@
        },
        "snaks-order": [
         "P143"
+       ]
+      },
+      {
+       "hash": "4a5290133210b33e5a2fa37e914deaf204cee655",
+       "snaks": {
+        "P1476": [
+         {
+          "datatype": "monolingualtext",
+          "datavalue": {
+           "type": "monolingualtext",
+           "value": {
+            "language": "fr",
+            "text": "Chronologie historique-militaire"
+           }
+          },
+          "hash": "366b2167ade3b9cf31825cdf865e88ffe912d9ad",
+          "property": "P1476",
+          "snaktype": "value"
+         }
+        ],
+        "P2093": [
+         {
+          "datatype": "string",
+          "datavalue": {
+           "type": "string",
+           "value": "Pinard"
+          },
+          "hash": "f29d20dd31971d150722269cd616a1c47856b9a6",
+          "property": "P2093",
+          "snaktype": "value"
+         }
+        ],
+        "P304": [
+         {
+          "datatype": "string",
+          "datavalue": {
+           "type": "string",
+           "value": "154"
+          },
+          "hash": "5958914f046ff3363ec9026a0ce4fd24f119ec1c",
+          "property": "P304",
+          "snaktype": "value"
+         }
+        ],
+        "P478": [
+         {
+          "datatype": "string",
+          "datavalue": {
+           "type": "string",
+           "value": "2"
+          },
+          "hash": "522a08382daf6f926dfd78957e821993763296c8",
+          "property": "P478",
+          "snaktype": "value"
+         }
+        ],
+        "P577": [
+         {
+          "datatype": "time",
+          "datavalue": {
+           "type": "time",
+           "value": {
+            "after": 0,
+            "before": 0,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+            "precision": 9,
+            "time": "+1760-00-00T00:00:00Z",
+            "timezone": 0
+           }
+          },
+          "hash": "3f0b5e5cf8ee3ef06cf6c994fef8f1c8999ce483",
+          "property": "P577",
+          "snaktype": "value"
+         }
+        ],
+        "P813": [
+         {
+          "datatype": "time",
+          "datavalue": {
+           "type": "time",
+           "value": {
+            "after": 0,
+            "before": 0,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+            "precision": 11,
+            "time": "+2026-12-03T00:00:00Z",
+            "timezone": 0
+           }
+          },
+          "hash": "f808e79e4acdb609ad474d9b083b905c64915341",
+          "property": "P813",
+          "snaktype": "value"
+         }
+        ],
+        "P854": [
+         {
+          "datatype": "url",
+          "datavalue": {
+           "type": "string",
+           "value": "https://gallica.bnf.fr/ark:/12148/bpt6k123001v/f164.item"
+          },
+          "hash": "a953201db62bed42eb6f881e3deca78eec8fee25",
+          "property": "P854",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P1476",
+        "P2093",
+        "P478",
+        "P304",
+        "P577",
+        "P854",
+        "P813"
        ]
       }
      ],
@@ -844401,8 +844540,8 @@
     "value": "Antoine de Vergy"
    }
   },
-  "lastrevid": 2553784728,
-  "modified": "2026-10-06T05:59:02Z",
+  "lastrevid": 2577355985,
+  "modified": "2026-12-03T14:53:03Z",
   "ns": 0,
   "pageid": 341076,
   "sitelinks": {
@@ -860566,6 +860705,25 @@
      ],
      "rank": "normal",
      "type": "statement"
+    },
+    {
+     "id": "Q3717838$ED140D36-322C-41B0-8EF9-1FFF8DA14DE1",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q62026110",
+        "numeric-id": 62026110
+       }
+      },
+      "hash": "78fccade3b4f6328a8b47717fd7a983e661b0471",
+      "property": "P1343",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "type": "statement"
     }
    ],
    "P13591": [
@@ -861909,8 +862067,8 @@
     "value": "Æbbe of Coldingham"
    }
   },
-  "lastrevid": 2576724368,
-  "modified": "2026-12-01T17:21:31Z",
+  "lastrevid": 2577566032,
+  "modified": "2026-12-04T02:23:31Z",
   "ns": 0,
   "pageid": 3543577,
   "sitelinks": {

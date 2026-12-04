@@ -768545,6 +768545,10 @@
     "language": "fa",
     "value": "سیاست‌مدار سوئدی"
    },
+   "fi": {
+    "language": "fi",
+    "value": "ruotsalainen sotamarsalkka"
+   },
    "nb": {
     "language": "nb",
     "value": "svensk feltmarskalk og guvernør"
@@ -768669,8 +768673,8 @@
     "value": "西蒙·古倫德·海姆費爾特"
    }
   },
-  "lastrevid": 2571865031,
-  "modified": "2026-11-19T06:09:42Z",
+  "lastrevid": 2577504550,
+  "modified": "2026-12-03T22:30:53Z",
   "ns": 0,
   "pageid": 2993097,
   "sitelinks": {
@@ -786444,6 +786448,66 @@
      "type": "statement"
     }
    ],
+   "P20": [
+    {
+     "id": "Q3175596$37618B39-1ABD-441C-95E8-45BFCF81495C",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q473977",
+        "numeric-id": 473977
+       }
+      },
+      "hash": "dd69680671fb753bcc2e2f0fa83f32e83d346be0",
+      "property": "P20",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "914b042fb483610f4416f8d651700e955528b706",
+       "snaks": {
+        "P143": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q8447",
+            "numeric-id": 8447
+           }
+          },
+          "hash": "f30cbd35620c4ea6d0633aaf0210a8916130469b",
+          "property": "P143",
+          "snaktype": "value"
+         }
+        ],
+        "P4656": [
+         {
+          "datatype": "url",
+          "datavalue": {
+           "type": "string",
+           "value": "https://fr.wikipedia.org/w/index.php?oldid=236852645"
+          },
+          "hash": "ebb707848da4387bfa5b726047558440350d11e8",
+          "property": "P4656",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P143",
+        "P4656"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
    "P21": [
     {
      "id": "Q3175596$B2DA99D7-2850-4BB3-AEC0-871DA742D643",
@@ -787668,8 +787732,8 @@
     "value": "蒙米拉伊的让"
    }
   },
-  "lastrevid": 2575029564,
-  "modified": "2026-11-26T04:49:21Z",
+  "lastrevid": 2577285999,
+  "modified": "2026-12-03T10:56:05Z",
   "ns": 0,
   "pageid": 3033386,
   "sitelinks": {
@@ -827728,6 +827792,66 @@
      "type": "statement"
     }
    ],
+   "P20": [
+    {
+     "id": "Q3738508$BCCFA0FD-B8AE-4F17-B00B-987ECEE99B0E",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q35484",
+        "numeric-id": 35484
+       }
+      },
+      "hash": "1f3a725b5bf5e6699b5036e8182c2f66f28297ab",
+      "property": "P20",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "bfdb8674262c34dd3f89fb48e4e962954b14fce1",
+       "snaks": {
+        "P143": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q8447",
+            "numeric-id": 8447
+           }
+          },
+          "hash": "f30cbd35620c4ea6d0633aaf0210a8916130469b",
+          "property": "P143",
+          "snaktype": "value"
+         }
+        ],
+        "P4656": [
+         {
+          "datatype": "url",
+          "datavalue": {
+           "type": "string",
+           "value": "https://fr.wikipedia.org/w/index.php?oldid=219209421"
+          },
+          "hash": "bb48e8eb3307925433881d30606a943acecc4619",
+          "property": "P4656",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P143",
+        "P4656"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
    "P21": [
     {
      "id": "q3738508$72ed41be-475b-82fa-97b1-8052a6991204",
@@ -828647,8 +828771,8 @@
     "value": "Fakhitah bint Abi Talib"
    }
   },
-  "lastrevid": 2575462999,
-  "modified": "2026-11-27T11:05:05Z",
+  "lastrevid": 2577292730,
+  "modified": "2026-12-03T11:20:50Z",
   "ns": 0,
   "pageid": 3563891,
   "sitelinks": {
@@ -837035,6 +837159,10 @@
    "pl": {
     "language": "pl",
     "value": "władca Egiptu"
+   },
+   "tr": {
+    "language": "tr",
+    "value": "Mısır firavunu"
    }
   },
   "id": "Q39996",
@@ -837223,6 +837351,10 @@
     "language": "tl",
     "value": "Ptolomeo XI Alejandro II"
    },
+   "tr": {
+    "language": "tr",
+    "value": "XI. Ptolemaios"
+   },
    "uk": {
     "language": "uk",
     "value": "Птолемей XI Александр"
@@ -837240,8 +837372,8 @@
     "value": "托勒密十一世"
    }
   },
-  "lastrevid": 2569154157,
-  "modified": "2026-11-14T11:05:23Z",
+  "lastrevid": 2577324050,
+  "modified": "2026-12-03T13:09:26Z",
   "ns": 0,
   "pageid": 42353,
   "sitelinks": {
@@ -837439,6 +837571,11 @@
     "badges": [],
     "site": "tlwiki",
     "title": "Ptolomeo XI Alejandro II"
+   },
+   "trwiki": {
+    "badges": [],
+    "site": "trwiki",
+    "title": "XI. Ptolemaios"
    },
    "ukwiki": {
     "badges": [],
@@ -1011395,6 +1011532,66 @@
      "type": "statement"
     }
    ],
+   "P20": [
+    {
+     "id": "Q7420$72A69928-A5F4-4831-AF45-E8DD0EA06A28",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q187136",
+        "numeric-id": 187136
+       }
+      },
+      "hash": "42282f8446b8ec6f9f606de577ce86652648e4cb",
+      "property": "P20",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "84a36859ebeeffbee2f2e4aa3bda50e793126a20",
+       "snaks": {
+        "P143": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q8447",
+            "numeric-id": 8447
+           }
+          },
+          "hash": "f30cbd35620c4ea6d0633aaf0210a8916130469b",
+          "property": "P143",
+          "snaktype": "value"
+         }
+        ],
+        "P4656": [
+         {
+          "datatype": "url",
+          "datavalue": {
+           "type": "string",
+           "value": "https://fr.wikipedia.org/w/index.php?oldid=238646655"
+          },
+          "hash": "abc8f1e10be666644600f87ce8cc049a825a8a38",
+          "property": "P4656",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P143",
+        "P4656"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
    "P21": [
     {
      "id": "q7420$14B19BF8-1BEA-41F3-9FAC-0E41AD832EFD",
@@ -1012530,8 +1012727,8 @@
     "value": "隋恭帝"
    }
   },
-  "lastrevid": 2575876254,
-  "modified": "2026-11-28T20:37:49Z",
+  "lastrevid": 2577305630,
+  "modified": "2026-12-03T12:08:20Z",
   "ns": 0,
   "pageid": 8647,
   "sitelinks": {

@@ -696799,6 +696799,67 @@
       }
      ],
      "type": "statement"
+    },
+    {
+     "id": "Q185832$31b76068-4950-1eed-807b-7a8b3452aa0c",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q2982835",
+        "numeric-id": 2982835
+       }
+      },
+      "hash": "97ef62671ef704351b4292832746191b3ef3184c",
+      "property": "P6379",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "dd3e88c91cac75de72c5b6f570f68e557ad453aa",
+       "snaks": {
+        "P813": [
+         {
+          "datatype": "time",
+          "datavalue": {
+           "type": "time",
+           "value": {
+            "after": 0,
+            "before": 0,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+            "precision": 11,
+            "time": "+2026-12-03T00:00:00Z",
+            "timezone": 0
+           }
+          },
+          "hash": "f808e79e4acdb609ad474d9b083b905c64915341",
+          "property": "P813",
+          "snaktype": "value"
+         }
+        ],
+        "P854": [
+         {
+          "datatype": "url",
+          "datavalue": {
+           "type": "string",
+           "value": "https://www.unesco.org/en/memory-world/emanuel-swedenborg-collection"
+          },
+          "hash": "c8e842423b1481d7b72c79010277f6c367079b11",
+          "property": "P854",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P854",
+        "P813"
+       ]
+      }
+     ],
+     "type": "statement"
     }
    ],
    "P6385": [
@@ -699542,8 +699603,8 @@
     "value": "伊曼紐·斯威登堡"
    }
   },
-  "lastrevid": 2576609229,
-  "modified": "2026-12-01T09:53:17Z",
+  "lastrevid": 2577374816,
+  "modified": "2026-12-03T15:51:22Z",
   "ns": 0,
   "pageid": 184644,
   "sitelinks": {
@@ -949900,6 +949961,10 @@
     "language": "en",
     "value": "Duke of Bohemia"
    },
+   "fa": {
+    "language": "fa",
+    "value": "از اعضای دودمان پرژمیسل، از سال ۹۱۵ تا زمان مرگش در سال ۹۲۱ دوک بوهم بود"
+   },
    "he": {
     "language": "he",
     "value": "דוכס בוהמיה משושלת פשמיסל ואביו של הקדוש ואצלב"
@@ -949990,6 +950055,10 @@
    "es": {
     "language": "es",
     "value": "Bratislao I de Bohemia"
+   },
+   "fa": {
+    "language": "fa",
+    "value": "وراتیسلاو اول، دوک بوهم"
    },
    "fr": {
     "language": "fr",
@@ -950104,8 +950173,8 @@
     "value": "弗拉季斯拉夫一世"
    }
   },
-  "lastrevid": 2548906443,
-  "modified": "2026-09-23T19:57:25Z",
+  "lastrevid": 2577424249,
+  "modified": "2026-12-03T18:25:45Z",
   "ns": 0,
   "pageid": 520750,
   "sitelinks": {
@@ -950160,6 +950229,11 @@
     "badges": [],
     "site": "eswiki",
     "title": "Bratislao I de Bohemia"
+   },
+   "fawiki": {
+    "badges": [],
+    "site": "fawiki",
+    "title": "وراتیسلاو اول، دوک بوهم"
    },
    "frwiki": {
     "badges": [],
@@ -1012327,6 +1012401,66 @@
      "type": "statement"
     }
    ],
+   "P20": [
+    {
+     "id": "Q6069928$ECC48914-6DF2-4FA6-BE4A-4551D7DC5B05",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q5783",
+        "numeric-id": 5783
+       }
+      },
+      "hash": "7773f9e20241921abdbc70584025416fb350ffaf",
+      "property": "P20",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "8e61a92ae82ae84afc58c9336ed9869ca9fd3d79",
+       "snaks": {
+        "P143": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q8447",
+            "numeric-id": 8447
+           }
+          },
+          "hash": "f30cbd35620c4ea6d0633aaf0210a8916130469b",
+          "property": "P143",
+          "snaktype": "value"
+         }
+        ],
+        "P4656": [
+         {
+          "datatype": "url",
+          "datavalue": {
+           "type": "string",
+           "value": "https://fr.wikipedia.org/w/index.php?oldid=235659177"
+          },
+          "hash": "82e5721baf9725875bd5e409abfb24de8b563222",
+          "property": "P4656",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P143",
+        "P4656"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
    "P21": [
     {
      "id": "Q6069928$4BEE27B3-5F0C-4F65-8ADE-82FF22E5FE82",
@@ -1013003,8 +1013137,8 @@
     "value": "彼得·雷蒙迪"
    }
   },
-  "lastrevid": 2555620110,
-  "modified": "2026-10-10T15:16:08Z",
+  "lastrevid": 2577300248,
+  "modified": "2026-12-03T11:48:40Z",
   "ns": 0,
   "pageid": 5857628,
   "sitelinks": {

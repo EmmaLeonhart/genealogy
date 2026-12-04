@@ -741985,6 +741985,63 @@
        "snaks-order": [
         "P248"
        ]
+      },
+      {
+       "hash": "2cd3333f84915075a885864863adba06d67da669",
+       "snaks": {
+        "P13226": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "2260"
+          },
+          "hash": "ea3ee71e3a9db2fa1c8dd691b28d24f1fb756ac1",
+          "property": "P13226",
+          "snaktype": "value"
+         }
+        ],
+        "P248": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q14564246",
+            "numeric-id": 14564246
+           }
+          },
+          "hash": "612148da5082fd8eb3e3c72c17690726b09c4279",
+          "property": "P248",
+          "snaktype": "value"
+         }
+        ],
+        "P813": [
+         {
+          "datatype": "time",
+          "datavalue": {
+           "type": "time",
+           "value": {
+            "after": 0,
+            "before": 0,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+            "precision": 11,
+            "time": "+2026-12-04T00:00:00Z",
+            "timezone": 0
+           }
+          },
+          "hash": "7bb78464c90fcbae8be5f94b4d704b97dd6228a4",
+          "property": "P813",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P248",
+        "P13226",
+        "P813"
+       ]
       }
      ],
      "type": "statement"
@@ -743618,6 +743675,65 @@
       "snaktype": "value"
      },
      "rank": "normal",
+     "references": [
+      {
+       "hash": "2cd3333f84915075a885864863adba06d67da669",
+       "snaks": {
+        "P13226": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "2260"
+          },
+          "hash": "ea3ee71e3a9db2fa1c8dd691b28d24f1fb756ac1",
+          "property": "P13226",
+          "snaktype": "value"
+         }
+        ],
+        "P248": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q14564246",
+            "numeric-id": 14564246
+           }
+          },
+          "hash": "612148da5082fd8eb3e3c72c17690726b09c4279",
+          "property": "P248",
+          "snaktype": "value"
+         }
+        ],
+        "P813": [
+         {
+          "datatype": "time",
+          "datavalue": {
+           "type": "time",
+           "value": {
+            "after": 0,
+            "before": 0,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+            "precision": 11,
+            "time": "+2026-12-04T00:00:00Z",
+            "timezone": 0
+           }
+          },
+          "hash": "7bb78464c90fcbae8be5f94b4d704b97dd6228a4",
+          "property": "P813",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P248",
+        "P13226",
+        "P813"
+       ]
+      }
+     ],
      "type": "statement"
     }
    ],
@@ -744216,8 +744332,8 @@
     "value": "海因里希二世 (拿騷-拜爾施泰因)"
    }
   },
-  "lastrevid": 2546370942,
-  "modified": "2026-09-15T20:55:55Z",
+  "lastrevid": 2577536773,
+  "modified": "2026-12-04T00:29:06Z",
   "ns": 0,
   "pageid": 2177074,
   "sitelinks": {
@@ -885987,6 +886103,45 @@
       "snaktype": "value"
      },
      "rank": "normal",
+     "references": [
+      {
+       "hash": "e1355d1dbd2f6da3e646ce778a4498165cf805d3",
+       "snaks": {
+        "P248": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q13419312",
+            "numeric-id": 13419312
+           }
+          },
+          "hash": "6c5200032612ac24e864bce84ac2f1c729591d54",
+          "property": "P248",
+          "snaktype": "value"
+         }
+        ],
+        "P854": [
+         {
+          "datatype": "url",
+          "datavalue": {
+           "type": "string",
+           "value": "https://fmg.ac/Projects/MedLands/burgkmontb.htm#RichardIIMontfaucondied1162"
+          },
+          "hash": "9bbe2ae2f331741107e890895b9f25fd9bd70d17",
+          "property": "P854",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P248",
+        "P854"
+       ]
+      }
+     ],
      "type": "statement"
     }
    ],
@@ -886008,6 +886163,45 @@
       "snaktype": "value"
      },
      "rank": "normal",
+     "references": [
+      {
+       "hash": "e1355d1dbd2f6da3e646ce778a4498165cf805d3",
+       "snaks": {
+        "P248": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q13419312",
+            "numeric-id": 13419312
+           }
+          },
+          "hash": "6c5200032612ac24e864bce84ac2f1c729591d54",
+          "property": "P248",
+          "snaktype": "value"
+         }
+        ],
+        "P854": [
+         {
+          "datatype": "url",
+          "datavalue": {
+           "type": "string",
+           "value": "https://fmg.ac/Projects/MedLands/burgkmontb.htm#RichardIIMontfaucondied1162"
+          },
+          "hash": "9bbe2ae2f331741107e890895b9f25fd9bd70d17",
+          "property": "P854",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P248",
+        "P854"
+       ]
+      }
+     ],
      "type": "statement"
     }
    ],
@@ -886192,6 +886386,124 @@
      "type": "statement"
     }
    ],
+   "P3373": [
+    {
+     "id": "Q451904$58f149c1-41ec-8a67-d80b-203a58690f2b",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q1223832",
+        "numeric-id": 1223832
+       }
+      },
+      "hash": "fee684a85fc369b711d1d736f1edfbb1fc0f693a",
+      "property": "P3373",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "e1355d1dbd2f6da3e646ce778a4498165cf805d3",
+       "snaks": {
+        "P248": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q13419312",
+            "numeric-id": 13419312
+           }
+          },
+          "hash": "6c5200032612ac24e864bce84ac2f1c729591d54",
+          "property": "P248",
+          "snaktype": "value"
+         }
+        ],
+        "P854": [
+         {
+          "datatype": "url",
+          "datavalue": {
+           "type": "string",
+           "value": "https://fmg.ac/Projects/MedLands/burgkmontb.htm#RichardIIMontfaucondied1162"
+          },
+          "hash": "9bbe2ae2f331741107e890895b9f25fd9bd70d17",
+          "property": "P854",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P248",
+        "P854"
+       ]
+      }
+     ],
+     "type": "statement"
+    },
+    {
+     "id": "Q451904$30106b78-4a6a-79ed-2c18-e4da905c2bc7",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q116031108",
+        "numeric-id": 116031108
+       }
+      },
+      "hash": "45dcea4718367e74ab1e3516af9c1a1600058681",
+      "property": "P3373",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "e1355d1dbd2f6da3e646ce778a4498165cf805d3",
+       "snaks": {
+        "P248": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q13419312",
+            "numeric-id": 13419312
+           }
+          },
+          "hash": "6c5200032612ac24e864bce84ac2f1c729591d54",
+          "property": "P248",
+          "snaktype": "value"
+         }
+        ],
+        "P854": [
+         {
+          "datatype": "url",
+          "datavalue": {
+           "type": "string",
+           "value": "https://fmg.ac/Projects/MedLands/burgkmontb.htm#RichardIIMontfaucondied1162"
+          },
+          "hash": "9bbe2ae2f331741107e890895b9f25fd9bd70d17",
+          "property": "P854",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P248",
+        "P854"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
    "P40": [
     {
      "id": "q451904$36204DF4-DC1E-4F9F-9E5E-E108D4DEF1E2",
@@ -886292,42 +886604,10 @@
      "id": "Q451904$16D81B00-30F2-487C-980E-4520042592E1",
      "mainsnak": {
       "datatype": "time",
-      "datavalue": {
-       "type": "time",
-       "value": {
-        "after": 0,
-        "before": 0,
-        "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
-        "precision": 9,
-        "time": "+1130-01-01T00:00:00Z",
-        "timezone": 0
-       }
-      },
-      "hash": "9b33a50ccb9edb4601d1132e4b28b15c7f5546c3",
+      "hash": "106ae1709778d107bb140cc83cfae29cd126b470",
       "property": "P569",
-      "snaktype": "value"
+      "snaktype": "somevalue"
      },
-     "qualifiers": {
-      "P31": [
-       {
-        "datatype": "wikibase-item",
-        "datavalue": {
-         "type": "wikibase-entityid",
-         "value": {
-          "entity-type": "item",
-          "id": "Q26961029",
-          "numeric-id": 26961029
-         }
-        },
-        "hash": "d5ac6d02e7a8948b72184d9e39cf10acbc5e61ed",
-        "property": "P31",
-        "snaktype": "value"
-       }
-      ]
-     },
-     "qualifiers-order": [
-      "P31"
-     ],
      "rank": "normal",
      "type": "statement"
     }
@@ -886355,27 +886635,40 @@
      "rank": "normal",
      "references": [
       {
-       "hash": "fa278ebfc458360e5aed63d5058cca83c46134f1",
+       "hash": "e1355d1dbd2f6da3e646ce778a4498165cf805d3",
        "snaks": {
-        "P143": [
+        "P248": [
          {
           "datatype": "wikibase-item",
           "datavalue": {
            "type": "wikibase-entityid",
            "value": {
             "entity-type": "item",
-            "id": "Q328",
-            "numeric-id": 328
+            "id": "Q13419312",
+            "numeric-id": 13419312
            }
           },
-          "hash": "e4f6d9441d0600513c4533c672b5ab472dc73694",
-          "property": "P143",
+          "hash": "6c5200032612ac24e864bce84ac2f1c729591d54",
+          "property": "P248",
+          "snaktype": "value"
+         }
+        ],
+        "P854": [
+         {
+          "datatype": "url",
+          "datavalue": {
+           "type": "string",
+           "value": "https://fmg.ac/Projects/MedLands/burgkmontb.htm#RichardIIMontfaucondied1162"
+          },
+          "hash": "9bbe2ae2f331741107e890895b9f25fd9bd70d17",
+          "property": "P854",
           "snaktype": "value"
          }
         ]
        },
        "snaks-order": [
-        "P143"
+        "P248",
+        "P854"
        ]
       }
      ],
@@ -886627,8 +886920,8 @@
     "value": "Amadeus II of Montfaucon"
    }
   },
-  "lastrevid": 2554084957,
-  "modified": "2026-10-06T18:24:06Z",
+  "lastrevid": 2577217246,
+  "modified": "2026-12-03T06:50:15Z",
   "ns": 0,
   "pageid": 426405,
   "sitelinks": {

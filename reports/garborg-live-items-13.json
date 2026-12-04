@@ -850380,6 +850380,66 @@
      "type": "statement"
     }
    ],
+   "P19": [
+    {
+     "id": "Q269085$DC1C5004-B469-4954-A5F8-EF06FF8F263B",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q3323",
+        "numeric-id": 3323
+       }
+      },
+      "hash": "2aad3cdc089740715795f8922dd527b25326ac41",
+      "property": "P19",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "cfcecb5b2575e0286f822013221f5b027bbed253",
+       "snaks": {
+        "P143": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q8447",
+            "numeric-id": 8447
+           }
+          },
+          "hash": "f30cbd35620c4ea6d0633aaf0210a8916130469b",
+          "property": "P143",
+          "snaktype": "value"
+         }
+        ],
+        "P4656": [
+         {
+          "datatype": "url",
+          "datavalue": {
+           "type": "string",
+           "value": "https://fr.wikipedia.org/w/index.php?oldid=230904394"
+          },
+          "hash": "604d8c4b17cda4674c03978fec7768114c7e1253",
+          "property": "P4656",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P143",
+        "P4656"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
    "P20": [
     {
      "id": "Q269085$E975B33E-337D-4447-A531-945CB000EB75",
@@ -852389,8 +852449,8 @@
     "value": "伊贾斯拉夫二世·姆斯季斯拉维奇"
    }
   },
-  "lastrevid": 2569189738,
-  "modified": "2026-11-14T12:48:14Z",
+  "lastrevid": 2577276309,
+  "modified": "2026-12-03T10:21:03Z",
   "ns": 0,
   "pageid": 260569,
   "sitelinks": {
@@ -853811,6 +853871,89 @@
      "type": "statement"
     }
    ],
+   "P570": [
+    {
+     "id": "Q26970861$143BDA43-454C-4743-B3E7-348CED5320D7",
+     "mainsnak": {
+      "datatype": "time",
+      "datavalue": {
+       "type": "time",
+       "value": {
+        "after": 0,
+        "before": 0,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985786",
+        "precision": 9,
+        "time": "+1160-00-00T00:00:00Z",
+        "timezone": 0
+       }
+      },
+      "hash": "33053d1eb30cd5e618751bcac7142b9a3981b1dc",
+      "property": "P570",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "dbafb8c3fadaeebc9162f7b78ba4a2c63729fd24",
+       "snaks": {
+        "P248": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q136450325",
+            "numeric-id": 136450325
+           }
+          },
+          "hash": "69299389a9d996309dfd0fc9baab81dcff51212f",
+          "property": "P248",
+          "snaktype": "value"
+         }
+        ],
+        "P813": [
+         {
+          "datatype": "time",
+          "datavalue": {
+           "type": "time",
+           "value": {
+            "after": 0,
+            "before": 0,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+            "precision": 11,
+            "time": "+2026-12-03T00:00:00Z",
+            "timezone": 0
+           }
+          },
+          "hash": "f808e79e4acdb609ad474d9b083b905c64915341",
+          "property": "P813",
+          "snaktype": "value"
+         }
+        ],
+        "P8313": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "Hallkel_Huk"
+          },
+          "hash": "2d39d4bb0000165a0b6bf13771600f1d3f98218c",
+          "property": "P8313",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P248",
+        "P8313",
+        "P813"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
    "P735": [
     {
      "id": "Q26970861$90f3cadc-4e90-ba64-db33-ca299b893ae9",
@@ -853902,8 +854045,8 @@
     "value": "Hallkjell Huk"
    }
   },
-  "lastrevid": 2552104429,
-  "modified": "2026-10-02T09:41:37Z",
+  "lastrevid": 2577205246,
+  "modified": "2026-12-03T06:03:33Z",
   "ns": 0,
   "pageid": 28857304,
   "sitelinks": {},
@@ -941637,6 +941780,66 @@
      "type": "statement"
     }
    ],
+   "P20": [
+    {
+     "id": "Q4495341$5DFFB35B-3BB5-4ED9-A871-E100503EF78A",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q42617191",
+        "numeric-id": 42617191
+       }
+      },
+      "hash": "e04df79babc075b633dc589e91ffb9d2b20060aa",
+      "property": "P20",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "642c403502e170eaafdd7e6ec5c4086bd1d28f3f",
+       "snaks": {
+        "P143": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q8447",
+            "numeric-id": 8447
+           }
+          },
+          "hash": "f30cbd35620c4ea6d0633aaf0210a8916130469b",
+          "property": "P143",
+          "snaktype": "value"
+         }
+        ],
+        "P4656": [
+         {
+          "datatype": "url",
+          "datavalue": {
+           "type": "string",
+           "value": "https://fr.wikipedia.org/w/index.php?oldid=235140375"
+          },
+          "hash": "748b78a3eb8a4a0af266c82ab36285aead65ec9c",
+          "property": "P4656",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P143",
+        "P4656"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
    "P21": [
     {
      "id": "q4495341$BD36859B-566D-4224-AFD6-0668B5850CB7",
@@ -942705,8 +942908,8 @@
     "value": "Humphrey, 2nd Earl of Buckingham"
    }
   },
-  "lastrevid": 2543637842,
-  "modified": "2026-09-11T00:52:30Z",
+  "lastrevid": 2577293954,
+  "modified": "2026-12-03T11:25:42Z",
   "ns": 0,
   "pageid": 4290927,
   "sitelinks": {
@@ -971211,6 +971414,63 @@
        "snaks-order": [
         "P248"
        ]
+      },
+      {
+       "hash": "f049c7d9d9e8a0ffaca04643be396cf440fd83c1",
+       "snaks": {
+        "P13226": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "2253"
+          },
+          "hash": "a188d2e169931aea6f2b0c88dbaf428f2ebd45be",
+          "property": "P13226",
+          "snaktype": "value"
+         }
+        ],
+        "P248": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q14564246",
+            "numeric-id": 14564246
+           }
+          },
+          "hash": "612148da5082fd8eb3e3c72c17690726b09c4279",
+          "property": "P248",
+          "snaktype": "value"
+         }
+        ],
+        "P813": [
+         {
+          "datatype": "time",
+          "datavalue": {
+           "type": "time",
+           "value": {
+            "after": 0,
+            "before": 0,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+            "precision": 11,
+            "time": "+2026-12-04T00:00:00Z",
+            "timezone": 0
+           }
+          },
+          "hash": "7bb78464c90fcbae8be5f94b4d704b97dd6228a4",
+          "property": "P813",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P248",
+        "P13226",
+        "P813"
+       ]
       }
      ],
      "type": "statement"
@@ -971870,6 +972130,63 @@
        "snaks-order": [
         "P248"
        ]
+      },
+      {
+       "hash": "f049c7d9d9e8a0ffaca04643be396cf440fd83c1",
+       "snaks": {
+        "P13226": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "2253"
+          },
+          "hash": "a188d2e169931aea6f2b0c88dbaf428f2ebd45be",
+          "property": "P13226",
+          "snaktype": "value"
+         }
+        ],
+        "P248": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q14564246",
+            "numeric-id": 14564246
+           }
+          },
+          "hash": "612148da5082fd8eb3e3c72c17690726b09c4279",
+          "property": "P248",
+          "snaktype": "value"
+         }
+        ],
+        "P813": [
+         {
+          "datatype": "time",
+          "datavalue": {
+           "type": "time",
+           "value": {
+            "after": 0,
+            "before": 0,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+            "precision": 11,
+            "time": "+2026-12-04T00:00:00Z",
+            "timezone": 0
+           }
+          },
+          "hash": "7bb78464c90fcbae8be5f94b4d704b97dd6228a4",
+          "property": "P813",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P248",
+        "P13226",
+        "P813"
+       ]
       }
      ],
      "type": "statement"
@@ -972010,6 +972327,63 @@
        },
        "snaks-order": [
         "P248"
+       ]
+      },
+      {
+       "hash": "f049c7d9d9e8a0ffaca04643be396cf440fd83c1",
+       "snaks": {
+        "P13226": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "2253"
+          },
+          "hash": "a188d2e169931aea6f2b0c88dbaf428f2ebd45be",
+          "property": "P13226",
+          "snaktype": "value"
+         }
+        ],
+        "P248": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q14564246",
+            "numeric-id": 14564246
+           }
+          },
+          "hash": "612148da5082fd8eb3e3c72c17690726b09c4279",
+          "property": "P248",
+          "snaktype": "value"
+         }
+        ],
+        "P813": [
+         {
+          "datatype": "time",
+          "datavalue": {
+           "type": "time",
+           "value": {
+            "after": 0,
+            "before": 0,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+            "precision": 11,
+            "time": "+2026-12-04T00:00:00Z",
+            "timezone": 0
+           }
+          },
+          "hash": "7bb78464c90fcbae8be5f94b4d704b97dd6228a4",
+          "property": "P813",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P248",
+        "P13226",
+        "P813"
        ]
       }
      ],
@@ -972903,6 +973277,63 @@
        },
        "snaks-order": [
         "P248"
+       ]
+      },
+      {
+       "hash": "f049c7d9d9e8a0ffaca04643be396cf440fd83c1",
+       "snaks": {
+        "P13226": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "2253"
+          },
+          "hash": "a188d2e169931aea6f2b0c88dbaf428f2ebd45be",
+          "property": "P13226",
+          "snaktype": "value"
+         }
+        ],
+        "P248": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q14564246",
+            "numeric-id": 14564246
+           }
+          },
+          "hash": "612148da5082fd8eb3e3c72c17690726b09c4279",
+          "property": "P248",
+          "snaktype": "value"
+         }
+        ],
+        "P813": [
+         {
+          "datatype": "time",
+          "datavalue": {
+           "type": "time",
+           "value": {
+            "after": 0,
+            "before": 0,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+            "precision": 11,
+            "time": "+2026-12-04T00:00:00Z",
+            "timezone": 0
+           }
+          },
+          "hash": "7bb78464c90fcbae8be5f94b4d704b97dd6228a4",
+          "property": "P813",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P248",
+        "P13226",
+        "P813"
        ]
       }
      ],
@@ -975034,8 +975465,8 @@
     "value": "奧托一世"
    }
   },
-  "lastrevid": 2575676999,
-  "modified": "2026-11-28T04:13:30Z",
+  "lastrevid": 2577535585,
+  "modified": "2026-12-04T00:25:14Z",
   "ns": 0,
   "pageid": 436226,
   "sitelinks": {

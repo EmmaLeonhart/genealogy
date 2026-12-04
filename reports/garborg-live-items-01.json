@@ -1052971,6 +1052971,66 @@
      "type": "statement"
     }
    ],
+   "P19": [
+    {
+     "id": "Q919329$308B883C-1AC0-494B-9F54-8C5366D71E7A",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q319463",
+        "numeric-id": 319463
+       }
+      },
+      "hash": "1f2c7604a247e05153e988e5ddaac2b8183e3d06",
+      "property": "P19",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "fb4790181da0d8bc5d358b2ca40caf6b55b93d41",
+       "snaks": {
+        "P143": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q8447",
+            "numeric-id": 8447
+           }
+          },
+          "hash": "f30cbd35620c4ea6d0633aaf0210a8916130469b",
+          "property": "P143",
+          "snaktype": "value"
+         }
+        ],
+        "P4656": [
+         {
+          "datatype": "url",
+          "datavalue": {
+           "type": "string",
+           "value": "https://fr.wikipedia.org/w/index.php?oldid=235770618"
+          },
+          "hash": "c2589a2cfdfd8525df76a8f732f7436a579bfdb5",
+          "property": "P4656",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P143",
+        "P4656"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
    "P20": [
     {
      "id": "q919329$3D3B34FB-5F74-4338-914E-1FE5230FE665",
@@ -1054228,8 +1054288,8 @@
     "value": "亨利二世 (魯汶)"
    }
   },
-  "lastrevid": 2565431180,
-  "modified": "2026-11-06T14:48:13Z",
+  "lastrevid": 2577309679,
+  "modified": "2026-12-03T12:20:06Z",
   "ns": 0,
   "pageid": 869756,
   "sitelinks": {

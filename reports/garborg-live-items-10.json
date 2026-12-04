@@ -665655,6 +665655,66 @@
      "type": "statement"
     }
    ],
+   "P20": [
+    {
+     "id": "Q1738090$4D253564-CA2A-40E4-AB17-905893804B5C",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q2780966",
+        "numeric-id": 2780966
+       }
+      },
+      "hash": "05b13196976e6ce1a5edb1076923af4a667d6183",
+      "property": "P20",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "738bb0291c2554739e4d4e52e13abd2bd60ee78f",
+       "snaks": {
+        "P143": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q8447",
+            "numeric-id": 8447
+           }
+          },
+          "hash": "f30cbd35620c4ea6d0633aaf0210a8916130469b",
+          "property": "P143",
+          "snaktype": "value"
+         }
+        ],
+        "P4656": [
+         {
+          "datatype": "url",
+          "datavalue": {
+           "type": "string",
+           "value": "https://fr.wikipedia.org/w/index.php?oldid=236114001"
+          },
+          "hash": "58ec821ee24a7480fa1c2865d28f095e12eae6f5",
+          "property": "P4656",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P143",
+        "P4656"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
    "P21": [
     {
      "id": "q1738090$AD30838B-CB14-461F-894C-2B9CFBB254BE",
@@ -666692,8 +666752,8 @@
     "value": "烏特雷德"
    }
   },
-  "lastrevid": 2558674048,
-  "modified": "2026-10-19T06:01:22Z",
+  "lastrevid": 2577269596,
+  "modified": "2026-12-03T09:57:23Z",
   "ns": 0,
   "pageid": 1671069,
   "sitelinks": {
@@ -829090,6 +829150,63 @@
         "P4342",
         "P813"
        ]
+      },
+      {
+       "hash": "414c23a616141957232a9a0e39f06a5344b4e91e",
+       "snaks": {
+        "P248": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q136450325",
+            "numeric-id": 136450325
+           }
+          },
+          "hash": "69299389a9d996309dfd0fc9baab81dcff51212f",
+          "property": "P248",
+          "snaktype": "value"
+         }
+        ],
+        "P813": [
+         {
+          "datatype": "time",
+          "datavalue": {
+           "type": "time",
+           "value": {
+            "after": 0,
+            "before": 0,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+            "precision": 11,
+            "time": "+2026-12-03T00:00:00Z",
+            "timezone": 0
+           }
+          },
+          "hash": "f808e79e4acdb609ad474d9b083b905c64915341",
+          "property": "P813",
+          "snaktype": "value"
+         }
+        ],
+        "P8313": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "Haile_Selassie"
+          },
+          "hash": "75a4e30d52713a8c09339dbb35264994f3e11eab",
+          "property": "P8313",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P248",
+        "P8313",
+        "P813"
+       ]
       }
      ],
      "type": "statement"
@@ -832623,8 +832740,8 @@
     "value": "海爾·塞拉西一世"
    }
   },
-  "lastrevid": 2575697175,
-  "modified": "2026-11-28T05:50:40Z",
+  "lastrevid": 2577201510,
+  "modified": "2026-12-03T05:46:08Z",
   "ns": 0,
   "pageid": 43473,
   "sitelinks": {
@@ -916478,6 +916595,10 @@
     "language": "eo",
     "value": "reganto de Bohemio"
    },
+   "fa": {
+    "language": "fa",
+    "value": "از اعضای دودمان پرژمیسل، از سال ۸۸۹ (تا سال ۸۹۴ یا ۸۹۵ تحت نایب‌السلطنگی) تا زمان مرگش در سال ۹۱۵ دوک بوهم بود"
+   },
    "he": {
     "language": "he",
     "value": "דוכס צ'כי"
@@ -916564,6 +916685,10 @@
    "es": {
     "language": "es",
     "value": "Spytihnev I de Bohemia"
+   },
+   "fa": {
+    "language": "fa",
+    "value": "اسپیتیخنف اول، دوک بوهم"
    },
    "fr": {
     "language": "fr",
@@ -916658,8 +916783,8 @@
     "value": "斯皮季赫涅夫一世"
    }
   },
-  "lastrevid": 2559424468,
-  "modified": "2026-10-21T01:53:37Z",
+  "lastrevid": 2577422892,
+  "modified": "2026-12-03T18:21:54Z",
   "ns": 0,
   "pageid": 478250,
   "sitelinks": {
@@ -916709,6 +916834,11 @@
     "badges": [],
     "site": "eswiki",
     "title": "Spytihnev I de Bohemia"
+   },
+   "fawiki": {
+    "badges": [],
+    "site": "fawiki",
+    "title": "اسپیتیخنف اول، دوک بوهم"
    },
    "frwiki": {
     "badges": [],

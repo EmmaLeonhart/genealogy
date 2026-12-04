@@ -1003563,6 +1003563,66 @@
      "type": "statement"
     }
    ],
+   "P20": [
+    {
+     "id": "Q6078121$615D7FD0-5704-40F9-83B0-AE831F1997E0",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q743521",
+        "numeric-id": 743521
+       }
+      },
+      "hash": "8363fb66707fdb68622c99e47ef12bf480ed1cb4",
+      "property": "P20",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "0082668019d3f16bde5a7d217b07bfd5f8057648",
+       "snaks": {
+        "P143": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q8447",
+            "numeric-id": 8447
+           }
+          },
+          "hash": "f30cbd35620c4ea6d0633aaf0210a8916130469b",
+          "property": "P143",
+          "snaktype": "value"
+         }
+        ],
+        "P4656": [
+         {
+          "datatype": "url",
+          "datavalue": {
+           "type": "string",
+           "value": "https://fr.wikipedia.org/w/index.php?oldid=236789391"
+          },
+          "hash": "1d896560290a5dc1e171cf0c474f8743b9024b54",
+          "property": "P4656",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P143",
+        "P4656"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
    "P21": [
     {
      "id": "Q6078121$5307156F-4747-4572-8CB0-2397CE927669",
@@ -1004275,8 +1004335,8 @@
     "value": "Isabella de Beaumont"
    }
   },
-  "lastrevid": 2543623091,
-  "modified": "2026-09-11T00:25:38Z",
+  "lastrevid": 2577300269,
+  "modified": "2026-12-03T11:48:45Z",
   "ns": 0,
   "pageid": 5866675,
   "sitelinks": {

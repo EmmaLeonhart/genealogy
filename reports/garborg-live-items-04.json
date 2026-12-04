@@ -89738,7 +89738,7 @@
       "property": "P18",
       "snaktype": "value"
      },
-     "rank": "normal",
+     "rank": "preferred",
      "type": "statement"
     },
     {
@@ -89753,7 +89753,7 @@
       "property": "P18",
       "snaktype": "value"
      },
-     "rank": "preferred",
+     "rank": "normal",
      "type": "statement"
     }
    ],
@@ -95235,8 +95235,8 @@
     "value": "理查三世"
    }
   },
-  "lastrevid": 2574183238,
-  "modified": "2026-11-23T22:24:30Z",
+  "lastrevid": 2577220016,
+  "modified": "2026-12-03T06:58:48Z",
   "ns": 0,
   "pageid": 134804,
   "sitelinks": {
@@ -177203,13 +177203,17 @@
     "language": "mul",
     "value": "Sara Kristina af Brunér"
    },
+   "ru": {
+    "language": "ru",
+    "value": "Сара Кристины Францен"
+   },
    "zh": {
     "language": "zh",
     "value": "萨拉·克里斯蒂娜·阿夫·布鲁内尔"
    }
   },
-  "lastrevid": 2553839619,
-  "modified": "2026-10-06T09:11:25Z",
+  "lastrevid": 2577189779,
+  "modified": "2026-12-03T04:59:00Z",
   "ns": 0,
   "pageid": 134953000,
   "sitelinks": {},
@@ -678296,6 +678300,106 @@
      "type": "statement"
     }
    ],
+   "P8669": [
+    {
+     "id": "Q179284$c10dd7a2-410b-3f9c-6569-df7bb4659a2b",
+     "mainsnak": {
+      "datatype": "external-id",
+      "datavalue": {
+       "type": "string",
+       "value": "anna-komnena"
+      },
+      "hash": "755bc868156238363dbde514608787f2c9df2bb8",
+      "property": "P8669",
+      "snaktype": "value"
+     },
+     "qualifiers": {
+      "P1810": [
+       {
+        "datatype": "string",
+        "datavalue": {
+         "type": "string",
+         "value": "Anna Komnéna"
+        },
+        "hash": "3e76a7bbeee33fc33371456413e530fc17fb0b86",
+        "property": "P1810",
+        "snaktype": "value"
+       }
+      ],
+      "P407": [
+       {
+        "datatype": "wikibase-item",
+        "datavalue": {
+         "type": "wikibase-entityid",
+         "value": {
+          "entity-type": "item",
+          "id": "Q9058",
+          "numeric-id": 9058
+         }
+        },
+        "hash": "44da625a3ae10060686d6729c546a67d4d69235f",
+        "property": "P407",
+        "snaktype": "value"
+       }
+      ],
+      "P577": [
+       {
+        "datatype": "time",
+        "datavalue": {
+         "type": "time",
+         "value": {
+          "after": 0,
+          "before": 0,
+          "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+          "precision": 10,
+          "time": "+1999-08-00T00:00:00Z",
+          "timezone": 0
+         }
+        },
+        "hash": "a7f86efef468708db547d56c6e819c7995500a66",
+        "property": "P577",
+        "snaktype": "value"
+       }
+      ]
+     },
+     "qualifiers-order": [
+      "P1810",
+      "P407",
+      "P577"
+     ],
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "912b2da287a3a771a69e408d482a643048413cd1",
+       "snaks": {
+        "P813": [
+         {
+          "datatype": "time",
+          "datavalue": {
+           "type": "time",
+           "value": {
+            "after": 0,
+            "before": 0,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+            "precision": 11,
+            "time": "+2026-12-03T00:00:00Z",
+            "timezone": 0
+           }
+          },
+          "hash": "f808e79e4acdb609ad474d9b083b905c64915341",
+          "property": "P813",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P813"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
    "P8750": [
     {
      "id": "Q179284$982D565F-991C-484C-BD37-E1231CCAE32C",
@@ -679143,8 +679247,8 @@
     "value": "安娜·科穆寧娜"
    }
   },
-  "lastrevid": 2576303137,
-  "modified": "2026-11-30T09:27:22Z",
+  "lastrevid": 2577241322,
+  "modified": "2026-12-03T08:23:54Z",
   "ns": 0,
   "pageid": 178626,
   "sitelinks": {
@@ -716643,7 +716747,12 @@
     }
    ]
   },
-  "descriptions": {},
+  "descriptions": {
+   "ru": {
+    "language": "ru",
+    "value": "финский государственный деятель, сенатор и тайный советник"
+   }
+  },
   "id": "Q20736660",
   "labels": {
    "ast": {
@@ -716661,10 +716770,14 @@
    "nl": {
     "language": "nl",
     "value": "Frans Olof af Brunér"
+   },
+   "ru": {
+    "language": "ru",
+    "value": "Франс Олоф аф Брунёр"
    }
   },
-  "lastrevid": 2574696764,
-  "modified": "2026-11-25T04:35:12Z",
+  "lastrevid": 2577188421,
+  "modified": "2026-12-03T04:53:44Z",
   "ns": 0,
   "pageid": 22481920,
   "sitelinks": {
@@ -803824,6 +803937,21 @@
      },
      "rank": "normal",
      "type": "statement"
+    },
+    {
+     "id": "Q3044$f5c9848d-4f85-84c5-c627-55d563bd1b00",
+     "mainsnak": {
+      "datatype": "commonsMedia",
+      "datavalue": {
+       "type": "string",
+       "value": "Alter Friedhof, Gedenktafel Karl der Große, 2026 Szombathely.jpg"
+      },
+      "hash": "8bcbe7b3b42909e129ddff635a70f905794c4560",
+      "property": "P1801",
+      "snaktype": "value"
+     },
+     "rank": "preferred",
+     "type": "statement"
     }
    ],
    "P1807": [
@@ -816937,8 +817065,8 @@
     "value": "查理曼"
    }
   },
-  "lastrevid": 2574963311,
-  "modified": "2026-11-25T22:56:47Z",
+  "lastrevid": 2577365130,
+  "modified": "2026-12-03T15:21:08Z",
   "ns": 0,
   "pageid": 4031,
   "sitelinks": {
@@ -863051,6 +863179,10 @@
     "language": "en",
     "value": "Duke of Bohemia (9th century)"
    },
+   "fa": {
+    "language": "fa",
+    "value": "نخستین دوک بوهم است که نامش در اسناد تاریخی ثبت شده و نیای بزرگ دودمان پرژمیسل به شمار می‌رود"
+   },
    "he": {
     "language": "he",
     "value": "דוכס בוהמיה (בערך 894-870) משושלת פז'מיסל"
@@ -863137,6 +863269,10 @@
    "es": {
     "language": "es",
     "value": "Borivoj I de Bohemia"
+   },
+   "fa": {
+    "language": "fa",
+    "value": "بورژیووی اول، دوک بوهم"
    },
    "fr": {
     "language": "fr",
@@ -863235,8 +863371,8 @@
     "value": "博日沃伊一世"
    }
   },
-  "lastrevid": 2571652879,
-  "modified": "2026-11-18T20:46:35Z",
+  "lastrevid": 2577420866,
+  "modified": "2026-12-03T18:15:43Z",
   "ns": 0,
   "pageid": 343293,
   "sitelinks": {
@@ -863291,6 +863427,11 @@
     "badges": [],
     "site": "eswiki",
     "title": "Borivoj I de Bohemia"
+   },
+   "fawiki": {
+    "badges": [],
+    "site": "fawiki",
+    "title": "بورژیووی اول، دوک بوهم"
    },
    "frwiki": {
     "badges": [],

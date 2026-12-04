@@ -639210,9 +639210,9 @@
       "datatype": "commonsMedia",
       "datavalue": {
        "type": "string",
-       "value": "Coat of Arms of Edward IV of England (1461-1483) Variant Motto 1.svg"
+       "value": "Coat of Arms of Edward IV of England (1461-1483) Variant Motto 2.svg"
       },
-      "hash": "0efdd75ecb7299ef1a0f4a062a4dc72643e30873",
+      "hash": "1546a0d93c42e68124f30647652d19650271f0c4",
       "property": "P94",
       "snaktype": "value"
      },
@@ -639236,7 +639236,7 @@
      "qualifiers-order": [
       "P2096"
      ],
-     "rank": "normal",
+     "rank": "preferred",
      "type": "statement"
     }
    ],
@@ -640454,8 +640454,8 @@
     "value": "愛德華四世"
    }
   },
-  "lastrevid": 2575073257,
-  "modified": "2026-11-26T07:56:47Z",
+  "lastrevid": 2577175614,
+  "modified": "2026-12-03T04:02:29Z",
   "ns": 0,
   "pageid": 161233,
   "sitelinks": {
@@ -692444,6 +692444,23 @@
      "type": "statement"
     }
    ],
+   "P1801": [
+    {
+     "id": "Q229333$7497ed73-4865-8753-f34d-0ba3129d7891",
+     "mainsnak": {
+      "datatype": "commonsMedia",
+      "datavalue": {
+       "type": "string",
+       "value": "Jardín Japonés de Montevideo 09.JPG"
+      },
+      "hash": "feacf77ed48617778fe186ea64cfebf73350cbd4",
+      "property": "P1801",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "type": "statement"
+    }
+   ],
    "P1814": [
     {
      "id": "Q229333$46FBBC7C-686E-401C-915C-9007121B5B61",
@@ -694160,6 +694177,10 @@
     "language": "en",
     "value": "Japanese Shinto priestess, former ornithologist, and former imperial princess"
    },
+   "eo": {
+    "language": "eo",
+    "value": "japana ŝintoisma pastrino, iama ornitologo, kaj iama imperia princino"
+   },
    "es": {
     "language": "es",
     "value": "princesa de Japón"
@@ -694281,6 +694302,10 @@
    },
    "en": {
     "language": "en",
+    "value": "Sayako Kuroda"
+   },
+   "eo": {
+    "language": "eo",
     "value": "Sayako Kuroda"
    },
    "es": {
@@ -694440,8 +694465,8 @@
     "value": "黑田清子"
    }
   },
-  "lastrevid": 2547186471,
-  "modified": "2026-09-17T23:31:12Z",
+  "lastrevid": 2577364613,
+  "modified": "2026-12-03T15:19:25Z",
   "ns": 0,
   "pageid": 223396,
   "sitelinks": {
@@ -756584,6 +756609,64 @@
       }
      ],
      "type": "statement"
+    },
+    {
+     "id": "Q315717$E090C14E-DAF0-4ADF-AB9C-E92A9062B87D",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q1321824",
+        "numeric-id": 1321824
+       }
+      },
+      "hash": "e8d97f1a76e575ef9512291aaae4eb16cba5e050",
+      "property": "P19",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "8a2b04abcd3967f697b6a4296eb6104ef2a7953b",
+       "snaks": {
+        "P143": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q8447",
+            "numeric-id": 8447
+           }
+          },
+          "hash": "f30cbd35620c4ea6d0633aaf0210a8916130469b",
+          "property": "P143",
+          "snaktype": "value"
+         }
+        ],
+        "P4656": [
+         {
+          "datatype": "url",
+          "datavalue": {
+           "type": "string",
+           "value": "https://fr.wikipedia.org/w/index.php?oldid=237775678"
+          },
+          "hash": "9ff63c8dc86c44bcd23184f2683e41a64bbc5f0b",
+          "property": "P4656",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P143",
+        "P4656"
+       ]
+      }
+     ],
+     "type": "statement"
     }
    ],
    "P20": [
@@ -759028,8 +759111,8 @@
     "value": "東久邇宮稔彥王"
    }
   },
-  "lastrevid": 2576016812,
-  "modified": "2026-11-29T09:56:18Z",
+  "lastrevid": 2577426786,
+  "modified": "2026-12-03T18:34:27Z",
   "ns": 0,
   "pageid": 303477,
   "sitelinks": {
@@ -968373,6 +968456,10 @@
     "language": "en",
     "value": "Swedish doctor (1807-1890)"
    },
+   "fi": {
+    "language": "fi",
+    "value": "ruotsalainen lääkäri"
+   },
    "fr": {
     "language": "fr",
     "value": "médecin suédois"
@@ -968501,8 +968588,8 @@
     "value": "Magnus Huss"
    }
   },
-  "lastrevid": 2530132151,
-  "modified": "2026-08-11T19:45:48Z",
+  "lastrevid": 2577181246,
+  "modified": "2026-12-03T04:26:04Z",
   "ns": 0,
   "pageid": 567976,
   "sitelinks": {
