@@ -25,6 +25,32 @@ def read(p):
 fix, fix_done = still_to_do(read(FIX))
 FIX.write_text("".join(l + "\n" for l in fix), encoding="utf-8", newline="\n")
 day, day_done = still_to_do(read(DAY))
+
+
+def no_names(lines):
+    """⛔ NO NAME ITEMS AND NO NAME LINKS (Emma, 2026-12-04): "I don't believe we should be creating any new names or
+    surnames"; "don't link the names, because linking names gets attention I don't want." Drops every CREATE block
+    that is not a person (P31 Q5): the family-name and given-name items. Drops every P734 (family name) and P735
+    (given name) statement. The comments above a dropped CREATE go with it."""
+    blocks, cur = [], []
+    for l in lines:
+        if l == "CREATE":
+            blocks.append(cur)
+            cur = [l]
+        else:
+            cur.append(l)
+    blocks.append(cur)
+    out, dropped = [], 0
+    for b in blocks:
+        if b and b[0] == "CREATE" and not any(l.split("\t")[1:3] == ["P31", "Q5"] for l in b if l.startswith("LAST\t")):
+            dropped += 1
+            continue
+        out.extend(l for l in b if l.split("\t")[1:2] not in (["P734"], ["P735"]))
+    return out, dropped
+
+
+day, n_names = no_names(day)
+print(f"name items dropped: {n_names}")
 OUT.write_text("\n".join(fix + day) + "\n", encoding="utf-8", newline="\n")
 print(f"{OUT.name}: {len(fix)} correction lines ({fix_done} done, removed) + {len(day)} day-batch lines "
       f"({day_done} already done, dropped); {sum(1 for l in day if l == 'CREATE')} creations")

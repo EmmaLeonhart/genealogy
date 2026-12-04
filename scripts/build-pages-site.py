@@ -64,8 +64,11 @@ BATCHES = (
     # universe (Norwegian, Icelandic, Swedish, Jewish lines), not from the Moon entry points: the account's edited items
     # count as the universe (2026-10-02), so the entry points narrow nothing. The Cometan batch stays up until the
     # pipeline's universe is the Moon work.
-    ((ROOT / "reports" / "wikidata-cometan-day.txt"), "index.html",
-     "The batch", "the corrections first, then the day's batch from the one entry point, Cometan"),
+    # HOLD LIFTED 2026-12-04 at Emma's word, on seeing the pipeline's batch: "this is exactly what I've wanted. It
+    # gives 100% the correct information." The site now posts the pipeline's batch, its name items and name links
+    # removed (compose-published-batch.py no_names).
+    ((ROOT / "reports" / "wikidata-published-batch.txt"), "index.html",
+     "The batch", "the corrections first, then the day's batch from the pipeline"),
 )
 
 #: The one that must exist. A run with no day batch is a failed run; a run with no name items
