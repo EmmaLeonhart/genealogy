@@ -164,6 +164,11 @@ def render(source, name, title, note, tpl):
     if not source.exists():
         return None
     text = source.read_text(encoding="utf-8", errors="replace")
+    # The batch file stores wd:Qn (every stored Q carries its namespace); QuickStatements takes a bare Q, so the
+    # prefix comes off here, at the sending step, and is never written back to the file.
+    text = text.replace("\twd:Q", "\tQ").replace("\nwd:Q", "\nQ")
+    if text.startswith("wd:Q"):
+        text = text[3:]
     stmts = sum(1 for l in text.splitlines()
                 if l.strip() and not l.lstrip().startswith("#"))
     creates = sum(1 for l in text.splitlines() if l.strip() == "CREATE")
