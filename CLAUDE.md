@@ -915,6 +915,10 @@ noticed by Emma rather than by me: *"hold the fuck on, have you been requesting 
   labels in Polish, French, German and the rest go too. One gate on the written batch
   (`LABEL_LANGUAGES` in `build-garborg-day.py`) drops any other label or alias; Emma's own hand
   labels pass. Other languages are `todo.md` work, not batch work.
+  **Gothic (`got`) is the one addition (Emma, 2026-11-29, via the inochi-no-michikyo repo: written to Wikidata,
+  Gothic included, "through the genealogy repo and only the genealogy repo"; every Gothic label in the Gothic
+  alphabet).** The Cometan batch writes `Lgot` into empty slots from `scripts/gothic.py` (the order.life
+  transliteration), only where the whole name comes out in Gothic letters.
 - **⛔ LONG-TERM, A LABEL IS COMPOSED FROM THE NAME ITEMS, STRICTLY. Ruled 2026-09-27 by AskUserQuestion.** A person's label in any language, `ja`/`zh`/`ko` included, is built from the labels their name items (given names, patronymics, family names) carry in that language, and a language is written for a person only once EVERY part of the name has a label there. Transliteration is phased out over time in favour of this; it is a long tail and nothing is guessed. **English is switched on (Emma, 2026-10-02, by AskUserQuestion):** `COMPOSED_LANGS_LIVE` in `build-garborg-day.py` fills an empty `en` slot from the name items, never overwriting. **`ja`/`zh`/`ko` too (Emma, 2026-10-03, by AskUserQuestion):** an empty slot takes the composed label, and the transliterated line for that slot is dropped; transliteration still fills a slot the name items cannot compose.
 - **The gate is `ja` + `zh` + `ko`. CJK INCLUDES KOREAN.** All three readings are produced for
   everyone; culture only picks which is promoted to the **pan-CJK label** (internal, not `mul`).

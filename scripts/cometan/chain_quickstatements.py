@@ -142,10 +142,14 @@ _spec = importlib.util.spec_from_file_location("garborg_day", "scripts/build-gar
 GD = importlib.util.module_from_spec(_spec)
 _spec.loader.exec_module(GD)
 TABLE = GD.translit()
+_gspec = importlib.util.spec_from_file_location("gothic", "scripts/gothic.py")
+_G = importlib.util.module_from_spec(_gspec)
+_gspec.loader.exec_module(_G)
+gothic = _G.gothic
 LATIN_RE = re.compile(r"^[\x00-\x7FÀ-ɏḀ-ỿ'’ .,-]+$")
 
 def label_lines(subject, name, have=None):
-    """mul/en/ja/zh/ko label lines for a name, only into empty slots (`have`: the item's current labels). ja/zh/ko
+    """mul/en/ja/zh/ko/got label lines for a name, only into empty slots (`have`: the item's current labels). ja/zh/ko
     come from label_in, which gives nothing unless every token is in the table; mul is Latin-script only."""
     have = have or {}
     name = GD.qs(name)
@@ -159,6 +163,11 @@ def label_lines(subject, name, have=None):
     for lang, v in zip(("ja", "zh", "ko"), GD.label_in(name, TABLE)):
         if v and lang not in have:
             out.append(f'{subject}\tL{lang}\t"{v}"')
+    # Gothic, in the Gothic alphabet (Emma's yes of 2026-11-29: Gothic labels written to Wikidata, through this repo
+    # only); only where the whole name transliterates.
+    got = gothic(name) if "got" not in have else None
+    if got:
+        out.append(f'{subject}\tLgot\t"{got}"')
     return out
 
 

@@ -1,0 +1,54 @@
+"""Latin-script names in the Gothic alphabet (Wulfila's script, Unicode U+10330-U+1034F), for the Gothic (`got`)
+labels the Cometan batch writes. Ported 2026-12-04 from order.life's wiki-scripts/gothic.py (itself from the
+ostrogoth-gf repository), so the labels on Wikidata match gaiad.ged's Gothic names. Letter for letter where Gothic
+has the letter, digraphs first; v and y as w (Wulfila wrote Greek upsilon so); a/ae as ai, o-umlaut and o-slash as e,
+a-ring as o; accents dropped; German "von" as fon. Gothic labels are always in the Gothic alphabet: a name that does
+not come out wholly Gothic (Roman numerals, another script) gets no label. Stdlib only.
+"""
+import re
+import unicodedata
+
+LETTERS = {
+    'a': '𐌰', 'b': '𐌱', 'c': '𐌺', 'd': '𐌳', 'e': '𐌴', 'f': '𐍆', 'g': '𐌲',
+    'h': '𐌷', 'i': '𐌹', 'j': '𐌾', 'k': '𐌺', 'l': '𐌻', 'm': '𐌼', 'n': '𐌽',
+    'o': '𐍉', 'p': '𐍀', 'q': '𐌵', 'r': '𐍂', 's': '𐍃', 't': '𐍄', 'u': '𐌿',
+    'v': '𐍅', 'w': '𐍅', 'x': '𐌺𐍃', 'y': '𐍅', 'z': '𐌶', 'þ': '𐌸',
+}
+DIGRAPHS = [
+    ('sch', '𐍃𐌺'), ('th', '𐌸'), ('ch', '𐍇'), ('ph', '𐍆'), ('qu', '𐌵'),
+    ('ck', '𐌺'), ('ae', '𐌰𐌹'), ('oe', '𐌴'), ('hw', '𐍈'),
+]
+SPECIAL = {'ä': '𐌰𐌹', 'æ': '𐌰𐌹', 'ö': '𐌴', 'ø': '𐌴', 'œ': '𐌴', 'å': '𐍉', 'ü': '𐍅', 'ł': '𐌻'}
+WORD_OVERRIDES = {'theodoric': '𐌸𐌹𐌿𐌳𐌰𐍂𐌴𐌹𐌺𐍃'}   # *Þiudareiks, reconstructed
+WHOLE = re.compile(r"^[\U00010330-\U0001034F]+(?:[ '\-][\U00010330-\U0001034F]+)*$")
+
+
+def word(w):
+    low = w.lower()
+    if low in WORD_OVERRIDES:
+        return WORD_OVERRIDES[low]
+    if low == 'von':
+        return '𐍆𐍉𐌽'
+    out, i = [], 0
+    while i < len(low):
+        for dg, g in DIGRAPHS:
+            if low.startswith(dg, i):
+                out.append(g)
+                i += len(dg)
+                break
+        else:
+            ch = low[i]
+            if ch in SPECIAL:
+                out.append(SPECIAL[ch])
+            else:
+                out.append(LETTERS.get(unicodedata.normalize('NFD', ch)[0], ch))
+            i += 1
+    return ''.join(out)
+
+
+def gothic(name):
+    """The name in the Gothic alphabet, or None if it does not come out wholly Gothic (or has a Roman numeral)."""
+    if re.search(r"\b[IVXLCDM]{2,}\b|\bI\b", name):
+        return None
+    g = re.sub(r"[A-Za-zÀ-ÖØ-öø-ÿĀ-žþÞ]+", lambda m: word(m.group(0)), re.sub(r"\s+", " ", name).strip())
+    return g if WHOLE.match(g) else None
