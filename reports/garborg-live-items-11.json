@@ -838464,6 +838464,12 @@
      "value": "Inge II. Bårdsson"
     }
    ],
+   "da": [
+    {
+     "language": "da",
+     "value": "Inge II Bårdsson"
+    }
+   ],
    "de": [
     {
      "language": "de",
@@ -840145,6 +840151,63 @@
        "snaks-order": [
         "P143"
        ]
+      },
+      {
+       "hash": "6ee12b15447c7410c589fcc51d7117f2ac32aa70",
+       "snaks": {
+        "P248": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q136450325",
+            "numeric-id": 136450325
+           }
+          },
+          "hash": "69299389a9d996309dfd0fc9baab81dcff51212f",
+          "property": "P248",
+          "snaktype": "value"
+         }
+        ],
+        "P813": [
+         {
+          "datatype": "time",
+          "datavalue": {
+           "type": "time",
+           "value": {
+            "after": 0,
+            "before": 0,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+            "precision": 11,
+            "time": "+2026-12-04T00:00:00Z",
+            "timezone": 0
+           }
+          },
+          "hash": "7bb78464c90fcbae8be5f94b4d704b97dd6228a4",
+          "property": "P813",
+          "snaktype": "value"
+         }
+        ],
+        "P8313": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "Inge_2._Bårdsson"
+          },
+          "hash": "a8aeff18b7afdc8d952cf1e9d351f1aa3d9c88bc",
+          "property": "P8313",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P248",
+        "P8313",
+        "P813"
+       ]
       }
      ],
      "type": "statement"
@@ -840250,6 +840313,63 @@
        "snaks-order": [
         "P248",
         "P4342",
+        "P813"
+       ]
+      },
+      {
+       "hash": "6ee12b15447c7410c589fcc51d7117f2ac32aa70",
+       "snaks": {
+        "P248": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q136450325",
+            "numeric-id": 136450325
+           }
+          },
+          "hash": "69299389a9d996309dfd0fc9baab81dcff51212f",
+          "property": "P248",
+          "snaktype": "value"
+         }
+        ],
+        "P813": [
+         {
+          "datatype": "time",
+          "datavalue": {
+           "type": "time",
+           "value": {
+            "after": 0,
+            "before": 0,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+            "precision": 11,
+            "time": "+2026-12-04T00:00:00Z",
+            "timezone": 0
+           }
+          },
+          "hash": "7bb78464c90fcbae8be5f94b4d704b97dd6228a4",
+          "property": "P813",
+          "snaktype": "value"
+         }
+        ],
+        "P8313": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "Inge_2._Bårdsson"
+          },
+          "hash": "a8aeff18b7afdc8d952cf1e9d351f1aa3d9c88bc",
+          "property": "P8313",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P248",
+        "P8313",
         "P813"
        ]
       }
@@ -840631,8 +840751,8 @@
     "value": "英格二世"
    }
   },
-  "lastrevid": 2571519481,
-  "modified": "2026-11-18T15:22:29Z",
+  "lastrevid": 2577682244,
+  "modified": "2026-12-04T10:30:58Z",
   "ns": 0,
   "pageid": 347634,
   "sitelinks": {

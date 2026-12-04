@@ -344,10 +344,6 @@ Q141633818	P569	+0958-00-00T00:00:00Z/9	S2600	"6000000007159504846"
 # P31 disagrees with what the item already states, which STAYS. This goes in beside it.
 Q20653294	P31	Q5	S2600	"6000000007329382857"
 
-# Q660913  Q660913  <- geni:6000000007690981645
-# P31 disagrees with what the item already states, which STAYS. This goes in beside it.
-Q660913	P31	Q5	S2600	"6000000007690981645"
-
 # Q10933357  Q10933357  <- geni:6000000008004418918
 # P31 disagrees with what the item already states, which STAYS. This goes in beside it.
 Q10933357	P31	Q5	S2600	"6000000008004418918"

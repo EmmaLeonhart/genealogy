@@ -676293,6 +676293,126 @@
      "type": "statement"
     }
    ],
+   "P19": [
+    {
+     "id": "Q16428399$9011FEB7-E8F1-45F8-B242-6AABE54FBF18",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q494670",
+        "numeric-id": 494670
+       }
+      },
+      "hash": "0871867ecfae5793b2bff123315fe6970f74dc3f",
+      "property": "P19",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "8c32db1476af666aab27bb75e6b856dc450fa19c",
+       "snaks": {
+        "P143": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q8449",
+            "numeric-id": 8449
+           }
+          },
+          "hash": "e17507043402fe54ae6c4d65cc51f46cec987de9",
+          "property": "P143",
+          "snaktype": "value"
+         }
+        ],
+        "P4656": [
+         {
+          "datatype": "url",
+          "datavalue": {
+           "type": "string",
+           "value": "https://es.wikipedia.org/w/index.php?oldid=164711823"
+          },
+          "hash": "28d41852cad7935ea7a4064c8bb83c365e803c5c",
+          "property": "P4656",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P143",
+        "P4656"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
+   "P20": [
+    {
+     "id": "Q16428399$6419704E-AAB1-47CB-859D-B2CC9AB29D31",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q604986",
+        "numeric-id": 604986
+       }
+      },
+      "hash": "232841f3ce0b994913d6db5dcd0290cd631a3529",
+      "property": "P20",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "8c32db1476af666aab27bb75e6b856dc450fa19c",
+       "snaks": {
+        "P143": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q8449",
+            "numeric-id": 8449
+           }
+          },
+          "hash": "e17507043402fe54ae6c4d65cc51f46cec987de9",
+          "property": "P143",
+          "snaktype": "value"
+         }
+        ],
+        "P4656": [
+         {
+          "datatype": "url",
+          "datavalue": {
+           "type": "string",
+           "value": "https://es.wikipedia.org/w/index.php?oldid=164711823"
+          },
+          "hash": "28d41852cad7935ea7a4064c8bb83c365e803c5c",
+          "property": "P4656",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P143",
+        "P4656"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
    "P21": [
     {
      "id": "Q16428399$3B4C6B67-D272-4F97-92A5-CF84244BBEBD",
@@ -676925,8 +677045,8 @@
     "value": "Hrollaug Ragnvaldsson"
    }
   },
-  "lastrevid": 2552396645,
-  "modified": "2026-10-03T02:37:54Z",
+  "lastrevid": 2577728585,
+  "modified": "2026-12-04T13:29:40Z",
   "ns": 0,
   "pageid": 18055459,
   "sitelinks": {

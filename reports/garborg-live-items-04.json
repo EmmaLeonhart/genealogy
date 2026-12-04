@@ -69840,6 +69840,82 @@
      "type": "statement"
     }
    ],
+   "P570": [
+    {
+     "id": "Q122726452$5131e96c-4f62-dba4-a01f-6d29744bee01",
+     "mainsnak": {
+      "datatype": "time",
+      "hash": "47120b7358ae3d3ae5f0762e83028363c1caef4a",
+      "property": "P570",
+      "snaktype": "somevalue"
+     },
+     "qualifiers": {
+      "P1319": [
+       {
+        "datatype": "time",
+        "datavalue": {
+         "type": "time",
+         "value": {
+          "after": 0,
+          "before": 0,
+          "calendarmodel": "http://www.wikidata.org/entity/Q1985786",
+          "precision": 9,
+          "time": "+1479-00-00T00:00:00Z",
+          "timezone": 0
+         }
+        },
+        "hash": "26db8b2a6627d30d2fcc7ce477c48e29e56336ed",
+        "property": "P1319",
+        "snaktype": "value"
+       }
+      ]
+     },
+     "qualifiers-order": [
+      "P1319"
+     ],
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "df83a3ff75ec850fdd4e46e947940d71dde9962e",
+       "snaks": {
+        "P248": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q142349974",
+            "numeric-id": 142349974
+           }
+          },
+          "hash": "3f03eb2fe45f03699c54afba83e6235654c2d6de",
+          "property": "P248",
+          "snaktype": "value"
+         }
+        ],
+        "P304": [
+         {
+          "datatype": "string",
+          "datavalue": {
+           "type": "string",
+           "value": "138"
+          },
+          "hash": "f89fed35cf085cc2dc8a0be21a16317d0665c388",
+          "property": "P304",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P248",
+        "P304"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
    "P8172": [
     {
      "id": "Q122726452$b3100e44-4b6e-710b-a070-8de5bc7eb043",
@@ -69908,8 +69984,8 @@
     "value": "Michna Raczkowicz"
    }
   },
-  "lastrevid": 2547666228,
-  "modified": "2026-09-19T05:19:02Z",
+  "lastrevid": 2577687314,
+  "modified": "2026-12-04T10:48:21Z",
   "ns": 0,
   "pageid": 116971405,
   "sitelinks": {},
@@ -116980,6 +117056,66 @@
      "type": "statement"
     }
    ],
+   "P19": [
+    {
+     "id": "Q1367604$7676A837-3F14-470F-865B-304AE1E63483",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q35505",
+        "numeric-id": 35505
+       }
+      },
+      "hash": "3748ae05e9384bdd64f0140f1859ea12f5c5ce85",
+      "property": "P19",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "833a0ffb11253c2fb2ed0f64b706572ec2c23ce8",
+       "snaks": {
+        "P143": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q8449",
+            "numeric-id": 8449
+           }
+          },
+          "hash": "e17507043402fe54ae6c4d65cc51f46cec987de9",
+          "property": "P143",
+          "snaktype": "value"
+         }
+        ],
+        "P4656": [
+         {
+          "datatype": "url",
+          "datavalue": {
+           "type": "string",
+           "value": "https://es.wikipedia.org/w/index.php?oldid=166961997"
+          },
+          "hash": "34be056064f49ad939fcb9367ad32958b8382eee",
+          "property": "P4656",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P143",
+        "P4656"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
    "P21": [
     {
      "id": "q1367604$4AB34E56-0A91-439C-92AD-AEAAC64B65DF",
@@ -118585,8 +118721,8 @@
     "value": "朗格納瓦德·斯坦斯森"
    }
   },
-  "lastrevid": 2558220572,
-  "modified": "2026-10-18T02:50:57Z",
+  "lastrevid": 2577724756,
+  "modified": "2026-12-04T13:18:37Z",
   "ns": 0,
   "pageid": 1307104,
   "sitelinks": {
@@ -820395,6 +820531,66 @@
      "type": "statement"
     }
    ],
+   "P19": [
+    {
+     "id": "Q31860$9F65ED18-5B2D-4AAE-9245-99612A1A0CAD",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q35505",
+        "numeric-id": 35505
+       }
+      },
+      "hash": "3748ae05e9384bdd64f0140f1859ea12f5c5ce85",
+      "property": "P19",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "3412cded39e1d106e17c7ec2c45f68131ad0a19c",
+       "snaks": {
+        "P143": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q8449",
+            "numeric-id": 8449
+           }
+          },
+          "hash": "e17507043402fe54ae6c4d65cc51f46cec987de9",
+          "property": "P143",
+          "snaktype": "value"
+         }
+        ],
+        "P4656": [
+         {
+          "datatype": "url",
+          "datavalue": {
+           "type": "string",
+           "value": "https://es.wikipedia.org/w/index.php?oldid=164276727"
+          },
+          "hash": "41b456bd32adb7690716d939d1bba344c427958d",
+          "property": "P4656",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P143",
+        "P4656"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
    "P21": [
     {
      "id": "Q31860$3f979509-4657-1b71-91ba-1f9813b18408",
@@ -821090,8 +821286,8 @@
     "value": "Grjotgard Herlaugsson"
    }
   },
-  "lastrevid": 2569111961,
-  "modified": "2026-11-14T08:52:55Z",
+  "lastrevid": 2577726090,
+  "modified": "2026-12-04T13:22:24Z",
   "ns": 0,
   "pageid": 34808,
   "sitelinks": {
@@ -851234,6 +851430,66 @@
      "type": "statement"
     }
    ],
+   "P19": [
+    {
+     "id": "Q3481428$2F2839A9-7497-4C3F-868C-35EDBC3788CD",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q35505",
+        "numeric-id": 35505
+       }
+      },
+      "hash": "3748ae05e9384bdd64f0140f1859ea12f5c5ce85",
+      "property": "P19",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "832d881e8d7ae3efb692cf148783190acfc8a822",
+       "snaks": {
+        "P143": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q8449",
+            "numeric-id": 8449
+           }
+          },
+          "hash": "e17507043402fe54ae6c4d65cc51f46cec987de9",
+          "property": "P143",
+          "snaktype": "value"
+         }
+        ],
+        "P4656": [
+         {
+          "datatype": "url",
+          "datavalue": {
+           "type": "string",
+           "value": "https://es.wikipedia.org/w/index.php?oldid=167021010"
+          },
+          "hash": "4c2dedc6eeb87401930eb0126cb34a9ff4659b2e",
+          "property": "P4656",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P143",
+        "P4656"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
    "P21": [
     {
      "id": "Q3481428$6AEC1930-4958-44CD-B18E-093EFFB7EF2D",
@@ -851767,8 +852023,8 @@
     "value": "比约恩·奥斯特雷尼·凯蒂尔松"
    }
   },
-  "lastrevid": 2554210981,
-  "modified": "2026-10-06T23:23:39Z",
+  "lastrevid": 2577724744,
+  "modified": "2026-12-04T13:18:35Z",
   "ns": 0,
   "pageid": 3315743,
   "sitelinks": {

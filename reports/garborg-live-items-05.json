@@ -649504,6 +649504,66 @@
      "type": "statement"
     }
    ],
+   "P19": [
+    {
+     "id": "Q16573125$C6D6E605-1A95-45AB-914B-F7880991AEFB",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q35505",
+        "numeric-id": 35505
+       }
+      },
+      "hash": "3748ae05e9384bdd64f0140f1859ea12f5c5ce85",
+      "property": "P19",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "95595f182d7edac268e966018dd6b5054405d05b",
+       "snaks": {
+        "P143": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q8449",
+            "numeric-id": 8449
+           }
+          },
+          "hash": "e17507043402fe54ae6c4d65cc51f46cec987de9",
+          "property": "P143",
+          "snaktype": "value"
+         }
+        ],
+        "P4656": [
+         {
+          "datatype": "url",
+          "datavalue": {
+           "type": "string",
+           "value": "https://es.wikipedia.org/w/index.php?oldid=152977872"
+          },
+          "hash": "ae83e47a14d81ffc271c9742cac7635f0b1f2681",
+          "property": "P4656",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P143",
+        "P4656"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
    "P21": [
     {
      "id": "Q16573125$8A2CC585-A4EA-4A2D-BD55-5B96AC55E647",
@@ -649866,8 +649926,8 @@
     "value": "Gudrød Halvdansson"
    }
   },
-  "lastrevid": 2552396751,
-  "modified": "2026-10-03T02:38:12Z",
+  "lastrevid": 2577729269,
+  "modified": "2026-12-04T13:32:14Z",
   "ns": 0,
   "pageid": 18190917,
   "sitelinks": {

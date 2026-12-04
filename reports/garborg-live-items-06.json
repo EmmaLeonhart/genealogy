@@ -76160,7 +76160,14 @@
   "type": "item"
  },
  "Q134290774": {
-  "aliases": {},
+  "aliases": {
+   "be": [
+    {
+     "language": "be",
+     "value": "Станіслаў Міхнавіч Рачковіча"
+    }
+   ]
+  },
   "claims": {
    "P1889": [
     {
@@ -76264,6 +76271,66 @@
      "type": "statement"
     }
    ],
+   "P26": [
+    {
+     "id": "Q134290774$9d5e0f76-4c16-8790-0462-ecd5d0d491a1",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142379739",
+        "numeric-id": 142379739
+       }
+      },
+      "hash": "091970efe1236c74c039d07d0723814e4515ad5f",
+      "property": "P26",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "df83a3ff75ec850fdd4e46e947940d71dde9962e",
+       "snaks": {
+        "P248": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q142349974",
+            "numeric-id": 142349974
+           }
+          },
+          "hash": "3f03eb2fe45f03699c54afba83e6235654c2d6de",
+          "property": "P248",
+          "snaktype": "value"
+         }
+        ],
+        "P304": [
+         {
+          "datatype": "string",
+          "datavalue": {
+           "type": "string",
+           "value": "138"
+          },
+          "hash": "f89fed35cf085cc2dc8a0be21a16317d0665c388",
+          "property": "P304",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P248",
+        "P304"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
    "P2600": [
     {
      "id": "Q134290774$f732f2fa-469b-78f7-64bf-9a297e689596",
@@ -76337,6 +76404,82 @@
      "rank": "normal",
      "type": "statement"
     }
+   ],
+   "P570": [
+    {
+     "id": "Q134290774$857451B4-9C9C-4850-832E-76DA015D901D",
+     "mainsnak": {
+      "datatype": "time",
+      "hash": "47120b7358ae3d3ae5f0762e83028363c1caef4a",
+      "property": "P570",
+      "snaktype": "somevalue"
+     },
+     "qualifiers": {
+      "P1319": [
+       {
+        "datatype": "time",
+        "datavalue": {
+         "type": "time",
+         "value": {
+          "after": 0,
+          "before": 0,
+          "calendarmodel": "http://www.wikidata.org/entity/Q1985786",
+          "precision": 9,
+          "time": "+1528-00-00T00:00:00Z",
+          "timezone": 0
+         }
+        },
+        "hash": "a0c08d692842ad5b6877e70ff8d00fdd488113cd",
+        "property": "P1319",
+        "snaktype": "value"
+       }
+      ]
+     },
+     "qualifiers-order": [
+      "P1319"
+     ],
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "df83a3ff75ec850fdd4e46e947940d71dde9962e",
+       "snaks": {
+        "P248": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q142349974",
+            "numeric-id": 142349974
+           }
+          },
+          "hash": "3f03eb2fe45f03699c54afba83e6235654c2d6de",
+          "property": "P248",
+          "snaktype": "value"
+         }
+        ],
+        "P304": [
+         {
+          "datatype": "string",
+          "datavalue": {
+           "type": "string",
+           "value": "138"
+          },
+          "hash": "f89fed35cf085cc2dc8a0be21a16317d0665c388",
+          "property": "P304",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P248",
+        "P304"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
    ]
   },
   "descriptions": {
@@ -76372,8 +76515,8 @@
     "value": "Stanisław Raczkowicz"
    }
   },
-  "lastrevid": 2548822300,
-  "modified": "2026-09-23T13:55:02Z",
+  "lastrevid": 2577692675,
+  "modified": "2026-12-04T11:12:47Z",
   "ns": 0,
   "pageid": 128141508,
   "sitelinks": {},
