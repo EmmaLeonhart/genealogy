@@ -20,7 +20,7 @@ Sources in merge order (later sources win value conflicts):
 | record | count |
 | --- | ---: |
 | FAM | 31568 |
-| INDI | 42488 |
+| INDI | 42482 |
 | SUBM | 119 |
 
 ## What each source contributed
@@ -28,8 +28,8 @@ Sources in merge order (later sources win value conflicts):
 | source | new FAM | new INDI | new SUBM | records merged | lines added |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | `export-Forest-6000000228516792080.ged` | 375 | 1496 | 118 | 0 | 0 |
-| `rootsmagic-PJ9Y-N11-GTX9-9RL-descendants-2026-11-28.ged` | 43 | 143 | 1 | 4 | 25 |
-| `rootsmagic-PJ9Y-N11-ancestors-2026-11-28.ged` | 18424 | 38228 | 0 | 84 | 115 |
+| `rootsmagic-PJ9Y-N11-GTX9-9RL-descendants-2026-11-28.ged` | 43 | 141 | 1 | 6 | 31 |
+| `rootsmagic-PJ9Y-N11-ancestors-2026-11-28.ged` | 18424 | 38224 | 0 | 88 | 134 |
 | `rootsmagic-PJ9Y-N11-eli-stringfellow-hourglass-2026-11-28.ged` | 5 | 0 | 0 | 27 | 30 |
 | `rootsmagic-PJ9Y-N11-fathers-side-more-2026-11-28.ged` | 8172 | 50 | 0 | 16815 | 25741 |
 | `rootsmagic-PJ9Y-N11-maternal-side-2026-11-28.ged` | 4449 | 8 | 0 | 9167 | 13848 |
@@ -44,13 +44,13 @@ None: every pointer in the merged file resolves.
 
 ## Conflicts
 
-**13** value disagreements on single-valued paths. The value from the later source was kept; the other is recorded here and is not in the merged file.
+**16** value disagreements on single-valued paths. The value from the later source was kept; the other is recorded here and is not in the merged file.
 
 By path:
 
 | path | conflicts |
 | --- | ---: |
-| `INDI.BIRT.DATE` | 10 |
-| `INDI.DEAT.DATE` | 3 |
+| `INDI.BIRT.DATE` | 12 |
+| `INDI.DEAT.DATE` | 4 |
 
 Every conflict is listed individually in `out/merge-report.md`, which this file deliberately does not duplicate.

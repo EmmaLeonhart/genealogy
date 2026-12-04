@@ -5,13 +5,13 @@ first thing and is easy. Every individual needs an English,
 Japanese and Chinese label, and the material needs cataloguing a bit
 better too as a bulk operation."*
 
-One row per person in `reports/derived-labels.csv` — **39,925 people**.
+One row per person in `reports/derived-labels.csv` — **39,919 people**.
 
 ## What each person has to build a label from
 
 | | people | share |
 | --- | ---: | ---: |
-| Latin only | 39,712 | 99.5% |
+| Latin only | 39,706 | 99.5% |
 | no usable name at all | 184 | 0.5% |
 | other script only — needs translation for en | 27 | 0.1% |
 | Latin and CJK | 1 | 0.0% |
@@ -26,7 +26,7 @@ name in some other script is present, a translation is made.
 
 | script group | name records |
 | --- | ---: |
-| Latin | 39,755 |
+| Latin | 39,750 |
 | other | 42 |
 | CJK | 3 |
 | mixed | 1 |
