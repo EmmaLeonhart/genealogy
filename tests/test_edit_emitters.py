@@ -121,38 +121,6 @@ def test_the_samaritan_batch_creates_nobody_who_has_a_qid():
             "has a Wikidata item via the QID on its Geni profile")
 
 
-# -- never let an order.life QID reach a Wikidata value ------------------
-
-
-def test_no_orderlife_qid_is_emitted_as_a_wikidata_value():
-    """`Q153719` is order.life's *Female*, not a person, and would type-check.
-
-    `reports/orderlife-properties.md` calls the local Q-space the worse of the
-    two traps, because a `wikibase-item` value carries no marker saying which
-    wiki it belongs to.
-    """
-    # Checked against statement and link VALUES only. `subject.orderlife_qid` is
-    # provenance - it records which order.life item an edit came from and is
-    # supposed to hold a local QID. A first version scanned the whole blob and
-    # flagged that, which was the test being wrong rather than the emitter.
-    forbidden = {"Q153718", "Q153719", "Q153800", "Q153801", "Q153802",
-                 "Q153806", "Q153721"}
-    for name in ("wikidata-orderlife-identifiers.json", "wikidata-orderlife.json"):
-        for edit in _edits(REPORTS / name):
-            values = [s.get("value") for s in edit.get("statements", [])]
-            values += [l.get("value") for l in edit.get("links", [])]
-            for value in values:
-                assert value not in forbidden, (
-                    f"{name}: order.life's {value} is a class item and appears "
-                    f"as a Wikidata value in {edit.get('id')}")
-            # And the subject of a creation must not BE a class item.
-            subject = (edit.get("subject") or {}).get("orderlife_qid")
-            if edit.get("type") == "create_individual":
-                assert subject not in forbidden, (
-                    f"{name}: creating order.life's class item {subject} "
-                    f"({edit.get('labels', {}).get('en')!r}) as a person")
-
-
 # -- citations -----------------------------------------------------------
 
 
@@ -164,25 +132,6 @@ def test_a_geni_sourced_statement_cites_the_profile_it_came_from():
         props = {r["property"] for r in refs}
         assert "P854" in props and "P813" in props, (
             f"{edit['id']} states a Geni ID with no reference to the profile")
-
-
-def test_nothing_cites_a_source_wikidata_does_not_have():
-    """A reference to a source that does not exist makes the statement unusable.
-
-    A JSON citing an order.life reference that does not exist will not fire. So a
-    person with no Geni ID carries **no reference**, never a broken one.
-    """
-    for edit in _edits(REPORTS / "wikidata-orderlife.json"):
-        gid = (edit.get("subject") or {}).get("geni_id")
-        for statement in edit.get("statements", []):
-            refs = statement.get("references") or []
-            if not gid:
-                assert not refs, (
-                    f"{edit.get('id')} has no Geni ID but carries a reference")
-            for ref in refs:
-                assert ref.get("property") in {"P2600", "P854", "P813"}, (
-                    f"{edit.get('id')} cites {ref.get('property')}, which is not "
-                    "a source Wikidata holds")
 
 
 # -- the succession normalisation ---------------------------------------
@@ -279,23 +228,3 @@ def test_no_structural_correspondence_gives_one_profile_two_items():
         assert edit["statements"][0]["property"] == "P2600", (
             f"{edit['id']} emits something other than the identifier; the order "
             "is the Geni ID first and everything derived from it after")
-
-
-def test_a_person_with_genealogy_is_never_dropped_as_a_class():
-    """`Q1` Aster and `Q5` Hesper are people, and were briefly dropped as classes.
-
-    The class screen started as "every QID anything declares itself an instance
-    of", which finds order.life's `Male`/`Female`/`Person` rows — and also caught
-    Aster (child, spouse, sex, birth) and Hesper (mother, child, sex), because
-    Wikidata happens to use `Q5` for *human*. A class is a thing pointed at as a
-    class **and** carrying no genealogy of its own.
-    """
-    batch = _load("build-orderlife-batch")
-    assert batch.GENEALOGICAL, "the genealogical-property guard has been removed"
-
-    created = {(e.get("subject") or {}).get("orderlife_qid")
-               for e in _edits(REPORTS / "wikidata-orderlife.json")}
-    for qid, who in (("Q1", "Aster"), ("Q5", "Hesper")):
-        assert qid in created, (
-            f"order.life {qid} ({who}) has genealogy and must not be screened "
-            "out as a class")

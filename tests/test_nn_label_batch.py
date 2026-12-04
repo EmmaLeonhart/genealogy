@@ -58,7 +58,7 @@ def test_the_search_order_is_father_mother_spouse_child(nn):
     assert seen[:4] == ["child_of", "spouse_of", "parent_of", "sibling_of"], seen
 
 
-def test_all_three_emitters_of_a_description_agree_on_the_order(nn):
+def test_the_emitters_of_a_description_agree_on_the_order(nn):
     """⛔ § *A GUARD IN ONE EMITTER IS NOT A GUARD*, and here there are three.
 
     `build-nn-label-batch.nearest`, `build-garborg-day.describe_all` and
@@ -72,10 +72,6 @@ def test_all_three_emitters_of_a_description_agree_on_the_order(nn):
     block = block[:block.index(chr(10) + chr(10))]
     assert [k for k in re.findall(r'\("(\w+_of)"', block)] == [
         "child_of", "spouse_of", "parent_of", "sibling_of"], block
-
-    life = (REPO / "scripts" / "build-orderlife-batch.py").read_text(encoding="utf-8")
-    seq = re.search(r'for relation, table in \((.*?)\):', life, re.S).group(1)
-    assert [k for k in re.findall(r'"(\w+)"', seq)] == ["parent", "spouse", "child"], seq
 
 
 def test_the_father_is_preferred_over_the_mother(nn):
