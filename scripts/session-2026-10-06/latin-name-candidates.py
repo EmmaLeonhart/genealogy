@@ -13,7 +13,7 @@ UA = {"User-Agent": "genealogy-audit (https://github.com/EmmaLeonhart/genealogy)
 CLASSES = {"given": "wd:Q202444 wd:Q12308941 wd:Q11879590 wd:Q3409032",
            "family": "wd:Q101352", "patronymic": "wd:Q110874"}
 
-rows = list(csv.DictReader(open(ROOT / "reports/name-links-wrong-script-2026-10-06.tsv", encoding="utf-8"),
+rows = list(csv.DictReader((ln.replace("wd:Q", "Q") for ln in open(ROOT / "reports/name-links-wrong-script-2026-10-06.tsv", encoding="utf-8")),
                            delimiter="\t"))
 out = []
 for r in rows:
@@ -46,5 +46,6 @@ for r in rows:
 with open(ROOT / "reports/name-links-latin-candidates-2026-10-06.tsv", "w", encoding="utf-8", newline="") as f:
     f.write("token\tusage\tbearers\tlinked_qid\tlinked_mul\tlinked_P282\tcandidates\n")
     for x in out:
-        f.write("\t".join(x) + "\n")
+        import re as _re  # wd:Qn: every stored Q carries its namespace (2026-11-29)
+        f.write("\t".join(_re.sub(r"(?<![\w:])(Q\d+)(?!\w)", r"wd:\1", c) if i in (3, 5, 6) else c for i, c in enumerate(x)) + "\n")
 print(len(out), "tokens;", sum(1 for x in out if x[6]), "with a candidate")

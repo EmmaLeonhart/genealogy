@@ -116,7 +116,7 @@ def main() -> int:
                            ["geni_id", "qid", "form", "where", "nsfx", "nsfx_carries_form",
                             "wikidata_en", "wikidata_mul", "label_en", "label_mul"])
         w.writeheader()
-        w.writerows(rows)
+        w.writerows({**r, "qid": ("wd:" + r["qid"]) if str(r.get("qid") or "")[:1] == "Q" else r.get("qid")} for r in rows)  # wd:Qn: every stored Q carries its namespace (2026-11-29)
 
     gap = [r for r in rows if r["nsfx_carries_form"] == "no"]
     print()
