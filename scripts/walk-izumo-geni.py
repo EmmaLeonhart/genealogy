@@ -28,7 +28,7 @@ csv.field_size_limit(1 << 30)
 SEED = '@I6000000012789160423@'
 HOPS = int(sys.argv[1]) if len(sys.argv) > 1 else 6
 
-roster = list(csv.DictReader(open('reports/izumo-roster.tsv', encoding='utf-8'), delimiter='\t'))
+roster = list(csv.DictReader((ln.replace('wd:Q', 'Q') for ln in open('reports/izumo-roster.tsv', encoding='utf-8')), delimiter='\t'))
 print(f'{len(roster)} rostered people')
 
 def _clean(t):

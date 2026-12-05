@@ -127,7 +127,7 @@ def main():
     numbered = sum(len(v) for v in by_num.values())
     print(f'{numbered} of them carry a regnal number in a lineage surname')
 
-    roster = list(csv.DictReader(open('reports/izumo-roster.tsv', encoding='utf-8'),
+    roster = list(csv.DictReader((ln.replace('wd:Q', 'Q') for ln in open('reports/izumo-roster.tsv', encoding='utf-8')),
                                  delimiter='\t'))
     hit, miss = [], []
     used = set()

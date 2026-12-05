@@ -108,7 +108,7 @@ def izumo_ids():
         with path.open(encoding="utf-8", newline="") as fh:
             for row in csv.DictReader(fh, delimiter="\t"):
                 if (row.get("qid") or "").strip():
-                    roster_qids.add(row["qid"].strip())
+                    roster_qids.add(row["qid"].strip().removeprefix("wd:"))  # stored wd:Qn (2026-11-29)
     from_bio = {g for q in roster_qids for g in bio.get(q, ())}
     print(f"   bio links contribute {len(from_bio)} of the {len(ids | from_bio)} Izumo ids")
     return ids | from_bio

@@ -42,7 +42,7 @@ def main():
     print(f'{len(q2g)} QIDs linked from a Geni About Me')
 
     roster = list(csv.DictReader(
-        open(ROOT / 'reports' / 'izumo-roster.tsv', encoding='utf-8'), delimiter='\t'))
+        (ln.replace('wd:Q', 'Q') for ln in open(ROOT / 'reports' / 'izumo-roster.tsv', encoding='utf-8')), delimiter='\t'))
     with_qid = [r for r in roster if (r.get('qid') or '').strip()]
     print(f'{len(roster)} rostered, {len(with_qid)} carrying a Wikidata item')
 

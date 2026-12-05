@@ -54,7 +54,7 @@ rows.sort(key=keyf)
 with open('reports/izumo-roster.tsv', 'w', encoding='utf-8', newline='') as f:
     w = csv.writer(f, delimiter='\t')
     w.writerow(['regnal', 'name', 'qid', 'lineage', 'role'])
-    w.writerows(rows)
+    w.writerows(r[:2] + (('wd:' + r[2]) if r[2] else '',) + r[3:] for r in rows)  # wd:Qn: every stored Q carries its namespace (2026-11-29)
 
 withq = sum(1 for r in rows if r[2])
 regn = sum(1 for r in rows if r[0])

@@ -68,7 +68,7 @@ def load_scope(path):
     """The QIDs to restrict to. Any file with a `qid` column, delimiter guessed."""
     text = (ROOT / path).read_text(encoding="utf-8")
     delim = "\t" if "\t" in text.splitlines()[0] else ","
-    return {row["qid"].strip()
+    return {row["qid"].strip().removeprefix("wd:")   # scope tables store wd:Qn (2026-11-29)
             for row in csv.DictReader(text.splitlines(), delimiter=delim)
             if (row.get("qid") or "").strip()}
 
