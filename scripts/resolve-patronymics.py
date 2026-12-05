@@ -155,7 +155,9 @@ def main():
     with io.open(OUT, "w", encoding="utf-8", newline="") as fh:
         w = csv.DictWriter(fh, delimiter="\t", fieldnames=list(rows[0]), lineterminator="\n")
         w.writeheader()
-        w.writerows(rows)
+        # wd:Qn in the qid columns, item by item: every stored Q carries its namespace (2026-11-29)
+        wd = lambda v: " ".join(("wd:" + t) if t[:1] == "Q" and t[1:].isdigit() else t for t in str(v).split(" ")) if v else v
+        w.writerows({k: (wd(v) if k in ("father_qid", "father_p735", "p144_targets", "person_qid") else v) for k, v in r.items()} for r in rows)
 
     for status, n in tally.most_common():
         print(f"  {n:>6,}  {status}")
