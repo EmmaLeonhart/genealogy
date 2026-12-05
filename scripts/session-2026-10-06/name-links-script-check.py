@@ -19,7 +19,7 @@ def script_of(s):
     return ""
 
 
-plan = [r for r in csv.DictReader(open(ROOT / "reports/name-item-plan.csv", encoding="utf-8"))
+plan = [r for r in csv.DictReader((ln.replace(",wd:Q", ",Q") for ln in open(ROOT / "reports/name-item-plan.csv", encoding="utf-8")))
         if r["existing_qid"] and r["script"] == "Latin"]
 qids = sorted({r["existing_qid"] for r in plan})
 info = {}

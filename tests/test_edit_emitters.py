@@ -71,7 +71,7 @@ def test_a_name_whose_label_is_ambiguous_is_never_created():
         pytest.skip("name-item-plan.csv not generated yet")
     import csv
     csv.field_size_limit(10 ** 7)
-    rows = list(csv.DictReader(path.open(encoding="utf-8", newline="")))
+    rows = list(csv.DictReader((ln.replace(",wd:Q", ",Q") for ln in path.open(encoding="utf-8", newline=""))))
     ambiguous = [r for r in rows if r["action"].startswith("AMBIGUOUS")]
     assert ambiguous, "no ambiguous names at all - the guard may have been lost"
 
@@ -94,7 +94,7 @@ def test_a_name_item_that_exists_is_linked_not_created():
     if not path.exists():
         pytest.skip("name-item-plan.csv not generated yet")
     csv.field_size_limit(10 ** 7)
-    for row in csv.DictReader(path.open(encoding="utf-8", newline="")):
+    for row in csv.DictReader((ln.replace(",wd:Q", ",Q") for ln in path.open(encoding="utf-8", newline=""))):
         if row["existing_qid"]:
             assert row["action"] == "link", (
                 f"{row['token']!r} already has {row['existing_qid']} and is "

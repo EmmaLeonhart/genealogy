@@ -484,7 +484,7 @@ def test_the_plan_covers_every_usage_the_classifier_asks_for():
     if not plan_path.exists():
         pytest.skip("no name plan built")
     import csv as _csv
-    rows = list(_csv.DictReader(open(plan_path, encoding="utf-8")))
+    rows = list(_csv.DictReader((ln.replace(",wd:Q", ",Q") for ln in open(plan_path, encoding="utf-8"))))
     have_patronymic = {r["token"] for r in rows if r["usage"] == "patronymic"}
     missing = [r for r in rows
                if r["usage"] in ("given", "family")
@@ -1221,6 +1221,7 @@ def test_every_name_item_emitter_refuses_the_abbreviation():
         import csv
         abbrev = re.compile(r"^(.+?)s(dtr|dt|dtt|dttr|dr|d)\.?$", re.I)
         with plan.open(encoding="utf-8") as fh:
+            fh = (ln.replace(",wd:Q", ",Q") for ln in fh)  # name-item-plan.csv stores wd:Qn in existing_qid (2026-11-29)
             bad = [r["token"] for r in csv.DictReader(fh) if abbrev.match(r["token"])]
         assert not bad, f"abbreviated tokens planned as name items: {bad[:10]}"
 

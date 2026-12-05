@@ -340,6 +340,7 @@ def name_item_cjk_labels(extra=()):
         print("no name-item-plan.csv; name item CJK labels not refreshed")
         return
     with open(plan, encoding="utf-8", newline="") as fh:
+        fh = (ln.replace(",wd:Q", ",Q") for ln in fh)  # name-item-plan.csv stores wd:Qn in existing_qid (2026-11-29)
         qids = sorted(({(r.get("existing_qid") or "").strip() for r in csv.DictReader(fh)}
                        | set(extra)) - {""})
     rows, i, waits = [], 0, 0

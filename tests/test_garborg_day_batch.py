@@ -183,6 +183,7 @@ def known_name_items():
     plan = REPO / "reports" / "name-item-plan.csv"
     if plan.exists():
         with open(plan, encoding="utf-8") as f:
+            f = (ln.replace(",wd:Q", ",Q") for ln in f)  # name-item-plan.csv stores wd:Qn in existing_qid (2026-11-29)
             out |= {(row.get("existing_qid") or "").strip()
                     for row in csv.DictReader(f)}
 

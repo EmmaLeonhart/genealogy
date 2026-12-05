@@ -2528,6 +2528,7 @@ def load_plan(path: Path | None = None) -> dict:
     path = path or ROOT / "reports" / "name-item-plan.csv"
     out = {}
     with open(path, encoding="utf-8") as f:
+        f = (ln.replace(",wd:Q", ",Q") for ln in f)  # name-item-plan.csv stores wd:Qn in existing_qid (2026-11-29)
         for row in csv.DictReader(f):
             # A lone Latin letter is never a family name (`N.` is Nordre/Nedre on a farm): a
             # stale plan row must not create one. See `classify_fields`, SURN loop.

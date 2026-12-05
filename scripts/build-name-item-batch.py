@@ -304,7 +304,8 @@ def main() -> int:
     with CSV_OUT.open("w", encoding="utf-8", newline="") as fh:
         w = csv.DictWriter(fh, fieldnames=list(rows[0]))
         w.writeheader()
-        w.writerows(rows)
+        # wd:Qn in existing_qid: every stored Q carries its namespace (2026-11-29); the JSON keeps bare ids
+        w.writerows({**r, "existing_qid": ("wd:" + r["existing_qid"]) if str(r.get("existing_qid") or "")[:1] == "Q" else r.get("existing_qid")} for r in rows)
     JSON_OUT.write_text(json.dumps(edits, ensure_ascii=False, indent=1),
                         encoding="utf-8")
 

@@ -89,6 +89,7 @@ def our_name_items():
     """`{qid: token}` for the name items this corpus actually bears."""
     out = {}
     with PLAN.open(encoding="utf-8", newline="") as fh:
+        fh = (ln.replace(",wd:Q", ",Q") for ln in fh)  # name-item-plan.csv stores wd:Qn in existing_qid (2026-11-29)
         for row in csv.DictReader(fh):
             qid = (row.get("existing_qid") or "").strip()
             token = (row.get("token") or "").strip()
@@ -128,6 +129,7 @@ def main() -> int:
     # deterministic: most-borne first, then the qid. § *SORTING MUST BE DETERMINISTIC*
     bearers = {}
     with PLAN.open(encoding="utf-8", newline="") as fh:
+        fh = (ln.replace(",wd:Q", ",Q") for ln in fh)  # name-item-plan.csv stores wd:Qn in existing_qid (2026-11-29)
         for row in csv.DictReader(fh):
             qid = (row.get("existing_qid") or "").strip()
             if qid.startswith("Q"):

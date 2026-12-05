@@ -3901,6 +3901,7 @@ def name_item_cjk():
                     by_qid[r["qid"]][r["lang"]] = r["label"]
             qids_of = collections.defaultdict(set)
             with open(plan_path, encoding="utf-8", newline="") as fh:
+                fh = (ln.replace(",wd:Q", ",Q") for ln in fh)  # name-item-plan.csv stores wd:Qn in existing_qid (2026-11-29)
                 for r in csv.DictReader(fh):
                     q = (r.get("existing_qid") or "").strip()
                     if q:

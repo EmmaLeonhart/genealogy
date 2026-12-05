@@ -94,7 +94,7 @@ def main():
     args = ap.parse_args()
 
     ua = {"User-Agent": require_agent()}
-    rows = [r for r in csv.DictReader(PLAN.open(encoding="utf-8", newline=""))
+    rows = [r for r in csv.DictReader((ln.replace(",wd:Q", ",Q") for ln in PLAN.open(encoding="utf-8", newline="")))
             if r["action"] == "create" and r["usage"] == args.usage
             and r["script"] == args.script]
     done = set()
