@@ -183,7 +183,8 @@ def main() -> int:
                 "wd_end_cause", "wd_series_ordinal", "wd_reference_count",
             ]
         )
-        writer.writerows(rows)
+        # wd:Qn in husband_qid and wife_qid (columns 3 and 6): every stored Q carries its namespace (2026-11-29)
+        writer.writerows([("wd:" + v) if i in (3, 6) and str(v)[:1] == "Q" else v for i, v in enumerate(r)] for r in rows)
 
     print(f"\nwrote {OUTPUT} — {len(rows):,} rows")
     print(f"{both_linked:,} have both spouses carrying a Wikidata item\n")

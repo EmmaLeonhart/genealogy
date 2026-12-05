@@ -171,7 +171,8 @@ def main() -> int:
                                 fieldnames=["qid", "label", "languages",
                                             "distinct_latin", "verdict"])
         writer.writeheader()
-        writer.writerows(sorted(rows, key=lambda r: (-r["languages"], r["qid"])))
+        writer.writerows({**r, "qid": ("wd:" + r["qid"]) if str(r["qid"])[:1] == "Q" else r["qid"]}  # wd:Qn: every stored Q carries its namespace (2026-11-29)
+                         for r in sorted(rows, key=lambda r: (-r["languages"], r["qid"])))
 
     # ⛔ `mul` ONLY. The old version wrote `en` as well, and that is a different claim: an item
     # whose `en` is absent is a gap in English, while `mul` absent on an item ten languages agree

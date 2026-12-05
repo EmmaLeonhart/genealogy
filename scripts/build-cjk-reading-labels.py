@@ -201,7 +201,7 @@ def main() -> int:
         w = csv.writer(fh, delimiter=TAB, lineterminator="\n")
         w.writerow(["geni_id", "qid", "cjk_names", "han_tokens", "ko", "ko_variants",
                     "ja_sourced", "zh"])
-        w.writerows(rows)
+        w.writerows([r[0], ("wd:" + r[1]) if str(r[1])[:1] == "Q" else r[1]] + list(r[2:]) for r in rows)  # wd:Qn: every stored Q carries its namespace (2026-11-29)
 
     print("\nwrote %s - %s people" % (OUT.relative_to(ROOT), format(len(rows), ",")))
     for k, v in tally.most_common():
