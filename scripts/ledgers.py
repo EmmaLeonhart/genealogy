@@ -87,7 +87,7 @@ def _pairs_from_source(spec: str) -> list[tuple[str, str]]:
         delim = "\t" if path.suffix.lower() == ".tsv" else ","
         with path.open(encoding="utf-8") as fh:
             for row in csv.DictReader(fh, delimiter=delim):
-                q = (row.get("qid") or "").strip()
+                q = (row.get("qid") or "").strip().removeprefix("wd:")  # stored wd:Qn (2026-11-29)
                 g = (row.get("geni_ids") or row.get("geni_id") or "").strip()
                 # A roster may carry several ids in one cell; each is its own pair.
                 for one in re.split(r"[ ,;|]+", g):
@@ -121,7 +121,7 @@ def dated_pairs(today: datetime.date | None = None) -> list[tuple[str, str]]:
     out = []
     with DATED.open(encoding="utf-8") as fh:
         for row in csv.DictReader(fh, delimiter="\t"):
-            qid = (row.get("qid") or "").strip()
+            qid = (row.get("qid") or "").strip().removeprefix("wd:")  # stored wd:Qn (2026-11-29)
             gid = (row.get("geni_id") or "").strip()
             try:
                 live = datetime.date.fromisoformat((row.get("active_from") or "").strip()) <= today
@@ -164,7 +164,7 @@ def _read(path: Path, blank_geni: bool = False) -> list[tuple[str, str]]:
     out = []
     with path.open(encoding="utf-8") as fh:
         for row in csv.DictReader(fh, delimiter="\t"):
-            qid = (row.get("qid") or "").strip()
+            qid = (row.get("qid") or "").strip().removeprefix("wd:")  # stored wd:Qn (2026-11-29)
             gid = (row.get("geni_id") or "").strip()
             if qid.startswith("Q") and (gid.isdigit() or (blank_geni and not gid)):
                 out.append((qid, gid))

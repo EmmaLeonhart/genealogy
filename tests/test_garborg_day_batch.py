@@ -397,6 +397,7 @@ def _manual_identification_qids():
         return set()
     out = set()
     with open(path, encoding="utf-8") as fh:
+        fh = (fh_ln[3:] if fh_ln.startswith("wd:Q") else fh_ln for fh_ln in fh)  # identifications.tsv stores wd:Qn in its first column (2026-11-29)
         for row in csv.DictReader(fh, delimiter="	"):
             if (row.get("qid") or "").startswith("Q"):
                 out.add(row["qid"])

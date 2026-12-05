@@ -118,7 +118,7 @@ def pairs(path: Path):
     out = []
     with path.open(encoding="utf-8") as fh:
         for row in csv.DictReader(fh, delimiter="\t"):
-            qid = (row.get("qid") or "").strip()
+            qid = (row.get("qid") or "").strip().removeprefix("wd:")  # stored wd:Qn (2026-11-29)
             gid = (row.get("geni_id") or "").strip()
             if qid.startswith("Q") and gid.isdigit():
                 out.append((qid, gid))

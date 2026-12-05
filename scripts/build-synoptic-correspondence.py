@@ -223,8 +223,10 @@ def main():
                      else "both from Wikidata" if flat == {"wikidata-p2600"}
                      else "other")
             for q in sorted(qs):
-                w.writerow([g, q, ";".join(per[q]),
-                            ";".join(sorted(qs - {q})), shape])
+                # wd:Qn for the candidate and each rival: every stored Q carries its namespace (2026-11-29)
+                wd = lambda v: ";".join(("wd:" + t) if t[:1] == "Q" else t for t in v.split(";"))
+                w.writerow([g, wd(q), ";".join(per[q]),
+                            ";".join(wd(x) for x in sorted(qs - {q})), shape])
     print(f"wrote {conf.relative_to(ROOT)} - {len(conflicts)} conflicts, "
           f"one row per candidate, to be settled by hand")
 
