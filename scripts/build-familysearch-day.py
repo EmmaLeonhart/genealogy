@@ -519,6 +519,7 @@ def read_geni_qids(G):
         geni_q.pop(g, None)
     if CORRESPONDENCE.exists():
         with open(CORRESPONDENCE, encoding="utf-8") as fh:
+            fh = (( ln[3:] if ln.startswith("wd:Q") else ln).replace("\twd:Q", "\tQ").replace(",wd:Q", ",Q").replace(";wd:Q", ";Q").replace("|wd:Q", "|Q") for ln in fh)  # synoptic-correspondence.tsv stores wd:Qn (2026-11-29)
             for row in csv.DictReader(fh, delimiter="\t"):
                 g, q = (row.get("geni_id") or "").strip(), (row.get("qid") or "").strip()
                 if g and q.startswith("Q") and g not in twice:

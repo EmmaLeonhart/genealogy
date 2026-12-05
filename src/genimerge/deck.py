@@ -154,6 +154,7 @@ def load_correspondence():
     if not SYNOPTIC.exists():
         return qids, genis, qid_of
     with io.open(SYNOPTIC, encoding="utf-8", newline="") as fh:
+        fh = (( ln[3:] if ln.startswith("wd:Q") else ln).replace("\twd:Q", "\tQ").replace(",wd:Q", ",Q").replace(";wd:Q", ";Q").replace("|wd:Q", "|Q") for ln in fh)  # synoptic-correspondence.tsv stores wd:Qn (2026-11-29)
         for r in csv.DictReader(fh, delimiter="\t"):
             if r.get("qid") and r.get("geni_id"):
                 qids.add(r["qid"])

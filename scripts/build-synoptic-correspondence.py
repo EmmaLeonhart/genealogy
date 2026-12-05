@@ -189,7 +189,8 @@ def main():
         w.writerow(["qid", "geni_id", "sources", "qid_has_other_geni_ids",
                     "geni_id_has_other_qids"])
         for (q, g), src in sorted(pairs.items()):
-            w.writerow([q, g, ";".join(sorted(src)),
+            # wd:Qn: every stored Q carries its namespace (2026-11-29); the readers strip it
+            w.writerow([";".join(("wd:" + x) if x[:1] == "Q" else x for x in q.split(";")), g, ";".join(sorted(src)),
                         len(by_qid[q]) - 1, len(by_geni[g]) - 1])
     print(f"\nwrote {out.relative_to(ROOT)}")
 

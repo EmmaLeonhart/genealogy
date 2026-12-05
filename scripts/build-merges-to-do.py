@@ -108,6 +108,7 @@ def ledger_against_correspondence():
         return []
     rival = collections.defaultdict(dict)
     with io.open(CORRESPONDENCE, encoding="utf-8") as fh:
+        fh = (( ln[3:] if ln.startswith("wd:Q") else ln).replace("\twd:Q", "\tQ").replace(",wd:Q", ",Q").replace(";wd:Q", ";Q").replace("|wd:Q", "|Q") for ln in fh)  # synoptic-correspondence.tsv stores wd:Qn (2026-11-29)
         for r in csv.DictReader(fh, delimiter=tab):
             g, q = r.get("geni_id", ""), r.get("qid", "")
             if g in led and q and q not in led[g]:

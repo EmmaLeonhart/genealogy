@@ -89,6 +89,7 @@ def main():
     # -- the join, both directions, from the one correspondence ---------------
     geni_of = collections.defaultdict(set)
     with open(ROOT / "reports" / "synoptic-correspondence.tsv", encoding="utf-8") as f:
+        f = (( ln[3:] if ln.startswith("wd:Q") else ln).replace("\twd:Q", "\tQ").replace(",wd:Q", ",Q").replace(";wd:Q", ";Q").replace("|wd:Q", "|Q") for ln in f)  # synoptic-correspondence.tsv stores wd:Qn (2026-11-29)
         for row in csv.DictReader(f, delimiter="\t"):
             if row["qid"] in scope:
                 geni_of[row["qid"]].add(row["geni_id"])

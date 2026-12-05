@@ -7967,6 +7967,7 @@ def main():
     known_pair = {}
     if correspondence.exists():
         with open(correspondence, encoding="utf-8") as f:
+            f = (( ln[3:] if ln.startswith("wd:Q") else ln).replace("\twd:Q", "\tQ").replace(",wd:Q", ",Q").replace(";wd:Q", ";Q").replace("|wd:Q", "|Q") for ln in f)  # synoptic-correspondence.tsv stores wd:Qn (2026-11-29)
             for row in csv.DictReader(f, delimiter="	"):
                 g, q = (row.get("geni_id") or "").strip(), (row.get("qid") or "").strip()
                 if g and q:
