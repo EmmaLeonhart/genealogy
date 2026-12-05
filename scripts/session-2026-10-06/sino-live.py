@@ -32,7 +32,7 @@ for r in rows:
                 "live": "yes" if hit else "no", "statement_ids": " ".join(c["id"] for c in hit),
                 "item_redirect_to": e.get("redirects", {}).get("to", "") if isinstance(e.get("redirects"), dict) else ""})
 with open(ROOT / "reports/sinosphere-name-live-2026-10-06.csv", "w", encoding="utf-8", newline="") as f:
-    w = csv.DictWriter(f, fieldnames=list(out[0])); w.writeheader(); w.writerows(out)
+    w = csv.DictWriter(f, fieldnames=list(out[0])); w.writeheader(); w.writerows({**o, **{k: ("wd:" + o[k]) if str(o.get(k) or "")[:1] == "Q" and str(o[k])[1:].isdigit() else o.get(k) for k in ('qid', 'value', 'item_redirect_to') if k in o}} for o in out)  # wd:Qn (2026-11-29)
 for q in junk:
     e = ents.get(q, {})
     print(q, "labels:", {k: v["value"] for k, v in e.get("labels", {}).items()},

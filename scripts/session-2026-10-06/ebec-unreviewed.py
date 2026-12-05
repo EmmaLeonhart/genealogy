@@ -29,7 +29,7 @@ for r in rows:
                 "value_label": label(r["value"]),
                 "live": "yes" if r["value"] in vals or tgt.get("id") in vals else "no"})
 with open(ROOT / "reports/zipper-ebec-unreviewed-2026-10-06.csv", "w", encoding="utf-8", newline="") as f:
-    w = csv.DictWriter(f, fieldnames=list(out[0])); w.writeheader(); w.writerows(out)
+    w = csv.DictWriter(f, fieldnames=list(out[0])); w.writeheader(); w.writerows({**o, **{k: ("wd:" + o[k]) if str(o.get(k) or "")[:1] == "Q" and str(o[k])[1:].isdigit() else o.get(k) for k in ('subject', 'value', 'zipper_qid', 'subject_now', 'value_now') if k in o}} for o in out)  # wd:Qn (2026-11-29)
 for o in out:
     print(" | ".join(o[k] for k in ("subject", "subject_label", "property", "value", "value_label", "band",
                                    "our_person", "their_person", "live", "subject_now", "value_now")))
