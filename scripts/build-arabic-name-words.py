@@ -124,7 +124,9 @@ def main():
     with OUT.open("w", encoding="utf-8", newline="\n") as f:
         f.write("arabic\tlatin\tletter_reading\tagreeing_items\tcandidates\n")
         for r in rows:
-            f.write("\t".join(map(str, r)) + "\n")
+            # wd:Qn in agreeing_items: every stored Q carries its namespace (2026-11-29)
+            f.write("\t".join(",".join(("wd:" + q) if q[:1] == "Q" and q[1:].isdigit() else q for q in str(c).split(",")) if i == 3 else str(c)
+                              for i, c in enumerate(r)) + "\n")
     print(f"{len(words)} words, {found} with a name item, {len(rows)} spelled -> {OUT}")
 
 
