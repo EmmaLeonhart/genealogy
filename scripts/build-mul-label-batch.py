@@ -42,7 +42,7 @@ NAME_SOURCES = ("wikidata's own English label", "romanised from")
 
 def main():
     sys.stdout.reconfigure(encoding="utf-8", errors="replace")
-    step1 = json.loads(io.open(EN, encoding="utf-8").read())
+    step1 = json.loads(io.open(EN, encoding="utf-8").read().replace('"wd:Q', '"Q'))  # stored wd:Qn (2026-11-29)
     print("step 1 edits: %d" % len(step1))
 
     edits, skipped = [], Counter()
@@ -62,7 +62,8 @@ def main():
             "kind": "add",
             "derived_from": "en, which came from %s" % why,
         })
-    OUT.write_text(json.dumps(edits, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    import os as _os, sys as _sys; _sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__))); import qns  # wd:Qn (2026-11-29)
+    OUT.write_text(json.dumps(qns.stored(edits), ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 
     by = Counter(e["derived_from"] for e in edits)
     md = ["# Step 2 — `mul` for every individual, derived from `en`", "",

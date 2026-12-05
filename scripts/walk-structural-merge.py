@@ -317,7 +317,8 @@ def walk_all(anchors, fam, ourqid, names, label_sets, depth):
         "child_geni_id": child,
     } for g, (nm, pos, child) in sorted(placeholders.items())]
     j = REPO / "reports" / "wikidata-structural-placeholders.json"
-    j.write_text(_json.dumps(edits, ensure_ascii=False, indent=1), encoding="utf-8")
+    import os as _os, sys as _sys; _sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__))); import qns  # wd:Qn (2026-11-29)
+    j.write_text(_json.dumps(qns.stored(edits), ensure_ascii=False, indent=1), encoding="utf-8")
 
     for k, v in tally.most_common():
         print(f"  {v:>8,}  {k}")

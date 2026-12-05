@@ -80,7 +80,8 @@ def main():
     }
 
     out = ROOT / 'reports' / 'wikidata-izumo-beyond-chart.json'
-    out.write_text(json.dumps([obj], indent=2, ensure_ascii=False) + '\n',
+    import os as _os, sys as _sys; _sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__))); import qns  # wd:Qn (2026-11-29)
+    out.write_text(json.dumps(qns.stored([obj]), indent=2, ensure_ascii=False) + '\n',
                    encoding='utf-8')
     print(f'wrote {out.relative_to(ROOT)} -- 1 create_individual')
     print('the other ten already have items and are in the P2600 batch')

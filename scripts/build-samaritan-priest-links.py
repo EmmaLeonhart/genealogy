@@ -190,7 +190,8 @@ def main() -> int:
         w = csv.DictWriter(fh, fieldnames=list(rows[0]))
         w.writeheader()
         w.writerows({**r, "qid": ("wd:" + r["qid"]) if str(r.get("qid") or "")[:1] == "Q" else r.get("qid")} for r in rows)  # wd:Qn: every stored Q carries its namespace (2026-11-29)
-    JSON_OUT.write_text(json.dumps(edits, ensure_ascii=False, indent=1),
+    import os as _os, sys as _sys; _sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__))); import qns  # wd:Qn (2026-11-29)
+    JSON_OUT.write_text(json.dumps(qns.stored(edits), ensure_ascii=False, indent=1),
                         encoding="utf-8")
 
     print(f"\n{matched} of {len(wanted)} matched to a Geni profile")

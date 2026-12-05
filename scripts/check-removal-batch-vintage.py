@@ -56,7 +56,7 @@ GENI_ID = "P2600"
 
 def main():
     batch = json.loads((ROOT / "reports" / "wikidata-remove-wrong-p2600.json")
-                       .read_text(encoding="utf-8"))
+                       .read_text(encoding="utf-8").replace('"wd:Q', '"Q'))  # stored wd:Qn (2026-11-29)
     by_item = collections.defaultdict(list)
     for e in batch:
         by_item[e["subject"]["qid"]].append(e)

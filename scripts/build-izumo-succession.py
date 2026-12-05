@@ -174,7 +174,8 @@ def main():
                     "remove": [],
                 })
 
-    OUT.write_text(json.dumps(edits, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    import os as _os, sys as _sys; _sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__))); import qns  # wd:Qn (2026-11-29)
+    OUT.write_text(json.dumps(qns.stored(edits), ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     forks = [e for e in edits
              if sum(1 for q in e["add"][0]["qualifiers"] if q["property"] == "P1366") > 1]
     chained = sum(1 for e in edits

@@ -78,7 +78,7 @@ def main():
             v = (r.get("romanised") or "").strip()
             if v and r["geni_id"] in need and r["geni_id"] not in src:
                 src[r["geni_id"]] = (v, "romanised from %s" % r["culture"])
-    for e in json.loads(io.open(PLACE, encoding="utf-8").read()):
+    for e in json.loads(io.open(PLACE, encoding="utf-8").read().replace('"wd:Q', '"Q')):  # stored wd:Qn (2026-11-29)
         g = (e.get("subject") or {}).get("geni_id")
         v = (e.get("labels") or {}).get("en")
         if g and v and g in need and g not in src:
@@ -94,7 +94,8 @@ def main():
         "kind": "add",
         "derived_from": why,
     } for g, (v, why) in sorted(src.items())]
-    OUT.write_text(json.dumps(edits, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    import os as _os, sys as _sys; _sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__))); import qns  # wd:Qn (2026-11-29)
+    OUT.write_text(json.dumps(qns.stored(edits), ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 
     by = Counter(why for _, why in src.values())
     short = len(need) - len(src)

@@ -142,7 +142,8 @@ def main() -> int:
                     "derived_from": "transcribed from the Latin label",
                 })
 
-    OUT.write_text(json.dumps(edits, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    import os as _os, sys as _sys; _sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__))); import qns  # wd:Qn (2026-11-29)
+    OUT.write_text(json.dumps(qns.stored(edits), ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 
     lines = ["# `ja`, `zh` and `ko` transcribed, for people who already have a QID", "",
              "Built by `scripts/build-cjk-transcription-labels.py`. **Emits nothing to Wikidata.**",

@@ -47,7 +47,7 @@ def _load(name: str):
 def _edits(path: Path):
     if not path.exists():
         pytest.skip(f"{path.name} not generated yet")
-    data = json.loads(path.read_text(encoding="utf-8"))
+    data = json.loads(path.read_text(encoding="utf-8").replace('"wd:Q', '"Q'))  # stored wd:Qn (2026-11-29)
     return data if isinstance(data, list) else data.get("edits", [])
 
 

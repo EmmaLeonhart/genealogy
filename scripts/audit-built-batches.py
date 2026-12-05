@@ -27,7 +27,7 @@ REPORTS = ROOT / 'reports'
 
 def count_json(path):
     try:
-        data = json.loads(path.read_text(encoding='utf-8'))
+        data = json.loads(path.read_text(encoding='utf-8').replace('"wd:Q', '"Q'))  # stored wd:Qn (2026-11-29)
     except (ValueError, OSError) as e:
         return None, f'unreadable: {e}'
     if isinstance(data, list):

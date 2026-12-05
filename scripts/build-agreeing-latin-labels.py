@@ -189,7 +189,8 @@ def main() -> int:
             "kind": "add",
             "derived_from": "two or more of the item's own Latin-alphabet labels, agreeing",
         })
-    OUT_JSON.write_text(json.dumps(edits, ensure_ascii=False, indent=1) + "\n",
+    import os as _os, sys as _sys; _sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__))); import qns  # wd:Qn (2026-11-29)
+    OUT_JSON.write_text(json.dumps(qns.stored(edits), ensure_ascii=False, indent=1) + "\n",
                         encoding="utf-8")
 
     disagree = sum(1 for r in rows if r["verdict"] == "labels disagree")

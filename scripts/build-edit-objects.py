@@ -384,7 +384,8 @@ def main() -> int:
                 })
 
     OUT_JSON.parent.mkdir(parents=True, exist_ok=True)
-    OUT_JSON.write_text(json.dumps(objects, ensure_ascii=False, indent=1), encoding="utf-8")
+    import os as _os, sys as _sys; _sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__))); import qns  # wd:Qn (2026-11-29)
+    OUT_JSON.write_text(json.dumps(qns.stored(objects), ensure_ascii=False, indent=1), encoding="utf-8")
     with open(OUT_CSV, "w", encoding="utf-8", newline="") as handle:
         writer = csv.writer(handle)
         writer.writerow(["id", "type", "qid", "geni_id", "requires", "cited"])

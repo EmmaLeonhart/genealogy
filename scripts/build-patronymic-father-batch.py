@@ -94,7 +94,8 @@ def main():
                 "note": "%s implies a father called %s" % (r["token"], name),
             })
 
-    OUT.write_text(json.dumps(edits, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    import os as _os, sys as _sys; _sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__))); import qns  # wd:Qn (2026-11-29)
+    OUT.write_text(json.dumps(qns.stored(edits), ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     creates = sum(1 for e in edits if e["type"] == "create_individual")
     links = len(edits) - creates
     shared = sum(1 for e in edits if e["type"] == "create_individual" and len(e["attested_by"]) > 1)

@@ -289,7 +289,8 @@ def main() -> int:
             "describes_via": "" if decided["name"] else (row["remainder"] or ""),
         })
 
-    OUT.write_text(json.dumps(edits, ensure_ascii=False, indent=1), encoding="utf-8")
+    import os as _os, sys as _sys; _sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__))); import qns  # wd:Qn (2026-11-29)
+    OUT.write_text(json.dumps(qns.stored(edits), ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"wrote {OUT} ({len(edits):,} set_labels edits)\n")
     for (store, rule), count in tally.most_common():
         print(f"  {count:>7,}  {store:<9} {rule}")

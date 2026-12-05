@@ -430,7 +430,8 @@ def main():
 
     edits_path = ROOT / "reports" / "wikidata-remove-wrong-p2600.json"
     edits_path.parent.mkdir(parents=True, exist_ok=True)
-    edits_path.write_text(json.dumps(edits, indent=1, ensure_ascii=False), encoding="utf-8")
+    import os as _os, sys as _sys; _sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__))); import qns  # wd:Qn (2026-11-29)
+    edits_path.write_text(json.dumps(qns.stored(edits), indent=1, ensure_ascii=False), encoding="utf-8")
 
     print(f"\nwrote {dest.relative_to(ROOT)}")
     for k, v in tally.most_common():

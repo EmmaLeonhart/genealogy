@@ -176,7 +176,8 @@ def main() -> int:
 
     out = REPO / args.out
     out.parent.mkdir(parents=True, exist_ok=True)
-    out.write_text(json.dumps(batch, indent=1, ensure_ascii=False) + "\n",
+    import os as _os, sys as _sys; _sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__))); import qns  # wd:Qn (2026-11-29)
+    out.write_text(json.dumps(qns.stored(batch), indent=1, ensure_ascii=False) + "\n",
                    encoding="utf-8")
     print(f"wrote {out} ({len(batch)} create_individual entries)")
 

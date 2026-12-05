@@ -32,7 +32,7 @@ pytestmark = pytest.mark.skipif(not BATCH.exists(), reason="succession batch not
 
 
 def edits():
-    return json.loads(BATCH.read_text(encoding="utf-8"))
+    return json.loads(BATCH.read_text(encoding="utf-8").replace('"wd:Q', '"Q'))  # stored wd:Qn (2026-11-29)
 
 
 def quals(edit):

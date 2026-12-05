@@ -244,7 +244,8 @@ def main() -> int:
             "skipped_a_relative": r.get("skipped_a_relative") or None,
         })
 
-    OUT.write_text(json.dumps(edits, ensure_ascii=False, indent=1), encoding="utf-8")
+    import os as _os, sys as _sys; _sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__))); import qns  # wd:Qn (2026-11-29)
+    OUT.write_text(json.dumps(qns.stored(edits), ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"wrote {OUT} ({len(edits):,} set_labels edits)\n")
     for k, v in counts.most_common():
         print(f"  {v:>7,}  {k}")

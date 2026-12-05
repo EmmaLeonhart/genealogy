@@ -49,7 +49,7 @@ def edits():
     out = []
     for path in sorted(REPORTS.glob("wikidata-*.json")):
         try:
-            data = json.loads(path.read_text(encoding="utf-8"))
+            data = json.loads(path.read_text(encoding="utf-8").replace('"wd:Q', '"Q'))  # stored wd:Qn (2026-11-29)
         except ValueError:
             continue
         items = data if isinstance(data, list) else data.get("edits", [])

@@ -306,7 +306,8 @@ def main() -> int:
         w.writeheader()
         # wd:Qn in existing_qid: every stored Q carries its namespace (2026-11-29); the JSON keeps bare ids
         w.writerows({**r, "existing_qid": ("wd:" + r["existing_qid"]) if str(r.get("existing_qid") or "")[:1] == "Q" else r.get("existing_qid")} for r in rows)
-    JSON_OUT.write_text(json.dumps(edits, ensure_ascii=False, indent=1),
+    import os as _os, sys as _sys; _sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__))); import qns  # wd:Qn (2026-11-29)
+    JSON_OUT.write_text(json.dumps(qns.stored(edits), ensure_ascii=False, indent=1),
                         encoding="utf-8")
 
     print(f"\nwrote {CSV_OUT} ({len(rows):,} name items planned)")

@@ -156,7 +156,8 @@ def main() -> int:
     print(f"wrote {out} ({len(rows)} rows)")
 
     b = REPO / args.batch_out
-    b.write_text(json.dumps(batch, indent=1, ensure_ascii=False) + "\n",
+    import os as _os, sys as _sys; _sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__))); import qns  # wd:Qn (2026-11-29)
+    b.write_text(json.dumps(qns.stored(batch), indent=1, ensure_ascii=False) + "\n",
                  encoding="utf-8")
     print(f"wrote {b} ({len(batch)} add_geni_id entries)")
 

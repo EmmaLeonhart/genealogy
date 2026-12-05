@@ -140,7 +140,8 @@ def main() -> int:
         })
 
     OUT_JSON.parent.mkdir(parents=True, exist_ok=True)
-    OUT_JSON.write_text(json.dumps(objects, ensure_ascii=False, indent=1),
+    import os as _os, sys as _sys; _sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__))); import qns  # wd:Qn (2026-11-29)
+    OUT_JSON.write_text(json.dumps(qns.stored(objects), ensure_ascii=False, indent=1),
                         encoding="utf-8")
 
     L: list[str] = []

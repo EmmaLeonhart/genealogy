@@ -262,7 +262,7 @@ def main():
 
     office_qid = {}
     if SAMARITAN.exists():
-        for edit in json.loads(SAMARITAN.read_text(encoding="utf-8")):
+        for edit in json.loads(SAMARITAN.read_text(encoding="utf-8").replace('"wd:Q', '"Q')):  # stored wd:Qn (2026-11-29)
             subj = edit.get("subject", {})
             if subj.get("geni_id"):
                 office_qid[subj["geni_id"]] = subj.get("qid", "")
