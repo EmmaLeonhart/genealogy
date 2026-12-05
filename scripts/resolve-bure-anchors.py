@@ -78,6 +78,7 @@ INVERT = {'P22': children_of, 'P25': children_of,
 claimed = {}
 for line in open('out/wikidata/p2600-all.tsv', encoding='utf-8'):
     q, _, g = line.rstrip('\n').partition('\t')
+    q = q.removeprefix('wd:')  # may store wd:Qn (2026-11-29)
     claimed.setdefault(g, set()).add(q)
 
 def first_token(t):

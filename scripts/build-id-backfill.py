@@ -63,6 +63,7 @@ def roster(path):
     """`({id: {qid}}, {qid: {id}})` from a two-column roster."""
     by_id, by_q = collections.defaultdict(set), collections.defaultdict(set)
     with open(path, encoding="utf-8") as fh:
+        fh = (ln.replace("wd:", "") for ln in fh)  # p2600-all.tsv may store wd:Qn (2026-11-29)
         for line in fh:
             parts = line.rstrip("\n").split(TAB)
             if len(parts) >= 2 and parts[0].startswith("Q"):

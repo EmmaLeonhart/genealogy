@@ -53,14 +53,14 @@ def load_pairs(path: Path) -> dict[str, str]:
     """
     qids_for: dict[str, set[str]] = {}
     with io.open(path, encoding="utf-8") as fh:
-        first = fh.readline()
+        first = fh.readline().removeprefix("wd:")  # p2600-all.tsv may store wd:Qn (2026-11-29)
         if not first.startswith("Q"):
             raise SystemExit(
                 f"{path} should be qid<TAB>geni_id with no header; got {first!r}. "
                 "Rebuild it with scripts/build-p2600-all.py."
             )
         fh.seek(0)
-        for line in fh:
+        for line in (ln.replace("wd:", "") for ln in fh):
             qid, _, geni_id = line.rstrip("\n").partition("\t")
             if qid and geni_id:
                 qids_for.setdefault(geni_id, set()).add(qid)

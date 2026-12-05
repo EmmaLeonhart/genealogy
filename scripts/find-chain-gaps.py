@@ -118,7 +118,7 @@ def wikidata_by_geni_id() -> dict[str, str]:
     out: dict[str, str] = {}
     if not P2600_MAP.exists():
         return out
-    for line in P2600_MAP.read_text(encoding="utf-8").splitlines():
+    for line in P2600_MAP.read_text(encoding="utf-8").replace("wd:", "").splitlines():  # may store wd:Qn (2026-11-29)
         parts = line.split("	")
         if len(parts) >= 2:
             out.setdefault(parts[1], parts[0])
