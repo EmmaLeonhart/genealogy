@@ -239,7 +239,7 @@ def seed_for(gid, attempted, in_tree):
 def qid_num(qid):
     """`Q106577793` -> 106577793, for ordering. An unparseable qid sorts last rather than
     crashing: this column is built from live Wikidata and a surprise must not stop the file."""
-    tail = str(qid)[1:]
+    tail = str(qid).removeprefix("wd:")[1:]   # a stored Q carries wd: (2026-11-29)
     return int(tail) if tail.isdigit() else (1 << 62)
 
 
@@ -552,7 +552,8 @@ def main() -> int:
         for qid, gid, size, last in rows:
             extras = captured.get(gid, PLACEHOLDER[:len(STATS_COLUMNS)]) + [
                 "yes" if gid in exported else "no"]
-            fh.write(TAB.join([qid, gid, str(size), last] + extras) + NL)
+            # wd:Qn: every stored Q carries its namespace (Emma, 2026-11-29); the order above is the bare one
+            fh.write(TAB.join([("wd:" + qid) if qid[:1] == "Q" else qid, gid, str(size), last] + extras) + NL)
 
     print("%d P2600 holders; %d DISCONNECTED -> %s" % (len(holders), len(rows), out))
     print("  eligible now                 %7d" % ready)

@@ -89,7 +89,7 @@ def worklist_ids() -> list:
             when = (row.get("last_attempted") or "").strip()
             if when and when > cutoff:
                 continue
-            out.append((row.get("qid") or "", gid))
+            out.append(((row.get("qid") or "").removeprefix("wd:"), gid))   # stored wd:Qn (2026-11-29)
     return out
 
 

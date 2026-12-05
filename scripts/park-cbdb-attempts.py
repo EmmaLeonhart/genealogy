@@ -59,7 +59,7 @@ def main() -> int:
     for gid, qid in sorted(pairs.items()):
         if gid in seen:
             continue
-        row = [qid, gid, "0", PARK] + PLACEHOLDER
+        row = [("wd:" + qid) if qid[:1] == "Q" else qid, gid, "0", PARK] + PLACEHOLDER   # wd:Qn (2026-11-29)
         rows.append((row + [""] * width)[:width])
         appended += 1
 
