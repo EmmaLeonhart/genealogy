@@ -2560,6 +2560,7 @@ def load_plan(path: Path | None = None) -> dict:
     wrong = ROOT / "reports" / "wrong-script-name-links.tsv"
     if wrong.exists():
         with open(wrong, encoding="utf-8") as f:
+            f = (( ln[3:] if ln.startswith("wd:Q") else ln).replace("\twd:Q", "\tQ").replace(",wd:Q", ",Q").replace(";wd:Q", ";Q").replace("|wd:Q", "|Q") for ln in f)  # wrong-script-name-links.tsv stores wd:Qn (2026-11-29)
             for row in csv.DictReader(f, delimiter="\t"):
                 key = (row["token"], row["usage"])
                 if out.get(key, ("",))[0] == row["wrong_qid"]:

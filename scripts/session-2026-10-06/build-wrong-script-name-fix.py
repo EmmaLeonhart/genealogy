@@ -17,7 +17,7 @@ import wikidata_lockout  # noqa: E402
 
 UA = {"User-Agent": "genealogy-audit (https://github.com/EmmaLeonhart/genealogy)"}
 fix = {(r["token"], r["wrong_qid"]): r["qid"] for r in
-       csv.DictReader(open(ROOT / "reports/wrong-script-name-links.tsv", encoding="utf-8"), delimiter="\t")}
+       csv.DictReader((ln.replace("\twd:Q", "\tQ") for ln in open(ROOT / "reports/wrong-script-name-links.tsv", encoding="utf-8")), delimiter="\t")}
 links = [r for r in csv.DictReader((ln.replace("wd:Q", "Q") for ln in open(ROOT / "reports/name-links-wrong-script-live-2026-10-06.tsv",
                                         encoding="utf-8")), delimiter="\t")
          if (r["token"], r["linked_qid"]) in fix and r["property"] == "P735"]
