@@ -76,8 +76,8 @@ def tokens(s):
 
 
 def main():
-    targets = list(csv.DictReader(open(ROOT / "reports" / "multi-p2600-targets.tsv",
-                                       encoding="utf-8"), delimiter="\t"))
+    targets = list(csv.DictReader((ln[3:] if ln.startswith("wd:Q") else ln for ln in open(ROOT / "reports" / "multi-p2600-targets.tsv",
+                                       encoding="utf-8")), delimiter="\t"))
     judged = {r["qid"] for r in csv.DictReader(
         open(ROOT / "reports" / "multi-p2600-verdicts.tsv", encoding="utf-8"), delimiter="\t")}
     todo = [r for r in targets if r["qid"] not in judged]

@@ -71,8 +71,8 @@ def main():
                 carried[row[1].strip()].add(row[0])
     print(f"{len(carried):,} Geni ids carried by Wikidata")
 
-    targets = list(csv.DictReader(open(ROOT / "reports" / "multi-p2600-targets.tsv",
-                                       encoding="utf-8"), delimiter="\t"))
+    targets = list(csv.DictReader((ln[3:] if ln.startswith("wd:Q") else ln for ln in open(ROOT / "reports" / "multi-p2600-targets.tsv",
+                                       encoding="utf-8")), delimiter="\t"))
     want = {g for r in targets for g in r["geni_ids"].split(";")}
 
     father, mother = {}, {}
