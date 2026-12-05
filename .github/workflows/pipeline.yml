@@ -761,9 +761,10 @@ jobs:
           import runpy
           from pathlib import Path
           wd = runpy.run_path("scripts/still_to_do.py")["wd"]
-          # (wikidata-garborg-name-items.txt is not rebuilt every run and is read inside the run: its own unit, later)
+          # wikidata-garborg-name-items.txt too: build-garborg-day.py --compose rebuilds it (bare) before it reads it,
+          # so the stored wd: copy never reaches a reader inside the run.
           for name in ("wikidata-garborg-day.txt", "wikidata-garborg-day-auto.txt", "wikidata-garborg-day-manual.txt",
-                       "wikidata-familysearch-day.txt"):
+                       "wikidata-familysearch-day.txt", "wikidata-garborg-name-items.txt"):
               p = Path("reports") / name
               if p.exists():
                   text = p.read_text(encoding="utf-8")
