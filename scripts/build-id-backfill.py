@@ -132,6 +132,7 @@ def guard():
         path = REPO / "reports" / name
         if path.exists():
             with open(path, encoding="utf-8", newline="") as fh:
+                fh = (( ln[3:] if ln.startswith("wd:Q") else ln).replace("\twd:Q", "\tQ").replace(",wd:Q", ",Q").replace(";wd:Q", ";Q").replace("|wd:Q", "|Q") for ln in fh)  # the removed/suppressed statements tables stores wd:Qn (2026-11-29)
                 for row in csv.DictReader(fh, delimiter=TAB):
                     removed.add((row["qid"], row["property"], row["value"]))
 

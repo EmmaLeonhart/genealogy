@@ -146,7 +146,9 @@ def main():
         w = csv.DictWriter(fh, fieldnames=["qid", "property", "value", "removed_by", "when"],
                            delimiter="\t")
         w.writeheader()
-        w.writerows(sorted(unique, key=lambda r: (r["qid"], r["property"])))
+        # wd:Qn for the item and an item value: every stored Q carries its namespace (2026-11-29)
+        wd = lambda v: ("wd:" + v) if str(v)[:1] == "Q" and str(v)[1:].isdigit() else v
+        w.writerows({**r, "qid": wd(r["qid"]), "value": wd(r["value"])} for r in sorted(unique, key=lambda r: (r["qid"], r["property"])))
     print(f"\n{len(unique)} statements suppressed -> {OUT.relative_to(ROOT)}")
 
 

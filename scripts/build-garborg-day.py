@@ -797,6 +797,7 @@ def read_suppressed():
               "scripts/refresh-suppressed-statements.py")
     else:
         with open(path, encoding="utf-8") as f:
+            f = (( ln[3:] if ln.startswith("wd:Q") else ln).replace("\twd:Q", "\tQ").replace(",wd:Q", ",Q").replace(";wd:Q", ";Q").replace("|wd:Q", "|Q") for ln in f)  # the removed/suppressed statements tables stores wd:Qn (2026-11-29)
             for row in csv.DictReader(f, delimiter="	"):
                 out.add((row["qid"], row["property"], row["value"]))
     # ⛔ **AND EVERY REMOVAL SEEN IN AN ITEM'S HISTORY, BY EMMA OR ANYONE.** 2026-09-27 (the
@@ -808,6 +809,7 @@ def read_suppressed():
     removed = ROOT / "reports" / "removed-statements.tsv"
     if removed.exists():
         with open(removed, encoding="utf-8") as f:
+            f = (( ln[3:] if ln.startswith("wd:Q") else ln).replace("\twd:Q", "\tQ").replace(",wd:Q", ",Q").replace(";wd:Q", ";Q").replace("|wd:Q", "|Q") for ln in f)  # the removed/suppressed statements tables stores wd:Qn (2026-11-29)
             for row in csv.DictReader(f, delimiter="\t"):
                 out.add((row["qid"], row["property"], row["value"]))
     # ⛔ **A REMOVED RELATIONSHIP BLOCKS ITS INVERSE TOO. 2026-09-28** (the model half of the
