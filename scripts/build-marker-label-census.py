@@ -525,6 +525,9 @@ def main() -> int:
     with OUT.open("w", encoding="utf-8", newline="") as fh:
         writer = csv.DictWriter(fh, fieldnames=fields)
         writer.writeheader()
+        # wd:Qn in the qid column: every stored Q carries its namespace (2026-11-29)
+        _write = writer.writerow
+        writer.writerow = lambda r: _write({**r, "qid": ("wd:" + r["qid"]) if str(r.get("qid") or "")[:1] == "Q" else r.get("qid", "")})
         geni = geni_side(writer)
         print(f"geni side: {sum(geni.values()):,} marker-bearing labels")
         wd = Counter() if args.skip_wikidata else wikidata_side(writer)
