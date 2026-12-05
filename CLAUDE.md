@@ -149,6 +149,14 @@ is public (Emma, 2026-10-06, by AskUserQuestion, "Keep them local only").** To c
 `queue-driven-workflow`, `writing-style`, `cleanvibe-update-check`. Vendored, kept current by
 the last of them. Last check `2026-07-31`. Source: <https://cleanvibe.emmaleonhart.com/updates.md>
 
+## ⛔ Every Q carries its namespace (ruled 2026-11-28/29)
+
+`wd:Q1` is Wikidata, `in:Q1` the new wiki.order.life, `old:Q1` the old order.life Wikibase. The prefix is present
+everywhere a Q is stored (tables, batch files, JSON, notes), so that anything touching one says which it means; a
+bare Q is how the three got commingled. Only the sending step strips it, at the moment of sending, never written
+back: `scripts/qns.py` and `still_to_do.wd`/`bare` for batches, the Pages build when it renders the copyable text.
+Old Wikibase numbers are never identity and never joined on.
+
 ## The primary key
 
 **The Geni profile ID is the primary key for everything.** It is the GEDCOM xref
