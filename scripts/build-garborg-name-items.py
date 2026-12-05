@@ -409,6 +409,7 @@ def based_on_targets():
               f"P144 based on, and nothing can then resolve a bearer to them")
         return out
     with open(PATRONYMIC_PLAN, encoding="utf-8") as fh:
+        fh = (ln.replace("wd:Q", "Q") for ln in fh)  # patronymic-items-to-create.tsv stores wd:Qn, lists item by item (2026-11-29); no token or name holds wd:Q
         for row in csv.DictReader(fh, delimiter="\t"):
             token = (row.get("token") or "").strip()
             # Space-separated in the plan, and de-duplicated here: the same statement twice in
@@ -436,6 +437,7 @@ def matronymic_tokens():
     if not PATRONYMIC_PLAN.exists():
         return out
     with open(PATRONYMIC_PLAN, encoding="utf-8") as fh:
+        fh = (ln.replace("wd:Q", "Q") for ln in fh)  # patronymic-items-to-create.tsv stores wd:Qn, lists item by item (2026-11-29); no token or name holds wd:Q
         for row in csv.DictReader(fh, delimiter="\t"):
             if (row.get("usage") or "").strip() == "matronymic":
                 out.add((row.get("token") or "").strip().casefold())
@@ -460,6 +462,7 @@ def withdrawn_targets():
     if not PATRONYMIC_PLAN.exists():
         return out
     with open(PATRONYMIC_PLAN, encoding="utf-8") as fh:
+        fh = (ln.replace("wd:Q", "Q") for ln in fh)  # patronymic-items-to-create.tsv stores wd:Qn, lists item by item (2026-11-29); no token or name holds wd:Q
         for row in csv.DictReader(fh, delimiter="\t"):
             token = (row.get("token") or "").strip()
             qids = [q for q in (row.get("p144_withdrawn") or "").split() if q.startswith("Q")]

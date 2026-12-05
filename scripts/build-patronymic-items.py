@@ -413,7 +413,10 @@ def main():
     with io.open(OUT, "w", encoding="utf-8", newline="") as fh:
         w = csv.DictWriter(fh, delimiter="\t", fieldnames=list(rows[0]), lineterminator="\n")
         w.writeheader()
-        w.writerows(rows)
+        # wd:Qn in the item columns, item by item: every stored Q carries its namespace (2026-11-29)
+        tok = __import__("re").compile(r"(?<![\w:])(Q\d+)(?!\w)")
+        w.writerows({k: (tok.sub(r"wd:\g<1>", str(v)) if k in ("existing_item", "p144_targets", "p144_withdrawn", "p407") and v else v)
+                     for k, v in r.items()} for r in rows)
 
     have144 = sum(1 for r in rows if r["p144_targets"])
     amb = sum(1 for r in rows if not r["p144_targets"] and r["p144_ambiguous"])

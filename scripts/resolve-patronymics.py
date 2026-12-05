@@ -111,6 +111,7 @@ def main():
     # the patronymic items' P144 values, from the plan
     p144 = {}
     with io.open(PLAN, encoding="utf-8", newline="") as fh:
+        fh = (ln.replace("wd:Q", "Q") for ln in fh)  # patronymic-items-to-create.tsv stores wd:Qn, lists item by item (2026-11-29); no token or name holds wd:Q
         for r in csv.DictReader(fh, delimiter="\t"):
             p144[r["token"]] = [q for q in (r["p144_targets"] or "").split() if q]
 
