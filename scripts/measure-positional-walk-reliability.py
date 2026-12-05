@@ -95,7 +95,7 @@ def main():
         for q, g in read_pairs(path, qcol, gcol, delim):
             independent[g][label] = q
 
-    rows = list(csv.DictReader(open(R / "positional-walk-pairs.tsv", encoding="utf-8"), delimiter="\t"))
+    rows = list(csv.DictReader((( ln[3:] if ln.startswith("wd:Q") else ln).replace("\twd:Q", "\tQ").replace(",wd:Q", ",Q").replace(";wd:Q", ";Q").replace("|wd:Q", "|Q") for ln in open(R / "positional-walk-pairs.tsv", encoding="utf-8")), delimiter="\t"))  # the positional walk's tables stores wd:Qn (2026-11-29)
     if not rows or "method" not in rows[0]:
         sys.exit("positional-walk-pairs.tsv has no provenance columns - re-run scripts/positional-walk.py")
 

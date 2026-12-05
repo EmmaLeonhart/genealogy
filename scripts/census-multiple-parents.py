@@ -127,6 +127,7 @@ def main():
     stated = len(held)
     positional_walk = {}
     with open(R / "positional-walk-pairs.tsv", encoding="utf-8") as f:
+        f = (( ln[3:] if ln.startswith("wd:Q") else ln).replace("\twd:Q", "\tQ").replace(",wd:Q", ",Q").replace(";wd:Q", ";Q").replace("|wd:Q", "|Q") for ln in f)  # the positional walk's tables stores wd:Qn (2026-11-29)
         for row in csv.DictReader(f, delimiter="\t"):
             positional_walk[row["geni_id"]] = row
             held.setdefault(row["geni_id"], row["qid"])

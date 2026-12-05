@@ -98,6 +98,7 @@ def main():
     by_round = collections.defaultdict(collections.Counter)
     rows = []
     with open(ROOT / "reports" / "positional-walk-pairs.tsv", encoding="utf-8") as f:
+        f = (( ln[3:] if ln.startswith("wd:Q") else ln).replace("\twd:Q", "\tQ").replace(",wd:Q", ",Q").replace(";wd:Q", ";Q").replace("|wd:Q", "|Q") for ln in f)  # the positional walk's tables stores wd:Qn (2026-11-29)
         for row in csv.DictReader(f, delimiter="\t"):
             g, q, rnd = row["geni_id"], row["qid"], row["round"]
             mine, their = fam.get(g), theirs.get(q)

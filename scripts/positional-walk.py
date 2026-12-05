@@ -560,6 +560,11 @@ def zip_sides(ours, theirs, stated_g, stated_q, our_name, their_name, our_year, 
 def write_outputs(prefix, other, pairs, provenance, conflicts, ambiguous, refuted_by_sex):
     """`reports/<prefix>-{pairs,conflicts,sex-refuted,ambiguous}.tsv`; `other` names the
     column that holds the other side's id (`qid`, `fs_id`)."""
+    # Every stored Q carries its namespace (Emma, 2026-11-29, the inochi-no-michikyo rework item): when the other side
+    # is Wikidata, its ids are written wd:Qn (lists token by token); a FamilySearch run writes its ids as they are.
+    def ns(v):
+        return re.sub(r"(?<![\w:])(Q\d+)", r"wd:\1", str(v)) if other == "qid" else v
+
     out = ROOT / "reports" / f"{prefix}-pairs.tsv"
     with open(out, "w", encoding="utf-8", newline="") as f:
         w = csv.writer(f, delimiter="\t")
@@ -567,7 +572,7 @@ def write_outputs(prefix, other, pairs, provenance, conflicts, ambiguous, refute
                     "evidence"])
         for g, (q, rnd) in sorted(pairs.items(), key=lambda kv: (kv[1][1], kv[0])):
             slot, method, fg, fq, ev = provenance.get((g, q), ("", "", "", "", ""))
-            w.writerow([rnd, g, q, slot, method, fg, fq, ev])
+            w.writerow([rnd, g, ns(q), slot, method, fg, ns(fq), ev])
 
     for name, rows, cols in (
             (f"{prefix}-conflicts.tsv", conflicts,
@@ -584,7 +589,8 @@ def write_outputs(prefix, other, pairs, provenance, conflicts, ambiguous, refute
             w = csv.DictWriter(f, fieldnames=[c.replace("qid", other) for c in cols],
                                delimiter="\t")
             w.writeheader()
-            w.writerows({k.replace("qid", other): v for k, v in r.items()} for r in rows)
+            w.writerows({k.replace("qid", other): (ns(v) if "qid" in k or k == "theirs_unmatched" else v)
+                         for k, v in r.items()} for r in rows)
 
     print(f"\n{len(pairs):,} NEW correspondences -> reports/{prefix}-pairs.tsv")
     print(f"{len(conflicts):,} refuted by a recorded id -> reports/{prefix}-conflicts.tsv")
