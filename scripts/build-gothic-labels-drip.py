@@ -87,7 +87,9 @@ SOURCE = SETS["gothic"]["source"]
 # ja label's reading of Leonhart (レオンハート), so it stays; the line is only a backstop should it ever go missing.
 OWN = {"wd:Q140568870": {"got": "𐌰𐌹𐌼𐌼𐌰 "
                                  "𐌻𐌰𐌹𐌽𐌷𐌰𐍂𐍄",
-                         "ko": "엠마 레온하트",
+                         # Her primary Korean name (order.life d617bdf824, "Emma's primary Korean name is 이명월"):
+                         # replaces the wrong live 엠마 레온하트 (Emma, 2026-12-05: "it has the wrong Korean name").
+                         "ko": "이명월",
                          # Her Semantic Scholar author id (Emma, 2026-12-05: "adding the Semantic Scholar author
                          # ID"; the profile lists her Sutra and RAN papers, wd:Q140568717 and wd:Q140568719).
                          # A statement, added only while the item has no P4012.
