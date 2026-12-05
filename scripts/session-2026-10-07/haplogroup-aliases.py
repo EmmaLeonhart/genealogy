@@ -38,5 +38,5 @@ for i in range(0, len(qids), 50):
 out = ROOT / "reports" / "haplogroup-aliases-2026-10-07.csv"
 with out.open("w", encoding="utf-8", newline="") as fh:
     w = csv.DictWriter(fh, fieldnames=["qid", "geni_id", "kind", "lang", "value"])
-    w.writeheader(); w.writerows(sorted(rows, key=lambda r: (r["qid"], r["kind"], r["lang"], r["value"])))
+    w.writeheader(); w.writerows({**r, "qid": ("wd:" + r["qid"]) if str(r.get("qid") or "")[:1] == "Q" else r.get("qid")} for r in sorted(rows, key=lambda r: (r["qid"], r["kind"], r["lang"], r["value"])))  # wd:Qn (2026-11-29)
 print(f"{len(ids)} Geni ids with a haplogroup in a name field, {len(qids)} with an item, {len(rows)} live strings")

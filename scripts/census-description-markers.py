@@ -104,7 +104,7 @@ def main() -> int:
     with open(OUT, "w", encoding="utf-8", newline="") as handle:
         writer = csv.DictWriter(handle, delimiter="\t", lineterminator="\n", fieldnames=fields)
         writer.writeheader()
-        writer.writerows(rows)
+        writer.writerows({**r, "qid": ("wd:" + r["qid"]) if str(r.get("qid") or "")[:1] == "Q" else r.get("qid")} for r in rows)  # wd:Qn (2026-11-29)
 
     people = len({r["geni_id"] for r in rows})
     live = len({r["geni_id"] for r in rows if r["live"] == "yes"})

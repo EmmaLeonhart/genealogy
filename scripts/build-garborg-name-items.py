@@ -1204,7 +1204,7 @@ def main():
             with out.open("w", encoding="utf-8", newline="\n") as fh:
                 fh.write("token\tusage\tours\talready_holds_the_pair\n")
                 for token, usage, ours, twin in sorted(collisions):
-                    fh.write(f"{token}\t{usage}\t{ours}\t{twin}\n")
+                    fh.write(f"{token}\t{usage}\twd:{ours}\twd:{twin}\n")  # wd:Qn (2026-11-29)
             print(f"   {len(collisions):,} are DUPLICATES of an existing name item -- the "
                   f"description was refused, not emitted; see {out.name}")
 

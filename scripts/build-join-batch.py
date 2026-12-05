@@ -211,7 +211,7 @@ def main():
     with open(tsv, "w", encoding="utf-8", newline="") as f:
         w = csv.writer(f, delimiter="\t")
         w.writerow(["qid", "geni_id", "why"])
-        w.writerows(skipped)
+        w.writerows([("wd:" + s[0]) if str(s[0])[:1] == "Q" else s[0], *s[1:]] for s in skipped)  # wd:Qn (2026-11-29)
 
     total = sum(counts.values())
     print(f"\nwrote {out.relative_to(ROOT)}: {total} statements")

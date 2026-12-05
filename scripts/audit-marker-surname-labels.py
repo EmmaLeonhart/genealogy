@@ -67,7 +67,7 @@ def main():
     with io.open(OUT, "w", encoding="utf-8", newline="") as fh:
         w = csv.DictWriter(fh, delimiter="\t", fieldnames=list(rows[0].keys()))
         w.writeheader()
-        w.writerows(rows)
+        w.writerows({**r, "qid": ("wd:" + r["qid"]) if str(r.get("qid") or "")[:1] == "Q" else r.get("qid")} for r in rows)  # wd:Qn (2026-11-29)
 
     live = [r for r in rows if r["on_wikidata"] == "yes"]
     ours = [r for r in live if r["ours"] == "yes"]

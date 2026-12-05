@@ -1967,7 +1967,7 @@ def _description_overwrites():
     path = ROOT / "reports" / "description-overwrites.tsv"
     if not path.exists():
         return []
-    rows = {r["qid"]: r for r in csv.DictReader(path.open(encoding="utf-8"), delimiter="\t")}
+    rows = {r["qid"].removeprefix("wd:"): r for r in csv.DictReader(path.open(encoding="utf-8"), delimiter="\t")}  # stored wd:Qn (2026-11-29)
     out = []
     for shard in sorted((ROOT / "reports").glob("garborg-live-items-*.json")):
         for qid, entity in json.loads(shard.read_text(encoding="utf-8")).items():

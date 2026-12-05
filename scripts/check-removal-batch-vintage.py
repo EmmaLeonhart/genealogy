@@ -129,7 +129,7 @@ def main():
     with open(dest, "w", encoding="utf-8", newline="") as f:
         w = csv.DictWriter(f, fieldnames=list(rows[0]), delimiter="\t")
         w.writeheader()
-        w.writerows(rows)
+        w.writerows({**r, "qid": ("wd:" + r["qid"]) if str(r.get("qid") or "")[:1] == "Q" else r.get("qid")} for r in rows)  # wd:Qn (2026-11-29)
 
     print(f"\nwrote {dest.relative_to(ROOT)}")
     for k, n in tally.most_common():
