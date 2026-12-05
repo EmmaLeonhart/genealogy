@@ -4644,8 +4644,8 @@ def wikidata_subgraph(roots=SUBGRAPH_ROOTS, universe=None):
         chain = ROOT / "reports" / "cometan" / "chain-qids.tsv"
         if chain.exists():
             with open(chain, encoding="utf-8") as fh:
-                universe |= {r["qid"] for r in csv.DictReader(fh, delimiter="\t")
-                             if (r.get("qid") or "").startswith("Q")}
+                universe |= {r["qid"].removeprefix("wd:") for r in csv.DictReader(fh, delimiter="\t")
+                             if (r.get("qid") or "").removeprefix("wd:").startswith("Q")}  # stored wd:Qn (2026-11-29)
     edited_links = []
     if ACCOUNT_EDITED_LINKS.exists():
         with open(ACCOUNT_EDITED_LINKS, encoding="utf-8") as fh:

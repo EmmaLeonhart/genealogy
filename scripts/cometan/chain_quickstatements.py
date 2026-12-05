@@ -27,8 +27,8 @@ LEDGER = f"{OUT}/chain-qids.tsv"
 qid_of = {}   # Ancestry id -> QID, for people who already have an item
 if os.path.exists(LEDGER):
     for row in csv.DictReader(open(LEDGER, encoding="utf-8"), delimiter="\t"):
-        if row.get("qid", "").startswith("Q"):
-            qid_of[row["ancestry"]] = row["qid"]
+        if row.get("qid", "").removeprefix("wd:").startswith("Q"):
+            qid_of[row["ancestry"]] = row["qid"].removeprefix("wd:")  # stored wd:Qn (2026-11-29)
 
 import json, time, urllib.parse, urllib.request
 UA = {"User-Agent": "genealogy-cometan-daily/1.0 (github.com/EmmaLeonhart/genealogy; read-only lookups)"}
@@ -273,12 +273,12 @@ for qid, label_, pre, y, why in TARGETS:
 
 with open(f"{OUT}/chains.tsv", "w", encoding="utf-8", newline="\n") as fh:
     w = csv.DictWriter(fh, fieldnames=list(plan[0]), delimiter="\t")
-    w.writeheader(); w.writerows(plan)
+    w.writeheader(); w.writerows({**p, "relative_qid": ("wd:" + p["relative_qid"]) if str(p.get("relative_qid") or "")[:1] == "Q" else p.get("relative_qid")} for p in plan)  # wd:Qn: every stored Q carries its namespace (2026-11-29)
 if not os.path.exists(LEDGER):
     open(LEDGER, "w", encoding="utf-8", newline="\n").write("ancestry\tqid\tname\n")
 with open(LEDGER, "a", encoding="utf-8", newline="\n") as fh:
     for row in new_ledger:
-        fh.write("\t".join(row) + "\n")
+        fh.write("\t".join(["wd:" + row[1] if i == 1 and str(row[1])[:1] == "Q" else row[i] for i in range(len(row))]) + "\n")  # wd:Qn: every stored Q carries its namespace (2026-11-29)
 back = list(dict.fromkeys(back))
 # On Cometan's item only father, mother, sibling (his half-siblings) and stepparent statements (Emma, 2026-11-30: "his
 # parents and half siblings and step parents ... but no rando relatives"); any other line with his item as subject is
@@ -299,8 +299,8 @@ back = [l for l in back if cometan_ok(l)]
 # where the tree knows them, P1810 on each id, and both ids as the source of every statement that has no source.
 anc_of = {q: a for a, q in qid_of.items()}
 moon = list(dict.fromkeys(list(qid_of.values()) + [
-    r["qid"] for r in csv.DictReader(open("reports/entry-points-moon.tsv", encoding="utf-8"), delimiter="\t")
-    if r.get("qid", "").startswith("Q")]))
+    r["qid"].removeprefix("wd:") for r in csv.DictReader(open("reports/entry-points-moon.tsv", encoding="utf-8"), delimiter="\t")
+    if r.get("qid", "").removeprefix("wd:").startswith("Q")]))  # stored wd:Qn (2026-11-29)
 CITED = ("P21", "P569", "P570", "P22", "P25", "P26", "P40", "P3373")
 
 def wd_value(dv):
