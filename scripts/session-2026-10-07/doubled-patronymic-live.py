@@ -61,7 +61,7 @@ def main():
     with open(OUT, "w", encoding="utf-8", newline="") as f:
         w = csv.writer(f, lineterminator="\n")
         w.writerow(["qid", "lang", "label", "without_the_repeat"])
-        w.writerows(sorted(rows))
+        w.writerows([("wd:" + r[0]) if str(r[0])[:1] == "Q" else r[0]] + list(r[1:]) for r in sorted(rows))  # wd:Qn (2026-11-29)
     print(len(rows), "labels,", len({r[0] for r in rows}), "items ->", OUT.relative_to(ROOT))
 
 

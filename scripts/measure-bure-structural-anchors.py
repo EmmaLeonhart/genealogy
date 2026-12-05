@@ -17,7 +17,7 @@ import sys, json, csv, sqlite3, gzip, os, collections
 sys.stdout.reconfigure(encoding='utf-8')
 csv.field_size_limit(1 << 30)
 
-rows = list(csv.DictReader(open('reports/bureatten-unlinked.tsv', encoding='utf-8'), delimiter='\t'))
+rows = list(csv.DictReader((ln.replace('	wd:Q', '	Q') for ln in open('reports/bureatten-unlinked.tsv', encoding='utf-8')), delimiter='\t'))
 qids = [r['qid'] for r in rows]
 print(f'{len(qids)} unlinked Bureätten people')
 

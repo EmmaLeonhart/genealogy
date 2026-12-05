@@ -37,7 +37,7 @@ csv.field_size_limit(1 << 30)
 anchors = json.load(open(sys.argv[1]))
 wd_sex = json.load(open(sys.argv[2]))   # qid -> M/F from Wikidata P21          # qid -> [[prop, relqid, [geni...]], ...]
 title = {r['qid']: r['sv_title'] for r in
-         csv.DictReader(open('reports/bureatten-unlinked.tsv', encoding='utf-8'), delimiter='\t')}
+         csv.DictReader((ln.replace('	wd:Q', '	Q') for ln in open('reports/bureatten-unlinked.tsv', encoding='utf-8')), delimiter='\t')}
 print(f'{len(anchors)} anchored people')
 
 # ---- merged tree adjacency ------------------------------------------------
