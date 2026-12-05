@@ -128,7 +128,9 @@ def main():
                            ["our_geni", "our_name", "via_child_geni", "via_child_name",
                             "via_child_qid", "candidate_parent_qids"])
         w.writeheader()
-        w.writerows(rows)
+        # wd:Qn in the two qid columns, token by token: every stored Q carries its namespace (2026-11-29)
+        wd = lambda v: "|".join(("wd:" + t) if t[:1] == "Q" else t for t in str(v or "").split("|")) if v else v
+        w.writerows({**r, "via_child_qid": wd(r.get("via_child_qid")), "candidate_parent_qids": wd(r.get("candidate_parent_qids"))} for r in rows)
 
     print(f"{len(candidates):,} parents of somebody who has an item, with no item themselves")
     print(f"{len(rows):,} of those the guard REJECTS -- the child's item names a parent "
