@@ -143,7 +143,8 @@ def main() -> int:
     with open(dst, "w", encoding="utf-8", newline="") as fh:
         w = csv.DictWriter(fh, fieldnames=["fs_id", "qid", "geni_id"], delimiter="\t")
         w.writeheader()
-        w.writerows(rows)
+        # wd:Qn: every stored Q carries its namespace (2026-11-29)
+        w.writerows({**r, "qid": ("wd:" + r["qid"]) if r["qid"] else ""} for r in rows)
 
     with_qid = sum(1 for r in rows if r["qid"])
     with_geni = sum(1 for r in rows if r["geni_id"])

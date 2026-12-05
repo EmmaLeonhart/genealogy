@@ -463,7 +463,7 @@ def read_bridge():
         return out
     with open(BRIDGE, encoding="utf-8") as fh:
         for row in csv.DictReader(fh, delimiter="\t"):
-            fs, qid = (row.get("fs_id") or "").strip(), (row.get("qid") or "").strip()
+            fs, qid = (row.get("fs_id") or "").strip(), (row.get("qid") or "").strip().removeprefix("wd:")  # stored wd:Qn (2026-11-29)
             if fs and qid.startswith("Q"):
                 out[fs] = qid
     return out
