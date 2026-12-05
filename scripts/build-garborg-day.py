@@ -1044,6 +1044,17 @@ def _jan1_pairs():
     return out
 
 
+def _manual_p2600_agent():
+    """The contact for the live P2600 lookup: bot_identity.agent() (BOT_CONTACT, else the gitignored .bot-contact,
+    which holds emma@order.life: Emma, 2026-12-04, "emma@order.life is the email that should be attached")."""
+    try:
+        sys.path.insert(0, str(ROOT / "scripts"))
+        from bot_identity import agent
+        return agent() or "genealogy-pipeline/1.0"
+    except Exception:                                                # noqa: BLE001
+        return "genealogy-pipeline/1.0"
+
+
 def manual_p2600_lines(priority_qids=(), subgraph=None, ring=None):
     """PRIORITY: items this run is about to touch come first and are NOT capped.
 
@@ -1144,8 +1155,7 @@ def manual_p2600_lines(priority_qids=(), subgraph=None, ring=None):
             qs = _up.urlencode({"action": "wbgetentities", "ids": "|".join(ids[i:i + 50]),
                                 "format": "json", "props": "claims"})
             rq = _ur.Request("https://www.wikidata.org/w/api.php?" + qs,
-                             headers={"User-Agent": "genimerge manual P2600 "
-                                                    "(genealogy-pipeline/1.0)"})
+                             headers={"User-Agent": _manual_p2600_agent()})
             data = _json.loads(_ur.urlopen(rq, timeout=90).read().decode("utf-8"))
         except Exception as exc:                                    # noqa: BLE001
             # **Fail CLOSED here, unlike the pipeline gate.** Unknown means "might already be
