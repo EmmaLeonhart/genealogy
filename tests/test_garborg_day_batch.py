@@ -353,6 +353,7 @@ def _emma_confirmed_qids():
         return set()
     out = set()
     with open(path, encoding="utf-8") as fh:
+        fh = (( ln[3:] if ln.startswith("wd:Q") else ln).replace("\twd:Q", "\tQ").replace(",wd:Q", ",Q").replace(";wd:Q", ";Q").replace("|wd:Q", "|Q") for ln in fh)  # emma-judgments.tsv stores wd:Qn (2026-11-29)
         for row in csv.DictReader(fh, delimiter="	"):
             if (row.get("verdict") == "SAME"
                     and row.get("batch") in ("blocked-creations", "parent-adjudication-gui",

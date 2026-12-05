@@ -126,6 +126,7 @@ def main():
     # An explicit hand WRONG is the strongest contradiction there is.
     if (R / "emma-judgments.tsv").exists():
         with open(R / "emma-judgments.tsv", encoding="utf-8") as f:
+            f = (( ln[3:] if ln.startswith("wd:Q") else ln).replace("\twd:Q", "\tQ").replace(",wd:Q", ",Q").replace(";wd:Q", ";Q").replace("|wd:Q", "|Q") for ln in f)  # emma-judgments.tsv stores wd:Qn (2026-11-29)
             for row in csv.DictReader(f, delimiter="\t"):
                 if row.get("verdict") == "WRONG":
                     manual_wrong.add((row["geni_id"], row["qid"]))

@@ -597,6 +597,7 @@ def answered_pairs():
     if not JUDGMENTS.exists():
         return answered, unsure
     with io.open(JUDGMENTS, encoding="utf-8", newline="") as fh:
+        fh = (( ln[3:] if ln.startswith("wd:Q") else ln).replace("\twd:Q", "\tQ").replace(",wd:Q", ",Q").replace(";wd:Q", ";Q").replace("|wd:Q", "|Q") for ln in fh)  # emma-judgments.tsv stores wd:Qn (2026-11-29)
         for row in csv.DictReader(fh, delimiter="\t"):
             if not (row.get("geni_id") and row.get("qid")):
                 continue
