@@ -359,6 +359,7 @@ def main():
 
     theirs = {}
     with open(RELATIONS, encoding="utf-8") as f:
+        f = (ln.replace("wd:", "") for ln in f)  # relations.tsv stores wd:Qn (2026-11-29)
         rd = csv.DictReader(f, delimiter="	")
         for row in rd:
             theirs[row["qid"]] = row

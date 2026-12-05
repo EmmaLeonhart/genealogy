@@ -127,6 +127,7 @@ def load_relations(props=("p22", "p25", "p40", "p26", "p3373")):
     if not RELATIONS.exists():
         return got, geni_of
     with io.open(RELATIONS, encoding="utf-8", newline="") as fh:
+        fh = (ln.replace("wd:", "") for ln in fh)  # relations.tsv stores wd:Qn (2026-11-29)
         reader = csv.DictReader(fh, delimiter="\t")
         have = [p for p in props if p in (reader.fieldnames or ())]
         for row in reader:

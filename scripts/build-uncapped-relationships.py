@@ -137,7 +137,8 @@ def existing():
     have = set()
     if RELATIONS.exists():
         with open(RELATIONS, encoding="utf-8", newline="") as fh:
-            header = fh.readline().rstrip("\n").split(TAB)
+            fh = (ln.replace("wd:", "") for ln in fh)  # relations.tsv stores wd:Qn (2026-11-29)
+            header = next(fh, "").rstrip("\n").split(TAB)
             props = [h.upper() for h in header]
             for line in fh:
                 parts = line.rstrip("\n").split(TAB)
@@ -192,7 +193,8 @@ def scope(ours_rows):
     members = set(d.get("universe") or ())
     ring = set(d.get("one_step") or ())
     with open(RELATIONS, encoding="utf-8", newline="") as fh:
-        fh.readline()
+        fh = (ln.replace("wd:", "") for ln in fh)  # relations.tsv stores wd:Qn (2026-11-29)
+        next(fh, "")
         for line in fh:
             parts = line.rstrip(NL).split(TAB)
             linked = {v for cell in parts[1:6] for v in cell.split(";") if v}

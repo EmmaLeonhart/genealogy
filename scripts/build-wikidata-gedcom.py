@@ -198,6 +198,7 @@ def load_content(labels_path, dates_path, wanted):
 def read_rows(path):
     """One pass, yielding (qid, {col: [qid]}). Read twice: once for sex, once to build."""
     with open(path, encoding="utf-8", newline="") as fh:
+        fh = (ln.replace("wd:", "") for ln in fh)  # relations.tsv stores wd:Qn (2026-11-29)
         for row in csv.DictReader(fh, delimiter=TAB):
             qid = (row.get("qid") or "").strip()
             if not qid:

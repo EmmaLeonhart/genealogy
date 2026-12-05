@@ -101,6 +101,7 @@ def main():
             lab[row["qid"]] = (row["en"] or row["mul"] or row["no"] or row["nb"]
                                or row["sv"] or row["da"])
     with open(ROOT / "out" / "wikidata" / "relations.tsv", encoding="utf-8") as f:
+        f = (ln.replace("wd:", "") for ln in f)  # relations.tsv stores wd:Qn (2026-11-29)
         for row in csv.DictReader(f, delimiter="\t"):
             theirs[row["qid"]] = row
             for prop, slot in (("p22", "father"), ("p25", "mother")):

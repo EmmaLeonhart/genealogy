@@ -4631,6 +4631,7 @@ def wikidata_subgraph(roots=SUBGRAPH_ROOTS, universe=None):
     rel = ROOT / "out" / "wikidata" / "relations.tsv"
     if rel.exists():
         with open(rel, encoding="utf-8") as fh:
+            fh = (ln.replace("wd:", "") for ln in fh)  # relations.tsv stores wd:Qn (2026-11-29)
             for row in csv.DictReader(fh, delimiter="	"):
                 q = row["qid"]
                 for col in ("p22", "p25", "p40", "p26"):
@@ -8627,6 +8628,7 @@ def main():
     rel = ROOT / "out" / "wikidata" / "relations.tsv"
     if rel.exists():
         with open(rel, encoding="utf-8") as f:
+            f = (ln.replace("wd:", "") for ln in f)  # relations.tsv stores wd:Qn (2026-11-29)
             for row in csv.DictReader(f, delimiter="	"):
                 if row.get("p40"):
                     kids_of[row["qid"]] = [x for x in row["p40"].split(";") if x]

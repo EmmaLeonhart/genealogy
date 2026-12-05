@@ -173,6 +173,7 @@ def population(have: set[str], pathed: set[str]) -> list[tuple[str, str]]:
     """(qid, geni_id) for every isolated, un-held, un-pathed item, sorted by qid."""
     out: list[tuple[str, str]] = []
     with open(RELATIONS, encoding="utf-8") as fh:
+        fh = (ln.replace("wd:", "") for ln in fh)  # relations.tsv stores wd:Qn (2026-11-29)
         for row in csv.DictReader(fh, delimiter="\t"):
             geni = row["p2600"].strip()
             if not geni:

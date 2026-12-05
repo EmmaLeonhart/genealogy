@@ -80,6 +80,7 @@ def main():
             fam[row["geni_id"]] = row
     theirs = {}
     with open(ROOT / "out" / "wikidata" / "relations.tsv", encoding="utf-8") as f:
+        f = (ln.replace("wd:", "") for ln in f)  # relations.tsv stores wd:Qn (2026-11-29)
         for row in csv.DictReader(f, delimiter="\t"):
             theirs[row["qid"]] = row
     our_sex, their_sex, our_year, their_year = {}, {}, {}, {}

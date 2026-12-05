@@ -98,7 +98,9 @@ def main():
                     got = [values(claims, p) for p in WANTED]
                     if not any(got):
                         continue
-                    out.write(qid + "\t" + "\t".join(";".join(v) for v in got) + "\n")
+                    # wd:Qn for every item (every stored Q carries its namespace, 2026-11-29); p2600 is a Geni id
+                    out.write("wd:" + qid + "\t" + "\t".join(";".join(("wd:" + x) if x.startswith("Q") else x for x in v)
+                                                           for v in got) + "\n")
                     rows += 1
             if n % 200 == 0:
                 rate = items / max(time.time() - started, 1)

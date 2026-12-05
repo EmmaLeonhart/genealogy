@@ -137,6 +137,7 @@ def load_relations(uf, path):
     """Wikidata. `;`-separated values; the `p2600` column is the fusion edge."""
     n = 0
     with open(path, encoding="utf-8", newline="") as fh:
+        fh = (ln.replace("wd:", "") for ln in fh)  # relations.tsv stores wd:Qn (2026-11-29)
         reader = csv.DictReader(fh, delimiter="\t")
         cols = ("p22", "p25", "p40", "p26", "p3373")
         for row in reader:

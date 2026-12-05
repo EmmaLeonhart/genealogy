@@ -82,6 +82,7 @@ def _store_qids():
     if not rel.exists():
         return out
     with open(rel, encoding="utf-8") as fh:
+        fh = (ln.replace("wd:", "") for ln in fh)  # relations.tsv stores wd:Qn (2026-11-29)
         next(fh, None)
         for line in fh:
             out.add(line.split("	", 1)[0])

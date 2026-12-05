@@ -70,6 +70,7 @@ def main():
     has_p2600 = set()
     preexisting = set()                  # every qid in the store snapshot
     with io.open(RELATIONS, encoding="utf-8", newline="") as fh:
+        fh = (ln.replace("wd:", "") for ln in fh)  # relations.tsv stores wd:Qn (2026-11-29)
         for r in csv.DictReader(fh, delimiter="\t"):
             q = r["qid"]
             near = set()

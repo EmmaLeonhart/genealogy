@@ -137,6 +137,7 @@ def main():
     # ---- what each side already carries ----------------------------------------------
     theirs = {}
     with open(ROOT / "out" / "wikidata" / "relations.tsv", encoding="utf-8") as f:
+        f = (ln.replace("wd:", "") for ln in f)  # relations.tsv stores wd:Qn (2026-11-29)
         for row in csv.DictReader(f, delimiter="\t"):
             theirs[row["qid"]] = row
     props = collections.Counter()

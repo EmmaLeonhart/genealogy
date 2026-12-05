@@ -79,6 +79,7 @@ def main():
 
     rel = {}
     with open(ROOT / "out" / "wikidata" / "relations.tsv", encoding="utf-8") as f:
+        f = (ln.replace("wd:", "") for ln in f)  # relations.tsv stores wd:Qn (2026-11-29)
         for row in csv.DictReader(f, delimiter="\t"):
             rel[row["qid"]] = row
     print(f"{len(rel):,} items with relationships")

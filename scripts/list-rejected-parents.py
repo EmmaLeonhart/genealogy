@@ -62,6 +62,7 @@ def main():
     # --- Wikidata's side: who has a P2600, and who each item names as a parent ---------
     geni_of, parents_of = {}, {}
     with io.open(RELATIONS, encoding="utf-8", newline="") as fh:
+        fh = (ln.replace("wd:", "") for ln in fh)  # relations.tsv stores wd:Qn (2026-11-29)
         for row in csv.DictReader(fh, delimiter="\t"):
             qid = row["qid"]
             if row.get("p2600"):
