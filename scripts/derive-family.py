@@ -312,7 +312,7 @@ def main() -> int:
             for row in csv.DictReader(fh, delimiter="\t"):
                 y = (row.get("birth_year") or "").strip().lstrip("+")
                 if y.lstrip("-").isdigit():
-                    by_qid[row["qid"]] = int(y)
+                    by_qid[row["qid"].removeprefix("wd:")] = int(y)  # stored wd:Qn (2026-11-29)
         for person in people:
             q = qids.get(person)
             if person not in born and q in by_qid:

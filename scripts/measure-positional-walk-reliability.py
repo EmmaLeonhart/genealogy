@@ -88,7 +88,7 @@ def main():
     with open(ROOT / "out" / "wikidata" / "dates.tsv", encoding="utf-8") as f:
         for row in csv.DictReader(f, delimiter="\t"):
             if row["birth_year"]:
-                ty[row["qid"]] = int(row["birth_year"])
+                ty[row["qid"].removeprefix("wd:")] = int(row["birth_year"])  # stored wd:Qn (2026-11-29)
 
     independent = collections.defaultdict(dict)
     for label, path, qcol, gcol, delim in INDEPENDENT:

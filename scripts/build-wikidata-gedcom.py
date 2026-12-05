@@ -184,7 +184,7 @@ def load_content(labels_path, dates_path, wanted):
     if dates_path.exists():
         with open(dates_path, encoding="utf-8", newline="") as fh:
             for row in csv.DictReader(fh, delimiter=TAB):
-                q = row["qid"]
+                q = row["qid"].removeprefix("wd:")  # stored wd:Qn (2026-11-29)
                 if q in wanted:
                     b = (row.get("birth_year") or "").strip()
                     d = (row.get("death_year") or "").strip()

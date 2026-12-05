@@ -384,7 +384,7 @@ def write_full_ancestry(path: Path, seed: str, facts, places, names) -> None:
             for row in csv.DictReader(fh, delimiter="\t"):
                 y = (row.get("birth_year") or "").strip().lstrip("+")
                 if y.lstrip("-").isdigit():
-                    by_qid[row["qid"]] = int(y)
+                    by_qid[row["qid"].removeprefix("wd:")] = int(y)  # stored wd:Qn (2026-11-29)
         for g, q in qids.items():
             if g not in born and q in by_qid:
                 born[g] = by_qid[q]

@@ -375,7 +375,7 @@ def main():
         with open(DATES, encoding="utf-8") as f:
             for row in csv.DictReader(f, delimiter="	"):
                 if row["birth_year"]:
-                    their_year[row["qid"]] = int(row["birth_year"])
+                    their_year[row["qid"].removeprefix("wd:")] = int(row["birth_year"])  # stored wd:Qn (2026-11-29)
     else:
         print(f"  (no {DATES.name}; the date step of the cascade will be skipped - "
               f"run scripts/extract-wikidata-dates.py)")

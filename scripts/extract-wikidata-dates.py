@@ -92,7 +92,7 @@ def main():
                     b, d = year(claims, "P569"), year(claims, "P570")
                     if not (b or d):
                         continue
-                    out.write(f"{qid}\t{b}\t{d}\n")
+                    out.write(f"wd:{qid}\t{b}\t{d}\n")   # every stored Q carries its namespace (2026-11-29)
                     rows += 1
             if n % 400 == 0:
                 print(f"  {n}/{len(shards)} shards, {items:,} items, {rows:,} dated",
