@@ -46,7 +46,7 @@ def main() -> int:
         pairs = sorted({(qid, geni_id) for geni_id, qid in reader.geni_pairs()})
     with io.open(OUT, "w", encoding="utf-8", newline="\n") as fh:
         for qid, geni_id in pairs:
-            fh.write(f"{qid}\t{geni_id}\n")
+            fh.write(f"wd:{qid}\t{geni_id}\n")   # every stored Q carries its namespace (2026-11-29)
             written += 1
 
     print(f"wrote {OUT} ({written:,} pairs, qid<TAB>geni_id, no header)")

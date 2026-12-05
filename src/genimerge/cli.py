@@ -346,7 +346,8 @@ def _cmd_overlap(args: argparse.Namespace) -> int:
 
     pairs_path = _write(
         ws.wikidata / "p2600-all.tsv",
-        "\n".join(f"{qid}\t{gid}" for qid, gid in sorted(pairs)) + "\n",
+        # wd:Qn: every stored Q carries its namespace (2026-11-29); every reader strips it
+        "\n".join(f"wd:{qid}\t{gid}" for qid, gid in sorted(pairs)) + "\n",
     )
     report = _write(
         args.output or ws.reports / "wikidata-overlap.md",

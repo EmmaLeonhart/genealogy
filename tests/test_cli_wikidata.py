@@ -229,7 +229,8 @@ def test_overlap_writes_the_report_and_the_fetched_pairs(ws):
     assert "of Wikidata's Geni IDs" in report
 
     pairs = (ws["out"] / "wikidata" / "p2600-all.tsv").read_text(encoding="utf-8")
-    assert sorted(pairs.split()) == sorted(["Q1", "1", "Q2", "2", "Q9", "77"])
+    # stored wd:Qn: every stored Q carries its namespace (2026-11-29)
+    assert sorted(pairs.split()) == sorted(["wd:Q1", "1", "wd:Q2", "2", "wd:Q9", "77"])
 
 
 def test_overlap_fetches_every_partition(ws):
