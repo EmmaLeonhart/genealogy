@@ -392,8 +392,10 @@ def main() -> int:
             subject = o.get("subject") or (o.get("subjects") or [{}])[0]
             cited = bool(o.get("statement", {}).get("references")
                          or any(s.get("references") for s in o.get("statements", [])))
-            writer.writerow([o["id"], o["type"], subject.get("qid"),
-                             subject.get("geni_id"), " ".join(o["requires"]),
+            # wd:Qn in qid and requires: every stored Q carries its namespace (2026-11-29); the object id is a key
+            wd = lambda v: " ".join(("wd:" + t) if t[:1] == "Q" and t[1:].isdigit() else t for t in str(v or "").split(" "))
+            writer.writerow([o["id"], o["type"], wd(subject.get("qid")),
+                             subject.get("geni_id"), wd(" ".join(o["requires"])),
                              "yes" if cited else "no"])
 
     blocked = sum(1 for o in objects if o["requires"])
