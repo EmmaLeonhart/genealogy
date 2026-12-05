@@ -72,7 +72,7 @@ def main():
         w = csv.writer(f, delimiter='\t')
         w.writerow(['qid', 'regnal', 'lineage', 'name', 'geni_ids'])
         for r, ids in hit:
-            w.writerow([r['qid'].strip(), (r.get('regnal') or '').strip(),
+            w.writerow(['wd:' + r['qid'].strip().removeprefix('wd:'), (r.get('regnal') or '').strip(),
                         r.get('lineage', ''), r.get('name', ''), ';'.join(ids)])
     print(f'\nwrote {out.relative_to(ROOT)} -- {len(hit)} rows')
 
@@ -81,7 +81,7 @@ def main():
         w = csv.writer(f, delimiter='\t')
         w.writerow(['qid', 'regnal', 'lineage', 'name'])
         for r, _ in miss:
-            w.writerow([r['qid'].strip(), (r.get('regnal') or '').strip(),
+            w.writerow(['wd:' + r['qid'].strip().removeprefix('wd:'), (r.get('regnal') or '').strip(),
                         r.get('lineage', ''), r.get('name', '')])
     print(f'wrote {unlinked.relative_to(ROOT)} -- {len(miss)} rows')
 

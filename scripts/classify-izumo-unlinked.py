@@ -98,7 +98,7 @@ def instances_of(by_shard):
 
 def main():
     rows = list(csv.DictReader(
-        open(ROOT / 'reports' / 'izumo-unlinked.tsv', encoding='utf-8'), delimiter='\t'))
+        (ln[3:] if ln.startswith('wd:Q') else ln for ln in open(ROOT / 'reports' / 'izumo-unlinked.tsv', encoding='utf-8')), delimiter='\t'))
     qids = [r['qid'] for r in rows if r['qid']]
     print(f'{len(rows)} unlinked roster items, {len(qids)} with a QID')
 
