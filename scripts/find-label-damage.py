@@ -72,6 +72,7 @@ def phonetic(lang: str, value: str) -> bool:
 
 def read(path, delim="\t"):
     with path.open(encoding="utf-8") as fh:
+        fh = (fh_ln[3:] if fh_ln.startswith("wd:Q") else fh_ln for fh_ln in fh)  # garborg-live-labels.tsv stores wd:Qn in its first column (2026-11-29)
         return list(csv.DictReader(fh, delimiter=delim))
 
 

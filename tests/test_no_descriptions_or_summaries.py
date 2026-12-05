@@ -272,7 +272,7 @@ def test_the_relational_labels_of_batch_30b61a451_are_corrected():
     live_path = REPO / "reports" / "garborg-live-labels.tsv"
     if live_path.exists():
         for line in live_path.read_text(encoding="utf-8").splitlines()[1:]:
-            q, lang, value = (line.split("\t") + ["", ""])[:3]
+            q, lang, value = (line.removeprefix("wd:").split("\t") + ["", ""])[:3]   # stored wd:Qn (2026-11-29)
             live[(q, lang)] = value
     for qid in ("Q141612054", "Q141612062", "Q141612168", "Q141612504"):
         # `Q141612062` was created with no `en-us`, so it gets none.

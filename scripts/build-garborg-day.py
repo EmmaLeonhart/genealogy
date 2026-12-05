@@ -920,6 +920,7 @@ def read_live_labels():
               "be seen. Run scripts/refresh-live-values.py")
         return out
     with open(path, encoding="utf-8") as f:
+        f = (f_ln[3:] if f_ln.startswith("wd:Q") else f_ln for f_ln in f)  # garborg-live-labels.tsv stores wd:Qn in its first column (2026-11-29)
         for row in csv.DictReader(f, delimiter="	"):
             out[(row["qid"], row["lang"])] = row["label"]
     return out

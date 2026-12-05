@@ -24,6 +24,7 @@ csv.field_size_limit(1 << 30)
 def main():
     labels = collections.defaultdict(dict)
     with open(ROOT / "reports/garborg-live-labels.tsv", encoding="utf-8", newline="") as f:
+        f = (f_ln[3:] if f_ln.startswith("wd:Q") else f_ln for f_ln in f)  # garborg-live-labels.tsv stores wd:Qn in its first column (2026-11-29)
         for r in csv.DictReader(f, delimiter="\t"):
             if r["lang"] in LANGS:
                 labels[r["qid"]][r["lang"]] = r["label"]

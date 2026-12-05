@@ -267,7 +267,7 @@ def main():
     with open(LABELS_OUT, "w", encoding="utf-8", newline="") as f:
         w = csv.DictWriter(f, fieldnames=["qid", "lang", "label"], delimiter="\t")
         w.writeheader()
-        w.writerows(label_rows)
+        w.writerows({**r, "qid": "wd:" + r["qid"]} for r in label_rows)   # every stored Q carries its namespace (2026-11-29)
     print(f"{len(label_rows):,} labels over {len(items)} items "
           f"-> {LABELS_OUT.resolve().relative_to(ROOT)}")
 

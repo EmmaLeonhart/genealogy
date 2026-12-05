@@ -139,7 +139,7 @@ def kanji_items():
         return set()
     labels = {}
     for row in LIVE_LABELS.read_text(encoding="utf-8").split("\n"):
-        p = row.split("\t")
+        p = row.removeprefix("wd:").split("\t")   # stored wd:Qn in the first column (2026-11-29)
         if len(p) >= 3:
             labels.setdefault(p[0], {})[p[1]] = p[2]
     out = {q for q, ls in labels.items() if HAN.search(ORDINAL.sub("", ls.get("ja") or ""))}

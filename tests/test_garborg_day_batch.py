@@ -610,6 +610,7 @@ def test_a_label_is_never_written_over_an_item_that_already_has_one():
     live = REPO / "reports" / "garborg-live-labels.tsv"
     if live.exists():
         with open(live, encoding="utf-8") as f:
+            f = (f_ln[3:] if f_ln.startswith("wd:Q") else f_ln for f_ln in f)  # garborg-live-labels.tsv stores wd:Qn in its first column (2026-11-29)
             for row in csv.DictReader(f, delimiter="\t"):
                 held.setdefault(row["qid"], set()).add(row["lang"])
                 held_value[(row["qid"], row["lang"])] = row["label"]
