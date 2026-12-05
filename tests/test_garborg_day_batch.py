@@ -1455,7 +1455,8 @@ def test_a_fact_taken_off_wikidata_is_never_sent_again(tmp_path):
     kept = mod.update_applied_facts(lines, {("Q1", "en"): "Anna Olsdotter"},
                                     {("Q1", "P31", "Q5")}, "d3", path)
     assert kept == ["Q9\tP40\tQ3", "CREATE"]
-    rows = {(r["slot"], r["value"]): r for r in __import__("csv").DictReader(open(path))}
+    # the file stores wd:Qn for a statement's item value (2026-11-29)
+    rows = {(r["slot"], r["value"].removeprefix("wd:")): r for r in __import__("csv").DictReader(open(path))}
     assert rows[("Len", "Anna")]["status"] == "gone"
     assert rows[("Len", "Anna")]["replaced_by"] == "Anna Olsdotter"
     assert rows[("P40", "Q3")]["status"] == "pending"

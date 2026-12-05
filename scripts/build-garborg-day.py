@@ -2221,10 +2221,29 @@ def _fact_of(line):
 def update_applied_facts(lines, live_labels, live_values, today, path=APPLIED_FACTS):
     """Update `path` from this run's snapshots and batch, and return `lines` without the
     facts that are `gone`. Nothing is marked gone for an item the snapshot does not hold."""
+    # Every stored Q carries its namespace (Emma, 2026-11-29, the inochi-no-michikyo rework item): the file holds
+    # wd:Qn for the item, and for a statement's value and replaced_by items; a label's value is text and stays as it is.
+    def _item(v):
+        return v[:1] == "Q" and v[1:].isdigit()
+
+    def _stored(r):
+        st = r["kind"] == "statement"
+        return {**r, "qid": ("wd:" + r["qid"]) if _item(r["qid"]) else r["qid"],
+                "value": ("wd:" + r["value"]) if st and _item(r["value"]) else r["value"],
+                "replaced_by": " | ".join(("wd:" + x) if st and _item(x) else x
+                                          for x in r["replaced_by"].split(" | ")) if r["replaced_by"] else ""}
+
+    def _bare(r):
+        st = r["kind"] == "statement"
+        strip = lambda v: v[3:] if v.startswith("wd:Q") else v
+        return {**r, "qid": strip(r["qid"]), "value": strip(r["value"]) if st else r["value"],
+                "replaced_by": " | ".join(strip(x) if st else x for x in r["replaced_by"].split(" | "))
+                if r.get("replaced_by") else ""}
+
     rows = {}
     if path.exists():
         with open(path, encoding="utf-8", newline="") as fh:
-            for r in csv.DictReader(fh):
+            for r in map(_bare, csv.DictReader(fh)):
                 rows[(r["qid"], r["kind"], r["slot"], r["value"])] = r
     seen = {q for q, _p, _v in live_values} | {q for q, _l in live_labels}
     by_slot = collections.defaultdict(list)
@@ -2265,7 +2284,7 @@ def update_applied_facts(lines, live_labels, live_values, today, path=APPLIED_FA
         w = csv.DictWriter(fh, fieldnames=APPLIED_FIELDS, lineterminator="\n")
         w.writeheader()
         for key in sorted(rows):
-            w.writerow(rows[key])
+            w.writerow(_stored(rows[key]))
     status = collections.Counter(r["status"] for r in rows.values())
     print(f"applied facts: {len(rows):,} ({', '.join(f'{k} {v:,}' for k, v in sorted(status.items()))})"
           f"; {dropped} line(s) dropped: a fact that was live and was taken off is not re-sent")
