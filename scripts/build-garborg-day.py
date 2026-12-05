@@ -4611,6 +4611,7 @@ def wikidata_subgraph(roots=SUBGRAPH_ROOTS, universe=None):
     edited_links = []
     if ACCOUNT_EDITED_LINKS.exists():
         with open(ACCOUNT_EDITED_LINKS, encoding="utf-8") as fh:
+            fh = (( ln[3:] if ln.startswith("wd:Q") else ln).replace("\twd:Q", "\tQ").replace(",wd:Q", ",Q").replace(";wd:Q", ";Q").replace("|wd:Q", "|Q") for ln in fh)  # account-edited-links.tsv stores wd:Qn (2026-11-29)
             for row in csv.DictReader(fh, delimiter="\t"):
                 edited_links.append((row["qid"], row["value"]))
                 if not moon_mode:

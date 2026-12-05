@@ -398,7 +398,8 @@ def main():
     with open(EDITED_LINKS, "w", encoding="utf-8", newline="") as f:
         f.write("qid\tproperty\tvalue\n")
         for row in sorted(links, key=lambda r: (len(r[0]), r[0], r[1], len(r[2]), r[2])):
-            f.write("\t".join(row) + "\n")
+            # wd:Qn for the items (every stored Q carries its namespace, 2026-11-29); the order stays the bare one
+            f.write("\t".join(("wd:" + x) if x[:1] == "Q" and x[1:].isdigit() else x for x in row) + "\n")
     print(f"{len(links)} relationship statements on {len({r[0] for r in links})} edited items "
           f"-> {EDITED_LINKS.relative_to(ROOT)}")
 
