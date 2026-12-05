@@ -63,6 +63,9 @@ SETS = {
                    out=REPO / "reports" / "wikidata-gothic-labels.txt",
                    log=REPO / "reports" / "gothic-labels-emitted.tsv",
                    langs=("got",), extra=("mul",), keep=keep_gothic,
+                   # Ten a run, into the published batch (Emma, 2026-12-05, via pc-manager: "drip feed 10 edits from
+                   # the labels file every daily pipeline run"); compose-published-batch.py appends this file.
+                   per_run=10,
                    note="A live label already in Gothic script was left alone."),
     "other": dict(source=[f for pre in ("tok_people", "cu_masscopy", "tt_masscopy") for f in sorted(QS.glob(pre + "_*.txt"))], name="Toki Pona, Old Church Slavonic and Tatar labels",
                   cursor=REPO / "reports" / "other-labels-cursor.txt",
@@ -184,7 +187,8 @@ def main(which="gothic") -> int:
     except Exception as exc:  # noqa: BLE001 -- any failure, a 429 above all, stops this run's drip
         print(f"{cfg['name']}: Wikidata read failed ({exc}); nothing written, cursor stays at {done}.")
         return 0
-    lines, looked = choose(batch, live, langs=cfg["langs"], extra=cfg["extra"], keep=cfg["keep"])
+    lines, looked = choose(batch, live, per_run=cfg.get("per_run", PER_RUN), langs=cfg["langs"], extra=cfg["extra"],
+                           keep=cfg["keep"])
     lines = own_lines(own, live) + lines
     today = datetime.date.today().isoformat()
     head = [f"# {cfg['name']}, {today}: items {done + 1}-{done + looked} of {len(all_items)}",

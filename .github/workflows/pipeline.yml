@@ -687,6 +687,14 @@ jobs:
           PYTHONPATH: src
         run: python scripts/cometan/chain_quickstatements.py
 
+      # Emma, 2026-12-05 (via inochi-no-michikyo): "set up the genealogy repo to drip feed in 30 gothic labels every
+      # run" from EmmaLeonhart/wikidata-gothic-script-labels (vendored into data/gothic-labels/, that repo being
+      # private). Ten a run since 2026-12-05 ("drip feed 10 edits from the labels file every daily pipeline run"), and
+      # composed into the published batch by the next step, so it runs before it. One Wikidata read per run; on any error it writes nothing.
+      - name: Ten Gothic-script labels
+        continue-on-error: true
+        run: python scripts/build-gothic-labels-drip.py
+
       - name: Compose the one published batch
         run: python scripts/compose-published-batch.py
 
@@ -717,14 +725,6 @@ jobs:
         env:
           PYTHONPATH: src
         run: python scripts/build-name-item-cjk.py
-
-      # Emma, 2026-12-05 (via inochi-no-michikyo): "set up the genealogy repo to drip feed in 30 gothic labels every
-      # run" from EmmaLeonhart/wikidata-gothic-script-labels (vendored into data/gothic-labels/, that repo being
-      # private). Its own batch file, reports/wikidata-gothic-labels.txt: NOT part of the published batch, which stays
-      # the corrections and Cometan's chains. One Wikidata read per run; on any error it writes nothing.
-      - name: Thirty Gothic-script labels
-        continue-on-error: true
-        run: python scripts/build-gothic-labels-drip.py
 
       # Emma, 2026-12-05: "From the same repo drip feed in 30 other underrepresented language labels": the same repo's
       # Toki Pona people and its Old Church Slavonic and Tatar mass-copy repairs (data/other-labels/), 30 a run, into

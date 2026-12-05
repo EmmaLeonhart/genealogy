@@ -85,6 +85,16 @@ kept = [b for b in chain_blocks if not (ids_of(b) & day_ids)]
 chain = pre + [l for b in kept for l in b]
 print(f"chain: {len(chain)} lines, {len(kept)} creations ({len(chain_blocks) - len(kept)} already in the day batch)")
 day = chain + day
+
+# ⛔ THE GOTHIC LABEL DRIP GOES INTO THIS BATCH (Emma, 2026-12-05, via pc-manager: "drip feed 10 edits from the labels
+# file every daily pipeline run"): reports/wikidata-gothic-labels.txt, written by build-gothic-labels-drip.py just before
+# this step, ten Lgot lines a run (with a Lmul where the item has none). Appended last. Her own item's lines in that file
+# are not taken (her item gets only the Semantic Scholar id and the Korean fix, queued separately).
+LABELS = ROOT / "reports" / "wikidata-gothic-labels.txt"
+labels = [l for l in read(LABELS) if not l.startswith("Q140568870\t")]
+labels, labels_done = still_to_do(labels)
+print(f"gothic labels: {len(labels)} lines ({labels_done} already done)")
+day = day + labels
 # Every stored Q carries its namespace (wd and bare in still_to_do.py): written wd:Qn here, and build-pages-site.py
 # strips it at the one sending step, when it renders the copyable text.
 OUT.write_text("\n".join(wd(l) for l in fix + day) + "\n", encoding="utf-8", newline="\n")
