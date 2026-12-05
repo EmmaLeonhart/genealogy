@@ -34,6 +34,7 @@ PLACEHOLDER = ["200", "200", "200", "200", "200", "no"]
 def main() -> int:
     pairs = {}
     with CBDB.open(encoding="utf-8") as fh:
+        fh = (fh_ln[3:] if fh_ln.startswith("wd:Q") else fh_ln for fh_ln in fh)  # cbdb-items.tsv stores wd:Qn in its first column (2026-11-29)
         rd = csv.reader(fh, delimiter="\t")
         next(rd)
         for row in rd:

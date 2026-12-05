@@ -52,6 +52,7 @@ def main() -> int:
     with OUT.open("w", encoding="utf-8", newline="\n") as fh:
         fh.write("qid\tgeni_id\ten_label\ten_description\n")
         for r in rows:
+            r = ["wd:" + r[0] if r[0][:1] == "Q" else r[0]] + list(r[1:])   # wd:Qn (2026-11-29)
             fh.write("\t".join(x.replace("\t", " ").replace("\n", " ") for x in r) + "\n")
     with_geni = sum(1 for r in rows if r[1])
     print("DONE lines=%d  cbdb_items=%d  with_P2600=%d -> %s"

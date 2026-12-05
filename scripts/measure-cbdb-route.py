@@ -39,6 +39,7 @@ FAMILY = ("P22", "P25", "P40", "P3373")
 def main() -> int:
     want = {}
     with CBDB.open(encoding="utf-8") as fh:
+        fh = (fh_ln[3:] if fh_ln.startswith("wd:Q") else fh_ln for fh_ln in fh)  # cbdb-items.tsv stores wd:Qn in its first column (2026-11-29)
         rd = csv.reader(fh, delimiter="\t")
         next(rd)
         for row in rd:
@@ -80,6 +81,7 @@ def main() -> int:
     with OUT.open("w", encoding="utf-8", newline="\n") as fh:
         fh.write("qid\tgeni_id\ten_label\tenwiki\tzhwiki\tfamily_properties\tsitelinks\n")
         for r in rows:
+            r = ["wd:" + r[0] if r[0][:1] == "Q" else r[0]] + list(r[1:])   # wd:Qn (2026-11-29)
             fh.write("\t".join(r) + "\n")
 
     n = len(rows)
