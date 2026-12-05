@@ -660927,6 +660927,66 @@
      "type": "statement"
     }
    ],
+   "P19": [
+    {
+     "id": "Q1772300$B2B3B775-DC12-4BB4-9FDE-41A665BE5B33",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q2729021",
+        "numeric-id": 2729021
+       }
+      },
+      "hash": "367f1962c9fd99b37b6fe87617138862885099cb",
+      "property": "P19",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "8dcc046d4c2c6c2a5ed2fded67df54685b861658",
+       "snaks": {
+        "P143": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q328",
+            "numeric-id": 328
+           }
+          },
+          "hash": "e4f6d9441d0600513c4533c672b5ab472dc73694",
+          "property": "P143",
+          "snaktype": "value"
+         }
+        ],
+        "P4656": [
+         {
+          "datatype": "url",
+          "datavalue": {
+           "type": "string",
+           "value": "https://en.wikipedia.org/w/index.php?oldid=1379238571"
+          },
+          "hash": "dbce1b92e0f70f7f801a7d042705d8f67b1b655c",
+          "property": "P4656",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P143",
+        "P4656"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
    "P20": [
     {
      "id": "Q1772300$F0D2626E-C705-4A47-BF5F-1AB3AACA5729",
@@ -662251,8 +662311,8 @@
     "value": "奧拉夫·哈拉爾松"
    }
   },
-  "lastrevid": 2552385339,
-  "modified": "2026-10-03T01:59:13Z",
+  "lastrevid": 2578330385,
+  "modified": "2026-12-05T20:52:32Z",
   "ns": 0,
   "pageid": 1704363,
   "sitelinks": {
@@ -883533,6 +883593,66 @@
      "type": "statement"
     }
    ],
+   "P20": [
+    {
+     "id": "Q497100$BA1C790A-73A7-4E32-A6E2-232CCD5CC11E",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q1899",
+        "numeric-id": 1899
+       }
+      },
+      "hash": "11bb526c845e7ad7c7b78cdd7910911ac9b3110f",
+      "property": "P20",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "75fdd5e578b0861b253e973f67577f4ca9b39c59",
+       "snaks": {
+        "P143": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q328",
+            "numeric-id": 328
+           }
+          },
+          "hash": "e4f6d9441d0600513c4533c672b5ab472dc73694",
+          "property": "P143",
+          "snaktype": "value"
+         }
+        ],
+        "P4656": [
+         {
+          "datatype": "url",
+          "datavalue": {
+           "type": "string",
+           "value": "https://en.wikipedia.org/w/index.php?oldid=1355203541"
+          },
+          "hash": "77aa01cd27369466f55c4530c7c7e1ce53830c55",
+          "property": "P4656",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P143",
+        "P4656"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
    "P21": [
     {
      "id": "q497100$39614837-9085-4C2B-840E-AA2B70F5B582",
@@ -885192,8 +885312,8 @@
     "value": "斯維亞托斯拉夫·弗謝沃洛多維奇"
    }
   },
-  "lastrevid": 2552292501,
-  "modified": "2026-10-02T20:25:58Z",
+  "lastrevid": 2578329729,
+  "modified": "2026-12-05T20:50:22Z",
   "ns": 0,
   "pageid": 467616,
   "sitelinks": {

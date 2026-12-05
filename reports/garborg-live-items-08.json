@@ -1127501,6 +1127501,66 @@
      "type": "statement"
     }
    ],
+   "P19": [
+    {
+     "id": "Q953640$58F67905-0118-41F0-9FE4-099F52E38543",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q26563",
+        "numeric-id": 26563
+       }
+      },
+      "hash": "89ad7a5d0cc9a61e37e6853487bcdd0593790811",
+      "property": "P19",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "77f2fa1dfccb7c9518ea7aa83553fb22b0ed3f7f",
+       "snaks": {
+        "P143": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q328",
+            "numeric-id": 328
+           }
+          },
+          "hash": "e4f6d9441d0600513c4533c672b5ab472dc73694",
+          "property": "P143",
+          "snaktype": "value"
+         }
+        ],
+        "P4656": [
+         {
+          "datatype": "url",
+          "datavalue": {
+           "type": "string",
+           "value": "https://en.wikipedia.org/w/index.php?oldid=1387297809"
+          },
+          "hash": "2e777fef98964e34a1c898902b9cea89cfcbd511",
+          "property": "P4656",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P143",
+        "P4656"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
    "P21": [
     {
      "id": "q953640$A69DAB4C-7F68-45C0-99E3-EC46095DBF40",
@@ -1128640,8 +1128700,8 @@
     "value": "Skjalm Hvide"
    }
   },
-  "lastrevid": 2552100722,
-  "modified": "2026-10-02T09:28:28Z",
+  "lastrevid": 2578342758,
+  "modified": "2026-12-05T21:48:17Z",
   "ns": 0,
   "pageid": 903524,
   "sitelinks": {

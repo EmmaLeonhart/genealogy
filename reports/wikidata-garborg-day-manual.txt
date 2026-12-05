@@ -146,7 +146,7 @@ LAST	P21	wd:Q6581097
 LAST	P2889	"9HMR-TBQ"	P1810	"William Warbrick"
 LAST	P40	wd:Q142328209	S2889	"9HMR-TBQ"
 
-# ▶ NAME ITEMS: 36, each followed by the links to the people who bear it
+# ▶ NAME ITEMS: 38, each followed by the links to the people who bear it
 
 # Ardolf -- given, 1 bearer(s) in the batches
 # create a new item
@@ -413,10 +413,54 @@ LAST	P1705	mul:"Ælflæda"
 #   P282 writing system = Q8229 Latin script
 LAST	P282	wd:Q8229
 
+# Pilkington Haythorn -- family, 1 bearer(s) in the batches
+# create a new item
+CREATE
+#   the item just created: set the en label to "Pilkington Haythorn"
+LAST	Len	"Pilkington Haythorn"
+#   set the mul label to "Pilkington Haythorn"
+LAST	Lmul	"Pilkington Haythorn"
+#   set the ja label to "ピルキントン・ハイトルン"
+LAST	Lja	"ピルキントン・ハイトルン"
+#   set the zh label to "皮尔金顿·哈伊托尔恩"
+LAST	Lzh	"皮尔金顿·哈伊托尔恩"
+#   set the ko label to "필킹톤 하이토른"
+LAST	Lko	"필킹톤 하이토른"
+#   set the en description to "family name"
+LAST	Den	"family name"
+#   P31 instance of = Q101352
+LAST	P31	wd:Q101352
+#   P1705 native label = mul:"Pilkington Haythorn"
+LAST	P1705	mul:"Pilkington Haythorn"
+#   P282 writing system = Q8229 Latin script
+LAST	P282	wd:Q8229
+
+# Taylorian -- family, 1 bearer(s) in the batches
+# create a new item
+CREATE
+#   set the en label to "Taylorian"
+LAST	Len	"Taylorian"
+#   set the mul label to "Taylorian"
+LAST	Lmul	"Taylorian"
+#   set the ja label to "タイロリアン"
+LAST	Lja	"タイロリアン"
+#   set the zh label to "塔伊洛里安"
+LAST	Lzh	"塔伊洛里安"
+#   set the ko label to "타이로리안"
+LAST	Lko	"타이로리안"
+#   set the en description to "family name"
+LAST	Den	"family name"
+#   P31 instance of = Q101352
+LAST	P31	wd:Q101352
+#   P1705 native label = mul:"Taylorian"
+LAST	P1705	mul:"Taylorian"
+#   P282 writing system = Q8229 Latin script
+LAST	P282	wd:Q8229
+
 # de Clinton -- family, 2 bearer(s) in the batches
 # create a new item
 CREATE
-#   the item just created: set the en label to "de Clinton"
+#   set the en label to "de Clinton"
 LAST	Len	"de Clinton"
 #   set the mul label to "de Clinton"
 LAST	Lmul	"de Clinton"
@@ -941,7 +985,7 @@ LAST	P1705	mul:"van Antoing"
 #   P282 writing system = Q8229 Latin script
 LAST	P282	wd:Q8229
 
-# ▶ THE OTHER INDIVIDUALS, ONE AT A TIME: 19 people, each followed by up to 3 edits on items that already exist (24 relationship statements, 4 pairs sent both ways together; 22 properties)
+# ▶ THE OTHER INDIVIDUALS, ONE AT A TIME: 19 people, each followed by up to 2 edits on items that already exist (24 relationship statements, 4 pairs sent both ways together; 17 properties)
 
 # create a new item
 CREATE
@@ -965,8 +1009,6 @@ wd:Q142386065	P40	LAST	S2600	"6000000149533469846"
 wd:Q142338030	P3373	wd:Q142385003	S2600	"6000000124983120215"
 #   P3373 sibling = Q142386065 Monica Ann Warbrick
 wd:Q142338030	P3373	wd:Q142386065	S2600	"6000000124983120215"
-#   Q142339699 Hilda Cottam: P25 mother = Q142386061 Jane Turner
-wd:Q142339699	P25	wd:Q142386061	S2600	"6000000124983995032"
 
 # create a new item
 CREATE
@@ -985,13 +1027,11 @@ LAST	P2600	"6000000149533452837"
 #   P25 mother = Q142385003 Elizabeth Warbrick
 LAST	P25	wd:Q142385003	S2600	"6000000149533452837"
 #   Q142385003 Elizabeth Warbrick: P40 child = the item just created
-#   P40 child = Q142386063 Janet Louise Counsell
+#   Q142339699 Hilda Cottam: P25 mother = Q142386061 Jane Turner
 wd:Q142385003	P40	LAST	S2600	"6000000149533452837"
+wd:Q142339699	P25	wd:Q142386061	S2600	"6000000124983995032"
+#   P40 child = Q142386063 Janet Louise Counsell
 wd:Q142339699	P40	wd:Q142386063	S2600	"6000000124983995032"
-#   P3373 sibling = Q142386067 Raymond Turner
-wd:Q142339699	P3373	wd:Q142386067	S2600	"6000000124983995032"
-#   Q142352907 Mary Prescott: P40 child = Q142385003 Elizabeth Warbrick
-wd:Q142352907	P40	wd:Q142385003	S2600	"6000000148776563944"
 
 # create a new item
 CREATE
@@ -1010,13 +1050,11 @@ LAST	P2600	"6000000124983635191"
 #   P26 spouse = Q142386063 Janet Louise Counsell
 LAST	P26	wd:Q142386063	S2600	"6000000124983635191"
 #   Q142386063 Janet Louise Counsell: P26 spouse = the item just created
-#   P40 child = Q142386065 Monica Ann Warbrick
+#   P3373 sibling = Q142386067 Raymond Turner
 wd:Q142386063	P26	LAST	S2600	"6000000124983635191"
-wd:Q142352907	P40	wd:Q142386065	S2600	"6000000148776563944"
-#   P3373 sibling = Q142386059 James Prescott
-wd:Q142352907	P3373	wd:Q142386059	S2600	"6000000148776563944"
-#   Q142337058 Henry Warbrick: P25 mother = Q142386053 Elizabeth Ellen Lancaster
-wd:Q142337058	P25	wd:Q142386053	S2600	"6000000148776563968"
+wd:Q142339699	P3373	wd:Q142386067	S2600	"6000000124983995032"
+#   Q142352907 Mary Prescott: P40 child = Q142385003 Elizabeth Warbrick
+wd:Q142352907	P40	wd:Q142385003	S2600	"6000000148776563944"
 
 # create a new item
 CREATE
@@ -1049,15 +1087,11 @@ LAST	P40	wd:Q142386064	S2600	"6000000148776599116"
 #   Q142386064 Mary Eccles: P25 mother = the item just created
 #   the item just created: P735 given name = Q650689 Alice
 LAST	P735	wd:Q650689
-#   P3373 sibling = Q142386057 Isobel Warbrick
+#   P40 child = Q142386065 Monica Ann Warbrick
 wd:Q142386064	P25	LAST	S2600	"6000000148776599116"
-wd:Q142337058	P3373	wd:Q142386057	S2600	"6000000148776563968"
-#   Q142386061 Jane Turner: P40 child = Q142386067 Raymond Turner
-wd:Q142386061	P40	wd:Q142386067	S2600	"6000000148776564026"
-#   Q142386067 Raymond Turner: P25 mother = Q142386061 Jane Turner
-wd:Q142386067	P25	wd:Q142386061	S2600	"6000000195743059902"
-#   Q142338126 Richard Cottam: P25 mother = Q142386064 Mary Eccles
-wd:Q142338126	P25	wd:Q142386064	S2600	"6000000148776564050"
+wd:Q142352907	P40	wd:Q142386065	S2600	"6000000148776563944"
+#   P3373 sibling = Q142386059 James Prescott
+wd:Q142352907	P3373	wd:Q142386059	S2600	"6000000148776563944"
 
 # create a new item
 CREATE
@@ -1092,17 +1126,11 @@ LAST	P3373	wd:Q142386050	S2600	"6000000149533492864"
 #   Q142386050 Ann McMellon: P3373 sibling = the item just created
 #   the item just created: P735 given name = Q12241622 Anthony
 LAST	P735	wd:Q12241622
-#   P3373 sibling = Q142386021
+#   Q142337058 Henry Warbrick: P25 mother = Q142386053 Elizabeth Ellen Lancaster
 wd:Q142386055	P40	LAST	S2600	"6000000149533492864"
-wd:Q142338126	P3373	wd:Q142386021	S2600	"6000000148776564050"
-#   Q142385003 Elizabeth Warbrick: P3373 sibling = Q142386065 Monica Ann Warbrick
-wd:Q142385003	P3373	wd:Q142386065	S2600	"6000000148776564345"
-#   Q142386065 Monica Ann Warbrick: P3373 sibling = Q142385003 Elizabeth Warbrick
-wd:Q142386065	P3373	wd:Q142385003	S2600	"6000000148776564358"
-#   Q142386053 Elizabeth Ellen Lancaster: P40 child = Q142386057 Isobel Warbrick
-wd:Q142386053	P40	wd:Q142386057	S2600	"6000000148776564404"
-#   Q142386057 Isobel Warbrick: P25 mother = Q142386053 Elizabeth Ellen Lancaster
-wd:Q142386057	P25	wd:Q142386053	S2600	"6000000148776598934"
+wd:Q142337058	P25	wd:Q142386053	S2600	"6000000148776563968"
+#   P3373 sibling = Q142386057 Isobel Warbrick
+wd:Q142337058	P3373	wd:Q142386057	S2600	"6000000148776563968"
 
 # create a new item
 CREATE
@@ -1131,15 +1159,13 @@ LAST	P25	wd:Q142386063	S2600	"6000000124984115974"
 #   Q142386063 Janet Louise Counsell: P40 child = the item just created
 #   the item just created: P734 family name = Q15080511 Taylor, qualified P3831 object of statement has role Q2507958 birth name
 LAST	P734	wd:Q15080511	P3831	wd:Q2507958
-#   Q142340143 Elizabeth Moon: P25 mother = Q142385004 Ellen Barrow
+#   Q142386061 Jane Turner: P40 child = Q142386067 Raymond Turner
 wd:Q142386063	P40	LAST	S2600	"6000000124984115974"
-wd:Q142340143	P25	wd:Q142385004	S2600	"6000000148776564425"
-#   P40 child = Q142386059 James Prescott
-wd:Q142340143	P40	wd:Q142386059	S2600	"6000000148776564425"
-#   Q142386064 Mary Eccles: P40 child = Q142386021
-wd:Q142386064	P40	wd:Q142386021	S2600	"6000000148776564510"
-#   Q142386021: P25 mother = Q142386064 Mary Eccles
-wd:Q142386021	P25	wd:Q142386064	S2600	"6000000148776564674"
+wd:Q142386061	P40	wd:Q142386067	S2600	"6000000148776564026"
+#   Q142386067 Raymond Turner: P25 mother = Q142386061 Jane Turner
+wd:Q142386067	P25	wd:Q142386061	S2600	"6000000195743059902"
+#   Q142338126 Richard Cottam: P25 mother = Q142386064 Mary Eccles
+wd:Q142338126	P25	wd:Q142386064	S2600	"6000000148776564050"
 
 # create a new item
 CREATE
@@ -1172,13 +1198,13 @@ LAST	P40	wd:Q142386061	S2600	"6000000148776564565"
 LAST	P735	wd:Q385468	P1545	"1"
 #   P735 given name = Q650689 Alice, qualified P1545 series ordinal 2, P3831 object of statement has role Q245025 middle name
 LAST	P735	wd:Q650689	P1545	"2"	P3831	wd:Q245025
-#   Q142383713 Agnes Prescott: P3373 sibling = Q142386059 James Prescott
+#   P3373 sibling = Q142386021
 wd:Q142386061	P25	LAST	S2600	"6000000148776564565"
-wd:Q142383713	P3373	wd:Q142386059	S2600	"6000000148776599323"
-#   Q142386050 Ann McMellon: P22 father = Q142386055 Francis McMellon
-wd:Q142386050	P22	wd:Q142386055	S2600	"6000000149533492846"
-#   Q142386021: set the en label to "daughter of Nicholas Cottam"
-wd:Q142386021	Len	"daughter of Nicholas Cottam"
+wd:Q142338126	P3373	wd:Q142386021	S2600	"6000000148776564050"
+#   Q142385003 Elizabeth Warbrick: P3373 sibling = Q142386065 Monica Ann Warbrick
+wd:Q142385003	P3373	wd:Q142386065	S2600	"6000000148776564345"
+#   Q142386065 Monica Ann Warbrick: P3373 sibling = Q142385003 Elizabeth Warbrick
+wd:Q142386065	P3373	wd:Q142385003	S2600	"6000000148776564358"
 
 # create a new item
 CREATE
@@ -1209,13 +1235,13 @@ LAST	P26	wd:Q142386065	S2600	"6000000149533469822"
 #   Q142386065 Monica Ann Warbrick: P26 spouse = the item just created
 #   the item just created: P735 given name = Q15921732
 LAST	P735	wd:Q15921732
-#   set the ja label to "ニコラス・コッタムの娘"
+#   Q142386053 Elizabeth Ellen Lancaster: P40 child = Q142386057 Isobel Warbrick
 wd:Q142386065	P26	LAST	S2600	"6000000149533469822"
-wd:Q142386021	Lja	"ニコラス・コッタムの娘"
-#   set the zh label to "尼古拉斯·科塔姆之女"
-wd:Q142386021	Lzh	"尼古拉斯·科塔姆之女"
-#   set the ko label to "니초라스 코탐의 딸"
-wd:Q142386021	Lko	"니초라스 코탐의 딸"
+wd:Q142386053	P40	wd:Q142386057	S2600	"6000000148776564404"
+#   Q142386057 Isobel Warbrick: P25 mother = Q142386053 Elizabeth Ellen Lancaster
+wd:Q142386057	P25	wd:Q142386053	S2600	"6000000148776598934"
+#   Q142340143 Elizabeth Moon: P25 mother = Q142385004 Ellen Barrow
+wd:Q142340143	P25	wd:Q142385004	S2600	"6000000148776564425"
 
 # create a new item
 CREATE
@@ -1248,13 +1274,13 @@ LAST	P40	wd:Q142386053	S2600	"6000000148776599481"
 LAST	P735	wd:Q16290308
 #   P734 family name = Q12794688 Lee
 LAST	P734	wd:Q12794688
-#   add a mul alias "Elizabeth Betty Warbrick"
+#   P40 child = Q142386059 James Prescott
 wd:Q142386053	P25	LAST	S2600	"6000000148776599481"
-wd:Q142385003	Amul	"Elizabeth Betty Warbrick"
-#   P735 given name = Q15303198 Hilda
-wd:Q142339699	P735	wd:Q15303198
-#   Q142386063 Janet Louise Counsell: P735 given name = Q13553631 Janet, qualified P1545 series ordinal 1
-wd:Q142386063	P735	wd:Q13553631	P1545	"1"
+wd:Q142340143	P40	wd:Q142386059	S2600	"6000000148776564425"
+#   Q142386064 Mary Eccles: P40 child = Q142386021
+wd:Q142386064	P40	wd:Q142386021	S2600	"6000000148776564510"
+#   Q142386021: P25 mother = Q142386064 Mary Eccles
+wd:Q142386021	P25	wd:Q142386064	S2600	"6000000148776564674"
 
 # create a new item
 CREATE
@@ -1285,13 +1311,11 @@ LAST	P40	wd:Q142386053	S2600	"6000000148776599505"
 #   Q142386053 Elizabeth Ellen Lancaster: P22 father = the item just created
 #   the item just created: P735 given name = Q4925477 John
 LAST	P735	wd:Q4925477
-#   P735 given name = Q3215140 Louise, qualified P1545 series ordinal 2, P3831 object of statement has role Q245025 middle name
+#   Q142383713 Agnes Prescott: P3373 sibling = Q142386059 James Prescott
 wd:Q142386053	P22	LAST	S2600	"6000000148776599505"
-wd:Q142386063	P735	wd:Q3215140	P1545	"2"	P3831	wd:Q245025
-#   P735 given name = Q1682564 Jane
-wd:Q142386061	P735	wd:Q1682564
-#   P734 family name = Q12804512 Turner
-wd:Q142386061	P734	wd:Q12804512
+wd:Q142383713	P3373	wd:Q142386059	S2600	"6000000148776599323"
+#   Q142386050 Ann McMellon: P22 father = Q142386055 Francis McMellon
+wd:Q142386050	P22	wd:Q142386055	S2600	"6000000149533492846"
 
 # create a new item
 CREATE
@@ -1334,13 +1358,11 @@ LAST	P3373	wd:Q142383713	S2600	"6000000148776599452"
 #   Q142383713 Agnes Prescott: P3373 sibling = the item just created
 #   the item just created: P735 given name = Q4925477 John
 LAST	P735	wd:Q4925477
-#   P735 given name = Q1249148 Richard
+#   P735 given name = Q15303198 Hilda
 wd:Q142383657	P40	LAST	S2600	"6000000148776599452"
-wd:Q142338126	P735	wd:Q1249148
-#   P735 given name = Q14013933 Monica, qualified P1545 series ordinal 1
-wd:Q142386065	P735	wd:Q14013933	P1545	"1"
-#   P735 given name = Q558067 Ann, qualified P1545 series ordinal 2, P3831 object of statement has role Q245025 middle name
-wd:Q142386065	P735	wd:Q558067	P1545	"2"	P3831	wd:Q245025
+wd:Q142339699	P735	wd:Q15303198
+#   Q142386063 Janet Louise Counsell: P735 given name = Q13553631 Janet, qualified P1545 series ordinal 1
+wd:Q142386063	P735	wd:Q13553631	P1545	"1"
 
 # create a new item
 CREATE
@@ -1371,13 +1393,11 @@ LAST	P40	wd:Q142386061	S2600	"6000000148776564589"
 LAST	P735	wd:Q15297160
 #   P734 family name = Q12804512 Turner
 LAST	P734	wd:Q12804512
-#   P735 given name = Q385468 Elizabeth, qualified P1545 series ordinal 1
+#   P735 given name = Q3215140 Louise, qualified P1545 series ordinal 2, P3831 object of statement has role Q245025 middle name
 wd:Q142386061	P22	LAST	S2600	"6000000148776564589"
-wd:Q142386053	P735	wd:Q385468	P1545	"1"
-#   P735 given name = Q2235472 Ellen, qualified P1545 series ordinal 2, P3831 object of statement has role Q245025 middle name
-wd:Q142386053	P735	wd:Q2235472	P1545	"2"	P3831	wd:Q245025
-#   P735 given name = Q734578 Mary
-wd:Q142386064	P735	wd:Q734578
+wd:Q142386063	P735	wd:Q3215140	P1545	"2"	P3831	wd:Q245025
+#   P735 given name = Q1682564 Jane
+wd:Q142386061	P735	wd:Q1682564
 
 # create a new item
 CREATE
@@ -1416,13 +1436,11 @@ LAST	P3373	wd:Q142386063	S2600	"6000000148776563932"
 LAST	P735	wd:Q1221747	P1545	"1"
 #   P735 given name = Q385468 Elizabeth, qualified P1545 series ordinal 2, P3831 object of statement has role Q245025 middle name
 LAST	P735	wd:Q385468	P1545	"2"	P3831	wd:Q245025
-#   Q142338032 Nicholas Cottam: P735 given name = Q42771 Nicholas
+#   P734 family name = Q12804512 Turner
 wd:Q142338030	P40	LAST	S2600	"6000000148776563932"
-wd:Q142338032	P735	wd:Q42771
-#   P735 given name = Q16277155 Isobel
-wd:Q142386057	P735	wd:Q16277155
-#   Q142386059 James Prescott: P735 given name = Q677191 James
-wd:Q142386059	P735	wd:Q677191
+wd:Q142386061	P734	wd:Q12804512
+#   P735 given name = Q1249148 Richard
+wd:Q142338126	P735	wd:Q1249148
 
 # create a new item
 CREATE
@@ -1460,13 +1478,11 @@ LAST	P3373	wd:Q142386057	S2600	"6000000148776598840"
 #   Q142386057 Isobel Warbrick: P3373 sibling = the item just created
 #   the item just created: P735 given name = Q734578 Mary
 LAST	P735	wd:Q734578
-#   P735 given name = Q558067 Ann
+#   P735 given name = Q14013933 Monica, qualified P1545 series ordinal 1
 wd:Q142331314	P40	LAST	S2600	"6000000148776598840"
-wd:Q142386050	P735	wd:Q558067
-#   P735 given name = Q2127728 Raymond
-wd:Q142386067	P735	wd:Q2127728
-#   P734 family name = Q12804512 Turner
-wd:Q142386067	P734	wd:Q12804512
+wd:Q142386065	P735	wd:Q14013933	P1545	"1"
+#   P735 given name = Q558067 Ann, qualified P1545 series ordinal 2, P3831 object of statement has role Q245025 middle name
+wd:Q142386065	P735	wd:Q558067	P1545	"2"	P3831	wd:Q245025
 
 # create a new item
 CREATE
@@ -1508,9 +1524,13 @@ LAST	P3373	wd:Q142386067	S2600	"6000000148776564504"
 LAST	P735	wd:Q1249148	P1545	"1"
 #   P735 given name = Q605834, qualified P1545 series ordinal 2, P3831 object of statement has role Q245025 middle name
 LAST	P735	wd:Q605834	P1545	"2"	P3831	wd:Q245025
+#   P735 given name = Q385468 Elizabeth, qualified P1545 series ordinal 1
+wd:Q142338126	P40	LAST	S2600	"6000000148776564504"
+wd:Q142386053	P735	wd:Q385468	P1545	"1"
+#   P735 given name = Q2235472 Ellen, qualified P1545 series ordinal 2, P3831 object of statement has role Q245025 middle name
+wd:Q142386053	P735	wd:Q2235472	P1545	"2"	P3831	wd:Q245025
 
 # create a new item
-wd:Q142338126	P40	LAST	S2600	"6000000148776564504"
 CREATE
 #   set the en label to "Stephen Conway"
 LAST	Len	"Stephen Conway"
@@ -1541,9 +1561,13 @@ LAST	P26	wd:Q142385003	S2600	"6000000149533452841"
 LAST	P735	wd:Q4927100
 #   P734 family name = Q16865734 Conway
 LAST	P734	wd:Q16865734
+#   P735 given name = Q734578 Mary
+wd:Q142385003	P26	LAST	S2600	"6000000149533452841"
+wd:Q142386064	P735	wd:Q734578
+#   Q142338032 Nicholas Cottam: P735 given name = Q42771 Nicholas
+wd:Q142338032	P735	wd:Q42771
 
 # create a new item
-wd:Q142385003	P26	LAST	S2600	"6000000149533452841"
 CREATE
 #   set the en label to "Thomas Edward Warbrick"
 LAST	Len	"Thomas Edward Warbrick"
@@ -1583,9 +1607,13 @@ LAST	P3373	wd:Q142386057	S2600	"6000000148776598859"
 LAST	P735	wd:Q16428906	P1545	"1"
 #   P735 given name = Q278835 Edward, qualified P1545 series ordinal 2, P3831 object of statement has role Q245025 middle name
 LAST	P735	wd:Q278835	P1545	"2"	P3831	wd:Q245025
+#   P735 given name = Q16277155 Isobel
+wd:Q142331314	P40	LAST	S2600	"6000000148776598859"
+wd:Q142386057	P735	wd:Q16277155
+#   Q142386059 James Prescott: P735 given name = Q677191 James
+wd:Q142386059	P735	wd:Q677191
 
 # create a new item
-wd:Q142331314	P40	LAST	S2600	"6000000148776598859"
 CREATE
 #   set the en label to "Thomas Prescott"
 LAST	Len	"Thomas Prescott"
@@ -1626,9 +1654,13 @@ LAST	P3373	wd:Q142383713	S2600	"6000000001508310935"
 #   Q142383713 Agnes Prescott: P3373 sibling = the item just created
 #   the item just created: P735 given name = Q16428906
 LAST	P735	wd:Q16428906
+#   P735 given name = Q558067 Ann
+wd:Q142383657	P40	LAST	S2600	"6000000001508310935"
+wd:Q142386050	P735	wd:Q558067
+#   P735 given name = Q2127728 Raymond
+wd:Q142386067	P735	wd:Q2127728
 
 # create a new item
-wd:Q142383657	P40	LAST	S2600	"6000000001508310935"
 CREATE
 #   set the en label to "William Eccles"
 LAST	Len	"William Eccles"
@@ -1655,4 +1687,6 @@ LAST	P40	wd:Q142386064	S2600	"6000000148776599140"
 #   Q142386064 Mary Eccles: P22 father = the item just created
 #   the item just created: P735 given name = Q12344159 William
 LAST	P735	wd:Q12344159
+#   P734 family name = Q12804512 Turner
 wd:Q142386064	P22	LAST	S2600	"6000000148776599140"
+wd:Q142386067	P734	wd:Q12804512

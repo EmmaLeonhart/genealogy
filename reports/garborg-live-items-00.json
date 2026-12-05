@@ -882055,6 +882055,66 @@
      "type": "statement"
     }
    ],
+   "P19": [
+    {
+     "id": "Q433440$68C6C17E-EB8E-4493-B86A-2E0B597A7C6C",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q3852",
+        "numeric-id": 3852
+       }
+      },
+      "hash": "1ac0c331d95da3c504d90a11404fa61b170e826d",
+      "property": "P19",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "c08e1f43e4cc5796eb9dc55b8fc2060c68789f48",
+       "snaks": {
+        "P143": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q328",
+            "numeric-id": 328
+           }
+          },
+          "hash": "e4f6d9441d0600513c4533c672b5ab472dc73694",
+          "property": "P143",
+          "snaktype": "value"
+         }
+        ],
+        "P4656": [
+         {
+          "datatype": "url",
+          "datavalue": {
+           "type": "string",
+           "value": "https://en.wikipedia.org/w/index.php?oldid=1386535022"
+          },
+          "hash": "2b18a93c4f591814fadf2cbbd9f9c3413e19508b",
+          "property": "P4656",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P143",
+        "P4656"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
    "P20": [
     {
      "id": "Q433440$0BB68CE7-6968-49C8-B639-924B0A11A5A5",
@@ -884105,8 +884165,8 @@
     "value": "強者羅貝爾"
    }
   },
-  "lastrevid": 2574920787,
-  "modified": "2026-11-25T20:05:20Z",
+  "lastrevid": 2578329160,
+  "modified": "2026-12-05T20:48:43Z",
   "ns": 0,
   "pageid": 408815,
   "sitelinks": {
