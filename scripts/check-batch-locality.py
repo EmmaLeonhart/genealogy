@@ -118,7 +118,7 @@ def hand_applied():
     for row in rows[1:]:
         r = dict(zip(head, row.split("\t")))
         if r.get("qid") and r.get("lang"):
-            out.add((r["qid"], (r.get("kind") or "L") + r["lang"], r.get("value", "")))
+            out.add((r["qid"].removeprefix("wd:"), (r.get("kind") or "L") + r["lang"], r.get("value", "")))  # stored wd:Qn (2026-11-29)
     return out
 
 

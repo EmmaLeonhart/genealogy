@@ -267,7 +267,7 @@ def test_the_relational_labels_of_batch_30b61a451_are_corrected():
     a pending row or already live in `garborg-live-labels.tsv`."""
     rows = [line.split("\t") for line in
             (REPO / "reports" / "label-applications.tsv").read_text(encoding="utf-8").splitlines()]
-    fixed = {(r[0], r[2]): r[3] for r in rows if len(r) > 3 and r[1] == "L"}
+    fixed = {(r[0].removeprefix("wd:"), r[2]): r[3] for r in rows if len(r) > 3 and r[1] == "L"}  # stored wd:Qn (2026-11-29)
     live = {}
     live_path = REPO / "reports" / "garborg-live-labels.tsv"
     if live_path.exists():

@@ -2146,7 +2146,7 @@ def gate_label_languages(lines):
         with open(hand_path, encoding="utf-8", newline="") as fh:
             for r in csv.DictReader(fh, delimiter="	"):
                 if (r.get("source") or "").strip() in HAND_LABEL_SOURCES:
-                    hand_emma.add((r["qid"], (r.get("kind") or "L") + r["lang"]))
+                    hand_emma.add((r["qid"].removeprefix("wd:"), (r.get("kind") or "L") + r["lang"]))  # stored wd:Qn (2026-11-29)
     dropped = collections.Counter()
     out = []
     for ln in lines:
@@ -2443,9 +2443,9 @@ def retire_applied_labels(path, live_labels):
     keep, retired = [lines[0]], 0
     for line in lines[1:]:
         f = line.split("\t")
-        if len(f) > max(col.get("qid", 0), col.get("lang", 0), col.get("value", 0)) and line[:1] == "Q":
+        if len(f) > max(col.get("qid", 0), col.get("lang", 0), col.get("value", 0)) and (line[:1] == "Q" or line[:4] == "wd:Q"):
             kind = f[col["kind"]].strip().upper() if "kind" in col else "L"
-            qid, lang, value = f[col["qid"]].strip(), f[col["lang"]].strip(), f[col["value"]].strip()
+            qid, lang, value = f[col["qid"]].strip().removeprefix("wd:"), f[col["lang"]].strip(), f[col["value"]].strip()  # stored wd:Qn (2026-11-29)
             if kind == "L" and live_labels.get((qid, lang)) == value:
                 retired += 1
                 continue
@@ -2491,7 +2491,7 @@ def hand_label_applications(path=None):
         return rows
     with path.open(encoding="utf-8", newline="") as fh:
         for row in csv.DictReader(fh, delimiter="\t"):
-            qid = (row.get("qid") or "").strip()
+            qid = (row.get("qid") or "").strip().removeprefix("wd:")  # stored wd:Qn (2026-11-29)
             kind = (row.get("kind") or "").strip().upper()
             lang = (row.get("lang") or "").strip()
             value = (row.get("value") or "").strip()

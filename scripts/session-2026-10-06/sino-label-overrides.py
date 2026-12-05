@@ -46,7 +46,7 @@ def main():
                                            encoding="utf-8"))) if r["ours"]]  # stored wd:Qn (2026-11-29)
     live = json.load(open(ROOT / "reports/sinosphere-label-live-2026-10-06.json", encoding="utf-8"))
     hist = json.load(open(ROOT / "reports/sinosphere-label-history-2026-10-06.json", encoding="utf-8"))
-    pending = {r["qid"]: r["value"] for r in csv.DictReader(open(ROOT / "reports/label-applications.tsv",
+    pending = {r["qid"].removeprefix("wd:"): r["value"] for r in csv.DictReader(open(ROOT / "reports/label-applications.tsv",
                                                                  encoding="utf-8"), delimiter="\t")
                if r["kind"] == "L" and r["lang"] == "en"}
     corrected = {q for q, revs in hist.items()
@@ -136,7 +136,7 @@ def main():
         with open(ROOT / "reports/label-applications.tsv", "a", encoding="utf-8", newline="") as f:
             w = csv.DictWriter(f, fieldnames=["qid", "kind", "lang", "value", "source", "date", "note"],
                                delimiter="\t", lineterminator="\n")
-            w.writerows(out)
+            w.writerows({**r, "qid": "wd:" + r["qid"]} for r in out)  # wd:Qn (2026-11-29)
         print("appended to reports/label-applications.tsv")
 
 
