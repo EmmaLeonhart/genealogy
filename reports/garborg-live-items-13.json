@@ -277891,11 +277891,11 @@
        "type": "wikibase-entityid",
        "value": {
         "entity-type": "item",
-        "id": "Q141562560",
-        "numeric-id": 141562560
+        "id": "Q141562559",
+        "numeric-id": 141562559
        }
       },
-      "hash": "51ba996d87a0d22b2ecf393a752b6eea5b9f7d6e",
+      "hash": "35d24d5d8922c29e9cf50ddcdf2cc57c47a1ba91",
       "property": "P40",
       "snaktype": "value"
      },
@@ -278018,8 +278018,8 @@
     "value": "赫尔加·博雷"
    }
   },
-  "lastrevid": 2551989464,
-  "modified": "2026-10-02T01:46:49Z",
+  "lastrevid": 2578008564,
+  "modified": "2026-12-05T04:58:34Z",
   "ns": 0,
   "pageid": 135079969,
   "sitelinks": {},
@@ -570261,11 +570261,11 @@
        "type": "wikibase-entityid",
        "value": {
         "entity-type": "item",
-        "id": "Q141624554",
-        "numeric-id": 141624554
+        "id": "Q141624418",
+        "numeric-id": 141624418
        }
       },
-      "hash": "0e167611b594f697730b96a720f04f15989dc375",
+      "hash": "751a01e89ab34df4a6772a3ce027295ed97d5175",
       "property": "P26",
       "snaktype": "value"
      },
@@ -570647,8 +570647,8 @@
     "value": "韦塞特·阿夫·博尔恩霍尔姆"
    }
   },
-  "lastrevid": 2575031922,
-  "modified": "2026-11-26T04:58:06Z",
+  "lastrevid": 2578008415,
+  "modified": "2026-12-05T04:58:14Z",
   "ns": 0,
   "pageid": 135201824,
   "sitelinks": {},
@@ -684671,6 +684671,301 @@
   "title": "Q142294477",
   "type": "item"
  },
+ "Q142386061": {
+  "aliases": {},
+  "claims": {
+   "P21": [
+    {
+     "id": "Q142386061$5D0BA999-B244-4F45-9D15-BB3A4EA0C85F",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q6581072",
+        "numeric-id": 6581072
+       }
+      },
+      "hash": "5760796ff6ebc63aae12cdcbf509b07ebf0bd201",
+      "property": "P21",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "type": "statement"
+    }
+   ],
+   "P26": [
+    {
+     "id": "Q142386061$0A7CE975-B028-47E8-9DFE-DA8BC37350C3",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142338126",
+        "numeric-id": 142338126
+       }
+      },
+      "hash": "98022f901de9b0ffa3bc6892d181f20d50d0cc3a",
+      "property": "P26",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "b654837ed16811cca36dd8c963c3f04cbafbaf6a",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000148776564026"
+          },
+          "hash": "dcf25e65c599971a6cabf61803f51c74ac5b1683",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
+   "P2600": [
+    {
+     "id": "Q142386061$1C3E1062-AD30-4C3B-B0E2-5B9538491797",
+     "mainsnak": {
+      "datatype": "external-id",
+      "datavalue": {
+       "type": "string",
+       "value": "6000000148776564026"
+      },
+      "hash": "dcf25e65c599971a6cabf61803f51c74ac5b1683",
+      "property": "P2600",
+      "snaktype": "value"
+     },
+     "qualifiers": {
+      "P1810": [
+       {
+        "datatype": "string",
+        "datavalue": {
+         "type": "string",
+         "value": "Jane Turner"
+        },
+        "hash": "e0db679afaf18576a881a6dd505f8f80a91a5698",
+        "property": "P1810",
+        "snaktype": "value"
+       }
+      ]
+     },
+     "qualifiers-order": [
+      "P1810"
+     ],
+     "rank": "normal",
+     "type": "statement"
+    }
+   ],
+   "P31": [
+    {
+     "id": "Q142386061$3ED8CFFD-6B21-4106-B4C3-DE30EE93D0DA",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q5",
+        "numeric-id": 5
+       }
+      },
+      "hash": "ad7d38a03cdd40cdc373de0dc4e7b7fcbccb31d9",
+      "property": "P31",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "type": "statement"
+    }
+   ],
+   "P40": [
+    {
+     "id": "Q142386061$92984CB5-6EEC-45F9-87FA-B83A17CCB3A8",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142339699",
+        "numeric-id": 142339699
+       }
+      },
+      "hash": "a42e371bd2f88399a4d65deee07898e1d34a9f62",
+      "property": "P40",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "b654837ed16811cca36dd8c963c3f04cbafbaf6a",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000148776564026"
+          },
+          "hash": "dcf25e65c599971a6cabf61803f51c74ac5b1683",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
+   "P569": [
+    {
+     "id": "Q142386061$897FA041-319A-4206-8A0C-F35D4C7A6794",
+     "mainsnak": {
+      "datatype": "time",
+      "datavalue": {
+       "type": "time",
+       "value": {
+        "after": 0,
+        "before": 0,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+        "precision": 10,
+        "time": "+1909-04-00T00:00:00Z",
+        "timezone": 0
+       }
+      },
+      "hash": "212fb1d7dc36b7e4aa827de4194ae9d072ecc0c7",
+      "property": "P569",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "b654837ed16811cca36dd8c963c3f04cbafbaf6a",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000148776564026"
+          },
+          "hash": "dcf25e65c599971a6cabf61803f51c74ac5b1683",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
+   "P570": [
+    {
+     "id": "Q142386061$B5C5D67D-5582-417C-AD21-BEFCAE837E27",
+     "mainsnak": {
+      "datatype": "time",
+      "datavalue": {
+       "type": "time",
+       "value": {
+        "after": 0,
+        "before": 0,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+        "precision": 11,
+        "time": "+1942-03-09T00:00:00Z",
+        "timezone": 0
+       }
+      },
+      "hash": "fe1efae1c5e6d96c4f4859526a9f1370102724b2",
+      "property": "P570",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "b654837ed16811cca36dd8c963c3f04cbafbaf6a",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000148776564026"
+          },
+          "hash": "dcf25e65c599971a6cabf61803f51c74ac5b1683",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ]
+  },
+  "descriptions": {
+   "en": {
+    "language": "en",
+    "value": "Apr 1909 Higher Walton, Lancashire, England - 9 Mar 1942 Walton-le-Dale, Lancashire, England"
+   }
+  },
+  "id": "Q142386061",
+  "labels": {
+   "en": {
+    "language": "en",
+    "value": "Jane Turner"
+   },
+   "ja": {
+    "language": "ja",
+    "value": "ジェーン・ターナー"
+   },
+   "ko": {
+    "language": "ko",
+    "value": "자네 투르네르"
+   },
+   "mul": {
+    "language": "mul",
+    "value": "Jane Turner"
+   },
+   "zh": {
+    "language": "zh",
+    "value": "简·特纳"
+   }
+  },
+  "lastrevid": 2577996470,
+  "modified": "2026-12-05T04:13:58Z",
+  "ns": 0,
+  "pageid": 136020387,
+  "sitelinks": {},
+  "title": "Q142386061",
+  "type": "item"
+ },
  "Q1431725": {
   "aliases": {
    "de": [
@@ -685699,6 +685994,23 @@
      "type": "statement"
     }
    ],
+   "P13166": [
+    {
+     "id": "Q14642973$D42C63A2-471D-48E7-9FEC-EEE6A9507CA4",
+     "mainsnak": {
+      "datatype": "external-id",
+      "datavalue": {
+       "type": "string",
+       "value": "196556"
+      },
+      "hash": "36fc940ce0943b35f3b15b7f588bf2457fea2308",
+      "property": "P13166",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "type": "statement"
+    }
+   ],
    "P1343": [
     {
      "id": "Q14642973$3b71c055-4f63-e842-bad7-f38db8e10994",
@@ -686664,10 +686976,6 @@
     "language": "fr",
     "value": "vicomte de Narbonne (v. 1019/23-1067)"
    },
-   "it": {
-    "language": "it",
-    "value": "autore di Quaerimonia"
-   },
    "la": {
     "language": "la",
     "value": "vicecomes Narbonensis"
@@ -686720,8 +687028,8 @@
     "value": "Беренгер (виконт Нарбонны)"
    }
   },
-  "lastrevid": 2575418413,
-  "modified": "2026-11-27T07:50:21Z",
+  "lastrevid": 2578150106,
+  "modified": "2026-12-05T11:55:05Z",
   "ns": 0,
   "pageid": 16315312,
   "sitelinks": {
