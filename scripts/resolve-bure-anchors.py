@@ -147,7 +147,7 @@ with open('reports/bureatten-geni-matches.tsv', 'w', encoding='utf-8', newline='
     w = csv.writer(f, delimiter='\t')
     w.writerow(['qid', 'sv_title', 'anchors', 'anchors_in_tree', 'verdict',
                 'geni_id', 'geni_name'])
-    w.writerows(sorted(rows, key=lambda r: (r[4], r[1])))
+    w.writerows([('wd:' + r[0]) if str(r[0])[:1] == 'Q' else r[0]] + list(r[1:]) for r in sorted(rows, key=lambda r: (r[4], r[1])))  # wd:Qn (2026-11-29)
 print('\nwrote reports/bureatten-geni-matches.tsv')
 print('\n--- CONFIRMED (two or more anchors agreeing on one person) ---')
 for r in sorted(rows, key=lambda r: r[1]):
