@@ -97,6 +97,7 @@ def main():
 
     found = {}
     with open(ROOT / "reports" / "name-ambiguity-resolved.csv", encoding="utf-8") as f:
+        f = (( ln[3:] if ln.startswith("wd:Q") else ln).replace("\twd:Q", "\tQ").replace(",wd:Q", ",Q").replace(";wd:Q", ";Q").replace("|wd:Q", "|Q") for ln in f)  # name-ambiguity-resolved.csv stores wd:Qn (2026-11-29)
         for row in csv.DictReader(f):
             if row["kind"] == "given" and row["name"] in needed:
                 found[row["name"]] = [q.strip() for q in row["qid"].split("|")

@@ -59,7 +59,7 @@ HAN_TOKEN = re.compile(r"[\u3400-\u9fff]+")
 def main() -> int:
     sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 
-    amb = [r for r in csv.DictReader(io.open(AMBIG, encoding="utf-8", newline=""))
+    amb = [r for r in csv.DictReader(ln.replace("wd:Q", "Q") for ln in io.open(AMBIG, encoding="utf-8", newline=""))  # stored wd:Qn (2026-11-29)
            if r["verdict"] == "still ambiguous"]
     qids = sorted({q.strip() for r in amb for q in r["qid"].split("|")})
     print(f"ambiguous strings: {len(amb):,}; competing items: {len(qids):,}")
