@@ -99,6 +99,7 @@ class LabelCache:
             with open(self.path, encoding="utf-8") as handle:
                 for line in handle:
                     ident, _, label = line.rstrip("\n").partition("\t")
+                    ident = ident.removeprefix("wd:")   # stored wd:Qn (2026-11-29); bare in memory
                     if ident:
                         self.labels[ident] = label
 
@@ -128,7 +129,9 @@ class LabelCache:
         self.path.parent.mkdir(parents=True, exist_ok=True)
         with open(self.path, "w", encoding="utf-8") as handle:
             for ident in sorted(self.labels):
-                handle.write(f"{ident}\t{self.labels[ident]}\n")
+                # every stored Q carries its namespace (Emma, 2026-11-29); property ids are written as they are
+                ns = "wd:" if ident[:1] == "Q" and ident[1:].isdigit() else ""
+                handle.write(f"{ns}{ident}\t{self.labels[ident]}\n")
 
 
 def _fetch(ids: list[str], attempt: int = 1) -> dict[str, str]:

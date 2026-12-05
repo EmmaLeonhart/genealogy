@@ -56,6 +56,7 @@ def label_map(wanted):
     """
     out = {}
     with open(LABELS, encoding="utf-8") as f:
+        f = (( ln[3:] if ln.startswith("wd:Q") else ln).replace("\twd:Q", "\tQ").replace(",wd:Q", ",Q").replace(";wd:Q", ";Q").replace("|wd:Q", "|Q") for ln in f)  # wikidata-labels.tsv stores wd:Qn (2026-11-29)
         for line in f:
             qid, _, rest = line.partition("\t")
             if qid in wanted:
