@@ -88,10 +88,9 @@ day = chain + day
 
 # ⛔ THE GOTHIC LABEL DRIP GOES INTO THIS BATCH (Emma, 2026-12-05, via pc-manager: "drip feed 10 edits from the labels
 # file every daily pipeline run"): reports/wikidata-gothic-labels.txt, written by build-gothic-labels-drip.py just before
-# this step, ten Lgot lines a run (with a Lmul where the item has none). Appended last. Her own item's lines in that file
-# are not taken (her item gets only the Semantic Scholar id and the Korean fix, queued separately).
+# this step: her own item's lines, then the next ten lines of the Gothic source batch as written. Appended last.
 LABELS = ROOT / "reports" / "wikidata-gothic-labels.txt"
-labels = [l for l in read(LABELS) if not l.startswith("Q140568870\t")]
+labels = read(LABELS)
 labels, labels_done = still_to_do(labels)
 print(f"gothic labels: {len(labels)} lines ({labels_done} already done)")
 day = day + labels

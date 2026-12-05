@@ -63,10 +63,13 @@ SETS = {
                    out=REPO / "reports" / "wikidata-gothic-labels.txt",
                    log=REPO / "reports" / "gothic-labels-emitted.tsv",
                    langs=("got",), extra=("mul",), keep=keep_gothic,
-                   # Ten a run, into the published batch (Emma, 2026-12-05, via pc-manager: "drip feed 10 edits from
-                   # the labels file every daily pipeline run"); compose-published-batch.py appends this file.
-                   per_run=10,
-                   note="A live label already in Gothic script was left alone."),
+                   # PLAIN (Emma, 2026-12-05: "drip feed 10 edits from the labels file every daily pipeline run";
+                   # "You're supposed to overwrite the Gothic labels, and you're supposed to put on the multi-language
+                   # label"): the next 10 lines of the source batch as written, whole items only, no live check, plus
+                   # her own item's lines; compose-published-batch.py appends this file to the published batch, whose
+                   # still_to_do check drops what is already live.
+                   plain=True, per_run=10,
+                   note="The source batch lines as written: Lgot overwrites, Lmul is put on."),
     "other": dict(source=[f for pre in ("tok_people", "cu_masscopy", "tt_masscopy") for f in sorted(QS.glob(pre + "_*.txt"))], name="Toki Pona, Old Church Slavonic and Tatar labels",
                   cursor=REPO / "reports" / "other-labels-cursor.txt",
                   out=REPO / "reports" / "wikidata-other-labels.txt",
@@ -77,9 +80,9 @@ SETS = {
 SOURCE = SETS["gothic"]["source"]
 
 # Emma's own item (Emma, 2026-12-05: "Make the genealogy repo pipeline add my korean label and gothic label to my
-# item"; her explicit word, the one exception to "her own item is never edited", and only ever additive). Emitted at
-# the top of the Gothic batch each run while the live label is missing; a label already there is never replaced, so
-# once she has pasted it the lines stop. got: the Gothic repo's to_gothic("Emma Leonhart", "en") (English-language
+# item"; her explicit word, the one exception to "her own item is never edited"). Written at the top of the Gothic
+# batch every run, as written ("my items lines are supposed to be put in this thing", 2026-12-05); the published
+# batch's still_to_do check drops a line already live (own_lines below is the older, missing-only form). got: the Gothic repo's to_gothic("Emma Leonhart", "en") (English-language
 # people use English pronunciation there). ko: her item already carries 엠마 레온하트 (2026-12-05), which matches her
 # ja label's reading of Leonhart (レオンハート), so it stays; the line is only a backstop should it ever go missing.
 OWN = {"wd:Q140568870": {"got": "𐌰𐌹𐌼𐌼𐌰 "
@@ -180,16 +183,28 @@ def main(which="gothic") -> int:
         print(f"{cfg['name']}: all {len(all_items)} items handled; nothing left to drip.")
         cfg["out"].write_text(f"# {cfg['name']}: the source is used up.\n", encoding="utf-8", newline="\n")
         return 0
-    try:
-        own = cfg.get("own", {})
-        extra_langs = sorted({l for w in own.values() for l in w if not l.startswith("P")} - set(cfg["langs"] + cfg["extra"]))
-        live = fetch([q for q, _ in batch] + list(own), "|".join(cfg["langs"] + cfg["extra"] + tuple(extra_langs)))
-    except Exception as exc:  # noqa: BLE001 -- any failure, a 429 above all, stops this run's drip
-        print(f"{cfg['name']}: Wikidata read failed ({exc}); nothing written, cursor stays at {done}.")
-        return 0
-    lines, looked = choose(batch, live, per_run=cfg.get("per_run", PER_RUN), langs=cfg["langs"], extra=cfg["extra"],
-                           keep=cfg["keep"])
-    lines = own_lines(own, live) + lines
+    if cfg.get("plain"):
+        # Her own item's lines every run, as written (still_to_do in the compose step drops a line already live).
+        lines = [f'{q}\t{k}\t"{v}"' if k.startswith("P") else f'{q}\tL{k}\t"{v}"'
+                 for q, want in cfg.get("own", {}).items() for k, v in want.items()]
+        main_lines, looked = [], 0
+        for qid, want in batch:
+            item = [f'{qid}\tL{l}\t"{v}"' for l, v in want.items()]
+            if len(main_lines) + len(item) > cfg["per_run"]:
+                break
+            main_lines += item
+            looked += 1
+        lines += main_lines
+    else:
+        try:
+            own = cfg.get("own", {})
+            extra_langs = sorted({l for w in own.values() for l in w if not l.startswith("P")} - set(cfg["langs"] + cfg["extra"]))
+            live = fetch([q for q, _ in batch] + list(own), "|".join(cfg["langs"] + cfg["extra"] + tuple(extra_langs)))
+        except Exception as exc:  # noqa: BLE001 -- any failure, a 429 above all, stops this run's drip
+            print(f"{cfg['name']}: Wikidata read failed ({exc}); nothing written, cursor stays at {done}.")
+            return 0
+        lines, looked = choose(batch, live, langs=cfg["langs"], extra=cfg["extra"], keep=cfg["keep"])
+        lines = own_lines(own, live) + lines
     today = datetime.date.today().isoformat()
     head = [f"# {cfg['name']}, {today}: items {done + 1}-{done + looked} of {len(all_items)}",
             f"# from {QS.relative_to(REPO).as_posix()} (the wikidata-gothic-script-labels subtree).",
