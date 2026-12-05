@@ -117,7 +117,10 @@ def main():
         w = csv.DictWriter(f, fieldnames=["qid", "relative", "kinship", "qualifiers"],
                            delimiter="\t")
         w.writeheader()
-        w.writerows(rows)
+        # wd:Qn in the three item columns: every stored Q carries its namespace (2026-11-29)
+        w.writerows({**r, **{k: ";".join(("wd:" + x) if x[:1] == "Q" and x[1:].isdigit() else x
+                                          for x in str(r.get(k) or "").split(";"))
+                             for k in ("qid", "relative", "kinship")}} for r in rows)
 
     #: Kinships a walk over `P22`/`P25`/`P40` reproduces, against the ones it cannot.
     def is_novel(qid):
