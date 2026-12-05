@@ -232,7 +232,7 @@ def main() -> int:
     held = targets_mod.tree_members() | targets_mod.already_pathed()
     new_people: set[str] = set()
 
-    targets = list(csv.DictReader(open(pilot, encoding="utf-8"), delimiter="\t"))
+    targets = list(csv.DictReader((ln[3:] if ln.startswith("wd:Q") else ln for ln in open(pilot, encoding="utf-8")), delimiter="\t"))
     rows = []
     for t in targets:
         gid, qid = t["geni_id"], t["qid"]
@@ -319,7 +319,7 @@ def main() -> int:
         w = csv.DictWriter(fh, fieldnames=cols, delimiter="\t", lineterminator="\n")
         w.writeheader()
         for r in sorted(rows, key=lambda r: r["qid"]):
-            w.writerow(r)
+            w.writerow({**r, "qid": "wd:" + r["qid"]})  # wd:Qn: every stored Q carries its namespace (2026-11-29)
     tmp.replace(results)
 
     print(f"targets in roster : {len(rows)}", file=sys.stderr)

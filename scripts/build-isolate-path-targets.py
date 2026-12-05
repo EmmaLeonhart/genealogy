@@ -199,7 +199,7 @@ def write(rows, labels, nordic, dest: Path, urls: Path | None) -> None:
         w.writerow(["qid", "geni_id", "label", "in_nordic_roster", "profile_url"])
         for qid, gid in rows:
             w.writerow([
-                qid,
+                "wd:" + qid,  # wd:Qn: every stored Q carries its namespace (2026-11-29)
                 gid,
                 labels.get(qid, ""),
                 "1" if qid in nordic else "0",
