@@ -112,7 +112,7 @@ def given_kinds(qids):
     """
     import json
     from genimerge.wikidata import _http_fetch, require_agent
-    cache = json.loads(KINDS_CACHE.read_text(encoding="utf-8")) if KINDS_CACHE.exists() else {}
+    cache = {_k.removeprefix("wd:"): [_v.removeprefix("wd:") for _v in _vs] for _k, _vs in (json.loads(KINDS_CACHE.read_text(encoding="utf-8"))).items()} if KINDS_CACHE.exists() else {}  # stored wd:Qn (2026-11-29)
     todo = sorted(q for q in qids if q not in cache)
     if todo:
         # **A blocked network leaves the label AMBIGUOUS; it never guesses and never dies.**
@@ -150,7 +150,7 @@ def given_kinds(qids):
             for q in todo[k:k + 50]:
                 cache.setdefault(q, ["", ""])
         KINDS_CACHE.parent.mkdir(parents=True, exist_ok=True)
-        KINDS_CACHE.write_text(json.dumps(cache), encoding="utf-8")
+        KINDS_CACHE.write_text(json.dumps({("wd:" + _k if _k[:1] == "Q" else _k): [("wd:" + _v if str(_v)[:1] == "Q" else _v) for _v in _vs] for _k, _vs in cache.items()}), encoding="utf-8")  # stored wd:Qn (2026-11-29)
     return {q: tuple(v) for q, v in cache.items()}
 
 

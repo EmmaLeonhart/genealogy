@@ -72,7 +72,7 @@ def given_names(qids):
     the only network in the script."""
     cache = {}
     if CACHE.exists():
-        cache = json.loads(CACHE.read_text(encoding="utf-8"))
+        cache = {_k.removeprefix("wd:"): [_v.removeprefix("wd:") for _v in _vs] for _k, _vs in (json.loads(CACHE.read_text(encoding="utf-8"))).items()}  # stored wd:Qn (2026-11-29)
     todo = sorted(q for q in qids if q not in cache)
     if todo:
         ua = {"User-Agent": require_agent()}
@@ -93,7 +93,7 @@ def given_names(qids):
             sys.stderr.write(f"\r  fetched {min(k + 50, len(todo)):,}/{len(todo):,}")
         sys.stderr.write("\n")
         CACHE.parent.mkdir(parents=True, exist_ok=True)
-        CACHE.write_text(json.dumps(cache), encoding="utf-8")
+        CACHE.write_text(json.dumps({("wd:" + _k if _k[:1] == "Q" else _k): [("wd:" + _v if str(_v)[:1] == "Q" else _v) for _v in _vs] for _k, _vs in cache.items()}), encoding="utf-8")  # stored wd:Qn (2026-11-29)
     return cache
 
 
