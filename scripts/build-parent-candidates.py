@@ -180,7 +180,8 @@ def main():
         w.writerow(["geni_id", "our_name", "qid", "candidate_name", "via_child",
                     "shared_kid_words", "shared_spouse_words"])
         for c in cases:
-            w.writerow([c["geni"], c["our"], c["qid"], c["cand"], c["via"],
+            w.writerow([c["geni"], c["our"], ("wd:" + c["qid"]) if str(c["qid"])[:1] == "Q" else c["qid"], c["cand"],  # wd:Qn (2026-11-29)
+                        c["via"],
                         " ".join(c["shared_kid_words"]), " ".join(c["shared_spouse_words"])])
 
     deck.mark_also_offered(cases)
