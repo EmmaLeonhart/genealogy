@@ -181,6 +181,7 @@ def cjk_slots_we_have_emitted():
     if not path.exists():
         return out
     with path.open(encoding="utf-8") as fh:
+        fh = (fh_ln[3:] if fh_ln.startswith("wd:Q") else fh_ln for fh_ln in fh)  # label-edits-emitted.tsv stores wd:Qn in its first column (2026-11-29)
         for row in csv.DictReader(fh, delimiter="	"):
             if row["slot"] in ("Lja", "Lzh", "Lko"):
                 out.add((row["qid"], row["slot"]))
@@ -3329,7 +3330,7 @@ def record_emitted_labels(final_lines, path=None):
             if fresh:
                 w.writerow(["qid", "slot", "value", "first_emitted"])
             for qid, slot, value in kept:
-                w.writerow([qid, slot, value, today])
+                w.writerow(["wd:" + qid, slot, value, today])   # every stored Q carries its namespace (2026-11-29)
     print(f"label edits recorded as emitted: {len(kept)} of {len(_EMITTED_PENDING)} chosen "
           f"({len(never)} in a language never sent); {len(_EMITTED_PENDING) - len(kept)} removed "
           f"by a later gate stay eligible")
@@ -3399,7 +3400,9 @@ def _cap_label_edits(lines, clan_block, corrections, priority=()):
     recent = (datetime.date.today() - datetime.timedelta(days=1)).isoformat()
     if done_path.exists():
         first, last = {}, {}
-        for row in csv.DictReader(done_path.open(encoding="utf-8"), delimiter="	"):
+        # stored wd:Qn in the first column (2026-11-29); the value column is label text, so only a leading wd: goes
+        emitted_lines = (ln[3:] if ln.startswith("wd:Q") else ln for ln in done_path.open(encoding="utf-8"))
+        for row in csv.DictReader(emitted_lines, delimiter="	"):
             key = (row["qid"], row["slot"], row.get("value", ""))
             when = row.get("first_emitted") or ""
             first[key] = min(first.get(key, when), when)
