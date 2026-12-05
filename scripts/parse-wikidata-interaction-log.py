@@ -174,7 +174,8 @@ def main() -> int:
     with tmp.open("w", encoding="utf-8", newline="") as fh:
         writer = csv.DictWriter(fh, fieldnames=list(rows[0].keys()))
         writer.writeheader()
-        writer.writerows(rows)
+        import re as _re  # wd:Qn in qid and other_qids: every stored Q carries its namespace (2026-11-29)
+        writer.writerows({**r, **{k: _re.sub(r"(?<![\w:])(Q\d+)(?!\w)", r"wd:\1", str(r.get(k) or "")) for k in ("qid", "other_qids")}} for r in rows)
     tmp.replace(OUT)
     print(f"{len(rows)} revisions -> {OUT.relative_to(ROOT)}")
     return 0

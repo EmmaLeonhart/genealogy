@@ -52,6 +52,7 @@ def main() -> int:
     qids: list[str] = []
     seen: set[str] = set()
     with LOG.open(encoding="utf-8") as fh:
+        fh = (( ln[3:] if ln.startswith("wd:Q") else ln).replace("\twd:Q", "\tQ").replace(",wd:Q", ",Q").replace(";wd:Q", ";Q").replace("|wd:Q", "|Q") for ln in fh)  # wikidata-interactions.csv stores wd:Qn (2026-11-29)
         for row in csv.DictReader(fh):
             for q in [row["qid"], *row["other_qids"].split(";")]:
                 if q and q not in seen:
