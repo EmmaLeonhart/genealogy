@@ -65,6 +65,7 @@ def main():
     # ---- (a) the Wikidata-side roster ------------------------------------------------
     q2g, kind, title = collections.defaultdict(set), {}, {}
     with open(R / "bureatten.csv", encoding="utf-8") as f:
+        f = (( ln[3:] if ln.startswith("wd:Q") else ln).replace("\twd:Q", "\tQ").replace(",wd:Q", ",Q").replace(";wd:Q", ";Q").replace("|wd:Q", "|Q") for ln in f)  # bureatten.csv stores wd:Qn (2026-11-29)
         for row in csv.DictReader(f):
             kind[row["qid"]] = row["kind"]
             title[row["qid"]] = row["sv_title"]

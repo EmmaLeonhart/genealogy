@@ -265,6 +265,7 @@ def main():
     n_bure = 0
     if bure_file.exists():
         with open(bure_file, encoding="utf-8") as f:
+            f = (( ln[3:] if ln.startswith("wd:Q") else ln).replace("\twd:Q", "\tQ").replace(",wd:Q", ",Q").replace(";wd:Q", ";Q").replace("|wd:Q", "|Q") for ln in f)  # bureatten.csv stores wd:Qn (2026-11-29)
             for row in csv.DictReader(f):
                 bqid = (row.get("qid") or "").strip()
                 if not bqid.startswith("Q"):
