@@ -718,6 +718,14 @@ jobs:
           PYTHONPATH: src
         run: python scripts/build-name-item-cjk.py
 
+      # Emma, 2026-12-05 (via inochi-no-michikyo): "set up the genealogy repo to drip feed in 30 gothic labels every
+      # run" from EmmaLeonhart/wikidata-gothic-script-labels (vendored into data/gothic-labels/, that repo being
+      # private). Its own batch file, reports/wikidata-gothic-labels.txt: NOT part of the published batch, which stays
+      # the corrections and Cometan's chains. One Wikidata read per run; on any error it writes nothing.
+      - name: Thirty Gothic-script labels
+        continue-on-error: true
+        run: python scripts/build-gothic-labels-drip.py
+
       # Runs in a lean rebuild too: since the ring watcher chains `batch_only` runs, those are
       # the only pipeline runs that complete, and a batch file added between full runs left
       # `test_the_batch_inventory_names_exactly_the_batches_on_disk` red (2026-10-03). It reads
