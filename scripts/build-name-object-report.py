@@ -115,6 +115,7 @@ def main() -> int:
     given_items: set[str] = set()
     family_items: set[str] = set()
     with open(NAME_ITEMS, encoding="utf-8", newline="") as handle:
+        handle = (( ln[3:] if ln.startswith("wd:Q") else ln).replace("\twd:Q", "\tQ").replace(",wd:Q", ",Q").replace(";wd:Q", ";Q").replace("|wd:Q", "|Q") for ln in handle)  # name-items.csv stores wd:Qn (2026-11-29)
         for row in csv.DictReader(handle):
             if row["as_given_name"] == "yes":
                 given_items.add(row["qid"])

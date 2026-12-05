@@ -100,7 +100,7 @@ def main() -> int:
         writer.writerow(["qid", "references", "as_given_name", "as_family_name", "in_store"])
         for ident, count in ranked:
             writer.writerow([
-                ident, count,
+                "wd:" + ident, count,   # every stored Q carries its namespace (2026-11-29)
                 "yes" if ident in targets["P735"] else "no",
                 "yes" if ident in targets["P734"] else "no",
                 "yes" if ident in stored else "no",
