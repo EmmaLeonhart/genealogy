@@ -716,7 +716,7 @@ def main() -> int:
         next(rd, None)
         for row in rd:
             if row:
-                qids.append(row[0])
+                qids.append(row[0].removeprefix("wd:"))   # stored wd:Qn (2026-11-29)
     print(f"\nname items to read: {len(qids):,}")
     # **The table is built from the labels, not from P31.** A first version required the
     # item to carry a name-kind P31 and got 494 Chinese characters, 6 Korean and *zero*

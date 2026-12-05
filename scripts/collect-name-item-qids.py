@@ -131,8 +131,9 @@ def main() -> int:
     with OUT.open("w", encoding="utf-8", newline="") as handle:
         handle.write("qid\tclasses\n")
         for item in sorted(everything, key=lambda q: int(q[1:])):
-            classes = ",".join(c for c, got in found.items() if item in got)
-            handle.write(f"{item}\t{classes}\n")
+            # wd:Qn in both columns: every stored Q carries its namespace (2026-11-29)
+            classes = ",".join("wd:" + c for c, got in found.items() if item in got)
+            handle.write(f"wd:{item}\t{classes}\n")
 
     print(f"\n{len(everything):,} distinct name items -> {OUT}")
     for qid, label in CLASSES.items():

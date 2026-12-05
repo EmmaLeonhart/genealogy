@@ -424,7 +424,7 @@ def _name_item_qids():
         with open(qids, encoding="utf-8") as fh:
             next(fh, None)
             for line in fh:
-                q = line.split("	", 1)[0].strip()
+                q = line.split("	", 1)[0].strip().removeprefix("wd:")   # stored wd:Qn (2026-11-29)
                 if q.startswith("Q"):
                     out.add(q)
     created = REPO / "reports" / "created-name-items.tsv"

@@ -156,7 +156,7 @@ def load_seeds() -> dict[str, str]:
     seeds: dict[str, str] = {}
     with SEEDS.open(encoding="utf-8") as fh:
         for i, line in enumerate(fh):
-            parts = line.rstrip("\n").split("\t")
+            parts = line.rstrip("\n").replace("wd:", "").split("\t")   # stored wd:Qn (2026-11-29)
             if not parts or not parts[0].startswith("Q"):
                 continue
             seeds[parts[0]] = parts[1] if len(parts) > 1 else ""

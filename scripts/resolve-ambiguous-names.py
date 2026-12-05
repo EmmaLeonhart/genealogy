@@ -48,7 +48,8 @@ def load_classes():
     if path.exists():
         with open(path, encoding="utf-8") as f:
             for row in csv.DictReader(f, delimiter="\t"):
-                out[row["qid"]] = set(row["classes"].split())
+                # stored wd:Qn in both columns (2026-11-29); bare in use
+                out[row["qid"].removeprefix("wd:")] = set(row["classes"].replace("wd:", "").split())
     for row in _language_rows(ROOT / "reports"):
         out.setdefault(row["qid"], set(row["classes"].split()))
     return out
