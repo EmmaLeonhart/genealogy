@@ -78,6 +78,7 @@ def test_thirty_lines_a_run_and_an_item_is_never_split():
 def test_her_own_item_gets_only_the_labels_it_lacks():
     own = drip.OWN
     q = "wd:Q140568870"
-    assert drip.own_lines(own, {q: {"ko": "엠마 레온하트"}}) == [f'{q}\tLgot\t"{own[q]["got"]}"']
-    assert drip.own_lines(own, {q: {"ko": "x", "got": "y"}}) == []
+    assert drip.own_lines(own, {q: {"ko": "엠마 레온하트", "_props": ("P4012",)}}) == [f'{q}\tLgot\t"{own[q]["got"]}"']
+    assert drip.own_lines(own, {q: {"ko": "x", "got": "y", "_props": ("P4012",)}}) == []
+    assert drip.own_lines(own, {q: {"ko": "x", "got": "y", "_props": ("P31",)}}) == [f'{q}\tP4012\t"2438602746"']
     assert drip.own_lines(own, {}) == []

@@ -81,20 +81,28 @@ SOURCE = SETS["gothic"]["source"]
 # ja label's reading of Leonhart (レオンハート), so it stays; the line is only a backstop should it ever go missing.
 OWN = {"wd:Q140568870": {"got": "𐌰𐌹𐌼𐌼𐌰 "
                                  "𐌻𐌰𐌹𐌽𐌷𐌰𐍂𐍄",
-                         "ko": "엠마 레온하트"}}
+                         "ko": "엠마 레온하트",
+                         # Her Semantic Scholar author id (Emma, 2026-12-05: "adding the Semantic Scholar author
+                         # ID"; the profile lists her Sutra and RAN papers, wd:Q140568717 and wd:Q140568719).
+                         # A statement, added only while the item has no P4012.
+                         "P4012": "2438602746"}}
 SETS["gothic"]["own"] = OWN
 
 
 def own_lines(own, live):
-    """Lines for `own` items whose live label in that language is missing. Never a replacement."""
+    """Lines for `own` items whose live label in that language (or statement for that property) is missing.
+    Never a replacement."""
     out = []
     for qid, want in own.items():
         have = live.get(qid)
         if have is None:
             continue
-        for lang, val in want.items():
-            if not have.get(lang):
-                out.append(f'{qid}\tL{lang}\t"{val}"')
+        for key, val in want.items():
+            if key.startswith("P"):  # a statement: only while the item has none for that property
+                if key not in have.get("_props", ()):
+                    out.append(f'{qid}\t{key}\t"{val}"')
+            elif not have.get(key):
+                out.append(f'{qid}\tL{key}\t"{val}"')
     return out
 
 
@@ -144,7 +152,7 @@ def choose(batch, live, per_run=PER_RUN, langs=("got",), extra=("mul",), keep=ke
 def fetch(qids, languages="got|mul"):
     """Live labels, keyed wd:Qn like everything stored here; the namespace is stripped only for the request."""
     bare = [q.split(":", 1)[1] if q.startswith("wd:") else q for q in qids]
-    url = API + "?" + urllib.parse.urlencode({"action": "wbgetentities", "ids": "|".join(bare), "props": "labels",
+    url = API + "?" + urllib.parse.urlencode({"action": "wbgetentities", "ids": "|".join(bare), "props": "labels|claims",
                                                "languages": languages, "format": "json", "maxlag": "5"})
     req = urllib.request.Request(url, headers={"User-Agent": AGENT})
     with urllib.request.urlopen(req, timeout=60) as fh:
@@ -156,6 +164,7 @@ def fetch(qids, languages="got|mul"):
         if "missing" in e or e.get("redirects"):
             continue
         out["wd:" + q] = {k: v.get("value", "") for k, v in (e.get("labels") or {}).items()}
+        out["wd:" + q]["_props"] = tuple(e.get("claims") or ())  # properties with statements (own-item P4012)
     return out
 
 
@@ -170,7 +179,7 @@ def main(which="gothic") -> int:
         return 0
     try:
         own = cfg.get("own", {})
-        extra_langs = sorted({l for w in own.values() for l in w} - set(cfg["langs"] + cfg["extra"]))
+        extra_langs = sorted({l for w in own.values() for l in w if not l.startswith("P")} - set(cfg["langs"] + cfg["extra"]))
         live = fetch([q for q, _ in batch] + list(own), "|".join(cfg["langs"] + cfg["extra"] + tuple(extra_langs)))
     except Exception as exc:  # noqa: BLE001 -- any failure, a 429 above all, stops this run's drip
         print(f"{cfg['name']}: Wikidata read failed ({exc}); nothing written, cursor stays at {done}.")
