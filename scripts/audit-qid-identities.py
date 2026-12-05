@@ -68,7 +68,8 @@ def main():
                  "garborg-full-items.json", "garborg-new-items.json"):
         path = ROOT / "out" / name
         if path.exists():
-            items.update(json.loads(path.read_text(encoding="utf-8")))
+            # composed files key items as wd:Qn (2026-11-29); downloaded entity copies keep Wikidata's bare ids
+            items.update({k.removeprefix("wd:"): v for k, v in json.loads(path.read_text(encoding="utf-8")).items()})
     print(f"{len(items)} items downloaded in full")
 
     geni_ids = {g for g, _q, _n in links}
