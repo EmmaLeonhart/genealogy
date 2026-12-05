@@ -159,8 +159,8 @@ def main() -> None:
     # `reports/cjk-clan-label-safety.tsv` carries the live reading, one row per person.
     safety = ROOT / "reports" / "cjk-clan-label-safety.tsv"
     if safety.exists():
-        hold = {r["qid"] for r in csv.DictReader(open(safety, encoding="utf-8"), delimiter="	")
-                if r["verdict"].startswith("REAL NAME")}
+        hold = {r["qid"].removeprefix("wd:") for r in csv.DictReader(open(safety, encoding="utf-8"), delimiter="	")
+                if r["verdict"].startswith("REAL NAME")}  # stored wd:Qn (2026-11-29)
         kept = [r for r in rows if r["qid"] not in hold]
         print(f"held {len(rows) - len(kept)} whose Wikidata label is a real name, not a marker")
         rows = kept
