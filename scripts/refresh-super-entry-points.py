@@ -20,7 +20,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 SUPER = ROOT / "reports" / "super-entry-points.tsv"
 NOW = ROOT / "reports" / "entry-points-now.tsv"
-UA = {"User-Agent": "genealogy-super-entry-points/1.0 (emma@topazcomputing.com)"}
+UA = {"User-Agent": "genealogy-super-entry-points/1.0 (genealogy-pipeline/1.0)"}
 
 
 def find(key):

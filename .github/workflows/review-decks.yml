@@ -81,7 +81,7 @@ jobs:
       # reach the repo quietly. That is deliberate and must not become `continue-on-error`.
       - name: Build the parent deck
         env:
-          BOT_CONTACT: emma@topazcomputing.com
+          BOT_CONTACT: genealogy-pipeline/1.0
           PYTHONPATH: src
         run: python scripts/build-parent-candidates.py
 
@@ -91,7 +91,7 @@ jobs:
       # step above rather than taking both down.
       - name: Build the child and sibling deck
         env:
-          BOT_CONTACT: emma@topazcomputing.com
+          BOT_CONTACT: genealogy-pipeline/1.0
           PYTHONPATH: src
         run: python scripts/build-family-candidates.py
 
@@ -102,7 +102,7 @@ jobs:
       # both decks above already rebuilt.
       - name: Build the pick-one deck
         env:
-          BOT_CONTACT: emma@topazcomputing.com
+          BOT_CONTACT: genealogy-pipeline/1.0
           PYTHONPATH: src
         run: python scripts/build-pick-one-candidates.py
 

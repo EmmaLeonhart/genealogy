@@ -2,7 +2,7 @@
 Usage: python scripts/verify-qs-removals.py <file.qs> [--wait MINUTES]
 Prints the lines not landed; exits 0 when all have, 1 otherwise. With --wait, re-checks every 30 s until done."""
 import json, sys, time, urllib.request
-UA = {"User-Agent": "genealogy-check/1.0 (emma@topazcomputing.com)"}
+UA = {"User-Agent": "genealogy-check/1.0 (genealogy-pipeline/1.0)"}
 lines = [l.split("\t") for l in open(sys.argv[1], encoding="utf-8").read().split("\n") if l.strip()]
 wait = float(sys.argv[sys.argv.index("--wait") + 1]) if "--wait" in sys.argv else 0
 deadline = time.time() + wait * 60

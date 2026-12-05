@@ -1,6 +1,6 @@
 # Read-only: every P2600/P2889 claim the account added (wbcreateclaim) since a date. Decides nothing.
 import json, re, sys, csv, time, urllib.request, urllib.parse
-UA = "genealogy-session/1.0 (emma@topazcomputing.com)"
+UA = "genealogy-session/1.0 (genealogy-pipeline/1.0)"
 p = {"action": "query", "list": "usercontribs", "ucuser": "日巫女", "uclimit": 500, "ucstart": sys.argv[1],
      "ucdir": "newer", "format": "json", "ucprop": "title|timestamp|comment|ids"}
 w = csv.writer(open(sys.argv[2], "w", newline="", encoding="utf-8"), delimiter="\t")

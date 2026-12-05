@@ -2,7 +2,7 @@
 Wikidata, so nothing created since the batch's snapshot is created twice.
 Usage: python scripts/session-2026-10-06/batch-precheck.py reports/wikidata-garborg-day-manual.txt"""
 import json, re, sys, time, urllib.parse, urllib.request
-UA = {"User-Agent": "genealogy-batch-precheck/1.0 (emma@topazcomputing.com)"}
+UA = {"User-Agent": "genealogy-batch-precheck/1.0 (genealogy-pipeline/1.0)"}
 text = open(sys.argv[1], encoding="utf-8").read()
 blocks = re.split(r"(?m)^CREATE\s*$", text)[1:]
 genis, names = [], []

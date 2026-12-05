@@ -61,7 +61,7 @@ TEMPLATE = ROOT / "out" / "review-deck.template.html"
 OUT = ROOT / "out" / "merges.html"
 
 API = "https://www.wikidata.org/w/api.php"
-AGENT = "genimerge merges page (emma@topazcomputing.com)"
+AGENT = "genimerge merges page (genealogy-pipeline/1.0)"
 
 NAME_RE = re.compile(r"^- \*\*(.+?)\*\*(?:\s*-\s*Geni `(\d+)`)?")
 MERGE_RE = re.compile(r"merge \*\*(Q\d+)\*\* into \*\*(Q\d+)\*\*")

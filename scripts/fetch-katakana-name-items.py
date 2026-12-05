@@ -59,7 +59,7 @@ STORE = ROOT / "out" / "wikidata" / "name-items-in-store.tsv"
 OUT = ROOT / "reports" / "katakana-name-items.tsv"
 
 ENDPOINT = "https://query.wikidata.org/sparql"
-AGENT = "genimerge katakana name items (emma@topazcomputing.com)"
+AGENT = "genimerge katakana name items (genealogy-pipeline/1.0)"
 
 KATAKANA = re.compile(r"^[゠-ヿㇰ-ㇿ々・]+$")
 LATIN_TOKEN = re.compile(r"^[A-Za-zÀ-ɏ'.-]+$")

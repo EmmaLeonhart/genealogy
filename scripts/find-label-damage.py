@@ -50,7 +50,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 EMITTED = ROOT / "reports" / "label-edits-emitted.tsv"
 SNAPSHOT = ROOT / "reports" / "garborg-live-labels.tsv"
-UA = {"User-Agent": "geni-repo/1.0 (emma@topazcomputing.com)"}
+UA = {"User-Agent": "geni-repo/1.0 (genealogy-pipeline/1.0)"}
 
 HAN = re.compile(r"[㐀-䶿一-鿿豈-﫿]")
 KANA = re.compile(r"[぀-ゟ゠-ヿ]")

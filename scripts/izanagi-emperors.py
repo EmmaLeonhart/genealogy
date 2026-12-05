@@ -18,7 +18,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 RM = Path(sys.argv[1]) if len(sys.argv) > 1 else Path(
     r"C:\Users\Emma\Documents\rootsmagic-archive\2026-10-19\PF5Q-L8W Izanagi descendants.rmtree")
-UA = {"User-Agent": "genealogy-izanagi-emperors/1.0 (emma@topazcomputing.com)"}
+UA = {"User-Agent": "genealogy-izanagi-emperors/1.0 (genealogy-pipeline/1.0)"}
 
 db = sqlite3.connect(f"file:{urllib.parse.quote(RM.as_posix())}?mode=ro&immutable=1", uri=True)
 db.create_collation("RMNOCASE", lambda a, b: (a.lower() > b.lower()) - (a.lower() < b.lower()))

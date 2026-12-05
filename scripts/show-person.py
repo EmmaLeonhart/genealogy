@@ -3,7 +3,7 @@ ids, and the account's label edits and creation from its history.
 Usage: python scripts/show-person.py Q1 [Q2 ...]"""
 import json, sys, urllib.request
 sys.stdout.reconfigure(encoding="utf-8")
-UA = {"User-Agent": "genealogy-check/1.0 (emma@topazcomputing.com)"}
+UA = {"User-Agent": "genealogy-check/1.0 (genealogy-pipeline/1.0)"}
 g = lambda u: json.load(urllib.request.urlopen(urllib.request.Request(u, headers=UA)))
 API = "https://www.wikidata.org/w/api.php?format=json&"
 REL = ("P22", "P25", "P26", "P40", "P3373", "P735", "P734", "P5056")

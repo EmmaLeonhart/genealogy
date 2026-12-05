@@ -1145,7 +1145,7 @@ def manual_p2600_lines(priority_qids=(), subgraph=None, ring=None):
                                 "format": "json", "props": "claims"})
             rq = _ur.Request("https://www.wikidata.org/w/api.php?" + qs,
                              headers={"User-Agent": "genimerge manual P2600 "
-                                                    "(emma@topazcomputing.com)"})
+                                                    "(genealogy-pipeline/1.0)"})
             data = _json.loads(_ur.urlopen(rq, timeout=90).read().decode("utf-8"))
         except Exception as exc:                                    # noqa: BLE001
             # **Fail CLOSED here, unlike the pipeline gate.** Unknown means "might already be

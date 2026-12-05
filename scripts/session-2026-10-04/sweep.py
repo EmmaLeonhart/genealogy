@@ -1,7 +1,7 @@
 # Every relationship claim the account created in a NUMBERED QuickStatements batch whose value is the item
 # edited just before it in that batch (the LAST-resolves-to-last-edited signature), after a creation.
 import json, re, sys, csv, time, urllib.request, urllib.parse, collections
-UA = "genealogy-session/1.0 (emma@topazcomputing.com)"
+UA = "genealogy-session/1.0 (genealogy-pipeline/1.0)"
 def get(p):
     url = "https://www.wikidata.org/w/api.php?" + urllib.parse.urlencode(p)
     for i in range(6):

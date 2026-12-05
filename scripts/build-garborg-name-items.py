@@ -259,7 +259,7 @@ GIVE_UP_AFTER = 5
 #: The User-Agent every request from this file carries. Wikimedia answers an empty one with a
 #: bare 403, so it is a constant rather than an environment lookup that can be missing on a
 #: runner. Same shape as `live_name_items`' own default.
-AGENT = "genimerge name items (emma@topazcomputing.com)"
+AGENT = "genimerge name items (genealogy-pipeline/1.0)"
 
 #: `P460` *said to be the same as* — between two spellings of one patronymic.
 SAME_AS = "P460"

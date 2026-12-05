@@ -56,7 +56,7 @@ jobs:
           if bad:
               sys.exit(f"not QIDs: {bad}")
 
-          UA = "genimerge/1.0 (https://github.com/EmmaLeonhart/genealogy; emma@topazcomputing.com)"
+          UA = "genealogy-pipeline/1.0"
           entities = {}
           for i in range(0, len(qids), 50):
               url = "https://www.wikidata.org/w/api.php?" + urllib.parse.urlencode(

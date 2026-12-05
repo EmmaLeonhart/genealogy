@@ -36,7 +36,7 @@ SRC = ROOT / "reports" / "name-ambiguity-resolved.csv"
 OUT = ROOT / "reports" / "duplicate-name-items.tsv"
 
 API = "https://www.wikidata.org/w/api.php"
-UA = "geni-name-dupes/1.0 (emma@topazcomputing.com)"
+UA = "geni-name-dupes/1.0 (genealogy-pipeline/1.0)"
 BATCH = 50          # wbgetentities takes 50 ids; do not fan out one request per item
 PAUSE = 0.4         # be polite about the rate, per CLAUDE.md
 

@@ -56,7 +56,7 @@ SEP = ";"
 FAMILY_SEP = "|"
 
 WD_API = "https://www.wikidata.org/w/api.php"
-WD_AGENT = "genimerge review deck (emma@topazcomputing.com)"
+WD_AGENT = "genimerge review deck (genealogy-pipeline/1.0)"
 
 #: The languages a name may be recorded in, best first. An `en|mul` fetch published a bare QID
 #: facing `藤原遠宗の娘`, a real name in `ja`. `CLAUDE.md` § *CJK INCLUDES KOREAN*.

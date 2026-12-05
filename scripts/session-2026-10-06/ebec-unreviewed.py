@@ -4,7 +4,7 @@ Writes reports/zipper-ebec-unreviewed-2026-10-06.csv."""
 import csv, json, time, urllib.request
 from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
-UA = {"User-Agent": "genealogy-zipper-check/1.0 (emma@topazcomputing.com)"}
+UA = {"User-Agent": "genealogy-zipper-check/1.0 (genealogy-pipeline/1.0)"}
 reviewed = json.dumps(json.load(open(ROOT / "reports/session-2026-10-04/zipper-pairs-behind-wikidata-links.json",
                                     encoding="utf-8")), ensure_ascii=False)
 rows = [r for r in csv.DictReader(open(ROOT / "reports/zipper-links-batch-ebec37585.csv", encoding="utf-8"))

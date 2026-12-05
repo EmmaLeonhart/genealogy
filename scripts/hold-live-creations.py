@@ -4,7 +4,7 @@ its comment line (if any) through the blank line that ends it. Writes <batch>-he
 <batch>-held-out.tsv next to the input.
 Usage: python scripts/hold-live-creations.py reports/wikidata-garborg-day-manual.txt"""
 import json, re, sys, time, urllib.parse, urllib.request
-UA = {"User-Agent": "genealogy-batch-precheck/1.0 (emma@topazcomputing.com)"}
+UA = {"User-Agent": "genealogy-batch-precheck/1.0 (genealogy-pipeline/1.0)"}
 src = sys.argv[1]
 lines = open(src, encoding="utf-8").read().split("\n")
 
