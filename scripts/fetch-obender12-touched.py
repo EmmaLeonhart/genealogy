@@ -113,7 +113,7 @@ def main():
     with OUT.open("w", encoding="utf-8", newline="") as fh:
         fh.write("qid\tfirst_touched\tlast_touched\tedits\n")
         for qid in sorted(edits, key=lambda q: int(q[1:])):
-            fh.write(f"{qid}\t{first[qid]}\t{last[qid]}\t{edits[qid]}\n")
+            fh.write(f"wd:{qid}\t{first[qid]}\t{last[qid]}\t{edits[qid]}\n")
 
     print(f"\n{len(edits):,} distinct items, {sum(edits.values()):,} revisions")
     print(f"wrote {OUT.relative_to(ROOT)}")

@@ -1089,6 +1089,7 @@ def test_every_link_to_an_existing_item_is_emitted_in_BOTH_directions():
     if touched.exists() and _dt.date.today() < _dt.date(2026, 9, 30):
         import csv as _csv2
         with touched.open(encoding="utf-8") as fh:
+            fh = (fh_ln[3:] if fh_ln.startswith("wd:Q") else fh_ln for fh_ln in fh)  # obender12-touched.tsv stores wd:Qn in its first column (2026-11-29)
             for row in _csv2.DictReader(fh, delimiter="	"):
                 if row.get("qid"):
                     exempt.add(row["qid"])
