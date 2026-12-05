@@ -134,7 +134,8 @@ def main():
     with open(out, "w", encoding="utf-8", newline="") as f:
         w = csv.DictWriter(f, fieldnames=list(rows[0]), delimiter="\t")
         w.writeheader()
-        w.writerows(rows)
+        # wd:Qn: every stored Q carries its namespace (2026-11-29)
+        w.writerows({**r, "qid": ("wd:" + r["qid"]) if str(r["qid"])[:1] == "Q" else r["qid"]} for r in rows)
 
     total = sum(bands.values())
     print(f"\n{total:,} positional walk pairs\n")

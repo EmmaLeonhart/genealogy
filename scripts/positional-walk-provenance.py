@@ -167,7 +167,8 @@ def main():
                     "root_geni_id", "status", "reason"])
         for g, row in sorted(pairs.items(), key=lambda kv: -depth[kv[0]]):
             c = chain(g)
-            w.writerow([g, row["qid"], row["round"], row["slot"], row["method"],
+            # wd:Qn: every stored Q carries its namespace (2026-11-29)
+            w.writerow([g, ("wd:" + row["qid"]) if row["qid"][:1] == "Q" else row["qid"], row["round"], row["slot"], row["method"],
                         len(c), c[-1]["from_geni"] if c else "", status[g], reason[g]])
     print(f"\nwrote {out.relative_to(ROOT)}")
 
