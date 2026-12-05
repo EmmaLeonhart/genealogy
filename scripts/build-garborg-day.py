@@ -901,6 +901,7 @@ def read_reverted_labels():
     corrected = ROOT / "reports" / "corrected-label-slots.tsv"
     if corrected.exists():
         with open(corrected, encoding="utf-8") as f:
+            f = (f_ln[3:] if f_ln.startswith("wd:Q") else f_ln for f_ln in f)  # corrected-label-slots.tsv stores wd:Qn in its first column (2026-11-29)
             for row in csv.DictReader(f, delimiter="\t"):
                 out.add((row["qid"], row["lang"]))
     return out
@@ -2304,6 +2305,7 @@ def hand_corrected_names():
     if not path.exists():
         return out
     with open(path, encoding="utf-8") as fh:
+        fh = (fh_ln[3:] if fh_ln.startswith("wd:Q") else fh_ln for fh_ln in fh)  # corrected-label-slots.tsv stores wd:Qn in its first column (2026-11-29)
         for row in csv.DictReader(fh, delimiter="	"):
             value = (row.get("value_now") or "").strip()
             if not value or row["lang"] not in ("mul", "en"):
