@@ -42,8 +42,8 @@ LATIN = re.compile(r"^[A-Za-zĀāĒēĪīŌōŪūÂâÊêÎîÔôÛû' .-]+$")
 
 
 def main():
-    size = [r for r in csv.DictReader(open(ROOT / "reports/sinosphere-label-overrides-size-2026-10-06.csv",
-                                           encoding="utf-8")) if r["ours"]]
+    size = [r for r in csv.DictReader((ln[3:] if ln.startswith("wd:Q") else ln for ln in open(ROOT / "reports/sinosphere-label-overrides-size-2026-10-06.csv",
+                                           encoding="utf-8"))) if r["ours"]]  # stored wd:Qn (2026-11-29)
     live = json.load(open(ROOT / "reports/sinosphere-label-live-2026-10-06.json", encoding="utf-8"))
     hist = json.load(open(ROOT / "reports/sinosphere-label-history-2026-10-06.json", encoding="utf-8"))
     pending = {r["qid"]: r["value"] for r in csv.DictReader(open(ROOT / "reports/label-applications.tsv",
@@ -125,9 +125,9 @@ def main():
     with open(path, "w", encoding="utf-8", newline="") as f:
         w = csv.DictWriter(f, fieldnames=["qid", "kind", "lang", "value", "source", "date", "note"],
                            delimiter="\t", lineterminator="\n")
-        w.writeheader(); w.writerows(out)
+        w.writeheader(); w.writerows({**r, "qid": ("wd:" + r["qid"]) if str(r.get("qid") or "")[:1] == "Q" else r.get("qid")} for r in out)  # wd:Qn (2026-11-29)
         for q, why in skipped:
-            f.write(f"# {q}\tnot overridden: {why}\n")
+            f.write(f"# wd:{q}\tnot overridden: {why}\n")
     import collections
     print(len(out), "rows on", len({o['qid'] for o in out}), "items;", len(skipped), "skipped")
     print(collections.Counter(o["lang"] for o in out))

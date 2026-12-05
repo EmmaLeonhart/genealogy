@@ -110,7 +110,7 @@ def main():
     with open(CSV_OUT, "w", encoding="utf-8", newline="") as f:
         w = csv.writer(f, lineterminator="\n")
         w.writerow(["qid", "label", "description", "geni_id", "new_rung", "new_description"])
-        w.writerows(rows)
+        w.writerows([("wd:" + r[0]) if str(r[0])[:1] == "Q" else r[0]] + list(r[1:]) for r in rows)  # wd:Qn (2026-11-29)
     QS_OUT.write_text("\n".join(lines) + "\n", encoding="utf-8", newline="\n")
     import collections
     print(collections.Counter(r[4] for r in rows), "->", CSV_OUT.name, QS_OUT.name)

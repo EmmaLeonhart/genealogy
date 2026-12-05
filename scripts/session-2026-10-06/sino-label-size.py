@@ -75,7 +75,7 @@ def main():
     out = ROOT / "reports/sinosphere-label-overrides-size-2026-10-06.csv"
     with open(out, "w", encoding="utf-8", newline="") as f:
         w = csv.DictWriter(f, fieldnames=list(rows[0]))
-        w.writeheader(); w.writerows(rows)
+        w.writeheader(); w.writerows({**r, "qid": ("wd:" + r["qid"]) if str(r.get("qid") or "")[:1] == "Q" else r.get("qid")} for r in rows)  # wd:Qn (2026-11-29)
     print(len(labels), "items in garborg-live-labels.tsv;", len(rows), "Sinosphere ->", out.name)
     print(collections.Counter((r["created_range"], r["shape"]) for r in rows).most_common())
     print(collections.Counter(r["why"] for r in rows).most_common(12))
