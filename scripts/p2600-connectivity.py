@@ -165,6 +165,7 @@ def load_p2600(uf, path):
     holders = {}
     n = 0
     with open(path, encoding="utf-8", newline="") as fh:
+        fh = (ln.replace("wd:", "") for ln in fh)  # the roster may store wd:Qn (2026-11-29)
         for line in fh:
             parts = line.rstrip("\n").split("\t")
             if len(parts) < 2:

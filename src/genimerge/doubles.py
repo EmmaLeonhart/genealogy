@@ -108,6 +108,7 @@ def load_pairs(path: Path = DEFAULT_PAIRS) -> list[tuple[str, str]]:
     out: list[tuple[str, str]] = []
     for line in Path(path).read_text(encoding="utf-8").splitlines():
         qid, _, geni_id = line.partition("\t")
+        qid = qid.removeprefix("wd:")   # a stored Q may carry its namespace, wd:Qn (2026-11-29)
         if qid and geni_id:
             out.append((qid, geni_id))
     return out
