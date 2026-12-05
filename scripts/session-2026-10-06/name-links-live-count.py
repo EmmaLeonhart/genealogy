@@ -51,7 +51,7 @@ for prop, qid, token in pairs:
 with open(ROOT / "reports/name-links-wrong-script-live-2026-10-06.tsv", "w", encoding="utf-8", newline="") as f:
     f.write("item\ttoken\tproperty\tlinked_qid\tadded_by\tadded_at\n")
     for d in sorted(detail, key=lambda d: (d[1], int(d[0][1:]))):
-        f.write("\t".join(d) + "\n")
+        f.write("\t".join(("wd:" + x) if i in (0, 3) and x[:1] == "Q" else x for i, x in enumerate(d)) + "\n")  # wd:Qn: every stored Q carries its namespace (2026-11-29)
 summary.sort(key=lambda s: -s[4])
 print(f"{len(pairs)} wrong-script links; live on {sum(s[3] for s in summary)} items, "
       f"{sum(s[4] for s in summary)} of them ours")

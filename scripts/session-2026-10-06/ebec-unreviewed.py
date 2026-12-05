@@ -7,7 +7,7 @@ ROOT = Path(__file__).resolve().parents[2]
 UA = {"User-Agent": "genealogy-zipper-check/1.0 (emma@order.life)"}
 reviewed = json.dumps(json.load(open(ROOT / "reports/session-2026-10-04/zipper-pairs-behind-wikidata-links.json",
                                     encoding="utf-8")), ensure_ascii=False)
-rows = [r for r in csv.DictReader(open(ROOT / "reports/zipper-links-batch-ebec37585.csv", encoding="utf-8"))
+rows = [r for r in csv.DictReader(ln.replace("wd:Q", "Q") for ln in open(ROOT / "reports/zipper-links-batch-ebec37585.csv", encoding="utf-8"))
         if f'"{r["zipper_qid"]}"' not in reviewed]
 ids = sorted({r["subject"] for r in rows} | {r["value"] for r in rows})
 ents = {}

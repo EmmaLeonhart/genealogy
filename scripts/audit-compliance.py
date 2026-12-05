@@ -70,7 +70,7 @@ def main():
         w = csv.DictWriter(fh, delimiter="\t",
                            fieldnames=["qid", "label", "faults", "statements"])
         w.writeheader()
-        w.writerows(rows)
+        w.writerows({**r, "qid": ("wd:" + r["qid"]) if str(r.get("qid") or "")[:1] == "Q" else r.get("qid")} for r in rows)  # wd:Qn: every stored Q carries its namespace (2026-11-29)
 
     print(f"items in the ledger with fetched values: {len(rows)}")
     for k, n in tally.most_common():

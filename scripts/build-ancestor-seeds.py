@@ -106,7 +106,7 @@ def main() -> int:
     with io.open(out, "w", encoding="utf-8", newline="\n") as fh:
         fh.write("birth_year\tour_children\tqid\tgeni_id\n")
         for year, count, qid, geni_ids in rows:
-            fh.write(f"{year}\t{count}\t{qid}\t{geni_ids[0] if geni_ids else ''}\n")
+            fh.write(f"{year}\t{count}\twd:{qid}\t{geni_ids[0] if geni_ids else ''}\n")
 
     print(f"exportable targets : {len(children):,}")
     print(f"  dated {EARLIEST}+   : {len(rows):,}  <- written")
