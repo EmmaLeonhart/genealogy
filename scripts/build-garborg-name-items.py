@@ -1239,6 +1239,7 @@ def main():
     created_file = ROOT / "reports" / "created-name-items.tsv"
     if created_file.exists():
         with open(created_file, encoding="utf-8") as fh:
+            fh = (( ln[3:] if ln.startswith("wd:Q") else ln).replace("\twd:Q", "\tQ").replace(",wd:Q", ",Q").replace(";wd:Q", ";Q").replace("|wd:Q", "|Q") for ln in fh)  # created-name-items.tsv stores wd:Qn (2026-11-29)
             for row in csv.DictReader(fh, delimiter="\t"):
                 if row.get("kind") != "patronymic":
                     continue

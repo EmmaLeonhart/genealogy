@@ -2641,6 +2641,7 @@ def created_name_item(token, usage):
         created = ROOT / "reports" / "created-name-items.tsv"
         if created.exists():
             with open(created, encoding="utf-8") as fh:
+                fh = (( ln[3:] if ln.startswith("wd:Q") else ln).replace("\twd:Q", "\tQ").replace(",wd:Q", ",Q").replace(";wd:Q", ";Q").replace("|wd:Q", "|Q") for ln in fh)  # created-name-items.tsv stores wd:Qn (2026-11-29)
                 for row in csv.DictReader(fh, delimiter="\t"):
                     if row["label"] and row["qid"]:
                         _CREATED_INDEX.setdefault((row["label"].casefold(), row["kind"]),
@@ -2668,6 +2669,7 @@ def _load_store_index():
     created = ROOT / "reports" / "created-name-items.tsv"
     if created.exists():
         with open(created, encoding="utf-8") as fh:
+            fh = (( ln[3:] if ln.startswith("wd:Q") else ln).replace("\twd:Q", "\tQ").replace(",wd:Q", ",Q").replace(";wd:Q", ";Q").replace("|wd:Q", "|Q") for ln in fh)  # created-name-items.tsv stores wd:Qn (2026-11-29)
             for row in csv.DictReader(fh, delimiter="\t"):
                 if row["label"] and row["qid"]:
                     index[(row["label"].casefold(), row["kind"])] = row["qid"]

@@ -171,6 +171,7 @@ def known_name_items():
     created = REPO / "reports" / "created-name-items.tsv"
     if created.exists():
         with open(created, encoding="utf-8") as f:
+            f = (( ln[3:] if ln.startswith("wd:Q") else ln).replace("\twd:Q", "\tQ").replace(",wd:Q", ",Q").replace(";wd:Q", ";Q").replace("|wd:Q", "|Q") for ln in f)  # created-name-items.tsv stores wd:Qn (2026-11-29)
             out |= {row["qid"] for row in csv.DictReader(f, delimiter="	") if row["qid"]}
 
     store = REPO / "out" / "wikidata" / "name-items-in-store.tsv.gz"
@@ -434,6 +435,7 @@ def _name_item_qids():
     created = REPO / "reports" / "created-name-items.tsv"
     if created.exists():
         with open(created, encoding="utf-8") as fh:
+            fh = (( ln[3:] if ln.startswith("wd:Q") else ln).replace("\twd:Q", "\tQ").replace(",wd:Q", ",Q").replace(";wd:Q", ";Q").replace("|wd:Q", "|Q") for ln in fh)  # created-name-items.tsv stores wd:Qn (2026-11-29)
             out |= {(row.get("qid") or "").strip()
                     for row in csv.DictReader(fh, delimiter="	")
                     if (row.get("qid") or "").strip().startswith("Q")}
