@@ -49,6 +49,7 @@ def main():
     # geni_id -> qid, from the About Me link written into each profile by hand.
     qid_of = {}
     with open(ROOT / "reports" / "geni-qid-links.tsv", encoding="utf-8") as f:
+        f = (( ln[3:] if ln.startswith("wd:Q") else ln).replace("\twd:Q", "\tQ").replace(",wd:Q", ",Q").replace(";wd:Q", ";Q").replace("|wd:Q", "|Q") for ln in f)  # geni-qid-links.tsv stores wd:Qn (2026-11-29)
         for line in f:
             parts = line.rstrip("\n").split("\t")
             if len(parts) >= 2 and parts[0].isdigit() and parts[1].startswith("Q"):

@@ -177,7 +177,8 @@ def main() -> int:
                            ["cluster_geni_id", "cluster_name", "cluster_qid", "role",
                             "parent_qid", "parent_geni_id", "parent_component", "bridges"])
         w.writeheader()
-        w.writerows(rows)
+        wd = lambda v: ("wd:" + v) if str(v or "")[:1] == "Q" else v  # wd:Qn: every stored Q carries its namespace (2026-11-29)
+        w.writerows({**r, "cluster_qid": wd(r.get("cluster_qid")), "parent_qid": wd(r.get("parent_qid"))} for r in rows)
 
     bridges = [r for r in rows if r["bridges"]]
     print(f"\n{len(rows)} upward statements on cluster members")

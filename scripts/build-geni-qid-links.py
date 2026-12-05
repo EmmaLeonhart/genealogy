@@ -82,7 +82,7 @@ def main():
         w = csv.writer(f, delimiter='\t')
         w.writerow(['geni_id', 'qids', 'geni_name'])
         for g in sorted(qids):
-            w.writerow([g, ';'.join(sorted(qids[g])), names.get(g, '')])
+            w.writerow([g, ';'.join('wd:' + q for q in sorted(qids[g])), names.get(g, '')])  # wd:Qn: every stored Q carries its namespace (2026-11-29)
     print(f'wrote {out}')
 
 

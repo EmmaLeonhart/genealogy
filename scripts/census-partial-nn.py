@@ -85,7 +85,8 @@ def main() -> None:
     with open(OUT, "w", encoding="utf-8", newline="") as fh:
         w = csv.DictWriter(fh, fieldnames=list(rows[0]))
         w.writeheader()
-        w.writerows(rows)
+        wd = lambda v: ("wd:" + v) if str(v or "")[:1] == "Q" else v  # wd:Qn: every stored Q carries its namespace (2026-11-29)
+        w.writerows({**r, "qid": wd(r.get("qid"))} for r in rows)
 
     print(f"{total:,} name records; {len(rows):,} carry a marker\n")
     for shape, n in shapes.most_common():

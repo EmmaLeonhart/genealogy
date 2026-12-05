@@ -98,6 +98,7 @@ def main() -> None:
 
     people, missing = {}, collections.Counter()
     with open(PARTIAL, encoding="utf-8") as fh:
+        fh = (( ln[3:] if ln.startswith("wd:Q") else ln).replace("\twd:Q", "\tQ").replace(",wd:Q", ",Q").replace(";wd:Q", ";Q").replace("|wd:Q", "|Q") for ln in fh)  # partial-nn.csv stores wd:Qn (2026-11-29)
         for row in csv.DictReader(fh):
             if row["shape"].startswith("nothing survives"):
                 continue
