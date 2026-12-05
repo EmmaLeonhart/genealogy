@@ -153,7 +153,7 @@ def values(entity, prop):
 
 
 def main() -> int:
-    rows = list(csv.DictReader(LINKS.open(encoding="utf-8", newline="")))
+    rows = list(csv.DictReader(ln[3:] if ln.startswith("wd:Q") else ln for ln in LINKS.open(encoding="utf-8", newline="")))  # stored wd:Qn (2026-11-29)
     qids = [r["qid"] for r in rows]
     name = {r["qid"]: r["wikidata_name"] for r in rows}
     geni = {r["qid"]: r["geni_id"] for r in rows}

@@ -87,7 +87,7 @@ def main():
     with io.open(OUT, "w", encoding="utf-8", newline="") as fh:
         fh.write("number\ttitle\tname\tqid\n")
         for r in rows:
-            fh.write("%d\t%s\t%s\t%s\n" % (r["number"], r["title"], r["name"], r["qid"]))
+            fh.write("%d\t%s\t%s\t%s\n" % (r["number"], r["title"], r["name"], ("wd:" + r["qid"]) if r["qid"] else ""))  # wd:Qn: every stored Q carries its namespace (2026-11-29)
     print("%d of %d resolved to a QID -> %s"
           % (sum(1 for r in rows if r["qid"]), len(rows), OUT.relative_to(ROOT)))
 

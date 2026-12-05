@@ -267,6 +267,7 @@ def main():
                 office_qid[subj["geni_id"]] = subj.get("qid", "")
 
     with io.open(SUCC_LIST, encoding="utf-8", newline="") as fh:
+        fh = (( ln[3:] if ln.startswith("wd:Q") else ln).replace("\twd:Q", "\tQ").replace(",wd:Q", ",Q").replace(";wd:Q", ";Q").replace("|wd:Q", "|Q") for ln in fh)  # samaritan-succession-list.tsv stores wd:Qn (2026-11-29)
         for r in csv.DictReader(fh, delimiter="	"):
             k = sam_key(r["name"])
             hits = sam_by_key.get(k, []) if k else []
