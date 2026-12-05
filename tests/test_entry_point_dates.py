@@ -42,6 +42,7 @@ def test_the_gate_opens_on_the_date_and_not_before():
 
 def test_the_three_new_entry_points_are_listed():
     with (ROOT / "reports" / "entry-points.tsv").open(encoding="utf-8") as fh:
+        fh = (fh_ln[3:] if fh_ln.startswith("wd:Q") else fh_ln for fh_ln in fh)  # the entry-point table stores wd:Qn in its first column (2026-11-29)
         rows = {row["qid"]: row for row in csv.DictReader(fh, delimiter="\t")}
     for qid in ("Q701641", "Q144348", "Q185152"):
         assert qid in rows
@@ -51,6 +52,7 @@ def test_the_three_new_entry_points_are_listed():
 def test_sunjong_is_an_entry_point_from_now():
     """Emma, 2026-09-30: `Q334111` Sunjong of the Korean Empire, starting now like the three above."""
     with (ROOT / "reports" / "entry-points.tsv").open(encoding="utf-8") as fh:
+        fh = (fh_ln[3:] if fh_ln.startswith("wd:Q") else fh_ln for fh_ln in fh)  # the entry-point table stores wd:Qn in its first column (2026-11-29)
         rows = {row["qid"]: row for row in csv.DictReader(fh, delimiter="	")}
     assert rows["Q334111"]["active_from"] == "2026-09-01"
     assert rows["Q334111"]["geni_id"] == "6000000028714712399"
@@ -59,6 +61,7 @@ def test_sunjong_is_an_entry_point_from_now():
 def test_buyeo_taebi_is_an_entry_point():
     """Emma, 2026-10-08: `Q12598947` Buyeo Taebi, a root from 2026-10-19."""
     with (ROOT / "reports" / "entry-points.tsv").open(encoding="utf-8") as fh:
+        fh = (fh_ln[3:] if fh_ln.startswith("wd:Q") else fh_ln for fh_ln in fh)  # the entry-point table stores wd:Qn in its first column (2026-11-29)
         rows = {row["qid"]: row for row in csv.DictReader(fh, delimiter="\t")}
     assert rows["Q12598947"]["active_from"] == "2026-10-19"
     assert rows["Q12598947"]["geni_id"] == "6000000186285688286"

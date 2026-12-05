@@ -35,7 +35,7 @@ for prop, v in ids:
         bad += 1
     print(f"{prop}={v}\t{len(hits)}\t{' '.join(hits)}")
 print(f"{len(ids) - bad} of {len(ids)} on exactly one item")
-rows = list(csv.DictReader(open(ROOT / "reports" / "super-entry-points.tsv", encoding="utf-8"), delimiter="\t"))
+rows = list(csv.DictReader((ln.replace("\twd:Q", "\tQ") for ln in open(ROOT / "reports" / "super-entry-points.tsv", encoding="utf-8")), delimiter="\t"))
 ents = api({"action": "wbgetentities", "ids": "|".join(r["qid"] for r in rows), "props": "claims"})["entities"]
 for r in rows:
     c = ents[r["qid"]].get("claims", {})

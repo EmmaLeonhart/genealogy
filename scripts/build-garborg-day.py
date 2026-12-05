@@ -4333,6 +4333,7 @@ def subgraph_roots():
             "on two roots, which is what silently happened before.")
     roots = []
     with open(path, encoding="utf-8") as fh:
+        fh = (fh_ln[3:] if fh_ln.startswith("wd:Q") else fh_ln for fh_ln in fh)  # the entry-point table stores wd:Qn in its first column (2026-11-29)
         for row in csv.DictReader(fh):
             q = (row.get("qid") or "").strip()
             if q.startswith("Q"):

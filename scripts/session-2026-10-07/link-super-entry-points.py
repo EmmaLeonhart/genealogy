@@ -41,7 +41,7 @@ def holder(prop, value):
 
 
 def main():
-    rows = list(csv.DictReader(open(ROOT / "reports" / "super-entry-points.tsv", encoding="utf-8"), delimiter="\t"))
+    rows = list(csv.DictReader((ln.replace("\twd:Q", "\tQ") for ln in open(ROOT / "reports" / "super-entry-points.tsv", encoding="utf-8")), delimiter="\t"))
     geni = {r["key"]: r for r in rows if not r["key"].startswith("FS")}
     fs = {r["key"][2:6] + "-" + r["key"][6:]: r for r in rows if r["key"].startswith("FS")}
     rel = {}   # key -> [(role, relative id, prop kind)]

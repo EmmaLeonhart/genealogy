@@ -28,7 +28,7 @@ LEFT_OUT = {"L7J5-NNV"}
 
 
 def main():
-    rows = list(csv.DictReader(open(ROOT / "reports" / "super-entry-points.tsv", encoding="utf-8"),
+    rows = list(csv.DictReader((ln.replace("\twd:Q", "\tQ") for ln in open(ROOT / "reports" / "super-entry-points.tsv", encoding="utf-8")),
                                delimiter="\t"))
     supers = {r["key"][2:6] + "-" + r["key"][6:]: r["qid"] for r in rows if r["key"].startswith("FS")}
     extra = {f: q for f, q in supers.items() if f not in LEFT_OUT} | SAME_AS_SUPER

@@ -44,7 +44,7 @@ def main() -> int:
     seen: set[tuple[str, str]] = set()
 
     def add(qid, gid, source):
-        qid = (qid or "").strip()
+        qid = (qid or "").strip().removeprefix("wd:")  # stored wd:Qn (2026-11-29)
         gid = (gid or "").strip()
         if not qid.startswith("Q") or (qid, gid) in seen:
             return
@@ -84,7 +84,8 @@ def main() -> int:
     with io.open(OUT, "w", encoding="utf-8", newline="") as fh:
         w = csv.DictWriter(fh, fieldnames=["qid", "geni_id", "source"], lineterminator="\n")
         w.writeheader()
-        w.writerows(rows)
+        # wd:Qn: every stored Q carries its namespace (2026-11-29); sorted on the bare qid
+        w.writerows({**r, "qid": "wd:" + r["qid"]} for r in rows)
 
     import collections
     counts = collections.Counter(r["source"] for r in rows)

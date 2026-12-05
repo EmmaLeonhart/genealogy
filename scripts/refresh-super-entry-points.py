@@ -44,8 +44,10 @@ def main():
     if "qid" not in header:
         header.append("qid")
     rows = [dict(zip(header, l.split("\t"))) for l in lines[1:] if l.strip()]
+    for r in rows:   # both tables store wd:Qn (2026-11-29): bare in memory, prefixed on write
+        r["qid"] = (r.get("qid") or "").removeprefix("wd:")
     now_text = NOW.read_text(encoding="utf-8")
-    in_now = {l.split("\t")[0] for l in now_text.splitlines()[1:]}
+    in_now = {l.split("\t")[0].removeprefix("wd:") for l in now_text.splitlines()[1:]}
     added = []
     for row in rows:
         q = find(row["key"])
@@ -56,10 +58,10 @@ def main():
             row["qid"] = q
         q = row.get("qid", "")
         if q and q not in in_now:
-            added.append(f"{q}\t{row['key'] if row['key'].isdigit() else ''}")
+            added.append(f"wd:{q}\t{row['key'] if row['key'].isdigit() else ''}")
             in_now.add(q)
         print(f"{row['key']}\t{row.get('label', '')}\t{q or 'not on Wikidata yet'}")
-    SUPER.write_bytes(("\n".join(["\t".join(header)] + ["\t".join(r.get(h, "") for h in header) for r in rows])
+    SUPER.write_bytes(("\n".join(["\t".join(header)] + ["\t".join(("wd:" + r[h]) if h == "qid" and r.get(h) else r.get(h, "") for h in header) for r in rows])
                        + "\n").encode("utf-8"))
     if added:
         NOW.write_bytes((now_text.rstrip("\n") + "\n" + "\n".join(added) + "\n").encode("utf-8"))
