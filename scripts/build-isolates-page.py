@@ -116,6 +116,7 @@ def main() -> int:
         print(f"{src} not found - run the store pass first", file=sys.stderr)
         return 1
     rows = json.load(io.open(src, encoding="utf-8"))
+    rows = [[str(r[0]).removeprefix("wd:"), *r[1:]] for r in rows]  # stored wd:Qn (2026-11-29); the page links bare ids
     page = PAGE.replace("__PAYLOAD__", json.dumps(rows, separators=(",", ":"), ensure_ascii=False))
     out = ROOT / "out" / "wikidata-isolates.html"
     io.open(out, "w", encoding="utf-8").write(page)

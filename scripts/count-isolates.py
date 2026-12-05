@@ -153,7 +153,8 @@ def main() -> int:
     out_json = ROOT / "out" / "_isolates.json"
     out_json.parent.mkdir(parents=True, exist_ok=True)
     io.open(out_json, "w", encoding="utf-8").write(
-        json.dumps(rows, separators=(",", ":"), ensure_ascii=False)
+        # wd:Qn in each row's first field: every stored Q carries its namespace (2026-11-29)
+        json.dumps([["wd:" + r[0] if str(r[0])[:1] == "Q" else r[0], *r[1:]] for r in rows], separators=(",", ":"), ensure_ascii=False)
     )
 
     mine = sum(1 for r in rows if r[5])
