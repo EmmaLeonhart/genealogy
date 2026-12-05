@@ -421,7 +421,8 @@ def main():
         with open(dest, "w", encoding="utf-8", newline="") as f:
             w = csv.DictWriter(f, fieldnames=list(rows[0]), delimiter="\t")
             w.writeheader()
-            w.writerows(rows)
+            # wd:Qn: every stored Q carries its namespace (2026-11-29)
+            w.writerows({**r, "qid": ("wd:" + r["qid"]) if str(r.get("qid") or "")[:1] == "Q" else r.get("qid")} for r in rows)
     else:
         # Empty is a real outcome, not a crash: under `--validate` none of the six
         # hand-checked items has two Wikidata-asserted ids, which is the point being made.
