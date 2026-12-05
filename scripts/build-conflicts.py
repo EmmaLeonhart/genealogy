@@ -171,7 +171,9 @@ def main() -> int:
     with io.open(out, "w", encoding="utf-8", newline="\n") as fh:
         fh.write("geni_id\tqid\tproperty\tours\ttheirs\tapart\ttheir_referenced\ttheir_rank\ttheir_other_values\n")
         for row in rows:
-            fh.write("\t".join(str(c) for c in row) + "\n")
+            # wd:Qn in qid, and in ours/theirs when the value is an item: every stored Q carries its namespace (2026-11-29)
+            fh.write("\t".join(("wd:" + str(c)) if i in (1, 3, 4) and str(c)[:1] == "Q" and str(c)[1:].isdigit() else str(c)
+                               for i, c in enumerate(row)) + "\n")
 
     from collections import Counter
 
