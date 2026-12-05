@@ -76,7 +76,7 @@ def given_items():
 
 
 def main() -> int:
-    people = [r for r in csv.DictReader(io.open(SOURCE, encoding="utf-8"))
+    people = [r for r in csv.DictReader(ln.replace(",wd:Q", ",Q") for ln in io.open(SOURCE, encoding="utf-8"))  # stored wd:Qn (2026-11-29)
               if r["qid"] and r["regnal_number"].strip()]
     print(f"{len(people)} people carry both a QID and a regnal number")
 

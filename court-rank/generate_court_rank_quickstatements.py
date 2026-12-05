@@ -296,7 +296,7 @@ def main():
     with open(RANK_ITEMS, "w", encoding="utf-8", newline="\n") as f:
         f.write("qid\tja\n")
         for lab, qid in sorted(rank_map.items(), key=lambda kv: (kv[1], kv[0])):
-            f.write(f"{qid}\t{lab}\n")
+            f.write(f"wd:{qid}\t{lab}\n")  # wd:Qn: every stored Q carries its namespace (2026-11-29)
 
     print("Existing person->rank pairs...", flush=True)
     have = existing_pairs()

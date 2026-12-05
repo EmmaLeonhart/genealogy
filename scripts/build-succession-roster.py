@@ -303,7 +303,7 @@ def main():
     with io.open(OUT, "w", encoding="utf-8", newline="") as fh:
         w = csv.DictWriter(fh, fieldnames=fields, lineterminator="\n")
         w.writeheader()
-        w.writerows(rows)
+        w.writerows({**r, "qid": ("wd:" + r["qid"]) if str(r.get("qid") or "")[:1] == "Q" else r.get("qid")} for r in rows)  # wd:Qn: every stored Q carries its namespace (2026-11-29)
 
     import collections
     fam = collections.Counter(r["family"] for r in rows)

@@ -277,7 +277,7 @@ def known_court_ranks():
     if not path.exists():
         return set()
     with open(path, encoding="utf-8") as f:
-        return {r["qid"] for r in csv.DictReader(f, delimiter="\t")}
+        return {r["qid"].removeprefix("wd:") for r in csv.DictReader(f, delimiter="\t")}  # stored wd:Qn (2026-11-29)
 
 
 def _creation_relatives():
