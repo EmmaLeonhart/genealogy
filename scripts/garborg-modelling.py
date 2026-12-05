@@ -83,7 +83,7 @@ def main():
         "#\tThe batch builder consults this because the local store predates most of\n"
         "#\tthese items and they are edited by hand.\n"
         + "qid\tverified\tlangs\tprops\n"
-        + "".join(f"{r['qid']}\t{r['verified']}\t{r['langs']}\t{r['props']}\n"
+        + "".join(f"wd:{r['qid'].removeprefix('wd:')}\t{r['verified']}\t{r['langs']}\t{r['props']}\n"
                  for r in rows),
         encoding="utf-8", newline="\n")
     print(f"wrote {OUT.relative_to(ROOT)}: {len(rows)} items, all complete\n")

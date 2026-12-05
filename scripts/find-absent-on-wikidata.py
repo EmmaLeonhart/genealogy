@@ -192,7 +192,7 @@ def main():
                 "candidate_properties", "why"]
         w = csv.DictWriter(f, fieldnames=cols, delimiter="\t")
         w.writeheader()
-        w.writerows(rows)
+        w.writerows({**r, "candidate_qid": ("wd:" + r["candidate_qid"]) if str(r.get("candidate_qid") or "")[:1] == "Q" else r.get("candidate_qid")} for r in rows)  # wd:Qn (2026-11-29)
 
     withc = {r["geni_id"] for r in rows}
     print(f"\nwrote {dest.relative_to(ROOT)}")

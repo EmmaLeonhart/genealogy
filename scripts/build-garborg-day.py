@@ -954,7 +954,7 @@ def live_state():
                 continue
             langs = {p.strip() for p in parts[2].replace(",", " ").split()
                      if p.strip().isalpha()}
-            out[parts[0]] = (langs, set(parts[3].split()))
+            out[parts[0].removeprefix("wd:")] = (langs, set(parts[3].split()))  # stored wd:Qn (2026-11-29)
     return out
 
 

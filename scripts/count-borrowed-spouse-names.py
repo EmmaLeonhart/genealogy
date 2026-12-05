@@ -114,7 +114,8 @@ def main():
         w = csv.DictWriter(fh, fieldnames=["geni_id", "label", "spouse_geni_id", "spouse_label",
                                            "band", "has_parents", "children", "qid"])
         w.writeheader()
-        w.writerows(sorted(rows, key=lambda r: (r["band"], r["has_parents"], r["label"])))
+        w.writerows({**r, "qid": ("wd:" + r["qid"]) if str(r.get("qid") or "")[:1] == "Q" else r.get("qid")}  # wd:Qn (2026-11-29)
+                    for r in sorted(rows, key=lambda r: (r["band"], r["has_parents"], r["label"])))
 
     print(f"\n{'band':<16}{'no parents':>12}{'has parents':>13}{'total':>9}")
     for band in ("identical", "surname only", "shares a token"):
