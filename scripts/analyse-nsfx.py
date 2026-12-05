@@ -128,7 +128,13 @@ def main() -> int:
 
     OUT_CSV.parent.mkdir(parents=True, exist_ok=True)
     with open(OUT_CSV, "w", encoding="utf-8", newline="") as handle:
-        writer = csv.writer(handle)
+        _w = csv.writer(handle)
+
+        class _Wd:  # wd:Qn in column 7: every stored Q carries its namespace (2026-11-29)
+            writerow = staticmethod(lambda r: _w.writerow([("wd:" + v) if i == 7 and str(v)[:1] == "Q" else v
+                                                          for i, v in enumerate(r)]))
+            writerows = staticmethod(lambda rs: [_Wd.writerow(r) for r in rs])
+        writer = _Wd
         writer.writerow(
             [
                 "geni_id", "name_index", "scripts", "name_raw", "display_name",
