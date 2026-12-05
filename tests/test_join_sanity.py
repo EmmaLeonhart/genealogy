@@ -113,7 +113,7 @@ def test_the_izumo_chart_roster_joins_to_the_chart_edges():
     Joining on a `chart_name` column that does not exist matched nothing, and every pair then
     reported "no item held" -- indistinguishable from the clan simply not being on Wikidata.
     """
-    roster = {(r.get("english") or "").strip(): (r.get("qid") or "").strip()
+    roster = {(r.get("english") or "").strip(): (r.get("qid") or "").strip().removeprefix("wd:")  # stored wd:Qn (2026-11-29)
               for r in _rows(R / "izumo-chart-roster.tsv", "\t")}
     roster = {k: v for k, v in roster.items() if k and v.startswith("Q")}
     assert len(roster) > 50, f"only {len(roster)} roster names carry a QID"
@@ -146,7 +146,7 @@ def test_the_garborg_ledger_joins_to_the_derived_tree():
     the tree and the ledger had come apart.
     """
     ledger = [r["geni_id"] for r in _rows(R / "garborg-qids.tsv", "\t")
-              if r.get("qid", "").startswith("Q")
+              if r.get("qid", "").removeprefix("wd:").startswith("Q")  # stored wd:Qn (2026-11-29)
               and "Bureätten" not in (r.get("note") or "")]
     assert len(ledger) > 20, f"only {len(ledger)} ledger rows from the contributions"
     people = {r["geni_id"] for r in _rows(R / "derived-labels.csv")}
