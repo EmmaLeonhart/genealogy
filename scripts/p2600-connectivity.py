@@ -222,7 +222,8 @@ def main() -> int:
     with out.open("w", encoding="utf-8", newline="") as fh:
         fh.write("geni_id\tqids\tin_our_tree\n")
         for gid, qids in disconnected:
-            fh.write("%s\t%s\t%s\n" % (gid, ";".join(qids),
+            # wd:Qn: every stored Q carries its namespace (Emma, 2026-11-29, the inochi-no-michikyo rework item)
+            fh.write("%s\t%s\t%s\n" % (gid, ";".join("wd:" + q for q in qids),
                                        "yes" if ("g:" + gid) in uf.id else "no"))
 
     total = len(holders)
