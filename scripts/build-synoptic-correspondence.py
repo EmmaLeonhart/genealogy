@@ -97,7 +97,7 @@ def rows_from(path, qid_col, geni_col, delim=","):
         return
     with open(path, encoding="utf-8") as f:
         for row in csv.DictReader(f, delimiter=delim):
-            q = (row.get(qid_col) or "").strip()
+            q = (row.get(qid_col) or "").strip().replace("wd:Q", "Q")  # tables store wd:Qn, a list item by item (2026-11-29)
             for g in (row.get(geni_col) or "").split(";"):
                 g = g.strip()
                 if q.startswith("Q") and g.isdigit():

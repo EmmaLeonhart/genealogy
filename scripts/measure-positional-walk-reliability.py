@@ -63,7 +63,7 @@ def read_pairs(path, qcol, gcol, delim):
         return
     with open(path, encoding="utf-8") as f:
         for row in csv.DictReader(f, delimiter=delim):
-            q = (row.get(qcol) or "").strip()
+            q = (row.get(qcol) or "").strip().replace("wd:Q", "Q")  # tables store wd:Qn, a list item by item (2026-11-29)
             if row.get("verdict") in ("WRONG", "BROWSER"):
                 continue
             for g in re.split(r"[;,|]", row.get(gcol) or ""):

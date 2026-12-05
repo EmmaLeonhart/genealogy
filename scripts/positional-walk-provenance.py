@@ -73,7 +73,7 @@ def read_pairs(path, qcol, gcol, delim):
         return
     with open(path, encoding="utf-8") as f:
         for row in csv.DictReader(f, delimiter=delim):
-            q = (row.get(qcol) or "").strip()
+            q = (row.get(qcol) or "").strip().replace("wd:Q", "Q")  # tables store wd:Qn, a list item by item (2026-11-29)
             # The hand-verdict file carries a verdict column; a WRONG is not a correspondence.
             if row.get("verdict") in ("WRONG", "BROWSER"):
                 continue

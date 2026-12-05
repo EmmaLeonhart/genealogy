@@ -290,7 +290,8 @@ def walk_all(anchors, fam, ourqid, names, label_sets, depth):
                     "anchor_geni_id", "anchor_qid", "anchor_name"])
         for g, v in sorted(corr.items()):
             q, pos, gn, wl, ag, aq, an = v
-            w.writerow([g, q, pos, gn, wl, ag, aq, an])
+            wd = lambda v: ("wd:" + v) if str(v or "")[:1] == "Q" else v   # every stored Q carries its namespace (2026-11-29)
+            w.writerow([g, wd(q), pos, gn, wl, ag, wd(aq), an])
 
     # **The label set, not just `en`.** `emission-spec.md`: `mul` is the
     # Latin-alphabet name and `en` is the same string; `ja`/`zh` are the kanji

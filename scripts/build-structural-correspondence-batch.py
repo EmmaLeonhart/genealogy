@@ -112,7 +112,7 @@ def main() -> int:
               file=sys.stderr)
         return 1
 
-    rows = list(csv.DictReader(CORR.open(encoding="utf-8", newline="")))
+    rows = list(csv.DictReader(ln.replace(",wd:Q", ",Q") for ln in CORR.open(encoding="utf-8", newline="")))  # tables store wd:Qn (2026-11-29)
     print(f"{len(rows):,} structural correspondences")
 
     geni_ids = sorted({r["geni_id"] for r in rows})

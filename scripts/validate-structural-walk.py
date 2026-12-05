@@ -91,6 +91,7 @@ def wikidata_years(qids):
 
 def main():
     with open(ROOT / "reports" / "structural-correspondence.csv", encoding="utf-8") as f:
+        f = (( ln[3:] if ln.startswith("wd:Q") else ln).replace("\twd:Q", "\tQ").replace(",wd:Q", ",Q").replace(";wd:Q", ";Q").replace("|wd:Q", "|Q") for ln in f)  # structural-correspondence.csv stores wd:Qn (2026-11-29)
         rows = list(csv.DictReader(f))
     print(f"{len(rows):,} structural correspondences")
 
