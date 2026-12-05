@@ -228,7 +228,8 @@ def name_items_from_resolution(rows: Iterable[dict]) -> dict[str, list[tuple[str
     out: dict[str, list[tuple[str, str, str]]] = {}
     for row in rows:
         name = (row.get("name") or "").strip()
-        qids = [q.strip() for q in (row.get("qids") or "").split("|") if q.strip()]
+        # the file stores wd:Qn (2026-11-29); the links are built on the bare id
+        qids = [q.strip().removeprefix("wd:") for q in (row.get("qids") or "").split("|") if q.strip()]
         if not name or not qids:
             continue
         out.setdefault(name, []).extend((q, "", "label") for q in qids)

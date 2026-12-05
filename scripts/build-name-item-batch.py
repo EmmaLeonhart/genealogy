@@ -175,7 +175,7 @@ def main() -> int:
     # deciding there are none.
     resolved: dict[str, dict[str, str]] = {}
     ambiguous: dict[str, set] = {}
-    for r in csv.DictReader(RESOLUTION.open(encoding="utf-8", newline="")):
+    for r in csv.DictReader(ln.replace("wd:Q", "Q") for ln in RESOLUTION.open(encoding="utf-8", newline="")):  # name-resolution.csv stores wd:Qn in qids (2026-11-29); no name holds wd:Q
         if r["verdict"] == "resolved" and r["qids"]:
             resolved.setdefault(r["name"], {})[r["kind"]] = r["qids"].split("|")[0].strip()
         elif r["verdict"].startswith("ambiguous"):

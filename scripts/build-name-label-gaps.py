@@ -67,6 +67,7 @@ def main() -> None:
     bearers: Counter = Counter()
     label_of: dict[str, tuple[str, str]] = {}
     with RES_CSV.open(encoding="utf-8") as fh:
+        fh = (ln.replace("wd:Q", "Q") for ln in fh)  # name-resolution.csv stores wd:Qn in qids (2026-11-29); no name holds wd:Q
         for row in csv.DictReader(fh):
             if (row.get("verdict") or "").strip() != "resolved":
                 continue

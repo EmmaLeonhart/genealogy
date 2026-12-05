@@ -139,7 +139,9 @@ def main() -> int:
     with open(OUT_CSV, "w", encoding="utf-8", newline="") as handle:
         writer = csv.writer(handle)
         writer.writerow(["kind", "name", "occurrences", "verdict", "qids"])
-        writer.writerows(sorted(rows, key=lambda r: (r[0], -r[2])))
+        # wd:Qn in qids, item by item: every stored Q carries its namespace (2026-11-29)
+        writer.writerows(list(r[:4]) + [" | ".join(("wd:" + t) if t[:1] == "Q" else t for t in str(r[4]).split(" | ")) if r[4] else r[4]] + list(r[5:])
+                         for r in sorted(rows, key=lambda r: (r[0], -r[2])))
 
     L: list[str] = []
     add = L.append

@@ -68,6 +68,7 @@ def main() -> None:
     kind_ja = Counter()
 
     with RES_CSV.open(encoding="utf-8") as fh:
+        fh = (ln.replace("wd:Q", "Q") for ln in fh)  # name-resolution.csv stores wd:Qn in qids (2026-11-29); no name holds wd:Q
         for row in csv.DictReader(fh):
             occ = int(row["occurrences"] or 0)
             kind = row.get("kind", "")
