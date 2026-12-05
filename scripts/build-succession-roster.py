@@ -122,6 +122,7 @@ def geni_by_qid():
                 if r.get("qid") and r.get("geni_id"):
                     out.setdefault(r["qid"].strip(), r["geni_id"].strip())
     with io.open(P2600, encoding="utf-8") as fh:
+        fh = (ln.replace("wd:", "") for ln in fh)  # p2600-all.tsv may store wd:Qn (2026-11-29)
         for line in fh:
             p = line.rstrip("\n").split("\t")
             if len(p) >= 2:

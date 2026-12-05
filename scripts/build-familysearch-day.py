@@ -507,6 +507,7 @@ def read_geni_qids(G):
     geni_q, twice = {}, set()
     if P2600_ALL.exists():
         with open(P2600_ALL, encoding="utf-8") as fh:
+            fh = (ln.replace("wd:", "") for ln in fh)  # p2600-all.tsv may store wd:Qn (2026-11-29)
             for line in fh:
                 q, _, g = line.rstrip("\n").partition("\t")
                 if not (q.startswith("Q") and g):

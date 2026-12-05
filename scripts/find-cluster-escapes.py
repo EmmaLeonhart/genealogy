@@ -110,6 +110,7 @@ def main() -> int:
     geni_to_qid: dict[str, str] = {}
     qid_to_geni: dict[str, str] = {}
     with P2600.open(encoding="utf-8") as fh:
+        fh = (ln.replace("wd:", "") for ln in fh)  # p2600-all.tsv may store wd:Qn (2026-11-29)
         for line in fh:
             parts = line.rstrip("\n").split("\t")
             if len(parts) < 2:

@@ -44,6 +44,7 @@ def wikidata_duplicates():
     """Geni ids held by more than one Wikidata item."""
     by_geni = collections.defaultdict(set)
     with io.open(P2600, encoding="utf-8") as fh:
+        fh = (ln.replace("wd:", "") for ln in fh)  # p2600-all.tsv may store wd:Qn (2026-11-29)
         for line in fh:
             parts = line.rstrip("\n").split("\t")
             if len(parts) >= 2 and parts[0] and parts[1]:

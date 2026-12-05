@@ -185,6 +185,7 @@ def read_pairs() -> dict[str, str]:
         return {}
     qids_for: dict[str, set[str]] = {}
     with open(PAIRS, encoding="utf-8") as handle:
+        handle = (ln.replace("wd:", "") for ln in handle)  # p2600-all.tsv may store wd:Qn (2026-11-29)
         for line in handle:
             parts = line.rstrip("\n").split("\t")
             if len(parts) == 2 and parts[0].startswith("Q"):

@@ -109,6 +109,7 @@ def geni_by_qid() -> dict[str, str]:
     if not path.exists():
         sys.exit(f"{path.relative_to(ROOT)} is missing; it is the second hop of the join.")
     with open(path, encoding="utf-8") as fh:
+        fh = (ln.replace("wd:", "") for ln in fh)  # p2600-all.tsv may store wd:Qn (2026-11-29)
         for line in fh:
             parts = line.rstrip("\n").split("\t")
             if (len(parts) >= 2 and parts[0].startswith("Q")

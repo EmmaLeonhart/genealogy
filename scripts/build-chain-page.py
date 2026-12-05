@@ -60,6 +60,7 @@ def load():
         label[r["geni_id"]] = r["name"]
     want = {g for _s, _n, _r, g in chain} | {r["geni_id"] for r in route}
     with open(ROOT / "out" / "wikidata" / "p2600-all.tsv", encoding="utf-8") as f:
+        f = (ln.replace("wd:", "") for ln in f)  # p2600-all.tsv may store wd:Qn (2026-11-29)
         for row in csv.reader(f, delimiter="\t"):
             if len(row) >= 2 and row[1].strip() in want:
                 qid.setdefault(row[1].strip(), row[0])

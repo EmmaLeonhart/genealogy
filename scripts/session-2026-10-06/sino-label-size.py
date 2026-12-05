@@ -34,6 +34,7 @@ def main():
         if r["qid"] in labels and r["geni_id"] not in geni_of[r["qid"]]:
             geni_of[r["qid"]].append(r["geni_id"])
     with open(ROOT / "out/wikidata/p2600-all.tsv", encoding="utf-8") as f:
+        f = (ln.replace("wd:", "") for ln in f)  # p2600-all.tsv may store wd:Qn (2026-11-29)
         for line in f:
             q, _, g = line.rstrip("\n").partition("\t")
             if q in labels and g not in geni_of[q]:

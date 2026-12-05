@@ -54,6 +54,7 @@ csv.field_size_limit(1 << 30)
 def qid_index():
     out = {}
     with io.open(P2600, encoding="utf-8") as fh:
+        fh = (ln.replace("wd:", "") for ln in fh)  # p2600-all.tsv may store wd:Qn (2026-11-29)
         for line in fh:
             p = line.rstrip("\n").split("\t")
             if len(p) >= 2:

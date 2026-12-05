@@ -478,6 +478,7 @@ def main() -> int:
         print("holders from p2600-all.tsv ...", flush=True)
         holders = {}
         with open(ROOT / "out/wikidata/p2600-all.tsv", encoding="utf-8") as fh:
+            fh = (ln.replace("wd:", "") for ln in fh)  # p2600-all.tsv may store wd:Qn (2026-11-29)
             for line in fh:
                 parts = line.rstrip(NL).split(TAB)
                 if len(parts) >= 2 and parts[0].strip() and parts[1].strip():

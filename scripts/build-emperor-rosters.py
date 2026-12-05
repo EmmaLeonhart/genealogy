@@ -104,6 +104,7 @@ def stored_p2600() -> dict[str, str]:
     if not path.exists():
         return out
     with open(path, encoding="utf-8") as f:
+        f = (ln.replace("wd:", "") for ln in f)  # p2600-all.tsv may store wd:Qn (2026-11-29)
         for row in csv.reader(f, delimiter="\t"):
             if len(row) < 2:
                 continue

@@ -354,6 +354,7 @@ def test_no_creation_is_of_a_person_wikidata_already_links():
     """
     known = set()
     with open(P2600_SNAPSHOT, encoding="utf-8") as f:
+        f = (ln.replace("wd:", "") for ln in f)  # p2600-all.tsv may store wd:Qn (2026-11-29)
         for row in csv.reader(f, delimiter="\t"):
             if len(row) >= 2 and row[0].startswith("Q"):
                 known.add(row[1].strip())

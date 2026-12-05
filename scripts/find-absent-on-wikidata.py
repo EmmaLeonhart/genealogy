@@ -66,6 +66,7 @@ def main():
     # Every Geni id Wikidata carries, and the reverse.
     q_of_g, g_of_q = {}, collections.defaultdict(set)
     with open(ROOT / "out" / "wikidata" / "p2600-all.tsv", encoding="utf-8") as f:
+        f = (ln.replace("wd:", "") for ln in f)  # p2600-all.tsv may store wd:Qn (2026-11-29)
         for row in csv.reader(f, delimiter="\t"):
             if len(row) >= 2 and row[0].startswith("Q") and row[1].strip().isdigit():
                 q_of_g.setdefault(row[1].strip(), row[0])

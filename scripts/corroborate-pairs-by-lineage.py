@@ -65,6 +65,7 @@ def main():
     # Which Wikidata items carry which Geni ids -- Wikidata's own statements only.
     carried = collections.defaultdict(set)      # geni id -> {qid}
     with open(ROOT / "out" / "wikidata" / "p2600-all.tsv", encoding="utf-8") as f:
+        f = (ln.replace("wd:", "") for ln in f)  # p2600-all.tsv may store wd:Qn (2026-11-29)
         for row in csv.reader(f, delimiter="\t"):
             if len(row) >= 2 and row[0].startswith("Q") and row[1].strip().isdigit():
                 carried[row[1].strip()].add(row[0])

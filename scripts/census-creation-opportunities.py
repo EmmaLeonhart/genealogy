@@ -73,6 +73,7 @@ def main():
     # Every correspondence we hold: what Wikidata states, plus the join.
     held = {}
     with open(ROOT / "out" / "wikidata" / "p2600-all.tsv", encoding="utf-8") as f:
+        f = (ln.replace("wd:", "") for ln in f)  # p2600-all.tsv may store wd:Qn (2026-11-29)
         for row in csv.reader(f, delimiter="\t"):
             if len(row) >= 2 and row[0].startswith("Q") and row[1].strip().isdigit():
                 held.setdefault(row[1].strip(), row[0])

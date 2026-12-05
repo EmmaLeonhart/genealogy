@@ -510,6 +510,7 @@ def _cmd_wikidata_ancestors(args: argparse.Namespace) -> int:
     # They are skipped and counted rather than picked.
     qids_for: dict[str, set[str]] = {}
     with open(pairs_file, encoding="utf-8") as handle:
+        handle = (ln.replace("wd:", "") for ln in handle)  # p2600-all.tsv may store wd:Qn (2026-11-29)
         for line in handle:
             parts = line.rstrip("\n").split("\t")
             if len(parts) != 2:

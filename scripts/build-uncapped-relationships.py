@@ -97,6 +97,7 @@ def identities():
             geni_to_qid.setdefault(g, set()).add(q)
     roster = collections.defaultdict(set)
     with open(P2600_ALL, encoding="utf-8", newline="") as fh:
+        fh = (ln.replace("wd:", "") for ln in fh)  # p2600-all.tsv may store wd:Qn (2026-11-29)
         for line in fh:
             parts = line.rstrip("\n").split(TAB)
             if len(parts) >= 2 and parts[0].startswith("Q"):

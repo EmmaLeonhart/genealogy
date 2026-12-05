@@ -60,6 +60,7 @@ def p2600_map():
     path = ROOT / "out" / "wikidata" / "p2600-all.tsv"
     if path.exists():
         with open(path, encoding="utf-8") as f:
+            f = (ln.replace("wd:", "") for ln in f)  # p2600-all.tsv may store wd:Qn (2026-11-29)
             for line in f:
                 parts = line.rstrip("\n").split("\t")
                 if len(parts) >= 2 and parts[1].isdigit():

@@ -7881,6 +7881,7 @@ def main():
     p2600_all = ROOT / "out" / "wikidata" / "p2600-all.tsv"
     if p2600_all.exists():
         with open(p2600_all, encoding="utf-8") as f:
+            f = (ln.replace("wd:", "") for ln in f)  # p2600-all.tsv may store wd:Qn (2026-11-29)
             for row in csv.reader(f, delimiter="\t"):
                 if len(row) >= 2 and row[0].startswith("Q") and row[1].strip().isdigit():
                     any_wikidata_item.setdefault(row[1].strip(), row[0])

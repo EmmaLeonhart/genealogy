@@ -73,6 +73,7 @@ def main():
                     q2g[row["qid"]].add(g.strip())
     roster = set(kind)
     with open(ROOT / "out" / "wikidata" / "p2600-all.tsv", encoding="utf-8") as f:
+        f = (ln.replace("wd:", "") for ln in f)  # p2600-all.tsv may store wd:Qn (2026-11-29)
         for row in csv.reader(f, delimiter="\t"):
             if len(row) >= 2 and row[0] in roster and row[1].strip().isdigit():
                 q2g[row[0]].add(row[1].strip())
@@ -124,6 +125,7 @@ def main():
     # ---- the correspondence for side (b) ---------------------------------------------
     held = dict(g2q)
     with open(ROOT / "out" / "wikidata" / "p2600-all.tsv", encoding="utf-8") as f:
+        f = (ln.replace("wd:", "") for ln in f)  # p2600-all.tsv may store wd:Qn (2026-11-29)
         for row in csv.reader(f, delimiter="\t"):
             if len(row) >= 2 and row[1].strip() in side_b and row[0].startswith("Q"):
                 held.setdefault(row[1].strip(), row[0])
