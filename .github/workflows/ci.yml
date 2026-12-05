@@ -100,7 +100,7 @@ jobs:
 
       - name: Fast lane
         env:
-          BOT_CONTACT: genealogy-pipeline/1.0
+          BOT_CONTACT: emma@order.life
           PYTHONPATH: src
         run: python -m pytest -m "not slow" -q --durations=15
 
@@ -162,7 +162,7 @@ jobs:
 
       - name: ${{ matrix.module }}
         env:
-          BOT_CONTACT: genealogy-pipeline/1.0
+          BOT_CONTACT: emma@order.life
           PYTHONPATH: src
         run: |
           ( while true; do

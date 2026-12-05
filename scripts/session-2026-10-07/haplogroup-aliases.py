@@ -7,7 +7,7 @@ ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "scripts"))
 from namemodel import HAPLOGROUP  # noqa: E402
 csv.field_size_limit(10 ** 8)
-UA = {"User-Agent": "genealogy-haplogroup-check/1.0 (genealogy-pipeline/1.0)"}
+UA = {"User-Agent": "genealogy-haplogroup-check/1.0 (emma@order.life)"}
 ids = set()
 for r in csv.DictReader(open(ROOT / "reports" / "display-names.csv", encoding="utf-8")):
     if any(HAPLOGROUP.search(r.get(f) or "") for f in ("givn", "surn", "nick", "nsfx", "marnm")):

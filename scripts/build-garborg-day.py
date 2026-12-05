@@ -1050,9 +1050,9 @@ def _manual_p2600_agent():
     try:
         sys.path.insert(0, str(ROOT / "scripts"))
         from bot_identity import agent
-        return agent() or "genealogy-pipeline/1.0"
+        return agent() or "emma@order.life"
     except Exception:                                                # noqa: BLE001
-        return "genealogy-pipeline/1.0"
+        return "emma@order.life"
 
 
 def manual_p2600_lines(priority_qids=(), subgraph=None, ring=None):

@@ -1,6 +1,6 @@
 """Check a batch of id and label lines (Q P "v" / Q Lxx "v") against live Wikidata."""
 import json, sys, time, urllib.error, urllib.parse, urllib.request
-UA = {"User-Agent": "genealogy-batch-verify/1.0 (genealogy-pipeline/1.0)"}
+UA = {"User-Agent": "genealogy-batch-verify/1.0 (emma@order.life)"}
 rows = [l.rstrip("\n").split("\t") for l in open(sys.argv[1], encoding="utf-8") if l.strip() and not l.startswith("#")]
 ids = sorted({r[0] for r in rows})
 E = {}

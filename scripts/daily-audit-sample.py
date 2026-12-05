@@ -11,7 +11,7 @@ Writes reports/daily-audit/<UTC date>.md and prints its path.
 """
 import argparse, datetime, json, os, random, re, time, urllib.error, urllib.parse, urllib.request
 
-UA = {"User-Agent": "genealogy-daily-audit/1.0 (genealogy-pipeline/1.0)"}
+UA = {"User-Agent": "genealogy-daily-audit/1.0 (emma@order.life)"}
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BATCH = os.path.join(ROOT, "reports", "wikidata-garborg-day-manual.txt")
 UNIVERSE = os.path.join(ROOT, "out", "wikidata", "edit-universe.json")

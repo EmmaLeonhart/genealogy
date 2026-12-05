@@ -1,7 +1,7 @@
 # For the account's contribs in a window: after each item creation, look at the back-reference claims
 # (claims on OTHER items made in the same batch right after) and see whether their value is the new item.
 import json, re, sys, urllib.request, urllib.parse, collections
-UA = "genealogy-session/1.0 (genealogy-pipeline/1.0)"
+UA = "genealogy-session/1.0 (emma@order.life)"
 start, end = sys.argv[1], sys.argv[2]
 cs, cont = [], {}
 while True:

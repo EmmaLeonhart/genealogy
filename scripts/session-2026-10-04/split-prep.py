@@ -4,7 +4,7 @@ batch can be written by hand from live data.  Usage: split-prep.py <n> [<n> ...]
 import csv, json, sys, time, urllib.parse, urllib.request
 from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
-UA = "genealogy-session/1.0 (genealogy-pipeline/1.0)"
+UA = "genealogy-session/1.0 (emma@order.life)"
 def api(**p):
     u = "https://www.wikidata.org/w/api.php?" + urllib.parse.urlencode({**p, "format": "json"})
     return json.load(urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": UA}), timeout=90))

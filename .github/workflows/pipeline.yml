@@ -220,7 +220,7 @@ jobs:
       - name: Refresh the P2600, P2889 and P497 rosters
         continue-on-error: true
         env:
-          BOT_CONTACT: genealogy-pipeline/1.0
+          BOT_CONTACT: emma@order.life
           PYTHONPATH: src
         run: |
           python scripts/refresh-p2600-all.py
@@ -270,7 +270,7 @@ jobs:
         continue-on-error: true
         env:
           PYTHONPATH: src
-          BOT_CONTACT: genealogy-pipeline/1.0
+          BOT_CONTACT: emma@order.life
         run: python scripts/refresh-reverted-labels.py
 
       # ⛔ **BEFORE THE COMPOSE, because the compose reads it.** A person this lists as colliding
@@ -293,7 +293,7 @@ jobs:
 
       - name: Ledger refresh and QuickStatements rebuild
         env:
-          BOT_CONTACT: genealogy-pipeline/1.0
+          BOT_CONTACT: emma@order.life
           PYTHONPATH: src
         run: |
           ( while true; do
@@ -341,7 +341,7 @@ jobs:
         if: ${{ !inputs.batch_only }}
         continue-on-error: true
         env:
-          BOT_CONTACT: genealogy-pipeline/1.0
+          BOT_CONTACT: emma@order.life
           PYTHONPATH: src
         run: |
           python scripts/build-regnal-ordinals.py
@@ -396,7 +396,7 @@ jobs:
         if: ${{ !inputs.batch_only }}
         continue-on-error: true
         env:
-          BOT_CONTACT: genealogy-pipeline/1.0
+          BOT_CONTACT: emma@order.life
           PYTHONPATH: src
         run: python scripts/build-parent-candidates.py
 
@@ -406,7 +406,7 @@ jobs:
         if: ${{ !inputs.batch_only }}
         continue-on-error: true
         env:
-          BOT_CONTACT: genealogy-pipeline/1.0
+          BOT_CONTACT: emma@order.life
           PYTHONPATH: src
         run: python scripts/build-family-candidates.py
 
@@ -420,7 +420,7 @@ jobs:
         if: ${{ !inputs.batch_only }}
         continue-on-error: true
         env:
-          BOT_CONTACT: genealogy-pipeline/1.0
+          BOT_CONTACT: emma@order.life
           PYTHONPATH: src
         run: python scripts/build-pick-one-candidates.py
 
@@ -498,7 +498,7 @@ jobs:
         continue-on-error: true
         env:
           PYTHONPATH: src
-          BOT_CONTACT: genealogy-pipeline/1.0
+          BOT_CONTACT: emma@order.life
         run: |
           python scripts/build-subject-named-as-backfill.py
           if [ -s reports/wikidata-subject-named-as-auto.qs ]; then
@@ -526,7 +526,7 @@ jobs:
         continue-on-error: true
         env:
           PYTHONPATH: src
-          BOT_CONTACT: genealogy-pipeline/1.0
+          BOT_CONTACT: emma@order.life
         run: |
           python scripts/build-relationship-sources-backfill.py
           if [ -s reports/wikidata-relationship-sources-auto.qs ]; then
@@ -555,7 +555,7 @@ jobs:
         continue-on-error: true
         env:
           PYTHONPATH: src
-          BOT_CONTACT: genealogy-pipeline/1.0
+          BOT_CONTACT: emma@order.life
         run: |
           python court-rank/generate_court_rank_quickstatements.py
           if [ -s reports/wikidata-court-rank.qs ]; then

@@ -1,5 +1,5 @@
 import csv, json, time, urllib.request, urllib.parse, collections, sys
-UA = "genealogy-session/1.0 (genealogy-pipeline/1.0)"
+UA = "genealogy-session/1.0 (emma@order.life)"
 rows = list(csv.DictReader(open(sys.argv[1], encoding="utf-8"), delimiter="\t"))
 ids = sorted({r[k] for r in rows for k in ("item", "wrong_value", "created_item")})
 ent = {}

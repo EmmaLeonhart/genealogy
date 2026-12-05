@@ -1,5 +1,5 @@
 import csv, json, time, urllib.request, urllib.parse, sys
-UA = "genealogy-session/1.0 (genealogy-pipeline/1.0)"
+UA = "genealogy-session/1.0 (emma@order.life)"
 ACC = "日巫女"
 rows = [(r['x'].rsplit('/',1)[1], r['m'].rsplit('/',1)[1]) for r in csv.DictReader(open(sys.argv[1], encoding='utf-8'))]
 def get(params):

@@ -6,7 +6,7 @@ Usage: python verify-qs.py reports/<batch>.qs
 """
 import json, sys, time, urllib.parse, urllib.request
 
-UA = {"User-Agent": "genealogy-batch-verify/1.0 (genealogy-pipeline/1.0)"}
+UA = {"User-Agent": "genealogy-batch-verify/1.0 (emma@order.life)"}
 
 
 def api(**p):

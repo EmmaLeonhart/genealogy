@@ -29,7 +29,7 @@ R.arab_names = lambda: {}   # the letter-by-letter reading is what each candidat
 ROOT = Path(__file__).resolve().parent.parent
 ITEMS = ROOT / "out" / "wikidata" / "name-items-in-store.tsv.gz"
 OUT = ROOT / "reports" / "arabic-name-words.tsv"
-UA = {"User-Agent": "genealogy arabic name words (genealogy-pipeline/1.0)"}
+UA = {"User-Agent": "genealogy arabic name words (emma@order.life)"}
 AR = re.compile("[؀-ۿ]")
 API = "https://www.wikidata.org/w/api.php?format=json&"
 

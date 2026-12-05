@@ -2,7 +2,7 @@
 import csv, json, time, urllib.request, urllib.parse, sys
 csv.field_size_limit(10**9)
 SP = "reports/session-2026-10-04"
-UA = "genealogy-session/1.0 (genealogy-pipeline/1.0)"
+UA = "genealogy-session/1.0 (emma@order.life)"
 pairs = {}
 for r in csv.DictReader(open('reports/zipper-only-links-on-wikidata.csv', encoding='utf-8')):
     pairs.setdefault((r['relative_geni'], r['relative_qid']), set()).add(f"{r['created_qid']} {r['property']}")

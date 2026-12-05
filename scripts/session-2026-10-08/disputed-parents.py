@@ -33,7 +33,7 @@ import qs_v1  # noqa: E402
 
 OUT = ROOT / "reports" / "session-2026-10-08" / "disputed-parents-2026-10-08-DRAFT-not-run.qs"
 LIST = ROOT / "reports" / "session-2026-10-08" / "disputed-parents-2026-10-08.tsv"
-UA = {"User-Agent": "genealogy-check/1.0 (genealogy-pipeline/1.0)"}
+UA = {"User-Agent": "genealogy-check/1.0 (emma@order.life)"}
 DISPUTED = "\tP1480\tQ18912752"
 #: Read one by one and refused, with the reason.
 SKIP = {"9KM9-392": "Anders Kruckow in the mother slot, no sex on the record: a FamilySearch entry error",

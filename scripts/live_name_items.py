@@ -185,7 +185,7 @@ def _get(params, agent):
             _last_request = time.monotonic()
 
 
-def existing_item(token, usage, agent="genimerge name reuse (genealogy-pipeline/1.0)"):
+def existing_item(token, usage, agent="genimerge name reuse (emma@order.life)"):
     """The QID of an existing name item for `(token, usage)`, or `''`.
 
     Returns `''` both when nothing exists and when SEVERAL qualifying items do — an ambiguity

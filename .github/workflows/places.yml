@@ -47,7 +47,7 @@ jobs:
         timeout-minutes: 75
         continue-on-error: true
         env:
-          BOT_CONTACT: genealogy-pipeline/1.0
+          BOT_CONTACT: emma@order.life
         run: python scripts/resolve-places.py --budget "${{ inputs.budget || '80' }}"
 
       # Occupations the same way (P106), on the same clock and the same save-as-it-goes.
@@ -55,7 +55,7 @@ jobs:
         timeout-minutes: 40
         continue-on-error: true
         env:
-          BOT_CONTACT: genealogy-pipeline/1.0
+          BOT_CONTACT: emma@order.life
         run: python scripts/resolve-places.py --occupations --budget 60
 
       - name: Commit and push

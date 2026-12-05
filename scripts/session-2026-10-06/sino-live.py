@@ -3,7 +3,7 @@ and of the unlabelled family-name items it created on 2026-10-04. Writes reports
 import csv, json, sys, time, urllib.request
 from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
-UA = {"User-Agent": "genealogy-sinosphere-check/1.0 (genealogy-pipeline/1.0)"}
+UA = {"User-Agent": "genealogy-sinosphere-check/1.0 (emma@order.life)"}
 
 def entities(ids):
     out = {}

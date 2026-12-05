@@ -145,7 +145,7 @@ jobs:
       - name: Rebuild
         id: rebuild
         env:
-          BOT_CONTACT: genealogy-pipeline/1.0
+          BOT_CONTACT: emma@order.life
           PYTHONPATH: src
         run: |
           ( while true; do
@@ -217,7 +217,7 @@ jobs:
         continue-on-error: true
         env:
           PYTHONPATH: src
-          BOT_CONTACT: genealogy-pipeline/1.0
+          BOT_CONTACT: emma@order.life
         run: |
           before=$(wc -l < out/wikidata/p2600-all.tsv 2>/dev/null || echo 0)
           python scripts/refresh-p2600-all.py

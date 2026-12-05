@@ -8,7 +8,7 @@ import collections, csv, json, re, sys, time, urllib.parse, urllib.request
 from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 OUT = ROOT / "reports" / "cjk-name-item-audit-2026-10-08.tsv"
-UA = {"User-Agent": "genealogy-check/1.0 (genealogy-pipeline/1.0)"}
+UA = {"User-Agent": "genealogy-check/1.0 (emma@order.life)"}
 USER = "日巫女"
 KIND = {"Q101352": "family", "Q202444": "given", "Q12308941": "given", "Q11879590": "given", "Q3409032": "given",
         "Q110874": "patronymic", "Q130444148": "patronymic", "Q130444179": "patronymic",

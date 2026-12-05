@@ -31,7 +31,7 @@ import urllib.request
 
 API = "https://www.wikidata.org/w/api.php"
 ACCOUNT = "日巫女"
-AGENT = "genimerge pipeline gate (genealogy-pipeline/1.0)"
+AGENT = "genimerge pipeline gate (emma@order.life)"
 
 
 def hours_since_last_edit():

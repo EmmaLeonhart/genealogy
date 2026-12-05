@@ -4,7 +4,7 @@ its comment line (if any) through the blank line that ends it. Writes <batch>-he
 <batch>-held-out.tsv next to the input.
 Usage: python scripts/hold-live-creations.py reports/wikidata-garborg-day-manual.txt"""
 import json, re, sys, time, urllib.parse, urllib.request
-UA = {"User-Agent": "genealogy-batch-precheck/1.0 (genealogy-pipeline/1.0)"}
+UA = {"User-Agent": "genealogy-batch-precheck/1.0 (emma@order.life)"}
 src = sys.argv[1]
 # The batch stores wd:Qn (every stored Q carries its namespace): read bare. The -held.txt written below is what is
 # pasted into QuickStatements, the sending step, so it stays bare.

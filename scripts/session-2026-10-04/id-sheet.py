@@ -2,7 +2,7 @@
 # It decides nothing: every verdict is read by the session from this sheet.
 import csv, json, sys, time, urllib.request, urllib.parse
 csv.field_size_limit(10**9)
-UA = "genealogy-session/1.0 (genealogy-pipeline/1.0)"
+UA = "genealogy-session/1.0 (emma@order.life)"
 prop = sys.argv[1]                      # P2600 or P2889
 rows = [r for r in csv.DictReader(open("reports/id-claims-added-since-2026-09-28.tsv", encoding="utf-8"), delimiter="\t")
         if r["property"] == prop]

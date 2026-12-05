@@ -33,7 +33,7 @@ from bot_identity import agent as _bot_agent  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 ACCOUNT = "日巫女"
-UA = {"User-Agent": _bot_agent() or "genealogy-pipeline/1.0"}
+UA = {"User-Agent": _bot_agent() or "emma@order.life"}
 BATCH_TAG = re.compile(r"#temporary_batch_(\d+)")
 HEADER = re.compile(r"^# ▶ (RANDOM INDIVIDUALS|THE RING): (?:all )?(\d+)")
 
