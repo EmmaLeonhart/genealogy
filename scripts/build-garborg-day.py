@@ -2022,6 +2022,7 @@ def _composed_en_labels(our_items, live_labels):
     ours = set(our_items.values()) if isinstance(our_items, dict) else set(our_items)
     out = []
     with open(COMPOSED_LABELS_OUT, encoding="utf-8", newline="") as fh:
+        fh = (fh_ln[3:] if fh_ln.startswith("wd:Q") else fh_ln for fh_ln in fh)  # composed-labels.tsv stores wd:Qn in its first column (2026-11-29)
         for r in csv.DictReader(fh, delimiter="\t"):
             q, lang, composed = r["qid"], r["lang"], r["composed"]
             if (lang in COMPOSED_LANGS_LIVE and composed and not r["live"] and q in ours
@@ -2068,7 +2069,7 @@ def write_composed_labels():
     with open(COMPOSED_LABELS_OUT, "w", encoding="utf-8", newline="") as fh:
         w = csv.DictWriter(fh, fieldnames=["qid", "lang", "composed", "live"], delimiter="	")
         w.writeheader()
-        w.writerows(rows)
+        w.writerows({**r, "qid": "wd:" + r["qid"]} for r in rows)   # wd:Qn: every stored Q carries its namespace (2026-11-29)
     print(f"composed labels: {people:,} people with name statements; composable " +
           ", ".join(f"{l} {done[l]:,}" for l in COMPOSED_LANGS) +
           f" -> {COMPOSED_LABELS_OUT.relative_to(ROOT)}")

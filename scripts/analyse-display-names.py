@@ -149,7 +149,7 @@ def main() -> int:
             writer.writerow(
                 [
                     geni_id,
-                    rows[0]["qid"],
+                    ("wd:" + rows[0]["qid"]) if str(rows[0]["qid"])[:1] == "Q" else rows[0]["qid"],  # wd:Qn: every stored Q carries its namespace (2026-11-29)
                     label,
                     len(latin),
                     latin[0],

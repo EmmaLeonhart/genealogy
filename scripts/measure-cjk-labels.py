@@ -71,7 +71,7 @@ def main() -> int:
                 have_cjk[code] += 1
         if cjk_named or "ja" in labels or "zh" in labels:
             out.append([
-                geni_id, qid,
+                geni_id, ("wd:" + qid) if str(qid)[:1] == "Q" else qid,  # wd:Qn: every stored Q carries its namespace (2026-11-29)
                 by_id[geni_id]["cjk_names"],
                 (labels.get("ja") or {}).get("value", ""),
                 (labels.get("zh") or {}).get("value", ""),

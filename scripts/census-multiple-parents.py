@@ -164,7 +164,9 @@ def main():
                 continue
             w = csv.DictWriter(f, fieldnames=list(rows[0]), delimiter="\t")
             w.writeheader()
-            w.writerows(rows)
+            # wd:Qn in qid and in each of a ;-list of parent items # wd:Qn: every stored Q carries its namespace (2026-11-29)
+            wd = lambda v: ";".join(("wd:" + t) if t[:1] == "Q" and t[1:].isdigit() else t for t in str(v).split(";"))
+            w.writerows({k: (wd(v) if k in ("qid", "parents", "theirs") else v) for k, v in r.items()} for r in rows)
         print(f"wrote {path.relative_to(ROOT)}: {len(rows):,} rows")
 
     def by_slot(rows):
