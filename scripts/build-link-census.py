@@ -70,6 +70,11 @@ def main() -> int:
     check = crosscheck.cross_check(tree, linked, claims)
     print(f"{len(check.findings):,} comparisons over {check.people_checked:,} people", flush=True)
 
+    # Every stored Q carries its namespace (Emma, 2026-11-29, the inochi-no-michikyo rework item): items are
+    # written wd:Qn, token by token in a list; the free-text detail column is left as it is.
+    def _wd(v):
+        return __import__("re").sub(r"(?<![\w:])(Q\d+)(?!\w)", r"wd:\g<1>", str(v or ""))
+
     OUT_FINDINGS.parent.mkdir(parents=True, exist_ok=True)
     verdicts: Counter[str] = Counter()
     by_prop: Counter[tuple[str, str]] = Counter()
@@ -83,7 +88,7 @@ def main() -> int:
             verdicts[f.verdict] += 1
             by_prop[(f.prop, f.verdict)] += 1
             writer.writerow(
-                [f.geni_id, f.qid, f.person, f.prop, label, f.verdict, f.ours, f.theirs, f.detail]
+                [f.geni_id, _wd(f.qid), f.person, f.prop, label, f.verdict, _wd(f.ours), _wd(f.theirs), f.detail]
             )
 
     balances = crosscheck.link_balances(check)
@@ -91,7 +96,7 @@ def main() -> int:
         writer = csv.writer(handle)
         writer.writerow(["geni_id", "qid", "person", "agrees", "conflicts", "comparable", "margin"])
         for b in balances:
-            writer.writerow([b.geni_id, b.qid, b.person, b.agrees, b.conflicts, b.comparable, b.margin])
+            writer.writerow([b.geni_id, _wd(b.qid), b.person, b.agrees, b.conflicts, b.comparable, b.margin])
 
     suspects = crosscheck.suspect_links(check)
     print()
