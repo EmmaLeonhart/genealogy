@@ -2,8 +2,8 @@
 Gothic labels wikidata project thing on my github and set up the genealogy repo to drip feed in 30 gothic labels every
 run from it").
 
-Source: `data/gothic-labels/got_names.tsv`, the nine `output/quickstatements/got_names_*.txt` batches of
-EmmaLeonhart/wikidata-gothic-script-labels (commit c006a35; that repo is private, so CI cannot check it out). Each
+Source: the nine `output/quickstatements/got_names_*.txt` batches of EmmaLeonhart/wikidata-gothic-script-labels,
+merged into this repo as the subtree `wikidata-gothic-script-labels/`. Each
 batch line gives a person, family name or given name a Gothic-script label in place of the English name copied into
 `got` by a 2020s bulk copy, plus a `mul` label where one is missing. None of those batches had been submitted.
 
@@ -53,14 +53,18 @@ def keep_other(lang, cur):
 # Two drips, both from EmmaLeonhart/wikidata-gothic-script-labels: `gothic` (Emma, 2026-12-05: "drip feed in 30
 # gothic labels every run") and `other` (Emma, 2026-12-05: "From the same repo drip feed in 30 other
 # underrepresented language labels": its Toki Pona people, and its Old Church Slavonic and Tatar mass-copy repairs).
+# The batches are read straight from the subtree (Emma, 2026-12-05: "merge in the gothic labels with subtree into
+# genealogy.order.life"). It stores bare Qs, as its own repo does; they are namespaced wd: as they are read.
+QS = REPO / "wikidata-gothic-script-labels" / "output" / "quickstatements"
+
 SETS = {
-    "gothic": dict(source=REPO / "data" / "gothic-labels" / "got_names.tsv", name="Gothic-script labels",
+    "gothic": dict(source=sorted(QS.glob("got_names_*.txt")), name="Gothic-script labels",
                    cursor=REPO / "reports" / "gothic-labels-cursor.txt",
                    out=REPO / "reports" / "wikidata-gothic-labels.txt",
                    log=REPO / "reports" / "gothic-labels-emitted.tsv",
                    langs=("got",), extra=("mul",), keep=keep_gothic,
                    note="A live label already in Gothic script was left alone."),
-    "other": dict(source=REPO / "data" / "other-labels" / "labels.tsv", name="Toki Pona, Old Church Slavonic and Tatar labels",
+    "other": dict(source=[f for pre in ("tok_people", "cu_masscopy", "tt_masscopy") for f in sorted(QS.glob(pre + "_*.txt"))], name="Toki Pona, Old Church Slavonic and Tatar labels",
                   cursor=REPO / "reports" / "other-labels-cursor.txt",
                   out=REPO / "reports" / "wikidata-other-labels.txt",
                   log=REPO / "reports" / "other-labels-emitted.tsv",
@@ -94,14 +98,16 @@ def own_lines(own, live):
     return out
 
 
-def items(path=SOURCE):
-    """[(qid, {lang: label})] in file order, one entry per item."""
+def items(paths=SOURCE):
+    """[(wd:qid, {lang: label})] in file order (the files in the order given), one entry per item."""
     order, by = [], {}
-    for line in path.read_text(encoding="utf-8").splitlines():
+    lines = [ln for p in ([paths] if isinstance(paths, Path) else paths) for ln in p.read_text(encoding="utf-8").splitlines()]
+    for line in lines:
         parts = line.split("\t")
         if len(parts) != 3 or not parts[1].startswith("L"):
             continue
         qid, lang, val = parts[0], parts[1][1:], parts[2].strip().strip('"')
+        qid = qid if qid.startswith("wd:") else "wd:" + qid
         if qid not in by:
             by[qid] = {}
             order.append(qid)
@@ -173,7 +179,7 @@ def main(which="gothic") -> int:
     lines = own_lines(own, live) + lines
     today = datetime.date.today().isoformat()
     head = [f"# {cfg['name']}, {today}: items {done + 1}-{done + looked} of {len(all_items)}",
-            f"# from {cfg['source'].relative_to(REPO).as_posix()} (EmmaLeonhart/wikidata-gothic-script-labels).",
+            f"# from {QS.relative_to(REPO).as_posix()} (the wikidata-gothic-script-labels subtree).",
             f"# Paste into QuickStatements, stripping wd: first. {cfg['note']}", ""]
     cfg["out"].write_text("\n".join(head + lines) + "\n", encoding="utf-8", newline="\n")
     with cfg["log"].open("a", encoding="utf-8", newline="\n") as fh:
