@@ -105,7 +105,8 @@ def main() -> None:
     with OUT_CSV.open("w", encoding="utf-8", newline="") as fh:
         w = csv.DictWriter(fh, fieldnames=list(rows[0].keys()))
         w.writeheader()
-        w.writerows(rows)
+        # wd:Qn: every stored Q carries its namespace (2026-11-29)
+        w.writerows({**r, "qid": ("wd:" + r["qid"]) if str(r["qid"])[:1] == "Q" else r["qid"]} for r in rows)
 
     per_lang = {l: [r for r in rows if l in r["missing"].split()] for l in TARGETS}
     total_uses = sum(bearers.values())

@@ -136,7 +136,8 @@ def render_patronymic_review():
     if not PATRONYMIC_AUDIT.exists():
         print("no %s; patronymic review not built" % PATRONYMIC_AUDIT.name)
         return
-    rows = [r for r in csv.DictReader(io.open(PATRONYMIC_AUDIT, encoding="utf-8"))
+    # patronymic-audit.csv stores wd:Qn (2026-11-29); the links below are built on the bare id
+    rows = [r for r in csv.DictReader(ln.replace(",wd:Q", ",Q") for ln in io.open(PATRONYMIC_AUDIT, encoding="utf-8"))
             if r["source"] == "live" and r["verdict"] in REVIEW_VERDICTS]
     wd = "https://www.wikidata.org/wiki/"
     body = "".join(

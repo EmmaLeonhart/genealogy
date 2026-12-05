@@ -124,6 +124,7 @@ def main():
     existing_rows, existing_tokens = [], set()
     if OUT.exists():
         with io.open(OUT, encoding="utf-8", newline="") as fh:
+            fh = (( ln[3:] if ln.startswith("wd:Q") else ln).replace("\twd:Q", "\tQ").replace(",wd:Q", ",Q").replace(";wd:Q", ";Q").replace("|wd:Q", "|Q") for ln in fh)  # name-resolved-by-sex.csv stores wd:Qn (2026-11-29)
             for row in csv.reader(fh):
                 if row and row[0] != "geni_id":
                     existing_rows.append(row)
@@ -175,7 +176,8 @@ def main():
     with io.open(OUT, "w", encoding="utf-8", newline="") as fh:
         writer = csv.writer(fh)
         writer.writerow(["geni_id", "token", "sex", "qid", "verdict"])
-        writer.writerows(rows)
+        # wd:Qn in the qid column: every stored Q carries its namespace (2026-11-29)
+        writer.writerows(list(r[:3]) + [("wd:" + r[3]) if str(r[3])[:1] == "Q" else r[3]] + list(r[4:]) for r in rows)
 
     print(f"wrote {OUT}")
     print(f"  {added} new bearer-token pairs over {len(wanted)} tokens")
