@@ -181,7 +181,7 @@ def main() -> int:
         elif r["verdict"].startswith("ambiguous"):
             ambiguous.setdefault(r["name"], set()).add(r["kind"])
     patro_items = {}
-    for r in csv.DictReader(PATRONYMICS.open(encoding="utf-8", newline="")):
+    for r in csv.DictReader(ln.replace("wd:Q", "Q") for ln in PATRONYMICS.open(encoding="utf-8", newline="")):  # stored wd:Qn (2026-11-29)
         for key in (r["label"], r["native_label"]):
             if key:
                 patro_items[key.lower()] = r["qid"]
