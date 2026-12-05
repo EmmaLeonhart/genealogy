@@ -15,7 +15,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 UA = {"User-Agent": "genealogy-review/1.0 (emma)"}
-GENI = {r["qid"]: r["geni_id"] for r in csv.DictReader(open(ROOT / "reports" / "geni-drift-versions-2026-10-08.csv",
+GENI = {r["qid"]: r["geni_id"] for r in csv.DictReader((ln[3:] if ln.startswith("wd:Q") else ln) for ln in open(ROOT / "reports" / "geni-drift-versions-2026-10-08.csv",
                                                             encoding="utf-8"))}
 # qid: (remove that Geni id?, FamilySearch ids, patronymic items, mul aliases)
 SPEC = {

@@ -33,7 +33,7 @@ def lab(e):
 
 
 def main():
-    rows = list(csv.DictReader(open(ROOT / "reports" / "geni-drift-versions-2026-10-08.csv", encoding="utf-8")))
+    rows = list(csv.DictReader(ln[3:] if ln.startswith("wd:Q") else ln for ln in open(ROOT / "reports" / "geni-drift-versions-2026-10-08.csv", encoding="utf-8")))
     ents = {}
     for i in range(0, len(rows), 50):
         ents.update(get([r["qid"] for r in rows[i:i + 50]], "labels|claims"))
@@ -51,7 +51,14 @@ def main():
         by_fs.setdefault(rec["fs_id"], k)
     nm = lambda k: ((people.get(k) or {}).get("names") or [("", "")])[0][0].replace("/", "").strip() if k else ""
     with open(OUT, "w", encoding="utf-8", newline="") as f:
-        w = csv.writer(f, lineterminator="\n")
+        _w = csv.writer(f, lineterminator="\n")
+        class w:  # wd:Qn in the first column, the qid: every stored Q carries its namespace (2026-11-29)
+            @staticmethod
+            def writerow(row):
+                row = list(row)
+                if row and str(row[0])[:1] == "Q" and str(row[0])[1:].isdigit():
+                    row[0] = "wd:" + row[0]
+                _w.writerow(row)
         w.writerow(["qid", "label_live", "p22_live", "p25_live", "label_at_creation", "geni_history",
                     "fs_id", "fs_name", "fs_dates", "fs_father", "fs_mother"])
         for r in rows:

@@ -42,7 +42,14 @@ def main():
                 names[r["geni_id"]][d] = r["label_mul"] or r["label_en"]
         print(d, sum(1 for g in ids if d in names[g]), "of", len(ids), flush=True)
     with open(OUT, "w", encoding="utf-8", newline="") as f:
-        w = csv.writer(f, lineterminator="\n")
+        _w = csv.writer(f, lineterminator="\n")
+        class w:  # wd:Qn in the first column, the qid: every stored Q carries its namespace (2026-11-29)
+            @staticmethod
+            def writerow(row):
+                row = list(row)
+                if row and str(row[0])[:1] == "Q" and str(row[0])[1:].isdigit():
+                    row[0] = "wd:" + row[0]
+                _w.writerow(row)
         w.writerow(["qid", "geni_id", "kind", "created", "label_at_creation", "first_changed", "history"])
         for r in sorted(rows, key=lambda r: r["qid"]):
             g = r["geni_id"]
