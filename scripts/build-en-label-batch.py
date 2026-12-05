@@ -69,6 +69,7 @@ def main():
 
     src = {}
     with io.open(LINKED, encoding="utf-8", newline="") as fh:
+        fh = (( ln[3:] if ln.startswith("wd:Q") else ln).replace("\twd:Q", "\tQ").replace(",wd:Q", ",Q").replace(";wd:Q", ";Q").replace("|wd:Q", "|Q") for ln in fh)  # linked-english-labels.csv stores wd:Qn (2026-11-29)
         for r in csv.DictReader(fh):
             if r["geni_id"] in need and r["label_en"].strip():
                 src[r["geni_id"]] = (r["label_en"].strip(), "wikidata's own English label")

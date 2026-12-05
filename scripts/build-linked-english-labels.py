@@ -77,7 +77,8 @@ def main() -> int:
     with OUT.open("w", encoding="utf-8", newline="") as fh:
         w = csv.writer(fh)
         w.writerow(["geni_id", "qid", "label_en"])
-        w.writerows(rows)
+        # wd:Qn: every stored Q carries its namespace (2026-11-29)
+        w.writerows([r[0], ("wd:" + r[1]) if str(r[1])[:1] == "Q" else r[1]] + list(r[2:]) for r in rows)
     print(f"  of those, Wikidata has an English label for: {len(rows):,}")
     print(f"wrote {OUT}")
     for g, q, v in rows[:10]:
