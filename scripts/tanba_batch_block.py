@@ -20,12 +20,12 @@ def tanba_blocked_qids() -> set[str]:
         if isinstance(data, dict):
             for vals in data.values():
                 for v in vals if isinstance(vals, list) else [vals]:
-                    s = str(v)
+                    s = str(v).removeprefix("wd:")  # stored wd:Qn (2026-11-29)
                     if s.startswith("Q"):
                         out.add(s)
         elif isinstance(data, list):
             for v in data:
-                s = v if isinstance(v, str) else str((v or {}).get("qid", ""))
+                s = (v if isinstance(v, str) else str((v or {}).get("qid", ""))).removeprefix("wd:")
                 if s.startswith("Q"):
                     out.add(s)
     pairs = ROOT / "reports" / "tanba-p2600-pairs.tsv"
