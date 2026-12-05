@@ -188,6 +188,7 @@ def universe():
     allowed = uni | ring
     out = {}
     with LEDGER.open(encoding="utf-8", newline="") as fh:
+        fh = (( ln[3:] if ln.startswith("wd:Q") else ln).replace("\twd:Q", "\tQ").replace(",wd:Q", ",Q").replace(";wd:Q", ";Q").replace("|wd:Q", "|Q") for ln in fh)  # garborg-qids.tsv stores wd:Qn (2026-11-29)
         for row in csv.DictReader(fh, delimiter=TAB):
             q, g = (row.get("qid") or "").strip(), (row.get("geni_id") or "").strip()
             if q.startswith("Q") and g and (not allowed or q in allowed):

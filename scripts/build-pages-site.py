@@ -240,6 +240,7 @@ def build_people():
     rep = ROOT / "reports"
     ledger = {}
     for r in _read_csv(rep / "garborg-qids.tsv", delimiter="\t"):
+        r = {**r, "qid": (r.get("qid") or "").removeprefix("wd:")}  # garborg-qids.tsv stores wd:Qn in its qid column (2026-11-29)
         if (r.get("qid") or "").startswith("Q") and r.get("geni_id"):
             ledger.setdefault(r["geni_id"], (r["qid"], r.get("label") or r["qid"]))
     if not ledger:

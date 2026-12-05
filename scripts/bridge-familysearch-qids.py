@@ -100,6 +100,7 @@ def geni_by_qid() -> dict[str, str]:
     ledger = ROOT / "reports" / "garborg-qids.tsv"
     if ledger.exists():
         with open(ledger, encoding="utf-8") as fh:
+            fh = (( ln[3:] if ln.startswith("wd:Q") else ln).replace("\twd:Q", "\tQ").replace(",wd:Q", ",Q").replace(";wd:Q", ";Q").replace("|wd:Q", "|Q") for ln in fh)  # garborg-qids.tsv stores wd:Qn (2026-11-29)
             for row in csv.DictReader(fh, delimiter="\t"):
                 q = (row.get("qid") or "").strip()
                 g = (row.get("geni_id") or "").strip()

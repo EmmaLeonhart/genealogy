@@ -10,7 +10,7 @@ def api(**p):
     return json.load(urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": UA}), timeout=90))
 o = json.load(open(ROOT / "reports/session-2026-10-04/zipper-pairs-behind-wikidata-links.json", encoding="utf-8"))
 led = {}
-for r in csv.DictReader(open(ROOT / "reports/garborg-qids.tsv", encoding="utf-8"), delimiter="\t"):
+for r in csv.DictReader((ln.replace("\twd:Q", "\tQ") for ln in open(ROOT / "reports/garborg-qids.tsv", encoding="utf-8")), delimiter="\t"):
     led.setdefault(r["geni_id"], []).append(r["qid"])
 ns = [int(a) for a in sys.argv[1:]]
 ids = set()

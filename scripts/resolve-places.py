@@ -216,6 +216,7 @@ def resolve_occupation(name):
 def occupations_main(budget):
     import gzip
     with open(ROOT / "reports" / "garborg-qids.tsv", encoding="utf-8") as f:
+        f = (( ln[3:] if ln.startswith("wd:Q") else ln).replace("\twd:Q", "\tQ").replace(",wd:Q", ",Q").replace(";wd:Q", ";Q").replace("|wd:Q", "|Q") for ln in f)  # garborg-qids.tsv stores wd:Qn (2026-11-29)
         ours = {r["geni_id"] for r in csv.DictReader(f, delimiter="\t") if r.get("qid")}
     facts = ROOT / "reports" / "derived-facts.csv"
     fh = (open(facts, encoding="utf-8", newline="") if facts.exists()
@@ -263,6 +264,7 @@ def main() -> int:
         return occupations_main(args.budget)
     csv.field_size_limit(1 << 30)
     with open(ROOT / "reports" / "garborg-qids.tsv", encoding="utf-8") as f:
+        f = (( ln[3:] if ln.startswith("wd:Q") else ln).replace("\twd:Q", "\tQ").replace(",wd:Q", ",Q").replace(";wd:Q", ";Q").replace("|wd:Q", "|Q") for ln in f)  # garborg-qids.tsv stores wd:Qn (2026-11-29)
         ours = {r["geni_id"] for r in csv.DictReader(f, delimiter="\t") if r.get("qid")}
     uses = collections.Counter()
     with open(ROOT / "reports" / "derived-places.csv", encoding="utf-8") as f:

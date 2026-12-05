@@ -182,7 +182,7 @@ def _every_item_the_batch_reasons_about():
     except Exception as exc:                                        # noqa: BLE001
         print(f"WARNING: could not read ledger() ({exc}); falling back to the TSV",
               file=sys.stderr)
-    return {r["qid"] for r in csv.DictReader(open(LEDGER, encoding="utf-8"), delimiter="\t")
+    return {r["qid"] for r in csv.DictReader((ln.replace("\twd:Q", "\tQ") for ln in open(LEDGER, encoding="utf-8")), delimiter="\t")
             if (r.get("qid") or "").startswith("Q")}
 
 

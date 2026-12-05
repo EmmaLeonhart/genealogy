@@ -31,7 +31,7 @@ def main():
     # `garborg-qids.tsv` (our items, kept current by the pipeline) first; the roster `p2600-all.tsv` was last
     # committed 2026-09-30 and misses everything created since (the Aido family among them).
     geni_of = collections.defaultdict(list)
-    for r in csv.DictReader(open(ROOT / "reports/garborg-qids.tsv", encoding="utf-8"), delimiter="\t"):
+    for r in csv.DictReader((ln.replace("\twd:Q", "\tQ") for ln in open(ROOT / "reports/garborg-qids.tsv", encoding="utf-8")), delimiter="\t"):
         if r["qid"] in labels and r["geni_id"] not in geni_of[r["qid"]]:
             geni_of[r["qid"]].append(r["geni_id"])
     with open(ROOT / "out/wikidata/p2600-all.tsv", encoding="utf-8") as f:

@@ -104,6 +104,7 @@ def known_qids():
     """
     out = set()
     with open(LEDGER, encoding="utf-8") as f:
+        f = (( ln[3:] if ln.startswith("wd:Q") else ln).replace("\twd:Q", "\tQ").replace(",wd:Q", ",Q").replace(";wd:Q", ";Q").replace("|wd:Q", "|Q") for ln in f)  # garborg-qids.tsv stores wd:Qn (2026-11-29)
         out |= {row["qid"] for row in csv.DictReader(f, delimiter="	")}
     import sys as _sys
     _sys.path.insert(0, str(REPO / "src"))
@@ -552,6 +553,7 @@ def test_a_redacted_person_is_created_and_described_not_left_unlabelled():
 def test_the_ledger_and_the_batch_do_not_both_claim_a_person():
     """Somebody with a QID must not be created again."""
     with open(LEDGER, encoding="utf-8") as f:
+        f = (( ln[3:] if ln.startswith("wd:Q") else ln).replace("\twd:Q", "\tQ").replace(",wd:Q", ",Q").replace(";wd:Q", ";Q").replace("|wd:Q", "|Q") for ln in f)  # garborg-qids.tsv stores wd:Qn (2026-11-29)
         have = {row["geni_id"] for row in csv.DictReader(f, delimiter="\t")}
     created = set(re.findall(r'^LAST\tP2600\t"(\d+)"', BATCH.read_text(encoding="utf-8"),
                              re.M))
@@ -714,6 +716,7 @@ def test_no_existing_item_is_left_without_a_parent_link_it_should_have():
         pytest.skip("no live-state file")
     text = BATCH.read_text(encoding="utf-8")
     with open(LEDGER, encoding="utf-8") as f:
+        f = (( ln[3:] if ln.startswith("wd:Q") else ln).replace("\twd:Q", "\tQ").replace(",wd:Q", ",Q").replace(";wd:Q", ";Q").replace("|wd:Q", "|Q") for ln in f)  # garborg-qids.tsv stores wd:Qn (2026-11-29)
         ledger = {row["geni_id"]: row["qid"] for row in csv.DictReader(f, delimiter="	")}
 
     # Anyone the batch links as a child of a ledger person must end up with P22 or P25.

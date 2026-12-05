@@ -222,6 +222,7 @@ def ledger():
     out = {}
     path = ROOT / "reports" / "garborg-qids.tsv"
     with open(path, encoding="utf-8") as f:
+        f = (( ln[3:] if ln.startswith("wd:Q") else ln).replace("\twd:Q", "\tQ").replace(",wd:Q", ",Q").replace(";wd:Q", ";Q").replace("|wd:Q", "|Q") for ln in f)  # garborg-qids.tsv stores wd:Qn (2026-11-29)
         for row in csv.DictReader(f, delimiter="	"):
             if (row.get("qid") or "").startswith("Q") and (row.get("geni_id") or "").isdigit():
                 out[row["geni_id"]] = row["qid"]

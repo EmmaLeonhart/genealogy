@@ -59,6 +59,7 @@ def main() -> int:
     ledger_path = REPO_ROOT / "reports" / "garborg-qids.tsv"
     if ledger_path.exists():
         with open(ledger_path, encoding="utf-8", newline="") as handle:
+            handle = (( ln[3:] if ln.startswith("wd:Q") else ln).replace("\twd:Q", "\tQ").replace(",wd:Q", ",Q").replace(";wd:Q", ";Q").replace("|wd:Q", "|Q") for ln in handle)  # garborg-qids.tsv stores wd:Qn (2026-11-29)
             for row in csv.DictReader(handle, delimiter="\t"):
                 gid, qid = (row.get("geni_id") or "").strip(), (row.get("qid") or "").strip()
                 if gid and qid:

@@ -249,6 +249,7 @@ def ledger():
     """
     out = {}
     with open(ROOT / "reports" / "garborg-qids.tsv", encoding="utf-8") as f:
+        f = (( ln[3:] if ln.startswith("wd:Q") else ln).replace("\twd:Q", "\tQ").replace(",wd:Q", ",Q").replace(";wd:Q", ";Q").replace("|wd:Q", "|Q") for ln in f)  # garborg-qids.tsv stores wd:Qn (2026-11-29)
         for row in csv.DictReader(f, delimiter="\t"):
             out[row["geni_id"]] = row["qid"]
 
@@ -2888,7 +2889,7 @@ def _geni_relative_names(qids):
     geni_of = {}
     ledger = ROOT / "reports" / "garborg-qids.tsv"
     if ledger.exists():
-        for row in csv.DictReader(ledger.open(encoding="utf-8"), delimiter="\t"):
+        for row in csv.DictReader((ln.replace("\twd:Q", "\tQ") for ln in ledger.open(encoding="utf-8")), delimiter="\t"):  # garborg-qids.tsv stores wd:Qn in its qid column (2026-11-29)
             if row.get("qid") in qids and row.get("geni_id"):
                 geni_of.setdefault(row["geni_id"], row["qid"])
     fam = ROOT / "reports" / "derived-family.csv"
@@ -3026,7 +3027,7 @@ def _label_corrections(our_items, labels, table, state, fields=None,
     live = {}
     ledger = ROOT / "reports" / "garborg-qids.tsv"
     if ledger.exists():
-        for row in csv.DictReader(ledger.open(encoding="utf-8"), delimiter="	"):
+        for row in csv.DictReader((ln.replace("\twd:Q", "\tQ") for ln in ledger.open(encoding="utf-8")), delimiter="	"):  # garborg-qids.tsv stores wd:Qn in its qid column (2026-11-29)
             lab = (row.get("label") or "").strip()
             if row.get("qid") and lab:
                 live[row["qid"]] = lab
@@ -8833,6 +8834,7 @@ def main():
     # The items this account CREATED, as against existing items it only gave a Geni id: the
     # ledger's note says `(P2600 added to an existing item)` for the second kind.
     with open(ROOT / "reports" / "garborg-qids.tsv", encoding="utf-8") as _f:
+        _f = (( ln[3:] if ln.startswith("wd:Q") else ln).replace("\twd:Q", "\tQ").replace(",wd:Q", ",Q").replace(";wd:Q", ";Q").replace("|wd:Q", "|Q") for ln in _f)  # garborg-qids.tsv stores wd:Qn (2026-11-29)
         _created_by_us = {r["qid"] for r in csv.DictReader(_f, delimiter="\t")
                           if r.get("qid") and "existing item" not in (r.get("note") or "")}
     suppressed = read_suppressed()
@@ -9331,6 +9333,7 @@ def main():
     from labels import UNNAMED_MARKER
     _created_on = {}
     with open(ROOT / "reports" / "garborg-qids.tsv", encoding="utf-8", newline="") as fh:
+        fh = (( ln[3:] if ln.startswith("wd:Q") else ln).replace("\twd:Q", "\tQ").replace(",wd:Q", ",Q").replace(";wd:Q", ";Q").replace("|wd:Q", "|Q") for ln in fh)  # garborg-qids.tsv stores wd:Qn (2026-11-29)
         for r in csv.DictReader(fh, delimiter="\t"):
             if (r.get("created") or "")[:4].isdigit():
                 _created_on[r["qid"]] = r["created"][:10]

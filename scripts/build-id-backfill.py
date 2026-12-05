@@ -118,6 +118,7 @@ def guard():
     blocked = set(tanba_batch_block.tanba_blocked_qids()) | set(wikidata_lockout.NEVER_EDIT)
     entry_points = set()
     with open(LEDGER, encoding="utf-8", newline="") as fh:
+        fh = (( ln[3:] if ln.startswith("wd:Q") else ln).replace("\twd:Q", "\tQ").replace(",wd:Q", ",Q").replace(";wd:Q", ";Q").replace("|wd:Q", "|Q") for ln in fh)  # garborg-qids.tsv stores wd:Qn (2026-11-29)
         for row in csv.DictReader(fh, delimiter=TAB):
             if (row.get("note") or "").startswith("entry point"):
                 entry_points.add((row.get("qid") or "").strip())
@@ -261,6 +262,7 @@ def main() -> int:
 
     ledger = []
     with open(LEDGER, encoding="utf-8", newline="") as fh:
+        fh = (( ln[3:] if ln.startswith("wd:Q") else ln).replace("\twd:Q", "\tQ").replace(",wd:Q", ",Q").replace(";wd:Q", ";Q").replace("|wd:Q", "|Q") for ln in fh)  # garborg-qids.tsv stores wd:Qn (2026-11-29)
         for row in csv.DictReader(fh, delimiter=TAB):
             q, g = (row.get("qid") or "").strip(), (row.get("geni_id") or "").strip()
             if q.startswith("Q") and g.isdigit():

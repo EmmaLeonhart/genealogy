@@ -22,7 +22,7 @@ def main():
             if r["kind"] in KINDS]
     ids = {r["geni_id"] for r in rows}
     created = {}
-    for r in csv.DictReader(open(ROOT / "reports" / "garborg-qids.tsv", encoding="utf-8"), delimiter="\t"):
+    for r in csv.DictReader((ln.replace("\twd:Q", "\tQ") for ln in open(ROOT / "reports" / "garborg-qids.tsv", encoding="utf-8")), delimiter="\t"):  # stored wd:Qn (2026-11-29)
         if r["geni_id"] in ids:
             created[r["geni_id"]] = (r["created"], r["label"])
     log = subprocess.run(["git", "log", "--format=%h %ad", "--date=short", "--", "reports/derived-labels.csv.gz"],

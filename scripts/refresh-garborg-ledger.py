@@ -240,6 +240,7 @@ def main():
     previous = {}
     if LEDGER.exists():
         with open(LEDGER, encoding="utf-8") as f:
+            f = (( ln[3:] if ln.startswith("wd:Q") else ln).replace("\twd:Q", "\tQ").replace(",wd:Q", ",Q").replace(";wd:Q", ";Q").replace("|wd:Q", "|Q") for ln in f)  # garborg-qids.tsv stores wd:Qn (2026-11-29)
             for row in csv.DictReader(f, delimiter="\t"):
                 previous[row["geni_id"]] = row
 
@@ -420,7 +421,8 @@ def main():
         w.writeheader()
         for g in sorted(rows):
             r = rows[g]
-            w.writerow({k: r.get(k, "") for k in
+            # wd:Qn in the qid column: every stored Q carries its namespace (2026-11-29)
+            w.writerow({k: (("wd:" + r["qid"]) if str(r.get("qid") or "")[:1] == "Q" else r.get("qid", "")) if k == "qid" else r.get(k, "") for k in
                         ("geni_id", "qid", "label", "created", "note")})
 
     print(f"\n{len(added)} added to the ledger:")

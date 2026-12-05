@@ -35,7 +35,7 @@ REL = ("P22", "P25", "P26", "P40", "P3373")
 
 def main():
     ledger = {}
-    for r in csv.DictReader(io.open(LEDGER, encoding="utf-8"), delimiter="\t"):
+    for r in csv.DictReader((ln.replace("\twd:Q", "\tQ") for ln in io.open(LEDGER, encoding="utf-8")), delimiter="\t"):  # garborg-qids.tsv stores wd:Qn in its qid column (2026-11-29)
         if r.get("qid"):
             ledger[r["qid"]] = r
 

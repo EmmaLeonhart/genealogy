@@ -126,8 +126,8 @@ def main():
               file=sys.stderr)
         return 1
     con = sqlite3.connect(str(INDEX))
-    ledger = list(csv.DictReader(open(ROOT / "reports" / "garborg-qids.tsv",
-                                      encoding="utf-8"), delimiter="\t"))
+    ledger = list(csv.DictReader((ln.replace("\twd:Q", "\tQ") for ln in open(ROOT / "reports" / "garborg-qids.tsv",
+                                      encoding="utf-8")), delimiter="\t"))
 
     labels, facts = {}, {}
     ids = {r["geni_id"] for r in ledger}

@@ -208,6 +208,7 @@ def main():
     items_path = Path(args.items)
     ledger = {}
     with open(args.roster, encoding="utf-8") as f:
+        f = (( ln[3:] if ln.startswith("wd:Q") else ln).replace("\twd:Q", "\tQ").replace(",wd:Q", ",Q").replace(";wd:Q", ";Q").replace("|wd:Q", "|Q") for ln in f)  # garborg-qids.tsv stores wd:Qn (2026-11-29)
         for row in csv.DictReader(f, delimiter="\t"):
             qid = (row.get("qid") or "").strip()
             if not qid.startswith("Q"):

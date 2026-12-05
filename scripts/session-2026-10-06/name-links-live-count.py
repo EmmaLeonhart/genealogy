@@ -13,7 +13,7 @@ UA = {"User-Agent": "genealogy-audit (https://github.com/EmmaLeonhart/genealogy)
       "Accept": "application/sparql-results+json"}
 PROP = {"given": "P735", "family": "P734", "patronymic": "P5056"}
 
-ours = {r["qid"] for r in csv.DictReader(open(ROOT / "reports/garborg-qids.tsv", encoding="utf-8"), delimiter="\t")}
+ours = {r["qid"] for r in csv.DictReader((ln.replace("\twd:Q", "\tQ") for ln in open(ROOT / "reports/garborg-qids.tsv", encoding="utf-8")), delimiter="\t")}
 wrong = list(csv.DictReader(open(ROOT / "reports/name-links-wrong-script-2026-10-06.tsv", encoding="utf-8"), delimiter="\t"))
 pairs = sorted({(PROP[r["usage"]], r["linked_qid"], r["token"]) for r in wrong})
 

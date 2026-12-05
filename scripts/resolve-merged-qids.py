@@ -54,7 +54,7 @@ def main() -> int:
     if not ua:
         sys.exit("no contact address: set BOT_CONTACT or create .bot-contact")
 
-    rows = list(csv.DictReader(LEDGER.open(encoding="utf-8"), delimiter="\t"))
+    rows = list(csv.DictReader((ln.replace("\twd:Q", "\tQ") for ln in LEDGER.open(encoding="utf-8")), delimiter="\t"))  # garborg-qids.tsv stores wd:Qn in its qid column (2026-11-29)
     qids = sorted({r["qid"] for r in rows if r.get("qid", "").startswith("Q")})
     print(f"{len(rows)} ledger rows, {len(qids)} distinct QIDs")
 
@@ -96,7 +96,8 @@ def main() -> int:
         with LEDGER.open("w", encoding="utf-8", newline="") as f:
             w = csv.DictWriter(f, fieldnames=list(rows[0].keys()), delimiter="\t")
             w.writeheader()
-            w.writerows(rows)
+            w.writerows({**r, "qid": ("wd:" + r["qid"]) if str(r.get("qid") or "")[:1] == "Q" else r.get("qid", "")}
+                        for r in rows)   # wd:Qn: every stored Q carries its namespace (2026-11-29)
         print(f"\nrewrote {LEDGER.relative_to(ROOT)}: {n} rows repointed at the merge target")
     elif redirect:
         print("\n(dry run -- pass --write to repoint the ledger)")
