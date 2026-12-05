@@ -130,7 +130,7 @@ for r in roster:
 with open('reports/izumo-geni-candidates.tsv', 'w', encoding='utf-8', newline='') as f:
     w = csv.writer(f, delimiter='\t')
     w.writerow(['regnal', 'roster_name', 'qid', 'lineage', 'geni_id', 'geni_name', 'status'])
-    w.writerows(rows)
+    w.writerows(r[:2] + (('wd:' + r[2]) if str(r[2])[:1] == 'Q' else r[2],) + tuple(r[3:]) for r in rows)  # wd:Qn (2026-11-29)
 print()
 for k, v in stats.most_common(): print(f'  {v:>4}  {k}')
 print('\nwrote reports/izumo-geni-candidates.tsv')

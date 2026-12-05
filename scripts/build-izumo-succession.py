@@ -104,7 +104,7 @@ def line_of(row):
 
 
 def main():
-    rows = list(csv.DictReader(open(ROSTER, encoding="utf-8"), delimiter="\t"))
+    rows = list(csv.DictReader((ln.replace("wd:Q", "Q") for ln in open(ROSTER, encoding="utf-8")), delimiter="\t"))
     seats = {}
     for r in rows:
         s = r["succession"].strip()

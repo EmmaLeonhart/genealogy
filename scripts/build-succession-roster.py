@@ -163,6 +163,7 @@ def main():
                 corpus.append((r["geni_id"], lab, [t.casefold() for t in lab.split()]))
 
     with io.open(CANDIDATES, encoding="utf-8", newline="") as fh:
+        fh = (( ln[3:] if ln.startswith("wd:Q") else ln).replace("\twd:Q", "\tQ").replace(",wd:Q", ",Q").replace(";wd:Q", ";Q").replace("|wd:Q", "|Q") for ln in fh)  # izumo-geni-candidates.tsv stores wd:Qn (2026-11-29)
         for r in csv.DictReader(fh, delimiter="	"):
             succ = (r.get("regnal") or "").strip()
             if not succ.isdigit():
