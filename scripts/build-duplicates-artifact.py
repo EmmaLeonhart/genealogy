@@ -207,8 +207,8 @@ BLURB = {
 
 def main():
     disp, years = load_names()
-    verdicts = list(csv.DictReader(open(ROOT / "reports" / "multi-p2600-verdicts.tsv",
-                                        encoding="utf-8"), delimiter="\t"))
+    verdicts = list(csv.DictReader((ln[3:] if ln.startswith("wd:Q") else ln for ln in open(ROOT / "reports" / "multi-p2600-verdicts.tsv",
+                                        encoding="utf-8")), delimiter="\t"))
     by = collections.defaultdict(list)
     for r in verdicts:
         by[r["verdict"]].append(r)

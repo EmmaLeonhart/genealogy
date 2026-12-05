@@ -79,7 +79,7 @@ def main():
     targets = list(csv.DictReader((ln[3:] if ln.startswith("wd:Q") else ln for ln in open(ROOT / "reports" / "multi-p2600-targets.tsv",
                                        encoding="utf-8")), delimiter="\t"))
     judged = {r["qid"] for r in csv.DictReader(
-        open(ROOT / "reports" / "multi-p2600-verdicts.tsv", encoding="utf-8"), delimiter="\t")}
+        (ln[3:] if ln.startswith("wd:Q") else ln for ln in open(ROOT / "reports" / "multi-p2600-verdicts.tsv", encoding="utf-8")), delimiter="\t")}
     todo = [r for r in targets if r["qid"] not in judged]
     print(f"{len(targets)} targets, {len(judged)} already opened, {len(todo)} to triage")
 
@@ -137,7 +137,7 @@ def main():
     with open(dest, "w", encoding="utf-8", newline="") as f:
         w = csv.DictWriter(f, fieldnames=list(rows[0]), delimiter="\t")
         w.writeheader()
-        w.writerows(rows)
+        w.writerows({**r, "qid": ("wd:" + r["qid"]) if str(r.get("qid") or "")[:1] == "Q" else r.get("qid")} for r in rows)  # wd:Qn (2026-11-29)
 
     print(f"\nwrote {dest.relative_to(ROOT)}  -- A QUEUE ORDER, NOT A VERDICT\n")
     tally = collections.Counter(r["signal"] for r in rows)
