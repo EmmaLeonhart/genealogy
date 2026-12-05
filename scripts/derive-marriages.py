@@ -141,7 +141,9 @@ def main() -> int:
     with open(OUT_CSV, "w", encoding="utf-8", newline="") as handle:
         writer = csv.writer(handle)
         writer.writerow(columns)
-        writer.writerows(rows)
+        # wd:Qn in the two qid columns: every stored Q carries its namespace (2026-11-29)
+        qcols = {columns.index(c) for c in ("husband_qid", "wife_qid") if c in columns}
+        writer.writerows([("wd:" + v) if i in qcols and str(v)[:1] == "Q" else v for i, v in enumerate(r)] for r in rows)
 
     # Counted from the end, not by position: the date columns grew from 4 to 8
     # when `DATE_FIELDS` became canonical, and a fixed index silently read the
