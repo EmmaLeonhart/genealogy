@@ -119,7 +119,9 @@ def main():
     with open(R / "multi-p2600-tree-shapes.tsv", "w", encoding="utf-8", newline="") as f:
         w = csv.DictWriter(f, fieldnames=list(rows[0]), delimiter="\t")
         w.writeheader()
-        w.writerows(sorted(rows, key=lambda r: (r["shape"], r["qid"])))
+        # wd:Qn: every stored Q carries its namespace (2026-11-29); sorted on the bare qid
+        w.writerows({**r, "qid": ("wd:" + r["qid"]) if str(r["qid"])[:1] == "Q" else r["qid"]}
+                    for r in sorted(rows, key=lambda r: (r["shape"], r["qid"])))
 
     total = sum(tally.values())
     print(f"\n{total:,} items classified from our own tree, no page opened:\n")
