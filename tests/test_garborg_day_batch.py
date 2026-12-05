@@ -195,7 +195,7 @@ def known_name_items():
     resolved = REPO / "reports" / "ambiguous-names-resolved.tsv"
     if resolved.exists():
         with open(resolved, encoding="utf-8") as f:
-            out |= {(row.get("qid") or "").strip()
+            out |= {(row.get("qid") or "").strip().removeprefix("wd:")  # stored wd:Qn (2026-11-29)
                     for row in csv.DictReader(f, delimiter="\t")}
     return out - {""}
 

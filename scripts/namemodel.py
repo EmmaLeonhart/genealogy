@@ -2548,7 +2548,7 @@ def load_plan(path: Path | None = None) -> dict:
     if resolved.exists():
         with open(resolved, encoding="utf-8") as f:
             for row in csv.DictReader(f, delimiter="\t"):
-                qid = (row.get("qid") or "").strip()
+                qid = (row.get("qid") or "").strip().removeprefix("wd:")  # stored wd:Qn (2026-11-29)
                 if qid:
                     out[(row["token"], "given")] = (qid, "link (ambiguity resolved)")
 

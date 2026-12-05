@@ -1765,9 +1765,9 @@ def _cjk_priority_qids(our_items):
     named = ROOT / CJK_PRIORITY_FILE
     if named.exists():
         with open(named, encoding="utf-8", newline="") as fh:
-            out |= {(row.get("qid") or "").strip()
+            out |= {(row.get("qid") or "").strip().removeprefix("wd:")  # stored wd:Qn (2026-11-29)
                     for row in csv.DictReader(fh, delimiter="\t")
-                    if (row.get("qid") or "").strip().startswith("Q")}
+                    if (row.get("qid") or "").strip().removeprefix("wd:").startswith("Q")}
     path = ROOT / CJK_PRIORITY_PATH
     if path.exists():
         ids = set(re.findall(r"geni:(\d+)", path.read_text(encoding="utf-8")))

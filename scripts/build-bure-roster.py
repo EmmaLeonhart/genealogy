@@ -83,7 +83,7 @@ def main():
         with open(p, encoding="utf-8") as f:
             for row in csv.DictReader(f, delimiter="\t"):
                 if row["geni_id"].strip().isdigit():
-                    q2g[row["qid"]].add(row["geni_id"].strip())
+                    q2g[row["qid"].removeprefix("wd:")].add(row["geni_id"].strip())  # stored wd:Qn (2026-11-29)
 
     owner = collections.defaultdict(set)
     for q, gs in q2g.items():

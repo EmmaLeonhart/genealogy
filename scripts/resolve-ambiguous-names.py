@@ -116,7 +116,7 @@ def main():
     with open(dest, "w", encoding="utf-8", newline="") as f:
         w = csv.writer(f, delimiter="\t")
         w.writerow(["token", "bearer_sex", "qid", "candidates", "why"])
-        w.writerows(out)
+        w.writerows([("wd:" + v) if i == 2 and str(v)[:1] == "Q" else v for i, v in enumerate(r)] for r in out)  # wd:Qn (2026-11-29)
 
     got = sum(1 for r in out if r[2])
     print(f"wrote {dest.relative_to(ROOT)}: {got} of {len(out)} resolved\n")
