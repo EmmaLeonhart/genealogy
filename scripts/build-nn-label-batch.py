@@ -595,7 +595,8 @@ def main() -> int:
         writer.writerow(["qid", "geni_id", "sex", "relation", "via_qid",
                          "via_name", "languages_holding_nn", "languages_changed",
                          "mul_needed"])
-        writer.writerows(out_rows)
+        # wd:Qn: every stored Q carries its namespace (2026-11-29)
+        writer.writerows([("wd:" + v) if i in (0, 4) and str(v)[:1] == "Q" and str(v)[1:].isdigit() else v for i, v in enumerate(r)] for r in out_rows)
 
     print(f"\nwrote {OUT_JSON} ({len(edits):,} edits) and {OUT_CSV}")
     print(f"  {preserved:,} move NN into `mul`; the rest already had it there")

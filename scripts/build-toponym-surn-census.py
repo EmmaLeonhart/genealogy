@@ -180,7 +180,8 @@ def main() -> int:
                 "signal", "own_places", "qid", "wikidata_has_P734", "wikidata_has_P735",
             ]
         )
-        writer.writerows(rows)
+        # wd:Qn: every stored Q carries its namespace (2026-11-29)
+        writer.writerows([("wd:" + v) if i in (7,) and str(v)[:1] == "Q" and str(v)[1:].isdigit() else v for i, v in enumerate(r)] for r in rows)
 
     print(f"wrote {OUTPUT} — {len(rows):,} rows")
     print()
