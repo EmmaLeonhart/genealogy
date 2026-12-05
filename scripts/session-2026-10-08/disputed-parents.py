@@ -223,7 +223,7 @@ def main():
     with open(LIST, "w", encoding="utf-8", newline="") as fh:
         w = csv.writer(fh, delimiter="\t", lineterminator="\n")
         w.writerow(["removed_fs", "removed_from", "child_item", "child_fs", "prop", "status"])
-        w.writerows(rows)
+        w.writerows([r[0]] + [("wd:" + x) if str(x)[:1] == "Q" else x for x in r[1:3]] + list(r[3:]) for r in rows)  # wd:Qn: every stored Q carries its namespace (2026-11-29)
     print(f"{len(removed)} removed ids; {len(pairs)} parent-of-live-child pairs; {len(chosen)} candidates; "
           f"{made} in the batch")
 

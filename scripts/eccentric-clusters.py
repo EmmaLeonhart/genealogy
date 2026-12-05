@@ -233,7 +233,7 @@ def main() -> int:
             })
             for dist, lab, _q, gid in named:
                 members.append((cut, rank, gid, dist, lab,
-                                " ".join(p2600.get(gid, ()))))
+                                " ".join("wd:" + q for q in p2600.get(gid, ()))))  # wd:Qn: every stored Q carries its namespace (2026-11-29)
 
     # **A blank name is TWO different things and the report must say which.** The 174-person
     # cluster at cut 100 came out `(no label)` for every member, and they are Geni's redacted
