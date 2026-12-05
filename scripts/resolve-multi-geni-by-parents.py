@@ -230,6 +230,7 @@ def main():
     multi = collections.defaultdict(set)
     dropped_inferred = 0
     with open(ROOT / "reports" / "correspondence-shapes.tsv", encoding="utf-8") as f:
+        f = (( ln[3:] if ln.startswith("wd:Q") else ln).replace("\twd:Q", "\tQ").replace(",wd:Q", ",Q").replace(";wd:Q", ";Q").replace("|wd:Q", "|Q") for ln in f)  # correspondence-shapes.tsv stores wd:Qn (2026-11-29)
         for r in csv.DictReader(f, delimiter="\t"):
             if not r["kind"].startswith("one item"):
                 continue

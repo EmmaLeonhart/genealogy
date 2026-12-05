@@ -116,7 +116,9 @@ def main():
     with open(dest, "w", encoding="utf-8", newline="") as f:
         w = csv.DictWriter(f, fieldnames=list(rows[0]), delimiter="\t")
         w.writeheader()
-        w.writerows(rows)
+        # wd:Qn in qid and component_qids, token by token: every stored Q carries its namespace (2026-11-29)
+        wd = lambda v: ";".join(("wd:" + t) if t[:1] == "Q" else t for t in str(v).split(";")) if v else v
+        w.writerows({**r, "qid": wd(r["qid"]), "component_qids": wd(r["component_qids"])} for r in rows)
 
     total = sum(shapes.values())
     clean = shapes.get("1x1", 0)
