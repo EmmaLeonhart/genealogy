@@ -649,6 +649,23 @@ def card_id(case):
     return case.get("qid") or case.get("id") or "?"
 
 
+def stored_form(x):
+    """The deck as stored in its JSON file: wd:Qn in every `qid` field and in the `id` of a `kind: qid` entry (every
+    stored Q carries its namespace, 2026-11-29). The page embeds the bare deck, so its Wikidata links are unchanged;
+    a label that falls back to an item's id is display text and stays bare."""
+    if isinstance(x, list):
+        return [stored_form(v) for v in x]
+    if not isinstance(x, dict):
+        return x
+    out = {}
+    for k, v in x.items():
+        if isinstance(v, str) and v[:1] == "Q" and v[1:].isdigit() and (k == "qid" or (k == "id" and x.get("kind") == "qid")):
+            out[k] = "wd:" + v
+        else:
+            out[k] = stored_form(v)
+    return out
+
+
 def render(cases, html_path, json_path, title, sub, key):
     """Write the deck JSON and the rendered page. Returns the cases that reached the deck.
 
@@ -663,7 +680,7 @@ def render(cases, html_path, json_path, title, sub, key):
         print("%d CJK case(s) held out of the deck, per your ruling of 2026-09-07: %s"
               % (len(held), ", ".join(card_id(c) for c in held[:8])), file=sys.stderr)
     json_path.parent.mkdir(parents=True, exist_ok=True)
-    json.dump(deck, io.open(json_path, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    json.dump(stored_form(deck), io.open(json_path, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     if not TEMPLATE.exists():
         sys.exit("no template at %s" % TEMPLATE)
     html = TEMPLATE.read_text(encoding="utf-8")
