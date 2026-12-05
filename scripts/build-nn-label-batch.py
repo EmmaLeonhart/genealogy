@@ -331,7 +331,7 @@ def known_given_name(row, labels):
     return ""
 
 def main() -> int:
-    rows = list(csv.DictReader(SOURCE.open(encoding="utf-8", newline="")))
+    rows = list(csv.DictReader((ln[3:] if ln.startswith("wd:Q") else ln for ln in SOURCE.open(encoding="utf-8", newline=""))))  # stored wd:Qn (2026-11-29)
     qids = [r["qid"] for r in rows]
     print(f"{len(qids):,} items labelled NN", flush=True)
 

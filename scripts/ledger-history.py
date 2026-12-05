@@ -58,6 +58,7 @@ def previous():
         return {}, None
     seen = collections.defaultdict(dict)
     with io.open(HISTORY, encoding="utf-8", newline="") as fh:
+        fh = (( ln[3:] if ln.startswith("wd:Q") else ln).replace("\twd:Q", "\tQ").replace(",wd:Q", ",Q").replace(";wd:Q", ";Q").replace("|wd:Q", "|Q") for ln in fh)  # ledger-history.tsv stores wd:Qn (2026-11-29)
         for r in csv.DictReader(fh, delimiter="\t"):
             seen[r["seen"]][r["geni_id"]] = r["qid"]
     if not seen:
@@ -81,7 +82,7 @@ def main():
         if fresh:
             w.writeheader()
         for r in current:
-            w.writerow({"seen": today, "geni_id": r["geni_id"], "qid": r["qid"],
+            w.writerow({"seen": today, "geni_id": r["geni_id"], "qid": "wd:" + r["qid"],   # wd:Qn (2026-11-29)
                         "label": r.get("label", ""), "note": r.get("note", "")})
 
     print(f"snapshot {today}: {len(current)} pairs written to {HISTORY}")
