@@ -177,7 +177,7 @@ def main() -> int:
     with OUT_BRIDGE.open("w", encoding="utf-8", newline="") as fh:
         w = csv.DictWriter(fh, fieldnames=list(rows[0]))
         w.writeheader()
-        w.writerows(rows)
+        w.writerows({**r, "qid": ("wd:" + r["qid"]) if str(r.get("qid") or "")[:1] == "Q" else r.get("qid")} for r in rows)  # wd:Qn: every stored Q carries its namespace (2026-11-29)
     print(f"wrote {OUT_BRIDGE} ({len(rows):,} people named by a path)")
 
     missing = [r for r in rows if not r["held"]]

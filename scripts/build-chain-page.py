@@ -40,8 +40,8 @@ WD = "https://www.wikidata.org/wiki/"
 
 
 def load():
-    route = list(csv.DictReader(open(ROOT / "reports" / "charlemagne-route.csv",
-                                     encoding="utf-8")))
+    route = list(csv.DictReader(ln.replace("wd:Q", "Q") for ln in open(ROOT / "reports" / "charlemagne-route.csv",
+                                     encoding="utf-8")))  # stored wd:Qn (2026-11-29)
     txt = (ROOT / "paths" / "isolate-geni-aadne-eivindson-garborg-1851-1924.tsv"
            ).read_text(encoding="utf-8")
     chain = []

@@ -58,8 +58,8 @@ ROOT = Path(__file__).resolve().parent.parent
 
 
 def main():
-    route = list(csv.DictReader(open(ROOT / "reports" / "charlemagne-route.csv",
-                                     encoding="utf-8")))
+    route = list(csv.DictReader(ln.replace("wd:Q", "Q") for ln in open(ROOT / "reports" / "charlemagne-route.csv",
+                                     encoding="utf-8")))  # stored wd:Qn (2026-11-29)
     absent = [r for r in route if r["action"] == "create"]
     print(f"{len(route)} steps on the route, {len(absent)} marked absent")
 
