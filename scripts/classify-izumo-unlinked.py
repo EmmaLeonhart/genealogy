@@ -164,7 +164,8 @@ def main():
     with open(out, 'w', encoding='utf-8', newline='') as f:
         w = csv.writer(f, delimiter='\t')
         w.writerow(['qid', 'lineage', 'roster_name', 'verdict', 'p31', 'wikidata_label'])
-        w.writerows(out_rows)
+        import re as _re  # wd:Qn: every stored Q carries its namespace (2026-11-29)
+        w.writerows([_re.sub(r"(?<![\w:])(Q\d+)(?!\w)", r"wd:\1", str(c)) if i in (0, 4) else c for i, c in enumerate(r)] for r in out_rows)
     print(f'\nwrote {out.relative_to(ROOT)}')
 
 

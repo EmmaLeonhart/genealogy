@@ -227,7 +227,7 @@ def name_check():
               newline=NL) as fh:
         fh.write(TAB.join(("qid", "property", "value", "source_name", "item_names")) + NL)
         for row in dropped:
-            fh.write(TAB.join(row) + NL)
+            fh.write(TAB.join([("wd:" + row[0]) if str(row[0])[:1] == "Q" else row[0]] + list(row[1:])) + NL)  # wd:Qn: every stored Q carries its namespace (2026-11-29)
     for k, v in sorted(counts.items()):
         print(f"   dropped, {k}: {v:,}")
     print(f"{sum(1 for l in keep if l.startswith('Q')):,} lines left in {OUT.relative_to(REPO)}")

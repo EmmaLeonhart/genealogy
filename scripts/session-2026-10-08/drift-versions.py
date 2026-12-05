@@ -18,7 +18,7 @@ OUT = ROOT / "reports" / "geni-drift-versions-2026-10-08.csv"
 
 
 def main():
-    rows = [r for r in csv.DictReader(open(ROOT / "reports" / "geni-identity-drift.csv", encoding="utf-8"))
+    rows = [r for r in csv.DictReader((ln[3:] if ln.startswith("wd:Q") else ln) for ln in open(ROOT / "reports" / "geni-identity-drift.csv", encoding="utf-8"))
             if r["kind"] in KINDS]
     ids = {r["geni_id"] for r in rows}
     created = {}

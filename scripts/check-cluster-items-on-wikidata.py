@@ -253,7 +253,9 @@ def main() -> int:
                            extrasaction="ignore")
         w.writeheader()
         # Total sort key: a person can appear once per cut, and the Geni id is the primary key.
-        w.writerows(sorted(found, key=lambda r: (r["cut"], r["rank"], r["geni_id"])))
+        import re as _re  # wd:Qn: every stored Q carries its namespace (2026-11-29)
+        w.writerows({**r, **{k: _re.sub(r"(?<![\w:])(Q\d+)(?!\w)", r"wd:\1", str(r.get(k) or "")) for k in ("qid", "instance_of")}}
+                    for r in sorted(found, key=lambda r: (r["cut"], r["rank"], r["geni_id"])))
     os.replace(tmp, OUT)
     humans = sum(1 for r in found if r.get("instance_of_human") == "yes")
     print(f"wrote {OUT.relative_to(ROOT)}: {len(found)} candidates, {humans} are humans")

@@ -137,7 +137,7 @@ def main():
         w = csv.DictWriter(f, fieldnames=["qid", "live", "why"], delimiter="\t",
                            lineterminator="\n")
         w.writeheader()
-        w.writerows(held)
+        w.writerows({**r, "qid": ("wd:" + r["qid"]) if str(r.get("qid") or "")[:1] == "Q" else r.get("qid")} for r in held)  # wd:Qn: every stored Q carries its namespace (2026-11-29)
     os.replace(tmp, HELD)
 
     print(f"wrote {DEST.relative_to(ROOT)}: {people} people, "

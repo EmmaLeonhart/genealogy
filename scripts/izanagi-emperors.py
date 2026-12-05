@@ -49,6 +49,6 @@ with open(out, "w", encoding="utf-8", newline="\n") as f:
         hits = [p for n, ps in names.items() for p in ps
                 if label and label in n.replace(" ", "") and "後" + label not in n.replace(" ", "")]
         found += bool(hits)
-        f.write(f"{r['qid']}\t{r['label']}\t{label}\t{r['geni_ids']}\t"
+        f.write(f"wd:{r['qid']}\t{r['label']}\t{label}\t{r['geni_ids']}\t"
                 f"{';'.join(fs.get(p, '') for p in hits)}\t{len(hits)}\n")
 print(f"{found} of {len(roster)} roster emperors in {RM.name}; wrote {out}")
