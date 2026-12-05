@@ -27,7 +27,7 @@ fs = dict(db.execute("SELECT rmID, fsID FROM FamilySearchTable WHERE LinkType=0"
 for pid, g, s in db.execute("SELECT OwnerID, Given, Surname FROM NameTable WHERE IsPrimary=1"):
     names[" ".join(x for x in ((g or "").strip(), (s or "").strip()) if x)].append(pid)
 
-roster = list(csv.DictReader(open(ROOT / "reports" / "japanese-emperors.tsv", encoding="utf-8"), delimiter="\t"))
+roster = list(csv.DictReader((ln[3:] if ln.startswith("wd:Q") else ln for ln in open(ROOT / "reports" / "japanese-emperors.tsv", encoding="utf-8")), delimiter="\t"))
 ja = {}
 qids = [r["qid"] for r in roster]
 for i in range(0, len(qids), 50):

@@ -356,7 +356,7 @@ def main():
         n = 0
         with roster.open(encoding="utf-8", newline="") as fh:
             for row in csv.DictReader(fh, delimiter=delim):
-                qid = (row.get("qid") or "").strip()
+                qid = (row.get("qid") or "").strip().removeprefix("wd:")  # the rosters store wd:Qn (2026-11-29)
                 if not qid.startswith("Q"):
                     continue
                 raw = (row.get("geni_ids") or row.get("geni_id") or row.get("geni") or "")

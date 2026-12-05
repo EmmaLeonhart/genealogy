@@ -145,7 +145,7 @@ def main() -> None:
                 else:
                     geni, source = "", ""
                 counts[source or "none"] += 1
-                writer.writerow([qid, entry["label"], geni, source, position])
+                writer.writerow(["wd:" + qid, entry["label"], geni, source, ("wd:" + position) if str(position)[:1] == "Q" else position])  # wd:Qn (2026-11-29)
 
         held = len(people) - counts["none"]
         print(
