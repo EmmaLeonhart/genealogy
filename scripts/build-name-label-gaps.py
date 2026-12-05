@@ -47,6 +47,7 @@ OUT_MD = REPO / "reports" / "name-label-gaps.md"
 def _language_rows(folder):
     for path in sorted(folder.glob("name-item-languages-*.csv")):
         with path.open(encoding="utf-8", newline="") as fh:
+            fh = (( ln[3:] if ln.startswith("wd:Q") else ln).replace("\twd:Q", "\tQ").replace(",wd:Q", ",Q").replace(";wd:Q", ";Q").replace("|wd:Q", "|Q").replace(',"wd:Q', ',"Q') for ln in fh)  # the name-item-languages shard stores wd:Qn (2026-11-29)
             yield from csv.DictReader(fh)
 
 #: The label ladder, 2026-08-18: `mul`, then `en`, then `ja`, then `zh`, then the

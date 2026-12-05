@@ -60,7 +60,7 @@ SHARD_COUNT = 16
 
 def shard_of(qid) -> int:
     """Which shard `qid` belongs in. A pure function of the qid, by construction."""
-    text = str(qid)
+    text = str(qid).removeprefix("wd:")   # stored wd:Qn (2026-11-29)
     try:
         n = int(text[1:])
     except (TypeError, ValueError):
@@ -91,6 +91,7 @@ def read_rows():
         if not path.exists():
             continue
         with path.open(encoding="utf-8", newline="") as fh:
+            fh = (( ln[3:] if ln.startswith("wd:Q") else ln).replace("\twd:Q", "\tQ").replace(",wd:Q", ",Q").replace(";wd:Q", ";Q").replace("|wd:Q", "|Q").replace(',"wd:Q', ',"Q') for ln in fh)  # the name-item-languages shard stores wd:Qn (2026-11-29)
             yield from csv.DictReader(fh)
 
 
@@ -131,7 +132,7 @@ def sort_shards(header) -> None:
 def _sort_key(row):
     """Numeric on the qid. `casefold` alone is not a total order and neither is string
     sort on `Q10` against `Q9` -- `CLAUDE.md` § *SORTING MUST BE DETERMINISTIC*."""
-    qid = row[0]
+    qid = row[0].removeprefix("wd:")   # stored wd:Qn (2026-11-29)
     try:
         return (0, int(qid[1:]), "")
     except (TypeError, ValueError):
@@ -212,7 +213,8 @@ def main() -> None:
                             for lang, cell in zip(LANGS, cells):
                                 if cell:
                                     per_class_have[cls][lang] += 1
-                    writer.writerow([qid, classes] + cells)
+                    # wd:Qn for the item and its classes: every stored Q carries its namespace (2026-11-29)
+                    writer.writerow(["wd:" + qid, ",".join(("wd:" + c) if c[:1] == "Q" else c for c in classes.split(",")) if classes else ""] + cells)
                     rows_written += 1
             if n % 200 == 0:
                 print(f"  shard {n}/{len(SHARDS)}  matched {seen:,}", flush=True)
