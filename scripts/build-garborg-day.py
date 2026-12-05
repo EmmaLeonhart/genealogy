@@ -8152,8 +8152,8 @@ def main():
         _universe_out = ROOT / "out" / "wikidata" / "edit-universe.json"
         _universe_out.parent.mkdir(parents=True, exist_ok=True)
         _universe_out.write_text(json.dumps({
-            "universe": sorted(our_wikidata_subgraph),
-            "one_step": sorted(one_step_qids),
+            "universe": ["wd:" + q for q in sorted(our_wikidata_subgraph)],  # edit-universe.json writes wd:Qn (2026-11-29)
+            "one_step": ["wd:" + q for q in sorted(one_step_qids)],
         }), encoding="utf-8")
         print(f"wrote {_universe_out.relative_to(ROOT)} "
               f"({len(our_wikidata_subgraph):,} + {len(one_step_qids):,} QIDs)")
@@ -8233,7 +8233,7 @@ def main():
         # A `--roster` run walks no universe of its own: it edits only what the last compose's
         # `edit-universe.json` allows, the gate the sender and `build-familysearch-day.py` read.
         _u = ROOT / "out" / "wikidata" / "edit-universe.json"
-        _u = json.loads(_u.read_text(encoding="utf-8")) if _u.exists() else {}
+        _u = {_k: [_x.removeprefix("wd:") for _x in _v] if isinstance(_v, list) else _v for _k, _v in (json.loads(_u.read_text(encoding="utf-8"))).items()} if _u.exists() else {}  # edit-universe.json stores wd:Qn (2026-11-29)
         our_wikidata_subgraph = set(_u.get("universe") or ())
         one_step_qids = set(_u.get("one_step") or ())
         editable = our_wikidata_subgraph | one_step_qids
@@ -10731,7 +10731,7 @@ def main():
     # The name items universe people bear are editable too (ruled 2026-09-24), here as at the final
     # gate below: a hand label row on one (`Q47246294` Eiane's CJK, 2026-10-02) was dropped here.
     _universe_file = ROOT / "out" / "wikidata" / "edit-universe.json"
-    _bearable = (set(json.loads(_universe_file.read_text(encoding="utf-8")).get("name_items") or ())
+    _bearable = (set({_k: [_x.removeprefix("wd:") for _x in _v] if isinstance(_v, list) else _v for _k, _v in (json.loads(_universe_file.read_text(encoding="utf-8"))).items()}.get("name_items") or ())  # edit-universe.json stores wd:Qn (2026-11-29)
                  if _universe_file.exists() else set())
     lines = refuse_non_local(lines, editable | _bearable)
 
@@ -10840,8 +10840,8 @@ def main():
     # place that can see all of it.
     # The name items universe people bear are editable too; `build-garborg-name-items.py`
     # generated its edits against that set and recorded it in the universe file.
-    _names = set(json.loads((ROOT / "out" / "wikidata" / "edit-universe.json")
-                            .read_text(encoding="utf-8")).get("name_items") or ())
+    _names = set({_k: [_x.removeprefix("wd:") for _x in _v] if isinstance(_v, list) else _v for _k, _v in (json.loads((ROOT / "out" / "wikidata" / "edit-universe.json")
+                            .read_text(encoding="utf-8"))).items()}.get("name_items") or ())  # edit-universe.json stores wd:Qn (2026-11-29)
     _final_lines = refuse_non_local(head + lines, editable | _names)
     # ⛔ **AND NO TWO CREATIONS MAY CARRY THE SAME LABEL AND DESCRIPTION.** Ruled 2026-09-21,
     # with the duplicates still coming: *"we're making too many duplicates and it's
@@ -10878,7 +10878,7 @@ def main():
     _universe_file = ROOT / "out" / "wikidata" / "edit-universe.json"
     _editable = None
     if _universe_file.exists():
-        _u = json.loads(_universe_file.read_text(encoding="utf-8"))
+        _u = {_k: [_x.removeprefix("wd:") for _x in _v] if isinstance(_v, list) else _v for _k, _v in (json.loads(_universe_file.read_text(encoding="utf-8"))).items()}  # edit-universe.json stores wd:Qn (2026-11-29)
         _editable = set(_u.get("universe", [])) | set(_u.get("one_step", []))
     _final_lines = qualify_non_birth_parents(_final_lines, our_items, _live_entities, _editable)
     _final_lines = gate_label_languages(_final_lines)

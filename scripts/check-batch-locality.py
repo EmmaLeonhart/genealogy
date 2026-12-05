@@ -91,7 +91,7 @@ def universe():
     """`{qid}` for the universe and its one-step ring, or `None` when it cannot be read."""
     if not UNIVERSE.exists():
         return None
-    d = json.loads(UNIVERSE.read_text(encoding="utf-8"))
+    d = {_k: [_x.removeprefix("wd:") for _x in _v] if isinstance(_v, list) else _v for _k, _v in (json.loads(UNIVERSE.read_text(encoding="utf-8"))).items()}  # edit-universe.json stores wd:Qn (2026-11-29)
     allowed = set(d.get("universe") or ()) | set(d.get("one_step") or ())
     # The name items universe people bear, recorded by `build-garborg-name-items.py`.
     allowed |= set(d.get("name_items") or ())

@@ -1114,7 +1114,7 @@ def test_every_link_to_an_existing_item_is_emitted_in_BOTH_directions():
     import json as _json
     universe_file = REPO / "out" / "wikidata" / "edit-universe.json"
     if universe_file.exists():
-        _u = _json.loads(universe_file.read_text(encoding="utf-8"))
+        _u = {_k: [_x.removeprefix("wd:") for _x in _v] if isinstance(_v, list) else _v for _k, _v in (_json.loads(universe_file.read_text(encoding="utf-8"))).items()}  # edit-universe.json stores wd:Qn (2026-11-29)
         allowed = set(_u.get("universe") or ()) | set(_u.get("one_step") or ())
     else:
         allowed = None

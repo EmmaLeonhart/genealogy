@@ -98,7 +98,7 @@ def allowed_people(today=None):
         return None
     try:
         with open(UNIVERSE, encoding="utf-8") as fh:
-            d = json.load(fh)
+            d = {_k: [_x.removeprefix("wd:") for _x in _v] if isinstance(_v, list) else _v for _k, _v in (json.load(fh)).items()}  # edit-universe.json stores wd:Qn (2026-11-29)
     except OSError:
         return set()
     return set(d.get("universe") or ()) | set(d.get("one_step") or ())

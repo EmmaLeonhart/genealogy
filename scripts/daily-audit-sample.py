@@ -69,7 +69,7 @@ def talk_section():
 
 
 def item_section(rng):
-    pool = json.load(open(UNIVERSE, encoding="utf-8"))["universe"]
+    pool = [q.removeprefix("wd:") for q in json.load(open(UNIVERSE, encoding="utf-8"))["universe"]]  # edit-universe.json stores wd:Qn (2026-11-29)
     pick = rng.sample(pool, 10)
     E = entities(pick)
     rel = [value(c["mainsnak"].get("datavalue", {}).get("value")) for q in pick if q in E

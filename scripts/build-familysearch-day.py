@@ -479,7 +479,7 @@ def read_universe():
     """
     if not UNIVERSE.exists():
         return set()
-    data = json.loads(UNIVERSE.read_text(encoding="utf-8"))
+    data = {_k: [_x.removeprefix("wd:") for _x in _v] if isinstance(_v, list) else _v for _k, _v in (json.loads(UNIVERSE.read_text(encoding="utf-8"))).items()}  # edit-universe.json stores wd:Qn (2026-11-29)
     return set(data.get("universe") or ()) | set(data.get("one_step") or ())
 
 

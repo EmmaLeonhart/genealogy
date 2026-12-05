@@ -510,13 +510,14 @@ def editable_sets():
     import json
     if not EDIT_UNIVERSE.exists():
         return set(), set()
-    data = json.loads(EDIT_UNIVERSE.read_text(encoding="utf-8"))
+    data = {_k: [_x.removeprefix("wd:") for _x in _v] if isinstance(_v, list) else _v for _k, _v in (json.loads(EDIT_UNIVERSE.read_text(encoding="utf-8"))).items()}  # edit-universe.json stores wd:Qn (2026-11-29)
     people = set(data.get("universe") or ()) | set(data.get("one_step") or ())
     names = {v for (q, p), vals in live_values().items()
              if q in people and p in ("P735", "P734", "P5056")
              for v in vals if v.startswith("Q")}
     data["name_items"] = sorted(names)
-    EDIT_UNIVERSE.write_text(json.dumps(data), encoding="utf-8")
+    EDIT_UNIVERSE.write_text(json.dumps({k: ["wd:" + x if str(x)[:1] == "Q" else x for x in v] if isinstance(v, list) else v
+                                         for k, v in data.items()}), encoding="utf-8")  # written back as wd:Qn
     return people, names
 
 

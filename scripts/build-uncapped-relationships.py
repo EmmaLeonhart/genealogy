@@ -188,7 +188,7 @@ def scope(ours_rows):
     and what Wikidata already links to a member) is returned for reporting only.
     """
     import json
-    d = json.loads(EDIT_UNIVERSE.read_text(encoding="utf-8"))
+    d = {_k: [_x.removeprefix("wd:") for _x in _v] if isinstance(_v, list) else _v for _k, _v in (json.loads(EDIT_UNIVERSE.read_text(encoding="utf-8"))).items()}  # edit-universe.json stores wd:Qn (2026-11-29)
     # ⛔ The universe is the CONNECTED subgraph (Emma, 2026-10-02: "It has to be connected to our
     # universe lol not just we edited it"). An edited item that is not connected is not a member:
     # `Q272148` (Æthelbald of Mercia, carrying the Wessex Æthelbald's Geni id) was one.

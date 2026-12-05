@@ -177,7 +177,7 @@ def edit_universe():
     """`(universe, ring)` as the composer wrote them. Absent file -> empty, which emits nothing."""
     if not EDIT_UNIVERSE.exists():
         return set(), set()
-    d = json.loads(EDIT_UNIVERSE.read_text(encoding="utf-8"))
+    d = {_k: [_x.removeprefix("wd:") for _x in _v] if isinstance(_v, list) else _v for _k, _v in (json.loads(EDIT_UNIVERSE.read_text(encoding="utf-8"))).items()}  # edit-universe.json stores wd:Qn (2026-11-29)
     return set(d.get("universe") or ()), set(d.get("one_step") or ())
 
 def universe():
