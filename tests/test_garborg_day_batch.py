@@ -976,6 +976,7 @@ def test_every_married_surname_in_the_batch_can_be_linked_or_is_being_created():
     labels = REPO / "reports" / "name-item-cjk-labels.tsv"
     if labels.exists():
         with open(labels, encoding="utf-8") as f:
+            f = (f_ln[3:] if f_ln.startswith("wd:Q") else f_ln for f_ln in f)  # name-item-cjk-labels.tsv stores wd:Qn in its first column (2026-11-29)
             for r in csv.DictReader(f, delimiter="\t"):
                 if r["lang"] in ("mul", "en"):
                     item_label[r["qid"]].add(r["label"])

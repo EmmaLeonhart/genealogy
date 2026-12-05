@@ -378,7 +378,8 @@ def name_item_cjk_labels(extra=()):
     with open(NAME_ITEM_CJK_OUT, "w", encoding="utf-8", newline="") as f:
         w = csv.DictWriter(f, fieldnames=["qid", "lang", "label"], delimiter="	")
         w.writeheader()
-        w.writerows(rows)
+        # wd:Qn: every stored Q carries its namespace (2026-11-29)
+        w.writerows({**r, "qid": "wd:" + r["qid"]} for r in rows)
     print(f"{len(rows):,} name item CJK labels over {len(qids)} items -> "
           f"{NAME_ITEM_CJK_OUT.resolve().relative_to(ROOT)}")
 

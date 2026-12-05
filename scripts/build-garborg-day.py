@@ -2044,6 +2044,7 @@ def write_composed_labels():
         return
     names = collections.defaultdict(dict)
     with open(labels_path, encoding="utf-8", newline="") as fh:
+        fh = (fh_ln[3:] if fh_ln.startswith("wd:Q") else fh_ln for fh_ln in fh)  # name-item-cjk-labels.tsv stores wd:Qn in its first column (2026-11-29)
         for r in csv.DictReader(fh, delimiter="	"):
             names[r["qid"]][r["lang"]] = r["label"]
     rows, done = [], collections.Counter()
@@ -3413,7 +3414,9 @@ def _cap_label_edits(lines, clan_block, corrections, priority=()):
     landed, touched = set(), {}
     landed_path = ROOT / "reports" / "account-label-sets.tsv"
     if landed_path.exists():
-        for row in csv.DictReader(landed_path.open(encoding="utf-8"), delimiter="	"):
+        # account-label-sets.tsv stores wd:Qn in its first column (2026-11-29); value is label text
+        landed_lines = (ln[3:] if ln.startswith("wd:Q") else ln for ln in landed_path.open(encoding="utf-8"))
+        for row in csv.DictReader(landed_lines, delimiter="	"):
             landed.add((row["qid"], row["slot"], row["value"]))
             if row.get("hand") == "1":
                 touched[(row["qid"], row["slot"])] = "9999"
@@ -3891,6 +3894,7 @@ def name_item_cjk():
         if labels_path.exists() and plan_path.exists():
             by_qid = collections.defaultdict(dict)
             with open(labels_path, encoding="utf-8", newline="") as fh:
+                fh = (fh_ln[3:] if fh_ln.startswith("wd:Q") else fh_ln for fh_ln in fh)  # name-item-cjk-labels.tsv stores wd:Qn in its first column (2026-11-29)
                 for r in csv.DictReader(fh, delimiter="	"):
                     by_qid[r["qid"]][r["lang"]] = r["label"]
             qids_of = collections.defaultdict(set)
@@ -9268,6 +9272,7 @@ def main():
     _names_path = ROOT / "reports" / "name-item-cjk-labels.tsv"
     if _names_path.exists():
         with open(_names_path, encoding="utf-8", newline="") as fh:
+            fh = (fh_ln[3:] if fh_ln.startswith("wd:Q") else fh_ln for fh_ln in fh)  # name-item-cjk-labels.tsv stores wd:Qn in its first column (2026-11-29)
             for r in csv.DictReader(fh, delimiter="	"):
                 _item_names[r["qid"]][r["lang"]] = r["label"]
     _roles = patronymic_role_repairs(

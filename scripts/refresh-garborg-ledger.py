@@ -411,7 +411,7 @@ def main():
     with open(LABEL_SETS, "w", encoding="utf-8", newline="") as f:
         f.write("qid\tslot\tvalue\ttimestamp\thand\n")
         for (qid, slot, value), (ts, hand) in sorted(sets.items()):
-            f.write(f"{qid}\t{slot}\t{value}\t{ts}\t{hand}\n")
+            f.write(f"wd:{qid}\t{slot}\t{value}\t{ts}\t{hand}\n")   # wd:Qn (2026-11-29)
     print(f"{len(sets)} labels set by the account's edits -> {LABEL_SETS.relative_to(ROOT)}")
 
     with open(LEDGER, "w", encoding="utf-8", newline="") as f:
