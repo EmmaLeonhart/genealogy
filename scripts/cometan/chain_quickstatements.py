@@ -146,6 +146,22 @@ _gspec = importlib.util.spec_from_file_location("gothic", "scripts/gothic.py")
 _G = importlib.util.module_from_spec(_gspec)
 _gspec.loader.exec_module(_G)
 gothic = _G.gothic
+# P1810 on a Geni id is the name GENI gives that profile (2026-08-28), as the main pipeline writes it: display_name in
+# reports/display-names.csv, through build-subject-named-as-backfill.py's own reader and its private/NN exclusion.
+# Before 2026-12-05 this run wrote the Ancestry tree's name there; that name stays the fallback where the tree has no
+# usable display name, and stays on P2889.
+_sspec = importlib.util.spec_from_file_location("subject_named_as", "scripts/build-subject-named-as-backfill.py")
+_SN = importlib.util.module_from_spec(_sspec)
+_sspec.loader.exec_module(_SN)
+if not _SN.DISPLAY.exists() and _SN.DISPLAY.with_suffix(".csv.gz").exists():
+    import gzip, shutil as _sh   # the .gz is the tracked copy; the plain CSV is rebuilt in CI
+    with gzip.open(_SN.DISPLAY.with_suffix(".csv.gz"), "rb") as _src, open(_SN.DISPLAY, "wb") as _dst:
+        _sh.copyfileobj(_src, _dst)
+GENI_DISPLAY = _SN.display_names()
+
+def geni_named(gid, fallback):
+    d = GENI_DISPLAY.get(str(gid or ""), "")
+    return GD.qs(d) if d and not _SN.carries_marker(d) else fallback
 LATIN_RE = re.compile(r"^[\x00-\x7FÀ-ɏḀ-ỿ'’ .,-]+$")
 
 def label_lines(subject, name, have=None):
@@ -186,7 +202,9 @@ def creation(i, link_prop, link_qid, comment, back_prop=None):
         if d: lines.append(f"LAST\t{prop}\t{d}{r}")
     named = GD.qs(p["name"])   # P1810 subject named as on each id, as the main pipeline writes it
     if i in a2f: lines.append(f'LAST\tP2889\t"{a2f[i]}"' + (f'\tP1810\t"{named}"' if named else ""))
-    if i in a2g: lines.append(f'LAST\tP2600\t"{a2g[i]}"' + (f'\tP1810\t"{named}"' if named else ""))
+    if i in a2g:
+        gnamed = geni_named(a2g[i], named)
+        lines.append(f'LAST\tP2600\t"{a2g[i]}"' + (f'\tP1810\t"{gnamed}"' if gnamed else ""))
     lines.append(f"LAST\t{link_prop}\t{link_qid}{r}")
     if back_prop:
         # The back-link on the same day (Emma, 2026-11-28: "the creations of the day are then immediately followed by
@@ -330,10 +348,12 @@ if True:
         want = {"P2600": a2g.get(a) if a else None, "P2889": a2f.get(a) if a else None}
         for p in ("P2600", "P2889"):
             for v, c in have_ids[p].items():      # P1810 on an id that has none
-                if v and named and "P1810" not in (c.get("qualifiers") or {}):
-                    backfill.append(f'{qid}\t{p}\t"{v}"\tP1810\t"{named}"')
+                nm = geni_named(v, named) if p == "P2600" else named
+                if v and nm and "P1810" not in (c.get("qualifiers") or {}):
+                    backfill.append(f'{qid}\t{p}\t"{v}"\tP1810\t"{nm}"')
             if want[p] and want[p] not in have_ids[p]:
-                backfill.append(f'{qid}\t{p}\t"{want[p]}"' + (f'\tP1810\t"{named}"' if named else ""))
+                nm = geni_named(want[p], named) if p == "P2600" else named
+                backfill.append(f'{qid}\t{p}\t"{want[p]}"' + (f'\tP1810\t"{nm}"' if nm else ""))
         gid = want["P2600"] or next((v for v in have_ids["P2600"] if v), None)
         fid = want["P2889"] or next((v for v in have_ids["P2889"] if v), None)
         src = (f'\tS2600\t"{gid}"' if gid else "") + (f'\tS2889\t"{fid}"' if fid else "")
