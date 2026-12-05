@@ -333,7 +333,7 @@ def main():
         for c in cases:
             for opt in c["options"]:
                 w.writerow([c["id"], c["slot"], c["side"], opt.get("sex", ""),
-                            len(c["options"]), opt["geni"], opt["our"], opt["qid"],
+                            len(c["options"]), opt["geni"], opt["our"], ("wd:" + opt["qid"]) if str(opt["qid"] or "")[:1] == "Q" else opt["qid"], # wd:Qn: every stored Q carries its namespace (2026-11-29)
                             opt["cand"]])
 
     # **An option with no name on OUR side is data, not a bug** -- Geni redacts. A bare QID on

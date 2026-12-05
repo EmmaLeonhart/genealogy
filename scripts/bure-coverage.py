@@ -125,13 +125,14 @@ def main() -> None:
         w = csv.DictWriter(fh, fieldnames=["geni_id", "qid", "sv_title", "in_corpus", "found_in"],
                            delimiter="\t")
         w.writeheader()
-        w.writerows(rows)
+        wd = lambda v: ("wd:" + v) if str(v or "")[:1] == "Q" else v  # wd:Qn: every stored Q carries its namespace (2026-11-29)
+        w.writerows({**r, "qid": wd(r.get("qid"))} for r in rows)
 
     absent = [r for r in rows if r["in_corpus"] == "no"]
     with open(TO_EXPORT, "w", encoding="utf-8", newline="") as fh:
         w = csv.DictWriter(fh, fieldnames=["geni_id", "qid", "sv_title"], delimiter="\t")
         w.writeheader()
-        w.writerows([{k: r[k] for k in ("geni_id", "qid", "sv_title")} for r in absent])
+        w.writerows([{k: (wd(r[k]) if k == "qid" else r[k]) for k in ("geni_id", "qid", "sv_title")} for r in absent])
 
     held = len(rows) - len(absent)
     print(f"{len(fresh)} export(s) newer than the merge were scanned raw")
