@@ -72,3 +72,12 @@ def test_thirty_lines_a_run_and_an_item_is_never_split():
     batch = [(f"wd:Q{i}", {"tok": "jan", "cu": "А", "tt": "Б"}) for i in range(1, 20)]
     lines, looked = _other(batch, {f"wd:Q{i}": {} for i in range(1, 20)})
     assert len(lines) == 30 and looked == 10
+
+
+# Emma's own item: her Korean and Gothic labels, only where missing (Emma, 2026-12-05).
+def test_her_own_item_gets_only_the_labels_it_lacks():
+    own = drip.OWN
+    q = "wd:Q140568870"
+    assert drip.own_lines(own, {q: {"ko": "엠마 레온하트"}}) == [f'{q}\tLgot\t"{own[q]["got"]}"']
+    assert drip.own_lines(own, {q: {"ko": "x", "got": "y"}}) == []
+    assert drip.own_lines(own, {}) == []
