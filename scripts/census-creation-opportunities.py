@@ -135,7 +135,8 @@ def main():
     with open(out, "w", encoding="utf-8", newline="") as f:
         w = csv.DictWriter(f, fieldnames=list(rows[0]), delimiter="\t")
         w.writeheader()
-        w.writerows(rows)
+        # wd:Qn in parent_qid: every stored Q carries its namespace (2026-11-29)
+        w.writerows({**r, "parent_qid": ("wd:" + r["parent_qid"]) if str(r.get("parent_qid") or "")[:1] == "Q" else r.get("parent_qid")} for r in rows)
 
     print(f"\n{len(rows):,} people absent from Wikidata whose PARENT already has an item")
     near = collections.Counter(r["hops_from_arne"] for r in rows)

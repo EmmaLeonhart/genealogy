@@ -168,7 +168,8 @@ def main() -> int:
         writer.writerow(["missing_parent_qid", "position", "child_qid",
                          "child_label", "child_birth_year", "child_century"])
         for parent, child, year, label, pos in sorted(missing):
-            writer.writerow([parent, pos, child, label,
+            # wd:Qn: every stored Q carries its namespace (2026-11-29)
+            writer.writerow(["wd:" + parent, pos, "wd:" + child, label,
                              "" if year is None else year, bucket(year)])
     print(f"\nwrote {OUT_CSV} ({len(missing):,} rows)")
 
