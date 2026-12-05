@@ -301,7 +301,10 @@ back = list(dict.fromkeys(back))
 # On Cometan's item only father, mother, sibling (his half-siblings) and stepparent statements (Emma, 2026-11-30: "his
 # parents and half siblings and step parents ... but no rando relatives"); any other line with his item as subject is
 # dropped, whatever produced it. A removal (-Q...) is not his item as subject and passes.
-COMETAN_OK = ("P22", "P25", "P3373", "P3448")
+# And his ja, zh and ko labels, into empty slots only (Emma, 2026-12-05: "Add in proper foreign language labels to
+# Cometan. He needs Chinese, Japanese, Korean just like everyone else ... statelessly just like my item using the
+# external item state").
+COMETAN_OK = ("P22", "P25", "P3373", "P3448", "Lja", "Lzh", "Lko")
 
 def cometan_ok(line):
     f = line.split("\t")
@@ -368,6 +371,13 @@ if True:
 # Q140568870, checked 2026-11-29 19:5x BCDT). The line is gone for good: it carried a source (S854), and "External
 # identifiers do not have sources" (Emma, 2026-11-29); she ran it without one, so a filter that wants the source would
 # have sent it back every day. Nothing here writes to her item again (the 2026-10-02 rule stands).
+# Cometan's own CJK labels, stateless: his live item is read each run and only a missing ja/zh/ko is written, from the
+# same reading everyone gets (label_in on his live en/mul label). Once pasted, the lines stop.
+_cometan = _fetch([COMETAN_QID]).get(COMETAN_QID, {})
+if _cometan and "redirects" not in _cometan:
+    _cl = _cometan.get("labels", {})
+    _cname = (_cl.get("en") or _cl.get("mul") or {}).get("value", "")
+    backfill += [l for l in label_lines(COMETAN_QID, _cname, _cl) if l.split("\t")[1] in ("Lja", "Lzh", "Lko")]
 backfill = list(dict.fromkeys(backfill))
 
 ring = [l for l in batch if l.strip() and not l.lstrip().startswith("#")]
