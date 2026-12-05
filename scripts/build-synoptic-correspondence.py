@@ -65,6 +65,7 @@ def date_refuted():
         print("  (no structural-walk-validation.tsv; keeping every structural pair)")
         return set()
     with open(path, encoding="utf-8") as f:
+        f = (( ln[3:] if ln.startswith("wd:Q") else ln).replace("\twd:Q", "\tQ").replace(",wd:Q", ",Q").replace(";wd:Q", ";Q").replace("|wd:Q", "|Q") for ln in f)  # structural-walk-validation.tsv stores wd:Qn (2026-11-29)
         return {(r["qid"], r["geni_id"])
                 for r in csv.DictReader(f, delimiter="\t")
                 if r["verdict"] == "conflict"}

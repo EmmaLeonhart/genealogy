@@ -100,7 +100,8 @@ def main() -> int:
     with io.open(OUT, "w", encoding="utf-8", newline="") as fh:
         w = csv.writer(fh, delimiter=TAB, lineterminator="\n")
         w.writerow(["geni_id", "qid", "cjk_names", "label_en", "culture", "state"])
-        w.writerows(sorted(rows, key=lambda x: (x[5], x[0])))
+        # wd:Qn in the qid column: every stored Q carries its namespace (2026-11-29)
+        w.writerows([x[0], ("wd:" + x[1]) if str(x[1])[:1] == "Q" else x[1]] + list(x[2:]) for x in sorted(rows, key=lambda x: (x[5], x[0])))
 
     print("\nwrote %s - %s people" % (OUT.relative_to(ROOT), format(len(rows), ",")))
     for k, v in tally.most_common():
