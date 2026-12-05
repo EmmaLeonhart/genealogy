@@ -99,7 +99,7 @@ def main():
                     if not value:
                         continue
                     seen[value] += 1
-                    out.write(f"{qid}\t{value}\n")
+                    out.write(f"wd:{qid}\t{value}\n")   # every stored Q carries its namespace (2026-11-29)
                     rows += 1
             if n % 400 == 0:
                 print(f"  {n}/{len(shards)} shards, {items:,} items, {rows:,} with P21",

@@ -95,7 +95,7 @@ def main():
     with open(ROOT / "out" / "wikidata" / "sex.tsv", encoding="utf-8") as f:
         for row in csv.DictReader(f, delimiter="\t"):
             if row["sex"] in ("M", "F"):
-                their_sex[row["qid"]] = row["sex"]
+                their_sex[row["qid"].removeprefix("wd:")] = row["sex"]   # stored wd:Qn (2026-11-29)
     with open(ROOT / "out" / "wikidata" / "dates.tsv", encoding="utf-8") as f:
         for row in csv.DictReader(f, delimiter="\t"):
             if row["birth_year"]:

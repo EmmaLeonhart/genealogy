@@ -8311,7 +8311,8 @@ def main():
     _sex_tsv = ROOT / "out" / "wikidata" / "sex.tsv"
     if _sex_tsv.exists():
         with open(_sex_tsv, encoding="utf-8") as f:
-            _wd_sex = {r["qid"]: r["sex"] for r in csv.DictReader(f, delimiter="	")}
+            # stored wd:Qn (every stored Q carries its namespace, 2026-11-29); bare in use
+            _wd_sex = {r["qid"].removeprefix("wd:"): r["sex"] for r in csv.DictReader(f, delimiter="	")}
     with open(ROOT / "reports" / "derived-labels.csv", encoding="utf-8") as f:
         for row in csv.DictReader(f):
             if row["geni_id"] in ids:

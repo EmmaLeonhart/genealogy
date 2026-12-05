@@ -383,7 +383,7 @@ def main():
         with open(SEXES, encoding="utf-8") as f:
             for row in csv.DictReader(f, delimiter="	"):
                 if row["sex"] in ("M", "F"):
-                    their_sex[row["qid"]] = row["sex"]
+                    their_sex[row["qid"].removeprefix("wd:")] = row["sex"]   # stored wd:Qn (2026-11-29)
     else:
         print(f"  (no {SEXES.name}; sex refutation OFF - "
               f"run scripts/extract-wikidata-sex.py)")

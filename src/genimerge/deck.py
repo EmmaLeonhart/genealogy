@@ -175,7 +175,8 @@ def load_wikidata_sex():
         for r in csv.DictReader(fh, delimiter="\t"):
             s = (r.get("sex") or "").strip().upper()[:1]
             if s in ("M", "F"):
-                out[r["qid"]] = s
+                # stored wd:Qn (every stored Q carries its namespace, 2026-11-29); bare in use
+                out[r["qid"].removeprefix("wd:")] = s
     return out
 
 
