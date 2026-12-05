@@ -173,7 +173,7 @@ def main() -> None:
     with open(OUT, "w", encoding="utf-8", newline="") as fh:
         w = csv.DictWriter(fh, fieldnames=fields, delimiter="\t")
         w.writeheader()
-        w.writerows([{k: r.get(k, "") for k in fields} for r in rows])
+        w.writerows([{k: (("wd:" + r[k]) if k == "qid" and str(r.get(k) or "")[:1] == "Q" else r.get(k, "")) for k in fields} for r in rows])  # wd:Qn (2026-11-29)
 
     print(f"{len(rows)} people; sex {dict(by_sex)}")
     print(f"{sum(1 for r in rows if r.get('en'))} get a description in "
