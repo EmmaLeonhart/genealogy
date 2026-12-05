@@ -148,7 +148,8 @@ def main():
     with open(dest, "w", encoding="utf-8", newline="") as f:
         w = csv.DictWriter(f, fieldnames=list(rows[0]), delimiter="\t")
         w.writeheader()
-        w.writerows(rows)
+        # wd:Qn: every stored Q carries its namespace (2026-11-29)
+        w.writerows({**r, "qid": ("wd:" + r["qid"]) if str(r.get("qid") or "")[:1] == "Q" else r.get("qid")} for r in rows)
 
     print(f"\nwrote {dest.relative_to(ROOT)}  -- ranks pairs, never emits an edit\n")
     for k in ("CORROBORATED", "PARENTS-NOT-JOINED", "NO EVIDENCE"):
