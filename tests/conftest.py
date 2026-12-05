@@ -44,6 +44,27 @@ def run():
     return run_cli
 
 
+# ⛔ THE COMMITTED BATCHES STORE wd:Qn (every stored Q carries its namespace; Emma, 2026-11-29, via
+# inochi-no-michikyo). The tests check them as QuickStatements, so they read them bare, as the scripts do
+# (scripts/still_to_do.py `bare`): one patch here rather than one at each of the ~40 read sites, so no test can pass
+# by matching nothing ("LAST\tP31\tQ5" against "LAST\tP31\twd:Q5"). Only .txt and .qs files directly under reports/.
+import pathlib as _pathlib
+import re as _re
+
+_WD_FIELD = _re.compile(r"(^|\t)(-?)wd:(Q\d+)(?=\t|\r?$)", _re.M)
+_read_text = _pathlib.Path.read_text
+
+
+def _read_text_bare(self, *args, **kwargs):
+    text = _read_text(self, *args, **kwargs)
+    if self.parent.name == "reports" and self.suffix in (".txt", ".qs") and "wd:Q" in text:
+        text = _WD_FIELD.sub(r"\1\2\3", text)
+    return text
+
+
+_pathlib.Path.read_text = _read_text_bare
+
+
 # ── Tests of the removed Wikidata-editing automation ─────────────────────────────────────────────
 # The offline merge (2026-10-29) removed the automated Wikidata editing: pipeline.yml, wikidata-edits.yml,
 # daily-batch-email.yml and scripts/wikidata-edit-run.py. Wikidata is edited only through QuickStatements

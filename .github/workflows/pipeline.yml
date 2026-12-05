@@ -752,6 +752,25 @@ jobs:
           echo "carried=$(( $(wc -l < reports/garborg-carry-forward.tsv) - 1 ))" >> "$GITHUB_OUTPUT"
           git status --short | head -20
 
+      # ⛔ EVERY STORED Q CARRIES ITS NAMESPACE (Emma, 2026-11-29, via inochi-no-michikyo; "the call is no good" to a
+      # bare-Q exception for batch files). Every step above works on bare lines; the day files are written wd:Qn here,
+      # last, just before they are committed. Readers strip it (still_to_do.bare; the site at rendering).
+      - name: Every stored Q namespaced in the day files
+        run: |
+          python - <<'EOF'
+          import runpy
+          from pathlib import Path
+          wd = runpy.run_path("scripts/still_to_do.py")["wd"]
+          # (wikidata-garborg-name-items.txt is not rebuilt every run and is read inside the run: its own unit, later)
+          for name in ("wikidata-garborg-day.txt", "wikidata-garborg-day-auto.txt", "wikidata-garborg-day-manual.txt",
+                       "wikidata-familysearch-day.txt"):
+              p = Path("reports") / name
+              if p.exists():
+                  text = p.read_text(encoding="utf-8")
+                  p.write_text("\n".join(wd(l) for l in text.split("\n")), encoding="utf-8", newline="\n")
+                  print(f"{name}: namespaced")
+          EOF
+
       # Repack before committing: the plain CSVs are gitignored and the `.gz` are what is tracked.
       - name: Commit the rebuilt batch
         id: commit
@@ -943,7 +962,9 @@ jobs:
           script: |
             const fs = require('fs');
             const LIMIT = 65536;
-            const batch = fs.readFileSync('reports/wikidata-garborg-day.txt', 'utf8');
+            // stored wd:Qn; bare here, where the text may be handed over for QuickStatements
+            const batch = fs.readFileSync('reports/wikidata-garborg-day.txt', 'utf8')
+              .replace(/(^|\t)(-?)wd:(Q\d+)(?=\t|$)/gm, '$1$2$3');
             const when = new Date().toISOString().slice(0, 16).replace('T', ' ');
             const run = `${context.serverUrl}/${context.repo.owner}/${context.repo.repo}` +
                         `/actions/runs/${context.runId}`;

@@ -6,7 +6,11 @@ Usage: python scripts/hold-live-creations.py reports/wikidata-garborg-day-manual
 import json, re, sys, time, urllib.parse, urllib.request
 UA = {"User-Agent": "genealogy-batch-precheck/1.0 (genealogy-pipeline/1.0)"}
 src = sys.argv[1]
-lines = open(src, encoding="utf-8").read().split("\n")
+# The batch stores wd:Qn (every stored Q carries its namespace): read bare. The -held.txt written below is what is
+# pasted into QuickStatements, the sending step, so it stays bare.
+import runpy, os
+bare = runpy.run_path(os.path.join(os.path.dirname(os.path.abspath(__file__)), "still_to_do.py"))["bare"]
+lines = [bare(l) for l in open(src, encoding="utf-8").read().split("\n")]
 
 def api(params):
     u = "https://www.wikidata.org/w/api.php?format=json&" + urllib.parse.urlencode(params)
