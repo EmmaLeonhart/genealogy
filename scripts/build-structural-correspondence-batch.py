@@ -194,7 +194,9 @@ def main() -> int:
         with OUT_DISAGREE.open("w", encoding="utf-8", newline="") as fh:
             w = csv.DictWriter(fh, fieldnames=list(disagreements[0]))
             w.writeheader()
-            w.writerows(disagreements)
+            # wd:Qn in the item columns : every stored Q carries its namespace (2026-11-29)
+            wd = lambda v: ("wd:" + v) if str(v or "")[:1] == "Q" else v
+            w.writerows({k: (wd(v) if k in ("structural_qid", "already_linked_to", "anchor_qid") else v) for k, v in r.items()} for r in disagreements)
 
     for k, v in tally.most_common():
         print(f"  {v:>7,}  {k}")

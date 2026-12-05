@@ -69,7 +69,7 @@ def main():
     with open(OUT, "w", encoding="utf-8", newline="") as f:
         w = csv.writer(f, lineterminator="\n")
         w.writerow(["qid", "geni_id", "live_label", "birth_name"])
-        w.writerows(sorted(rows))
+        w.writerows([("wd:" + r[0]) if str(r[0])[:1] == "Q" else r[0]] + list(r[1:]) for r in sorted(rows))  # wd:Qn: every stored Q carries its namespace (2026-11-29)
     print(len(live), "creations with a Geni id;", len(rows), "still under the married name ->", OUT.name)
 
 

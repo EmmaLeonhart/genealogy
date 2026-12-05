@@ -47,7 +47,7 @@ def main():
                 c = re.sub(r"\[\[(Q\d+)\]\]", lambda m: f"{m.group(1)} {lab.get(m.group(1), '')}", v.get("comment", ""))
                 c = re.sub(r"\[\[Property:(P\d+)\]\]", r"\1", c).replace(", #quickstatements", "")
                 c = re.sub(r"; #temporary_batch_\d+", "", c)
-                w.writerow([r["qid"], v["timestamp"], v["user"], c[:300]])
+                w.writerow(["wd:" + r["qid"], v["timestamp"], v["user"], c[:300]])
     print("wrote", OUT.name, sum(len(v) for v in hist.values()), "revisions")
 
 

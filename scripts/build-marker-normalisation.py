@@ -141,7 +141,7 @@ def main() -> int:
         w = csv.writer(fh, delimiter=TAB, lineterminator="\n")
         w.writerow(["store", "geni_id", "qid", "language", "label", "normalised",
                     "marker", "position", "vocabulary"])
-        w.writerows(sorted(out, key=lambda x: (x[0], x[4])))
+        w.writerows(list(x[:2]) + [("wd:" + x[2]) if str(x[2])[:1] == "Q" else x[2]] + list(x[3:]) for x in sorted(out, key=lambda x: (x[0], x[4])))  # wd:Qn: every stored Q carries its namespace (2026-11-29)
 
     print("wrote %s - %s normalisations" % (OUT.relative_to(ROOT), format(len(out), ",")))
     by = collections.Counter(r[0] for r in out)

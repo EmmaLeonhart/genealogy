@@ -68,7 +68,7 @@ def main() -> int:
         w = csv.writer(fh, delimiter="\t", lineterminator="\n")
         w.writerow(["geni_id", "qid", "generation"])
         for g, gen in sorted(seen.items(), key=lambda kv: (kv[1], kv[0])):
-            w.writerow([g, qids.get(g, ""), gen])
+            w.writerow([g, ("wd:" + qids[g]) if qids.get(g) else "", gen])  # wd:Qn: every stored Q carries its namespace (2026-11-29)
 
     by_gen = collections.Counter(seen.values())
     with_qid = sum(1 for g in seen if g in qids)
