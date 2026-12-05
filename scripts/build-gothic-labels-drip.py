@@ -29,23 +29,53 @@ import urllib.request
 from pathlib import Path
 
 REPO = Path(__file__).resolve().parent.parent
-SOURCE = REPO / "data" / "gothic-labels" / "got_names.tsv"
-CURSOR = REPO / "reports" / "gothic-labels-cursor.txt"
-OUT = REPO / "reports" / "wikidata-gothic-labels.txt"
-LOG = REPO / "reports" / "gothic-labels-emitted.tsv"
 PER_RUN = 30
 LOOK_AT = 50  # one wbgetentities request; enough items that a few skips still leave 30
 API = "https://www.wikidata.org/w/api.php"
-AGENT = "genealogy-pipeline/1.0 (Gothic label drip; one request per run)"
-GOTHIC = re.compile(r"[\U00010330-\U0001034F]")
+AGENT = "genealogy-pipeline/1.0 (label drip; one request per run)"
+GOTHIC = re.compile(r"[𐌰-𐍏]")
+CYRILLIC = re.compile(r"[Ѐ-ӿԀ-ԯⷠ-ⷿꙀ-ꚟ]")
+
+
+def keep_gothic(lang, cur):
+    """A got label already in Gothic script is someone's own: never replaced."""
+    return bool(cur) and bool(GOTHIC.search(cur))
+
+
+def keep_other(lang, cur):
+    """tok: added only where the item has none (Toki Pona is Latin script, so a copy cannot be told from a real one).
+    cu, tt: the batch replaces an English name copied in Latin script; a label already in Cyrillic is kept."""
+    if not cur:
+        return False
+    return True if lang == "tok" else bool(CYRILLIC.search(cur))
+
+
+# Two drips, both from EmmaLeonhart/wikidata-gothic-script-labels: `gothic` (Emma, 2026-12-05: "drip feed in 30
+# gothic labels every run") and `other` (Emma, 2026-12-05: "From the same repo drip feed in 30 other
+# underrepresented language labels": its Toki Pona people, and its Old Church Slavonic and Tatar mass-copy repairs).
+SETS = {
+    "gothic": dict(source=REPO / "data" / "gothic-labels" / "got_names.tsv", name="Gothic-script labels",
+                   cursor=REPO / "reports" / "gothic-labels-cursor.txt",
+                   out=REPO / "reports" / "wikidata-gothic-labels.txt",
+                   log=REPO / "reports" / "gothic-labels-emitted.tsv",
+                   langs=("got",), extra=("mul",), keep=keep_gothic,
+                   note="A live label already in Gothic script was left alone."),
+    "other": dict(source=REPO / "data" / "other-labels" / "labels.tsv", name="Toki Pona, Old Church Slavonic and Tatar labels",
+                  cursor=REPO / "reports" / "other-labels-cursor.txt",
+                  out=REPO / "reports" / "wikidata-other-labels.txt",
+                  log=REPO / "reports" / "other-labels-emitted.tsv",
+                  langs=("tok", "cu", "tt"), extra=(), keep=keep_other,
+                  note="tok only where the item has none; cu and tt only over a Latin-script copy."),
+}
+SOURCE = SETS["gothic"]["source"]
 
 
 def items(path=SOURCE):
-    """[(qid, {"got": label, "mul": label})] in file order, one entry per item."""
+    """[(qid, {lang: label})] in file order, one entry per item."""
     order, by = [], {}
     for line in path.read_text(encoding="utf-8").splitlines():
         parts = line.split("\t")
-        if len(parts) != 3 or parts[1] not in ("Lgot", "Lmul"):
+        if len(parts) != 3 or not parts[1].startswith("L"):
             continue
         qid, lang, val = parts[0], parts[1][1:], parts[2].strip().strip('"')
         if qid not in by:
@@ -55,34 +85,37 @@ def items(path=SOURCE):
     return [(q, by[q]) for q in order]
 
 
-def choose(batch, live, per_run=PER_RUN):
+def choose(batch, live, per_run=PER_RUN, langs=("got",), extra=("mul",), keep=keep_gothic):
     """(lines, looked_at): the QuickStatements lines for this run and how many items were looked at.
 
-    `live` is {qid: {lang: label}} for the items in `batch`; an item missing from `live` (deleted, merged) is
-    skipped. Pure, so the tests can check it without the network."""
-    lines, got_lines, looked = [], 0, 0
+    At most `per_run` lines in `langs` (an item's lines are never split across runs: an item that would pass the cap
+    waits for the next run); `extra` languages (Gothic's mul) ride along only where the item has none. `live` is
+    {qid: {lang: label}}; an item missing from it (deleted, merged) is skipped. Pure, so the tests need no network."""
+    lines, main, looked = [], 0, 0
     for qid, want in batch:
-        if got_lines >= per_run:
+        if main >= per_run:
+            break
+        have = live.get(qid)
+        mine = [] if have is None else [l for l in langs if l in want and not keep(l, have.get(l, ""))]
+        if main + len(mine) > per_run:
             break
         looked += 1
-        have = live.get(qid)
-        if have is None or "got" not in want:
+        if not mine:
             continue
-        cur = have.get("got", "")
-        if cur and GOTHIC.search(cur):
-            continue  # already Gothic script: someone's own label, never replaced
-        lines.append(f'{qid}\tLgot\t"{want["got"]}"')
-        got_lines += 1
-        if want.get("mul") and not have.get("mul"):
-            lines.append(f'{qid}\tLmul\t"{want["mul"]}"')
+        for l in mine:
+            lines.append(f'{qid}\tL{l}\t"{want[l]}"')
+        main += len(mine)
+        for l in extra:
+            if want.get(l) and not have.get(l):
+                lines.append(f'{qid}\tL{l}\t"{want[l]}"')
     return lines, looked
 
 
-def fetch(qids):
+def fetch(qids, languages="got|mul"):
     """Live labels, keyed wd:Qn like everything stored here; the namespace is stripped only for the request."""
     bare = [q.split(":", 1)[1] if q.startswith("wd:") else q for q in qids]
     url = API + "?" + urllib.parse.urlencode({"action": "wbgetentities", "ids": "|".join(bare), "props": "labels",
-                                               "languages": "got|mul", "format": "json", "maxlag": "5"})
+                                               "languages": languages, "format": "json", "maxlag": "5"})
     req = urllib.request.Request(url, headers={"User-Agent": AGENT})
     with urllib.request.urlopen(req, timeout=60) as fh:
         data = json.loads(fh.read().decode("utf-8"))
@@ -96,33 +129,33 @@ def fetch(qids):
     return out
 
 
-def main() -> int:
-    all_items = items()
-    done = int(CURSOR.read_text().strip()) if CURSOR.exists() else 0
+def main(which="gothic") -> int:
+    cfg = SETS[which]
+    all_items = items(cfg["source"])
+    done = int(cfg["cursor"].read_text().strip()) if cfg["cursor"].exists() else 0
     batch = all_items[done:done + LOOK_AT]
     if not batch:
-        print(f"Gothic labels: all {len(all_items)} items handled; nothing left to drip.")
-        OUT.write_text("# Gothic labels: the source is used up.\n", encoding="utf-8", newline="\n")
+        print(f"{cfg['name']}: all {len(all_items)} items handled; nothing left to drip.")
+        cfg["out"].write_text(f"# {cfg['name']}: the source is used up.\n", encoding="utf-8", newline="\n")
         return 0
     try:
-        live = fetch([q for q, _ in batch])
+        live = fetch([q for q, _ in batch], "|".join(cfg["langs"] + cfg["extra"]))
     except Exception as exc:  # noqa: BLE001 -- any failure, a 429 above all, stops this run's drip
-        print(f"Gothic labels: Wikidata read failed ({exc}); nothing written, cursor stays at {done}.")
+        print(f"{cfg['name']}: Wikidata read failed ({exc}); nothing written, cursor stays at {done}.")
         return 0
-    lines, looked = choose(batch, live)
+    lines, looked = choose(batch, live, langs=cfg["langs"], extra=cfg["extra"], keep=cfg["keep"])
     today = datetime.date.today().isoformat()
-    head = [f"# Gothic-script labels, {today}: items {done + 1}-{done + looked} of {len(all_items)}",
-            "# from data/gothic-labels/got_names.tsv (EmmaLeonhart/wikidata-gothic-script-labels). Paste into",
-            "# QuickStatements. A live label already in Gothic script was left alone.", ""]
-    OUT.write_text("\n".join(head + lines) + "\n", encoding="utf-8", newline="\n")
-    with LOG.open("a", encoding="utf-8", newline="\n") as fh:
+    head = [f"# {cfg['name']}, {today}: items {done + 1}-{done + looked} of {len(all_items)}",
+            f"# from {cfg['source'].relative_to(REPO).as_posix()} (EmmaLeonhart/wikidata-gothic-script-labels).",
+            f"# Paste into QuickStatements, stripping wd: first. {cfg['note']}", ""]
+    cfg["out"].write_text("\n".join(head + lines) + "\n", encoding="utf-8", newline="\n")
+    with cfg["log"].open("a", encoding="utf-8", newline="\n") as fh:
         for ln in lines:
             fh.write(f"{today}\t{ln}\n")
-    CURSOR.write_text(f"{done + looked}\n", encoding="utf-8", newline="\n")
-    got = sum(1 for ln in lines if "\tLgot\t" in ln)
-    print(f"Gothic labels: {got} Lgot and {len(lines) - got} Lmul lines from {looked} items; cursor {done + looked}.")
+    cfg["cursor"].write_text(f"{done + looked}\n", encoding="utf-8", newline="\n")
+    print(f"{cfg['name']}: {len(lines)} lines from {looked} items; cursor {done + looked}.")
     return 0
 
 
 if __name__ == "__main__":
-    raise SystemExit(main())
+    raise SystemExit(main(sys.argv[1] if len(sys.argv) > 1 else "gothic"))

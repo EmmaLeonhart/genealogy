@@ -39,3 +39,36 @@ def test_mul_only_where_the_item_has_none_and_missing_items_are_skipped():
     live = {"wd:Q1": {"mul": "already"}, "wd:Q2": {}}
     lines, _ = drip.choose(batch, live)
     assert lines == [f'wd:Q1\tLgot\t"{G}"', f'wd:Q2\tLgot\t"{G}"', 'wd:Q2\tLmul\t"B"']
+
+
+# The `other` drip (Emma, 2026-12-05: "From the same repo drip feed in 30 other underrepresented language labels").
+OTHER = drip.SETS["other"]
+
+
+def _other(batch, live):
+    return drip.choose(batch, live, langs=OTHER["langs"], extra=OTHER["extra"], keep=OTHER["keep"])
+
+
+def test_the_other_source_holds_toki_pona_church_slavonic_and_tatar():
+    got = drip.items(OTHER["source"])
+    langs = {lang for _, w in got for lang in w}
+    assert langs == {"tok", "cu", "tt"}
+    assert all(q.startswith("wd:Q") for q, _ in got)
+
+
+def test_toki_pona_only_where_the_item_has_none():
+    batch = [("wd:Q1", {"tok": "jan A"}), ("wd:Q2", {"tok": "jan B"})]
+    lines, looked = _other(batch, {"wd:Q1": {"tok": "jan Ante"}, "wd:Q2": {}})
+    assert lines == ['wd:Q2\tLtok\t"jan B"'] and looked == 2
+
+
+def test_cyrillic_labels_are_kept_and_latin_copies_replaced():
+    batch = [("wd:Q1", {"cu": "Бадъ", "tt": "Бад"})]
+    lines, _ = _other(batch, {"wd:Q1": {"cu": "Бадъ Портєръ", "tt": "Bud Porter"}})
+    assert lines == ['wd:Q1\tLtt\t"Бад"']
+
+
+def test_thirty_lines_a_run_and_an_item_is_never_split():
+    batch = [(f"wd:Q{i}", {"tok": "jan", "cu": "А", "tt": "Б"}) for i in range(1, 20)]
+    lines, looked = _other(batch, {f"wd:Q{i}": {} for i in range(1, 20)})
+    assert len(lines) == 30 and looked == 10

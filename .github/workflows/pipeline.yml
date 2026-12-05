@@ -726,6 +726,13 @@ jobs:
         continue-on-error: true
         run: python scripts/build-gothic-labels-drip.py
 
+      # Emma, 2026-12-05: "From the same repo drip feed in 30 other underrepresented language labels": the same repo's
+      # Toki Pona people and its Old Church Slavonic and Tatar mass-copy repairs (data/other-labels/), 30 a run, into
+      # reports/wikidata-other-labels.txt, again a batch of its own.
+      - name: Thirty more labels in Toki Pona, Old Church Slavonic and Tatar
+        continue-on-error: true
+        run: python scripts/build-gothic-labels-drip.py other
+
       # Runs in a lean rebuild too: since the ring watcher chains `batch_only` runs, those are
       # the only pipeline runs that complete, and a batch file added between full runs left
       # `test_the_batch_inventory_names_exactly_the_batches_on_disk` red (2026-10-03). It reads
