@@ -121,7 +121,10 @@ def main():
         return 0
 
     out.parent.mkdir(parents=True, exist_ok=True)
-    text = "\n".join(f"{qid}\t{gid}" for qid, gid in sorted(pairs)) + "\n"
+    # Every stored Q carries its namespace (Emma, 2026-11-29, the inochi-no-michikyo rework item). The P497 and
+    # P2889 rosters are written wd:Qn; the P2600 roster stays bare until its readers (about sixty) strip it too.
+    ns = "" if prop == "P2600" else "wd:"
+    text = "\n".join(f"{ns}{qid}\t{gid}" for qid, gid in sorted(pairs)) + "\n"
     out.write_text(text, encoding="utf-8")
     after = len(pairs)
     print(f"\nwrote {out.relative_to(ROOT)}: {before:,} -> {after:,} rows "

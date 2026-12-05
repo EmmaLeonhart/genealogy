@@ -312,6 +312,7 @@ def cbdb_identifications():
     by_cbdb = collections.defaultdict(set)
     for line in items.read_text(encoding="utf-8").splitlines():
         q, _, c = line.partition("\t")
+        q = q.removeprefix("wd:")   # the roster stores wd:Qn (2026-11-29)
         # Wikidata writes the CBDB id zero-padded to seven digits (`0030158`) and the Geni About
         # link does not (`person.php?id=30158`), so both sides drop their leading zeros.
         if q.startswith("Q") and c.strip():

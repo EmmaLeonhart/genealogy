@@ -126,6 +126,7 @@ def fs_roster():
         with open(P2889_ALL, encoding="utf-8", newline="") as fh:
             for line in fh:
                 parts = line.rstrip("\n").split(TAB)
+                parts[0] = parts[0].removeprefix("wd:")   # the roster stores wd:Qn (2026-11-29)
                 if len(parts) >= 2 and parts[0].startswith("Q"):
                     seen[parts[1]].add(parts[0])
     return {f: next(iter(q)) for f, q in seen.items() if len(q) == 1}

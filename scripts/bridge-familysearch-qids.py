@@ -76,6 +76,7 @@ def qid_by_fs() -> dict[str, str]:
     with open(ROSTER, encoding="utf-8") as fh:
         for line in fh:
             parts = line.rstrip("\n").split("\t")
+            parts[0] = parts[0].removeprefix("wd:")   # the roster stores wd:Qn (2026-11-29)
             if (len(parts) >= 2 and parts[0].startswith("Q")
                     and (parts[0], "P2889", parts[1]) not in skip):
                 out.setdefault(parts[1], parts[0])

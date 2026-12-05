@@ -157,6 +157,7 @@ def load_qids():
             with open(path, encoding="utf-8") as fh:
                 for line in fh:
                     p = line.rstrip("\n").split("\t")
+                    p[0] = p[0].removeprefix("wd:")   # the rosters store wd:Qn (2026-11-29)
                     if len(p) >= 2 and p[0].startswith("Q"):
                         out.setdefault(conv(p[1]), p[0])
     return {**fs, **geni}
