@@ -330,10 +330,15 @@ def main():
                          "model": ";".join(sorted(m - x)) or ";".join(sorted(m)),
                          "reality": ";".join(sorted(x - m)) or ";".join(sorted(x))})
 
+    # Every stored Q carries its namespace (Emma, 2026-11-29, the inochi-no-michikyo rework item): an item in the qid,
+    # model or reality column is written wd:Qn; build-from-diff.py strips it on reading.
+    def _wd(v):
+        return ";".join("wd:" + t if re.fullmatch(r"Q\d+", t) else t for t in v.split(";"))
+
     with open(args.out, "w", encoding="utf-8", newline="") as f:
         w = csv.DictWriter(f, fieldnames=list(rows[0]), delimiter="\t")
         w.writeheader()
-        w.writerows(rows)
+        w.writerows({**r, **{k: _wd(r[k]) for k in ("qid", "model", "reality")}} for r in rows)
 
     tally = collections.Counter(r["verdict"] for r in rows)
     print(f"\n{len(rows):,} differences over {len(ledger)} people\n")

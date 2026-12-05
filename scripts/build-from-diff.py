@@ -128,7 +128,10 @@ def main():
         print(f"{len(already)} items already have their P2600 in {spine.name}; skipped here")
 
     wanted = {"CONFLICT"} if args.conflicts_only else {"missing", "CONFLICT"}
-    rows = [r for r in csv.DictReader(open(diff, encoding="utf-8"), delimiter="\t")
+    # the diff stores wd:Qn in qid/model/reality (every stored Q carries its namespace, 2026-11-29); bare in use
+    rows = [{**r, **{k: ";".join(t.removeprefix("wd:") for t in (r.get(k) or "").split(";"))
+                     for k in ("qid", "model", "reality")}}
+            for r in csv.DictReader(open(diff, encoding="utf-8"), delimiter="\t")
             if r["verdict"] in wanted]
     n_conf = sum(1 for r in rows if r["verdict"] == "CONFLICT")
     print(f"{len(rows)} statements to project: {len(rows) - n_conf} missing, "
