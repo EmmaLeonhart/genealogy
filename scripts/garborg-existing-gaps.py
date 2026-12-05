@@ -181,7 +181,7 @@ def main():
     with open(dest, "w", encoding="utf-8", newline="") as f:
         w = csv.DictWriter(f, fieldnames=list(out[0]), delimiter="\t")
         w.writeheader()
-        w.writerows(out)
+        w.writerows({**r, "qid": ("wd:" + r["qid"]) if str(r.get("qid") or "")[:1] == "Q" else r.get("qid")} for r in out)  # wd:Qn: every stored Q carries its namespace (2026-11-29)
 
     print(f"wrote {dest.relative_to(ROOT)}\n")
     for r in out:

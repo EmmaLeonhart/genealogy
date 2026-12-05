@@ -117,7 +117,7 @@ def main() -> int:
     if pairs_csv.exists():
         with pairs_csv.open(encoding="utf-8", newline="") as fh:
             for row in csv.DictReader(fh):
-                g, q = row.get("geni_id", ""), row.get("qid", "")
+                g, q = row.get("geni_id", ""), row.get("qid", "").removeprefix("wd:")  # stored wd:Qn (2026-11-29)
                 if g in line and q and g not in linked:
                     embedded[g] = q
     linked.update(embedded)

@@ -105,7 +105,7 @@ def main() -> int:
     with OUT.open("w", encoding="utf-8", newline="") as fh:
         w = csv.writer(fh)
         w.writerow(["geni_id", "token", "han", "qid", "verdict"])
-        w.writerows(sorted(rows))
+        w.writerows(list(r[:3]) + [("wd:" + r[3]) if str(r[3])[:1] == "Q" else r[3]] + list(r[4:]) for r in sorted(rows))  # wd:Qn: every stored Q carries its namespace (2026-11-29)
     by = Counter(t for _, t, _, _, _ in rows)
     print(f"  bearers resolved: {len(rows):,}; bearers a Han form could not settle: {unresolved:,}")
     print("  by token: " + ", ".join(f"{k} {v}" for k, v in by.most_common(12)))

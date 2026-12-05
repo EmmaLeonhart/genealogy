@@ -134,7 +134,7 @@ def main() -> int:
     with tmp.open("w", encoding="utf-8", newline="") as fh:
         w = csv.DictWriter(fh, fieldnames=fields)
         w.writeheader()
-        w.writerows(rows)
+        w.writerows({**r, **{k: ("wd:" + r[k]) if str(r.get(k) or "")[:1] == "Q" else r.get(k) for k in ("qid", "redirect_to", "has_p31") if k in r}} for r in rows)  # wd:Qn: every stored Q carries its namespace (2026-11-29)
     tmp.replace(OUT)
     print(f"{len(rows)} items -> {OUT.relative_to(ROOT)}")
     return 0

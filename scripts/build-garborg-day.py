@@ -2799,8 +2799,8 @@ def _unnamed_take_familysearch_names(live_labels, table, path=None, renders=None
     renders = FS_RENDERS if renders is None else renders
     if not path.exists() or not live_labels:
         return []
-    rows = [r for r in csv.DictReader(path.open(encoding="utf-8", newline=""), delimiter="\t")
-            if (r.get("qid") or "").startswith("Q") and r.get("fs_id")]
+    rows = [r for r in csv.DictReader((ln[3:] if ln.startswith("wd:Q") else ln for ln in path.open(encoding="utf-8", newline="")), delimiter="\t")
+            if (r.get("qid") or "").startswith("Q") and r.get("fs_id")]  # stored wd:Qn (2026-11-29)
     if not rows:
         return []
     want_fs = {r["fs_id"] for r in rows}
