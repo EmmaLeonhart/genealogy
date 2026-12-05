@@ -25,6 +25,7 @@ OUT = "reports/rival-profiles.tsv"
 
 def rows(path):
     with io.open(path, encoding="utf-8", newline="") as fh:
+        fh = (( ln[3:] if ln.startswith("wd:Q") else ln).replace("\twd:Q", "\tQ").replace(",wd:Q", ",Q").replace(";wd:Q", ";Q").replace("|wd:Q", "|Q") for ln in fh)  # the table stores wd:Qn (2026-11-29)
         for row in csv.DictReader(fh, delimiter="\t"):
             yield row
 

@@ -744,6 +744,7 @@ def read_live_values():
               "statements the items already hold. Run scripts/refresh-live-values.py")
         return out
     with open(path, encoding="utf-8") as f:
+        f = (( ln[3:] if ln.startswith("wd:Q") else ln).replace("\twd:Q", "\tQ").replace(",wd:Q", ",Q").replace(";wd:Q", ";Q").replace("|wd:Q", "|Q") for ln in f)  # the table stores wd:Qn (2026-11-29)
         for row in csv.DictReader(f, delimiter="	"):
             out.add((row["qid"], row["property"], row["value"]))
     return out
@@ -4646,6 +4647,7 @@ def wikidata_subgraph(roots=SUBGRAPH_ROOTS, universe=None):
     live = ROOT / "reports" / "garborg-live-values.tsv"
     if live.exists():
         with open(live, encoding="utf-8") as fh:
+            fh = (( ln[3:] if ln.startswith("wd:Q") else ln).replace("\twd:Q", "\tQ").replace(",wd:Q", ",Q").replace(";wd:Q", ";Q").replace("|wd:Q", "|Q") for ln in fh)  # the table stores wd:Qn (2026-11-29)
             for row in csv.DictReader(fh, delimiter="	"):
                 if row["property"] in SUBGRAPH_PROPS and row["value"].startswith("Q"):
                     link(row["qid"], row["value"])
@@ -8651,6 +8653,7 @@ def main():
     live = ROOT / "reports" / "garborg-live-values.tsv"
     if live.exists():
         with open(live, encoding="utf-8") as f:
+            f = (( ln[3:] if ln.startswith("wd:Q") else ln).replace("\twd:Q", "\tQ").replace(",wd:Q", ",Q").replace(";wd:Q", ";Q").replace("|wd:Q", "|Q") for ln in f)  # the table stores wd:Qn (2026-11-29)
             for row in csv.DictReader(f, delimiter="	"):
                 if row.get("property") in ("P22", "P25") and row.get("value", "").startswith("Q"):
                     parents_of.setdefault(row["qid"], [])

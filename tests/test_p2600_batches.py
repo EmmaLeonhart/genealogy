@@ -600,7 +600,7 @@ def test_the_daily_batch_never_restates_what_the_item_already_holds():
     if not values.exists() or not batch.exists():
         pytest.skip("live values or the daily batch not built")
     live = {(r["qid"], r["property"], r["value"]) for r in
-            csv.DictReader(open(values, encoding="utf-8"), delimiter="\t")}
+            csv.DictReader((( ln[3:] if ln.startswith("wd:Q") else ln).replace("\twd:Q", "\tQ").replace(",wd:Q", ",Q").replace(";wd:Q", ";Q").replace("|wd:Q", "|Q") for ln in open(values, encoding="utf-8")), delimiter="\t")}  # the table stores wd:Qn (2026-11-29)
     assert len(live) > 500, f"only {len(live)} live statements — that is a broken read"
 
     repeats = []

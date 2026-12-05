@@ -40,7 +40,7 @@ def main():
             ledger[r["qid"]] = r
 
     have = collections.defaultdict(lambda: collections.defaultdict(list))
-    for r in csv.DictReader(io.open(LIVE, encoding="utf-8"), delimiter="\t"):
+    for r in csv.DictReader((( ln[3:] if ln.startswith("wd:Q") else ln).replace("\twd:Q", "\tQ").replace(",wd:Q", ",Q").replace(";wd:Q", ";Q").replace("|wd:Q", "|Q") for ln in io.open(LIVE, encoding="utf-8")), delimiter="\t"):  # the table stores wd:Qn (2026-11-29)
         have[r["qid"]][r["property"]].append(r["value"])
 
     rows, tally = [], collections.Counter()

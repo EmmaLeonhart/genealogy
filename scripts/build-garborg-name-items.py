@@ -479,6 +479,7 @@ def live_values():
     if not path.exists():
         return out
     with open(path, encoding="utf-8") as fh:
+        fh = (( ln[3:] if ln.startswith("wd:Q") else ln).replace("\twd:Q", "\tQ").replace(",wd:Q", ",Q").replace(";wd:Q", ";Q").replace("|wd:Q", "|Q") for ln in fh)  # the table stores wd:Qn (2026-11-29)
         r = csv.reader(fh, delimiter="\t")
         next(r, None)
         for row in r:

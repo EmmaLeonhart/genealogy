@@ -262,6 +262,7 @@ def known_live_values():
     if not path.exists():
         return set()
     with open(path, encoding="utf-8") as f:
+        f = (( ln[3:] if ln.startswith("wd:Q") else ln).replace("\twd:Q", "\tQ").replace(",wd:Q", ",Q").replace(";wd:Q", ";Q").replace("|wd:Q", "|Q") for ln in f)  # the table stores wd:Qn (2026-11-29)
         return {r["value"] for r in csv.DictReader(f, delimiter="	")
                 if (r.get("value") or "").startswith("Q")}
 

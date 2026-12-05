@@ -248,7 +248,11 @@ def main():
     with open(OUT, "w", encoding="utf-8", newline="") as f:
         w = csv.DictWriter(f, fieldnames=["qid", "property", "value"], delimiter="\t")
         w.writeheader()
-        w.writerows(rows)
+        # wd:Qn for the item and for an item value: every stored Q carries its namespace (2026-11-29); readers
+        # strip it at the start of a field, so a string value is never touched
+        w.writerows({"qid": "wd:" + r["qid"], "property": r["property"],
+                     "value": ("wd:" + r["value"]) if r["value"][:1] == "Q" and r["value"][1:].isdigit()
+                     else r["value"]} for r in rows)
     print(f"\n{len(rows):,} statements over {len(items)} items "
           f"-> {OUT.resolve().relative_to(ROOT)}")
 
