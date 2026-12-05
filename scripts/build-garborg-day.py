@@ -2648,6 +2648,7 @@ def piped_label_rows(path=None):
         return []
     out = []
     with path.open(encoding="utf-8", newline="") as fh:
+        fh = (fh_ln[3:] if fh_ln.startswith("wd:Q") else fh_ln for fh_ln in fh)  # the title-label tables store wd:Qn in their first column (2026-11-29)
         for row in csv.DictReader(fh, delimiter="\t"):
             live = row.get("live_mul") or row.get("live_en") or ""
             if "|" not in live or row.get("hold") or not row.get("proposed_label"):

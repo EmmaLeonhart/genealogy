@@ -203,6 +203,7 @@ def test_the_whole_committed_file_reads(pipes):
     if not path.exists():
         pytest.skip("the proposals file is not in this checkout")
     with path.open(encoding="utf-8", newline="") as handle:
+        handle = (handle_ln[3:] if handle_ln.startswith("wd:Q") else handle_ln for handle_ln in handle)  # the title-label tables store wd:Qn in their first column (2026-11-29)
         rows = [r for r in csv.DictReader(handle, delimiter="\t")
                 if "|" in (r.get("live_mul") or r.get("live_en") or "")]
     held = [r["qid"] for r in rows

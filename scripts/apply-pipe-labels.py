@@ -162,6 +162,7 @@ def main():
 
     pipes = _pipelabels()
     with SRC.open(encoding="utf-8", newline="") as fh:
+        fh = (fh_ln[3:] if fh_ln.startswith("wd:Q") else fh_ln for fh_ln in fh)  # the title-label tables store wd:Qn in their first column (2026-11-29)
         reader = csv.DictReader(fh, delimiter="\t")
         columns = list(reader.fieldnames or [])
         rows = list(reader)
@@ -176,7 +177,8 @@ def main():
     with tmp.open("w", encoding="utf-8", newline="") as fh:
         writer = csv.DictWriter(fh, fieldnames=columns, delimiter="\t", lineterminator="\n")
         writer.writeheader()
-        writer.writerows({k: row.get(k, "") for k in columns} for row in rows)
+        # wd:Qn: every stored Q carries its namespace (2026-11-29)
+        writer.writerows({k: (("wd:" + row[k]) if k == "qid" and str(row.get(k) or "")[:1] == "Q" else row.get(k, "")) for k in columns} for row in rows)
     os.replace(tmp, SRC)
 
     aliases = sum(len(r["proposed_aliases"].split(" | ")) for r in rows

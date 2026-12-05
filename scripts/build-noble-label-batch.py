@@ -78,6 +78,7 @@ def main():
     picked, langs = [], Counter()
     skipped = Counter()
     with SRC.open(encoding="utf-8", newline="") as f:
+        f = (f_ln[3:] if f_ln.startswith("wd:Q") else f_ln for f_ln in f)  # the title-label tables store wd:Qn in their first column (2026-11-29)
         for row in csv.DictReader(f, delimiter="\t"):
             if row["hold"]:
                 skipped[row["hold"]] += 1

@@ -163,7 +163,8 @@ def main():
     with tmp.open("w", encoding="utf-8", newline="") as f:
         w = csv.DictWriter(f, fieldnames=COLS, delimiter="\t", lineterminator="\n")
         w.writeheader()
-        w.writerows(rows)
+        # wd:Qn: every stored Q carries its namespace (2026-11-29); the sort above is on the bare qid
+        w.writerows({**r, "qid": ("wd:" + r["qid"]) if str(r.get("qid") or "")[:1] == "Q" else r.get("qid")} for r in rows)
     os.replace(tmp, dest)
 
     print(f"\nscanned {scanned:,} store items")

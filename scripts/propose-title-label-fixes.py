@@ -291,6 +291,7 @@ def main():
     att = _attestation()
     rows, holds = [], Counter()
     with SRC.open(encoding="utf-8", newline="") as f:
+        f = (f_ln[3:] if f_ln.startswith("wd:Q") else f_ln for f_ln in f)  # the title-label tables store wd:Qn in their first column (2026-11-29)
         for row in csv.DictReader(f, delimiter="\t"):
             live = row["live_mul"] or row["live_en"]
             title = row["leading_title"]
@@ -358,7 +359,8 @@ def main():
     with tmp.open("w", encoding="utf-8", newline="") as f:
         w = csv.DictWriter(f, fieldnames=COLS, delimiter="\t", lineterminator="\n")
         w.writeheader()
-        w.writerows(rows)
+        # wd:Qn: every stored Q carries its namespace (2026-11-29); the sort above is on the bare qid
+        w.writerows({**r, "qid": ("wd:" + r["qid"]) if str(r.get("qid") or "")[:1] == "Q" else r.get("qid")} for r in rows)
     os.replace(tmp, DEST)
 
     print(f"read {len(rows):,} rows from {SRC.relative_to(ROOT)}")

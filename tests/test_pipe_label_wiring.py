@@ -44,6 +44,7 @@ def day():
 @pytest.fixture(scope="module")
 def rows():
     with PROPOSALS.open(encoding="utf-8", newline="") as fh:
+        fh = (fh_ln[3:] if fh_ln.startswith("wd:Q") else fh_ln for fh_ln in fh)  # the title-label tables store wd:Qn in their first column (2026-11-29)
         return list(csv.DictReader(fh, delimiter="\t"))
 
 
