@@ -748,7 +748,8 @@ def seed_qids(path: Path) -> list[str]:
     seen: dict[str, None] = {}
     with Path(path).open(encoding="utf-8") as handle:
         for line in handle:
-            qid = line.split("\t", 1)[0].strip()
+            # a stored Q may carry its namespace, wd:Qn (2026-11-29); the fetch queue is bare
+            qid = line.split("\t", 1)[0].strip().removeprefix("wd:")
             if qid.startswith("Q"):
                 seen[qid] = None
     return list(seen)

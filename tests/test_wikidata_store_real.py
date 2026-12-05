@@ -122,6 +122,7 @@ def _seed_qids() -> set[str] | None:
     with SEED_FILE.open(encoding="utf-8") as handle:
         for line in handle:
             qid, _, _ = line.partition("\t")
+            qid = qid.removeprefix("wd:")   # a stored Q may carry its namespace (2026-11-29)
             if qid.startswith("Q"):
                 qids.add(qid)
     return qids or None
