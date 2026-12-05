@@ -176,6 +176,7 @@ def load_content(labels_path, dates_path, wanted):
     name, born, died = {}, {}, {}
     if labels_path.exists():
         with open(labels_path, encoding="utf-8", newline="") as fh:
+            fh = (ln[3:] if ln.startswith("wd:") else ln for ln in fh)  # labels.tsv stores wd:Qn in its qid column (2026-11-29)
             for row in csv.DictReader(fh, delimiter=TAB):
                 q = row["qid"]
                 if q in wanted:

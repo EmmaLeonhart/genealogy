@@ -369,6 +369,7 @@ def main():
 
     their_name, their_year, their_sex = {}, {}, {}
     with open(ROOT / "out" / "wikidata" / "labels.tsv", encoding="utf-8") as f:
+        f = (ln[3:] if ln.startswith("wd:") else ln for ln in f)  # labels.tsv stores wd:Qn in its qid column (2026-11-29)
         for row in csv.DictReader(f, delimiter="	"):
             their_name[row["qid"]] = (row["en"] or row["mul"] or row["no"]
                                       or row["nb"] or row["sv"] or row["da"])

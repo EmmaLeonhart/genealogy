@@ -352,6 +352,7 @@ def wikidata_labels(wanted):
     out = {}
     if LABELS_WD.exists():
         with io.open(LABELS_WD, encoding="utf-8") as fh:
+            fh = (ln[3:] if ln.startswith("wd:") else ln for ln in fh)  # labels.tsv stores wd:Qn in its qid column (2026-11-29)
             for line in fh:
                 parts = line.rstrip("\n").split("\t")
                 if parts[0] in wanted and len(parts) > 1:
@@ -395,6 +396,7 @@ def wikidata_facts(label_ids, chip_ids):
 
     if LABELS_WD.exists():
         with io.open(LABELS_WD, encoding="utf-8") as fh:
+            fh = (ln[3:] if ln.startswith("wd:") else ln for ln in fh)  # labels.tsv stores wd:Qn in its qid column (2026-11-29)
             for line in fh:
                 parts = line.rstrip("\n").split("\t")
                 if parts[0] in label_ids and len(parts) > 1:

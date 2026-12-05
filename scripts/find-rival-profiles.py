@@ -97,6 +97,7 @@ def main():
 
     label = {}
     with io.open(LABELS, encoding="utf-8", newline="") as fh:
+        fh = (ln[3:] if ln.startswith("wd:") else ln for ln in fh)  # labels.tsv stores wd:Qn in its qid column (2026-11-29)
         next(fh, None)
         for line in fh:
             parts = line.rstrip(chr(10)).split(chr(9))

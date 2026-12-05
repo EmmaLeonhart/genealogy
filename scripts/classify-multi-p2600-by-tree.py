@@ -68,6 +68,7 @@ def main():
             names[row["geni_id"]] = row["label_en"] or row["label_mul"]
     wlab = {}
     with open(ROOT / "out" / "wikidata" / "labels.tsv", encoding="utf-8") as f:
+        f = (ln[3:] if ln.startswith("wd:") else ln for ln in f)  # labels.tsv stores wd:Qn in its qid column (2026-11-29)
         for row in csv.DictReader(f, delimiter="\t"):
             if row["qid"] in multi:
                 wlab[row["qid"]] = (row["en"] or row["mul"] or row["sv"] or row["no"]

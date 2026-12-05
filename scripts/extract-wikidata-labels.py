@@ -117,7 +117,8 @@ def main():
                                 ids.append(f"{p}={clean(dv)}")
                     if not any(cols) and not al and not ids:
                         continue
-                    out.write(qid + "\t" + "\t".join(cols) + "\t"
+                    # wd:Qn in the qid column: every stored Q carries its namespace (2026-11-29); readers strip it
+                    out.write("wd:" + qid + "\t" + "\t".join(cols) + "\t"
                               + "|".join(al[:12]) + "\t" + ";".join(ids) + "\n")
                     rows += 1
             if n % 300 == 0:
