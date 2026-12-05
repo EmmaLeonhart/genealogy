@@ -161,7 +161,9 @@ def main():
                            ["qid", "redirected_to", "geni_id", "lang", "wikidata", "ours",
                             "state", "live_is_our_alias", "wikidata_aliases"])
         w.writeheader()
-        w.writerows(rows)
+        # wd:Qn in qid and redirected_to: every stored Q carries its namespace (2026-11-29)
+        wd = lambda v: ("wd:" + v) if str(v or "")[:1] == "Q" else v
+        w.writerows({**r, "qid": wd(r.get("qid")), "redirected_to": wd(r.get("redirected_to"))} for r in rows)
 
     print(f"\nwrote {OUT.relative_to(ROOT)} -- {len(rows):,} rows")
     for k, v in counts.items():

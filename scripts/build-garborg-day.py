@@ -3640,7 +3640,8 @@ def _cjk_follows_mul(table):
         return []
     out = []
     rows = {}
-    for row in csv.DictReader(audit.open(encoding="utf-8")):
+    # name-audit.csv stores wd:Qn in qid and redirected_to (2026-11-29)
+    for row in csv.DictReader((ln[3:] if ln.startswith("wd:Q") else ln).replace(",wd:Q", ",Q") for ln in audit.open(encoding="utf-8")):
         rows.setdefault(row["qid"], {})[row["lang"]] = row
     for qid, by_lang in sorted(rows.items()):
         if (by_lang.get("mul") or {}).get("state") != "match":

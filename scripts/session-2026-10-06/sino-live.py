@@ -16,7 +16,7 @@ def entities(ids):
         time.sleep(1)
     return out
 
-rows = [r for r in csv.DictReader(open(ROOT / "reports/sinosphere-name-statements.csv", encoding="utf-8"))
+rows = [r for r in csv.DictReader(ln.replace("wd:Q", "Q") for ln in open(ROOT / "reports/sinosphere-name-statements.csv", encoding="utf-8"))
         if r["source"] != "not ours"]
 junk = sorted({r["value"] for r in rows if not r["value_en"] and not r["value_ja"]})
 ents = entities([r["qid"] for r in rows] + junk)
