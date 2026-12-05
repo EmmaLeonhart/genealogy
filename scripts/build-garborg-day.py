@@ -1446,7 +1446,7 @@ def place_qid(raw):
                 for row in csv.DictReader(fh, delimiter="\t"):
                     depth, parts = int(row.get("depth") or 0), int(row.get("parts") or 0)
                     if row.get("qid") and (depth >= 2 or parts == 1):
-                        _PLACE_QIDS[row["place"]] = row["qid"]
+                        _PLACE_QIDS[row["place"]] = row["qid"].removeprefix("wd:")  # stored wd:Qn (2026-11-29)
                         _PLACE_LABELS[row["place"]] = (row.get("label_en") or "").strip()
     return _PLACE_QIDS.get(raw, "") if raw else ""
 
@@ -1601,7 +1601,7 @@ def occupation_of(raw):
             with open(path, encoding="utf-8", newline="") as fh:
                 for row in csv.DictReader(fh, delimiter="\t"):
                     if row.get("qid"):
-                        _OCCUPATIONS[row["occupation"]] = (row["qid"], row.get("label_en") or "")
+                        _OCCUPATIONS[row["occupation"]] = (row["qid"].removeprefix("wd:"), row.get("label_en") or "")  # stored wd:Qn (2026-11-29)
     return _OCCUPATIONS.get(raw, ("", "")) if raw else ("", "")
 
 

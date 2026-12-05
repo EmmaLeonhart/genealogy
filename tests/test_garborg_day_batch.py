@@ -252,7 +252,7 @@ def known_place_items(path=None):
     if not path.exists():
         return set()
     with open(path, encoding="utf-8") as f:
-        return {r["qid"] for r in csv.DictReader(f, delimiter="\t") if r.get("qid")}
+        return {r["qid"].removeprefix("wd:") for r in csv.DictReader(f, delimiter="\t") if r.get("qid")}  # stored wd:Qn (2026-11-29)
 
 
 def known_live_values():

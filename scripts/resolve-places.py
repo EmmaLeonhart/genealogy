@@ -231,7 +231,7 @@ def occupations_main(budget):
     done = {}
     if OCC_OUT.exists():
         with open(OCC_OUT, encoding="utf-8") as f:
-            done = {r["occupation"]: r for r in csv.DictReader(f, delimiter="\t")}
+            done = {r["occupation"]: {**r, "qid": (r.get("qid") or "").removeprefix("wd:")} for r in csv.DictReader(f, delimiter="\t")}  # stored wd:Qn (2026-11-29)
     todo = [o for o, _n in sorted(uses.items(), key=lambda kv: (-kv[1], kv[0])) if o not in done]
     print(f"{len(uses)} occupations in scope, {len(done)} cached, {len(todo)} to go; "
           f"resolving {min(len(todo), budget)}")
@@ -242,7 +242,8 @@ def occupations_main(budget):
         with open(tmp, "w", encoding="utf-8", newline="") as f:
             w = csv.DictWriter(f, fieldnames=OCC_FIELDS, delimiter="\t", lineterminator="\n")
             w.writeheader()
-            w.writerows(rows)
+            # wd:Qn: every stored Q carries its namespace (2026-11-29)
+            w.writerows({**r, "qid": ("wd:" + r["qid"]) if r.get("qid") else ""} for r in rows)
         tmp.replace(OCC_OUT)
         return rows
 
@@ -285,7 +286,7 @@ def main() -> int:
     done = {}
     if OUT.exists():
         with open(OUT, encoding="utf-8") as f:
-            done = {r["place"]: r for r in csv.DictReader(f, delimiter="\t")}
+            done = {r["place"]: {**r, "qid": (r.get("qid") or "").removeprefix("wd:")} for r in csv.DictReader(f, delimiter="\t")}  # stored wd:Qn (2026-11-29)
     fill_labels(list(done.values()))
     todo = [p for p, _n in sorted(uses.items(), key=lambda kv: (-kv[1], kv[0])) if p not in done]
     print(f"{len(uses)} places in scope, {len(done)} cached, {len(todo)} to go; "
@@ -296,7 +297,8 @@ def main() -> int:
         with open(tmp, "w", encoding="utf-8", newline="") as f:
             w = csv.DictWriter(f, fieldnames=FIELDS, delimiter="\t", lineterminator="\n")
             w.writeheader()
-            w.writerows(rows)
+            # wd:Qn: every stored Q carries its namespace (2026-11-29)
+            w.writerows({**r, "qid": ("wd:" + r["qid"]) if r.get("qid") else ""} for r in rows)
         tmp.replace(OUT)
         return rows
 
