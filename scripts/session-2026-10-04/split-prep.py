@@ -8,7 +8,7 @@ UA = "genealogy-session/1.0 (emma@order.life)"
 def api(**p):
     u = "https://www.wikidata.org/w/api.php?" + urllib.parse.urlencode({**p, "format": "json"})
     return json.load(urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": UA}), timeout=90))
-o = json.load(open(ROOT / "reports/session-2026-10-04/zipper-pairs-behind-wikidata-links.json", encoding="utf-8"))
+o = json.loads(open(ROOT / "reports/session-2026-10-04/zipper-pairs-behind-wikidata-links.json", encoding="utf-8").read().replace("wd:Q", "Q"))  # stored wd:Qn (2026-11-29)
 led = {}
 for r in csv.DictReader((ln.replace("\twd:Q", "\tQ") for ln in open(ROOT / "reports/garborg-qids.tsv", encoding="utf-8")), delimiter="\t"):
     led.setdefault(r["geni_id"], []).append(r["qid"])

@@ -44,8 +44,8 @@ LATIN = re.compile(r"^[A-Za-zĀāĒēĪīŌōŪūÂâÊêÎîÔôÛû' .-]+$")
 def main():
     size = [r for r in csv.DictReader((ln[3:] if ln.startswith("wd:Q") else ln for ln in open(ROOT / "reports/sinosphere-label-overrides-size-2026-10-06.csv",
                                            encoding="utf-8"))) if r["ours"]]  # stored wd:Qn (2026-11-29)
-    live = json.load(open(ROOT / "reports/sinosphere-label-live-2026-10-06.json", encoding="utf-8"))
-    hist = json.load(open(ROOT / "reports/sinosphere-label-history-2026-10-06.json", encoding="utf-8"))
+    live = json.loads(open(ROOT / "reports/sinosphere-label-live-2026-10-06.json", encoding="utf-8").read().replace("wd:Q", "Q"))  # stored wd:Qn (2026-11-29)
+    hist = json.loads(open(ROOT / "reports/sinosphere-label-history-2026-10-06.json", encoding="utf-8").read().replace("wd:Q", "Q"))  # stored wd:Qn (2026-11-29)
     pending = {r["qid"].removeprefix("wd:"): r["value"] for r in csv.DictReader(open(ROOT / "reports/label-applications.tsv",
                                                                  encoding="utf-8"), delimiter="\t")
                if r["kind"] == "L" and r["lang"] == "en"}

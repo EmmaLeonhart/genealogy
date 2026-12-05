@@ -80,7 +80,7 @@ def main():
             print(q, "already absent:", missing)
     (ROOT / "reports" / "geni-drift-fix-2026-10-08.qs").write_text("\n".join(qs) + "\n", encoding="utf-8", newline="\n")
     (ROOT / "reports" / "geni-drift-fix-aliases-2026-10-08.json").write_text(
-        json.dumps(aliases, ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")
+        json.dumps({("wd:" + k if k[:1] == "Q" else k): v for k, v in aliases.items()}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")  # stored wd:Qn (2026-11-29)
     with open(ROOT / "reports" / "removed-statements.tsv", "a", encoding="utf-8", newline="\n") as f:
         for q, p, v in removed:
             f.write(f"{q}\t{p}\t{v}\tEmma (Geni drift fix, positional walk)\t{today}\n")
