@@ -5,7 +5,8 @@
 #   add      Qa  Pp  Qb [Sx "v" ...]  done when Qa has Pp = Qb and, for each cited Sx "v", a reference carrying it
 #   remove  -Qa  Pp  Qb              done when Qa has no Pp = Qb
 #   term     Qa  Lxx|Dxx "text"       done when the label or description is already that text
-#   CREATE block                      done when an item already carries the person's FamilySearch id (P2889)
+#   CREATE block                      done when an item already carries the person's FamilySearch id (P2889),
+#                                     or, with none, its Geni id (P2600), or its Knowledge Graph id (P2671)
 # Anything else is kept as it is. A line whose item cannot be read is kept.
 import json, re, time, urllib.parse, urllib.request
 
@@ -62,9 +63,9 @@ def fetch(qids):
     return out
 
 
-def by_familysearch(fs_id):
+def by_familysearch(fs_id, prop="P2889"):
     try:
-        r = _get({"action": "query", "list": "search", "srsearch": f"haswbstatement:P2889={fs_id}", "srlimit": "1",
+        r = _get({"action": "query", "list": "search", "srsearch": f'haswbstatement:"{prop}={fs_id}"', "srlimit": "1",
                   "format": "json"})
     except Exception:
         return None
@@ -125,7 +126,11 @@ def still_to_do(lines):
         if l == "CREATE":
             fs = next((m.group(1) for x in u for m in [re.search(r'P2889\t"([^"]+)"', x)] if m), None) or \
                  next((m.group(1) for x in u for m in [re.search(r'S2889\t"([^"]+)"', x)] if m), None)
-            done = bool(fs and by_familysearch(fs)); time.sleep(1)
+            # A living person has no FamilySearch id: the block's Geni id, then its Google Knowledge Graph id, marks
+            # it done instead, so the Cometan family's creations go out once (2026-12-05).
+            key = ("P2889", fs) if fs else next(((p, m.group(1)) for p in ("P2600", "P2671") for x in u
+                                                 for m in [re.search(p + r'	"([^"]+)"', x)] if m), None)
+            done = bool(key and by_familysearch(key[1], key[0])); time.sleep(1)
         elif (m := STMT.match(l)):
             neg, a, p, b, refs = m.groups()
             if a in ent:
