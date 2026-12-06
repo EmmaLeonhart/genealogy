@@ -614417,6 +614417,25 @@
       }
      ],
      "type": "statement"
+    },
+    {
+     "id": "Q142383657$2DEA08ED-EE16-499D-B084-ACE7F96FC558",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142392000",
+        "numeric-id": 142392000
+       }
+      },
+      "hash": "4043431170c7ceebbe07397016a5a6cbfd9317e2",
+      "property": "P40",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "type": "statement"
     }
    ],
    "P569": [
@@ -614562,8 +614581,8 @@
     "value": "约瑟夫·普雷斯科特"
    }
   },
-  "lastrevid": 2577996463,
-  "modified": "2026-12-05T04:13:57Z",
+  "lastrevid": 2578382121,
+  "modified": "2026-12-06T00:07:54Z",
   "ns": 0,
   "pageid": 136017698,
   "sitelinks": {},
@@ -614609,6 +614628,49 @@
       },
       "hash": "ac29e63a405b3151c83eb1aef46eea21347aedc2",
       "property": "P22",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "0c1f97531dcb75bf621bd7bd59e62b74122a502d",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000148776598934"
+          },
+          "hash": "adfe2d3d6c72b7a31d6c25e6c42fd13542d9a63d",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
+   "P25": [
+    {
+     "id": "Q142386057$5F33A269-0841-4BD7-9398-E5B8C234F17E",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142386053",
+        "numeric-id": 142386053
+       }
+      },
+      "hash": "3df105bd762073de114208c56c910167489abdf7",
+      "property": "P25",
       "snaktype": "value"
      },
      "rank": "normal",
@@ -614857,12 +614919,285 @@
     "value": "伊泽贝尔·瓦尔布里克"
    }
   },
-  "lastrevid": 2577996429,
-  "modified": "2026-12-05T04:13:53Z",
+  "lastrevid": 2578379828,
+  "modified": "2026-12-06T00:01:19Z",
   "ns": 0,
   "pageid": 136020384,
   "sitelinks": {},
   "title": "Q142386057",
+  "type": "item"
+ },
+ "Q142391993": {
+  "aliases": {},
+  "claims": {
+   "P21": [
+    {
+     "id": "Q142391993$F836BCBB-7BE5-4402-A5D7-DC336077CFD1",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q6581072",
+        "numeric-id": 6581072
+       }
+      },
+      "hash": "5760796ff6ebc63aae12cdcbf509b07ebf0bd201",
+      "property": "P21",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "type": "statement"
+    }
+   ],
+   "P2600": [
+    {
+     "id": "Q142391993$2A0F0E1D-DE85-4D40-BA35-77AD22FFD0DD",
+     "mainsnak": {
+      "datatype": "external-id",
+      "datavalue": {
+       "type": "string",
+       "value": "6000000148776564565"
+      },
+      "hash": "1e51a6011aab80eae7ada8d3c84321ee7b8d3b23",
+      "property": "P2600",
+      "snaktype": "value"
+     },
+     "qualifiers": {
+      "P1810": [
+       {
+        "datatype": "string",
+        "datavalue": {
+         "type": "string",
+         "value": "Elizabeth Alice Farnworth"
+        },
+        "hash": "b31c7c61f4e896343a90687a9f369e66c4978957",
+        "property": "P1810",
+        "snaktype": "value"
+       }
+      ]
+     },
+     "qualifiers-order": [
+      "P1810"
+     ],
+     "rank": "normal",
+     "type": "statement"
+    }
+   ],
+   "P31": [
+    {
+     "id": "Q142391993$FF3ED3EF-EBEA-4665-8D51-FBD581051E8A",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q5",
+        "numeric-id": 5
+       }
+      },
+      "hash": "ad7d38a03cdd40cdc373de0dc4e7b7fcbccb31d9",
+      "property": "P31",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "type": "statement"
+    }
+   ],
+   "P40": [
+    {
+     "id": "Q142391993$7C39903E-2BC8-4084-AC38-8A00966E433F",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142386061",
+        "numeric-id": 142386061
+       }
+      },
+      "hash": "65560a7477ed00f6be785e960ddbcfcd0e31edbe",
+      "property": "P40",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "06c5272daa6bca17fcb3c893105f676a6f6ddc68",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000148776564565"
+          },
+          "hash": "1e51a6011aab80eae7ada8d3c84321ee7b8d3b23",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
+   "P569": [
+    {
+     "id": "Q142391993$C2AFCA15-0973-42DD-BE41-652852B6A960",
+     "mainsnak": {
+      "datatype": "time",
+      "datavalue": {
+       "type": "time",
+       "value": {
+        "after": 0,
+        "before": 0,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+        "precision": 9,
+        "time": "+1887-00-00T00:00:00Z",
+        "timezone": 0
+       }
+      },
+      "hash": "3f6fe69bf4906adf0260be76b3975d3e33dbcca9",
+      "property": "P569",
+      "snaktype": "value"
+     },
+     "qualifiers": {
+      "P1480": [
+       {
+        "datatype": "wikibase-item",
+        "datavalue": {
+         "type": "wikibase-entityid",
+         "value": {
+          "entity-type": "item",
+          "id": "Q5727902",
+          "numeric-id": 5727902
+         }
+        },
+        "hash": "cb40f2027a88b8d23735681aaccba1069a574f54",
+        "property": "P1480",
+        "snaktype": "value"
+       }
+      ]
+     },
+     "qualifiers-order": [
+      "P1480"
+     ],
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "06c5272daa6bca17fcb3c893105f676a6f6ddc68",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000148776564565"
+          },
+          "hash": "1e51a6011aab80eae7ada8d3c84321ee7b8d3b23",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
+   "P570": [
+    {
+     "id": "Q142391993$CDA0C0EF-3B70-4652-9751-C0BCF9266059",
+     "mainsnak": {
+      "datatype": "time",
+      "datavalue": {
+       "type": "time",
+       "value": {
+        "after": 0,
+        "before": 0,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+        "precision": 10,
+        "time": "+1970-07-00T00:00:00Z",
+        "timezone": 0
+       }
+      },
+      "hash": "ab2ce0a9edfd35dca3b9c983f99e65d97962ec96",
+      "property": "P570",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "06c5272daa6bca17fcb3c893105f676a6f6ddc68",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000148776564565"
+          },
+          "hash": "1e51a6011aab80eae7ada8d3c84321ee7b8d3b23",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ]
+  },
+  "descriptions": {
+   "en": {
+    "language": "en",
+    "value": "circa 1887 Preston, Lancashire, England - Jul 1970 Amounderness, Lancashire, England"
+   }
+  },
+  "id": "Q142391993",
+  "labels": {
+   "en": {
+    "language": "en",
+    "value": "Elizabeth Alice Farnworth"
+   },
+   "ja": {
+    "language": "ja",
+    "value": "エリザベス・アリス・ファルンヴォルト"
+   },
+   "ko": {
+    "language": "ko",
+    "value": "에리자베트 아리스 파른워르트"
+   },
+   "mul": {
+    "language": "mul",
+    "value": "Elizabeth Alice Farnworth"
+   },
+   "zh": {
+    "language": "zh",
+    "value": "伊丽莎白·爱丽丝·法尔恩沃尔特"
+   }
+  },
+  "lastrevid": 2578380657,
+  "modified": "2026-12-06T00:03:40Z",
+  "ns": 0,
+  "pageid": 136026246,
+  "sitelinks": {},
+  "title": "Q142391993",
   "type": "item"
  },
  "Q142441": {

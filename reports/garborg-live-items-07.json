@@ -629233,6 +629233,27 @@
      "type": "statement"
     }
    ],
+   "P40": [
+    {
+     "id": "Q142375895$F02CEEB3-FE81-420F-B6CA-4C49017C4990",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142391940",
+        "numeric-id": 142391940
+       }
+      },
+      "hash": "1ca9b7107d926e691d18f6e3331477f6810d63c9",
+      "property": "P40",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "type": "statement"
+    }
+   ],
    "P569": [
     {
      "id": "Q142375895$2D1389CA-C153-44DC-9E15-A9EEC54B9E46",
@@ -629381,8 +629402,8 @@
     "value": "玛丽·科夫佩尔特瓦伊特"
    }
   },
-  "lastrevid": 2577486660,
-  "modified": "2026-12-03T21:31:04Z",
+  "lastrevid": 2578374242,
+  "modified": "2026-12-05T23:45:03Z",
   "ns": 0,
   "pageid": 136009908,
   "sitelinks": {},
@@ -629518,6 +629539,49 @@
      "type": "statement"
     }
    ],
+   "P40": [
+    {
+     "id": "Q142386055$D41BCB31-0BC4-45F8-B2F3-D2BE7BD1DD29",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142391982",
+        "numeric-id": 142391982
+       }
+      },
+      "hash": "47c2830f72b37a61707ff572f7426492bb0b0a33",
+      "property": "P40",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "3b67850ebc3b6971196786b3e9877d4b9aa84097",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000149533492864"
+          },
+          "hash": "8ef1fd937ece74161129cb85669fcd66658e1ce7",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
    "P569": [
     {
      "id": "Q142386055$420F6B36-DE6A-4668-A597-D2342C071C9A",
@@ -629640,8 +629704,8 @@
     "value": "弗朗西斯·姆克梅隆"
    }
   },
-  "lastrevid": 2577996414,
-  "modified": "2026-12-05T04:13:51Z",
+  "lastrevid": 2578379164,
+  "modified": "2026-12-05T23:59:25Z",
   "ns": 0,
   "pageid": 136020382,
   "sitelinks": {},

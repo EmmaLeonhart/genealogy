@@ -613456,6 +613456,49 @@
      "type": "statement"
     }
    ],
+   "P25": [
+    {
+     "id": "Q142386021$EB339FF0-0CBA-4D4A-87DA-270EB9A2F49C",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142386064",
+        "numeric-id": 142386064
+       }
+      },
+      "hash": "32de32118bf95c6fb5320e89242782bc86faa065",
+      "property": "P25",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "e94ef7bebd9816772033ab4f55691295553e35fa",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000148776564674"
+          },
+          "hash": "12a3ebe0fd79d7fb4a596d8669fcfdf0e0af45b7",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
    "P2600": [
     {
      "id": "Q142386021$8F3ECD87-AF66-4B94-8055-F9A4BF27E432",
@@ -613548,15 +613591,27 @@
   "labels": {
    "en": {
     "language": "en",
-    "value": "NN"
+    "value": "daughter of Nicholas Cottam"
+   },
+   "ja": {
+    "language": "ja",
+    "value": "ニコラス・コッタムの娘"
+   },
+   "ko": {
+    "language": "ko",
+    "value": "니초라스 코탐의 딸"
    },
    "mul": {
     "language": "mul",
     "value": "NN"
+   },
+   "zh": {
+    "language": "zh",
+    "value": "尼古拉斯·科塔姆之女"
    }
   },
-  "lastrevid": 2577996199,
-  "modified": "2026-12-05T04:13:28Z",
+  "lastrevid": 2578381514,
+  "modified": "2026-12-06T00:06:09Z",
   "ns": 0,
   "pageid": 136020346,
   "sitelinks": {},
@@ -613584,6 +613639,92 @@
       "snaktype": "value"
      },
      "rank": "normal",
+     "type": "statement"
+    }
+   ],
+   "P22": [
+    {
+     "id": "Q142386053$D84E23F7-0045-4E02-99D7-BF5B70A6A59E",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142391999",
+        "numeric-id": 142391999
+       }
+      },
+      "hash": "6be79ded28ef0c95174892c7d0e3a75f2192ed16",
+      "property": "P22",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "13d73177586d357e5cd6bde3568358c607871621",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000148776599505"
+          },
+          "hash": "843cd9be1c27d9eecdfb56073b36457c27ac341e",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
+   "P25": [
+    {
+     "id": "Q142386053$2061445E-F7AC-442A-9A89-CE3F0E4E4CCA",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142391998",
+        "numeric-id": 142391998
+       }
+      },
+      "hash": "4ce04929e740763ee709ddcb606e9bc755a0f8b2",
+      "property": "P25",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "77a9a11e9936c4f24309bdfedc6d1c08c1f41ae7",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000148776599481"
+          },
+          "hash": "7c651bf350222b811b78a4895bb96de307af6132",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600"
+       ]
+      }
+     ],
      "type": "statement"
     }
    ],
@@ -613699,6 +613840,47 @@
        }
       },
       "hash": "5974f5c57d5ee174e4e036d678254ec0a591e0a9",
+      "property": "P40",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "cb1111246eb9a9ce543d06e1a285c903035d21cd",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000148776564404"
+          },
+          "hash": "b5430003e2e08db55cece27bbf7f116321bf703a",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600"
+       ]
+      }
+     ],
+     "type": "statement"
+    },
+    {
+     "id": "Q142386053$4F8EB6F9-8D52-4F3C-A137-67F97600997C",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142386057",
+        "numeric-id": 142386057
+       }
+      },
+      "hash": "b28080e0a387137958084879b78abeb4660d10ad",
       "property": "P40",
       "snaktype": "value"
      },
@@ -613850,8 +614032,8 @@
     "value": "伊丽莎白·艾伦·兰开斯特"
    }
   },
-  "lastrevid": 2577996396,
-  "modified": "2026-12-05T04:13:48Z",
+  "lastrevid": 2578381996,
+  "modified": "2026-12-06T00:07:31Z",
   "ns": 0,
   "pageid": 136020380,
   "sitelinks": {},

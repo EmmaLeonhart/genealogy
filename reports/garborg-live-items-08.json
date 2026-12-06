@@ -642567,6 +642567,417 @@
   "title": "Q142386040",
   "type": "item"
  },
+ "Q142391960": {
+  "aliases": {},
+  "claims": {
+   "P21": [
+    {
+     "id": "Q142391960$2896D009-C586-4E99-8B67-C187979EC919",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q6581097",
+        "numeric-id": 6581097
+       }
+      },
+      "hash": "85ad4b1c7348f7a5aac521135040d74e91fb5939",
+      "property": "P21",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "type": "statement"
+    }
+   ],
+   "P25": [
+    {
+     "id": "Q142391960$3F1D98D7-D4EE-471C-9C95-18DFBB1822C1",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142386065",
+        "numeric-id": 142386065
+       }
+      },
+      "hash": "9f82c61ea31252ec2431c7138abcb42740655096",
+      "property": "P25",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "6114e792d635333d2652ba4273cddac3e18efefb",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000149533469846"
+          },
+          "hash": "0104c6d8666311335490e0e4e77a82b73ca6cf48",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
+   "P2600": [
+    {
+     "id": "Q142391960$A372074F-247A-4BF4-A06E-DD48A78DACB6",
+     "mainsnak": {
+      "datatype": "external-id",
+      "datavalue": {
+       "type": "string",
+       "value": "6000000149533469846"
+      },
+      "hash": "0104c6d8666311335490e0e4e77a82b73ca6cf48",
+      "property": "P2600",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "type": "statement"
+    }
+   ],
+   "P31": [
+    {
+     "id": "Q142391960$2EC70BCB-5AED-47A2-9442-8D5A0AC5B440",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q5",
+        "numeric-id": 5
+       }
+      },
+      "hash": "ad7d38a03cdd40cdc373de0dc4e7b7fcbccb31d9",
+      "property": "P31",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "type": "statement"
+    }
+   ]
+  },
+  "descriptions": {
+   "en": {
+    "language": "en",
+    "value": "Geni 6000000149533469846"
+   }
+  },
+  "id": "Q142391960",
+  "labels": {
+   "en": {
+    "language": "en",
+    "value": "NN"
+   },
+   "mul": {
+    "language": "mul",
+    "value": "NN"
+   }
+  },
+  "lastrevid": 2578376032,
+  "modified": "2026-12-05T23:50:26Z",
+  "ns": 0,
+  "pageid": 136026216,
+  "sitelinks": {},
+  "title": "Q142391960",
+  "type": "item"
+ },
+ "Q142391976": {
+  "aliases": {
+   "mul": [
+    {
+     "language": "mul",
+     "value": "Alice Eccles"
+    }
+   ]
+  },
+  "claims": {
+   "P21": [
+    {
+     "id": "Q142391976$B0B51798-1DF3-4330-8D79-F43F6800CF7C",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q6581072",
+        "numeric-id": 6581072
+       }
+      },
+      "hash": "5760796ff6ebc63aae12cdcbf509b07ebf0bd201",
+      "property": "P21",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "type": "statement"
+    }
+   ],
+   "P2600": [
+    {
+     "id": "Q142391976$D43E358D-2410-47B9-9B6D-D116C47D75CD",
+     "mainsnak": {
+      "datatype": "external-id",
+      "datavalue": {
+       "type": "string",
+       "value": "6000000148776599116"
+      },
+      "hash": "9cec528ad1c4193c0e1a41e9ea8908aa528561b7",
+      "property": "P2600",
+      "snaktype": "value"
+     },
+     "qualifiers": {
+      "P1810": [
+       {
+        "datatype": "string",
+        "datavalue": {
+         "type": "string",
+         "value": "Alice Pilkington or Haythorn"
+        },
+        "hash": "32cb437d5c80aa30a6563cef36c04cefffcc7cd2",
+        "property": "P1810",
+        "snaktype": "value"
+       }
+      ]
+     },
+     "qualifiers-order": [
+      "P1810"
+     ],
+     "rank": "normal",
+     "type": "statement"
+    }
+   ],
+   "P31": [
+    {
+     "id": "Q142391976$43CF8813-9C7C-4758-AE77-88C345686B95",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q5",
+        "numeric-id": 5
+       }
+      },
+      "hash": "ad7d38a03cdd40cdc373de0dc4e7b7fcbccb31d9",
+      "property": "P31",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "type": "statement"
+    }
+   ],
+   "P40": [
+    {
+     "id": "Q142391976$05717703-4EE5-4F9E-BE4D-25F17C811657",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142386064",
+        "numeric-id": 142386064
+       }
+      },
+      "hash": "a9d1b03e57440eded842ae3c0fe9dcdd60f11775",
+      "property": "P40",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "52160b5273c65a0f26633a804a3b0a8ff1424038",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000148776599116"
+          },
+          "hash": "9cec528ad1c4193c0e1a41e9ea8908aa528561b7",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
+   "P569": [
+    {
+     "id": "Q142391976$00C485A6-8CB6-436A-83AF-C3C400587059",
+     "mainsnak": {
+      "datatype": "time",
+      "datavalue": {
+       "type": "time",
+       "value": {
+        "after": 0,
+        "before": 0,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+        "precision": 9,
+        "time": "+1847-00-00T00:00:00Z",
+        "timezone": 0
+       }
+      },
+      "hash": "cb7733c9a3b16637d39ea2047d5fcb977bfd7090",
+      "property": "P569",
+      "snaktype": "value"
+     },
+     "qualifiers": {
+      "P1480": [
+       {
+        "datatype": "wikibase-item",
+        "datavalue": {
+         "type": "wikibase-entityid",
+         "value": {
+          "entity-type": "item",
+          "id": "Q5727902",
+          "numeric-id": 5727902
+         }
+        },
+        "hash": "cb40f2027a88b8d23735681aaccba1069a574f54",
+        "property": "P1480",
+        "snaktype": "value"
+       }
+      ]
+     },
+     "qualifiers-order": [
+      "P1480"
+     ],
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "52160b5273c65a0f26633a804a3b0a8ff1424038",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000148776599116"
+          },
+          "hash": "9cec528ad1c4193c0e1a41e9ea8908aa528561b7",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
+   "P570": [
+    {
+     "id": "Q142391976$95A377FE-339C-44E8-9DB5-86292CED448E",
+     "mainsnak": {
+      "datatype": "time",
+      "datavalue": {
+       "type": "time",
+       "value": {
+        "after": 0,
+        "before": 0,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+        "precision": 10,
+        "time": "+1912-07-00T00:00:00Z",
+        "timezone": 0
+       }
+      },
+      "hash": "250df76015805d28f0bfad0ee2e9e68f3a2c42d0",
+      "property": "P570",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "52160b5273c65a0f26633a804a3b0a8ff1424038",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000148776599116"
+          },
+          "hash": "9cec528ad1c4193c0e1a41e9ea8908aa528561b7",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ]
+  },
+  "descriptions": {
+   "en": {
+    "language": "en",
+    "value": "circa 1847 Blackburn, Lancashire, England - Jul 1912 Lancashire, United Kingdom"
+   }
+  },
+  "id": "Q142391976",
+  "labels": {
+   "en": {
+    "language": "en",
+    "value": "Alice Pilkington or Haythorn"
+   },
+   "ja": {
+    "language": "ja",
+    "value": "アリス・ピルキントン・オル・ハイトルン"
+   },
+   "ko": {
+    "language": "ko",
+    "value": "아리스 필킹톤 오르 하이토른"
+   },
+   "mul": {
+    "language": "mul",
+    "value": "Alice Pilkington or Haythorn"
+   },
+   "zh": {
+    "language": "zh",
+    "value": "爱丽丝·皮尔金顿·奥尔·哈伊托尔恩"
+   }
+  },
+  "lastrevid": 2578377948,
+  "modified": "2026-12-05T23:55:55Z",
+  "ns": 0,
+  "pageid": 136026232,
+  "sitelinks": {},
+  "title": "Q142391976",
+  "type": "item"
+ },
  "Q1445064": {
   "aliases": {
    "de": [

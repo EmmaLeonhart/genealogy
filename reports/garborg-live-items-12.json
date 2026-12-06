@@ -608022,6 +608022,258 @@
   "title": "Q142385004",
   "type": "item"
  },
+ "Q142391996": {
+  "aliases": {},
+  "claims": {
+   "P21": [
+    {
+     "id": "Q142391996$ADCB0C0A-E3FA-43A7-88AE-6BE435162D4F",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q6581097",
+        "numeric-id": 6581097
+       }
+      },
+      "hash": "85ad4b1c7348f7a5aac521135040d74e91fb5939",
+      "property": "P21",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "type": "statement"
+    }
+   ],
+   "P26": [
+    {
+     "id": "Q142391996$313EA06E-2C19-412B-9338-FF900A66B6F7",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142386065",
+        "numeric-id": 142386065
+       }
+      },
+      "hash": "d5b2388397d8e839da9d3ff037f13b905542ba6f",
+      "property": "P26",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "3ec30460c71178a01d0b212e481cf7147c99813d",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000149533469822"
+          },
+          "hash": "1a0d33a83a2ade2b881a9cc4bd78835e8e277a45",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
+   "P2600": [
+    {
+     "id": "Q142391996$13C709E7-2364-4A27-B4B3-BA06B40D0F3F",
+     "mainsnak": {
+      "datatype": "external-id",
+      "datavalue": {
+       "type": "string",
+       "value": "6000000149533469822"
+      },
+      "hash": "1a0d33a83a2ade2b881a9cc4bd78835e8e277a45",
+      "property": "P2600",
+      "snaktype": "value"
+     },
+     "qualifiers": {
+      "P1810": [
+       {
+        "datatype": "string",
+        "datavalue": {
+         "type": "string",
+         "value": "George Bolton"
+        },
+        "hash": "f03abda4b2033d774298d219a419de5b691dbcf0",
+        "property": "P1810",
+        "snaktype": "value"
+       }
+      ]
+     },
+     "qualifiers-order": [
+      "P1810"
+     ],
+     "rank": "normal",
+     "type": "statement"
+    }
+   ],
+   "P31": [
+    {
+     "id": "Q142391996$86122767-5EEE-4F49-89F8-1CB9668A661E",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q5",
+        "numeric-id": 5
+       }
+      },
+      "hash": "ad7d38a03cdd40cdc373de0dc4e7b7fcbccb31d9",
+      "property": "P31",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "type": "statement"
+    }
+   ],
+   "P569": [
+    {
+     "id": "Q142391996$8E142A07-2DCC-4F62-890A-78A0678B0285",
+     "mainsnak": {
+      "datatype": "time",
+      "datavalue": {
+       "type": "time",
+       "value": {
+        "after": 0,
+        "before": 0,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+        "precision": 11,
+        "time": "+1923-06-09T00:00:00Z",
+        "timezone": 0
+       }
+      },
+      "hash": "369c5810c4c8a2e45c6b24f38ca9636706887e63",
+      "property": "P569",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "3ec30460c71178a01d0b212e481cf7147c99813d",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000149533469822"
+          },
+          "hash": "1a0d33a83a2ade2b881a9cc4bd78835e8e277a45",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
+   "P570": [
+    {
+     "id": "Q142391996$D52AE5CE-0FAD-49AF-B6E1-E3807C44BE76",
+     "mainsnak": {
+      "datatype": "time",
+      "datavalue": {
+       "type": "time",
+       "value": {
+        "after": 0,
+        "before": 0,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+        "precision": 11,
+        "time": "+1990-09-19T00:00:00Z",
+        "timezone": 0
+       }
+      },
+      "hash": "fec8802874f25b2cefb68d3b19bad19ea2f8d912",
+      "property": "P570",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "3ec30460c71178a01d0b212e481cf7147c99813d",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000149533469822"
+          },
+          "hash": "1a0d33a83a2ade2b881a9cc4bd78835e8e277a45",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ]
+  },
+  "descriptions": {
+   "en": {
+    "language": "en",
+    "value": "9 Jun 1923 Chorley, Lancashire - 19 Sep 1990 Wythenshaw Hostpital Manchester"
+   }
+  },
+  "id": "Q142391996",
+  "labels": {
+   "en": {
+    "language": "en",
+    "value": "George Bolton"
+   },
+   "ja": {
+    "language": "ja",
+    "value": "ジョージ・ボルトン"
+   },
+   "ko": {
+    "language": "ko",
+    "value": "게오르게 볼톤"
+   },
+   "mul": {
+    "language": "mul",
+    "value": "George Bolton"
+   },
+   "zh": {
+    "language": "zh",
+    "value": "乔治·博尔通"
+   }
+  },
+  "lastrevid": 2578381152,
+  "modified": "2026-12-06T00:05:10Z",
+  "ns": 0,
+  "pageid": 136026249,
+  "sitelinks": {},
+  "title": "Q142391996",
+  "type": "item"
+ },
  "Q144348": {
   "aliases": {
    "ast": [

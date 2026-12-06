@@ -684695,6 +684695,49 @@
      "type": "statement"
     }
    ],
+   "P25": [
+    {
+     "id": "Q142386061$B882A852-AD33-424F-AE26-CA1056B4C351",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142391993",
+        "numeric-id": 142391993
+       }
+      },
+      "hash": "a708c913cb9aeef51bdeda0650b75335a0a6c2db",
+      "property": "P25",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "06c5272daa6bca17fcb3c893105f676a6f6ddc68",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000148776564565"
+          },
+          "hash": "1e51a6011aab80eae7ada8d3c84321ee7b8d3b23",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
    "P26": [
     {
      "id": "Q142386061$0A7CE975-B028-47E8-9DFE-DA8BC37350C3",
@@ -684807,6 +684850,47 @@
        }
       },
       "hash": "a42e371bd2f88399a4d65deee07898e1d34a9f62",
+      "property": "P40",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "b654837ed16811cca36dd8c963c3f04cbafbaf6a",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000148776564026"
+          },
+          "hash": "dcf25e65c599971a6cabf61803f51c74ac5b1683",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600"
+       ]
+      }
+     ],
+     "type": "statement"
+    },
+    {
+     "id": "Q142386061$DBA78101-6E85-405A-881B-A04144C94048",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142386067",
+        "numeric-id": 142386067
+       }
+      },
+      "hash": "7383b0580239a9e49db2addc9dbff11658e08501",
       "property": "P40",
       "snaktype": "value"
      },
@@ -684958,8 +685042,8 @@
     "value": "简·特纳"
    }
   },
-  "lastrevid": 2577996470,
-  "modified": "2026-12-05T04:13:58Z",
+  "lastrevid": 2578380789,
+  "modified": "2026-12-06T00:04:03Z",
   "ns": 0,
   "pageid": 136020387,
   "sitelinks": {},
