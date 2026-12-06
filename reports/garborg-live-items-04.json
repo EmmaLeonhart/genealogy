@@ -651217,6 +651217,74 @@
       "snaktype": "value"
      },
      "rank": "normal",
+     "references": [
+      {
+       "hash": "7254088461a52a629d6d6c72047a6eb97bda2c6d",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000148776619311"
+          },
+          "hash": "34eba6eb9cd1332a28e76cb46b944c3893297d8e",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ],
+        "P2889": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "9JPL-6BW"
+          },
+          "hash": "0364c82535715a82d4c14a60f9cbbee23cc591bd",
+          "property": "P2889",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600",
+        "P2889"
+       ]
+      },
+      {
+       "hash": "05d8aba824220d324418f00c1d1b3c61c91d7e7f",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000148776564243"
+          },
+          "hash": "058ad51816b415418ce5ebad893992ebcc8fa15b",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ],
+        "P2889": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "G28P-ND4"
+          },
+          "hash": "a71a2f3b639499f7d3e87e7645025a2bc31133cf",
+          "property": "P2889",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600",
+        "P2889"
+       ]
+      }
+     ],
      "type": "statement"
     }
    ],
@@ -651372,8 +651440,8 @@
     "value": "爱丽丝·萨尔金松"
    }
   },
-  "lastrevid": 2578435928,
-  "modified": "2026-12-06T03:14:23Z",
+  "lastrevid": 2578461998,
+  "modified": "2026-12-06T05:16:29Z",
   "ns": 0,
   "pageid": 136026199,
   "sitelinks": {},
@@ -651401,6 +651469,49 @@
       "snaktype": "value"
      },
      "rank": "normal",
+     "type": "statement"
+    }
+   ],
+   "P22": [
+    {
+     "id": "Q142391972$730A4C3E-D609-4DB4-9CEC-8CF5F4A8E4A7",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142392425",
+        "numeric-id": 142392425
+       }
+      },
+      "hash": "f41a1a41899e6afe4140b44dc8744eedc2497b3d",
+      "property": "P22",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "826bb51069fa88ce4e58ac726d3f1c5eb891cfea",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000149533452837"
+          },
+          "hash": "574262057ca62595f44cf743aed7b1a7277f189d",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600"
+       ]
+      }
+     ],
      "type": "statement"
     }
    ],
@@ -651485,6 +651596,49 @@
      "type": "statement"
     }
    ],
+   "P3373": [
+    {
+     "id": "Q142391972$B5CE4EA0-11C0-4F84-BE1A-DE79F0215B7D",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142392400",
+        "numeric-id": 142392400
+       }
+      },
+      "hash": "a6ddbb3ceaa01d92c1b21b21a52ab3300d9562ab",
+      "property": "P3373",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "826bb51069fa88ce4e58ac726d3f1c5eb891cfea",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000149533452837"
+          },
+          "hash": "574262057ca62595f44cf743aed7b1a7277f189d",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
    "P569": [
     {
      "id": "Q142391972$9F231C2F-2725-46BA-BFDE-FB6EE65A4EED",
@@ -651520,15 +651674,15 @@
   "labels": {
    "en": {
     "language": "en",
-    "value": "son of Stephen Conway"
+    "value": "Christopher Stephen Conway"
    },
    "ja": {
     "language": "ja",
-    "value": "スティーヴン・コンウェイの息子"
+    "value": "クリストファー・スティーブン・コンウェイ"
    },
    "ko": {
     "language": "ko",
-    "value": "스테펜 콘와이의 아들"
+    "value": "크리스토퍼 스티븐 콘웨이"
    },
    "mul": {
     "language": "mul",
@@ -651536,11 +651690,11 @@
    },
    "zh": {
     "language": "zh",
-    "value": "斯蒂芬·康威之子"
+    "value": "克里斯托弗·斯蒂芬·康威"
    }
   },
-  "lastrevid": 2578437221,
-  "modified": "2026-12-06T03:19:18Z",
+  "lastrevid": 2578464154,
+  "modified": "2026-12-06T05:25:25Z",
   "ns": 0,
   "pageid": 136026226,
   "sitelinks": {},

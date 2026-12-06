@@ -110,10 +110,32 @@ LAST	P1705	mul:"Gherbod"
 #   P282 writing system = Q8229 Latin script
 LAST	P282	wd:Q8229
 
+# McKerney -- family, 2 bearer(s) in the batches
+# create a new item
+CREATE
+#   the item just created: set the en label to "McKerney"
+LAST	Len	"McKerney"
+#   set the mul label to "McKerney"
+LAST	Lmul	"McKerney"
+#   set the ja label to "ムケルネイ"
+LAST	Lja	"ムケルネイ"
+#   set the zh label to "姆凯尔内伊"
+LAST	Lzh	"姆凯尔内伊"
+#   set the ko label to "므케르네이"
+LAST	Lko	"므케르네이"
+#   set the en description to "family name"
+LAST	Den	"family name"
+#   P31 instance of = Q101352
+LAST	P31	wd:Q101352
+#   P1705 native label = mul:"McKerney"
+LAST	P1705	mul:"McKerney"
+#   P282 writing system = Q8229 Latin script
+LAST	P282	wd:Q8229
+
 # de Clinton -- family, 2 bearer(s) in the batches
 # create a new item
 CREATE
-#   the item just created: set the en label to "de Clinton"
+#   set the en label to "de Clinton"
 LAST	Len	"de Clinton"
 #   set the mul label to "de Clinton"
 LAST	Lmul	"de Clinton"
@@ -198,29 +220,7 @@ LAST	P1705	mul:"Dunkeld"
 #   P282 writing system = Q8229 Latin script
 LAST	P282	wd:Q8229
 
-# Galicia -- family, 1 bearer(s) in the batches
-# create a new item
-CREATE
-#   set the en label to "Galicia"
-LAST	Len	"Galicia"
-#   set the mul label to "Galicia"
-LAST	Lmul	"Galicia"
-#   set the ja label to "ガリシア"
-LAST	Lja	"ガリシア"
-#   set the zh label to "加利西阿"
-LAST	Lzh	"加利西阿"
-#   set the ko label to "가리키아"
-LAST	Lko	"가리키아"
-#   set the en description to "family name"
-LAST	Den	"family name"
-#   P31 instance of = Q101352
-LAST	P31	wd:Q101352
-#   P1705 native label = mul:"Galicia"
-LAST	P1705	mul:"Galicia"
-#   P282 writing system = Q8229 Latin script
-LAST	P282	wd:Q8229
-
-# ▶ THE OTHER INDIVIDUALS, ONE AT A TIME: 8 people, each followed by up to 10 edits on items that already exist (31 relationship statements, 2 pairs sent both ways together; 51 properties)
+# ▶ THE OTHER INDIVIDUALS, ONE AT A TIME: 8 people, each followed by up to 7 edits on items that already exist (16 relationship statements, 1 pairs sent both ways together; 41 properties)
 
 # create a new item
 CREATE
@@ -228,385 +228,218 @@ CREATE
 LAST	Lmul	"NN"
 #   set the en label to "NN"
 LAST	Len	"NN"
-#   set the en description to "Geni 6000000149533442822"
-LAST	Den	"Geni 6000000149533442822"
+#   set the en description to "Geni 6000000149533505822"
+LAST	Den	"Geni 6000000149533505822"
 #   P31 instance of = Q5 human
 LAST	P31	wd:Q5
 #   P21 sex or gender = Q6581072 female
 LAST	P21	wd:Q6581072
-#   P2600 Geni.com profile ID = 6000000149533442822
-LAST	P2600	"6000000149533442822"
-#   P25 mother = Q142392426 Teresa Prescott
-LAST	P25	wd:Q142392426	S2600	"6000000149533442822"
-#   Q142392426 Teresa Prescott: P40 child = the item just created
-#   Q142339699 Hilda Cottam: P40 child = Q142392422 Karen Elizabeth Warbrick
-wd:Q142392426	P40	LAST	S2600	"6000000149533442822"
-wd:Q142339699	P40	wd:Q142392422	S2600	"6000000124983995032"
-#   P3373 sibling = Q142392424 Richard Kevin Cottam
-wd:Q142339699	P3373	wd:Q142392424	S2600	"6000000124983995032"
-#   Q142094657 Brandon Reece Taylor: P3373 sibling = Q142392395, qualified P1039 kinship to subject Q19595229 maternal half-sister
-wd:Q142094657	P3373	wd:Q142392395	P1039	wd:Q19595229	S2600	"6000000124984115974"
-#   P3373 sibling = Q142392384, qualified P1039 kinship to subject Q19595229 maternal half-sister
-wd:Q142094657	P3373	wd:Q142392384	P1039	wd:Q19595229	S2600	"6000000124984115974"
-#   Q142392384: P3373 sibling = Q142094657 Brandon Reece Taylor, qualified P1039 kinship to subject Q19595227 maternal half-brother
-wd:Q142392384	P3373	wd:Q142094657	P1039	wd:Q19595227	S2600	"6000000142105151867"
-#   Q142386063 Janet Louise Counsell: P40 child = Q142392384
-wd:Q142386063	P40	wd:Q142392384	S2600	"6000000124985059833"
-#   P3373 sibling = Q142392422 Karen Elizabeth Warbrick
-wd:Q142386063	P3373	wd:Q142392422	S2600	"6000000124985059833"
-#   P26 spouse = Q142392383
-wd:Q142386063	P26	wd:Q142392383	S2600	"6000000124985059833"
-#   Q142392395: P22 father = Q142392404
-wd:Q142392395	P22	wd:Q142392404	S2600	"6000000135523424997"
-#   P3373 sibling = Q142392384, qualified P1039 kinship to subject Q19595229 maternal half-sister
-wd:Q142392395	P3373	wd:Q142392384	P1039	wd:Q19595229	S2600	"6000000135523424997"
-#   P3373 sibling = Q142392395, qualified P1039 kinship to subject Q19595229 maternal half-sister
-wd:Q142392384	P3373	wd:Q142392395	P1039	wd:Q19595229	S2600	"6000000142105151867"
-#   Q142392384: P22 father = Q142392383
-wd:Q142392384	P22	wd:Q142392383	S2600	"6000000142105151867"
+#   P2600 Geni.com profile ID = 6000000149533505822
+LAST	P2600	"6000000149533505822"
+#   P22 father = Q142393249 Thomas Prescott
+LAST	P22	wd:Q142393249	S2600	"6000000149533505822"
+#   Q142393249 Thomas Prescott: P40 child = the item just created
+#   Q142352907 Mary Prescott: P3373 sibling = Q142393249 Thomas Prescott
+wd:Q142393249	P40	LAST	S2600	"6000000149533505822"
+wd:Q142352907	P3373	wd:Q142393249	S2600	"6000000148776563944"
+#   Q142337058 Henry Warbrick: P3373 sibling = Q142393238 Mary Warbrick
+wd:Q142337058	P3373	wd:Q142393238	S2600	"6000000148776563968"
+#   P3373 sibling = Q142393195 Anastasia Warbrick
+wd:Q142337058	P3373	wd:Q142393195	S2600	"6000000148776563968"
+#   Q142386053 Elizabeth Ellen Lancaster: P40 child = Q142393238 Mary Warbrick
+wd:Q142386053	P40	wd:Q142393238	S2600	"6000000148776564404"
+#   P40 child = Q142393195 Anastasia Warbrick
+wd:Q142386053	P40	wd:Q142393195	S2600	"6000000148776564404"
+#   Q142340143 Elizabeth Moon: P40 child = Q142393249 Thomas Prescott
+wd:Q142340143	P40	wd:Q142393249	S2600	"6000000148776564425"
+#   Q142393238 Mary Warbrick: P3373 sibling = Q142393195 Anastasia Warbrick
+wd:Q142393238	P3373	wd:Q142393195	S2600	"6000000148776598840"
+#   Q142393195 Anastasia Warbrick: P3373 sibling = Q142393238 Mary Warbrick
+wd:Q142393195	P3373	wd:Q142393238	S2600	"6000000148776598953"
 
 # create a new item
 CREATE
-#   the item just created: set the en label to "Agnes McMellon"
-LAST	Len	"Agnes McMellon"
-#   set the en description to "Bamber Bridge, Lancashire, England - Garstang, Lancashire, England"
-LAST	Den	"Bamber Bridge, Lancashire, England - Garstang, Lancashire, England"
-#   set the mul label to "Agnes McMellon"
-LAST	Lmul	"Agnes McMellon"
-#   set the ja label to "アグネス・ムクメロン"
-LAST	Lja	"アグネス・ムクメロン"
-#   set the zh label to "阿格尼丝·姆克梅隆"
-LAST	Lzh	"阿格尼丝·姆克梅隆"
-#   set the ko label to "악네스 므크멜론"
-LAST	Lko	"악네스 므크멜론"
+#   the item just created: set the mul label to "NN"
+LAST	Lmul	"NN"
+#   set the en label to "NN"
+LAST	Len	"NN"
+#   set the en description to "Geni 6000000148777012822"
+LAST	Den	"Geni 6000000148777012822"
+#   P31 instance of = Q5 human
+LAST	P31	wd:Q5
+#   P2600 Geni.com profile ID = 6000000148777012822
+LAST	P2600	"6000000148777012822"
+#   P26 spouse = Q142393238 Mary Warbrick
+LAST	P26	wd:Q142393238	S2600	"6000000148777012822"
+#   Q142393238 Mary Warbrick: P26 spouse = the item just created
+#   Q142386057 Isobel Warbrick: P3373 sibling = Q142393238 Mary Warbrick
+wd:Q142393238	P26	LAST	S2600	"6000000148777012822"
+wd:Q142386057	P3373	wd:Q142393238	S2600	"6000000148776598934"
+#   P3373 sibling = Q142393195 Anastasia Warbrick
+wd:Q142386057	P3373	wd:Q142393195	S2600	"6000000148776598934"
+#   Q142392417 John James Warbrick: P3373 sibling = Q142393238 Mary Warbrick
+wd:Q142392417	P3373	wd:Q142393238	S2600	"6000000148776598980"
+#   P3373 sibling = Q142393195 Anastasia Warbrick
+wd:Q142392417	P3373	wd:Q142393195	S2600	"6000000148776598980"
+#   Q142386059 James Prescott: P3373 sibling = Q142393249 Thomas Prescott
+wd:Q142386059	P3373	wd:Q142393249	S2600	"6000000148776599269"
+#   Q142392426 Teresa Prescott: P3373 sibling = Q142393249 Thomas Prescott
+wd:Q142392426	P3373	wd:Q142393249	S2600	"6000000148776599297"
+#   Q142383713 Agnes Prescott: P40 child = Q142393163 Agnes McMellon
+wd:Q142383713	P40	wd:Q142393163	S2600	"6000000148776599323"
+
+# create a new item
+CREATE
+#   the item just created: set the en label to "Agnes Prescott"
+LAST	Len	"Agnes Prescott"
+#   set the en description to "Jan 1884 Whittle le Woods, Lancashire, England, United Kingdom - 1885 Chorley, Lancashire, England, United Kingdom"
+LAST	Den	"Jan 1884 Whittle le Woods, Lancashire, England, United Kingdom - 1885 Chorley, Lancashire, England, United Kingdom"
+#   set the mul label to "Agnes Prescott"
+LAST	Lmul	"Agnes Prescott"
+#   set the ja label to "アグネス・プレスコット"
+LAST	Lja	"アグネス・プレスコット"
+#   set the zh label to "阿格尼丝·普雷斯科特"
+LAST	Lzh	"阿格尼丝·普雷斯科特"
+#   set the ko label to "악네스 프레스코트"
+LAST	Lko	"악네스 프레스코트"
 #   P31 instance of = Q5 human
 LAST	P31	wd:Q5
 #   P21 sex or gender = Q6581072 female
 LAST	P21	wd:Q6581072
-#   P2600 Geni.com profile ID = 6000000149533492825 Agnes McMellon, qualified P1810 subject named as Agnes McMellon
-LAST	P2600	"6000000149533492825"	P1810	"Agnes McMellon"
-#   P22 father = Q142386055 Francis McMellon
-LAST	P22	wd:Q142386055	S2600	"6000000149533492825"
-#   P25 mother = Q142383713 Agnes Prescott
-LAST	P25	wd:Q142383713	S2600	"6000000149533492825"
-#   P3373 sibling = Q142386050 Ann McMellon
-LAST	P3373	wd:Q142386050	S2600	"6000000149533492825"
-#   P3373 sibling = Q142391982 Anthony McMellon
-LAST	P3373	wd:Q142391982	S2600	"6000000149533492825"
-#   P3373 sibling = Q142392423 Leo McMellon
-LAST	P3373	wd:Q142392423	S2600	"6000000149533492825"
-#   Q142386055 Francis McMellon: P40 child = the item just created
-#   Q142383713 Agnes Prescott: P40 child = the item just created
-#   Q142386050 Ann McMellon: P3373 sibling = the item just created
-#   Q142391982 Anthony McMellon: P3373 sibling = the item just created
-#   Q142392423 Leo McMellon: P3373 sibling = the item just created
-#   the item just created: P735 given name = Q394431 Agnes
-LAST	P735	wd:Q394431
-#   Q142352907 Mary Prescott: P3373 sibling = Q142392426 Teresa Prescott
-wd:Q142386055	P40	LAST	S2600	"6000000149533492825"
-wd:Q142352907	P3373	wd:Q142392426	S2600	"6000000148776563944"
-#   Q142337058 Henry Warbrick: P3373 sibling = Q142392417 John James Warbrick
-wd:Q142337058	P3373	wd:Q142392417	S2600	"6000000148776563968"
-#   Q142386061 Jane Turner: P22 father = Q142392421 Joseph Turner
-wd:Q142386061	P22	wd:Q142392421	S2600	"6000000148776564026"
-#   P40 child = Q142392424 Richard Kevin Cottam
-wd:Q142386061	P40	wd:Q142392424	S2600	"6000000148776564026"
-#   Q142386053 Elizabeth Ellen Lancaster: P40 child = Q142392417 John James Warbrick
-wd:Q142386053	P40	wd:Q142392417	S2600	"6000000148776564404"
-#   Q142340143 Elizabeth Moon: P40 child = Q142392426 Teresa Prescott
-wd:Q142340143	P40	wd:Q142392426	S2600	"6000000148776564425"
-#   Q142386064 Mary Eccles: P22 father = Q142392427 William Eccles
-wd:Q142386064	P22	wd:Q142392427	S2600	"6000000148776564510"
-#   Q142386057 Isobel Warbrick: P3373 sibling = Q142392417 John James Warbrick
-wd:Q142386057	P3373	wd:Q142392417	S2600	"6000000148776598934"
-#   Q142386059 James Prescott: P3373 sibling = Q142392426 Teresa Prescott
-wd:Q142386059	P3373	wd:Q142392426	S2600	"6000000148776599269"
-#   Q142383713 Agnes Prescott: P40 child = Q142392423 Leo McMellon
-wd:Q142383713	P40	wd:Q142392423	S2600	"6000000148776599323"
-
-# create a new item
-CREATE
-#   set the en label to "Anastasia Warbrick"
-LAST	Len	"Anastasia Warbrick"
-#   set the en description to "Jan 1895 Chorley, Lancashire - 10 Oct 1930 Clayton Green, Lancashire, England"
-LAST	Den	"Jan 1895 Chorley, Lancashire - 10 Oct 1930 Clayton Green, Lancashire, England"
-#   set the mul label to "Anastasia Warbrick"
-LAST	Lmul	"Anastasia Warbrick"
-#   set the ja label to "アナスタシア・ヴァルブリク"
-LAST	Lja	"アナスタシア・ヴァルブリク"
-#   set the zh label to "阿纳斯塔西娅·瓦尔布里克"
-LAST	Lzh	"阿纳斯塔西娅·瓦尔布里克"
-#   set the ko label to "아나스타시아 와릅리크"
-LAST	Lko	"아나스타시아 와릅리크"
-#   P31 instance of = Q5 human
-LAST	P31	wd:Q5
-#   P21 sex or gender = Q6581072 female
-LAST	P21	wd:Q6581072
-#   P2600 Geni.com profile ID = 6000000148776598953 Anastasia Warbrick, qualified P1810 subject named as Anastasia Warbrick
-LAST	P2600	"6000000148776598953"	P1810	"Anastasia Warbrick"
-#   P569 date of birth = +1895-01-00T00:00:00Z/10
-LAST	P569	+1895-01-00T00:00:00Z/10	S2600	"6000000148776598953"
-#   P570 date of death = +1930-10-10T00:00:00Z/11
-LAST	P570	+1930-10-10T00:00:00Z/11	S2600	"6000000148776598953"
-#   P22 father = Q142331314 William Edward Warbrick
-LAST	P22	wd:Q142331314	S2600	"6000000148776598953"
-#   P25 mother = Q142386053 Elizabeth Ellen Lancaster
-LAST	P25	wd:Q142386053	S2600	"6000000148776598953"
-#   P3373 sibling = Q142337058 Henry Warbrick
-LAST	P3373	wd:Q142337058	S2600	"6000000148776598953"
-#   P3373 sibling = Q142386057 Isobel Warbrick
-LAST	P3373	wd:Q142386057	S2600	"6000000148776598953"
-#   P3373 sibling = Q142392417 John James Warbrick
-LAST	P3373	wd:Q142392417	S2600	"6000000148776598953"
-#   Q142331314 William Edward Warbrick: P40 child = the item just created
-#   Q142386053 Elizabeth Ellen Lancaster: P40 child = the item just created
-#   Q142337058 Henry Warbrick: P3373 sibling = the item just created
-#   Q142386057 Isobel Warbrick: P3373 sibling = the item just created
-#   Q142392417 John James Warbrick: P3373 sibling = the item just created
-#   the item just created: P735 given name = Q781387 Anastasia
-LAST	P735	wd:Q781387
-#   P3373 sibling = Q142392426 Teresa Prescott
-wd:Q142331314	P40	LAST	S2600	"6000000148776598953"
-wd:Q142383713	P3373	wd:Q142392426	S2600	"6000000148776599323"
-#   Q142392000 John Prescott: P3373 sibling = Q142392426 Teresa Prescott
-wd:Q142392000	P3373	wd:Q142392426	S2600	"6000000148776599452"
-#   Q142392400: P22 father = Q142392425 Stephen Conway
-wd:Q142392400	P22	wd:Q142392425	S2600	"6000000149533452822"
-#   Q142391972: P22 father = Q142392425 Stephen Conway
-wd:Q142391972	P22	wd:Q142392425	S2600	"6000000149533452837"
-#   P3373 sibling = Q142392400
-wd:Q142391972	P3373	wd:Q142392400	S2600	"6000000149533452837"
-#   Q142386050 Ann McMellon: P3373 sibling = Q142392423 Leo McMellon
-wd:Q142386050	P3373	wd:Q142392423	S2600	"6000000149533492846"
-#   Q142391982 Anthony McMellon: P3373 sibling = Q142392423 Leo McMellon
-wd:Q142391982	P3373	wd:Q142392423	S2600	"6000000149533492864"
-#   Q142392413 Henry Prescott: P25 mother = Q142392408 Elizabeth A Kellett
-wd:Q142392413	P25	wd:Q142392408	S2600	"6000000149533523833"
-#   Q142386067 Raymond Turner: P3373 sibling = Q142392424 Richard Kevin Cottam
-wd:Q142386067	P3373	wd:Q142392424	S2600	"6000000195743059902"
-#   Q142392400: set the en label to "daughter of Stephen Conway"
-wd:Q142392400	Len	"daughter of Stephen Conway"
-
-# create a new item
-CREATE
-#   set the en label to "Joseph Vincent Blackledge"
-LAST	Len	"Joseph Vincent Blackledge"
-#   set the en description to "27 Feb 1901 Whittle le Woods, Lancashire, England, United Kingdom - 23 Aug 1978 Whittle le Woods, Lancashire, England, United Kingdom"
-LAST	Den	"27 Feb 1901 Whittle le Woods, Lancashire, England, United Kingdom - 23 Aug 1978 Whittle le Woods, Lancashire, England, United Kingdom"
-#   set the mul label to "Joseph Vincent Blackledge"
-LAST	Lmul	"Joseph Vincent Blackledge"
-#   set the ja label to "ジョーゼフ・ヴィンセント・ブラクレドゲ"
-LAST	Lja	"ジョーゼフ・ヴィンセント・ブラクレドゲ"
-#   set the zh label to "约瑟夫·文森特·布拉克莱德盖"
-LAST	Lzh	"约瑟夫·文森特·布拉克莱德盖"
-#   set the ko label to "조세프 빈센트 브라크레드게"
-LAST	Lko	"조세프 빈센트 브라크레드게"
-#   P31 instance of = Q5 human
-LAST	P31	wd:Q5
-#   P21 sex or gender = Q6581097 male
-LAST	P21	wd:Q6581097
-#   P2600 Geni.com profile ID = 6000000149533442826 Joseph Vincent Blackledge, qualified P1810 subject named as Joseph Vincent Blackledge
-LAST	P2600	"6000000149533442826"	P1810	"Joseph Vincent Blackledge"
-#   P569 date of birth = +1901-02-27T00:00:00Z/11
-LAST	P569	+1901-02-27T00:00:00Z/11	S2600	"6000000149533442826"
-#   P570 date of death = +1978-08-23T00:00:00Z/11
-LAST	P570	+1978-08-23T00:00:00Z/11	S2600	"6000000149533442826"
-#   P26 spouse = Q142392426 Teresa Prescott
-LAST	P26	wd:Q142392426	S2600	"6000000149533442826"
-#   Q142392426 Teresa Prescott: P26 spouse = the item just created
-#   the item just created: P735 given name = Q15297160 Joseph, qualified P1545 series ordinal 1
-LAST	P735	wd:Q15297160	P1545	"1"
-#   P735 given name = Q4928254 Vincent, qualified P1545 series ordinal 2, P3831 object of statement has role Q245025 middle name
-LAST	P735	wd:Q4928254	P1545	"2"	P3831	wd:Q245025
-#   set the ja label to "スティーヴン・コンウェイの娘"
-wd:Q142392426	P26	LAST	S2600	"6000000149533442826"
-wd:Q142392400	Lja	"スティーヴン・コンウェイの娘"
-#   set the zh label to "斯蒂芬·康威之女"
-wd:Q142392400	Lzh	"斯蒂芬·康威之女"
-#   set the ko label to "스테펜 콘와이의 딸"
-wd:Q142392400	Lko	"스테펜 콘와이의 딸"
-#   Q142392395: set the en label to "daughter of Janet Louise Counsell"
-wd:Q142392395	Len	"daughter of Janet Louise Counsell"
-#   set the ja label to "ジャネット・ルイーズ・コウンセルの娘"
-wd:Q142392395	Lja	"ジャネット・ルイーズ・コウンセルの娘"
-#   set the zh label to "珍妮特·路易丝·科温塞尔之女"
-wd:Q142392395	Lzh	"珍妮特·路易丝·科温塞尔之女"
-#   set the ko label to "자네트 루이세 쿤셀의 딸"
-wd:Q142392395	Lko	"자네트 루이세 쿤셀의 딸"
-#   set the ja label to "シャルロッテ・ソフィア・ルイーズ・コウンセル"
-wd:Q142392384	Lja	"シャルロッテ・ソフィア・ルイーズ・コウンセル"
-#   set the zh label to "夏洛特·索菲娅·路易丝·科温塞尔"
-wd:Q142392384	Lzh	"夏洛特·索菲娅·路易丝·科温塞尔"
-#   set the ko label to "차로테 소피아 루이세 쿤셀"
-wd:Q142392384	Lko	"차로테 소피아 루이세 쿤셀"
-
-# create a new item
-CREATE
-#   set the en label to "Margaret Prescott"
-LAST	Len	"Margaret Prescott"
-#   set the en description to "circa 1909 Wheelton and Chorley - 2 Feb 1991 Adlington nr Chorley Lancs"
-LAST	Den	"circa 1909 Wheelton and Chorley - 2 Feb 1991 Adlington nr Chorley Lancs"
-#   set the mul label to "Margaret Prescott"
-LAST	Lmul	"Margaret Prescott"
-#   set the ja label to "マーガレット・プレスコット"
-LAST	Lja	"マーガレット・プレスコット"
-#   set the zh label to "玛格丽特·普雷斯科特"
-LAST	Lzh	"玛格丽特·普雷斯科特"
-#   set the ko label to "마르가레트 프레스코트"
-LAST	Lko	"마르가레트 프레스코트"
-#   P31 instance of = Q5 human
-LAST	P31	wd:Q5
-#   P21 sex or gender = Q6581072 female
-LAST	P21	wd:Q6581072
-#   P2600 Geni.com profile ID = 6000000149533523822 Margaret Prescott, qualified P1810 subject named as Margaret Prescott
-LAST	P2600	"6000000149533523822"	P1810	"Margaret Prescott"
-#   P569 date of birth = +1909-00-00T00:00:00Z/9, qualified P1480 sourcing circumstances Q5727902 circa
-LAST	P569	+1909-00-00T00:00:00Z/9	P1480	wd:Q5727902	S2600	"6000000149533523822"
-#   P570 date of death = +1991-02-02T00:00:00Z/11
-LAST	P570	+1991-02-02T00:00:00Z/11	S2600	"6000000149533523822"
-#   P22 father = Q142392000 John Prescott
-LAST	P22	wd:Q142392000	S2600	"6000000149533523822"
-#   P25 mother = Q142392408 Elizabeth A Kellett
-LAST	P25	wd:Q142392408	S2600	"6000000149533523822"
-#   P3373 sibling = Q142392413 Henry Prescott
-LAST	P3373	wd:Q142392413	S2600	"6000000149533523822"
-#   Q142392000 John Prescott: P40 child = the item just created
-#   Q142392408 Elizabeth A Kellett: P40 child = the item just created
-#   Q142392413 Henry Prescott: P3373 sibling = the item just created
-#   the item just created: P735 given name = Q4963612 Margaret
-LAST	P735	wd:Q4963612
-#   Q142094657: holds the married form 'Brandon Reece Taylorian'; the birth name 'Brandon Reece Taylor' is the label
-wd:Q142392000	P40	LAST	S2600	"6000000149533523822"
-wd:Q142094657	Amul	"Brandon Reece Taylorian"
-#   add a mul alias "Brandon Reece Taylor"
-wd:Q142094657	Amul	"Brandon Reece Taylor"
-#   set the ja label to "ブランドン・レエセ・タイロリアン"
-wd:Q142094657	Lja	"ブランドン・レエセ・タイロリアン"
-#   set the zh label to "布兰登·雷埃塞·塔伊洛里安"
-wd:Q142094657	Lzh	"布兰登·雷埃塞·塔伊洛里安"
-#   set the ko label to "브란돈 리케 타이로리안"
-wd:Q142094657	Lko	"브란돈 리케 타이로리안"
-#   P735 given name = Q15303198 Hilda
-wd:Q142339699	P735	wd:Q15303198
-#   P3448 stepparent = Q142392404
-wd:Q142094657	P3448	wd:Q142392404	S2600	"6000000124984115974"
-#   P3448 stepparent = Q142392383
-wd:Q142094657	P3448	wd:Q142392383	S2600	"6000000124984115974"
-#   P734 family name = Q15080511 Taylor, qualified P3831 object of statement has role Q2507958 birth name
-wd:Q142094657	P734	wd:Q15080511	P3831	wd:Q2507958
-#   P735 given name = Q13553631 Janet, qualified P1545 series ordinal 1
-wd:Q142386063	P735	wd:Q13553631	P1545	"1"
-
-# create a new item
-CREATE
-#   set the en label to "Mary Warbrick"
-LAST	Len	"Mary Warbrick"
-#   set the en description to "born circa 1893 Whittle-le-Woods, Lancashire, England"
-LAST	Den	"born circa 1893 Whittle-le-Woods, Lancashire, England"
-#   set the mul label to "Mary Warbrick"
-LAST	Lmul	"Mary Warbrick"
-#   set the ja label to "メアリー・ヴァルブリク"
-LAST	Lja	"メアリー・ヴァルブリク"
-#   set the zh label to "玛丽·瓦尔布里克"
-LAST	Lzh	"玛丽·瓦尔布里克"
-#   set the ko label to "마리 와릅리크"
-LAST	Lko	"마리 와릅리크"
-#   P31 instance of = Q5 human
-LAST	P31	wd:Q5
-#   P21 sex or gender = Q6581072 female
-LAST	P21	wd:Q6581072
-#   P2600 Geni.com profile ID = 6000000148776598840 Mary Warbrick, qualified P1810 subject named as Mary Warbrick
-LAST	P2600	"6000000148776598840"	P1810	"Mary Warbrick"
-#   P569 date of birth = +1893-00-00T00:00:00Z/9, qualified P1480 sourcing circumstances Q5727902 circa
-LAST	P569	+1893-00-00T00:00:00Z/9	P1480	wd:Q5727902	S2600	"6000000148776598840"
-#   P22 father = Q142331314 William Edward Warbrick
-LAST	P22	wd:Q142331314	S2600	"6000000148776598840"
-#   P25 mother = Q142386053 Elizabeth Ellen Lancaster
-LAST	P25	wd:Q142386053	S2600	"6000000148776598840"
-#   P3373 sibling = Q142337058 Henry Warbrick
-LAST	P3373	wd:Q142337058	S2600	"6000000148776598840"
-#   P3373 sibling = Q142386057 Isobel Warbrick
-LAST	P3373	wd:Q142386057	S2600	"6000000148776598840"
-#   P3373 sibling = Q142392417 John James Warbrick
-LAST	P3373	wd:Q142392417	S2600	"6000000148776598840"
-#   Q142331314 William Edward Warbrick: P40 child = the item just created
-#   Q142386053 Elizabeth Ellen Lancaster: P40 child = the item just created
-#   Q142337058 Henry Warbrick: P3373 sibling = the item just created
-#   Q142386057 Isobel Warbrick: P3373 sibling = the item just created
-#   Q142392417 John James Warbrick: P3373 sibling = the item just created
-#   the item just created: P735 given name = Q734578 Mary
-LAST	P735	wd:Q734578
-#   P735 given name = Q3215140 Louise, qualified P1545 series ordinal 2, P3831 object of statement has role Q245025 middle name
-wd:Q142331314	P40	LAST	S2600	"6000000148776598840"
-wd:Q142386063	P735	wd:Q3215140	P1545	"2"	P3831	wd:Q245025
-#   P3448 stepparent = Q142391974
-wd:Q142392395	P3448	wd:Q142391974	S2600	"6000000135523424997"
-#   P3448 stepparent = Q142392383
-wd:Q142392395	P3448	wd:Q142392383	S2600	"6000000135523424997"
-#   P3448 stepparent = Q142391974
-wd:Q142392384	P3448	wd:Q142391974	S2600	"6000000142105151867"
-#   P3448 stepparent = Q142392404
-wd:Q142392384	P3448	wd:Q142392404	S2600	"6000000142105151867"
-#   Q142392422 Karen Elizabeth Warbrick: P735 given name = Q1221747 Karen, qualified P1545 series ordinal 1
-wd:Q142392422	P735	wd:Q1221747	P1545	"1"
-#   P735 given name = Q385468 Elizabeth, qualified P1545 series ordinal 2, P3831 object of statement has role Q245025 middle name
-wd:Q142392422	P735	wd:Q385468	P1545	"2"	P3831	wd:Q245025
-#   P735 given name = Q1682564 Jane
-wd:Q142386061	P735	wd:Q1682564
-#   P734 family name = Q12804512 Turner
-wd:Q142386061	P734	wd:Q12804512
-#   Q142338126 Richard Cottam: P735 given name = Q1249148 Richard
-wd:Q142338126	P735	wd:Q1249148
-
-# create a new item
-CREATE
-#   set the en label to "Thomas Prescott"
-LAST	Len	"Thomas Prescott"
-#   set the en description to "Jul 1901 Wheelton, Lancashire, England - Jul 1949 Chorley, Lancashire, England"
-LAST	Den	"Jul 1901 Wheelton, Lancashire, England - Jul 1949 Chorley, Lancashire, England"
-#   set the mul label to "Thomas Prescott"
-LAST	Lmul	"Thomas Prescott"
-#   set the ja label to "トマス・プレスコット"
-LAST	Lja	"トマス・プレスコット"
-#   set the zh label to "托马斯·普雷斯科特"
-LAST	Lzh	"托马斯·普雷斯科特"
-#   set the ko label to "토마스 프레스코트"
-LAST	Lko	"토마스 프레스코트"
-#   P31 instance of = Q5 human
-LAST	P31	wd:Q5
-#   P21 sex or gender = Q6581097 male
-LAST	P21	wd:Q6581097
-#   P2600 Geni.com profile ID = 6000000001508310935 Thomas Prescott, qualified P1810 subject named as Thomas Prescott
-LAST	P2600	"6000000001508310935"	P1810	"Thomas Prescott"
-#   P569 date of birth = +1901-07-00T00:00:00Z/10
-LAST	P569	+1901-07-00T00:00:00Z/10	S2600	"6000000001508310935"
-#   P570 date of death = +1949-07-00T00:00:00Z/10
-LAST	P570	+1949-07-00T00:00:00Z/10	S2600	"6000000001508310935"
+#   P2600 Geni.com profile ID = 6000000148776599470 Agnes Prescott, qualified P1810 subject named as Agnes Prescott
+LAST	P2600	"6000000148776599470"	P1810	"Agnes Prescott"
+#   P569 date of birth = +1884-01-00T00:00:00Z/10
+LAST	P569	+1884-01-00T00:00:00Z/10	S2600	"6000000148776599470"
+#   P570 date of death = +1885-00-00T00:00:00Z/9
+LAST	P570	+1885-00-00T00:00:00Z/9	S2600	"6000000148776599470"
 #   P22 father = Q142383657 Joseph Prescott
-LAST	P22	wd:Q142383657	S2600	"6000000001508310935"
+LAST	P22	wd:Q142383657	S2600	"6000000148776599470"
 #   P25 mother = Q142340143 Elizabeth Moon
-LAST	P25	wd:Q142340143	S2600	"6000000001508310935"
+LAST	P25	wd:Q142340143	S2600	"6000000148776599470"
+#   P3373 sibling = Q142393249 Thomas Prescott
+LAST	P3373	wd:Q142393249	S2600	"6000000148776599470"
 #   P3373 sibling = Q142352907 Mary Prescott
-LAST	P3373	wd:Q142352907	S2600	"6000000001508310935"
+LAST	P3373	wd:Q142352907	S2600	"6000000148776599470"
 #   P3373 sibling = Q142386059 James Prescott
-LAST	P3373	wd:Q142386059	S2600	"6000000001508310935"
+LAST	P3373	wd:Q142386059	S2600	"6000000148776599470"
 #   P3373 sibling = Q142392426 Teresa Prescott
-LAST	P3373	wd:Q142392426	S2600	"6000000001508310935"
+LAST	P3373	wd:Q142392426	S2600	"6000000148776599470"
 #   P3373 sibling = Q142383713 Agnes Prescott
-LAST	P3373	wd:Q142383713	S2600	"6000000001508310935"
+LAST	P3373	wd:Q142383713	S2600	"6000000148776599470"
 #   P3373 sibling = Q142392000 John Prescott
-LAST	P3373	wd:Q142392000	S2600	"6000000001508310935"
+LAST	P3373	wd:Q142392000	S2600	"6000000148776599470"
 #   Q142383657 Joseph Prescott: P40 child = the item just created
 #   Q142340143 Elizabeth Moon: P40 child = the item just created
+#   Q142393249 Thomas Prescott: P3373 sibling = the item just created
 #   Q142352907 Mary Prescott: P3373 sibling = the item just created
 #   Q142386059 James Prescott: P3373 sibling = the item just created
 #   Q142392426 Teresa Prescott: P3373 sibling = the item just created
 #   Q142383713 Agnes Prescott: P3373 sibling = the item just created
 #   Q142392000 John Prescott: P3373 sibling = the item just created
-#   the item just created: P735 given name = Q16428906
-LAST	P735	wd:Q16428906
+#   the item just created: P735 given name = Q394431 Agnes
+LAST	P735	wd:Q394431
+#   Q142393120: P22 father = Q142393214 Joseph Vincent Blackledge
+wd:Q142383657	P40	LAST	S2600	"6000000148776599470"
+wd:Q142393120	P22	wd:Q142393214	S2600	"6000000149533442822"
+#   Q142393120: set the en label to "daughter of Joseph Vincent Blackledge"
+wd:Q142393120	Len	"daughter of Joseph Vincent Blackledge"
+#   set the ja label to "ジョーゼフ・ヴィンセント・ブラクレドゲの娘"
+wd:Q142393120	Lja	"ジョーゼフ・ヴィンセント・ブラクレドゲの娘"
+#   set the zh label to "约瑟夫·文森特·布拉克莱德盖之女"
+wd:Q142393120	Lzh	"约瑟夫·文森特·布拉克莱德盖之女"
+#   set the ko label to "조세프 빈센트 브라크레드게의 딸"
+wd:Q142393120	Lko	"조세프 빈센트 브라크레드게의 딸"
+#   Q142391972: set the ja label to "クリストファー・スティーヴン・コンウェイ"
+wd:Q142391972	Lja	"クリストファー・スティーヴン・コンウェイ"
+#   set the ko label to "크리스토페르 스테펜 콘와이"
+wd:Q142391972	Lko	"크리스토페르 스테펜 콘와이"
+
+# create a new item
+CREATE
+#   set the en label to "Beatrice Kerfoot"
+LAST	Len	"Beatrice Kerfoot"
+#   set the en description to "1903 Chorley Wheelton, Lancashire, England - Jul 1996 Blackpool and Fylde, Lancashire, England"
+LAST	Den	"1903 Chorley Wheelton, Lancashire, England - Jul 1996 Blackpool and Fylde, Lancashire, England"
+#   set the mul label to "Beatrice Kerfoot"
+LAST	Lmul	"Beatrice Kerfoot"
+#   set the ja label to "ベアトリス・ケルフォオト"
+LAST	Lja	"ベアトリス・ケルフォオト"
+#   set the zh label to "贝亚特丽斯·凯尔福奥特"
+LAST	Lzh	"贝亚特丽斯·凯尔福奥特"
+#   set the ko label to "베아트리케 케르푸트"
+LAST	Lko	"베아트리케 케르푸트"
+#   P31 instance of = Q5 human
+LAST	P31	wd:Q5
+#   P21 sex or gender = Q6581072 female
+LAST	P21	wd:Q6581072
+#   P2600 Geni.com profile ID = 6000000001508589343 Beatrice Kerfoot, qualified P1810 subject named as Beatrice Kerfoot
+LAST	P2600	"6000000001508589343"	P1810	"Beatrice Kerfoot"
+#   P569 date of birth = +1903-00-00T00:00:00Z/9
+LAST	P569	+1903-00-00T00:00:00Z/9	S2600	"6000000001508589343"
+#   P570 date of death = +1996-07-00T00:00:00Z/10
+LAST	P570	+1996-07-00T00:00:00Z/10	S2600	"6000000001508589343"
+#   P26 spouse = Q142393249 Thomas Prescott
+LAST	P26	wd:Q142393249	S2600	"6000000001508589343"
+#   Q142393249 Thomas Prescott: P26 spouse = the item just created
+#   the item just created: P735 given name = Q734292 Beatrice
+LAST	P735	wd:Q734292
+#   add a mul alias "Beatrice Prescott"
+LAST	Amul	"Beatrice Prescott"
+#   Q142393249 Thomas Prescott: P735 given name = Q16428906
+wd:Q142393249	P26	LAST	S2600	"6000000001508589343"
+wd:Q142393249	P735	wd:Q16428906
+#   Q142339699 Hilda Cottam: P735 given name = Q15303198 Hilda
+wd:Q142339699	P735	wd:Q15303198
+#   Q142094657 Brandon Reece Taylor: P734 family name = Q15080511 Taylor, qualified P3831 object of statement has role Q2507958 birth name
+wd:Q142094657	P734	wd:Q15080511	P3831	wd:Q2507958
+#   Q142386063 Janet Louise Counsell: P735 given name = Q13553631 Janet, qualified P1545 series ordinal 1
+wd:Q142386063	P735	wd:Q13553631	P1545	"1"
+#   P735 given name = Q3215140 Louise, qualified P1545 series ordinal 2, P3831 object of statement has role Q245025 middle name
+wd:Q142386063	P735	wd:Q3215140	P1545	"2"	P3831	wd:Q245025
+#   Q142392422 Karen Elizabeth Warbrick: P735 given name = Q1221747 Karen, qualified P1545 series ordinal 1
+wd:Q142392422	P735	wd:Q1221747	P1545	"1"
+#   P735 given name = Q385468 Elizabeth, qualified P1545 series ordinal 2, P3831 object of statement has role Q245025 middle name
+wd:Q142392422	P735	wd:Q385468	P1545	"2"	P3831	wd:Q245025
+
+# create a new item
+CREATE
+#   set the en label to "John Thomas Arrowsmith"
+LAST	Len	"John Thomas Arrowsmith"
+#   set the en description to "1898 Leagram, Lancashire, England - Mar 1962 Preston, Lancashire, England"
+LAST	Den	"1898 Leagram, Lancashire, England - Mar 1962 Preston, Lancashire, England"
+#   set the mul label to "John Thomas Arrowsmith"
+LAST	Lmul	"John Thomas Arrowsmith"
+#   set the ja label to "ジョン・トマス・アロヴスミト"
+LAST	Lja	"ジョン・トマス・アロヴスミト"
+#   set the zh label to "约翰·托马斯·阿罗夫斯米特"
+LAST	Lzh	"约翰·托马斯·阿罗夫斯米特"
+#   set the ko label to "존 토마스 아르로우스미트"
+LAST	Lko	"존 토마스 아르로우스미트"
+#   P31 instance of = Q5 human
+LAST	P31	wd:Q5
+#   P21 sex or gender = Q6581097 male
+LAST	P21	wd:Q6581097
+#   P2600 Geni.com profile ID = 6000000148777046822 John Thomas Arrowsmith, qualified P1810 subject named as John Thomas Arrowsmith
+LAST	P2600	"6000000148777046822"	P1810	"John Thomas Arrowsmith"
+#   P569 date of birth = +1898-00-00T00:00:00Z/9
+LAST	P569	+1898-00-00T00:00:00Z/9	S2600	"6000000148777046822"
+#   P570 date of death = +1962-03-00T00:00:00Z/10
+LAST	P570	+1962-03-00T00:00:00Z/10	S2600	"6000000148777046822"
+#   P26 spouse = Q142393195 Anastasia Warbrick
+LAST	P26	wd:Q142393195	S2600	"6000000148777046822"
+#   Q142393195 Anastasia Warbrick: P26 spouse = the item just created
+#   the item just created: P735 given name = Q4925477 John, qualified P1545 series ordinal 1
+LAST	P735	wd:Q4925477	P1545	"1"
+#   P735 given name = Q16428906, qualified P1545 series ordinal 2, P3831 object of statement has role Q245025 middle name
+LAST	P735	wd:Q16428906	P1545	"2"	P3831	wd:Q245025
+#   Q142386061 Jane Turner: P735 given name = Q1682564 Jane
+wd:Q142393195	P26	LAST	S2600	"6000000148777046822"
+wd:Q142386061	P735	wd:Q1682564
+#   P734 family name = Q12804512 Turner
+wd:Q142386061	P734	wd:Q12804512
+#   Q142338126 Richard Cottam: P735 given name = Q1249148 Richard
+wd:Q142338126	P735	wd:Q1249148
 #   Q142386065 Monica Ann Warbrick: P735 given name = Q14013933 Monica, qualified P1545 series ordinal 1
-wd:Q142383657	P40	LAST	S2600	"6000000001508310935"
 wd:Q142386065	P735	wd:Q14013933	P1545	"1"
 #   P735 given name = Q558067 Ann, qualified P1545 series ordinal 2, P3831 object of statement has role Q245025 middle name
 wd:Q142386065	P735	wd:Q558067	P1545	"2"	P3831	wd:Q245025
@@ -614,64 +447,192 @@ wd:Q142386065	P735	wd:Q558067	P1545	"2"	P3831	wd:Q245025
 wd:Q142386053	P735	wd:Q385468	P1545	"1"
 #   P735 given name = Q2235472 Ellen, qualified P1545 series ordinal 2, P3831 object of statement has role Q245025 middle name
 wd:Q142386053	P735	wd:Q2235472	P1545	"2"	P3831	wd:Q245025
-#   Q142392424 Richard Kevin Cottam: P735 given name = Q1249148 Richard, qualified P1545 series ordinal 1
-wd:Q142392424	P735	wd:Q1249148	P1545	"1"
-#   P735 given name = Q605834, qualified P1545 series ordinal 2, P3831 object of statement has role Q245025 middle name
-wd:Q142392424	P735	wd:Q605834	P1545	"2"	P3831	wd:Q245025
-#   P735 given name = Q734578 Mary
-wd:Q142386064	P735	wd:Q734578
-#   Q142338032 Nicholas Cottam: P735 given name = Q42771 Nicholas
-wd:Q142338032	P735	wd:Q42771
-#   P735 given name = Q16277155 Isobel
-wd:Q142386057	P735	wd:Q16277155
-#   Q142392417 John James Warbrick: P735 given name = Q4925477 John, qualified P1545 series ordinal 1
-wd:Q142392417	P735	wd:Q4925477	P1545	"1"
 
 # create a new item
 CREATE
-#   set the en label to "Thomas Warbrick"
-LAST	Len	"Thomas Warbrick"
-#   set the en description to "Clayton Green, Lancashire, England - 1944 Salerno Beach, Salerno, Campania, Italy"
-LAST	Den	"Clayton Green, Lancashire, England - 1944 Salerno Beach, Salerno, Campania, Italy"
-#   set the mul label to "Thomas Warbrick"
-LAST	Lmul	"Thomas Warbrick"
-#   set the ja label to "トマス・ヴァルブリク"
-LAST	Lja	"トマス・ヴァルブリク"
-#   set the zh label to "托马斯·瓦尔布里克"
-LAST	Lzh	"托马斯·瓦尔布里克"
-#   set the ko label to "토마스 와릅리크"
-LAST	Lko	"토마스 와릅리크"
+#   set the en label to "Joseph Prescott"
+LAST	Len	"Joseph Prescott"
+#   set the en description to "Apr 1894 Wheelton, Lancashire, England, United Kingdom - 1895 Wheelton, Lancashire, England, United Kingdom"
+LAST	Den	"Apr 1894 Wheelton, Lancashire, England, United Kingdom - 1895 Wheelton, Lancashire, England, United Kingdom"
+#   set the mul label to "Joseph Prescott"
+LAST	Lmul	"Joseph Prescott"
+#   set the ja label to "ジョーゼフ・プレスコット"
+LAST	Lja	"ジョーゼフ・プレスコット"
+#   set the zh label to "约瑟夫·普雷斯科特"
+LAST	Lzh	"约瑟夫·普雷斯科特"
+#   set the ko label to "조세프 프레스코트"
+LAST	Lko	"조세프 프레스코트"
 #   P31 instance of = Q5 human
 LAST	P31	wd:Q5
 #   P21 sex or gender = Q6581097 male
 LAST	P21	wd:Q6581097
-#   P2600 Geni.com profile ID = 6000000148777745822 Thomas Warbrick, qualified P1810 subject named as Thomas Warbrick
-LAST	P2600	"6000000148777745822"	P1810	"Thomas Warbrick"
-#   P570 date of death = +1944-00-00T00:00:00Z/9
-LAST	P570	+1944-00-00T00:00:00Z/9	S2600	"6000000148777745822"
-#   P22 father = Q142392417 John James Warbrick
-LAST	P22	wd:Q142392417	S2600	"6000000148777745822"
-#   Q142392417 John James Warbrick: P40 child = the item just created
-#   the item just created: P735 given name = Q16428906
-LAST	P735	wd:Q16428906
+#   P2600 Geni.com profile ID = 6000000148776599214 Joseph Prescott, qualified P1810 subject named as Joseph Prescott
+LAST	P2600	"6000000148776599214"	P1810	"Joseph Prescott"
+#   P569 date of birth = +1894-04-00T00:00:00Z/10
+LAST	P569	+1894-04-00T00:00:00Z/10	S2600	"6000000148776599214"
+#   P570 date of death = +1895-00-00T00:00:00Z/9
+LAST	P570	+1895-00-00T00:00:00Z/9	S2600	"6000000148776599214"
+#   P22 father = Q142383657 Joseph Prescott
+LAST	P22	wd:Q142383657	S2600	"6000000148776599214"
+#   P25 mother = Q142340143 Elizabeth Moon
+LAST	P25	wd:Q142340143	S2600	"6000000148776599214"
+#   P3373 sibling = Q142393249 Thomas Prescott
+LAST	P3373	wd:Q142393249	S2600	"6000000148776599214"
+#   P3373 sibling = Q142352907 Mary Prescott
+LAST	P3373	wd:Q142352907	S2600	"6000000148776599214"
+#   P3373 sibling = Q142386059 James Prescott
+LAST	P3373	wd:Q142386059	S2600	"6000000148776599214"
+#   P3373 sibling = Q142392426 Teresa Prescott
+LAST	P3373	wd:Q142392426	S2600	"6000000148776599214"
+#   P3373 sibling = Q142383713 Agnes Prescott
+LAST	P3373	wd:Q142383713	S2600	"6000000148776599214"
+#   P3373 sibling = Q142392000 John Prescott
+LAST	P3373	wd:Q142392000	S2600	"6000000148776599214"
+#   Q142383657 Joseph Prescott: P40 child = the item just created
+#   Q142340143 Elizabeth Moon: P40 child = the item just created
+#   Q142393249 Thomas Prescott: P3373 sibling = the item just created
+#   Q142352907 Mary Prescott: P3373 sibling = the item just created
+#   Q142386059 James Prescott: P3373 sibling = the item just created
+#   Q142392426 Teresa Prescott: P3373 sibling = the item just created
+#   Q142383713 Agnes Prescott: P3373 sibling = the item just created
+#   Q142392000 John Prescott: P3373 sibling = the item just created
+#   the item just created: P735 given name = Q15297160 Joseph
+LAST	P735	wd:Q15297160
+#   Q142392424 Richard Kevin Cottam: P735 given name = Q1249148 Richard, qualified P1545 series ordinal 1
+wd:Q142383657	P40	LAST	S2600	"6000000148776599214"
+wd:Q142392424	P735	wd:Q1249148	P1545	"1"
+#   P735 given name = Q605834, qualified P1545 series ordinal 2, P3831 object of statement has role Q245025 middle name
+wd:Q142392424	P735	wd:Q605834	P1545	"2"	P3831	wd:Q245025
+#   Q142386064 Mary Eccles: P735 given name = Q734578 Mary
+wd:Q142386064	P735	wd:Q734578
+#   Q142338032 Nicholas Cottam: P735 given name = Q42771 Nicholas
+wd:Q142338032	P735	wd:Q42771
+#   P735 given name = Q734578 Mary
+wd:Q142393238	P735	wd:Q734578
+#   P735 given name = Q16277155 Isobel
+wd:Q142386057	P735	wd:Q16277155
+#   P735 given name = Q781387 Anastasia
+wd:Q142393195	P735	wd:Q781387
+
+# create a new item
+CREATE
+#   set the en label to "Monica McMellon"
+LAST	Len	"Monica McMellon"
+#   set the en description to "Bamber Bridge, Lancashire, England - 1995 Fylde, Lancashire, England"
+LAST	Den	"Bamber Bridge, Lancashire, England - 1995 Fylde, Lancashire, England"
+#   set the mul label to "Monica McMellon"
+LAST	Lmul	"Monica McMellon"
+#   set the ja label to "モニカ・ムクメロン"
+LAST	Lja	"モニカ・ムクメロン"
+#   set the zh label to "莫妮卡·姆克梅隆"
+LAST	Lzh	"莫妮卡·姆克梅隆"
+#   set the ko label to "모니카 므크멜론"
+LAST	Lko	"모니카 므크멜론"
+#   P31 instance of = Q5 human
+LAST	P31	wd:Q5
+#   P21 sex or gender = Q6581072 female
+LAST	P21	wd:Q6581072
+#   P2600 Geni.com profile ID = 6000000149533492852 Monica McMellon, qualified P1810 subject named as Monica McMellon
+LAST	P2600	"6000000149533492852"	P1810	"Monica McMellon"
+#   P570 date of death = +1995-00-00T00:00:00Z/9
+LAST	P570	+1995-00-00T00:00:00Z/9	S2600	"6000000149533492852"
+#   P22 father = Q142386055 Francis McMellon
+LAST	P22	wd:Q142386055	S2600	"6000000149533492852"
+#   P25 mother = Q142383713 Agnes Prescott
+LAST	P25	wd:Q142383713	S2600	"6000000149533492852"
+#   P3373 sibling = Q142393163 Agnes McMellon
+LAST	P3373	wd:Q142393163	S2600	"6000000149533492852"
+#   P3373 sibling = Q142386050 Ann McMellon
+LAST	P3373	wd:Q142386050	S2600	"6000000149533492852"
+#   P3373 sibling = Q142391982 Anthony McMellon
+LAST	P3373	wd:Q142391982	S2600	"6000000149533492852"
+#   P3373 sibling = Q142392423 Leo McMellon
+LAST	P3373	wd:Q142392423	S2600	"6000000149533492852"
+#   Q142386055 Francis McMellon: P40 child = the item just created
+#   Q142383713 Agnes Prescott: P40 child = the item just created
+#   Q142393163 Agnes McMellon: P3373 sibling = the item just created
+#   Q142386050 Ann McMellon: P3373 sibling = the item just created
+#   Q142391982 Anthony McMellon: P3373 sibling = the item just created
+#   Q142392423 Leo McMellon: P3373 sibling = the item just created
+#   the item just created: P735 given name = Q14013933 Monica
+LAST	P735	wd:Q14013933
+#   P735 given name = Q4925477 John, qualified P1545 series ordinal 1
+wd:Q142386055	P40	LAST	S2600	"6000000149533492852"
+wd:Q142392417	P735	wd:Q4925477	P1545	"1"
 #   P735 given name = Q677191 James, qualified P1545 series ordinal 2, P3831 object of statement has role Q245025 middle name
-wd:Q142392417	P40	LAST	S2600	"6000000148777745822"
 wd:Q142392417	P735	wd:Q677191	P1545	"2"	P3831	wd:Q245025
 #   P735 given name = Q677191 James
 wd:Q142386059	P735	wd:Q677191
-#   Q142392426 Teresa Prescott: P735 given name = Q2793617 Teresa
+#   P735 given name = Q2793617 Teresa
 wd:Q142392426	P735	wd:Q2793617
-#   P735 given name = Q4925477 John
+#   Q142392000 John Prescott: P735 given name = Q4925477 John
 wd:Q142392000	P735	wd:Q4925477
-#   P735 given name = Q558067 Ann
+#   Q142393253 Thomas Warbrick: P735 given name = Q16428906
+wd:Q142393253	P735	wd:Q16428906
+#   Q142393163 Agnes McMellon: P735 given name = Q394431 Agnes
+wd:Q142393163	P735	wd:Q394431
+
+# create a new item
+CREATE
+#   set the en label to "Thomas Edward Warbrick"
+LAST	Len	"Thomas Edward Warbrick"
+#   set the en description to "Apr 1889 Whittle-le-Woods, Lancashire, England - 1 Jun 1944 Chorley, Lancashire, England"
+LAST	Den	"Apr 1889 Whittle-le-Woods, Lancashire, England - 1 Jun 1944 Chorley, Lancashire, England"
+#   set the mul label to "Thomas Edward Warbrick"
+LAST	Lmul	"Thomas Edward Warbrick"
+#   set the ja label to "トマス・エドワード・ヴァルブリク"
+LAST	Lja	"トマス・エドワード・ヴァルブリク"
+#   set the zh label to "托马斯·爱德华·瓦尔布里克"
+LAST	Lzh	"托马斯·爱德华·瓦尔布里克"
+#   set the ko label to "토마스 에드워드 와릅리크"
+LAST	Lko	"토마스 에드워드 와릅리크"
+#   P31 instance of = Q5 human
+LAST	P31	wd:Q5
+#   P21 sex or gender = Q6581097 male
+LAST	P21	wd:Q6581097
+#   P2600 Geni.com profile ID = 6000000148776598859 Thomas Edward Warbrick, qualified P1810 subject named as Thomas Edward Warbrick
+LAST	P2600	"6000000148776598859"	P1810	"Thomas Edward Warbrick"
+#   P569 date of birth = +1889-04-00T00:00:00Z/10
+LAST	P569	+1889-04-00T00:00:00Z/10	S2600	"6000000148776598859"
+#   P570 date of death = +1944-06-01T00:00:00Z/11
+LAST	P570	+1944-06-01T00:00:00Z/11	S2600	"6000000148776598859"
+#   P22 father = Q142331314 William Edward Warbrick
+LAST	P22	wd:Q142331314	S2600	"6000000148776598859"
+#   P25 mother = Q142386053 Elizabeth Ellen Lancaster
+LAST	P25	wd:Q142386053	S2600	"6000000148776598859"
+#   P3373 sibling = Q142337058 Henry Warbrick
+LAST	P3373	wd:Q142337058	S2600	"6000000148776598859"
+#   P3373 sibling = Q142393238 Mary Warbrick
+LAST	P3373	wd:Q142393238	S2600	"6000000148776598859"
+#   P3373 sibling = Q142386057 Isobel Warbrick
+LAST	P3373	wd:Q142386057	S2600	"6000000148776598859"
+#   P3373 sibling = Q142393195 Anastasia Warbrick
+LAST	P3373	wd:Q142393195	S2600	"6000000148776598859"
+#   P3373 sibling = Q142392417 John James Warbrick
+LAST	P3373	wd:Q142392417	S2600	"6000000148776598859"
+#   Q142331314 William Edward Warbrick: P40 child = the item just created
+#   Q142386053 Elizabeth Ellen Lancaster: P40 child = the item just created
+#   Q142337058 Henry Warbrick: P3373 sibling = the item just created
+#   Q142393238 Mary Warbrick: P3373 sibling = the item just created
+#   Q142386057 Isobel Warbrick: P3373 sibling = the item just created
+#   Q142393195 Anastasia Warbrick: P3373 sibling = the item just created
+#   Q142392417 John James Warbrick: P3373 sibling = the item just created
+#   the item just created: P735 given name = Q16428906, qualified P1545 series ordinal 1
+LAST	P735	wd:Q16428906	P1545	"1"
+#   P735 given name = Q278835 Edward, qualified P1545 series ordinal 2, P3831 object of statement has role Q245025 middle name
+LAST	P735	wd:Q278835	P1545	"2"	P3831	wd:Q245025
+#   Q142386050 Ann McMellon: P735 given name = Q558067 Ann
+wd:Q142331314	P40	LAST	S2600	"6000000148776598859"
 wd:Q142386050	P735	wd:Q558067
-#   P735 given name = Q12241622 Anthony
+#   Q142391982 Anthony McMellon: P735 given name = Q12241622 Anthony
 wd:Q142391982	P735	wd:Q12241622
 #   Q142392423 Leo McMellon: P735 given name = Q606764 Leo
 wd:Q142392423	P735	wd:Q606764
-#   P735 given name = Q1158477
+#   Q142393230 Margaret Prescott: P735 given name = Q4963612 Margaret
+wd:Q142393230	P735	wd:Q4963612
+#   Q142392413 Henry Prescott: P735 given name = Q1158477
 wd:Q142392413	P735	wd:Q1158477
-#   P735 given name = Q2127728 Raymond
+#   Q142386067 Raymond Turner: P735 given name = Q2127728 Raymond
 wd:Q142386067	P735	wd:Q2127728
 #   P734 family name = Q12804512 Turner
 wd:Q142386067	P734	wd:Q12804512

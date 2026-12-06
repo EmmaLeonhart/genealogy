@@ -631826,6 +631826,49 @@
      "type": "statement"
     }
    ],
+   "P26": [
+    {
+     "id": "Q142392426$8486171D-7AED-4E23-83C3-6BFC7C8A174E",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142393214",
+        "numeric-id": 142393214
+       }
+      },
+      "hash": "ff259fcb63a5c525576ad091430437f3cc52e9c6",
+      "property": "P26",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "e2319307c136917e85e17494420095cc97025550",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000149533442826"
+          },
+          "hash": "f0bbd9c93383aaa2fbdf8357c909922898eff908",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
    "P2600": [
     {
      "id": "Q142392426$DBB02E80-46FE-468B-BAF0-0E35C1235C16",
@@ -632047,6 +632090,49 @@
      "type": "statement"
     }
    ],
+   "P40": [
+    {
+     "id": "Q142392426$1248F151-BF97-4F18-93AF-A918DB99FBB8",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142393120",
+        "numeric-id": 142393120
+       }
+      },
+      "hash": "ea23f3e6461ebddd93e873c56f8196c73c282732",
+      "property": "P40",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "251125e64df721b5af31db465bf6a215c3125737",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000149533442822"
+          },
+          "hash": "1f9d3c135e977dc0b4a615db0e910981624c4afb",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
    "P569": [
     {
      "id": "Q142392426$2D22C8F0-2531-4119-B41C-886D50808C60",
@@ -632169,8 +632255,8 @@
     "value": "特雷莎·普雷斯科特"
    }
   },
-  "lastrevid": 2578439432,
-  "modified": "2026-12-06T03:24:16Z",
+  "lastrevid": 2578464414,
+  "modified": "2026-12-06T05:26:42Z",
   "ns": 0,
   "pageid": 136026800,
   "sitelinks": {},

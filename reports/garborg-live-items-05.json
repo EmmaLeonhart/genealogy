@@ -613956,6 +613956,47 @@
       }
      ],
      "type": "statement"
+    },
+    {
+     "id": "Q142386053$7DBE54B4-4D3B-4294-A2D5-E713F5C8A5E6",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142392417",
+        "numeric-id": 142392417
+       }
+      },
+      "hash": "7f348874f20df6913cb86f7d8e6a045f1c5beb3f",
+      "property": "P40",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "cb1111246eb9a9ce543d06e1a285c903035d21cd",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000148776564404"
+          },
+          "hash": "b5430003e2e08db55cece27bbf7f116321bf703a",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600"
+       ]
+      }
+     ],
+     "type": "statement"
     }
    ],
    "P569": [
@@ -614080,8 +614121,8 @@
     "value": "伊丽莎白·艾伦·兰开斯特"
    }
   },
-  "lastrevid": 2578381996,
-  "modified": "2026-12-06T00:07:31Z",
+  "lastrevid": 2578463518,
+  "modified": "2026-12-06T05:22:58Z",
   "ns": 0,
   "pageid": 136020380,
   "sitelinks": {},
@@ -614335,6 +614376,212 @@
   "pageid": 136026794,
   "sitelinks": {},
   "title": "Q142392421",
+  "type": "item"
+ },
+ "Q142393253": {
+  "aliases": {},
+  "claims": {
+   "P21": [
+    {
+     "id": "Q142393253$31E76D99-19FF-4B41-B60A-EE3E2F6DDC59",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q6581097",
+        "numeric-id": 6581097
+       }
+      },
+      "hash": "85ad4b1c7348f7a5aac521135040d74e91fb5939",
+      "property": "P21",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "type": "statement"
+    }
+   ],
+   "P22": [
+    {
+     "id": "Q142393253$2AFFAEF6-519C-40D8-BB81-3AF4E063B936",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142392417",
+        "numeric-id": 142392417
+       }
+      },
+      "hash": "01e41fc9e9a1f611cf69b8c441e7c31163aa7569",
+      "property": "P22",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "3263958ab6f3af12edb886ef3456251fec0a6980",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000148777745822"
+          },
+          "hash": "bf77ee804ca07a1e2d3d1399fd1da77f4bcdae4b",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
+   "P2600": [
+    {
+     "id": "Q142393253$2874680A-C905-4244-ABE7-7757B2579169",
+     "mainsnak": {
+      "datatype": "external-id",
+      "datavalue": {
+       "type": "string",
+       "value": "6000000148777745822"
+      },
+      "hash": "bf77ee804ca07a1e2d3d1399fd1da77f4bcdae4b",
+      "property": "P2600",
+      "snaktype": "value"
+     },
+     "qualifiers": {
+      "P1810": [
+       {
+        "datatype": "string",
+        "datavalue": {
+         "type": "string",
+         "value": "Thomas Warbrick"
+        },
+        "hash": "e668088a67471fbf96f77fc837fca80e95415e2f",
+        "property": "P1810",
+        "snaktype": "value"
+       }
+      ]
+     },
+     "qualifiers-order": [
+      "P1810"
+     ],
+     "rank": "normal",
+     "type": "statement"
+    }
+   ],
+   "P31": [
+    {
+     "id": "Q142393253$BC83A7AA-CA2A-4CC8-831F-7E8D4DB3A3DB",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q5",
+        "numeric-id": 5
+       }
+      },
+      "hash": "ad7d38a03cdd40cdc373de0dc4e7b7fcbccb31d9",
+      "property": "P31",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "type": "statement"
+    }
+   ],
+   "P570": [
+    {
+     "id": "Q142393253$28F00FD7-B88D-4EBD-BD54-FE291BFD380A",
+     "mainsnak": {
+      "datatype": "time",
+      "datavalue": {
+       "type": "time",
+       "value": {
+        "after": 0,
+        "before": 0,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+        "precision": 9,
+        "time": "+1944-00-00T00:00:00Z",
+        "timezone": 0
+       }
+      },
+      "hash": "ad6bac559024f176260dd538fd67490d5f80d0c6",
+      "property": "P570",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "3263958ab6f3af12edb886ef3456251fec0a6980",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000148777745822"
+          },
+          "hash": "bf77ee804ca07a1e2d3d1399fd1da77f4bcdae4b",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ]
+  },
+  "descriptions": {
+   "en": {
+    "language": "en",
+    "value": "Clayton Green, Lancashire, England - 1944 Salerno Beach, Salerno, Campania, Italy"
+   }
+  },
+  "id": "Q142393253",
+  "labels": {
+   "en": {
+    "language": "en",
+    "value": "Thomas Warbrick"
+   },
+   "ja": {
+    "language": "ja",
+    "value": "トマス・ヴァルブリク"
+   },
+   "ko": {
+    "language": "ko",
+    "value": "토마스 와릅리크"
+   },
+   "mul": {
+    "language": "mul",
+    "value": "Thomas Warbrick"
+   },
+   "zh": {
+    "language": "zh",
+    "value": "托马斯·瓦尔布里克"
+   }
+  },
+  "lastrevid": 2578465314,
+  "modified": "2026-12-06T05:30:37Z",
+  "ns": 0,
+  "pageid": 136027727,
+  "sitelinks": {},
+  "title": "Q142393253",
   "type": "item"
  },
  "Q144565": {
@@ -788078,6 +788325,66 @@
      "type": "statement"
     }
    ],
+   "P19": [
+    {
+     "id": "Q347013$186AB045-4CF6-48C9-9B8C-630CE6890BBE",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q39193",
+        "numeric-id": 39193
+       }
+      },
+      "hash": "bd946dfb144b77a52ec7715716c3241d9723c29b",
+      "property": "P19",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "a154a8f59a79a5fcbe2bb593f1e877fe88633b37",
+       "snaks": {
+        "P143": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q328",
+            "numeric-id": 328
+           }
+          },
+          "hash": "e4f6d9441d0600513c4533c672b5ab472dc73694",
+          "property": "P143",
+          "snaktype": "value"
+         }
+        ],
+        "P4656": [
+         {
+          "datatype": "url",
+          "datavalue": {
+           "type": "string",
+           "value": "https://en.wikipedia.org/w/index.php?oldid=1358922013"
+          },
+          "hash": "291ac8cd35adc85127936e71e1c92fc3e383a454",
+          "property": "P4656",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P143",
+        "P4656"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
    "P20": [
     {
      "id": "Q347013$46407335-D04B-4564-AB33-9C9E1B609464",
@@ -790848,8 +791155,8 @@
     "value": "弗拉季斯拉夫二世"
    }
   },
-  "lastrevid": 2571537966,
-  "modified": "2026-11-18T16:02:36Z",
+  "lastrevid": 2578571489,
+  "modified": "2026-12-06T12:52:14Z",
   "ns": 0,
   "pageid": 332013,
   "sitelinks": {

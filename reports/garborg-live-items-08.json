@@ -642750,7 +642750,7 @@
   "labels": {
    "en": {
     "language": "en",
-    "value": "son of George Bolton"
+    "value": "Michael Bolton"
    },
    "ja": {
     "language": "ja",
@@ -642769,8 +642769,8 @@
     "value": "乔治·博尔通之子"
    }
   },
-  "lastrevid": 2578437357,
-  "modified": "2026-12-06T03:20:02Z",
+  "lastrevid": 2578461952,
+  "modified": "2026-12-06T05:16:15Z",
   "ns": 0,
   "pageid": 136026216,
   "sitelinks": {},
@@ -854806,6 +854806,66 @@
      "type": "statement"
     }
    ],
+   "P19": [
+    {
+     "id": "Q392792$2BA85839-2FF4-4781-8712-6E6944A9EF61",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q216",
+        "numeric-id": 216
+       }
+      },
+      "hash": "2cbcae56003056fe73b7bfc8e1d9110cdb128155",
+      "property": "P19",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "6f7300c47efa8d76a6bcf567903ce55d5be63d19",
+       "snaks": {
+        "P143": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q328",
+            "numeric-id": 328
+           }
+          },
+          "hash": "e4f6d9441d0600513c4533c672b5ab472dc73694",
+          "property": "P143",
+          "snaktype": "value"
+         }
+        ],
+        "P4656": [
+         {
+          "datatype": "url",
+          "datavalue": {
+           "type": "string",
+           "value": "https://en.wikipedia.org/w/index.php?oldid=1384085368"
+          },
+          "hash": "c37405d4f8cff49e1478da8e9fa7879cee04be33",
+          "property": "P4656",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P143",
+        "P4656"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
    "P1971": [
     {
      "id": "Q392792$34821fc5-495c-4bf7-6c11-1e5834a5c782",
@@ -857491,8 +857551,8 @@
     "value": "什維特里蓋里亞"
    }
   },
-  "lastrevid": 2552286566,
-  "modified": "2026-10-02T20:01:41Z",
+  "lastrevid": 2578495495,
+  "modified": "2026-12-06T07:39:12Z",
   "ns": 0,
   "pageid": 373648,
   "sitelinks": {

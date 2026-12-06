@@ -614499,6 +614499,47 @@
       }
      ],
      "type": "statement"
+    },
+    {
+     "id": "Q142383657$D8384561-7F39-4E08-859E-5E34A308BBB5",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142393249",
+        "numeric-id": 142393249
+       }
+      },
+      "hash": "393a2ee24c5ab0003a00bea575c29427e5578d94",
+      "property": "P40",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "fe3c90362117ac55c8a3c70ad9ad6c6bec5ca076",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000001508310935"
+          },
+          "hash": "5f5991749ae8ad5eb7b20eed7ab7c1fdb2b9ae46",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600"
+       ]
+      }
+     ],
+     "type": "statement"
     }
    ],
    "P569": [
@@ -614644,8 +614685,8 @@
     "value": "约瑟夫·普雷斯科特"
    }
   },
-  "lastrevid": 2578439468,
-  "modified": "2026-12-06T03:24:18Z",
+  "lastrevid": 2578465293,
+  "modified": "2026-12-06T05:30:31Z",
   "ns": 0,
   "pageid": 136017698,
   "sitelinks": {},
@@ -614858,6 +614899,47 @@
       }
      ],
      "type": "statement"
+    },
+    {
+     "id": "Q142386057$B90F5C0C-1CBC-4036-8849-6B88E672464E",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142392417",
+        "numeric-id": 142392417
+       }
+      },
+      "hash": "76d522be72002bdb1d03c8aac403fdc83b46df2b",
+      "property": "P3373",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "0c1f97531dcb75bf621bd7bd59e62b74122a502d",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000148776598934"
+          },
+          "hash": "adfe2d3d6c72b7a31d6c25e6c42fd13542d9a63d",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600"
+       ]
+      }
+     ],
+     "type": "statement"
     }
    ],
    "P569": [
@@ -614982,8 +615064,8 @@
     "value": "伊泽贝尔·瓦尔布里克"
    }
   },
-  "lastrevid": 2578379828,
-  "modified": "2026-12-06T00:01:19Z",
+  "lastrevid": 2578463692,
+  "modified": "2026-12-06T05:23:36Z",
   "ns": 0,
   "pageid": 136020384,
   "sitelinks": {},
@@ -615510,6 +615592,27 @@
      "type": "statement"
     }
    ],
+   "P40": [
+    {
+     "id": "Q142392393$BE22F01D-33D5-463E-806C-DC8D8B10EE45",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142393104",
+        "numeric-id": 142393104
+       }
+      },
+      "hash": "c5ee7bf38c8e4353fdc90d738ce86629b461e9a1",
+      "property": "P40",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "type": "statement"
+    }
+   ],
    "P569": [
     {
      "id": "Q142392393$EE2A511F-1127-4B06-8F44-ADE219AFBC3C",
@@ -615662,8 +615765,8 @@
     "value": "威廉·姆凯尔内伊"
    }
   },
-  "lastrevid": 2578435900,
-  "modified": "2026-12-06T03:14:16Z",
+  "lastrevid": 2578462047,
+  "modified": "2026-12-06T05:16:41Z",
   "ns": 0,
   "pageid": 136026773,
   "sitelinks": {},
@@ -917749,31 +917852,7 @@
         "P13226",
         "P813"
        ]
-      }
-     ],
-     "type": "statement"
-    },
-    {
-     "id": "Q533353$5A7EBDFA-C4B5-4415-8275-889DD317A51D",
-     "mainsnak": {
-      "datatype": "time",
-      "datavalue": {
-       "type": "time",
-       "value": {
-        "after": 0,
-        "before": 0,
-        "calendarmodel": "http://www.wikidata.org/entity/Q1985786",
-        "precision": 9,
-        "time": "+1207-00-00T00:00:00Z",
-        "timezone": 0
-       }
       },
-      "hash": "a7dc77149d112c5d9f22844e93f2dcc30833971e",
-      "property": "P569",
-      "snaktype": "value"
-     },
-     "rank": "normal",
-     "references": [
       {
        "hash": "72096de2e07f70f679715bcdd6c535a4f2ab6795",
        "snaks": {
@@ -918428,8 +918507,8 @@
     "value": "亨德里克二世"
    }
   },
-  "lastrevid": 2577599743,
-  "modified": "2026-12-04T04:41:31Z",
+  "lastrevid": 2578473429,
+  "modified": "2026-12-06T06:12:44Z",
   "ns": 0,
   "pageid": 502152,
   "sitelinks": {
