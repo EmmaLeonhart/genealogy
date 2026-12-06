@@ -73,6 +73,16 @@ def by_familysearch(fs_id, prop="P2889"):
     return hits[0]["title"] if hits else None
 
 
+def by_label_description(label, description):
+    try:
+        r = _get({"action": "wbsearchentities", "search": label, "language": "en", "type": "item", "limit": "50",
+                  "format": "json"})
+    except Exception:
+        return None
+    return next((h["id"] for h in r.get("search", []) if h.get("label") == label
+                 and h.get("description") == description), None)
+
+
 def _claims(e, prop, value):
     return [c for c in e.get("claims", {}).get(prop, [])
             if c.get("mainsnak", {}).get("datavalue", {}).get("value", {}).get("id") == value]
@@ -130,7 +140,13 @@ def still_to_do(lines):
             # it done instead, so the Cometan family's creations go out once (2026-12-05).
             key = ("P2889", fs) if fs else next(((p, m.group(1)) for p in ("P2600", "P2671") for x in u
                                                  for m in [re.search(p + r'	"([^"]+)"', x)] if m), None)
-            done = bool(key and by_familysearch(key[1], key[0])); time.sleep(1)
+            if key:
+                done = bool(by_familysearch(key[1], key[0]))
+            else:   # no id at all: Wikidata allows one item per English label and description, so that pair is the key
+                lab = next((m.group(1) for x in u for m in [re.search(r'^LAST	Len	"([^"]+)"', x)] if m), None)
+                des = next((m.group(1) for x in u for m in [re.search(r'^LAST	Den	"([^"]+)"', x)] if m), None)
+                done = bool(lab and des and by_label_description(lab, des))
+            time.sleep(1)
         elif (m := STMT.match(l)):
             neg, a, p, b, refs = m.groups()
             if a in ent:
