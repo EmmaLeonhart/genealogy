@@ -685050,6 +685050,258 @@
   "title": "Q142386061",
   "type": "item"
  },
+ "Q142392413": {
+  "aliases": {},
+  "claims": {
+   "P21": [
+    {
+     "id": "Q142392413$F45B5B52-D90F-4E8F-8F39-2F661A76B907",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q6581097",
+        "numeric-id": 6581097
+       }
+      },
+      "hash": "85ad4b1c7348f7a5aac521135040d74e91fb5939",
+      "property": "P21",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "type": "statement"
+    }
+   ],
+   "P22": [
+    {
+     "id": "Q142392413$24686F04-22B0-4D25-9EFC-CC88CFD5DE43",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142392000",
+        "numeric-id": 142392000
+       }
+      },
+      "hash": "d08cf7422c89e389376e40e80302e7d4e61b868b",
+      "property": "P22",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "07806eb96ba7a8bbafe8425b9e470ce6fcba8b52",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000149533523833"
+          },
+          "hash": "d6291a54117bfe257e5ba54f3cd9b1d75e3904b6",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
+   "P2600": [
+    {
+     "id": "Q142392413$92819BC9-1EB9-4FD2-B82E-BA63DF938294",
+     "mainsnak": {
+      "datatype": "external-id",
+      "datavalue": {
+       "type": "string",
+       "value": "6000000149533523833"
+      },
+      "hash": "d6291a54117bfe257e5ba54f3cd9b1d75e3904b6",
+      "property": "P2600",
+      "snaktype": "value"
+     },
+     "qualifiers": {
+      "P1810": [
+       {
+        "datatype": "string",
+        "datavalue": {
+         "type": "string",
+         "value": "Henry Prescott"
+        },
+        "hash": "b123958a784455770c07f6ac9516e225992fbc2d",
+        "property": "P1810",
+        "snaktype": "value"
+       }
+      ]
+     },
+     "qualifiers-order": [
+      "P1810"
+     ],
+     "rank": "normal",
+     "type": "statement"
+    }
+   ],
+   "P31": [
+    {
+     "id": "Q142392413$D9AFD6E1-9CC4-45B3-8342-8DECF5D08718",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q5",
+        "numeric-id": 5
+       }
+      },
+      "hash": "ad7d38a03cdd40cdc373de0dc4e7b7fcbccb31d9",
+      "property": "P31",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "type": "statement"
+    }
+   ],
+   "P569": [
+    {
+     "id": "Q142392413$DA731FB0-3995-4725-AD1B-E6D69CA84624",
+     "mainsnak": {
+      "datatype": "time",
+      "datavalue": {
+       "type": "time",
+       "value": {
+        "after": 0,
+        "before": 0,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+        "precision": 11,
+        "time": "+1913-10-03T00:00:00Z",
+        "timezone": 0
+       }
+      },
+      "hash": "eb7ce2558ac1f44d99d9fe62117b68a2f63bae5d",
+      "property": "P569",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "07806eb96ba7a8bbafe8425b9e470ce6fcba8b52",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000149533523833"
+          },
+          "hash": "d6291a54117bfe257e5ba54f3cd9b1d75e3904b6",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
+   "P570": [
+    {
+     "id": "Q142392413$85781156-938D-476C-B471-5A64DD49A3C1",
+     "mainsnak": {
+      "datatype": "time",
+      "datavalue": {
+       "type": "time",
+       "value": {
+        "after": 0,
+        "before": 0,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+        "precision": 11,
+        "time": "+1985-03-06T00:00:00Z",
+        "timezone": 0
+       }
+      },
+      "hash": "73fc4a92ea295e380aa7e712d880de3f22931380",
+      "property": "P570",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "07806eb96ba7a8bbafe8425b9e470ce6fcba8b52",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000149533523833"
+          },
+          "hash": "d6291a54117bfe257e5ba54f3cd9b1d75e3904b6",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ]
+  },
+  "descriptions": {
+   "en": {
+    "language": "en",
+    "value": "3 Oct 1913 1 Lancaster Street, Adlington, Nr Chorley, Lancashire, ENGLAND. - 6 Mar 1985 Chorley, Lancashire, England, United Kingdom"
+   }
+  },
+  "id": "Q142392413",
+  "labels": {
+   "en": {
+    "language": "en",
+    "value": "Henry Prescott"
+   },
+   "ja": {
+    "language": "ja",
+    "value": "ヘンリー・プレスコット"
+   },
+   "ko": {
+    "language": "ko",
+    "value": "헨리 프레스코트"
+   },
+   "mul": {
+    "language": "mul",
+    "value": "Henry Prescott"
+   },
+   "zh": {
+    "language": "zh",
+    "value": "亨利·普雷斯科特"
+   }
+  },
+  "lastrevid": 2578437284,
+  "modified": "2026-12-06T03:19:36Z",
+  "ns": 0,
+  "pageid": 136026786,
+  "sitelinks": {},
+  "title": "Q142392413",
+  "type": "item"
+ },
  "Q1431725": {
   "aliases": {
    "de": [
@@ -990394,6 +990646,66 @@
      "type": "statement"
     }
    ],
+   "P20": [
+    {
+     "id": "Q4944381$EDA5CA80-33AF-499E-B49A-A50E2FF33057",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q90",
+        "numeric-id": 90
+       }
+      },
+      "hash": "b2af99b1abd130dacec4a9ee9d3b1dda38cd9528",
+      "property": "P20",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "7e8cd7d32addf144998757d5890df81e09e04902",
+       "snaks": {
+        "P143": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q328",
+            "numeric-id": 328
+           }
+          },
+          "hash": "e4f6d9441d0600513c4533c672b5ab472dc73694",
+          "property": "P143",
+          "snaktype": "value"
+         }
+        ],
+        "P4656": [
+         {
+          "datatype": "url",
+          "datavalue": {
+           "type": "string",
+           "value": "https://en.wikipedia.org/w/index.php?oldid=1340948781"
+          },
+          "hash": "7baed0a27a748f93f4c2e7152ca91075414cece8",
+          "property": "P4656",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P143",
+        "P4656"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
    "P21": [
     {
      "id": "q4944381$3FCB4E8F-8959-4F26-B3C8-79BD519FBD5D",
@@ -991529,8 +991841,8 @@
     "value": "Брита Софія Делагарді"
    }
   },
-  "lastrevid": 2575843893,
-  "modified": "2026-11-28T18:17:56Z",
+  "lastrevid": 2578430438,
+  "modified": "2026-12-06T02:51:34Z",
   "ns": 0,
   "pageid": 4725168,
   "sitelinks": {
@@ -1141076,6 +1141388,10 @@
     "language": "en",
     "value": "Richard Moon"
    },
+   "got": {
+    "language": "got",
+    "value": "𐍂𐌹𐍇𐌰𐍂𐌳 𐌼𐍉𐍉𐌽"
+   },
    "ja": {
     "language": "ja",
     "value": "リチャード・ムーン"
@@ -1141097,8 +1141413,8 @@
     "value": "理查德·穆恩"
    }
   },
-  "lastrevid": 2576236958,
-  "modified": "2026-11-30T02:34:40Z",
+  "lastrevid": 2578435728,
+  "modified": "2026-12-06T03:13:37Z",
   "ns": 0,
   "pageid": 75566623,
   "sitelinks": {},

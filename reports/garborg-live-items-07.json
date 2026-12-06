@@ -629251,6 +629251,74 @@
       "snaktype": "value"
      },
      "rank": "normal",
+     "references": [
+      {
+       "hash": "0358647ba0cf0bb9db89e1d5a8ec3905e2a8a915",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000148794521823"
+          },
+          "hash": "3894ee6d0973a77175651bbc85feeb250b605f19",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ],
+        "P2889": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "MK8Y-PGL"
+          },
+          "hash": "912cbd08a0df5ab3fb1cfe23f41ff8bf971fc5e7",
+          "property": "P2889",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600",
+        "P2889"
+       ]
+      },
+      {
+       "hash": "7254088461a52a629d6d6c72047a6eb97bda2c6d",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000148776619311"
+          },
+          "hash": "34eba6eb9cd1332a28e76cb46b944c3893297d8e",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ],
+        "P2889": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "9JPL-6BW"
+          },
+          "hash": "0364c82535715a82d4c14a60f9cbbee23cc591bd",
+          "property": "P2889",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600",
+        "P2889"
+       ]
+      }
+     ],
      "type": "statement"
     }
    ],
@@ -629385,6 +629453,10 @@
     "language": "en",
     "value": "Mary Cowperthwaite"
    },
+   "got": {
+    "language": "got",
+    "value": "𐌼𐌰𐍂𐍅 𐌺𐍉𐍅𐍀𐌴𐍂𐌸𐍅𐌰𐌹𐍄𐌴"
+   },
    "ja": {
     "language": "ja",
     "value": "メアリー・コヴペルトヴァイテ"
@@ -629402,8 +629474,8 @@
     "value": "玛丽·科夫佩尔特瓦伊特"
    }
   },
-  "lastrevid": 2578374242,
-  "modified": "2026-12-05T23:45:03Z",
+  "lastrevid": 2578435876,
+  "modified": "2026-12-06T03:14:10Z",
   "ns": 0,
   "pageid": 136009908,
   "sitelinks": {},
@@ -629580,6 +629652,47 @@
       }
      ],
      "type": "statement"
+    },
+    {
+     "id": "Q142386055$B7B2CE6B-D6B2-41BB-8C78-CF0E3A8B6416",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142392423",
+        "numeric-id": 142392423
+       }
+      },
+      "hash": "fa648678cb098e410bfa77d249996351d88f6034",
+      "property": "P40",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "adf57f7d3dace0e153867f4ed9204982297e32a5",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000149533492870"
+          },
+          "hash": "c88754eec4a9bd9b52de4fca5cbc78e011d9e0dd",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600"
+       ]
+      }
+     ],
+     "type": "statement"
     }
    ],
    "P569": [
@@ -629704,12 +629817,299 @@
     "value": "弗朗西斯·姆克梅隆"
    }
   },
-  "lastrevid": 2578379164,
-  "modified": "2026-12-05T23:59:25Z",
+  "lastrevid": 2578439338,
+  "modified": "2026-12-06T03:24:09Z",
   "ns": 0,
   "pageid": 136020382,
   "sitelinks": {},
   "title": "Q142386055",
+  "type": "item"
+ },
+ "Q142392423": {
+  "aliases": {},
+  "claims": {
+   "P21": [
+    {
+     "id": "Q142392423$813F20DE-71B0-413D-92C1-DE5E457DB487",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q6581097",
+        "numeric-id": 6581097
+       }
+      },
+      "hash": "85ad4b1c7348f7a5aac521135040d74e91fb5939",
+      "property": "P21",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "type": "statement"
+    }
+   ],
+   "P22": [
+    {
+     "id": "Q142392423$1B7FF9EC-3097-47FC-9EB4-0CBEC48B2E30",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142386055",
+        "numeric-id": 142386055
+       }
+      },
+      "hash": "204ab58b3359c14dbccbb57b19fed14c212ca716",
+      "property": "P22",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "adf57f7d3dace0e153867f4ed9204982297e32a5",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000149533492870"
+          },
+          "hash": "c88754eec4a9bd9b52de4fca5cbc78e011d9e0dd",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
+   "P25": [
+    {
+     "id": "Q142392423$3F00F4DE-2CAF-4A7E-8040-2B11EBC9C778",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142383713",
+        "numeric-id": 142383713
+       }
+      },
+      "hash": "34c070d4bebd6404d9be142a5bdff012f0a74853",
+      "property": "P25",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "adf57f7d3dace0e153867f4ed9204982297e32a5",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000149533492870"
+          },
+          "hash": "c88754eec4a9bd9b52de4fca5cbc78e011d9e0dd",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
+   "P2600": [
+    {
+     "id": "Q142392423$D3CB0D4F-9DD3-4A17-8CD5-AC640E3F5D03",
+     "mainsnak": {
+      "datatype": "external-id",
+      "datavalue": {
+       "type": "string",
+       "value": "6000000149533492870"
+      },
+      "hash": "c88754eec4a9bd9b52de4fca5cbc78e011d9e0dd",
+      "property": "P2600",
+      "snaktype": "value"
+     },
+     "qualifiers": {
+      "P1810": [
+       {
+        "datatype": "string",
+        "datavalue": {
+         "type": "string",
+         "value": "Leo McMellon"
+        },
+        "hash": "98463b8759b56acc85103b6faa5982a3fe63b62b",
+        "property": "P1810",
+        "snaktype": "value"
+       }
+      ]
+     },
+     "qualifiers-order": [
+      "P1810"
+     ],
+     "rank": "normal",
+     "type": "statement"
+    }
+   ],
+   "P31": [
+    {
+     "id": "Q142392423$B1771110-C9D9-462A-AAB1-9D836DC1B74E",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q5",
+        "numeric-id": 5
+       }
+      },
+      "hash": "ad7d38a03cdd40cdc373de0dc4e7b7fcbccb31d9",
+      "property": "P31",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "type": "statement"
+    }
+   ],
+   "P3373": [
+    {
+     "id": "Q142392423$7F0175D5-1EE5-4A89-AE47-3894ABE49043",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142386050",
+        "numeric-id": 142386050
+       }
+      },
+      "hash": "a9cadfb91c4d3ad6c5f13066b9a7b37acb4aa338",
+      "property": "P3373",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "adf57f7d3dace0e153867f4ed9204982297e32a5",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000149533492870"
+          },
+          "hash": "c88754eec4a9bd9b52de4fca5cbc78e011d9e0dd",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600"
+       ]
+      }
+     ],
+     "type": "statement"
+    },
+    {
+     "id": "Q142392423$F11AEFED-A810-4033-A4ED-8DA0D13A5F41",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142391982",
+        "numeric-id": 142391982
+       }
+      },
+      "hash": "95c9d284b2728d75640651ac5eed7b8b6b9db43d",
+      "property": "P3373",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "adf57f7d3dace0e153867f4ed9204982297e32a5",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000149533492870"
+          },
+          "hash": "c88754eec4a9bd9b52de4fca5cbc78e011d9e0dd",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ]
+  },
+  "descriptions": {
+   "en": {
+    "language": "en",
+    "value": "died Bamber Bridge, Lancashire, England"
+   }
+  },
+  "id": "Q142392423",
+  "labels": {
+   "en": {
+    "language": "en",
+    "value": "Leo McMellon"
+   },
+   "ja": {
+    "language": "ja",
+    "value": "レオ・ムクメロン"
+   },
+   "ko": {
+    "language": "ko",
+    "value": "레오 므크멜론"
+   },
+   "mul": {
+    "language": "mul",
+    "value": "Leo McMellon"
+   },
+   "zh": {
+    "language": "zh",
+    "value": "利奥·姆克梅隆"
+   }
+  },
+  "lastrevid": 2578439309,
+  "modified": "2026-12-06T03:24:07Z",
+  "ns": 0,
+  "pageid": 136026796,
+  "sitelinks": {},
+  "title": "Q142392423",
   "type": "item"
  },
  "Q14269031": {

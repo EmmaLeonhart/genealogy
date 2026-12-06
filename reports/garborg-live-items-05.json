@@ -613579,6 +613579,54 @@
      ],
      "type": "statement"
     }
+   ],
+   "P569": [
+    {
+     "id": "Q142386021$DA97BFA8-5C2F-4894-94CF-17C6702EC932",
+     "mainsnak": {
+      "datatype": "time",
+      "datavalue": {
+       "type": "time",
+       "value": {
+        "after": 0,
+        "before": 0,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+        "precision": 11,
+        "time": "+1899-04-20T00:00:00Z",
+        "timezone": 0
+       }
+      },
+      "hash": "bf59e4c9580b5524e7a18288a9137433c64891af",
+      "property": "P569",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "type": "statement"
+    }
+   ],
+   "P570": [
+    {
+     "id": "Q142386021$D718D2ED-6865-4568-9530-D1D46868BE46",
+     "mainsnak": {
+      "datatype": "time",
+      "datavalue": {
+       "type": "time",
+       "value": {
+        "after": 0,
+        "before": 0,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+        "precision": 11,
+        "time": "+1992-01-27T00:00:00Z",
+        "timezone": 0
+       }
+      },
+      "hash": "bf5b253f3c4cc0fa9061245ccfdb20ee5a2f5348",
+      "property": "P570",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "type": "statement"
+    }
    ]
   },
   "descriptions": {
@@ -613591,7 +613639,7 @@
   "labels": {
    "en": {
     "language": "en",
-    "value": "daughter of Nicholas Cottam"
+    "value": "Ann Cottam"
    },
    "ja": {
     "language": "ja",
@@ -613603,15 +613651,15 @@
    },
    "mul": {
     "language": "mul",
-    "value": "NN"
+    "value": "Ann Cottam"
    },
    "zh": {
     "language": "zh",
     "value": "尼古拉斯·科塔姆之女"
    }
   },
-  "lastrevid": 2578381514,
-  "modified": "2026-12-06T00:06:09Z",
+  "lastrevid": 2578433410,
+  "modified": "2026-12-06T03:04:27Z",
   "ns": 0,
   "pageid": 136020346,
   "sitelinks": {},
@@ -614038,6 +614086,255 @@
   "pageid": 136020380,
   "sitelinks": {},
   "title": "Q142386053",
+  "type": "item"
+ },
+ "Q142392421": {
+  "aliases": {},
+  "claims": {
+   "P21": [
+    {
+     "id": "Q142392421$AB3FEC9D-019B-4C84-9997-483D30C06C73",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q6581097",
+        "numeric-id": 6581097
+       }
+      },
+      "hash": "85ad4b1c7348f7a5aac521135040d74e91fb5939",
+      "property": "P21",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "type": "statement"
+    }
+   ],
+   "P26": [
+    {
+     "id": "Q142392421$3AE5A7A4-D461-4374-8FD6-CE04D6A56EF7",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142391993",
+        "numeric-id": 142391993
+       }
+      },
+      "hash": "70b09f3f192bde7d23dd03e4d50e11be45828790",
+      "property": "P26",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "0e6bc9a9f1f4eaf35c7a17ea28224111ce2b5083",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000148776564589"
+          },
+          "hash": "4b8ad6a40c926a929966007ce14792a797348b99",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
+   "P2600": [
+    {
+     "id": "Q142392421$E363B9D2-B346-4789-9C38-EF9456E33F26",
+     "mainsnak": {
+      "datatype": "external-id",
+      "datavalue": {
+       "type": "string",
+       "value": "6000000148776564589"
+      },
+      "hash": "4b8ad6a40c926a929966007ce14792a797348b99",
+      "property": "P2600",
+      "snaktype": "value"
+     },
+     "qualifiers": {
+      "P1810": [
+       {
+        "datatype": "string",
+        "datavalue": {
+         "type": "string",
+         "value": "Joseph Turner"
+        },
+        "hash": "b6f9745c8e1b7c2547e2734df392e588c26ecb65",
+        "property": "P1810",
+        "snaktype": "value"
+       }
+      ]
+     },
+     "qualifiers-order": [
+      "P1810"
+     ],
+     "rank": "normal",
+     "type": "statement"
+    }
+   ],
+   "P31": [
+    {
+     "id": "Q142392421$23EAFF02-98BB-4976-8CD5-D079DFDAD7B9",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q5",
+        "numeric-id": 5
+       }
+      },
+      "hash": "ad7d38a03cdd40cdc373de0dc4e7b7fcbccb31d9",
+      "property": "P31",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "type": "statement"
+    }
+   ],
+   "P40": [
+    {
+     "id": "Q142392421$DFE2CF0D-E50C-4988-97EE-25C4DEA142E0",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142386061",
+        "numeric-id": 142386061
+       }
+      },
+      "hash": "65560a7477ed00f6be785e960ddbcfcd0e31edbe",
+      "property": "P40",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "0e6bc9a9f1f4eaf35c7a17ea28224111ce2b5083",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000148776564589"
+          },
+          "hash": "4b8ad6a40c926a929966007ce14792a797348b99",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
+   "P569": [
+    {
+     "id": "Q142392421$265D0C98-DA8D-4CD2-8CF1-EBDD48D3A3DC",
+     "mainsnak": {
+      "datatype": "time",
+      "datavalue": {
+       "type": "time",
+       "value": {
+        "after": 0,
+        "before": 0,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+        "precision": 9,
+        "time": "+1885-00-00T00:00:00Z",
+        "timezone": 0
+       }
+      },
+      "hash": "30b80167d7acb27aed3e50f894029a241f68fe16",
+      "property": "P569",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "0e6bc9a9f1f4eaf35c7a17ea28224111ce2b5083",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000148776564589"
+          },
+          "hash": "4b8ad6a40c926a929966007ce14792a797348b99",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ]
+  },
+  "descriptions": {
+   "en": {
+    "language": "en",
+    "value": "1885 Preston, Lancashire - Wigan, Lancashire, England"
+   }
+  },
+  "id": "Q142392421",
+  "labels": {
+   "en": {
+    "language": "en",
+    "value": "Joseph Turner"
+   },
+   "ja": {
+    "language": "ja",
+    "value": "ジョーゼフ・ターナー"
+   },
+   "ko": {
+    "language": "ko",
+    "value": "조세프 투르네르"
+   },
+   "mul": {
+    "language": "mul",
+    "value": "Joseph Turner"
+   },
+   "zh": {
+    "language": "zh",
+    "value": "约瑟夫·特纳"
+   }
+  },
+  "lastrevid": 2578439240,
+  "modified": "2026-12-06T03:24:00Z",
+  "ns": 0,
+  "pageid": 136026794,
+  "sitelinks": {},
+  "title": "Q142392421",
   "type": "item"
  },
  "Q144565": {

@@ -636359,6 +636359,23 @@
      "type": "statement"
     }
    ],
+   "P2671": [
+    {
+     "id": "Q142338030$79DA8364-3F7D-4723-A455-038F688FD998",
+     "mainsnak": {
+      "datatype": "external-id",
+      "datavalue": {
+       "type": "string",
+       "value": "/g/11hfpmlm21"
+      },
+      "hash": "9ccff3029a1844f9a85d3bfbed8259acf1d17dd1",
+      "property": "P2671",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "type": "statement"
+    }
+   ],
    "P2889": [
     {
      "id": "Q142338030$EC6F9AC8-D0DB-4420-96B5-E4187D42A9AB",
@@ -636539,6 +636556,47 @@
       }
      ],
      "type": "statement"
+    },
+    {
+     "id": "Q142338030$EFDD73B8-EEB0-443C-9DD2-C2834A5BBF40",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142392422",
+        "numeric-id": 142392422
+       }
+      },
+      "hash": "3b1a4bf85d5d70bb5328ef30bce8b48f3c08b38d",
+      "property": "P40",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "24fee20e1f0b11e750d6484fa8758e4cf323f8fd",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000148776563932"
+          },
+          "hash": "235f25f98fde8055bc773610fe95643bb39af74a",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600"
+       ]
+      }
+     ],
+     "type": "statement"
     }
    ],
    "P569": [
@@ -636693,6 +636751,10 @@
     "language": "en",
     "value": "William Warbrick"
    },
+   "got": {
+    "language": "got",
+    "value": "𐍅𐌹𐌻𐌻𐌹𐌰𐌼 𐍅𐌰𐍂𐌱𐍂𐌹𐌺"
+   },
    "ja": {
     "language": "ja",
     "value": "ウィリアム・ヴァルブリク"
@@ -636710,8 +636772,8 @@
     "value": "威廉·瓦尔布里克"
    }
   },
-  "lastrevid": 2578376593,
-  "modified": "2026-12-05T23:52:04Z",
+  "lastrevid": 2578439300,
+  "modified": "2026-12-06T03:24:06Z",
   "ns": 0,
   "pageid": 135972010,
   "sitelinks": {},
@@ -637179,6 +637241,47 @@
       }
      ],
      "type": "statement"
+    },
+    {
+     "id": "Q142338126$8D5072E3-F3E9-4A6F-B45D-C23D4B20F9B9",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142392424",
+        "numeric-id": 142392424
+       }
+      },
+      "hash": "04daf79a579ea4faefc95c3cc6f3b76a1db60aa9",
+      "property": "P40",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "49e8593f60410a9246bb5c80f768ae1f4860dd50",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000148776564504"
+          },
+          "hash": "1a627bfbba8b135eabc19b93a7c8b81c004f4d2e",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600"
+       ]
+      }
+     ],
+     "type": "statement"
     }
    ],
    "P569": [
@@ -637312,6 +637415,10 @@
     "language": "en",
     "value": "Richard Cottam"
    },
+   "got": {
+    "language": "got",
+    "value": "𐍂𐌹𐍇𐌰𐍂𐌳 𐌺𐍉𐍄𐍄𐌰𐌼"
+   },
    "ja": {
     "language": "ja",
     "value": "リチャード・コッタム"
@@ -637329,8 +637436,8 @@
     "value": "理查德·科塔姆"
    }
   },
-  "lastrevid": 2578379295,
-  "modified": "2026-12-05T23:59:48Z",
+  "lastrevid": 2578439375,
+  "modified": "2026-12-06T03:24:12Z",
   "ns": 0,
   "pageid": 135972104,
   "sitelinks": {},

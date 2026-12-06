@@ -642591,6 +642591,49 @@
      "type": "statement"
     }
    ],
+   "P22": [
+    {
+     "id": "Q142391960$E3E6D0A6-657D-4E20-A042-6925B1F4C9B6",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142391996",
+        "numeric-id": 142391996
+       }
+      },
+      "hash": "b34efe5b28f7384d03763e7318f6f5aec3d31fab",
+      "property": "P22",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "6114e792d635333d2652ba4273cddac3e18efefb",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000149533469846"
+          },
+          "hash": "0104c6d8666311335490e0e4e77a82b73ca6cf48",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
    "P25": [
     {
      "id": "Q142391960$3F1D98D7-D4EE-471C-9C95-18DFBB1822C1",
@@ -642671,6 +642714,30 @@
      "rank": "normal",
      "type": "statement"
     }
+   ],
+   "P569": [
+    {
+     "id": "Q142391960$DDA0F444-01DE-4397-BFEA-4378642AB48B",
+     "mainsnak": {
+      "datatype": "time",
+      "datavalue": {
+       "type": "time",
+       "value": {
+        "after": 0,
+        "before": 0,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+        "precision": 9,
+        "time": "+1951-00-00T00:00:00Z",
+        "timezone": 0
+       }
+      },
+      "hash": "718f283921461274e075aed806732ca151bd2e4c",
+      "property": "P569",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "type": "statement"
+    }
    ]
   },
   "descriptions": {
@@ -642683,15 +642750,27 @@
   "labels": {
    "en": {
     "language": "en",
-    "value": "NN"
+    "value": "son of George Bolton"
+   },
+   "ja": {
+    "language": "ja",
+    "value": "ジョージ・ボルトンの息子"
+   },
+   "ko": {
+    "language": "ko",
+    "value": "게오르게 볼톤의 아들"
    },
    "mul": {
     "language": "mul",
-    "value": "NN"
+    "value": "Michael Bolton"
+   },
+   "zh": {
+    "language": "zh",
+    "value": "乔治·博尔通之子"
    }
   },
-  "lastrevid": 2578376032,
-  "modified": "2026-12-05T23:50:26Z",
+  "lastrevid": 2578437357,
+  "modified": "2026-12-06T03:20:02Z",
   "ns": 0,
   "pageid": 136026216,
   "sitelinks": {},
@@ -642726,6 +642805,49 @@
       "snaktype": "value"
      },
      "rank": "normal",
+     "type": "statement"
+    }
+   ],
+   "P26": [
+    {
+     "id": "Q142391976$BE5397DE-9F30-4FC7-B6FE-407907091769",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142392427",
+        "numeric-id": 142392427
+       }
+      },
+      "hash": "51e1d5c707585f5c1af68e1dbf920cc70fd5cce7",
+      "property": "P26",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "c4d1b4552d28492f5eb5ea3991c78d402812ea29",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000148776599140"
+          },
+          "hash": "4b6d7ca3be2a8b0cfa24a0354d597aeb875aaef5",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600"
+       ]
+      }
+     ],
      "type": "statement"
     }
    ],
@@ -642970,12 +643092,643 @@
     "value": "爱丽丝·皮尔金顿·奥尔·哈伊托尔恩"
    }
   },
-  "lastrevid": 2578377948,
-  "modified": "2026-12-05T23:55:55Z",
+  "lastrevid": 2578439523,
+  "modified": "2026-12-06T03:24:21Z",
   "ns": 0,
   "pageid": 136026232,
   "sitelinks": {},
   "title": "Q142391976",
+  "type": "item"
+ },
+ "Q142392408": {
+  "aliases": {},
+  "claims": {
+   "P21": [
+    {
+     "id": "Q142392408$C9FC9A0B-A4C6-4C15-94AE-50F105481E00",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q6581072",
+        "numeric-id": 6581072
+       }
+      },
+      "hash": "5760796ff6ebc63aae12cdcbf509b07ebf0bd201",
+      "property": "P21",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "type": "statement"
+    }
+   ],
+   "P26": [
+    {
+     "id": "Q142392408$8BD8DF74-0A77-41F8-8FBB-BCA61BC0C6C3",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142392000",
+        "numeric-id": 142392000
+       }
+      },
+      "hash": "2f601e38724431428960620bbf9d43644ed0ac91",
+      "property": "P26",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "4895eee6ab07888cdf39ff9d5b7cee3aa7f2e27b",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000149533523847"
+          },
+          "hash": "344b3fd814f37a1af2cb338d167971d9a90b116a",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
+   "P2600": [
+    {
+     "id": "Q142392408$A59B6FE0-7BB6-4566-9A85-7AC9C96032A5",
+     "mainsnak": {
+      "datatype": "external-id",
+      "datavalue": {
+       "type": "string",
+       "value": "6000000149533523847"
+      },
+      "hash": "344b3fd814f37a1af2cb338d167971d9a90b116a",
+      "property": "P2600",
+      "snaktype": "value"
+     },
+     "qualifiers": {
+      "P1810": [
+       {
+        "datatype": "string",
+        "datavalue": {
+         "type": "string",
+         "value": "Elizabeth A Kellett"
+        },
+        "hash": "03f3435c727f85b5b4734355f7f9cf9f3ad60848",
+        "property": "P1810",
+        "snaktype": "value"
+       }
+      ]
+     },
+     "qualifiers-order": [
+      "P1810"
+     ],
+     "rank": "normal",
+     "type": "statement"
+    }
+   ],
+   "P31": [
+    {
+     "id": "Q142392408$7F9C7E33-3186-49CB-9FB8-4E1599372A41",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q5",
+        "numeric-id": 5
+       }
+      },
+      "hash": "ad7d38a03cdd40cdc373de0dc4e7b7fcbccb31d9",
+      "property": "P31",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "type": "statement"
+    }
+   ],
+   "P569": [
+    {
+     "id": "Q142392408$34EFF0FD-7C91-4CA8-9E13-23E21D80ECB2",
+     "mainsnak": {
+      "datatype": "time",
+      "datavalue": {
+       "type": "time",
+       "value": {
+        "after": 0,
+        "before": 0,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+        "precision": 11,
+        "time": "+1879-10-27T00:00:00Z",
+        "timezone": 0
+       }
+      },
+      "hash": "c022855ee5c70267a87c7292c5b628be41a25898",
+      "property": "P569",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "4895eee6ab07888cdf39ff9d5b7cee3aa7f2e27b",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000149533523847"
+          },
+          "hash": "344b3fd814f37a1af2cb338d167971d9a90b116a",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
+   "P570": [
+    {
+     "id": "Q142392408$037E32D9-3FE0-4C3C-82C2-A4B4211F0536",
+     "mainsnak": {
+      "datatype": "time",
+      "datavalue": {
+       "type": "time",
+       "value": {
+        "after": 0,
+        "before": 0,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+        "precision": 9,
+        "time": "+1969-00-00T00:00:00Z",
+        "timezone": 0
+       }
+      },
+      "hash": "68fb592db8a31cce3be55b924562981d64fa12d6",
+      "property": "P570",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "4895eee6ab07888cdf39ff9d5b7cee3aa7f2e27b",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000149533523847"
+          },
+          "hash": "344b3fd814f37a1af2cb338d167971d9a90b116a",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ]
+  },
+  "descriptions": {
+   "en": {
+    "language": "en",
+    "value": "27 Oct 1879 Over Hulton, Lancashire, England - 1969 Chorley, Lancashire, England, United Kingdom"
+   }
+  },
+  "id": "Q142392408",
+  "labels": {
+   "en": {
+    "language": "en",
+    "value": "Elizabeth A Kellett"
+   },
+   "ja": {
+    "language": "ja",
+    "value": "エリザベス・A・ケレット"
+   },
+   "ko": {
+    "language": "ko",
+    "value": "에리자베트 A 켈레트"
+   },
+   "mul": {
+    "language": "mul",
+    "value": "Elizabeth A Kellett"
+   },
+   "zh": {
+    "language": "zh",
+    "value": "伊丽莎白·A·凯莱特"
+   }
+  },
+  "lastrevid": 2578437101,
+  "modified": "2026-12-06T03:18:52Z",
+  "ns": 0,
+  "pageid": 136026782,
+  "sitelinks": {},
+  "title": "Q142392408",
+  "type": "item"
+ },
+ "Q142392424": {
+  "aliases": {},
+  "claims": {
+   "P21": [
+    {
+     "id": "Q142392424$0F616D35-3B46-4D2B-A83D-6320596906CE",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q6581097",
+        "numeric-id": 6581097
+       }
+      },
+      "hash": "85ad4b1c7348f7a5aac521135040d74e91fb5939",
+      "property": "P21",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "type": "statement"
+    }
+   ],
+   "P22": [
+    {
+     "id": "Q142392424$79C74F81-B2B8-4F9C-8A1A-97A76530AFFA",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142338126",
+        "numeric-id": 142338126
+       }
+      },
+      "hash": "7664e250dc9ee49a6b619c7d533b718dd0a95929",
+      "property": "P22",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "49e8593f60410a9246bb5c80f768ae1f4860dd50",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000148776564504"
+          },
+          "hash": "1a627bfbba8b135eabc19b93a7c8b81c004f4d2e",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
+   "P25": [
+    {
+     "id": "Q142392424$2C6EDD50-C5A9-4EF4-856D-65E12F234105",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142386061",
+        "numeric-id": 142386061
+       }
+      },
+      "hash": "6c26cb2e5a13c6c6b478f24ffeae3fbfdde23a40",
+      "property": "P25",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "49e8593f60410a9246bb5c80f768ae1f4860dd50",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000148776564504"
+          },
+          "hash": "1a627bfbba8b135eabc19b93a7c8b81c004f4d2e",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
+   "P2600": [
+    {
+     "id": "Q142392424$E89B2194-7C13-4AE9-A805-A09DB2492C03",
+     "mainsnak": {
+      "datatype": "external-id",
+      "datavalue": {
+       "type": "string",
+       "value": "6000000148776564504"
+      },
+      "hash": "1a627bfbba8b135eabc19b93a7c8b81c004f4d2e",
+      "property": "P2600",
+      "snaktype": "value"
+     },
+     "qualifiers": {
+      "P1810": [
+       {
+        "datatype": "string",
+        "datavalue": {
+         "type": "string",
+         "value": "Richard Kevin Cottam"
+        },
+        "hash": "8c6508da3f58960f79e39f2856385236e95a2f0f",
+        "property": "P1810",
+        "snaktype": "value"
+       }
+      ]
+     },
+     "qualifiers-order": [
+      "P1810"
+     ],
+     "rank": "normal",
+     "type": "statement"
+    }
+   ],
+   "P31": [
+    {
+     "id": "Q142392424$1ED0C66F-92F1-4F15-9957-C68ACAC0B3DE",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q5",
+        "numeric-id": 5
+       }
+      },
+      "hash": "ad7d38a03cdd40cdc373de0dc4e7b7fcbccb31d9",
+      "property": "P31",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "type": "statement"
+    }
+   ],
+   "P3373": [
+    {
+     "id": "Q142392424$D5ECF459-534C-420D-BE64-ED0A44CD25CF",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142339699",
+        "numeric-id": 142339699
+       }
+      },
+      "hash": "8d3674d631e6954c2b5e6476db9c049d92c74484",
+      "property": "P3373",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "49e8593f60410a9246bb5c80f768ae1f4860dd50",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000148776564504"
+          },
+          "hash": "1a627bfbba8b135eabc19b93a7c8b81c004f4d2e",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600"
+       ]
+      }
+     ],
+     "type": "statement"
+    },
+    {
+     "id": "Q142392424$DB04DFF6-7967-44C8-B9D9-80919412A796",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142386067",
+        "numeric-id": 142386067
+       }
+      },
+      "hash": "5e44e209c457b23925127d63b02b18783f96d267",
+      "property": "P3373",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "49e8593f60410a9246bb5c80f768ae1f4860dd50",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000148776564504"
+          },
+          "hash": "1a627bfbba8b135eabc19b93a7c8b81c004f4d2e",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
+   "P569": [
+    {
+     "id": "Q142392424$8A1F869F-EFD6-41EA-88F9-90FA0AD6DDEE",
+     "mainsnak": {
+      "datatype": "time",
+      "datavalue": {
+       "type": "time",
+       "value": {
+        "after": 0,
+        "before": 0,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+        "precision": 11,
+        "time": "+1936-05-22T00:00:00Z",
+        "timezone": 0
+       }
+      },
+      "hash": "37fc57160f8910a550b3a6c461a8f6817f1112f2",
+      "property": "P569",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "49e8593f60410a9246bb5c80f768ae1f4860dd50",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000148776564504"
+          },
+          "hash": "1a627bfbba8b135eabc19b93a7c8b81c004f4d2e",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
+   "P570": [
+    {
+     "id": "Q142392424$9EC73548-08BF-4B09-9A76-8CC1C2CB6215",
+     "mainsnak": {
+      "datatype": "time",
+      "datavalue": {
+       "type": "time",
+       "value": {
+        "after": 0,
+        "before": 0,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+        "precision": 11,
+        "time": "+2010-06-06T00:00:00Z",
+        "timezone": 0
+       }
+      },
+      "hash": "ced33928d6fb6c6f9512f5ee37a030c3b2fc7f6e",
+      "property": "P570",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "49e8593f60410a9246bb5c80f768ae1f4860dd50",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000148776564504"
+          },
+          "hash": "1a627bfbba8b135eabc19b93a7c8b81c004f4d2e",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ]
+  },
+  "descriptions": {
+   "en": {
+    "language": "en",
+    "value": "22 May 1936 - 6 Jun 2010 Royal Preston Hospital"
+   }
+  },
+  "id": "Q142392424",
+  "labels": {
+   "en": {
+    "language": "en",
+    "value": "Richard Kevin Cottam"
+   },
+   "ja": {
+    "language": "ja",
+    "value": "リチャード・ケヴィン・コッタム"
+   },
+   "ko": {
+    "language": "ko",
+    "value": "리차르드 케빈 코탐"
+   },
+   "mul": {
+    "language": "mul",
+    "value": "Richard Kevin Cottam"
+   },
+   "zh": {
+    "language": "zh",
+    "value": "理查德·凯文·科塔姆"
+   }
+  },
+  "lastrevid": 2578439350,
+  "modified": "2026-12-06T03:24:10Z",
+  "ns": 0,
+  "pageid": 136026797,
+  "sitelinks": {},
+  "title": "Q142392424",
   "type": "item"
  },
  "Q1445064": {

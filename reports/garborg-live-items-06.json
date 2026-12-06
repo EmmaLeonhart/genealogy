@@ -98179,6 +98179,23 @@
      "type": "statement"
     }
    ],
+   "P4012": [
+    {
+     "id": "Q140568870$548DB07E-2243-455E-8F83-F0549AE5A828",
+     "mainsnak": {
+      "datatype": "external-id",
+      "datavalue": {
+       "type": "string",
+       "value": "2438602746"
+      },
+      "hash": "728bd810e9e1a478f2464c838f3311757a25dd49",
+      "property": "P4012",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "type": "statement"
+    }
+   ],
    "P4594": [
     {
      "id": "Q140568870$01DC86E8-D2DE-43D2-8F53-1BBEA6871731",
@@ -98319,7 +98336,7 @@
    },
    "ko": {
     "language": "ko",
-    "value": "엠마 레온하트"
+    "value": "이명월"
    },
    "mul": {
     "language": "mul",
@@ -98330,8 +98347,8 @@
     "value": "李命玥"
    }
   },
-  "lastrevid": 2576237082,
-  "modified": "2026-11-30T02:35:06Z",
+  "lastrevid": 2578433225,
+  "modified": "2026-12-06T03:03:39Z",
   "ns": 0,
   "pageid": 134004965,
   "sitelinks": {},
@@ -627025,6 +627042,23 @@
      "type": "statement"
     }
    ],
+   "P2671": [
+    {
+     "id": "Q142391974$C17B855D-15FB-4F1E-8773-02ED40E9D8BC",
+     "mainsnak": {
+      "datatype": "external-id",
+      "datavalue": {
+       "type": "string",
+       "value": "/g/11fvkcp553"
+      },
+      "hash": "b119a0af174ed96e4f263909c4ca7e6ee2723cef",
+      "property": "P2671",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "type": "statement"
+    }
+   ],
    "P31": [
     {
      "id": "Q142391974$EE2E5125-DD1E-4643-AD43-0E89995F886B",
@@ -627045,6 +627079,73 @@
      "rank": "normal",
      "type": "statement"
     }
+   ],
+   "P40": [
+    {
+     "id": "Q142391974$6387B74A-1E22-40E0-A2F4-C7970F0CC47B",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142094657",
+        "numeric-id": 142094657
+       }
+      },
+      "hash": "857673719e85d45bff11e73b7ccd902368cc7335",
+      "property": "P40",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "cd12b95b031ab349974b479bd940dfcdad1bd111",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000124983635191"
+          },
+          "hash": "7ee457cd164cf59cc5dfeb102787fe7685cbbe39",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
+   "P569": [
+    {
+     "id": "Q142391974$52C1EFA8-6299-4E2A-A5B8-9B63EFE5F923",
+     "mainsnak": {
+      "datatype": "time",
+      "datavalue": {
+       "type": "time",
+       "value": {
+        "after": 0,
+        "before": 0,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+        "precision": 9,
+        "time": "+1970-00-00T00:00:00Z",
+        "timezone": 0
+       }
+      },
+      "hash": "2c3d73edefda535fdd3ca2b15a57355faa9ba52e",
+      "property": "P569",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "type": "statement"
+    }
    ]
   },
   "descriptions": {
@@ -627057,19 +627158,357 @@
   "labels": {
    "en": {
     "language": "en",
-    "value": "NN"
+    "value": "Seán Frederick Taylor"
    },
    "mul": {
     "language": "mul",
-    "value": "NN"
+    "value": "Seán Frederick Taylor"
    }
   },
-  "lastrevid": 2578377466,
-  "modified": "2026-12-05T23:54:27Z",
+  "lastrevid": 2578433916,
+  "modified": "2026-12-06T03:06:35Z",
   "ns": 0,
   "pageid": 136026229,
   "sitelinks": {},
   "title": "Q142391974",
+  "type": "item"
+ },
+ "Q142392422": {
+  "aliases": {},
+  "claims": {
+   "P21": [
+    {
+     "id": "Q142392422$7034EC06-8204-4800-8D84-D71D25304B3E",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q6581072",
+        "numeric-id": 6581072
+       }
+      },
+      "hash": "5760796ff6ebc63aae12cdcbf509b07ebf0bd201",
+      "property": "P21",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "type": "statement"
+    }
+   ],
+   "P22": [
+    {
+     "id": "Q142392422$95FE49B6-69A9-4221-A7DB-1C0A068B54E4",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142338030",
+        "numeric-id": 142338030
+       }
+      },
+      "hash": "d3d8375fb61707bd63c088a55e71d07aa4b470a7",
+      "property": "P22",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "24fee20e1f0b11e750d6484fa8758e4cf323f8fd",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000148776563932"
+          },
+          "hash": "235f25f98fde8055bc773610fe95643bb39af74a",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
+   "P25": [
+    {
+     "id": "Q142392422$14023417-71F0-446E-80C1-A7E899A5BDD8",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142339699",
+        "numeric-id": 142339699
+       }
+      },
+      "hash": "29d277a86fb7b7d1ec3a02d46aef032cb6d01bf2",
+      "property": "P25",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "24fee20e1f0b11e750d6484fa8758e4cf323f8fd",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000148776563932"
+          },
+          "hash": "235f25f98fde8055bc773610fe95643bb39af74a",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
+   "P2600": [
+    {
+     "id": "Q142392422$74F7D858-5CE5-46F1-9BA3-E909946A8748",
+     "mainsnak": {
+      "datatype": "external-id",
+      "datavalue": {
+       "type": "string",
+       "value": "6000000148776563932"
+      },
+      "hash": "235f25f98fde8055bc773610fe95643bb39af74a",
+      "property": "P2600",
+      "snaktype": "value"
+     },
+     "qualifiers": {
+      "P1810": [
+       {
+        "datatype": "string",
+        "datavalue": {
+         "type": "string",
+         "value": "Karen Elizabeth Warbrick"
+        },
+        "hash": "6cfc2d44d9f6cb964ee7180c1d8b82a7359abdb5",
+        "property": "P1810",
+        "snaktype": "value"
+       }
+      ]
+     },
+     "qualifiers-order": [
+      "P1810"
+     ],
+     "rank": "normal",
+     "type": "statement"
+    }
+   ],
+   "P31": [
+    {
+     "id": "Q142392422$B958141C-AD1A-4A14-B3F4-79E3544B580F",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q5",
+        "numeric-id": 5
+       }
+      },
+      "hash": "ad7d38a03cdd40cdc373de0dc4e7b7fcbccb31d9",
+      "property": "P31",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "type": "statement"
+    }
+   ],
+   "P3373": [
+    {
+     "id": "Q142392422$2735772F-000D-484C-ABAD-7FFF2BB2C3C2",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142386063",
+        "numeric-id": 142386063
+       }
+      },
+      "hash": "49cc74abe92b6c50ce0f8420d182267289b8f12d",
+      "property": "P3373",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "24fee20e1f0b11e750d6484fa8758e4cf323f8fd",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000148776563932"
+          },
+          "hash": "235f25f98fde8055bc773610fe95643bb39af74a",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
+   "P569": [
+    {
+     "id": "Q142392422$5F1A7AB1-FB7F-4A0A-923D-D84E0740B13A",
+     "mainsnak": {
+      "datatype": "time",
+      "datavalue": {
+       "type": "time",
+       "value": {
+        "after": 0,
+        "before": 0,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+        "precision": 11,
+        "time": "+1966-09-17T00:00:00Z",
+        "timezone": 0
+       }
+      },
+      "hash": "074f15d28e38857a213f52a3cb76067bbb8ebf18",
+      "property": "P569",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "24fee20e1f0b11e750d6484fa8758e4cf323f8fd",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000148776563932"
+          },
+          "hash": "235f25f98fde8055bc773610fe95643bb39af74a",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
+   "P570": [
+    {
+     "id": "Q142392422$D8257CF2-3B18-4F17-846D-FEB29EF19FC4",
+     "mainsnak": {
+      "datatype": "time",
+      "datavalue": {
+       "type": "time",
+       "value": {
+        "after": 0,
+        "before": 0,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+        "precision": 11,
+        "time": "+1970-10-07T00:00:00Z",
+        "timezone": 0
+       }
+      },
+      "hash": "6d7fafb4691284a82d9bd182cbe96a3cd3d23a1d",
+      "property": "P570",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "24fee20e1f0b11e750d6484fa8758e4cf323f8fd",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000148776563932"
+          },
+          "hash": "235f25f98fde8055bc773610fe95643bb39af74a",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ]
+  },
+  "descriptions": {
+   "en": {
+    "language": "en",
+    "value": "17 Sep 1966 Sharoe Green Hospital - 7 Oct 1970"
+   }
+  },
+  "id": "Q142392422",
+  "labels": {
+   "en": {
+    "language": "en",
+    "value": "Karen Elizabeth Warbrick"
+   },
+   "ja": {
+    "language": "ja",
+    "value": "カレン・エリザベス・ヴァルブリク"
+   },
+   "ko": {
+    "language": "ko",
+    "value": "카렌 에리자베트 와릅리크"
+   },
+   "mul": {
+    "language": "mul",
+    "value": "Karen Elizabeth Warbrick"
+   },
+   "zh": {
+    "language": "zh",
+    "value": "凯伦·伊丽莎白·瓦尔布里克"
+   }
+  },
+  "lastrevid": 2578439278,
+  "modified": "2026-12-06T03:24:04Z",
+  "ns": 0,
+  "pageid": 136026795,
+  "sitelinks": {},
+  "title": "Q142392422",
   "type": "item"
  },
  "Q1468374": {
