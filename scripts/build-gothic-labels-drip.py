@@ -68,8 +68,8 @@ SETS = {
                    # label"): the next 10 lines of the source batch as written, whole items only, no live check, plus
                    # her own item's lines; compose-published-batch.py appends this file to the published batch, whose
                    # still_to_do check drops what is already live.
-                   plain=True, per_run=10,
-                   note="The source batch lines as written: Lgot overwrites, Lmul is put on."),
+                   plain=True, per_run=10, letters=True,
+                   note="Lgot letter by letter from the item's own mul/en label: overwrites; Lmul is put on."),
     "other": dict(source=[f for pre in ("tok_people", "cu_masscopy", "tt_masscopy") for f in sorted(QS.glob(pre + "_*.txt"))], name="Toki Pona, Old Church Slavonic and Tatar labels",
                   cursor=REPO / "reports" / "other-labels-cursor.txt",
                   out=REPO / "reports" / "wikidata-other-labels.txt",
@@ -179,6 +179,60 @@ def fetch(qids, languages="got|mul"):
     return out
 
 
+# ⛔ LETTER BY LETTER, NOT BY PRONUNCIATION (Emma, 2026-12-07): "we're more trying to transliterate than we are trying
+# to transcribe"; "It probably should be letter by letter with like some variation. It definitely should not be ...
+# aggressively phonetic to the point that it loses as much as it did. Like look at the rules for transliterating
+# between Greek, Latin, and Cyrillic, because Gothic is essentially within that family." The source batches were
+# written by the Gothic repo's English-pronunciation to_gothic (Emma -> 𐌰𐌹𐌼𐌼𐌰, Leonhart -> 𐌻𐌰𐌹𐌽𐌷𐌰𐍂𐍄 with the o
+# lost), so their Lgot values are not used: each item's Gothic label is scripts/gothic.py's gothic() of its own live
+# mul (else en) label, the transliteration every Cometan label uses. An item whose name does not come out wholly in
+# Gothic letters gets no line. The source still decides which items, and in what order.
+import importlib.util as _ilu
+_gs = _ilu.spec_from_file_location("gothic_letters", REPO / "scripts" / "gothic.py")
+_gm = _ilu.module_from_spec(_gs)
+_gs.loader.exec_module(_gm)
+gothic_letters = _gm.gothic
+
+
+def latin_name(have):
+    return (have or {}).get("mul") or (have or {}).get("en") or ""
+
+
+def letter_by_letter(lines, live):
+    """The batch's Lgot lines with their values rewritten from the item's live Latin label; dropped where there is
+    none or it does not transliterate wholly. Other lines pass unchanged."""
+    out = []
+    for ln in lines:
+        q, key, *_ = ln.split("	") + [""]
+        if key == "Lgot":
+            g = gothic_letters(latin_name(live.get(q)))
+            if not g:
+                continue
+            ln = f'{q}	Lgot	"{g}"'
+        out.append(ln)
+    return out
+
+
+def relabel_emitted(log, live, own=()):
+    """Every Gothic label this drip already sent in the pronunciation form, written again letter by letter while the
+    item still holds exactly what was sent (a label anybody changed since is theirs and left alone)."""
+    sent = {}
+    if log.exists():
+        for row in log.read_text(encoding="utf-8").splitlines():
+            f = row.split("	")
+            if len(f) >= 4 and f[2] == "Lgot" and f[1] not in own:
+                sent[f[1]] = f[3].strip('"')
+    out = []
+    for q, val in sent.items():
+        have = live.get(q)
+        if not have or have.get("got") != val:
+            continue
+        g = gothic_letters(latin_name(have))
+        if g and g != val:
+            out.append(f'{q}	Lgot	"{g}"')
+    return out
+
+
 def main(which="gothic") -> int:
     cfg = SETS[which]
     all_items = items(cfg["source"])
@@ -200,6 +254,21 @@ def main(which="gothic") -> int:
             main_lines += item
             looked += 1
         lines += main_lines
+        if cfg.get("letters"):
+            sent = []
+            if cfg["log"].exists():
+                sent = sorted({r.split("	")[1] for r in cfg["log"].read_text(encoding="utf-8").splitlines()
+                               if len(r.split("	")) > 2 and r.split("	")[2] == "Lgot"} - set(cfg.get("own", {})))
+            ids = list(dict.fromkeys([q for q, _ in batch[:looked]] + sent))
+            try:
+                live = {}
+                for k in range(0, len(ids), 50):
+                    live.update(fetch(ids[k:k + 50], "got|mul|en"))
+            except Exception as exc:  # noqa: BLE001 -- any failure, maxlag or a 429 above all, stops this run's drip
+                print(f"{cfg['name']}: Wikidata read failed ({exc}); nothing written, cursor stays at {done}.")
+                return 0
+            own_n = sum(len(w) for w in cfg.get("own", {}).values())
+            lines = lines[:own_n] + relabel_emitted(cfg["log"], live, cfg.get("own", {})) + letter_by_letter(lines[own_n:], live)
     else:
         try:
             own = cfg.get("own", {})

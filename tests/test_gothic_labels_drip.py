@@ -82,3 +82,17 @@ def test_her_own_item_gets_only_the_labels_it_lacks():
     assert drip.own_lines(own, {q: {"ko": "x", "got": "y", "_props": ("P4012",)}}) == []
     assert drip.own_lines(own, {q: {"ko": "x", "got": "y", "_props": ("P31",)}}) == [f'{q}\tP4012\t"2438602746"']
     assert drip.own_lines(own, {}) == []
+
+
+def test_gothic_labels_are_letter_by_letter_from_the_items_own_name(tmp_path):
+    # Emma, 2026-12-07: "we're more trying to transliterate than we are trying to transcribe"; the source's
+    # pronunciation forms (Emma -> 𐌰𐌹𐌼𐌼𐌰) are not used.
+    m = drip
+    live = {"wd:Q1": {"mul": "Emma Leonhart"}, "wd:Q2": {"en": "Bud Porter"}, "wd:Q3": {"mul": "Louis XIV"}}
+    out = m.letter_by_letter(['wd:Q1\tLgot\t"𐌰𐌹𐌼𐌼𐌰 𐌻𐌰𐌹𐌽𐌷𐌰𐍂𐍄"', 'wd:Q2\tLgot\t"x"', 'wd:Q3\tLgot\t"x"',
+                              'wd:Q2\tLmul\t"Bud Porter"'], live)
+    assert out == ['wd:Q1\tLgot\t"𐌴𐌼𐌼𐌰 𐌻𐌴𐍉𐌽𐌷𐌰𐍂𐍄"', 'wd:Q2\tLgot\t"𐌱𐌿𐌳 𐍀𐍉𐍂𐍄𐌴𐍂"', 'wd:Q2\tLmul\t"Bud Porter"']
+    log = tmp_path / "log.tsv"
+    log.write_text('2026-12-05\twd:Q2\tLgot\t"𐌱𐌿𐌳𐌳 𐍀𐌰𐌿𐍂𐍄𐌰𐌹𐍂"\n2026-12-05\twd:Q4\tLgot\t"old"\n', encoding="utf-8")
+    live2 = {"wd:Q2": {"en": "Bud Porter", "got": "𐌱𐌿𐌳𐌳 𐍀𐌰𐌿𐍂𐍄𐌰𐌹𐍂"}, "wd:Q4": {"mul": "Ann", "got": "someone else's"}}
+    assert m.relabel_emitted(log, live2) == ['wd:Q2\tLgot\t"𐌱𐌿𐌳 𐍀𐍉𐍂𐍄𐌴𐍂"']
