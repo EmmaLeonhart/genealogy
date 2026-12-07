@@ -94,6 +94,40 @@ labels = read(LABELS)
 labels, labels_done = still_to_do(labels)
 print(f"gothic labels: {len(labels)} lines ({labels_done} already done)")
 day = day + labels
+
+
+def familysearch_required(lines):
+    """⛔ NO PERSON IS CREATED WITHOUT A FAMILYSEARCH ID (Emma, 2026-12-06): "A FamilySearch ID is necessary for every
+    single creation. Everything needs a FamilySearch ID"; a Geni id, a Knowledge Graph id or a GEDCOM line alone is not
+    enough. A person's CREATE block (P31 Q5) with no `LAST P2889` line is dropped: the CREATE and every line naming
+    LAST (its labels, statements and its back-link `Qn Pn LAST`). Lines in the block that name no LAST, edits on
+    existing items that follow it, are kept."""
+    out, dropped, cur = [], 0, None
+    def flush(b):
+        nonlocal dropped
+        if b is None:
+            return
+        last = [l for l in b if l == "CREATE" or l.startswith("LAST\t") or l.split("\t")[2:3] == ["LAST"]]
+        person = any(l.split("\t")[1:3] == ["P31", "Q5"] for l in last)
+        if person and not any(l.startswith("LAST\tP2889\t") for l in last):
+            dropped += 1
+            out.extend(l for l in b if l not in last)
+        else:
+            out.extend(b)
+    for l in lines:
+        if l == "CREATE":
+            flush(cur)
+            cur = [l]
+        elif cur is None:
+            out.append(l)
+        else:
+            cur.append(l)
+    flush(cur)
+    return out, dropped
+
+
+day, n_no_fs = familysearch_required(day)
+print(f"creations dropped for want of a FamilySearch id: {n_no_fs}")
 # Every stored Q carries its namespace (wd and bare in still_to_do.py): written wd:Qn here, and build-pages-site.py
 # strips it at the one sending step, when it renders the copyable text.
 OUT.write_text("\n".join(wd(l) for l in fix + day) + "\n", encoding="utf-8", newline="\n")

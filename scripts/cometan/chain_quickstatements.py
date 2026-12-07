@@ -190,7 +190,7 @@ def label_lines(subject, name, have=None):
 def creation(i, link_prop, link_qid, comment, back_prop=None):
     p = anc[i]
     r = ref(i)
-    assert r, f"{i} has no external id: never created"
+    assert r and i in a2f, f"{i} has no FamilySearch id: never created"
     lines = [f"# {comment}", "CREATE"] + label_lines("LAST", p["name"]) + ["LAST\tP31\tQ5"]
     desc = life_description(p)
     if desc:
@@ -256,7 +256,7 @@ for qid, label_, pre, y, why in TARGETS:
     stop = None
     for k, i in enumerate(chain):
         status = ("has item " + known[i]) if i in known else ("living: not created" if living(i) else
-                  "to create" if (i in a2f or i in a2g) else "no FamilySearch or Geni id: not created")
+                  "to create" if i in a2f else "no FamilySearch id: not created")
         if status.startswith("living") and stop is None and i != ME:
             stop = k
         plan.append({"relative": label_, "relative_qid": qid, "step": k, "ancestry": i, "name": anc[i]["name"],
@@ -273,8 +273,10 @@ for qid, label_, pre, y, why in TARGETS:
             break
         # Nobody is created without an external identifier (Emma, 2026-11-27, of Thomas Moon, Hannah Moon and others
         # created "with no external identifiers whatsoever": "It's kind of baffling that you are doing that."): a person
-        # with neither a FamilySearch nor a Geni id is not created, and the chain waits there.
-        if prev in known and not living(i) and (i in a2f or i in a2g):
+        # with neither a FamilySearch nor a Geni id is not created, and the chain waits there. And from 2026-12-06 a
+        # FamilySearch id is required (Emma: "A FamilySearch ID is necessary for every single creation"; a Geni id
+        # alone is not enough): the chain waits at a person with none until they are put on FamilySearch.
+        if prev in known and not living(i) and i in a2f:
             r = rel(i, prev)             # prev's relation to i, stated on the new item i
             if r in PROP:
                 created.add(i)
