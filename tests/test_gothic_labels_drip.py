@@ -96,3 +96,12 @@ def test_gothic_labels_are_letter_by_letter_from_the_items_own_name(tmp_path):
     log.write_text('2026-12-05\twd:Q2\tLgot\t"𐌱𐌿𐌳𐌳 𐍀𐌰𐌿𐍂𐍄𐌰𐌹𐍂"\n2026-12-05\twd:Q4\tLgot\t"old"\n', encoding="utf-8")
     live2 = {"wd:Q2": {"en": "Bud Porter", "got": "𐌱𐌿𐌳𐌳 𐍀𐌰𐌿𐍂𐍄𐌰𐌹𐍂"}, "wd:Q4": {"mul": "Ann", "got": "someone else's"}}
     assert m.relabel_emitted(log, live2) == ['wd:Q2\tLgot\t"𐌱𐌿𐌳 𐍀𐍉𐍂𐍄𐌴𐍂"']
+
+
+def test_gothic_ck_v_w_y():
+    # Emma, 2026-12-07: "I would make CK turn into KK, and V, W, and Y is probably not right to go that way."
+    g = drip.gothic_letters
+    assert g("Jack Dickson") == "𐌾𐌰𐌺𐌺 𐌳𐌹𐌺𐌺𐍃𐍉𐌽"
+    assert g("William") == "𐍅𐌹𐌻𐌻𐌹𐌰𐌼"           # w: winja
+    assert g("Vasilyev") == "𐌱𐌰𐍃𐌹𐌻𐌾𐌴𐌱"           # v as beta; y before a vowel as jer
+    assert g("Lydia") == "𐌻𐌹𐌳𐌹𐌰"                 # y as a vowel: i

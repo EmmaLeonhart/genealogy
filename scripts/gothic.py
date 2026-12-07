@@ -1,7 +1,9 @@
 """Latin-script names in the Gothic alphabet (Wulfila's script, Unicode U+10330-U+1034F), for the Gothic (`got`)
 labels the Cometan batch writes. Ported 2026-12-04 from order.life's wiki-scripts/gothic.py (itself from the
 ostrogoth-gf repository), so the labels on Wikidata match gaiad.ged's Gothic names. Letter for letter where Gothic
-has the letter, digraphs first; v and y as w (Wulfila wrote Greek upsilon so); a/ae as ai, o-umlaut and o-slash as e,
+has the letter, digraphs first; w as 𐍅 (winja); v as 𐌱, as Greek beta and Cyrillic ve carry it; y as 𐌾 (jer) before
+a vowel and 𐌹 otherwise; ck as 𐌺𐌺 (Emma, 2026-12-07: "I would make CK turn into KK, and V, W, and Y is probably not
+right to go that way ... Gothic has an equivalent of Y, and it has an equivalent of W"); a/ae as ai, o-umlaut and o-slash as e,
 a-ring as o; accents dropped; German "von" as fon. Gothic labels are always in the Gothic alphabet: a name that does
 not come out wholly Gothic (Roman numerals, another script) gets no label. Stdlib only.
 """
@@ -12,11 +14,11 @@ LETTERS = {
     'a': '𐌰', 'b': '𐌱', 'c': '𐌺', 'd': '𐌳', 'e': '𐌴', 'f': '𐍆', 'g': '𐌲',
     'h': '𐌷', 'i': '𐌹', 'j': '𐌾', 'k': '𐌺', 'l': '𐌻', 'm': '𐌼', 'n': '𐌽',
     'o': '𐍉', 'p': '𐍀', 'q': '𐌵', 'r': '𐍂', 's': '𐍃', 't': '𐍄', 'u': '𐌿',
-    'v': '𐍅', 'w': '𐍅', 'x': '𐌺𐍃', 'y': '𐍅', 'z': '𐌶', 'þ': '𐌸',
+    'v': '𐌱', 'w': '𐍅', 'x': '𐌺𐍃', 'y': '𐌹', 'z': '𐌶', 'þ': '𐌸',
 }
 DIGRAPHS = [
     ('sch', '𐍃𐌺'), ('th', '𐌸'), ('ch', '𐍇'), ('ph', '𐍆'), ('qu', '𐌵'),
-    ('ck', '𐌺'), ('ae', '𐌰𐌹'), ('oe', '𐌴'), ('hw', '𐍈'),
+    ('ck', '𐌺𐌺'), ('ae', '𐌰𐌹'), ('oe', '𐌴'), ('hw', '𐍈'),
 ]
 SPECIAL = {'ä': '𐌰𐌹', 'æ': '𐌰𐌹', 'ö': '𐌴', 'ø': '𐌴', 'œ': '𐌴', 'å': '𐍉', 'ü': '𐍅', 'ł': '𐌻'}
 WORD_OVERRIDES = {'theodoric': '𐌸𐌹𐌿𐌳𐌰𐍂𐌴𐌹𐌺𐍃'}   # *Þiudareiks, reconstructed
@@ -38,7 +40,9 @@ def word(w):
                 break
         else:
             ch = low[i]
-            if ch in SPECIAL:
+            if ch == 'y' and i + 1 < len(low) and low[i + 1] in 'aeiouäöüåæø':
+                out.append('𐌾')   # consonantal y, as in Yuri or Maya: jer
+            elif ch in SPECIAL:
                 out.append(SPECIAL[ch])
             else:
                 out.append(LETTERS.get(unicodedata.normalize('NFD', ch)[0], ch))
