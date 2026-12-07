@@ -25,7 +25,12 @@ WORD_OVERRIDES = {'theodoric': '𐌸𐌹𐌿𐌳𐌰𐍂𐌴𐌹𐌺𐍃'}   # *
 WHOLE = re.compile(r"^[\U00010330-\U0001034F]+(?:[ '\-][\U00010330-\U0001034F]+)*$")
 
 
-def word(w):
+# The rules before 2026-12-07 (v and y as 𐍅, ck as one 𐌺), kept only to recognise labels this repo wrote with them,
+# so they are rewritten (Emma, 2026-12-07: "Yes, you should be correcting the labels").
+LEGACY = {'v': '𐍅', 'y': '𐍅'}
+
+
+def word(w, legacy=False):
     low = w.lower()
     if low in WORD_OVERRIDES:
         return WORD_OVERRIDES[low]
@@ -35,12 +40,14 @@ def word(w):
     while i < len(low):
         for dg, g in DIGRAPHS:
             if low.startswith(dg, i):
-                out.append(g)
+                out.append('𐌺' if legacy and dg == 'ck' else g)
                 i += len(dg)
                 break
         else:
             ch = low[i]
-            if ch == 'y' and i + 1 < len(low) and low[i + 1] in 'aeiouäöüåæø':
+            if legacy and ch in LEGACY:
+                out.append(LEGACY[ch])
+            elif ch == 'y' and i + 1 < len(low) and low[i + 1] in 'aeiouäöüåæø':
                 out.append('𐌾')   # consonantal y, as in Yuri or Maya: jer
             elif ch in SPECIAL:
                 out.append(SPECIAL[ch])
@@ -50,9 +57,10 @@ def word(w):
     return ''.join(out)
 
 
-def gothic(name):
-    """The name in the Gothic alphabet, or None if it does not come out wholly Gothic (or has a Roman numeral)."""
+def gothic(name, legacy=False):
+    """The name in the Gothic alphabet, or None if it does not come out wholly Gothic (or has a Roman numeral).
+    legacy=True gives the form the pre-2026-12-07 rules wrote, only to recognise those labels."""
     if re.search(r"\b[IVXLCDM]{2,}\b|\bI\b", name):
         return None
-    g = re.sub(r"[A-Za-zÀ-ÖØ-öø-ÿĀ-žþÞ]+", lambda m: word(m.group(0)), re.sub(r"\s+", " ", name).strip())
+    g = re.sub(r"[A-Za-zÀ-ÖØ-öø-ÿĀ-žþÞ]+", lambda m: word(m.group(0), legacy), re.sub(r"\s+", " ", name).strip())
     return g if WHOLE.match(g) else None

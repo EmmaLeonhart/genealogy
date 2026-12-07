@@ -181,8 +181,11 @@ def label_lines(subject, name, have=None):
             out.append(f'{subject}\tL{lang}\t"{v}"')
     # Gothic, in the Gothic alphabet (Emma's yes of 2026-11-29: Gothic labels written to Wikidata, through this repo
     # only); only where the whole name transliterates.
-    got = gothic(name) if "got" not in have else None
-    if got:
+    got = gothic(name)
+    # An empty slot, or one still holding what the pre-2026-12-07 rules wrote (v and y as 𐍅, ck as one 𐌺), which is
+    # rewritten (Emma, 2026-12-07: "Yes, you should be correcting the labels"). A Gothic label anybody else wrote stays.
+    old = have.get("got", {}).get("value") if isinstance(have.get("got"), dict) else have.get("got")
+    if got and ("got" not in have or (old != got and old == gothic(name, legacy=True))):
         out.append(f'{subject}\tLgot\t"{got}"')
     return out
 

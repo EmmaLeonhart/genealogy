@@ -105,3 +105,12 @@ def test_gothic_ck_v_w_y():
     assert g("William") == "𐍅𐌹𐌻𐌻𐌹𐌰𐌼"           # w: winja
     assert g("Vasilyev") == "𐌱𐌰𐍃𐌹𐌻𐌾𐌴𐌱"           # v as beta; y before a vowel as jer
     assert g("Lydia") == "𐌻𐌹𐌳𐌹𐌰"                 # y as a vowel: i
+
+
+def test_labels_written_under_the_old_rules_are_recognised_and_rewritten():
+    # Emma, 2026-12-07: "Yes, you should be correcting the labels."
+    g = drip._gm.gothic
+    assert g("Lydia Moon", legacy=True) == "𐌻𐍅𐌳𐌹𐌰 𐌼𐍉𐍉𐌽" != g("Lydia Moon")
+    assert g("William Warbrick", legacy=True) == "𐍅𐌹𐌻𐌻𐌹𐌰𐌼 𐍅𐌰𐍂𐌱𐍂𐌹𐌺"
+    src = (Path(__file__).resolve().parent.parent / "scripts" / "cometan" / "chain_quickstatements.py").read_text(encoding="utf-8")
+    assert 'old == gothic(name, legacy=True)' in src
