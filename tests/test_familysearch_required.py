@@ -42,3 +42,35 @@ def test_cometan_chain_waits_without_familysearch_id():
     src = (ROOT / "scripts" / "cometan" / "chain_quickstatements.py").read_text(encoding="utf-8")
     assert "if prev in known and not living(i) and i in a2f:" in src
     assert "(i in a2f or i in a2g)" not in src
+
+
+def _lift(*names):
+    """The named functions and module-level constants of compose-published-batch.py, without running the script."""
+    src = (ROOT / "scripts" / "compose-published-batch.py").read_text(encoding="utf-8")
+    body = [n for n in ast.parse(src).body
+            if (isinstance(n, ast.FunctionDef) and n.name in names)
+            or (isinstance(n, ast.Assign) and any(getattr(t, "id", None) in names for t in n.targets))]
+    ns = {"re": __import__("re")}
+    exec(compile(ast.Module(body=body, type_ignores=[]), "compose", "exec"), ns)
+    return ns
+
+
+def test_private_person_is_never_created():
+    # Emma, 2026-12-07: "block private individuals from being created" (Q142402004, Q142401585 went out as NN).
+    ns = _lift("NN_LABEL", "no_private")
+    lines = ["CREATE", 'LAST\tLmul\t"NN"', 'LAST\tLen\t"NN"', "LAST\tP31\tQ5", 'LAST\tP2889\t"LV68-198"',
+             "LAST\tP26\tQ142393238", "Q142393238\tP26\tLAST", "Q5\tP40\tQ6"]
+    assert ns["no_private"](lines) == (["Q5\tP40\tQ6"], 1)
+    named = ["CREATE", 'LAST\tLmul\t"James Massam"', "LAST\tP31\tQ5"]
+    assert ns["no_private"](named) == (named, 0)
+
+
+def test_relationship_label_is_dropped_when_the_item_is_now_named():
+    # Q142393120: a stale batch put "daughter of Joseph Vincent Blackledge" over Emma's hand label.
+    ns = _lift("REL_LABEL", "REL_PHRASE", "no_relational_over_names")
+    ents = {"Q1": {"labels": {"mul": {"value": "Josephine Mary Blackledge"}}},
+            "Q2": {"labels": {"mul": {"value": "NN"}}}}
+    lines = ['Q1\tLen\t"daughter of Joseph Vincent Blackledge"', 'Q1\tLja\t"ジョーゼフ・ヴィンセント・ブラクレドゲの娘"',
+             'Q2\tLen\t"son of Olof"', 'Q1\tLen\t"Josephine Mary Blackledge"']
+    out, n = ns["no_relational_over_names"](lines, lambda qs: {q: ents[q] for q in qs if q in ents})
+    assert n == 2 and out == ['Q2\tLen\t"son of Olof"', 'Q1\tLen\t"Josephine Mary Blackledge"']

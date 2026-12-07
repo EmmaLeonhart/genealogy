@@ -6,6 +6,7 @@
 # Every line is checked against Wikidata as it is now and dropped if already done (scripts/still_to_do.py; Emma,
 # 2026-11-28: "any done tasks removed"); a correction found done leaves the corrections file for good.
 #   PYTHONPATH= python scripts/compose-published-batch.py
+import re
 import runpy
 from pathlib import Path
 
@@ -128,6 +129,67 @@ def familysearch_required(lines):
 
 day, n_no_fs = familysearch_required(day)
 print(f"creations dropped for want of a FamilySearch id: {n_no_fs}")
+
+NN_LABEL = re.compile(r'^LAST\tL(?:mul|en)\t"(?:NN|NN .*|.*<private>.*|Private.*)"$')
+
+
+def no_private(lines):
+    """⛔ NO PRIVATE PERSON IS CREATED (Emma, 2026-12-07, of Q142402004 and Q142401585, created `NN` from private Geni
+    profiles: "block private individuals from being created. Is so annoying facing that"). A person CREATE block whose
+    mul or en label is `NN`, `NN Surname`, `<private>` or `Private` is dropped with every line naming LAST; other lines
+    in the block are kept."""
+    out, dropped, cur = [], 0, None
+    def flush(b):
+        nonlocal dropped
+        if b is None:
+            return
+        last = [l for l in b if l == "CREATE" or l.startswith("LAST\t") or l.split("\t")[2:3] == ["LAST"]]
+        if any(NN_LABEL.match(l) for l in last):
+            dropped += 1
+            out.extend(l for l in b if l not in last)
+        else:
+            out.extend(b)
+    for l in lines:
+        if l == "CREATE":
+            flush(cur)
+            cur = [l]
+        elif cur is None:
+            out.append(l)
+        else:
+            cur.append(l)
+    flush(cur)
+    return out, dropped
+
+
+day, n_private = no_private(day)
+print(f"private (NN) creations dropped: {n_private}")
+
+REL_LABEL = re.compile(r'^(Q\d+)\tL(en|ja|zh|ko)\t"(.*)"$')
+REL_PHRASE = re.compile(r"^(daughter|son|wife|husband|mother|father|child|sister|brother|spouse) of |の(娘|息子|妻|夫|母|父|子)$|"
+                        r"之(女|子|妻|夫|母|父)$|의 (딸|아들|아내|남편|어머니|아버지|자녀)$")
+
+
+def no_relational_over_names(lines, fetch):
+    """⛔ A RELATIONSHIP LABEL NEVER GOES ONTO A NAMED PERSON (Emma, 2026-12-07, of Q142393120: named Josephine Mary
+    Blackledge by hand at 19:58 UTC, then relabelled "daughter of Joseph Vincent Blackledge" by a batch built at 14:43
+    UTC, before her fix). Every relationship-phrase label line is checked against the item as it is now: when its mul
+    label is no longer `NN`-shaped, the line is dropped."""
+    qs = {m.group(1) for l in lines if (m := REL_LABEL.match(l)) and REL_PHRASE.search(m.group(3))}
+    if not qs:
+        return lines, 0
+    ents = fetch(sorted(qs))
+    named = set()
+    for q in qs:
+        mul = ents.get(q, {}).get("labels", {}).get("mul", {}).get("value", "")
+        if q in ents and mul and mul != "NN" and not mul.startswith("NN "):
+            named.add(q)
+    out = [l for l in lines if not ((m := REL_LABEL.match(l)) and m.group(1) in named and REL_PHRASE.search(m.group(3)))]
+    return out, len(lines) - len(out)
+
+
+day, n_rel = no_relational_over_names(day, _std["fetch"])
+fix, n_rel_fix = no_relational_over_names(fix, _std["fetch"])
+print(f"relationship labels dropped over a live name: {n_rel + n_rel_fix}")
 # Every stored Q carries its namespace (wd and bare in still_to_do.py): written wd:Qn here, and build-pages-site.py
 # strips it at the one sending step, when it renders the copyable text.
 OUT.write_text("\n".join(wd(l) for l in fix + day) + "\n", encoding="utf-8", newline="\n")
