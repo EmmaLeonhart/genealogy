@@ -85,11 +85,16 @@ SOURCE = SETS["gothic"]["source"]
 # batch's still_to_do check drops a line already live (own_lines below is the older, missing-only form). got: the Gothic repo's to_gothic("Emma Leonhart", "en") (English-language
 # people use English pronunciation there). ko: her item already carries 엠마 레온하트 (2026-12-05), which matches her
 # ja label's reading of Leonhart (レオンハート), so it stays; the line is only a backstop should it ever go missing.
-# got, from 2026-12-07: letter by letter, scripts/gothic.py's gothic("Emma Leonhart"), as every Cometan label is written
-# (Emma, 2026-12-07: "the letter by letter script is probably what should be done there"; the English-pronunciation
-# form 𐌰𐌹𐌼𐌼𐌰 𐌻𐌰𐌹𐌽𐌷𐌰𐍂𐍄 read Leonhart as "Len-hart" and dropped the o; it is pronounced close to "Lionheart").
-OWN = {"wd:Q140568870": {"got": "𐌴𐌼𐌼𐌰 "
-                                 "𐌻𐌴𐍉𐌽𐌷𐌰𐍂𐍄",
+# got, from 2026-12-07: by Wulfila's rules for Greek and Latin names (Emma, 2026-12-07: "I would say Wulfila's rules
+# for Greek and Latin names"; "there needs to be an O in Leonhart"): short e as 𐌰𐌹 (Ἔμμα), Leon as Greek Λέων with
+# its long omega, 𐌻𐌰𐌹𐍉𐌽. Not the English-pronunciation 𐌰𐌹𐌼𐌼𐌰 𐌻𐌰𐌹𐌽𐌷𐌰𐍂𐍄 that dropped the o.
+# el, ru, uk (Emma, 2026-12-07: "I want it to also have my name in ... Greek, Ukrainian, and Russian"): Έμμα Λέονχαρτ
+# (h as χ, as Greek writes German names); Эмма Леонхарт; Емма Леонгарт (Ukrainian writes a foreign h as г).
+OWN = {"wd:Q140568870": {"got": "𐌰𐌹𐌼𐌼𐌰 "
+                                 "𐌻𐌰𐌹𐍉𐌽𐌷𐌰𐍂𐍄",
+                         "el": "Έμμα Λέονχαρτ",
+                         "ru": "Эмма Леонхарт",
+                         "uk": "Емма Леонгарт",
                          # Her primary Korean name (order.life d617bdf824, "Emma's primary Korean name is 이명월"):
                          # replaces the wrong live 엠마 레온하트 (Emma, 2026-12-05: "it has the wrong Korean name").
                          "ko": "이명월",
