@@ -114,3 +114,9 @@ def test_labels_written_under_the_old_rules_are_recognised_and_rewritten():
     assert g("William Warbrick", legacy=True) == "𐍅𐌹𐌻𐌻𐌹𐌰𐌼 𐍅𐌰𐍂𐌱𐍂𐌹𐌺"
     src = (Path(__file__).resolve().parent.parent / "scripts" / "cometan" / "chain_quickstatements.py").read_text(encoding="utf-8")
     assert 'old == gothic(name, legacy=True)' in src
+
+
+def test_wh_is_hwair():
+    # Emma, 2026-12-07: "the WH is pretty much one of the most important things for the script to do".
+    g = drip._gm.gothic
+    assert g("White") == "𐍈𐌹𐍄𐌴" and g("Whittle", legacy=True) == "𐍅𐌷𐌹𐍄𐍄𐌻𐌴"

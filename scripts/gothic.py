@@ -18,7 +18,7 @@ LETTERS = {
 }
 DIGRAPHS = [
     ('sch', '𐍃𐌺'), ('th', '𐌸'), ('ch', '𐍇'), ('ph', '𐍆'), ('qu', '𐌵'),
-    ('ck', '𐌺𐌺'), ('ae', '𐌰𐌹'), ('oe', '𐌴'), ('hw', '𐍈'),
+    ('ck', '𐌺𐌺'), ('ae', '𐌰𐌹'), ('oe', '𐌴'), ('hw', '𐍈'), ('wh', '𐍈'),
 ]
 SPECIAL = {'ä': '𐌰𐌹', 'æ': '𐌰𐌹', 'ö': '𐌴', 'ø': '𐌴', 'œ': '𐌴', 'å': '𐍉', 'ü': '𐍅', 'ł': '𐌻'}
 WORD_OVERRIDES = {'theodoric': '𐌸𐌹𐌿𐌳𐌰𐍂𐌴𐌹𐌺𐍃'}   # *Þiudareiks, reconstructed
@@ -40,7 +40,7 @@ def word(w, legacy=False):
     while i < len(low):
         for dg, g in DIGRAPHS:
             if low.startswith(dg, i):
-                out.append('𐌺' if legacy and dg == 'ck' else g)
+                out.append({'ck': '𐌺', 'wh': '𐍅𐌷'}.get(dg, g) if legacy else g)   # wh as hwair from 2026-12-07 (Emma)
                 i += len(dg)
                 break
         else:
