@@ -104,14 +104,16 @@ def familysearch_required(lines):
     LAST (its labels, statements and its back-link `Qn Pn LAST`). Lines in the block that name no LAST, edits on
     existing items that follow it, are kept."""
     out, dropped, cur = [], 0, None
+    familysearch_required.wanted = []   # the dropped blocks' LAST lines, for reports/familysearch-wanted.tsv
     def flush(b):
         nonlocal dropped
         if b is None:
             return
         last = [l for l in b if l == "CREATE" or l.startswith("LAST\t") or l.split("\t")[2:3] == ["LAST"]]
-        person = any(l.split("\t")[1:3] == ["P31", "Q5"] for l in last)
+        person =any(l.split("\t")[1:3] == ["P31", "Q5"] for l in last)
         if person and not any(l.startswith("LAST\tP2889\t") for l in last):
             dropped += 1
+            familysearch_required.wanted.append(last)
             out.extend(l for l in b if l not in last)
         else:
             out.extend(b)
@@ -129,6 +131,42 @@ def familysearch_required(lines):
 
 day, n_no_fs = familysearch_required(day)
 print(f"creations dropped for want of a FamilySearch id: {n_no_fs}")
+
+# ⛔ AND THOSE PEOPLE ARE SOUGHT, NOT FORGOTTEN (Emma, 2026-12-07): "everything needs to have a family search ID, or
+# else it doesn't actually get imported. However, things that we do not have on family search, but only have by
+# [Geni], are going to be things that ... I want us to basically actively try to seek out"; the pipeline "gives all
+# the people in the ring that do not have known family search IDs". reports/familysearch-wanted.tsv lists, every run,
+# each person a batch would have created but for a FamilySearch id (the day batch's ring and the Cometan chain's
+# creations alike) and each person a Cometan chain waits at for want of one (reports/cometan/chains.tsv). Private
+# (NN) people are not sought: they are never created at all.
+WANTED = ROOT / "reports" / "familysearch-wanted.tsv"
+
+
+def wanted_rows(blocks, chain_plan):
+    rows = {}
+    for last in blocks:
+        f = {l.split("\t")[1]: l.split("\t")[2] for l in last if l.startswith("LAST\t") and len(l.split("\t")) > 2}
+        name = (f.get("Lmul") or f.get("Len") or "").strip('"')
+        if name == "NN" or name.startswith("NN ") or "private" in name.lower():
+            continue
+        geni = f.get("P2600", "").strip('"')
+        link = next((f"{p} {f[p]}" for p in ("P22", "P25", "P40", "P26", "P3373") if p in f), "")
+        rows[geni or name] = ("creation ring", name, geni, f.get("Den", "").strip('"'), link)
+    if chain_plan.exists():
+        import csv
+        for r in csv.DictReader(chain_plan.open(encoding="utf-8"), delimiter="\t"):
+            if r.get("status", "").startswith("no FamilySearch") and not r.get("familysearch"):
+                rows.setdefault(r.get("geni") or r.get("name"),
+                                ("Cometan chain", r.get("name", ""), r.get("geni", ""),
+                                 f"{r.get('born', '')}-{r.get('died', '')}",
+                                 f"{r.get('relation_to_previous', '')} on the chain to {r.get('relative', '')}"))
+    return sorted(rows.values())
+
+
+_w = wanted_rows(familysearch_required.wanted, ROOT / "reports" / "cometan" / "chains.tsv")
+WANTED.write_text("ring\tname\tgeni_id\tdescription\tlinks_to\n" + "".join("\t".join(r) + "\n" for r in _w),
+                  encoding="utf-8", newline="\n")
+print(f"{WANTED.name}: {len(_w)} people to find on FamilySearch")
 
 NN_LABEL = re.compile(r'^LAST\tL(?:mul|en)\t"(?:NN|NN .*|.*<private>.*|Private.*)"$')
 

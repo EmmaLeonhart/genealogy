@@ -74,3 +74,21 @@ def test_relationship_label_is_dropped_when_the_item_is_now_named():
              'Q2\tLen\t"son of Olof"', 'Q1\tLen\t"Josephine Mary Blackledge"']
     out, n = ns["no_relational_over_names"](lines, lambda qs: {q: ents[q] for q in qs if q in ents})
     assert n == 2 and out == ['Q2\tLen\t"son of Olof"', 'Q1\tLen\t"Josephine Mary Blackledge"']
+
+
+def test_a_person_held_back_for_want_of_a_familysearch_id_is_listed_to_be_found(tmp_path):
+    # Emma, 2026-12-07: people we have only from Geni are to be actively sought on FamilySearch, not just left out.
+    gate = _gate()
+    lines = ["CREATE", 'LAST\tLmul\t"Thomas Moon"', "LAST\tP31\tQ5", 'LAST\tDen\t"1783 - 1841"',
+             'LAST\tP2600\t"6000000000000000001"', "LAST\tP22\tQ9", "Q9\tP40\tLAST",
+             "CREATE", 'LAST\tLmul\t"NN"', "LAST\tP31\tQ5", 'LAST\tP2600\t"6000000000000000002"']
+    out, dropped = gate(lines)
+    assert dropped == 2 and len(gate.wanted) == 2
+    ns = _lift("wanted_rows")
+    plan = tmp_path / "chains.tsv"
+    plan.write_text("relative\tname\tborn\tdied\tfamilysearch\tgeni\trelation_to_previous\tstatus\n"
+                    "Leo Baxendale\tAnn Fox\t1831\t\t\t600\tmother\tno FamilySearch id: not created\n", encoding="utf-8")
+    rows = ns["wanted_rows"](gate.wanted, plan)
+    assert ("creation ring", "Thomas Moon", "6000000000000000001", "1783 - 1841", "P22 Q9") in rows
+    assert any(r[0] == "Cometan chain" and r[1] == "Ann Fox" for r in rows)
+    assert not any(r[1] == "NN" for r in rows)   # private people are never sought
