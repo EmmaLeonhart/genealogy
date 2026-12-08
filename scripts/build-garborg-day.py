@@ -7611,7 +7611,7 @@ Q11443857	Len	"Mononobe no Futohime"
 """
 
 
-def compose(our_items, fam, rng, ring_seeds=None):
+def compose(our_items, fam, rng, ring_seeds=None, not_eligible=frozenset()):
     """`{geni_id: why}` -- the people this run creates, per `docs/daily-algorithm.md`.
 
     **The revised algorithm, 2026-08-26**, written after a run of 50 creations was stopped
@@ -7651,7 +7651,9 @@ def compose(our_items, fam, rng, ring_seeds=None):
     picked, why = {}, []
 
     def take(gid, reason):
-        if gid and gid not in our_items and gid not in picked:
+        # `not_eligible`: people no later gate would let through (no FamilySearch id), so they never
+        # take a slot (Emma, 2026-12-08).
+        if gid and gid not in our_items and gid not in picked and gid not in not_eligible:
             picked[gid] = reason
             return True
         return False
@@ -7664,14 +7666,15 @@ def compose(our_items, fam, rng, ring_seeds=None):
     for g in pool:
         if kids + spouses_instead >= CHILDREN_PER_RUN:
             break
-        new_kids = [k for k in kin(g, "children") if k not in our_items and k not in picked]
+        new_kids = [k for k in kin(g, "children") if k not in our_items and k not in picked
+                    and k not in not_eligible]
         if new_kids:
             # ONE child, not all of them. This is the change.
             if take(rng.choice(new_kids), f"child of {g}"):
                 kids += 1
             continue
         new_spouses = [x for x in kin(g, "spouses")
-                       if x not in our_items and x not in picked]
+                       if x not in our_items and x not in picked and x not in not_eligible]
         if new_spouses and take(rng.choice(new_spouses), f"spouse of childless couple {g}"):
             spouses_instead += 1
     why.append(f"2. {kids}/{CHILDREN_PER_RUN} children, one per person")
@@ -7685,7 +7688,7 @@ def compose(our_items, fam, rng, ring_seeds=None):
         if parents >= PARENTS_PER_RUN:
             break
         missing = [p for p in kin(g, "father") + kin(g, "mother")
-                   if p not in our_items and p not in picked]
+                   if p not in our_items and p not in picked and p not in not_eligible]
         if missing and take(rng.choice(missing), f"parent of {g}"):
             parents += 1
     why.append(f"4. {parents}/{PARENTS_PER_RUN} parents, one per person")
@@ -7705,7 +7708,8 @@ def compose(our_items, fam, rng, ring_seeds=None):
         if not father or not mother:
             continue
         known = [x for x in father + mother if x in our_items or x in picked]
-        absent = [x for x in father + mother if x not in our_items and x not in picked]
+        absent = [x for x in father + mother if x not in our_items and x not in picked
+                  and x not in not_eligible]
         if known and absent:
             eligible.append((g, absent[0]))
     budget = free_parent_budget(len(eligible))
@@ -8171,7 +8175,21 @@ def main():
             sys.exit(f"no ledger person is in the group reachable from {ARNE_QID}/{BUREUS_QID} "
                      f"— that is a broken join over relations.tsv/garborg-live-values.tsv, not "
                      f"an unconnected Arne")
-        picked, why = compose(our_items, fam_rows, rng, ring_seeds=ring_seeds)
+        # ⛔ **THE PICK IS MADE FROM THE PEOPLE WHO MAY BE CREATED, NOT FILTERED AFTER IT** (Emma, 2026-12-08:
+        # "we shouldn't be choosing 32 random individuals and then filtering them further. The 32 selected
+        # individuals should be of the population of individuals we're allowed to use"; the order she gave is
+        # the ring, then the FamilySearch gate, then the duplicate guard and the universe gate, then the pick).
+        # Run 47963599531 picked 32 of 733 and the later gates left 0. No person is created without a
+        # FamilySearch id (compose-published-batch.familysearch_required), so a person without one is not
+        # eligible to be picked at all.
+        family_source("", "", "")                       # loads `_FS_IDS`
+        _removed_fs = removed_fs_ids()
+        not_eligible = {g for g in fam_rows
+                        if g not in our_items and (not _FS_IDS.get(g) or _FS_IDS.get(g) in _removed_fs)}
+        _ring_n = len(set(to_create))
+        print(f"eligible before the pick: {len(set(to_create) - not_eligible)} of {_ring_n} ring people "
+              f"have a FamilySearch id")
+        picked, why = compose(our_items, fam_rows, rng, ring_seeds=ring_seeds, not_eligible=not_eligible)
         print("\ncomposition, per docs/batch-rules.md:")
         for line in why:
             print("   " + line)

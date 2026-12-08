@@ -760,3 +760,25 @@ def test_the_duplicate_finder_finds_the_duplicates_geni_actually_merged():
     # The weak and medium rows are weaker evidence of a merge, so they are not required --
     # but the overall figure must not slide back towards the single hit it started at.
     assert sum(paired(r) for r in known) >= 15
+
+
+def test_compose_picks_only_from_the_eligible():
+    """Emma, 2026-12-08: "The 32 selected individuals should be of the population of individuals we're
+    allowed to use." A person with no FamilySearch id is not eligible, so the pick never spends a slot on
+    them and takes an eligible relative instead."""
+    import importlib.util
+    import random
+    spec = importlib.util.spec_from_file_location("bgd", ROOT / "scripts" / "build-garborg-day.py")
+    bgd = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(bgd)
+    fam = {
+        "100": {"father": "200", "mother": "300", "spouses": "", "children": "400 | 500"},
+        "200": {"father": "", "mother": "", "spouses": "", "children": "100"},
+        "300": {"father": "", "mother": "", "spouses": "", "children": "100"},
+        "400": {"father": "100", "mother": "", "spouses": "", "children": ""},
+        "500": {"father": "100", "mother": "", "spouses": "", "children": ""},
+    }
+    for seed in range(20):
+        picked, _why = bgd.compose({"100"}, fam, random.Random(seed), not_eligible={"400", "200"})
+        assert not set(picked) & {"400", "200"}
+        assert "500" in picked and "300" in picked
