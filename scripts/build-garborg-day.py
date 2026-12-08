@@ -7611,6 +7611,58 @@ Q11443857	Len	"Mononobe no Futohime"
 """
 
 
+_WD_RELATIONS = None
+
+
+def load_wd_relations():
+    """`(kids_of, parents_of, wd_fathers, wd_mothers)` from relations.tsv and the live values, loaded once:
+    the duplicate guard reads it before the pick as well as after (Emma, 2026-12-08)."""
+    global _WD_RELATIONS
+    if _WD_RELATIONS is not None:
+        return _WD_RELATIONS
+    kids_of = {}
+    parents_of = {}
+    #: `P22`/`P25` kept apart, for the single-value guard at the end of the run.
+    wd_fathers, wd_mothers = {}, {}
+    rel = ROOT / "out" / "wikidata" / "relations.tsv"
+    if rel.exists():
+        with open(rel, encoding="utf-8") as f:
+            f = (ln.replace("wd:", "") for ln in f)  # relations.tsv stores wd:Qn (2026-11-29)
+            for row in csv.DictReader(f, delimiter="	"):
+                if row.get("p40"):
+                    kids_of[row["qid"]] = [x for x in row["p40"].split(";") if x]
+                ps = [x for c in ("p22", "p25") for x in (row.get(c) or "").split(";") if x]
+                if ps:
+                    parents_of[row["qid"]] = ps
+                for c, into in (("p22", wd_fathers), ("p25", wd_mothers)):
+                    for x in (row.get(c) or "").split(";"):
+                        if x:
+                            into.setdefault(row["qid"], set()).add(x)
+        print(f"{len(kids_of):,} items with a P40 child list, for the duplicate guard")
+        print(f"{len(parents_of):,} items with a P22/P25 parent, for the rival-parent "
+              f"guard ({len(wd_fathers):,} with a father, {len(wd_mothers):,} with a "
+              f"mother, for the single-value guard)")
+
+    # The store predates most of the ledger, so a person created this week has no row in
+    # it. `reports/garborg-live-values.tsv` is refreshed every run and carries the current
+    # statements for exactly those people, which is where a fresh rival would show up.
+    live = ROOT / "reports" / "garborg-live-values.tsv"
+    if live.exists():
+        with open(live, encoding="utf-8") as f:
+            f = (( ln[3:] if ln.startswith("wd:Q") else ln).replace("\twd:Q", "\tQ").replace(",wd:Q", ",Q").replace(";wd:Q", ";Q").replace("|wd:Q", "|Q") for ln in f)  # the table stores wd:Qn (2026-11-29)
+            for row in csv.DictReader(f, delimiter="	"):
+                if row.get("property") in ("P22", "P25") and row.get("value", "").startswith("Q"):
+                    parents_of.setdefault(row["qid"], [])
+                    if row["value"] not in parents_of[row["qid"]]:
+                        parents_of[row["qid"]].append(row["value"])
+                    into = wd_fathers if row["property"] == "P22" else wd_mothers
+                    into.setdefault(row["qid"], set()).add(row["value"])
+    else:
+        print("WARNING: out/wikidata/relations.tsv missing - duplicate guard is OFF")
+    _WD_RELATIONS = (kids_of, parents_of, wd_fathers, wd_mothers)
+    return _WD_RELATIONS
+
+
 def compose(our_items, fam, rng, ring_seeds=None, not_eligible=frozenset()):
     """`{geni_id: why}` -- the people this run creates, per `docs/daily-algorithm.md`.
 
@@ -8186,6 +8238,25 @@ def main():
         _removed_fs = removed_fs_ids()
         not_eligible = {g for g in fam_rows
                         if g not in our_items and (not _FS_IDS.get(g) or _FS_IDS.get(g) in _removed_fs)}
+        # The duplicate guard, before the pick too (the same test as the guard after it, read from the
+        # derived family): a person whose parent item has a child item nobody accounts for, or whose child item
+        # already names a parent item nobody accounts for, may already exist, and is not eligible.
+        _kids_of, _parents_of, _, _ = load_wd_relations()
+        _claimed = set(our_items.values()) | set(any_wikidata_item.values())
+
+        def _fam_kin(g, col):
+            return [x.strip() for x in re.split(r"[,;|]", (fam_rows.get(g) or {}).get(col) or "")
+                    if x.strip() and x.strip() in fam_rows]
+        _dup = set()
+        for g in set(to_create) - not_eligible:
+            if g in RELEASED_FROM_DUPLICATE_GUARD:
+                continue
+            if any(our_items.get(par) and [k for k in _kids_of.get(our_items[par], []) if k not in _claimed]
+                   for par in _fam_kin(g, "father") + _fam_kin(g, "mother")) or                any(our_items.get(c) and [x for x in _parents_of.get(our_items[c], []) if x not in _claimed]
+                   for c in _fam_kin(g, "children")):
+                _dup.add(g)
+        not_eligible |= _dup
+        print(f"duplicate guard before the pick: {len(_dup)} ring people not eligible")
         _ring_n = len(set(to_create))
         print(f"eligible before the pick: {len(set(to_create) - not_eligible)} of {_ring_n} ring people "
               f"have a FamilySearch id")
@@ -8682,45 +8753,7 @@ def main():
     #
     # Same conservatism and same trade as the child direction: holding a real person back costs
     # a day, creating a rival costs a manual merge on a public database.
-    kids_of = {}
-    parents_of = {}
-    #: `P22`/`P25` kept apart, for the single-value guard at the end of the run.
-    wd_fathers, wd_mothers = {}, {}
-    rel = ROOT / "out" / "wikidata" / "relations.tsv"
-    if rel.exists():
-        with open(rel, encoding="utf-8") as f:
-            f = (ln.replace("wd:", "") for ln in f)  # relations.tsv stores wd:Qn (2026-11-29)
-            for row in csv.DictReader(f, delimiter="	"):
-                if row.get("p40"):
-                    kids_of[row["qid"]] = [x for x in row["p40"].split(";") if x]
-                ps = [x for c in ("p22", "p25") for x in (row.get(c) or "").split(";") if x]
-                if ps:
-                    parents_of[row["qid"]] = ps
-                for c, into in (("p22", wd_fathers), ("p25", wd_mothers)):
-                    for x in (row.get(c) or "").split(";"):
-                        if x:
-                            into.setdefault(row["qid"], set()).add(x)
-        print(f"{len(kids_of):,} items with a P40 child list, for the duplicate guard")
-        print(f"{len(parents_of):,} items with a P22/P25 parent, for the rival-parent "
-              f"guard ({len(wd_fathers):,} with a father, {len(wd_mothers):,} with a "
-              f"mother, for the single-value guard)")
-
-    # The store predates most of the ledger, so a person created this week has no row in
-    # it. `reports/garborg-live-values.tsv` is refreshed every run and carries the current
-    # statements for exactly those people, which is where a fresh rival would show up.
-    live = ROOT / "reports" / "garborg-live-values.tsv"
-    if live.exists():
-        with open(live, encoding="utf-8") as f:
-            f = (( ln[3:] if ln.startswith("wd:Q") else ln).replace("\twd:Q", "\tQ").replace(",wd:Q", ",Q").replace(";wd:Q", ";Q").replace("|wd:Q", "|Q") for ln in f)  # the table stores wd:Qn (2026-11-29)
-            for row in csv.DictReader(f, delimiter="	"):
-                if row.get("property") in ("P22", "P25") and row.get("value", "").startswith("Q"):
-                    parents_of.setdefault(row["qid"], [])
-                    if row["value"] not in parents_of[row["qid"]]:
-                        parents_of[row["qid"]].append(row["value"])
-                    into = wd_fathers if row["property"] == "P22" else wd_mothers
-                    into.setdefault(row["qid"], set()).add(row["value"])
-    else:
-        print("WARNING: out/wikidata/relations.tsv missing - duplicate guard is OFF")
+    kids_of, parents_of, wd_fathers, wd_mothers = load_wd_relations()
 
     # **A QID that already carries a `P2600` is SPOKEN FOR, whoever holds it.** `claimed` was
     # built from the ledger alone, so a child item Wikidata has already tied to some other Geni
