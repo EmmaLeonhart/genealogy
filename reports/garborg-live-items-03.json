@@ -639940,6 +639940,26 @@
        "snaks-order": [
         "P2600"
        ]
+      },
+      {
+       "hash": "3f8650cf47dd4668b9b6d160b42a2a0b806c7434",
+       "snaks": {
+        "P2889": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "PJ9Y-PMZ"
+          },
+          "hash": "6a8711198473383cbb3e83a41d371810286723c8",
+          "property": "P2889",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2889"
+       ]
       }
      ],
      "type": "statement"
@@ -639957,6 +639977,47 @@
        }
       },
       "hash": "3b1a4bf85d5d70bb5328ef30bce8b48f3c08b38d",
+      "property": "P40",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "c909318b2c9537c87cb896902ce786c1f247fd18",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000124983995032"
+          },
+          "hash": "84bcaa91252f9364cc9fe687a5e83ccc2b34003b",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600"
+       ]
+      }
+     ],
+     "type": "statement"
+    },
+    {
+     "id": "Q142339699$1468F39B-65A3-4EE8-8145-12A44D93E780",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142392387",
+        "numeric-id": 142392387
+       }
+      },
+      "hash": "3f53fbfd850638e1b83b5e77952cb16c73e8cd07",
       "property": "P40",
       "snaktype": "value"
      },
@@ -640138,8 +640199,8 @@
     "value": "希尔达·科塔姆"
    }
   },
-  "lastrevid": 2578462464,
-  "modified": "2026-12-06T05:18:33Z",
+  "lastrevid": 2579332499,
+  "modified": "2026-12-08T11:12:02Z",
   "ns": 0,
   "pageid": 135973791,
   "sitelinks": {},
@@ -641169,6 +641230,23 @@
       "property": "P2889",
       "snaktype": "value"
      },
+     "qualifiers": {
+      "P1810": [
+       {
+        "datatype": "string",
+        "datavalue": {
+         "type": "string",
+         "value": "Karen Elizabeth Warbrick"
+        },
+        "hash": "6cfc2d44d9f6cb964ee7180c1d8b82a7359abdb5",
+        "property": "P1810",
+        "snaktype": "value"
+       }
+      ]
+     },
+     "qualifiers-order": [
+      "P1810"
+     ],
      "rank": "normal",
      "type": "statement"
     }
@@ -641359,8 +641437,8 @@
     "value": "凯伦·伊丽莎白·瓦尔布里克"
    }
   },
-  "lastrevid": 2578740136,
-  "modified": "2026-12-06T23:48:54Z",
+  "lastrevid": 2579333217,
+  "modified": "2026-12-08T11:12:45Z",
   "ns": 0,
   "pageid": 136026766,
   "sitelinks": {},
@@ -670855,6 +670933,66 @@
      "type": "statement"
     }
    ],
+   "P19": [
+    {
+     "id": "Q1687299$3D804E30-6445-4EB5-A1EF-7F3E496D05FD",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q2510654",
+        "numeric-id": 2510654
+       }
+      },
+      "hash": "705181d43a2c16f3ff15b38840d46f870774f872",
+      "property": "P19",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "5ae634702b1d24d11766e246f74eb19707d6bb80",
+       "snaks": {
+        "P143": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q328",
+            "numeric-id": 328
+           }
+          },
+          "hash": "e4f6d9441d0600513c4533c672b5ab472dc73694",
+          "property": "P143",
+          "snaktype": "value"
+         }
+        ],
+        "P4656": [
+         {
+          "datatype": "url",
+          "datavalue": {
+           "type": "string",
+           "value": "https://en.wikipedia.org/w/index.php?oldid=1379243696"
+          },
+          "hash": "c01575bf4ffd1eb84d51eab2a4258d986e065b94",
+          "property": "P4656",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P143",
+        "P4656"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
    "P20": [
     {
      "id": "q1687299$82CF9C7B-7D66-4DAB-9616-CA06CB6E5FDE",
@@ -672337,8 +672475,8 @@
     "value": "William de Warenne"
    }
   },
-  "lastrevid": 2553924778,
-  "modified": "2026-10-06T12:33:16Z",
+  "lastrevid": 2579314165,
+  "modified": "2026-12-08T10:51:00Z",
   "ns": 0,
   "pageid": 1620690,
   "sitelinks": {
@@ -726301,6 +726439,21 @@
      },
      "rank": "normal",
      "type": "statement"
+    },
+    {
+     "id": "Q237987$9cd76f2e-446c-51a9-91bf-6353a5137780",
+     "mainsnak": {
+      "datatype": "external-id",
+      "datavalue": {
+       "type": "string",
+       "value": "8055690"
+      },
+      "hash": "6f562ca6411c7e86ee6de7008213e607d0924e52",
+      "property": "P535",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "type": "statement"
     }
    ],
    "P569": [
@@ -727168,8 +727321,8 @@
     "value": "葡萄牙女伯爵特里薩"
    }
   },
-  "lastrevid": 2569935590,
-  "modified": "2026-11-15T19:28:07Z",
+  "lastrevid": 2579564423,
+  "modified": "2026-12-08T22:36:47Z",
   "ns": 0,
   "pageid": 231384,
   "sitelinks": {

@@ -252440,6 +252440,44 @@
    ]
   },
   "claims": {
+   "P1248": [
+    {
+     "id": "Q141528119$013EB442-3B9D-454B-AEBB-1F7962735027",
+     "mainsnak": {
+      "datatype": "external-id",
+      "datavalue": {
+       "type": "string",
+       "value": "3e86126a-fbd4-4b81-8146-2aae52fceba8"
+      },
+      "hash": "27fe531fec8b933489bc62319e216b6663dc1768",
+      "property": "P1248",
+      "snaktype": "value"
+     },
+     "qualifiers": {
+      "P972": [
+       {
+        "datatype": "wikibase-item",
+        "datavalue": {
+         "type": "wikibase-entityid",
+         "value": {
+          "entity-type": "item",
+          "id": "Q120820043",
+          "numeric-id": 120820043
+         }
+        },
+        "hash": "d7d35a29953ee2c96059e9bea68d33512f9d3c03",
+        "property": "P972",
+        "snaktype": "value"
+       }
+      ]
+     },
+     "qualifiers-order": [
+      "P972"
+     ],
+     "rank": "normal",
+     "type": "statement"
+    }
+   ],
    "P21": [
     {
      "id": "Q141528119$2D7F35FF-E525-4AC6-AE1A-966ADAFE6418",
@@ -252766,8 +252804,8 @@
     "value": "安德斯·格拉夫斯特罗姆"
    }
   },
-  "lastrevid": 2548447810,
-  "modified": "2026-09-22T13:31:48Z",
+  "lastrevid": 2579276266,
+  "modified": "2026-12-08T08:57:46Z",
   "ns": 0,
   "pageid": 135088014,
   "sitelinks": {},

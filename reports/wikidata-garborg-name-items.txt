@@ -37,11 +37,15 @@ LAST	P31	wd:Q101352
 LAST	P1705	mul:"McKerney"
 #   P282 writing system = Q8229 Latin script
 LAST	P282	wd:Q8229
+#   Q142393104 Edith McKerney: P734 family name = the item just created, qualified P3831 object of statement has role Q2507958 birth name
+wd:Q142393104	P734	LAST	P3831	wd:Q2507958	S2600	"6000000135525638871"
+#   Q142392393 William F McKerney: P734 family name = the item just created
+wd:Q142392393	P734	LAST	S2600	"6000000148776564243"
 
 # de Clinton -- family, 2 bearer(s) in the batches
 # create a new item
 CREATE
-#   set the en label to "de Clinton"
+#   the item just created: set the en label to "de Clinton"
 LAST	Len	"de Clinton"
 #   set the mul label to "de Clinton"
 LAST	Lmul	"de Clinton"
