@@ -629590,6 +629590,40 @@
      "type": "statement"
     }
    ],
+   "P2889": [
+    {
+     "id": "Q142386055$4fa2a3ad-4885-c5ba-0f6b-ec1f4e930c0a",
+     "mainsnak": {
+      "datatype": "external-id",
+      "datavalue": {
+       "type": "string",
+       "value": "GSLL-9JF"
+      },
+      "hash": "1660128f86c897c5890d091732a4670dae34146a",
+      "property": "P2889",
+      "snaktype": "value"
+     },
+     "qualifiers": {
+      "P1810": [
+       {
+        "datatype": "string",
+        "datavalue": {
+         "type": "string",
+         "value": "Francis McMellon"
+        },
+        "hash": "67870d5f672675250610616aac4090a89811f7f3",
+        "property": "P1810",
+        "snaktype": "value"
+       }
+      ]
+     },
+     "qualifiers-order": [
+      "P1810"
+     ],
+     "rank": "normal",
+     "type": "statement"
+    }
+   ],
    "P31": [
     {
      "id": "Q142386055$86C23663-2771-46E4-9859-9263E1855F96",
@@ -629734,6 +629768,47 @@
       }
      ],
      "type": "statement"
+    },
+    {
+     "id": "Q142386055$5959DABE-C283-4EFE-89F8-06F576808DB4",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142402037",
+        "numeric-id": 142402037
+       }
+      },
+      "hash": "d0ebca18c314866265700cb1d0749a1469bcd7d9",
+      "property": "P40",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "09f2b6aa9626a1ddf703cf73e2f21e913d88dbb1",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000149533492852"
+          },
+          "hash": "fecc965e06d3481703a5af389d98fc2d4e2b43a2",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600"
+       ]
+      }
+     ],
+     "type": "statement"
     }
    ],
    "P569": [
@@ -629858,8 +629933,8 @@
     "value": "弗朗西斯·姆克梅隆"
    }
   },
-  "lastrevid": 2578463242,
-  "modified": "2026-12-06T05:21:48Z",
+  "lastrevid": 2578808653,
+  "modified": "2026-12-07T09:00:36Z",
   "ns": 0,
   "pageid": 136020382,
   "sitelinks": {},
@@ -630010,6 +630085,23 @@
      "type": "statement"
     }
    ],
+   "P2889": [
+    {
+     "id": "Q142392423$c5896548-4b8b-8bf1-6202-548aeeff66c5",
+     "mainsnak": {
+      "datatype": "external-id",
+      "datavalue": {
+       "type": "string",
+       "value": "G5NC-XZQ"
+      },
+      "hash": "2ca1cdf2eb240fc4a2877fd7ec45f5cb44466cd6",
+      "property": "P2889",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "type": "statement"
+    }
+   ],
    "P31": [
     {
      "id": "Q142392423$B1771110-C9D9-462A-AAB1-9D836DC1B74E",
@@ -630145,8 +630237,8 @@
     "value": "利奥·姆克梅隆"
    }
   },
-  "lastrevid": 2578439309,
-  "modified": "2026-12-06T03:24:07Z",
+  "lastrevid": 2578756884,
+  "modified": "2026-12-07T02:05:01Z",
   "ns": 0,
   "pageid": 136026796,
   "sitelinks": {},
@@ -696436,6 +696528,48 @@
      "type": "statement"
     }
    ],
+   "P485": [
+    {
+     "id": "Q2007127$a6ca96dc-4140-7b66-7c49-ddb8627e7670",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q6516420",
+        "numeric-id": 6516420
+       }
+      },
+      "hash": "f77047e2202c00c19e92d60e8593cec0636864e4",
+      "property": "P485",
+      "snaktype": "value"
+     },
+     "qualifiers": {
+      "P805": [
+       {
+        "datatype": "wikibase-item",
+        "datavalue": {
+         "type": "wikibase-entityid",
+         "value": {
+          "entity-type": "item",
+          "id": "Q140934735",
+          "numeric-id": 140934735
+         }
+        },
+        "hash": "6443822ea3e5c7881b4464a174cd35bb0db44cd4",
+        "property": "P805",
+        "snaktype": "value"
+       }
+      ]
+     },
+     "qualifiers-order": [
+      "P805"
+     ],
+     "rank": "normal",
+     "type": "statement"
+    }
+   ],
    "P5056": [
     {
      "id": "Q2007127$5146BD5C-E5FB-4831-AD0C-7F1C73BDE060",
@@ -697368,8 +697502,8 @@
     "value": "Olav Engelbrektsson"
    }
   },
-  "lastrevid": 2558193494,
-  "modified": "2026-10-18T01:16:06Z",
+  "lastrevid": 2578609746,
+  "modified": "2026-12-06T15:22:22Z",
   "ns": 0,
   "pageid": 1935435,
   "sitelinks": {
@@ -717519,6 +717653,126 @@
      "type": "statement"
     }
    ],
+   "P19": [
+    {
+     "id": "Q2498455$56BCCA4D-ACD4-40FF-9F39-BB0BF96263A1",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q200797",
+        "numeric-id": 200797
+       }
+      },
+      "hash": "5014991deb5b1269550e05383752a17256904716",
+      "property": "P19",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "b3f0b0840ca89b301ee0777c90b1184eb64c90f3",
+       "snaks": {
+        "P143": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q328",
+            "numeric-id": 328
+           }
+          },
+          "hash": "e4f6d9441d0600513c4533c672b5ab472dc73694",
+          "property": "P143",
+          "snaktype": "value"
+         }
+        ],
+        "P4656": [
+         {
+          "datatype": "url",
+          "datavalue": {
+           "type": "string",
+           "value": "https://en.wikipedia.org/w/index.php?oldid=1358938095"
+          },
+          "hash": "fdac16498c4c3a45427b7db1991ee67dbde4d2c6",
+          "property": "P4656",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P143",
+        "P4656"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
+   "P20": [
+    {
+     "id": "Q2498455$65A98F72-8F91-48AA-9780-2974B159557B",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q200797",
+        "numeric-id": 200797
+       }
+      },
+      "hash": "63c8ca8e57c4a46aa50584b198af0b6cabdef42a",
+      "property": "P20",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "b3f0b0840ca89b301ee0777c90b1184eb64c90f3",
+       "snaks": {
+        "P143": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q328",
+            "numeric-id": 328
+           }
+          },
+          "hash": "e4f6d9441d0600513c4533c672b5ab472dc73694",
+          "property": "P143",
+          "snaktype": "value"
+         }
+        ],
+        "P4656": [
+         {
+          "datatype": "url",
+          "datavalue": {
+           "type": "string",
+           "value": "https://en.wikipedia.org/w/index.php?oldid=1358938095"
+          },
+          "hash": "fdac16498c4c3a45427b7db1991ee67dbde4d2c6",
+          "property": "P4656",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P143",
+        "P4656"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
    "P21": [
     {
      "id": "q2498455$5A783285-16B4-41E1-A578-1B27E09D1A85",
@@ -718788,8 +719042,8 @@
     "value": "Брячислав Ізяславич"
    }
   },
-  "lastrevid": 2552096249,
-  "modified": "2026-10-02T09:05:42Z",
+  "lastrevid": 2578901808,
+  "modified": "2026-12-07T13:32:03Z",
   "ns": 0,
   "pageid": 2411881,
   "sitelinks": {
@@ -998259,8 +998513,8 @@
     "value": "夏娃"
    }
   },
-  "lastrevid": 2565948394,
-  "modified": "2026-11-07T15:18:45Z",
+  "lastrevid": 2578893777,
+  "modified": "2026-12-07T13:13:51Z",
   "ns": 0,
   "pageid": 782920,
   "sitelinks": {
@@ -998615,6 +998869,11 @@
     "badges": [],
     "site": "lvwiki",
     "title": "Ieva (Bībele)"
+   },
+   "madwiki": {
+    "badges": [],
+    "site": "madwiki",
+    "title": "Hawa"
    },
    "mgwiki": {
     "badges": [],

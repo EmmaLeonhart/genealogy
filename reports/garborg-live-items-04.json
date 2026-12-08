@@ -16532,6 +16532,43 @@
         "P248",
         "P304"
        ]
+      },
+      {
+       "hash": "272638fc0874bfd5f77e6b06652eae05f8102793",
+       "snaks": {
+        "P248": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q142407172",
+            "numeric-id": 142407172
+           }
+          },
+          "hash": "290f1f98ff7ba0589f1daabd4af2f4c2acd8e39a",
+          "property": "P248",
+          "snaktype": "value"
+         }
+        ],
+        "P304": [
+         {
+          "datatype": "string",
+          "datavalue": {
+           "type": "string",
+           "value": "136"
+          },
+          "hash": "fe5218451d1cb67f3f0123acf31a32cb19fd87f7",
+          "property": "P304",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P248",
+        "P304"
+       ]
       }
      ],
      "type": "statement"
@@ -17173,8 +17210,8 @@
     "value": "Самуэль Друцкий-Горский"
    }
   },
-  "lastrevid": 2548928741,
-  "modified": "2026-09-23T22:54:46Z",
+  "lastrevid": 2579057358,
+  "modified": "2026-12-07T19:30:31Z",
   "ns": 0,
   "pageid": 99334391,
   "sitelinks": {},
@@ -650801,6 +650838,23 @@
      "type": "statement"
     }
    ],
+   "P2889": [
+    {
+     "id": "Q142386052$e6a13c74-48d0-11af-5d2e-f88e50d0cb77",
+     "mainsnak": {
+      "datatype": "external-id",
+      "datavalue": {
+       "type": "string",
+       "value": "L1PB-QVL"
+      },
+      "hash": "4c14821896e2d296da94e786d0e36d81e8b81b76",
+      "property": "P2889",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "type": "statement"
+    }
+   ],
    "P31": [
     {
      "id": "Q142386052$0086D36F-5086-4A73-B379-35D7E18E8CC6",
@@ -650987,8 +651041,8 @@
     "value": "大卫·普雷斯科特"
    }
   },
-  "lastrevid": 2577996380,
-  "modified": "2026-12-05T04:13:46Z",
+  "lastrevid": 2578784556,
+  "modified": "2026-12-07T06:41:03Z",
   "ns": 0,
   "pageid": 136020379,
   "sitelinks": {},
@@ -651575,6 +651629,23 @@
      "type": "statement"
     }
    ],
+   "P2889": [
+    {
+     "id": "Q142391972$6740162a-4c84-fe1f-509b-5e9f780a7e28",
+     "mainsnak": {
+      "datatype": "external-id",
+      "datavalue": {
+       "type": "string",
+       "value": "PJGK-T2F"
+      },
+      "hash": "2f9860ed6178adc9288b3107f75e07401d94d8e9",
+      "property": "P2889",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "type": "statement"
+    }
+   ],
    "P31": [
     {
      "id": "Q142391972$AD00052D-B422-4ED1-A07C-636BF3ED6347",
@@ -651660,6 +651731,28 @@
       "snaktype": "value"
      },
      "rank": "normal",
+     "references": [
+      {
+       "hash": "5addcfcc0b8aff8a1678e3f4d608e1c697d4db54",
+       "snaks": {
+        "P2889": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "PJGK-T2F"
+          },
+          "hash": "2f9860ed6178adc9288b3107f75e07401d94d8e9",
+          "property": "P2889",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2889"
+       ]
+      }
+     ],
      "type": "statement"
     }
    ]
@@ -651678,11 +651771,11 @@
    },
    "ja": {
     "language": "ja",
-    "value": "クリストファー・スティーブン・コンウェイ"
+    "value": "クリストファー・スティーヴン・コンウェイ"
    },
    "ko": {
     "language": "ko",
-    "value": "크리스토퍼 스티븐 콘웨이"
+    "value": "크리스토페르 스테펜 콘와이"
    },
    "mul": {
     "language": "mul",
@@ -651693,68 +651786,47 @@
     "value": "克里斯托弗·斯蒂芬·康威"
    }
   },
-  "lastrevid": 2578464154,
-  "modified": "2026-12-06T05:25:25Z",
+  "lastrevid": 2578808160,
+  "modified": "2026-12-07T09:00:20Z",
   "ns": 0,
   "pageid": 136026226,
   "sitelinks": {},
   "title": "Q142391972",
   "type": "item"
  },
- "Q142392404": {
+ "Q142402004": {
   "aliases": {},
   "claims": {
-   "P21": [
-    {
-     "id": "Q142392404$5A00168C-4104-429A-9483-EDF6F510CD5A",
-     "mainsnak": {
-      "datatype": "wikibase-item",
-      "datavalue": {
-       "type": "wikibase-entityid",
-       "value": {
-        "entity-type": "item",
-        "id": "Q6581097",
-        "numeric-id": 6581097
-       }
-      },
-      "hash": "85ad4b1c7348f7a5aac521135040d74e91fb5939",
-      "property": "P21",
-      "snaktype": "value"
-     },
-     "rank": "normal",
-     "type": "statement"
-    }
-   ],
    "P26": [
     {
-     "id": "Q142392404$1540B267-F4E9-488D-BC67-E3A6A1173F58",
+     "id": "Q142402004$C7CBE25C-01C3-45F3-9D8A-2334672A31D4",
      "mainsnak": {
       "datatype": "wikibase-item",
       "datavalue": {
        "type": "wikibase-entityid",
        "value": {
         "entity-type": "item",
-        "id": "Q142386063",
-        "numeric-id": 142386063
+        "id": "Q142393238",
+        "numeric-id": 142393238
        }
       },
-      "hash": "8a37f8e1dfa379e81ef330526329b0818be34656",
+      "hash": "fe53496320c1eca2c8ce95bd90d477312e93d82e",
       "property": "P26",
       "snaktype": "value"
      },
      "rank": "normal",
      "references": [
       {
-       "hash": "f33d45717c319eac309e6ace3e1fead7ce35a9ac",
+       "hash": "811855bbdc3dcb8b9e9cdc7f4bc1f456977a1913",
        "snaks": {
         "P2600": [
          {
           "datatype": "external-id",
           "datavalue": {
            "type": "string",
-           "value": "6000000138931249864"
+           "value": "6000000148777012822"
           },
-          "hash": "4c160cffecf0047ce6a3595f660b716f26db9622",
+          "hash": "84c96bde0658e71d081b5ffe6cfac2a443fc146d",
           "property": "P2600",
           "snaktype": "value"
          }
@@ -651770,14 +651842,14 @@
    ],
    "P2600": [
     {
-     "id": "Q142392404$30B71E05-C21A-4940-9C93-178A6321254A",
+     "id": "Q142402004$F46500ED-5835-4E42-A152-0DDB41190066",
      "mainsnak": {
       "datatype": "external-id",
       "datavalue": {
        "type": "string",
-       "value": "6000000138931249864"
+       "value": "6000000148777012822"
       },
-      "hash": "4c160cffecf0047ce6a3595f660b716f26db9622",
+      "hash": "84c96bde0658e71d081b5ffe6cfac2a443fc146d",
       "property": "P2600",
       "snaktype": "value"
      },
@@ -651787,7 +651859,7 @@
    ],
    "P31": [
     {
-     "id": "Q142392404$C28E350E-7B54-4FBC-9CC9-D136D093E3D5",
+     "id": "Q142402004$A668EB15-BD2A-4AD8-822C-0EFBAEF41181",
      "mainsnak": {
       "datatype": "wikibase-item",
       "datavalue": {
@@ -651810,10 +651882,10 @@
   "descriptions": {
    "en": {
     "language": "en",
-    "value": "Geni 6000000138931249864"
+    "value": "Geni 6000000148777012822"
    }
   },
-  "id": "Q142392404",
+  "id": "Q142402004",
   "labels": {
    "en": {
     "language": "en",
@@ -651824,12 +651896,12 @@
     "value": "NN"
    }
   },
-  "lastrevid": 2578436876,
-  "modified": "2026-12-06T03:17:59Z",
+  "lastrevid": 2578808023,
+  "modified": "2026-12-07T09:00:14Z",
   "ns": 0,
-  "pageid": 136026779,
+  "pageid": 136036423,
   "sitelinks": {},
-  "title": "Q142392404",
+  "title": "Q142402004",
   "type": "item"
  },
  "Q14416420": {
@@ -818310,8 +818382,8 @@
     "value": "查理曼"
    }
   },
-  "lastrevid": 2577788379,
-  "modified": "2026-12-04T16:53:45Z",
+  "lastrevid": 2578657729,
+  "modified": "2026-12-06T18:05:10Z",
   "ns": 0,
   "pageid": 4031,
   "sitelinks": {
@@ -818951,7 +819023,7 @@
    "newwiki": {
     "badges": [],
     "site": "newwiki",
-    "title": "चार्लेम्याग्न"
+    "title": "𑐱𑐵𑐬𑑂𑐮𑐩𑐾𑐣"
    },
    "nlwiki": {
     "badges": [],
@@ -1011694,11 +1011766,11 @@
        "type": "wikibase-entityid",
        "value": {
         "entity-type": "item",
-        "id": "Q325872",
-        "numeric-id": 325872
+        "id": "Q25413386",
+        "numeric-id": 25413386
        }
       },
-      "hash": "9f55ed9846242b86b3c657b97eb84e14bfae758e",
+      "hash": "60e67dd8e49504e2fb7a41eff79c7f82dc77f1ab",
       "property": "P735",
       "snaktype": "value"
      },
@@ -1011944,8 +1012016,8 @@
     "value": "Peter Malm"
    }
   },
-  "lastrevid": 2574672426,
-  "modified": "2026-11-25T03:03:51Z",
+  "lastrevid": 2578681080,
+  "modified": "2026-12-06T19:41:28Z",
   "ns": 0,
   "pageid": 5750113,
   "sitelinks": {
@@ -1070363,6 +1070435,10 @@
     "language": "es",
     "value": "Rey de Nápoles"
    },
+   "fr": {
+    "language": "fr",
+    "value": "roi de Naples de 1495 à 1496"
+   },
    "hu": {
     "language": "hu",
     "value": "nápolyi király"
@@ -1070535,8 +1070611,8 @@
     "value": "那不勒斯的斐迪南多二世"
    }
   },
-  "lastrevid": 2557878246,
-  "modified": "2026-10-17T05:30:09Z",
+  "lastrevid": 2578603953,
+  "modified": "2026-12-06T15:03:22Z",
   "ns": 0,
   "pageid": 666762,
   "sitelinks": {

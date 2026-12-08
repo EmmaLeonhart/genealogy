@@ -642373,6 +642373,23 @@
      "type": "statement"
     }
    ],
+   "P2889": [
+    {
+     "id": "Q142386040$0b308f73-4e8d-e83e-3396-477577d7eba1",
+     "mainsnak": {
+      "datatype": "external-id",
+      "datavalue": {
+       "type": "string",
+       "value": "L1PB-3MR"
+      },
+      "hash": "c38b62352cf2dc691b8d35008ac9089ecdcde8d4",
+      "property": "P2889",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "type": "statement"
+    }
+   ],
    "P31": [
     {
      "id": "Q142386040$459A3941-CA51-427E-8EB6-367048E190E9",
@@ -642559,8 +642576,8 @@
     "value": "安·基尔克哈姆"
    }
   },
-  "lastrevid": 2577996273,
-  "modified": "2026-12-05T04:13:35Z",
+  "lastrevid": 2578784577,
+  "modified": "2026-12-07T06:41:22Z",
   "ns": 0,
   "pageid": 136020366,
   "sitelinks": {},
@@ -642694,6 +642711,23 @@
      "type": "statement"
     }
    ],
+   "P2889": [
+    {
+     "id": "Q142391960$34181a22-4b3c-4fcf-d1f9-83f2c65f3297",
+     "mainsnak": {
+      "datatype": "external-id",
+      "datavalue": {
+       "type": "string",
+       "value": "PJGG-JDG"
+      },
+      "hash": "a3c40ca7f2b80a49450df279e01058a9b1a0e37e",
+      "property": "P2889",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "type": "statement"
+    }
+   ],
    "P31": [
     {
      "id": "Q142391960$2EC70BCB-5AED-47A2-9442-8D5A0AC5B440",
@@ -642736,6 +642770,28 @@
       "snaktype": "value"
      },
      "rank": "normal",
+     "references": [
+      {
+       "hash": "6114e792d635333d2652ba4273cddac3e18efefb",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000149533469846"
+          },
+          "hash": "0104c6d8666311335490e0e4e77a82b73ca6cf48",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600"
+       ]
+      }
+     ],
      "type": "statement"
     }
    ]
@@ -642769,8 +642825,8 @@
     "value": "乔治·博尔通之子"
    }
   },
-  "lastrevid": 2578461952,
-  "modified": "2026-12-06T05:16:15Z",
+  "lastrevid": 2578785137,
+  "modified": "2026-12-07T06:47:55Z",
   "ns": 0,
   "pageid": 136026216,
   "sitelinks": {},
@@ -642787,6 +642843,49 @@
    ]
   },
   "claims": {
+   "P19": [
+    {
+     "id": "Q142391976$b5308d95-47bf-29a5-9d84-af3cd59cdd84",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q188313",
+        "numeric-id": 188313
+       }
+      },
+      "hash": "cbdad8fd6a3ea2c4d7055b81163a253ff8d77113",
+      "property": "P19",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "bed3192bfe55ce6ecd839cf6091bcd406438d101",
+       "snaks": {
+        "P2889": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "M64G-Q6Z"
+          },
+          "hash": "cfcea133f3c12b9c24cc39e1cdabdc8888c7bf4c",
+          "property": "P2889",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2889"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
    "P21": [
     {
      "id": "Q142391976$B0B51798-1DF3-4330-8D79-F43F6800CF7C",
@@ -642873,6 +642972,40 @@
          "value": "Alice Pilkington or Haythorn"
         },
         "hash": "32cb437d5c80aa30a6563cef36c04cefffcc7cd2",
+        "property": "P1810",
+        "snaktype": "value"
+       }
+      ]
+     },
+     "qualifiers-order": [
+      "P1810"
+     ],
+     "rank": "normal",
+     "type": "statement"
+    }
+   ],
+   "P2889": [
+    {
+     "id": "Q142391976$435bd2ac-4083-4bfc-b953-29c4034e3481",
+     "mainsnak": {
+      "datatype": "external-id",
+      "datavalue": {
+       "type": "string",
+       "value": "M64G-Q6Z"
+      },
+      "hash": "cfcea133f3c12b9c24cc39e1cdabdc8888c7bf4c",
+      "property": "P2889",
+      "snaktype": "value"
+     },
+     "qualifiers": {
+      "P1810": [
+       {
+        "datatype": "string",
+        "datavalue": {
+         "type": "string",
+         "value": "Alice Pilkington"
+        },
+        "hash": "d0d1ab5be34e08a43c90eedc1fab1adcb87ca82d",
         "property": "P1810",
         "snaktype": "value"
        }
@@ -643061,6 +643194,152 @@
      ],
      "type": "statement"
     }
+   ],
+   "P734": [
+    {
+     "id": "Q142391976$2f1282b3-43b9-b3bb-81b9-65b77d1ca231",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q1640958",
+        "numeric-id": 1640958
+       }
+      },
+      "hash": "2ca5f70182d2771d128809ae92721f38c27a4c3c",
+      "property": "P734",
+      "snaktype": "value"
+     },
+     "qualifiers": {
+      "P2241": [
+       {
+        "datatype": "wikibase-item",
+        "datavalue": {
+         "type": "wikibase-entityid",
+         "value": {
+          "entity-type": "item",
+          "id": "Q13649246",
+          "numeric-id": 13649246
+         }
+        },
+        "hash": "0bec5d2c4a16b9e1620b6b295a460936fc5e1d4b",
+        "property": "P2241",
+        "snaktype": "value"
+       }
+      ]
+     },
+     "qualifiers-order": [
+      "P2241"
+     ],
+     "rank": "deprecated",
+     "references": [
+      {
+       "hash": "52160b5273c65a0f26633a804a3b0a8ff1424038",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000148776599116"
+          },
+          "hash": "9cec528ad1c4193c0e1a41e9ea8908aa528561b7",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600"
+       ]
+      },
+      {
+       "hash": "bed3192bfe55ce6ecd839cf6091bcd406438d101",
+       "snaks": {
+        "P2889": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "M64G-Q6Z"
+          },
+          "hash": "cfcea133f3c12b9c24cc39e1cdabdc8888c7bf4c",
+          "property": "P2889",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2889"
+       ]
+      }
+     ],
+     "type": "statement"
+    },
+    {
+     "id": "Q142391976$d58beb04-4f51-7848-c88d-a99a9eb2f29f",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q37185031",
+        "numeric-id": 37185031
+       }
+      },
+      "hash": "56c192dce7eebdf1886886cf09db6efbe3cf3efb",
+      "property": "P734",
+      "snaktype": "value"
+     },
+     "qualifiers": {
+      "P2241": [
+       {
+        "datatype": "wikibase-item",
+        "datavalue": {
+         "type": "wikibase-entityid",
+         "value": {
+          "entity-type": "item",
+          "id": "Q13649246",
+          "numeric-id": 13649246
+         }
+        },
+        "hash": "0bec5d2c4a16b9e1620b6b295a460936fc5e1d4b",
+        "property": "P2241",
+        "snaktype": "value"
+       }
+      ]
+     },
+     "qualifiers-order": [
+      "P2241"
+     ],
+     "rank": "deprecated",
+     "references": [
+      {
+       "hash": "52160b5273c65a0f26633a804a3b0a8ff1424038",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000148776599116"
+          },
+          "hash": "9cec528ad1c4193c0e1a41e9ea8908aa528561b7",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
    ]
   },
   "descriptions": {
@@ -643092,8 +643371,8 @@
     "value": "爱丽丝·皮尔金顿·奥尔·哈伊托尔恩"
    }
   },
-  "lastrevid": 2578439523,
-  "modified": "2026-12-06T03:24:21Z",
+  "lastrevid": 2578747593,
+  "modified": "2026-12-07T00:45:35Z",
   "ns": 0,
   "pageid": 136026232,
   "sitelinks": {},
@@ -643197,6 +643476,23 @@
      "qualifiers-order": [
       "P1810"
      ],
+     "rank": "normal",
+     "type": "statement"
+    }
+   ],
+   "P2889": [
+    {
+     "id": "Q142392408$f58c626b-4844-9b83-bd0c-b5ed1dcc5053",
+     "mainsnak": {
+      "datatype": "external-id",
+      "datavalue": {
+       "type": "string",
+       "value": "G35W-C3V"
+      },
+      "hash": "64327ec43b77f98c22666e29b58f6b70628cd9d1",
+      "property": "P2889",
+      "snaktype": "value"
+     },
      "rank": "normal",
      "type": "statement"
     }
@@ -643344,8 +643640,8 @@
     "value": "伊丽莎白·A·凯莱特"
    }
   },
-  "lastrevid": 2578437101,
-  "modified": "2026-12-06T03:18:52Z",
+  "lastrevid": 2578760246,
+  "modified": "2026-12-07T02:33:01Z",
   "ns": 0,
   "pageid": 136026782,
   "sitelinks": {},
@@ -643492,6 +643788,23 @@
      "qualifiers-order": [
       "P1810"
      ],
+     "rank": "normal",
+     "type": "statement"
+    }
+   ],
+   "P2889": [
+    {
+     "id": "Q142392424$5b36bc5e-4e18-86e5-64cd-86a29bb8b7c4",
+     "mainsnak": {
+      "datatype": "external-id",
+      "datavalue": {
+       "type": "string",
+       "value": "PJGL-YR5"
+      },
+      "hash": "b507f9857b1b888b83dddb266ec519335781bec1",
+      "property": "P2889",
+      "snaktype": "value"
+     },
      "rank": "normal",
      "type": "statement"
     }
@@ -643723,8 +644036,8 @@
     "value": "理查德·凯文·科塔姆"
    }
   },
-  "lastrevid": 2578439350,
-  "modified": "2026-12-06T03:24:10Z",
+  "lastrevid": 2578781293,
+  "modified": "2026-12-07T06:04:27Z",
   "ns": 0,
   "pageid": 136026797,
   "sitelinks": {},

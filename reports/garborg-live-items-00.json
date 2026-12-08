@@ -656684,6 +656684,25 @@
       }
      ],
      "type": "statement"
+    },
+    {
+     "id": "Q142338032$81b9e2e1-4730-eac9-7feb-8455b1b88d0b",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142392375",
+        "numeric-id": 142392375
+       }
+      },
+      "hash": "caaef5f8238394be8b8a7929ffaac26b40b9e0dc",
+      "property": "P40",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "type": "statement"
     }
    ],
    "P569": [
@@ -656838,8 +656857,8 @@
     "value": "尼古拉斯·科塔姆"
    }
   },
-  "lastrevid": 2578435162,
-  "modified": "2026-12-06T03:11:26Z",
+  "lastrevid": 2578720152,
+  "modified": "2026-12-06T22:21:01Z",
   "ns": 0,
   "pageid": 135972012,
   "sitelinks": {},
@@ -656848,10 +656867,38 @@
  },
  "Q142386064": {
   "aliases": {
+   "en": [
+    {
+     "language": "en",
+     "value": "Mary Eccles"
+    }
+   ],
+   "ja": [
+    {
+     "language": "ja",
+     "value": "メアリー・エックレス"
+    }
+   ],
+   "ko": [
+    {
+     "language": "ko",
+     "value": "마리 에크레스"
+    }
+   ],
    "mul": [
     {
      "language": "mul",
      "value": "Mary E Cottam"
+    },
+    {
+     "language": "mul",
+     "value": "Mary Eccles"
+    }
+   ],
+   "zh": [
+    {
+     "language": "zh",
+     "value": "玛丽·埃克莱斯"
     }
    ]
   },
@@ -657040,6 +657087,40 @@
      "type": "statement"
     }
    ],
+   "P2889": [
+    {
+     "id": "Q142386064$d1e006e2-4194-f3d2-f4af-b3a012e3f0c2",
+     "mainsnak": {
+      "datatype": "external-id",
+      "datavalue": {
+       "type": "string",
+       "value": "GHYP-JQH"
+      },
+      "hash": "cb755ad6e5e094ecd5d3179f54348e46cad1d159",
+      "property": "P2889",
+      "snaktype": "value"
+     },
+     "qualifiers": {
+      "P1810": [
+       {
+        "datatype": "string",
+        "datavalue": {
+         "type": "string",
+         "value": "Mary Elizabeth Eccles"
+        },
+        "hash": "beb301b8f02cec7d21782d35723856904bda55b5",
+        "property": "P1810",
+        "snaktype": "value"
+       }
+      ]
+     },
+     "qualifiers-order": [
+      "P1810"
+     ],
+     "rank": "normal",
+     "type": "statement"
+    }
+   ],
    "P31": [
     {
      "id": "Q142386064$AC1B6CD5-09D0-416F-9025-992AD1560A66",
@@ -657143,6 +657224,25 @@
       }
      ],
      "type": "statement"
+    },
+    {
+     "id": "Q142386064$77dd529f-419d-1c82-d6b5-b8de44d2e6a5",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142392375",
+        "numeric-id": 142392375
+       }
+      },
+      "hash": "caaef5f8238394be8b8a7929ffaac26b40b9e0dc",
+      "property": "P40",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "type": "statement"
     }
    ],
    "P569": [
@@ -657235,6 +657335,71 @@
       }
      ],
      "type": "statement"
+    },
+    {
+     "id": "Q142386064$d69f1cb5-4c13-3d8b-210f-0f0a9353f10d",
+     "mainsnak": {
+      "datatype": "time",
+      "datavalue": {
+       "type": "time",
+       "value": {
+        "after": 0,
+        "before": 0,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+        "precision": 11,
+        "time": "+1910-10-05T00:00:00Z",
+        "timezone": 0
+       }
+      },
+      "hash": "030e6c6a070cc4912d8e3900a892dd806dff68e5",
+      "property": "P570",
+      "snaktype": "value"
+     },
+     "qualifiers": {
+      "P7452": [
+       {
+        "datatype": "wikibase-item",
+        "datavalue": {
+         "type": "wikibase-entityid",
+         "value": {
+          "entity-type": "item",
+          "id": "Q71536040",
+          "numeric-id": 71536040
+         }
+        },
+        "hash": "f9f842b41f249e5504d48025c7ad6d7b5bfc7496",
+        "property": "P7452",
+        "snaktype": "value"
+       }
+      ]
+     },
+     "qualifiers-order": [
+      "P7452"
+     ],
+     "rank": "preferred",
+     "references": [
+      {
+       "hash": "bcce3fdf609330aa4d05cae41e609270ef286d40",
+       "snaks": {
+        "P2889": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "GHYP-JQH"
+          },
+          "hash": "cb755ad6e5e094ecd5d3179f54348e46cad1d159",
+          "property": "P2889",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2889"
+       ]
+      }
+     ],
+     "type": "statement"
     }
    ]
   },
@@ -657248,27 +657413,27 @@
   "labels": {
    "en": {
     "language": "en",
-    "value": "Mary Eccles"
+    "value": "Mary Elizabeth Eccles"
    },
    "ja": {
     "language": "ja",
-    "value": "メアリー・エックレス"
+    "value": "メアリー・エリザベス・エクルズ"
    },
    "ko": {
     "language": "ko",
-    "value": "마리 에크레스"
+    "value": "메리 엘리자베스 에클스"
    },
    "mul": {
     "language": "mul",
-    "value": "Mary Eccles"
+    "value": "Mary Elizabeth Eccles"
    },
    "zh": {
     "language": "zh",
-    "value": "玛丽·埃克莱斯"
+    "value": "玛丽·伊丽莎白·埃克尔斯"
    }
   },
-  "lastrevid": 2578463640,
-  "modified": "2026-12-06T05:23:24Z",
+  "lastrevid": 2578746491,
+  "modified": "2026-12-07T00:35:40Z",
   "ns": 0,
   "pageid": 136020390,
   "sitelinks": {},
@@ -657458,6 +657623,23 @@
      "qualifiers-order": [
       "P1810"
      ],
+     "rank": "normal",
+     "type": "statement"
+    }
+   ],
+   "P2889": [
+    {
+     "id": "Q142392000$77ec66f7-40fd-63eb-0109-229c4101e3a5",
+     "mainsnak": {
+      "datatype": "external-id",
+      "datavalue": {
+       "type": "string",
+       "value": "LD1S-34H"
+      },
+      "hash": "bba24366213efbfe34551dc9ca583dce7e9bce68",
+      "property": "P2889",
+      "snaktype": "value"
+     },
      "rank": "normal",
      "type": "statement"
     }
@@ -657774,6 +657956,26 @@
        "snaks-order": [
         "P2600"
        ]
+      },
+      {
+       "hash": "3a10c08df56b85ed9dd122426a53f7c42cd2a2a5",
+       "snaks": {
+        "P2889": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "LD1S-34H"
+          },
+          "hash": "bba24366213efbfe34551dc9ca583dce7e9bce68",
+          "property": "P2889",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2889"
+       ]
       }
      ],
      "type": "statement"
@@ -657823,6 +658025,71 @@
       }
      ],
      "type": "statement"
+    },
+    {
+     "id": "Q142392000$0da5eac5-42cf-1c2b-cc4d-61cb51091188",
+     "mainsnak": {
+      "datatype": "time",
+      "datavalue": {
+       "type": "time",
+       "value": {
+        "after": 0,
+        "before": 0,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+        "precision": 11,
+        "time": "+1959-04-25T00:00:00Z",
+        "timezone": 0
+       }
+      },
+      "hash": "b27e5f185dcd5b6cbd162eff7353281284b73877",
+      "property": "P570",
+      "snaktype": "value"
+     },
+     "qualifiers": {
+      "P7452": [
+       {
+        "datatype": "wikibase-item",
+        "datavalue": {
+         "type": "wikibase-entityid",
+         "value": {
+          "entity-type": "item",
+          "id": "Q71536040",
+          "numeric-id": 71536040
+         }
+        },
+        "hash": "f9f842b41f249e5504d48025c7ad6d7b5bfc7496",
+        "property": "P7452",
+        "snaktype": "value"
+       }
+      ]
+     },
+     "qualifiers-order": [
+      "P7452"
+     ],
+     "rank": "preferred",
+     "references": [
+      {
+       "hash": "3a10c08df56b85ed9dd122426a53f7c42cd2a2a5",
+       "snaks": {
+        "P2889": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "LD1S-34H"
+          },
+          "hash": "bba24366213efbfe34551dc9ca583dce7e9bce68",
+          "property": "P2889",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2889"
+       ]
+      }
+     ],
+     "type": "statement"
     }
    ]
   },
@@ -657855,8 +658122,8 @@
     "value": "约翰·普雷斯科特"
    }
   },
-  "lastrevid": 2578464751,
-  "modified": "2026-12-06T05:28:03Z",
+  "lastrevid": 2578759746,
+  "modified": "2026-12-07T02:28:30Z",
   "ns": 0,
   "pageid": 136026254,
   "sitelinks": {},
@@ -658152,6 +658419,46 @@
       }
      ],
      "type": "statement"
+    },
+    {
+     "id": "Q142392384$45569cd0-41d3-36fa-5bcc-4123b96f0569",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142392381",
+        "numeric-id": 142392381
+       }
+      },
+      "hash": "93ba407d9d8f0723afcfa0875043d63343309956",
+      "property": "P3373",
+      "snaktype": "value"
+     },
+     "qualifiers": {
+      "P1039": [
+       {
+        "datatype": "wikibase-item",
+        "datavalue": {
+         "type": "wikibase-entityid",
+         "value": {
+          "entity-type": "item",
+          "id": "Q27965083",
+          "numeric-id": 27965083
+         }
+        },
+        "hash": "30a663bb07b64d3a3c3d4b1db5bdc072a7780066",
+        "property": "P1039",
+        "snaktype": "value"
+       }
+      ]
+     },
+     "qualifiers-order": [
+      "P1039"
+     ],
+     "rank": "normal",
+     "type": "statement"
     }
    ],
    "P3448": [
@@ -658259,6 +658566,28 @@
       "snaktype": "value"
      },
      "rank": "normal",
+     "references": [
+      {
+       "hash": "e8c9be14c0f1ac6cd05a4eb9bc34afb70e371e0a",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000142105151867"
+          },
+          "hash": "f5cdd3b9521b53aecbd79f51b7aecf5044e70554",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600"
+       ]
+      }
+     ],
      "type": "statement"
     }
    ]
@@ -658292,8 +658621,8 @@
     "value": "夏洛特·索菲娅·路易丝·科温塞尔"
    }
   },
-  "lastrevid": 2578465219,
-  "modified": "2026-12-06T05:30:10Z",
+  "lastrevid": 2578716509,
+  "modified": "2026-12-06T22:05:04Z",
   "ns": 0,
   "pageid": 136026763,
   "sitelinks": {},
@@ -658427,6 +658756,23 @@
      "type": "statement"
     }
    ],
+   "P2889": [
+    {
+     "id": "Q142392400$228d6f46-4234-bec3-1f06-0b8b4f817598",
+     "mainsnak": {
+      "datatype": "external-id",
+      "datavalue": {
+       "type": "string",
+       "value": "PJGK-JZ1"
+      },
+      "hash": "265d031400f99a047ae18127eac19ff10e307ba6",
+      "property": "P2889",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "type": "statement"
+    }
+   ],
    "P31": [
     {
      "id": "Q142392400$5250C76D-ADF2-4AFE-BAAC-993B0069016B",
@@ -658502,15 +658848,15 @@
   "labels": {
    "en": {
     "language": "en",
-    "value": "daughter of Stephen Conway"
+    "value": "Julie Anne Conway"
    },
    "ja": {
     "language": "ja",
-    "value": "スティーヴン・コンウェイの娘"
+    "value": "ジュリー・アン・コンウェイ"
    },
    "ko": {
     "language": "ko",
-    "value": "스테펜 콘와이의 딸"
+    "value": "줄리 앤 콘웨이"
    },
    "mul": {
     "language": "mul",
@@ -658518,11 +658864,11 @@
    },
    "zh": {
     "language": "zh",
-    "value": "斯蒂芬·康威之女"
+    "value": "朱莉·安妮·康威"
    }
   },
-  "lastrevid": 2578464478,
-  "modified": "2026-12-06T05:27:00Z",
+  "lastrevid": 2578763545,
+  "modified": "2026-12-07T02:53:27Z",
   "ns": 0,
   "pageid": 136026777,
   "sitelinks": {},
@@ -658733,6 +659079,62 @@
      "type": "statement"
     }
    ],
+   "P40": [
+    {
+     "id": "Q142393104$06EE8B80-29DA-4376-A6EF-61FA728E50CC",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142392380",
+        "numeric-id": 142392380
+       }
+      },
+      "hash": "1e8ca14898f3aebeba1082fa74bf6fe63442724f",
+      "property": "P40",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "9a32dc9d29c99a9d3883e07f928faf60f3b05414",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000124984953854"
+          },
+          "hash": "55336532ec3ceafd40e27d7bccf2d23edbf8f36f",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ],
+        "P2889": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "GC6R-87C"
+          },
+          "hash": "6ab0cfed0739d3125b3bd72fd168083b219861d7",
+          "property": "P2889",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600",
+        "P2889"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
    "P569": [
     {
      "id": "Q142393104$14D2553F-7A5C-4B37-90B3-43BA4A5D6946",
@@ -658885,8 +659287,8 @@
     "value": "伊迪丝·姆凯尔内伊"
    }
   },
-  "lastrevid": 2578462020,
-  "modified": "2026-12-06T05:16:35Z",
+  "lastrevid": 2578786367,
+  "modified": "2026-12-07T06:57:12Z",
   "ns": 0,
   "pageid": 136027570,
   "sitelinks": {},
@@ -658914,6 +659316,49 @@
       "snaktype": "value"
      },
      "rank": "normal",
+     "type": "statement"
+    }
+   ],
+   "P22": [
+    {
+     "id": "Q142393120$4A08FC25-682A-4DF4-A737-10820698687E",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142393214",
+        "numeric-id": 142393214
+       }
+      },
+      "hash": "96d069d9eb19950cef363e2220e8325355485fc8",
+      "property": "P22",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "251125e64df721b5af31db465bf6a215c3125737",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000149533442822"
+          },
+          "hash": "1f9d3c135e977dc0b4a615db0e910981624c4afb",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600"
+       ]
+      }
+     ],
      "type": "statement"
     }
    ],
@@ -658997,6 +659442,30 @@
      "rank": "normal",
      "type": "statement"
     }
+   ],
+   "P569": [
+    {
+     "id": "Q142393120$5492b50e-44ae-5244-43c4-9fbaed16f244",
+     "mainsnak": {
+      "datatype": "time",
+      "datavalue": {
+       "type": "time",
+       "value": {
+        "after": 0,
+        "before": 0,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+        "precision": 9,
+        "time": "+1940-00-00T00:00:00Z",
+        "timezone": 0
+       }
+      },
+      "hash": "f879453ede0a0c3995b2950f369db11349929106",
+      "property": "P569",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "type": "statement"
+    }
    ]
   },
   "descriptions": {
@@ -659009,15 +659478,27 @@
   "labels": {
    "en": {
     "language": "en",
-    "value": "NN"
+    "value": "daughter of Joseph Vincent Blackledge"
+   },
+   "ja": {
+    "language": "ja",
+    "value": "ジョーゼフ・ヴィンセント・ブラクレドゲの娘"
+   },
+   "ko": {
+    "language": "ko",
+    "value": "조세프 빈센트 브라크레드게의 딸"
    },
    "mul": {
     "language": "mul",
-    "value": "NN"
+    "value": "Josephine Mary Blackledge"
+   },
+   "zh": {
+    "language": "zh",
+    "value": "约瑟夫·文森特·布拉克莱德盖之女"
    }
   },
-  "lastrevid": 2578462288,
-  "modified": "2026-12-06T05:17:53Z",
+  "lastrevid": 2578808848,
+  "modified": "2026-12-07T09:00:41Z",
   "ns": 0,
   "pageid": 136027584,
   "sitelinks": {},
@@ -1059694,6 +1060175,27 @@
      "type": "statement"
     }
    ],
+   "P1552": [
+    {
+     "id": "Q641632$cf1d7d01-463f-93fd-f438-d84113716cc0",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142399444",
+        "numeric-id": 142399444
+       }
+      },
+      "hash": "7967b763f273cce89c812c2532f812d2ff72c127",
+      "property": "P1552",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "type": "statement"
+    }
+   ],
    "P1559": [
     {
      "id": "Q641632$e0da2935-486f-161f-d29f-e850f4cf20bd",
@@ -1059901,6 +1060403,27 @@
       "property": "P26",
       "snaktype": "value"
      },
+     "qualifiers": {
+      "P3831": [
+       {
+        "datatype": "wikibase-item",
+        "datavalue": {
+         "type": "wikibase-entityid",
+         "value": {
+          "entity-type": "item",
+          "id": "Q142399409",
+          "numeric-id": 142399409
+         }
+        },
+        "hash": "7381c291747739cb114641712c95a4db57698def",
+        "property": "P3831",
+        "snaktype": "value"
+       }
+      ]
+     },
+     "qualifiers-order": [
+      "P3831"
+     ],
      "rank": "normal",
      "references": [
       {
@@ -1060121,6 +1060644,27 @@
       },
       "hash": "53241971c9837a798bb6c42eef425c4b31ec19ed",
       "property": "P31",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "type": "statement"
+    }
+   ],
+   "P3373": [
+    {
+     "id": "Q641632$9e05f420-43a5-fc5a-8b7a-6f75f550d050",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q236972",
+        "numeric-id": 236972
+       }
+      },
+      "hash": "a83c2e2a40c75ead295f11ce6bf34ae5c4135968",
+      "property": "P3373",
       "snaktype": "value"
      },
      "rank": "normal",
@@ -1060487,7 +1061031,7 @@
    },
    "en": {
     "language": "en",
-    "value": "Legendary figure of Chinese prehistory, the sister and wife of Fuxi and variously described as a divine mother goddess, half-snake demigod, empress and inventor"
+    "value": "legendary figure of Chinese prehistory, the sister and wife of Fuxi and variously described as a divine mother goddess, half-snake demigod, empress and inventor"
    },
    "eo": {
     "language": "eo",
@@ -1060757,8 +1061301,8 @@
     "value": "女媧"
    }
   },
-  "lastrevid": 2554993246,
-  "modified": "2026-10-08T10:51:20Z",
+  "lastrevid": 2578718858,
+  "modified": "2026-12-06T22:14:03Z",
   "ns": 0,
   "pageid": 603713,
   "sitelinks": {
