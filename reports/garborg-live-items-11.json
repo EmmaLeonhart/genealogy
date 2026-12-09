@@ -466810,6 +466810,57 @@
    ]
   },
   "claims": {
+   "P1343": [
+    {
+     "id": "Q141583483$a18e9389-4b0e-fd8f-4dc6-3dbfaf61415b",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q79019465",
+        "numeric-id": 79019465
+       }
+      },
+      "hash": "035f7f8b387324b964e6ad52a1e90baceafd3d3c",
+      "property": "P1343",
+      "snaktype": "value"
+     },
+     "qualifiers": {
+      "P304": [
+       {
+        "datatype": "string",
+        "datavalue": {
+         "type": "string",
+         "value": "101-102"
+        },
+        "hash": "5d911bf8df2bba87af5f92c376c88c7e40517608",
+        "property": "P304",
+        "snaktype": "value"
+       }
+      ],
+      "P433": [
+       {
+        "datatype": "string",
+        "datavalue": {
+         "type": "string",
+         "value": "1982:3"
+        },
+        "hash": "145f0802c060d01442e636a367006dc00c069069",
+        "property": "P433",
+        "snaktype": "value"
+       }
+      ]
+     },
+     "qualifiers-order": [
+      "P433",
+      "P304"
+     ],
+     "rank": "normal",
+     "type": "statement"
+    }
+   ],
    "P21": [
     {
      "id": "Q141583483$38E2ABE7-DBD4-4117-8DC9-AD45A4F22F96",
@@ -466871,26 +466922,6 @@
      ],
      "rank": "normal",
      "references": [
-      {
-       "hash": "b08c5f09839431c13e2fa2f6489bd7b44a51b807",
-       "snaks": {
-        "P2600": [
-         {
-          "datatype": "external-id",
-          "datavalue": {
-           "type": "string",
-           "value": "6000000024874982117"
-          },
-          "hash": "c64d17c8e28ddf3e809286ed27d232b99f8a9fdc",
-          "property": "P2600",
-          "snaktype": "value"
-         }
-        ]
-       },
-       "snaks-order": [
-        "P2600"
-       ]
-      },
       {
        "hash": "85cabb2fea8357ac564f1fd54c4a5945ce845aac",
        "snaks": {
@@ -467041,26 +467072,6 @@
      "rank": "normal",
      "references": [
       {
-       "hash": "b08c5f09839431c13e2fa2f6489bd7b44a51b807",
-       "snaks": {
-        "P2600": [
-         {
-          "datatype": "external-id",
-          "datavalue": {
-           "type": "string",
-           "value": "6000000024874982117"
-          },
-          "hash": "c64d17c8e28ddf3e809286ed27d232b99f8a9fdc",
-          "property": "P2600",
-          "snaktype": "value"
-         }
-        ]
-       },
-       "snaks-order": [
-        "P2600"
-       ]
-      },
-      {
        "hash": "85cabb2fea8357ac564f1fd54c4a5945ce845aac",
        "snaks": {
         "P248": [
@@ -467191,13 +467202,13 @@
        "value": {
         "after": 0,
         "before": 0,
-        "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985786",
         "precision": 9,
         "time": "+1557-00-00T00:00:00Z",
         "timezone": 0
        }
       },
-      "hash": "9cb5ddc57ce795652143332716f2501c99b90e33",
+      "hash": "08c5c358e90626c8f0c75772ab2df2c9a052a721",
       "property": "P570",
       "snaktype": "value"
      },
@@ -467366,8 +467377,8 @@
     "value": "佩尔·尼尔松"
    }
   },
-  "lastrevid": 2579518360,
-  "modified": "2026-12-08T20:43:52Z",
+  "lastrevid": 2579978980,
+  "modified": "2026-12-09T12:45:48Z",
   "ns": 0,
   "pageid": 135141807,
   "sitelinks": {},
@@ -650915,7 +650926,7 @@
    },
    "got": {
     "language": "got",
-    "value": "𐌼𐌰𐍂𐍅 𐍀𐍂𐌴𐍃𐌺𐍉𐍄𐍄"
+    "value": "𐌼𐌰𐍂𐌹 𐍀𐍂𐌴𐍃𐌺𐍉𐍄𐍄"
    },
    "ja": {
     "language": "ja",
@@ -650934,8 +650945,8 @@
     "value": "玛丽·普雷斯科特"
    }
   },
-  "lastrevid": 2579332579,
-  "modified": "2026-12-08T11:12:08Z",
+  "lastrevid": 2579961933,
+  "modified": "2026-12-09T12:10:07Z",
   "ns": 0,
   "pageid": 135987168,
   "sitelinks": {},
@@ -809186,6 +809197,63 @@
        "snaks-order": [
         "P143"
        ]
+      },
+      {
+       "hash": "fef34dfcebace30dbcb9223ca3c0499c78e45be9",
+       "snaks": {
+        "P248": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q1234408",
+            "numeric-id": 1234408
+           }
+          },
+          "hash": "11794bc314be781c9e9782bdf7e254f6ad87f863",
+          "property": "P248",
+          "snaktype": "value"
+         }
+        ],
+        "P701": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "P32516"
+          },
+          "hash": "7a9f5daabe76df8da606435fa76a909d1b749720",
+          "property": "P701",
+          "snaktype": "value"
+         }
+        ],
+        "P813": [
+         {
+          "datatype": "time",
+          "datavalue": {
+           "type": "time",
+           "value": {
+            "after": 0,
+            "before": 0,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+            "precision": 11,
+            "time": "+2026-12-09T00:00:00Z",
+            "timezone": 0
+           }
+          },
+          "hash": "70ee1b8443a4ea2236c69b2b3956601308e2f615",
+          "property": "P813",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P248",
+        "P701",
+        "P813"
+       ]
       }
      ],
      "type": "statement"
@@ -809272,6 +809340,63 @@
        "snaks-order": [
         "P143",
         "P4656"
+       ]
+      },
+      {
+       "hash": "fef34dfcebace30dbcb9223ca3c0499c78e45be9",
+       "snaks": {
+        "P248": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q1234408",
+            "numeric-id": 1234408
+           }
+          },
+          "hash": "11794bc314be781c9e9782bdf7e254f6ad87f863",
+          "property": "P248",
+          "snaktype": "value"
+         }
+        ],
+        "P701": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "P32516"
+          },
+          "hash": "7a9f5daabe76df8da606435fa76a909d1b749720",
+          "property": "P701",
+          "snaktype": "value"
+         }
+        ],
+        "P813": [
+         {
+          "datatype": "time",
+          "datavalue": {
+           "type": "time",
+           "value": {
+            "after": 0,
+            "before": 0,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+            "precision": 11,
+            "time": "+2026-12-09T00:00:00Z",
+            "timezone": 0
+           }
+          },
+          "hash": "70ee1b8443a4ea2236c69b2b3956601308e2f615",
+          "property": "P813",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P248",
+        "P701",
+        "P813"
        ]
       }
      ],
@@ -810193,8 +810318,8 @@
     "value": "孝明天皇"
    }
   },
-  "lastrevid": 2554824076,
-  "modified": "2026-10-08T02:43:38Z",
+  "lastrevid": 2579687667,
+  "modified": "2026-12-09T02:39:57Z",
   "ns": 0,
   "pageid": 288385,
   "sitelinks": {
@@ -834640,6 +834765,10 @@
     "language": "ca",
     "value": "poeta islandès"
    },
+   "de": {
+    "language": "de",
+    "value": "Godentum und Skalde (1173–1208)"
+   },
    "en": {
     "language": "en",
     "value": "Icelandic chieftain and poet"
@@ -834792,8 +834921,8 @@
     "value": "科尔贝因·图马松"
    }
   },
-  "lastrevid": 2571837241,
-  "modified": "2026-11-19T04:57:26Z",
+  "lastrevid": 2579919196,
+  "modified": "2026-12-09T10:33:20Z",
   "ns": 0,
   "pageid": 3314587,
   "sitelinks": {
@@ -940968,6 +941097,20 @@
      "value": "Dagome"
     }
    ],
+   "fa": [
+    {
+     "language": "fa",
+     "value": "میشکو یکم لهستان"
+    },
+    {
+     "language": "fa",
+     "value": "میشکو یکم"
+    },
+    {
+     "language": "fa",
+     "value": "میشکو اول"
+    }
+   ],
    "lt": [
     {
      "language": "lt",
@@ -944999,6 +945142,10 @@
     "language": "es",
     "value": "hijo de Siemomysł, fue el primer príncipe conocido de Polonia"
    },
+   "fa": {
+    "language": "fa",
+    "value": "دوک لهستان از ۹۶۰ تا زمان مرگش بود. او عضوی از دودمان پیاسْت و پسر شیمومیسو و پدر بولسواف یکم بود"
+   },
    "fi": {
     "language": "fi",
     "value": "Puolan ruhtinas"
@@ -945347,8 +945494,8 @@
     "value": "梅什科一世"
    }
   },
-  "lastrevid": 2578881341,
-  "modified": "2026-12-07T12:55:14Z",
+  "lastrevid": 2579971220,
+  "modified": "2026-12-09T12:29:07Z",
   "ns": 0,
   "pageid": 55894,
   "sitelinks": {
@@ -1020226,6 +1020373,10 @@
     "language": "bn",
     "value": "সুইডিশ সংরক্ষণাগারিক"
    },
+   "de": {
+    "language": "de",
+    "value": "schwedischer Archivar (1667–1719)"
+   },
    "en": {
     "language": "en",
     "value": "Swedish archivist"
@@ -1020290,8 +1020441,8 @@
     "value": "伊莱亚斯·帕尔姆斯基奥尔德·埃滕·斯洛特斯"
    }
   },
-  "lastrevid": 2567226715,
-  "modified": "2026-11-09T17:51:00Z",
+  "lastrevid": 2579824121,
+  "modified": "2026-12-09T07:09:35Z",
   "ns": 0,
   "pageid": 5817589,
   "sitelinks": {
@@ -1094702,6 +1094853,10 @@
     {
      "language": "en",
      "value": "Gisela di Verona"
+    },
+    {
+     "language": "en",
+     "value": "Gisela of Verona"
     }
    ]
   },
@@ -1094787,7 +1094942,7 @@
       "property": "P22",
       "snaktype": "value"
      },
-     "rank": "normal",
+     "rank": "deprecated",
      "references": [
       {
        "hash": "3913844e06e055e8cd81608f22bad0e604d89d2d",
@@ -1094834,7 +1094989,7 @@
       "property": "P25",
       "snaktype": "value"
      },
-     "rank": "normal",
+     "rank": "deprecated",
      "references": [
       {
        "hash": "3913844e06e055e8cd81608f22bad0e604d89d2d",
@@ -1094862,6 +1095017,25 @@
       }
      ],
      "type": "statement"
+    },
+    {
+     "id": "Q76300779$f16c8a5a-46ad-8328-a7b2-8466f6ef99d2",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q112299965",
+        "numeric-id": 112299965
+       }
+      },
+      "hash": "cb2a0f43bed37b5c2225d0062eb2cd8f1e895c05",
+      "property": "P25",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "type": "statement"
     }
    ],
    "P26": [
@@ -1094881,7 +1095055,7 @@
       "property": "P26",
       "snaktype": "value"
      },
-     "rank": "normal",
+     "rank": "deprecated",
      "references": [
       {
        "hash": "1709882252c4a8d844f5562336008b237e0b1317",
@@ -1095349,14 +1095523,14 @@
   "descriptions": {
    "en": {
     "language": "en",
-    "value": "Peerage person ID=673256"
+    "value": "mother of Regelinda"
    }
   },
   "id": "Q76300779",
   "labels": {
    "en": {
     "language": "en",
-    "value": "Gisela of Verona"
+    "value": "Gisela"
    },
    "ja": {
     "language": "ja",
@@ -1095379,8 +1095553,8 @@
     "value": "吉塞拉·迪·韦罗纳"
    }
   },
-  "lastrevid": 2561326055,
-  "modified": "2026-10-27T05:10:35Z",
+  "lastrevid": 2579926091,
+  "modified": "2026-12-09T10:51:43Z",
   "ns": 0,
   "pageid": 75789427,
   "sitelinks": {

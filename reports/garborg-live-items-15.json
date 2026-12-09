@@ -307158,6 +307158,183 @@
    ]
   },
   "claims": {
+   "P106": [
+    {
+     "id": "Q141538159$6b22bedb-4a84-36ca-ed0a-01af94613f83",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q42603",
+        "numeric-id": 42603
+       }
+      },
+      "hash": "a4017848cab322016f629390fcd0375a2d3f1bef",
+      "property": "P106",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "2640de0728d3e857de2b268fcbab0e7bd9f4252c",
+       "snaks": {
+        "P248": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q79019465",
+            "numeric-id": 79019465
+           }
+          },
+          "hash": "21d301cc2d9e923bcce2814606ae3454b49cc96c",
+          "property": "P248",
+          "snaktype": "value"
+         }
+        ],
+        "P304": [
+         {
+          "datatype": "string",
+          "datavalue": {
+           "type": "string",
+           "value": "228"
+          },
+          "hash": "845a5284ecb4e6ceec24927f399b032882d5ff26",
+          "property": "P304",
+          "snaktype": "value"
+         }
+        ],
+        "P433": [
+         {
+          "datatype": "string",
+          "datavalue": {
+           "type": "string",
+           "value": "1981:1"
+          },
+          "hash": "1e44f488340d0792e67b5cefa28053b79041f5b6",
+          "property": "P433",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P248",
+        "P304",
+        "P433"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
+   "P1343": [
+    {
+     "id": "Q141538159$9a680c69-46ca-a011-f7d7-8260b35f7468",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q109265170",
+        "numeric-id": 109265170
+       }
+      },
+      "hash": "3be97c396fa4a6ba2711447f4ae7fa849f37b828",
+      "property": "P1343",
+      "snaktype": "value"
+     },
+     "qualifiers": {
+      "P304": [
+       {
+        "datatype": "string",
+        "datavalue": {
+         "type": "string",
+         "value": "373"
+        },
+        "hash": "d4a1743e7ec30b0b7b91570c96e39baf31718901",
+        "property": "P304",
+        "snaktype": "value"
+       }
+      ]
+     },
+     "qualifiers-order": [
+      "P304"
+     ],
+     "rank": "normal",
+     "type": "statement"
+    },
+    {
+     "id": "Q141538159$9addb7af-4b1a-99cb-4a2d-7717a476dc0c",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q79019465",
+        "numeric-id": 79019465
+       }
+      },
+      "hash": "035f7f8b387324b964e6ad52a1e90baceafd3d3c",
+      "property": "P1343",
+      "snaktype": "value"
+     },
+     "qualifiers": {
+      "P304": [
+       {
+        "datatype": "string",
+        "datavalue": {
+         "type": "string",
+         "value": "228-229"
+        },
+        "hash": "d0cb413212f32870b5ccd3a1a74bdb160e2c8f1d",
+        "property": "P304",
+        "snaktype": "value"
+       }
+      ],
+      "P433": [
+       {
+        "datatype": "string",
+        "datavalue": {
+         "type": "string",
+         "value": "1981:1"
+        },
+        "hash": "1e44f488340d0792e67b5cefa28053b79041f5b6",
+        "property": "P433",
+        "snaktype": "value"
+       }
+      ]
+     },
+     "qualifiers-order": [
+      "P433",
+      "P304"
+     ],
+     "rank": "normal",
+     "type": "statement"
+    }
+   ],
+   "P1442": [
+    {
+     "id": "Q141538159$78089662-49df-76de-3ef8-0ae7bc081f2d",
+     "mainsnak": {
+      "datatype": "commonsMedia",
+      "datavalue": {
+       "type": "string",
+       "value": "Gudhems kyrka gravhäll 2542.jpg"
+      },
+      "hash": "3f278e2c5e19fb6f12b4f582742924d8f0369659",
+      "property": "P1442",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "type": "statement"
+    }
+   ],
    "P21": [
     {
      "id": "Q141538159$C181C4BB-B83E-44AE-919D-5FF777BFA8F7",
@@ -307523,13 +307700,25 @@
   "descriptions": {
    "en": {
     "language": "en",
-    "value": "died 27 Jun 1608"
+    "value": "Swedish priest, vicar of Gudhem (died 1608)"
+   },
+   "fi": {
+    "language": "fi",
+    "value": "ruotsalainen pappi, Gudhemin kirkkoherra (k. 1608)"
+   },
+   "sv": {
+    "language": "sv",
+    "value": "svensk präst, kyrkoherde i Gudhem (död 1608)"
    }
   },
   "id": "Q141538159",
   "labels": {
    "en": {
     "language": "en",
+    "value": "Arvidus Petri Bechius"
+   },
+   "fi": {
+    "language": "fi",
     "value": "Arvidus Petri Bechius"
    },
    "ja": {
@@ -307544,13 +307733,17 @@
     "language": "mul",
     "value": "Arvidus Petri Bechius"
    },
+   "sv": {
+    "language": "sv",
+    "value": "Arvidus Petri Bechius"
+   },
    "zh": {
     "language": "zh",
     "value": "阿尔维杜斯·佩特里·贝基乌斯"
    }
   },
-  "lastrevid": 2579559288,
-  "modified": "2026-12-08T22:22:53Z",
+  "lastrevid": 2579969801,
+  "modified": "2026-12-09T12:25:49Z",
   "ns": 0,
   "pageid": 135097936,
   "sitelinks": {},
@@ -642329,7 +642522,7 @@
    },
    "got": {
     "language": "got",
-    "value": "𐌷𐌴𐌽𐍂𐍅 𐌼𐍉𐍉𐌽"
+    "value": "𐌷𐌴𐌽𐍂𐌹 𐌼𐍉𐍉𐌽"
    },
    "ja": {
     "language": "ja",
@@ -642348,8 +642541,8 @@
     "value": "亨利·穆恩"
    }
   },
-  "lastrevid": 2578435285,
-  "modified": "2026-12-06T03:11:56Z",
+  "lastrevid": 2579961794,
+  "modified": "2026-12-09T12:09:44Z",
   "ns": 0,
   "pageid": 135972105,
   "sitelinks": {},
@@ -644149,6 +644342,10 @@
     "language": "en",
     "value": "Janet Louise Counsell"
    },
+   "got": {
+    "language": "got",
+    "value": "𐌳𐌾𐌰𐌽𐌴𐍄 𐌻𐍉𐌿𐌹𐍃𐌴 𐍅𐌰𐍂𐌱𐍂𐌹𐌺𐌺"
+   },
    "ja": {
     "language": "ja",
     "value": "ジャネット・ルイーズ・コウンセル"
@@ -644166,8 +644363,8 @@
     "value": "珍妮特·路易丝·科温塞尔"
    }
   },
-  "lastrevid": 2579332798,
-  "modified": "2026-12-08T11:12:24Z",
+  "lastrevid": 2579967720,
+  "modified": "2026-12-09T12:22:03Z",
   "ns": 0,
   "pageid": 136020389,
   "sitelinks": {},
@@ -798940,6 +799137,10 @@
     "language": "dag",
     "value": "United Kingdom siyaasa nira ŋun nyɛ doo"
    },
+   "de": {
+    "language": "de",
+    "value": "Politiker (1540–1614)"
+   },
    "en": {
     "language": "en",
     "value": "English aristocrat and courtier (1540-1614)"
@@ -799108,8 +799309,8 @@
     "value": "亨利·霍華德，第一代諾鹹頓伯爵"
    }
   },
-  "lastrevid": 2565499319,
-  "modified": "2026-11-06T17:33:38Z",
+  "lastrevid": 2579886870,
+  "modified": "2026-12-09T09:20:33Z",
   "ns": 0,
   "pageid": 2596096,
   "sitelinks": {
@@ -808977,6 +809178,23 @@
      "type": "statement"
     }
    ],
+   "P535": [
+    {
+     "id": "Q296863$5e323108-400c-8128-c555-9023149aa7aa",
+     "mainsnak": {
+      "datatype": "external-id",
+      "datavalue": {
+       "type": "string",
+       "value": "65901533"
+      },
+      "hash": "5e540a86d88e11f1056256d46c9942a9bdda4e6b",
+      "property": "P535",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "type": "statement"
+    }
+   ],
    "P569": [
     {
      "id": "Q296863$C50708CB-D616-464C-AEF9-40A606C2F3D9",
@@ -810174,8 +810392,8 @@
     "value": "斐迪南一世"
    }
   },
-  "lastrevid": 2565556996,
-  "modified": "2026-11-06T19:44:52Z",
+  "lastrevid": 2579584697,
+  "modified": "2026-12-08T23:21:28Z",
   "ns": 0,
   "pageid": 286434,
   "sitelinks": {
@@ -897084,6 +897302,10 @@
     "language": "da",
     "value": "italiensk politiker"
    },
+   "de": {
+    "language": "de",
+    "value": "Politiker (1440–1501)"
+   },
    "en": {
     "language": "en",
     "value": "Italian noble and politician (1440-1501)"
@@ -897228,8 +897450,8 @@
     "value": "Giovanni Tommaso Moncada"
    }
   },
-  "lastrevid": 2572537992,
-  "modified": "2026-11-20T09:34:40Z",
+  "lastrevid": 2579937320,
+  "modified": "2026-12-09T11:16:13Z",
   "ns": 0,
   "pageid": 3593020,
   "sitelinks": {
@@ -910517,8 +910739,8 @@
     "value": "Эберхард I"
    }
   },
-  "lastrevid": 2552789452,
-  "modified": "2026-10-03T22:22:14Z",
+  "lastrevid": 2579918779,
+  "modified": "2026-12-09T10:32:23Z",
   "ns": 0,
   "pageid": 45390044,
   "sitelinks": {
@@ -910526,13 +910748,6 @@
     "badges": [],
     "site": "bgwiki",
     "title": "Еберхард I (Цюрихгау)"
-   },
-   "frwiki": {
-    "badges": [
-     "Q70893996"
-    ],
-    "site": "frwiki",
-    "title": "Eberhard (867-899)"
    }
   },
   "title": "Q44191455",
@@ -947096,6 +947311,10 @@
     "language": "bn",
     "value": "সুয়েডীয় শিক্ষাবিদ"
    },
+   "de": {
+    "language": "de",
+    "value": "schwedische Gewerkschaftsfunktionärin und Erzieherin (1908–1990)"
+   },
    "en": {
     "language": "en",
     "value": "Swedish educator"
@@ -947184,8 +947403,8 @@
     "value": "Stina Sandels"
    }
   },
-  "lastrevid": 2574554063,
-  "modified": "2026-11-24T20:26:40Z",
+  "lastrevid": 2579722871,
+  "modified": "2026-12-09T04:01:39Z",
   "ns": 0,
   "pageid": 4757487,
   "sitelinks": {
@@ -952056,6 +952275,23 @@
      "type": "statement"
     }
    ],
+   "P535": [
+    {
+     "id": "Q53455$0c4cc458-4a9a-772f-bf65-2af5e9946ffb",
+     "mainsnak": {
+      "datatype": "external-id",
+      "datavalue": {
+       "type": "string",
+       "value": "66508886"
+      },
+      "hash": "65cef81adb4e911e14e3969656eb87c65af9231e",
+      "property": "P535",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "type": "statement"
+    }
+   ],
    "P569": [
     {
      "id": "q53455$12B6CCA8-39B7-45AF-9DC7-4E87CE0A6F4A",
@@ -953252,8 +953488,8 @@
     "value": "卡齊米日一世"
    }
   },
-  "lastrevid": 2571593113,
-  "modified": "2026-11-18T18:06:56Z",
+  "lastrevid": 2579604759,
+  "modified": "2026-12-08T23:56:12Z",
   "ns": 0,
   "pageid": 55917,
   "sitelinks": {
@@ -994877,6 +995113,10 @@
     "language": "ca",
     "value": "astrònom suec"
    },
+   "de": {
+    "language": "de",
+    "value": "schwedischer Astronom (1660–1718)"
+   },
    "en": {
     "language": "en",
     "value": "Swedish astronomer"
@@ -995033,8 +995273,8 @@
     "value": "Petrus Elvius"
    }
   },
-  "lastrevid": 2567199022,
-  "modified": "2026-11-09T16:28:50Z",
+  "lastrevid": 2579794031,
+  "modified": "2026-12-09T06:21:44Z",
   "ns": 0,
   "pageid": 5475043,
   "sitelinks": {
@@ -1002950,6 +1003190,10 @@
     "language": "bn",
     "value": "সুইডিশ রাজনীতিবিদ, সরকারি কর্মকর্তা, কাউন্টির গভর্নর ও লর্ড মার্শাল"
    },
+   "de": {
+    "language": "de",
+    "value": "schwedischer Beamter (1653–1706)"
+   },
    "en": {
     "language": "en",
     "value": "Swedish politician, civil servant, county governor and lord marshal"
@@ -1003046,8 +1003290,8 @@
     "value": "Nils Gripenhielm"
    }
   },
-  "lastrevid": 2549517120,
-  "modified": "2026-09-26T04:55:11Z",
+  "lastrevid": 2579799162,
+  "modified": "2026-12-09T06:30:40Z",
   "ns": 0,
   "pageid": 5542811,
   "sitelinks": {
@@ -1012085,6 +1012329,23 @@
      "type": "statement"
     }
    ],
+   "P6677": [
+    {
+     "id": "Q5802511$856FFD2D-FB86-48D5-B078-4671B97D402F",
+     "mainsnak": {
+      "datatype": "external-id",
+      "datavalue": {
+       "type": "string",
+       "value": "309796"
+      },
+      "hash": "3658383ebab1242c56b5a03fbfd9bf1734acf3fb",
+      "property": "P6677",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "type": "statement"
+    }
+   ],
    "P6821": [
     {
      "id": "Q5802511$45b14748-4e86-3da8-548b-94dc1db99820",
@@ -1012460,8 +1012721,8 @@
     "value": "Johan Hermansson"
    }
   },
-  "lastrevid": 2568033591,
-  "modified": "2026-11-11T18:14:28Z",
+  "lastrevid": 2579816378,
+  "modified": "2026-12-09T06:58:18Z",
   "ns": 0,
   "pageid": 5572125,
   "sitelinks": {
@@ -1034976,6 +1035237,10 @@
     "language": "bn",
     "value": "সুইডিশ সামরিক কর্মকর্তা ও সরকারি কর্মকর্তা"
    },
+   "de": {
+    "language": "de",
+    "value": "schwedischer Militärangehöriger (1788–1857)"
+   },
    "en": {
     "language": "en",
     "value": "Swedish military officer and civil servant"
@@ -1035052,8 +1035317,8 @@
     "value": "Carl Henrik Gyllenhaal"
    }
   },
-  "lastrevid": 2562963851,
-  "modified": "2026-10-31T11:01:55Z",
+  "lastrevid": 2579806874,
+  "modified": "2026-12-09T06:41:17Z",
   "ns": 0,
   "pageid": 5636759,
   "sitelinks": {
@@ -1111526,7 +1111791,7 @@
       "property": "P26",
       "snaktype": "value"
      },
-     "rank": "normal",
+     "rank": "deprecated",
      "references": [
       {
        "hash": "69a146e1465ba7a51595589604d362e48973ed02",
@@ -1112389,8 +1112654,8 @@
     "value": "Gersende av Maine"
    }
   },
-  "lastrevid": 2552109524,
-  "modified": "2026-10-02T09:59:38Z",
+  "lastrevid": 2579900837,
+  "modified": "2026-12-09T09:54:05Z",
   "ns": 0,
   "pageid": 7274156,
   "sitelinks": {
@@ -1154955,117 +1155220,6 @@
       }
      ],
      "type": "statement"
-    },
-    {
-     "id": "Q919247$72188772-CCE2-4CE8-A898-767397C5367B",
-     "mainsnak": {
-      "datatype": "wikibase-item",
-      "datavalue": {
-       "type": "wikibase-entityid",
-       "value": {
-        "entity-type": "item",
-        "id": "Q284400",
-        "numeric-id": 284400
-       }
-      },
-      "hash": "ae56915a54fcd701847562cfcd3dcff95e3d083c",
-      "property": "P26",
-      "snaktype": "value"
-     },
-     "qualifiers": {
-      "P2842": [
-       {
-        "datatype": "wikibase-item",
-        "datavalue": {
-         "type": "wikibase-entityid",
-         "value": {
-          "entity-type": "item",
-          "id": "Q142",
-          "numeric-id": 142
-         }
-        },
-        "hash": "5bc111db9b0cc67ff71d3d3c5ecc370026fcd1d2",
-        "property": "P2842",
-        "snaktype": "value"
-       }
-      ],
-      "P6375": [
-       {
-        "datatype": "monolingualtext",
-        "datavalue": {
-         "type": "monolingualtext",
-         "value": {
-          "language": "und",
-          "text": "France"
-         }
-        },
-        "hash": "c42c39084e7c4c35c10773c20be8dedb4524eea1",
-        "property": "P6375",
-        "snaktype": "value"
-       }
-      ]
-     },
-     "qualifiers-order": [
-      "P2842",
-      "P6375"
-     ],
-     "rank": "normal",
-     "references": [
-      {
-       "hash": "8a1c30526f5289c860cb9ef64544916ebdea8045",
-       "snaks": {
-        "P2600": [
-         {
-          "datatype": "external-id",
-          "datavalue": {
-           "type": "string",
-           "value": "6000000003495348447"
-          },
-          "hash": "62faf2a313dd9cab75da086347e70cd1059a6307",
-          "property": "P2600",
-          "snaktype": "value"
-         }
-        ]
-       },
-       "snaks-order": [
-        "P2600"
-       ]
-      },
-      {
-       "hash": "7eff161ff5f829eb3c23243d9705e33c51a5cb5f",
-       "snaks": {
-        "P2600": [
-         {
-          "datatype": "external-id",
-          "datavalue": {
-           "type": "string",
-           "value": "6000000003495348447"
-          },
-          "hash": "62faf2a313dd9cab75da086347e70cd1059a6307",
-          "property": "P2600",
-          "snaktype": "value"
-         }
-        ],
-        "P2889": [
-         {
-          "datatype": "external-id",
-          "datavalue": {
-           "type": "string",
-           "value": "LDSH-HB3"
-          },
-          "hash": "4c5e05e6e2974214dd2888876629172a17175b29",
-          "property": "P2889",
-          "snaktype": "value"
-         }
-        ]
-       },
-       "snaks-order": [
-        "P2600",
-        "P2889"
-       ]
-      }
-     ],
-     "type": "statement"
     }
    ],
    "P2600": [
@@ -1155508,7 +1155662,7 @@
       "property": "P40",
       "snaktype": "value"
      },
-     "rank": "normal",
+     "rank": "deprecated",
      "references": [
       {
        "hash": "3913844e06e055e8cd81608f22bad0e604d89d2d",
@@ -1155553,7 +1155707,7 @@
       "property": "P40",
       "snaktype": "value"
      },
-     "rank": "normal",
+     "rank": "deprecated",
      "references": [
       {
        "hash": "3913844e06e055e8cd81608f22bad0e604d89d2d",
@@ -1155598,7 +1155752,7 @@
       "property": "P40",
       "snaktype": "value"
      },
-     "rank": "normal",
+     "rank": "deprecated",
      "type": "statement"
     },
     {
@@ -1155617,7 +1155771,7 @@
       "property": "P40",
       "snaktype": "value"
      },
-     "rank": "normal",
+     "rank": "deprecated",
      "references": [
       {
        "hash": "d1a37d6d9e8dca5775cc8f809a22dd0ef0b26ecd",
@@ -1155640,6 +1155794,25 @@
        ]
       }
      ],
+     "type": "statement"
+    },
+    {
+     "id": "Q919247$30be33ec-4fab-43ac-f275-6999803623a0",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q112299965",
+        "numeric-id": 112299965
+       }
+      },
+      "hash": "e24952210ba06c523d1c355e22baed1f1b683f96",
+      "property": "P40",
+      "snaktype": "value"
+     },
+     "rank": "normal",
      "type": "statement"
     }
    ],
@@ -1156770,8 +1156943,8 @@
     "value": "艾伯哈特"
    }
   },
-  "lastrevid": 2575055956,
-  "modified": "2026-11-26T06:51:29Z",
+  "lastrevid": 2579925208,
+  "modified": "2026-12-09T10:49:13Z",
   "ns": 0,
   "pageid": 869674,
   "sitelinks": {

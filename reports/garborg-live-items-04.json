@@ -465594,13 +465594,13 @@
        "value": {
         "after": 0,
         "before": 0,
-        "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985786",
         "precision": 9,
         "time": "+1510-00-00T00:00:00Z",
         "timezone": 0
        }
       },
-      "hash": "6d4a99c7271fd7d19ea07d98d465fc6521137a52",
+      "hash": "72bcc44c4938786ee0338cd879da3e5127b19171",
       "property": "P569",
       "snaktype": "value"
      },
@@ -465661,36 +465661,90 @@
        "value": {
         "after": 0,
         "before": 0,
-        "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985786",
         "precision": 9,
         "time": "+1537-00-00T00:00:00Z",
         "timezone": 0
        }
       },
-      "hash": "e85d04a192029bbdf71fd85b7c6caac92caaf42b",
+      "hash": "e7229065ea8cd741d3264abc0ebec6b1a3af2bf9",
       "property": "P570",
       "snaktype": "value"
      },
+     "qualifiers": {
+      "P1326": [
+       {
+        "datatype": "time",
+        "datavalue": {
+         "type": "time",
+         "value": {
+          "after": 0,
+          "before": 0,
+          "calendarmodel": "http://www.wikidata.org/entity/Q1985786",
+          "precision": 9,
+          "time": "+1537-00-00T00:00:00Z",
+          "timezone": 0
+         }
+        },
+        "hash": "c858d0c6e7085f838b2c862d5433f95c9e4f17c3",
+        "property": "P1326",
+        "snaktype": "value"
+       }
+      ]
+     },
+     "qualifiers-order": [
+      "P1326"
+     ],
      "rank": "normal",
      "references": [
       {
-       "hash": "ab47d106e8a3591878471258daccb64e44a0e254",
+       "hash": "85cabb2fea8357ac564f1fd54c4a5945ce845aac",
        "snaks": {
-        "P2600": [
+        "P248": [
          {
-          "datatype": "external-id",
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q79019465",
+            "numeric-id": 79019465
+           }
+          },
+          "hash": "21d301cc2d9e923bcce2814606ae3454b49cc96c",
+          "property": "P248",
+          "snaktype": "value"
+         }
+        ],
+        "P304": [
+         {
+          "datatype": "string",
           "datavalue": {
            "type": "string",
-           "value": "6000000024875082859"
+           "value": "102"
           },
-          "hash": "ba1a297b928dbd35dd3a0c18159e7393419ccefc",
-          "property": "P2600",
+          "hash": "d6be8060930f47acaf7fff3cb29646cceeeddfa4",
+          "property": "P304",
+          "snaktype": "value"
+         }
+        ],
+        "P433": [
+         {
+          "datatype": "string",
+          "datavalue": {
+           "type": "string",
+           "value": "1982:3"
+          },
+          "hash": "145f0802c060d01442e636a367006dc00c069069",
+          "property": "P433",
           "snaktype": "value"
          }
         ]
        },
        "snaks-order": [
-        "P2600"
+        "P248",
+        "P433",
+        "P304"
        ]
       }
      ],
@@ -465744,8 +465798,8 @@
     "value": "伊夫瓦尔·因瓦尔松之女"
    }
   },
-  "lastrevid": 2554813259,
-  "modified": "2026-10-08T02:09:12Z",
+  "lastrevid": 2579981924,
+  "modified": "2026-12-09T12:52:55Z",
   "ns": 0,
   "pageid": 135141741,
   "sitelinks": {},
@@ -607104,14 +607158,7 @@
   "type": "item"
  },
  "Q141651140": {
-  "aliases": {
-   "mul": [
-    {
-     "language": "mul",
-     "value": "Gerhard Von Egisheim-Dagsburg"
-    }
-   ]
-  },
+  "aliases": {},
   "claims": {
    "P21": [
     {
@@ -607437,17 +607484,13 @@
     "language": "ko",
     "value": "게르하르드 본 에기세임닥스부륵"
    },
-   "mul": {
-    "language": "mul",
-    "value": "Gerhard von Egisheim-Dagsburg"
-   },
    "zh": {
     "language": "zh",
     "value": "格哈德·翁·埃吉斯赫伊姆达格斯布尔格"
    }
   },
-  "lastrevid": 2553850885,
-  "modified": "2026-10-06T09:36:41Z",
+  "lastrevid": 2579958182,
+  "modified": "2026-12-09T12:01:05Z",
   "ns": 0,
   "pageid": 135226763,
   "sitelinks": {},
@@ -652283,6 +652326,27 @@
  "Q142402004": {
   "aliases": {},
   "claims": {
+   "P21": [
+    {
+     "id": "Q142402004$0f0b56fc-48b6-0789-fc4c-5d6a2319c368",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q6581097",
+        "numeric-id": 6581097
+       }
+      },
+      "hash": "85ad4b1c7348f7a5aac521135040d74e91fb5939",
+      "property": "P21",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "type": "statement"
+    }
+   ],
    "P26": [
     {
      "id": "Q142402004$C7CBE25C-01C3-45F3-9D8A-2334672A31D4",
@@ -652394,8 +652458,8 @@
     "value": "詹姆斯·马萨姆"
    }
   },
-  "lastrevid": 2579331538,
-  "modified": "2026-12-08T11:11:23Z",
+  "lastrevid": 2579583878,
+  "modified": "2026-12-08T23:18:37Z",
   "ns": 0,
   "pageid": 136036423,
   "sitelinks": {},
@@ -954181,6 +954245,10 @@
     "language": "bn",
     "value": "সুইডিশ ব্যারন ও সরকারি কর্মকর্তা"
    },
+   "de": {
+    "language": "de",
+    "value": "schwedischer Beamter (1661–1741)"
+   },
    "en": {
     "language": "en",
     "value": "Swedish baron and civil servant"
@@ -954229,8 +954297,8 @@
     "value": "Germund Cederhielm"
    }
   },
-  "lastrevid": 2574683164,
-  "modified": "2026-11-25T03:43:14Z",
+  "lastrevid": 2579783513,
+  "modified": "2026-12-09T06:03:31Z",
   "ns": 0,
   "pageid": 5366430,
   "sitelinks": {
@@ -971293,6 +971361,10 @@
     "language": "ast",
     "value": "funcionariu suecu (1665–1733)"
    },
+   "de": {
+    "language": "de",
+    "value": "schwedischer Generalstaatsanwalt und Politiker (1665–1733)"
+   },
    "sv": {
     "language": "sv",
     "value": "en svensk ämbetsman och justitiekansler"
@@ -971361,8 +971433,8 @@
     "value": "Thomas Fehman"
    }
   },
-  "lastrevid": 2571682038,
-  "modified": "2026-11-18T21:55:39Z",
+  "lastrevid": 2579795823,
+  "modified": "2026-12-09T06:25:06Z",
   "ns": 0,
   "pageid": 5493179,
   "sitelinks": {
@@ -983337,6 +983409,10 @@
     "language": "ast",
     "value": "funcionariu suecu (1671–1738)"
    },
+   "de": {
+    "language": "de",
+    "value": "schwedischer Beamter (1671–1738)"
+   },
    "en": {
     "language": "en",
     "value": "Swedish noble"
@@ -983365,8 +983441,8 @@
     "value": "塞缪尔·希尔滕·翁·希尔特恩"
    }
   },
-  "lastrevid": 2574612844,
-  "modified": "2026-11-24T23:40:16Z",
+  "lastrevid": 2579802410,
+  "modified": "2026-12-09T06:35:27Z",
   "ns": 0,
   "pageid": 5587794,
   "sitelinks": {
@@ -1018533,6 +1018609,10 @@
     "language": "bn",
     "value": "সুইডিশ আইনজ্ঞ ও কাউন্টির গভর্নর"
    },
+   "de": {
+    "language": "de",
+    "value": "schwedischer Jurist und Beamter (1728–1783)"
+   },
    "en": {
     "language": "en",
     "value": "Swedish jurist and county governor"
@@ -1018597,8 +1018677,8 @@
     "value": "Olof von Nackreij"
    }
   },
-  "lastrevid": 2575230901,
-  "modified": "2026-11-26T19:29:22Z",
+  "lastrevid": 2579822325,
+  "modified": "2026-12-09T07:05:08Z",
   "ns": 0,
   "pageid": 5781406,
   "sitelinks": {

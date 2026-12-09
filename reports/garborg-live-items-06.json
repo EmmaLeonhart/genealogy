@@ -94089,7 +94089,102 @@
       "property": "P8313",
       "snaktype": "value"
      },
+     "qualifiers": {
+      "P2241": [
+       {
+        "datatype": "wikibase-item",
+        "datavalue": {
+         "type": "wikibase-entityid",
+         "value": {
+          "entity-type": "item",
+          "id": "Q45403344",
+          "numeric-id": 45403344
+         }
+        },
+        "hash": "74bd46d0bbe97d05804856f1f73b6a7480c68cec",
+        "property": "P2241",
+        "snaktype": "value"
+       }
+      ]
+     },
+     "qualifiers-order": [
+      "P2241"
+     ],
+     "rank": "deprecated",
+     "type": "statement"
+    },
+    {
+     "id": "Q137814$11CD4BFE-0500-4284-90E7-A5E8A9CEE3D9",
+     "mainsnak": {
+      "datatype": "external-id",
+      "datavalue": {
+       "type": "string",
+       "value": "James_5."
+      },
+      "hash": "ff130d83ff5cba977a18e5d7d9b47ace5d240cda",
+      "property": "P8313",
+      "snaktype": "value"
+     },
      "rank": "normal",
+     "references": [
+      {
+       "hash": "f145b058e8b577ab622860c485c8c1084b895f7b",
+       "snaks": {
+        "P248": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q136450325",
+            "numeric-id": 136450325
+           }
+          },
+          "hash": "69299389a9d996309dfd0fc9baab81dcff51212f",
+          "property": "P248",
+          "snaktype": "value"
+         }
+        ],
+        "P813": [
+         {
+          "datatype": "time",
+          "datavalue": {
+           "type": "time",
+           "value": {
+            "after": 0,
+            "before": 0,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+            "precision": 11,
+            "time": "+2026-12-08T00:00:00Z",
+            "timezone": 0
+           }
+          },
+          "hash": "d69e439ee2a7dddc2fce92a92b9d9d6559646c91",
+          "property": "P813",
+          "snaktype": "value"
+         }
+        ],
+        "P8313": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "James_5."
+          },
+          "hash": "ff130d83ff5cba977a18e5d7d9b47ace5d240cda",
+          "property": "P8313",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P248",
+        "P8313",
+        "P813"
+       ]
+      }
+     ],
      "type": "statement"
     }
    ],
@@ -94933,8 +95028,8 @@
     "value": "詹姆斯五世"
    }
   },
-  "lastrevid": 2567830110,
-  "modified": "2026-11-11T05:06:36Z",
+  "lastrevid": 2579575811,
+  "modified": "2026-12-08T23:07:44Z",
   "ns": 0,
   "pageid": 139547,
   "sitelinks": {
@@ -98382,6 +98477,10 @@
   "descriptions": {},
   "id": "Q140568870",
   "labels": {
+   "el": {
+    "language": "el",
+    "value": "Έμμα Λέονχαρτ"
+   },
    "en": {
     "language": "en",
     "value": "Emma Leonhart"
@@ -98406,13 +98505,21 @@
     "language": "mul",
     "value": "Emma Leonhart"
    },
+   "ru": {
+    "language": "ru",
+    "value": "Эмма Леонхарт"
+   },
+   "uk": {
+    "language": "uk",
+    "value": "Емма Леонгарт"
+   },
    "zh": {
     "language": "zh",
     "value": "李命玥"
    }
   },
-  "lastrevid": 2579331262,
-  "modified": "2026-12-08T11:11:15Z",
+  "lastrevid": 2579965310,
+  "modified": "2026-12-09T12:17:43Z",
   "ns": 0,
   "pageid": 134004965,
   "sitelinks": {},
@@ -627691,6 +627798,10 @@
     "language": "en",
     "value": "Seán Frederick Taylor"
    },
+   "got": {
+    "language": "got",
+    "value": "𐍃𐌴𐌰𐌽 𐍆𐍂𐌴𐌳𐌴𐍂𐌹𐌺𐌺 𐍄𐌰𐌹𐌻𐍉𐍂"
+   },
    "ja": {
     "language": "ja",
     "value": "セアン・フレデリック・テイラー"
@@ -627708,8 +627819,8 @@
     "value": "塞安·弗雷德里克·泰勒"
    }
   },
-  "lastrevid": 2579332307,
-  "modified": "2026-12-08T11:11:53Z",
+  "lastrevid": 2579962703,
+  "modified": "2026-12-09T12:11:59Z",
   "ns": 0,
   "pageid": 136026229,
   "sitelinks": {},
@@ -719520,6 +719631,10 @@
     "language": "cs",
     "value": "Šlechtična narozená ve Finsku, provdaná v Rusku."
    },
+   "de": {
+    "language": "de",
+    "value": "Philanthropin und Hofdame (1808–1902)"
+   },
    "en": {
     "language": "en",
     "value": "Finnish-Swedish philanthropist (1808–1902)"
@@ -719648,8 +719763,8 @@
     "value": "欧若拉·卡拉姆津"
    }
   },
-  "lastrevid": 2574703961,
-  "modified": "2026-11-25T05:00:21Z",
+  "lastrevid": 2579879919,
+  "modified": "2026-12-09T09:02:52Z",
   "ns": 0,
   "pageid": 2387224,
   "sitelinks": {
@@ -892478,6 +892593,10 @@
     "language": "ca",
     "value": "militar finlandès"
    },
+   "de": {
+    "language": "de",
+    "value": "schwedischer Militärangehöriger (1724–1792)"
+   },
    "en": {
     "language": "en",
     "value": "Swedish military and county governor (1724-1792)"
@@ -892578,8 +892697,8 @@
     "value": "Carl Gustaf Armfeldt den yngre"
    }
   },
-  "lastrevid": 2572440391,
-  "modified": "2026-11-20T04:53:43Z",
+  "lastrevid": 2579764646,
+  "modified": "2026-12-09T05:26:59Z",
   "ns": 0,
   "pageid": 5176370,
   "sitelinks": {
@@ -917574,6 +917693,10 @@
    ]
   },
   "descriptions": {
+   "de": {
+    "language": "de",
+    "value": "schwedischer Arzt (1721–1767)"
+   },
    "en": {
     "language": "en",
     "value": "21 Jul 1721 - 24 Mar 1767"
@@ -917638,8 +917761,8 @@
     "value": "Samuel Aurivillius"
    }
   },
-  "lastrevid": 2564354357,
-  "modified": "2026-11-03T14:28:41Z",
+  "lastrevid": 2579781395,
+  "modified": "2026-12-09T05:57:10Z",
   "ns": 0,
   "pageid": 5323014,
   "sitelinks": {
@@ -943766,6 +943889,10 @@
     "language": "ca",
     "value": "militar suec"
    },
+   "de": {
+    "language": "de",
+    "value": "schwedischer Militärangehöriger (1726–1793)"
+   },
    "en": {
     "language": "en",
     "value": "Swedish military personnel"
@@ -943902,8 +944029,8 @@
     "value": "Johan von Hermansson"
    }
   },
-  "lastrevid": 2564359919,
-  "modified": "2026-11-03T14:46:35Z",
+  "lastrevid": 2579801192,
+  "modified": "2026-12-09T06:33:45Z",
   "ns": 0,
   "pageid": 5572131,
   "sitelinks": {
@@ -964566,6 +964693,10 @@
     "language": "ca",
     "value": "militar suec"
    },
+   "de": {
+    "language": "de",
+    "value": "schwedischer Militärangehöriger (1767–1843)"
+   },
    "en": {
     "language": "en",
     "value": "Swedish military personnel (1767-1843)"
@@ -964674,8 +964805,8 @@
     "value": "Carl Henric Posse"
    }
   },
-  "lastrevid": 2553842947,
-  "modified": "2026-10-06T09:20:07Z",
+  "lastrevid": 2579825693,
+  "modified": "2026-12-09T07:13:23Z",
   "ns": 0,
   "pageid": 5840585,
   "sitelinks": {
@@ -969261,6 +969392,10 @@
    ]
   },
   "descriptions": {
+   "de": {
+    "language": "de",
+    "value": "schwedischer Geschäftsmann (1759–1831)"
+   },
    "en": {
     "language": "en",
     "value": "10 Mar 1759 Eskilstuna - 3 May 1831"
@@ -969325,8 +969460,8 @@
     "value": "比格尔·弗雷德里克·罗托夫"
    }
   },
-  "lastrevid": 2575109669,
-  "modified": "2026-11-26T10:19:09Z",
+  "lastrevid": 2579831261,
+  "modified": "2026-12-09T07:21:30Z",
   "ns": 0,
   "pageid": 5870321,
   "sitelinks": {
@@ -971603,6 +971738,63 @@
         "P227",
         "P813"
        ]
+      },
+      {
+       "hash": "5894510eb442a41dfb14f470dd8861e481c89071",
+       "snaks": {
+        "P248": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q1202222",
+            "numeric-id": 1202222
+           }
+          },
+          "hash": "feb50d85f98ce31b4fa9fda26cd9b5433763580f",
+          "property": "P248",
+          "snaktype": "value"
+         }
+        ],
+        "P7902": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "118502883"
+          },
+          "hash": "43d1addd25fcfcde2ed395cf47552257e890d1e0",
+          "property": "P7902",
+          "snaktype": "value"
+         }
+        ],
+        "P813": [
+         {
+          "datatype": "time",
+          "datavalue": {
+           "type": "time",
+           "value": {
+            "after": 0,
+            "before": 0,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+            "precision": 11,
+            "time": "+2026-12-09T00:00:00Z",
+            "timezone": 0
+           }
+          },
+          "hash": "70ee1b8443a4ea2236c69b2b3956601308e2f615",
+          "property": "P813",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P248",
+        "P7902",
+        "P813"
+       ]
       }
      ],
      "type": "statement"
@@ -973541,6 +973733,63 @@
        "snaks-order": [
         "P143"
        ]
+      },
+      {
+       "hash": "5894510eb442a41dfb14f470dd8861e481c89071",
+       "snaks": {
+        "P248": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q1202222",
+            "numeric-id": 1202222
+           }
+          },
+          "hash": "feb50d85f98ce31b4fa9fda26cd9b5433763580f",
+          "property": "P248",
+          "snaktype": "value"
+         }
+        ],
+        "P7902": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "118502883"
+          },
+          "hash": "43d1addd25fcfcde2ed395cf47552257e890d1e0",
+          "property": "P7902",
+          "snaktype": "value"
+         }
+        ],
+        "P813": [
+         {
+          "datatype": "time",
+          "datavalue": {
+           "type": "time",
+           "value": {
+            "after": 0,
+            "before": 0,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+            "precision": 11,
+            "time": "+2026-12-09T00:00:00Z",
+            "timezone": 0
+           }
+          },
+          "hash": "70ee1b8443a4ea2236c69b2b3956601308e2f615",
+          "property": "P813",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P248",
+        "P7902",
+        "P813"
+       ]
       }
      ],
      "type": "statement"
@@ -974412,6 +974661,63 @@
        },
        "snaks-order": [
         "P248",
+        "P813"
+       ]
+      },
+      {
+       "hash": "5894510eb442a41dfb14f470dd8861e481c89071",
+       "snaks": {
+        "P248": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q1202222",
+            "numeric-id": 1202222
+           }
+          },
+          "hash": "feb50d85f98ce31b4fa9fda26cd9b5433763580f",
+          "property": "P248",
+          "snaktype": "value"
+         }
+        ],
+        "P7902": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "118502883"
+          },
+          "hash": "43d1addd25fcfcde2ed395cf47552257e890d1e0",
+          "property": "P7902",
+          "snaktype": "value"
+         }
+        ],
+        "P813": [
+         {
+          "datatype": "time",
+          "datavalue": {
+           "type": "time",
+           "value": {
+            "after": 0,
+            "before": 0,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+            "precision": 11,
+            "time": "+2026-12-09T00:00:00Z",
+            "timezone": 0
+           }
+          },
+          "hash": "70ee1b8443a4ea2236c69b2b3956601308e2f615",
+          "property": "P813",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P248",
+        "P7902",
         "P813"
        ]
       }
@@ -980085,8 +980391,8 @@
     "value": "約翰·凡·安德里亞"
    }
   },
-  "lastrevid": 2574425081,
-  "modified": "2026-11-24T12:23:25Z",
+  "lastrevid": 2579735814,
+  "modified": "2026-12-09T04:29:11Z",
   "ns": 0,
   "pageid": 63607,
   "sitelinks": {
@@ -1064113,6 +1064419,10 @@
     "language": "ca",
     "value": "filòsof suec"
    },
+   "de": {
+    "language": "de",
+    "value": "schwedischer Schriftsteller und Philosoph (1797–1866)"
+   },
    "dv": {
     "language": "dv",
     "value": "ލިޔުންތެރިއެއް"
@@ -1064301,8 +1064611,8 @@
     "value": "Christopher Jacob Boström"
    }
   },
-  "lastrevid": 2574954988,
-  "modified": "2026-11-25T22:19:14Z",
+  "lastrevid": 2579849271,
+  "modified": "2026-12-09T07:54:13Z",
   "ns": 0,
   "pageid": 774822,
   "sitelinks": {
