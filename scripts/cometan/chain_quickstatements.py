@@ -13,7 +13,7 @@
 #   4. nobody is created without a FamilySearch or Geni id: the chain stops at such a person;
 #   5. every statement but P31 cites the person's Geni (S2600) and FamilySearch (S2889) ids, as Garborg does.
 #   PYTHONPATH= python scripts/cometan/chain_quickstatements.py
-import csv, datetime, os, re, runpy
+import collections, csv, datetime, os, re, runpy
 
 G = runpy.run_path("scripts/cometan/synoptic.py")
 anc, A_par, A_ch, A_sp = G["anc"], G["A_par"], G["A_ch"], G["A_sp"]
@@ -210,8 +210,9 @@ def creation(i, link_prop, link_qid, comment, back_prop=None):
     if i in a2g:
         gnamed = geni_named(a2g[i], named)
         lines.append(f'LAST\tP2600\t"{a2g[i]}"' + (f'\tP1810\t"{gnamed}"' if gnamed else ""))
-    lines.append(f"LAST\t{link_prop}\t{link_qid}{r}")
-    if back_prop:
+    if link_prop and link_qid:
+        lines.append(f"LAST\t{link_prop}\t{link_qid}{r}")
+    if back_prop and link_qid:
         # The back-link on the same day (Emma, 2026-11-28: "the creations of the day are then immediately followed by
         # the next day links them in. That's just kind of weird."). On the new server the FIRST line after a CREATE
         # that names another item still gets LAST right, so it is the block's last line and the next line is a CREATE.
@@ -268,14 +269,23 @@ for qid, label_, pre, y, why in TARGETS:
                      "born": year(anc[i]["bt"]) or "", "died": year(anc[i]["dt"]) or "",
                      "familysearch": a2f.get(i, ""), "geni": a2g.get(i, ""),
                      "relation_to_previous": "" if k == 0 else rel(chain[k - 1], i), "status": status})
-    # today's ring: the first person without an item, next to one who has an item, before any living person
+    # ⛔ EVERY RUN ADDS EVERYONE IN THE CHAIN (Emma, 2026-12-02, via pc-manager: "Make sure each pipeline run adds
+    # everyone in the chain"), up to the first living person or the first with no FamilySearch id; it was one person a
+    # chain a run. A person next to one who already has an item is created linked to them. A person whose neighbour is
+    # created in this same run is created with its ids and no link (LAST cannot name the item created before it); the
+    # next run finds both by FamilySearch id and the reverse links above connect them.
     end = stop if stop is not None else len(chain) - 1
     for k in range(1, end + 1):
         i, prev = chain[k], chain[k - 1]
-        if i in known:
+        if i in known or i in created:
             continue
-        if i in created:
+        if living(i) or i not in a2f:
             break
+        if prev in created:
+            created.add(i)
+            batch += creation(i, None, None, f"{label_} chain, step {k}: {anc[i]['name']}, created this run beside "
+                                             f"{anc[prev]['name']}; linked next run")
+            continue
         # Nobody is created without an external identifier (Emma, 2026-11-27, of Thomas Moon, Hannah Moon and others
         # created "with no external identifiers whatsoever": "It's kind of baffling that you are doing that."): a person
         # with neither a FamilySearch nor a Geni id is not created, and the chain waits there. And from 2026-12-06 a
@@ -288,8 +298,52 @@ for qid, label_, pre, y, why in TARGETS:
                 batch += creation(i, PROP[r], known[prev], f"{label_} chain, step {k}: {anc[i]['name']}, "
                                                             f"{r} is {anc[prev]['name']} ({known[prev]})",
                                   PROP.get(rel(prev, i)))   # i's relation to prev, stated on prev
+                continue
         break
-    # ⛔ COMETAN'S ITEM LINKS ONLY TO HIS PARENTS, HALF-SIBLINGS AND STEP-PARENTS (Emma, 2026-11-30): "Cometan's item
+
+# ⛔ NINE NEIGHBOURHOOD PEOPLE A RUN (Emma, 2026-12-02, via pc-manager: "plus 9 people who are connected within the
+# same neighbourhood but are not in any chain"; George Cowperthwaite, FamilySearch MKDZ-5VG, 1796-1866, is the entry
+# point). Outward from him through people who have items: each relative in his tree who is in no chain, dead, has a
+# FamilySearch id and no item yet is created linked to the relative with an item beside them, nine a run.
+NEIGHBOURHOOD, ENTRY_FS, LOOKUPS = 9, "MKDZ-5VG", 60
+in_chain = {row["ancestry"] for row in plan}
+have = {**target_qid, **qid_of}
+entry = next((i for i, f in a2f.items() if f == ENTRY_FS), None)
+if entry is not None and entry not in have:
+    q_ = wd_by_familysearch(ENTRY_FS)
+    if q_:
+        have[entry] = qid_of[entry] = q_
+made, looked, seen = 0, 0, set()
+frontier = collections.deque([entry] if entry in have else [])
+while frontier and made < NEIGHBOURHOOD and looked < LOOKUPS:
+    j = frontier.popleft()
+    if j in seen:
+        continue
+    seen.add(j)
+    for i in sorted(({A_par[j]["F"], A_par[j]["M"]} | set(A_ch[j]) | set(A_sp[j])) - {None}, key=str):
+        if i not in anc or i in seen or i == ME:
+            continue
+        if i in have:
+            frontier.append(i)
+            continue
+        if i in in_chain or i in created or living(i) or i not in a2f:
+            continue
+        looked += 1
+        q_ = wd_by_familysearch(a2f[i]); time.sleep(1)
+        if q_:
+            have[i] = qid_of[i] = q_
+            new_ledger.append((i, q_, anc[i]["name"]))
+            frontier.append(i)
+            continue
+        r_ = rel(i, j)                   # j's relation to i, stated on the new item i
+        if r_ in PROP and made < NEIGHBOURHOOD:
+            created.add(i)
+            made += 1
+            batch += creation(i, PROP[r_], have[j], f"neighbourhood of George Cowperthwaite: {anc[i]['name']}, "
+                                                    f"{r_} is {anc[j]['name']} ({have[j]})", PROP.get(rel(j, i)))
+print(f"neighbourhood: {made} creations, {looked} lookups, from "
+      f"{'George Cowperthwaite' if entry in have else 'no entry point'}")
+# ⛔ COMETAN'S ITEM LINKS ONLY TO HIS PARENTS, HALF-SIBLINGS AND STEP-PARENTS (Emma, 2026-11-30): "Cometan's item
     # links to his parents and half siblings and step parents when they are added onto wikidata but no rando
     # relatives." Until then a chain that reached the living gap linked Cometan to its nearest dead ancestor with P1038
     # "relative" (William Warbrick, Q142338030, 2026-11-29 19:35 UTC): "totally not cool, a high risk to Cometan". That
