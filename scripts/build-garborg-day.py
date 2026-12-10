@@ -8236,11 +8236,11 @@ def main():
         # eligible to be picked at all.
         family_source("", "", "")                       # loads `_FS_IDS`
         _removed_fs = removed_fs_ids()
-        # A person keyed without a Geni id (`FS…`, `L…`) is never written by this builder (it skips any key that is not
-        # digits; FamilySearch-only people go through build-familysearch-day.py), so picking one wastes the slot: run
-        # 48303806612 picked 25 and wrote 0.
+        # A FamilySearch-keyed person (`FS…`) is eligible: this builder does not write them (it skips any key that is
+        # not digits), so the picked ones are handed to build-familysearch-day.py through priority-ring.json below.
+        # Run 48303806612 picked 25 of them and wrote 0; run 48446237072, with them excluded, picked none at all.
         not_eligible = {g for g in fam_rows
-                        if g not in our_items and (not g.isdigit() or not _FS_IDS.get(g)
+                        if g not in our_items and (not (g.isdigit() or g.startswith("FS")) or not _FS_IDS.get(g)
                                                    or _FS_IDS.get(g) in _removed_fs)}
         # The duplicate guard, before the pick too (the same test as the guard after it, read from the
         # derived family): a person whose parent item has a child item nobody accounts for, or whose child item
@@ -8317,7 +8317,11 @@ def main():
         # pipeline and cannot see this one's variables.
         _ring_out = ROOT / "out" / "wikidata" / "priority-ring.json"
         _ring_out.parent.mkdir(parents=True, exist_ok=True)
-        _ring_out.write_text(json.dumps(sorted(_ring)), encoding="utf-8")
+        # The picked FamilySearch-only people go in too: build-familysearch-day.py creates every person this file
+        # names (`FS` + the id without its dash), and split-daily-batch puts them in THE RING section (2026-12-09).
+        _fs_picked = {g for g in to_create if g.startswith("FS")}
+        print(f"{len(_fs_picked)} picked FamilySearch-only people handed to build-familysearch-day.py")
+        _ring_out.write_text(json.dumps(sorted(set(_ring) | _fs_picked)), encoding="utf-8")
         print(f"wrote {_ring_out.relative_to(ROOT)}: {len(_ring)} geni id(s) the splitter "
               f"must put in the automatic half")
 
