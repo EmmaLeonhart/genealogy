@@ -659438,7 +659438,7 @@
   "descriptions": {
    "en": {
     "language": "en",
-    "value": "American philosopher and historian"
+    "value": "British philosopher and historian"
    }
   },
   "id": "Q142094657",
@@ -659464,8 +659464,8 @@
     "value": "布兰登·雷埃塞·塔伊洛里安"
    }
   },
-  "lastrevid": 2579333127,
-  "modified": "2026-12-08T11:12:41Z",
+  "lastrevid": 2580623977,
+  "modified": "2026-12-10T17:32:24Z",
   "ns": 0,
   "pageid": 135728727,
   "sitelinks": {},
@@ -714714,6 +714714,21 @@
       "snaktype": "value"
      },
      "qualifiers": {
+      "P2096": [
+       {
+        "datatype": "monolingualtext",
+        "datavalue": {
+         "type": "monolingualtext",
+         "value": {
+          "language": "bg",
+          "text": "Императрица Масако (2019)"
+         }
+        },
+        "hash": "51eb209f8508be6775c46d0a4e1d9dc1172691de",
+        "property": "P2096",
+        "snaktype": "value"
+       }
+      ],
       "P585": [
        {
         "datatype": "time",
@@ -714735,7 +714750,8 @@
       ]
      },
      "qualifiers-order": [
-      "P585"
+      "P585",
+      "P2096"
      ],
      "rank": "normal",
      "type": "statement"
@@ -718066,8 +718082,8 @@
     "value": "雅子皇后"
    }
   },
-  "lastrevid": 2580506708,
-  "modified": "2026-12-10T12:29:49Z",
+  "lastrevid": 2580656291,
+  "modified": "2026-12-10T19:18:32Z",
   "ns": 0,
   "pageid": 224413,
   "sitelinks": {
@@ -806163,23 +806179,6 @@
      "type": "statement"
     }
    ],
-   "P18": [
-    {
-     "id": "Q326817$b13d081f-485d-cb98-a59e-184b4eb85675",
-     "mainsnak": {
-      "datatype": "commonsMedia",
-      "datavalue": {
-       "type": "string",
-       "value": "Gustav Düben -Sinfonia a 4 - partie violon (imhs003,001 p01) Uppsala.jpg"
-      },
-      "hash": "b38aacb6ecaabdd4ef46580b3062023e56b9a362",
-      "property": "P18",
-      "snaktype": "value"
-     },
-     "rank": "normal",
-     "type": "statement"
-    }
-   ],
    "P1819": [
     {
      "id": "Q326817$DA4E5A42-50D1-493A-B638-71585A76B8B9",
@@ -810613,8 +810612,8 @@
     "value": "Gustaf Düben den äldre"
    }
   },
-  "lastrevid": 2547368125,
-  "modified": "2026-09-18T09:18:48Z",
+  "lastrevid": 2580587566,
+  "modified": "2026-12-10T16:06:56Z",
   "ns": 0,
   "pageid": 313788,
   "sitelinks": {
@@ -1056136,6 +1056135,85 @@
       }
      ],
      "type": "statement"
+    },
+    {
+     "id": "Q888209$53DCAD31-4E0E-4883-917A-32DC7C0E983D",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q10853792",
+        "numeric-id": 10853792
+       }
+      },
+      "hash": "610277603ad7c10aba0fefa3e8002be4378e09f9",
+      "property": "P20",
+      "snaktype": "value"
+     },
+     "qualifiers": {
+      "P7452": [
+       {
+        "datatype": "wikibase-item",
+        "datavalue": {
+         "type": "wikibase-entityid",
+         "value": {
+          "entity-type": "item",
+          "id": "Q71536040",
+          "numeric-id": 71536040
+         }
+        },
+        "hash": "f9f842b41f249e5504d48025c7ad6d7b5bfc7496",
+        "property": "P7452",
+        "snaktype": "value"
+       }
+      ]
+     },
+     "qualifiers-order": [
+      "P7452"
+     ],
+     "rank": "preferred",
+     "references": [
+      {
+       "hash": "bdeb4850be784cd6cd6e73a22aca562cd6f52c13",
+       "snaks": {
+        "P143": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q328",
+            "numeric-id": 328
+           }
+          },
+          "hash": "e4f6d9441d0600513c4533c672b5ab472dc73694",
+          "property": "P143",
+          "snaktype": "value"
+         }
+        ],
+        "P4656": [
+         {
+          "datatype": "url",
+          "datavalue": {
+           "type": "string",
+           "value": "https://en.wikipedia.org/w/index.php?oldid=1358633417"
+          },
+          "hash": "06eb39668251b33e08d1e72c0e18504934867e78",
+          "property": "P4656",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P143",
+        "P4656"
+       ]
+      }
+     ],
+     "type": "statement"
     }
    ],
    "P21": [
@@ -1057896,8 +1057974,8 @@
     "value": "幼王哈康"
    }
   },
-  "lastrevid": 2577644916,
-  "modified": "2026-12-04T08:01:04Z",
+  "lastrevid": 2580643860,
+  "modified": "2026-12-10T18:32:24Z",
   "ns": 0,
   "pageid": 839214,
   "sitelinks": {

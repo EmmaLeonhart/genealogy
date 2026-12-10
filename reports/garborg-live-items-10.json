@@ -1054379,6 +1054379,85 @@
       }
      ],
      "type": "statement"
+    },
+    {
+     "id": "Q936090$3975EA40-ED16-4727-ACE0-BBA3611A495A",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q225004",
+        "numeric-id": 225004
+       }
+      },
+      "hash": "85cb213540d81f272dbfdd2d002456ce44ed4dc4",
+      "property": "P20",
+      "snaktype": "value"
+     },
+     "qualifiers": {
+      "P7452": [
+       {
+        "datatype": "wikibase-item",
+        "datavalue": {
+         "type": "wikibase-entityid",
+         "value": {
+          "entity-type": "item",
+          "id": "Q71536040",
+          "numeric-id": 71536040
+         }
+        },
+        "hash": "f9f842b41f249e5504d48025c7ad6d7b5bfc7496",
+        "property": "P7452",
+        "snaktype": "value"
+       }
+      ]
+     },
+     "qualifiers-order": [
+      "P7452"
+     ],
+     "rank": "preferred",
+     "references": [
+      {
+       "hash": "a7576f22ca3c8048533b5967684c2611fb1d5876",
+       "snaks": {
+        "P143": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q328",
+            "numeric-id": 328
+           }
+          },
+          "hash": "e4f6d9441d0600513c4533c672b5ab472dc73694",
+          "property": "P143",
+          "snaktype": "value"
+         }
+        ],
+        "P4656": [
+         {
+          "datatype": "url",
+          "datavalue": {
+           "type": "string",
+           "value": "https://en.wikipedia.org/w/index.php?oldid=1363094296"
+          },
+          "hash": "d666a7947c3ba09495cae8fd1379191383e4d5e0",
+          "property": "P4656",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P143",
+        "P4656"
+       ]
+      }
+     ],
+     "type": "statement"
     }
    ],
    "P21": [
@@ -1055709,8 +1055788,8 @@
     "value": "厄爾林·蕭鬆"
    }
   },
-  "lastrevid": 2557873125,
-  "modified": "2026-10-17T05:15:18Z",
+  "lastrevid": 2580665578,
+  "modified": "2026-12-10T19:39:37Z",
   "ns": 0,
   "pageid": 886331,
   "sitelinks": {

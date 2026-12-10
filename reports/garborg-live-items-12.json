@@ -663765,6 +663765,85 @@
       }
      ],
      "type": "statement"
+    },
+    {
+     "id": "Q1772300$96F01CB3-F34F-4B87-96D2-0BCDC9D136EC",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q10853792",
+        "numeric-id": 10853792
+       }
+      },
+      "hash": "610277603ad7c10aba0fefa3e8002be4378e09f9",
+      "property": "P20",
+      "snaktype": "value"
+     },
+     "qualifiers": {
+      "P7452": [
+       {
+        "datatype": "wikibase-item",
+        "datavalue": {
+         "type": "wikibase-entityid",
+         "value": {
+          "entity-type": "item",
+          "id": "Q71536040",
+          "numeric-id": 71536040
+         }
+        },
+        "hash": "f9f842b41f249e5504d48025c7ad6d7b5bfc7496",
+        "property": "P7452",
+        "snaktype": "value"
+       }
+      ]
+     },
+     "qualifiers-order": [
+      "P7452"
+     ],
+     "rank": "preferred",
+     "references": [
+      {
+       "hash": "8dcc046d4c2c6c2a5ed2fded67df54685b861658",
+       "snaks": {
+        "P143": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q328",
+            "numeric-id": 328
+           }
+          },
+          "hash": "e4f6d9441d0600513c4533c672b5ab472dc73694",
+          "property": "P143",
+          "snaktype": "value"
+         }
+        ],
+        "P4656": [
+         {
+          "datatype": "url",
+          "datavalue": {
+           "type": "string",
+           "value": "https://en.wikipedia.org/w/index.php?oldid=1379238571"
+          },
+          "hash": "dbce1b92e0f70f7f801a7d042705d8f67b1b655c",
+          "property": "P4656",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P143",
+        "P4656"
+       ]
+      }
+     ],
+     "type": "statement"
     }
    ],
    "P21": [
@@ -665044,8 +665123,8 @@
     "value": "奧拉夫·哈拉爾松"
    }
   },
-  "lastrevid": 2578330385,
-  "modified": "2026-12-05T20:52:32Z",
+  "lastrevid": 2580664646,
+  "modified": "2026-12-10T19:37:24Z",
   "ns": 0,
   "pageid": 1704363,
   "sitelinks": {

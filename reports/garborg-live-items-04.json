@@ -704942,6 +704942,47 @@
       }
      ],
      "type": "statement"
+    },
+    {
+     "id": "Q204996$3A181A20-63EF-46C4-8C99-965076359F8C",
+     "mainsnak": {
+      "datatype": "external-id",
+      "datavalue": {
+       "type": "string",
+       "value": "898030"
+      },
+      "hash": "91fc3cab1c9aac020f88098fcf45bb31260ce2fe",
+      "property": "P12458",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "4d415989f9b7849a3a87f562b466b9820bfb7822",
+       "snaks": {
+        "P248": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q118309883",
+            "numeric-id": 118309883
+           }
+          },
+          "hash": "a0dfd4c49fee4b897b11ab2f4839736bfbd058ed",
+          "property": "P248",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P248"
+       ]
+      }
+     ],
+     "type": "statement"
     }
    ],
    "P1248": [
@@ -715071,8 +715112,8 @@
     "value": "彼濟達"
    }
   },
-  "lastrevid": 2575129192,
-  "modified": "2026-11-26T11:55:01Z",
+  "lastrevid": 2580615355,
+  "modified": "2026-12-10T17:05:23Z",
   "ns": 0,
   "pageid": 201352,
   "sitelinks": {

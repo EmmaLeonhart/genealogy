@@ -799858,6 +799858,85 @@
       }
      ],
      "type": "statement"
+    },
+    {
+     "id": "Q357269$50434F96-18B8-4C1C-8D2A-1E9FC7E9708A",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q1156025",
+        "numeric-id": 1156025
+       }
+      },
+      "hash": "1192eacd5092274eed05bf022b2a9757e6c2ea3a",
+      "property": "P20",
+      "snaktype": "value"
+     },
+     "qualifiers": {
+      "P7452": [
+       {
+        "datatype": "wikibase-item",
+        "datavalue": {
+         "type": "wikibase-entityid",
+         "value": {
+          "entity-type": "item",
+          "id": "Q71536040",
+          "numeric-id": 71536040
+         }
+        },
+        "hash": "f9f842b41f249e5504d48025c7ad6d7b5bfc7496",
+        "property": "P7452",
+        "snaktype": "value"
+       }
+      ]
+     },
+     "qualifiers-order": [
+      "P7452"
+     ],
+     "rank": "preferred",
+     "references": [
+      {
+       "hash": "db6c070d49f8fe3730b0548f2940f0fdb93160c9",
+       "snaks": {
+        "P143": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q328",
+            "numeric-id": 328
+           }
+          },
+          "hash": "e4f6d9441d0600513c4533c672b5ab472dc73694",
+          "property": "P143",
+          "snaktype": "value"
+         }
+        ],
+        "P4656": [
+         {
+          "datatype": "url",
+          "datavalue": {
+           "type": "string",
+           "value": "https://en.wikipedia.org/w/index.php?oldid=1385267912"
+          },
+          "hash": "f066162fc309cf9a113b97c6cde651c7d7276c59",
+          "property": "P4656",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P143",
+        "P4656"
+       ]
+      }
+     ],
+     "type": "statement"
     }
    ],
    "P21": [
@@ -801492,8 +801571,8 @@
     "value": "土御門天皇"
    }
   },
-  "lastrevid": 2579395861,
-  "modified": "2026-12-08T15:14:21Z",
+  "lastrevid": 2580638477,
+  "modified": "2026-12-10T18:16:25Z",
   "ns": 0,
   "pageid": 340829,
   "sitelinks": {
