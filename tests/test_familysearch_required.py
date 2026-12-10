@@ -92,3 +92,13 @@ def test_a_person_held_back_for_want_of_a_familysearch_id_is_listed_to_be_found(
     assert ("creation ring", "Thomas Moon", "6000000000000000001", "1783 - 1841", "P22 Q9") in rows
     assert any(r[0] == "Cometan chain" and r[1] == "Ann Fox" for r in rows)
     assert not any(r[1] == "NN" for r in rows)   # private people are never sought
+
+
+def test_no_gothic_line_goes_out():
+    # Emma, 2026-12-09: "Remove Gothic labels from the pipeline. They are way too consistently bad."
+    ns = _lift("GOT_LINE", "no_gothic")
+    lines = ['wd:Q1\tLgot\t"x"', 'Q2\tLgot\t"x"', 'LAST\tLgot\t"x"', 'Q3\tAgot\t"x"', 'Q4\tLel\t"Έμμα"',
+             'Q5\tLmul\t"Got Gotland"', "Q6\tP31\tQ5"]
+    assert ns["no_gothic"](lines) == (['Q4\tLel\t"Έμμα"', 'Q5\tLmul\t"Got Gotland"', "Q6\tP31\tQ5"], 4)
+    src = (ROOT / "scripts" / "cometan" / "chain_quickstatements.py").read_text(encoding="utf-8")
+    assert "GOTHIC_LABELS = False" in src

@@ -146,6 +146,8 @@ _gspec = importlib.util.spec_from_file_location("gothic", "scripts/gothic.py")
 _G = importlib.util.module_from_spec(_gspec)
 _gspec.loader.exec_module(_G)
 gothic = _G.gothic
+# ⛔ NO GOTHIC LABELS (Emma, 2026-12-09: "Remove Gothic labels from the pipeline. They are way too consistently bad").
+GOTHIC_LABELS = False
 # P1810 on a Geni id is the name GENI gives that profile (2026-08-28), as the main pipeline writes it: display_name in
 # reports/display-names.csv, through build-subject-named-as-backfill.py's own reader and its private/NN exclusion.
 # Before 2026-12-05 this run wrote the Ancestry tree's name there; that name stays the fallback where the tree has no
@@ -185,7 +187,7 @@ def label_lines(subject, name, have=None):
     # An empty slot, or one still holding what the pre-2026-12-07 rules wrote (v and y as 𐍅, ck as one 𐌺), which is
     # rewritten (Emma, 2026-12-07: "Yes, you should be correcting the labels"). A Gothic label anybody else wrote stays.
     old = have.get("got", {}).get("value") if isinstance(have.get("got"), dict) else have.get("got")
-    if got and ("got" not in have or (old != got and old == gothic(name, legacy=True))):
+    if GOTHIC_LABELS and got and ("got" not in have or (old != got and old == gothic(name, legacy=True))):
         out.append(f'{subject}\tLgot\t"{got}"')
     return out
 

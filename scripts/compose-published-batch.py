@@ -228,6 +228,20 @@ def no_relational_over_names(lines, fetch):
 day, n_rel = no_relational_over_names(day, _std["fetch"])
 fix, n_rel_fix = no_relational_over_names(fix, _std["fetch"])
 print(f"relationship labels dropped over a live name: {n_rel + n_rel_fix}")
+# ⛔ NO GOTHIC LABELS GO OUT (Emma, 2026-12-09: "Remove Gothic labels from the pipeline. They are way too
+# consistently bad"). Every Gothic label, description or alias line is dropped here, whatever wrote it: the Gothic
+# drip, the Cometan chain, the corrections file. Her own item's other lines (el, ru, uk, ko, P4012) are kept.
+GOT_LINE = re.compile(r"^\S+	[LDA]got	")
+
+
+def no_gothic(lines):
+    out = [l for l in lines if not GOT_LINE.match(l)]
+    return out, len(lines) - len(out)
+
+
+fix, n_got_fix = no_gothic(fix)
+day, n_got_day = no_gothic(day)
+print(f"gothic lines dropped: {n_got_fix + n_got_day}")
 # Every stored Q carries its namespace (wd and bare in still_to_do.py): written wd:Qn here, and build-pages-site.py
 # strips it at the one sending step, when it renders the copyable text.
 OUT.write_text("\n".join(wd(l) for l in fix + day) + "\n", encoding="utf-8", newline="\n")
