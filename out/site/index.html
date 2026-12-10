@@ -24,7 +24,7 @@ a{color:var(--accent)}
 <p class="sub">A family tree for Wikidata, and later for the Gaiad at genealogy.order.life ·
 <a href="index.html">The batch</a></p>
 <h1>The batch</h1>
-<p class="sub">10 creations · 147 · the corrections first, then the day's batch from the pipeline statement lines · generated 2026-12-10 · paste into
+<p class="sub">27 creations · 390 · the corrections first, then the day's batch from the pipeline statement lines · generated 2026-12-10 · paste into
 <a href="https://quickstatements.toolforge.org/#/batch" target="_blank" rel="noopener">QuickStatements</a>
 (version 1 syntax, tab-separated)</p>
 <div class="bar">
@@ -39,12 +39,100 @@ a{color:var(--accent)}
      The site is public and the link is safe to publish: workflow_dispatch requires WRITE access,
      so a visitor can read the page and only somebody who can push can start it. -->
 <p class="sub">Recompose the batch and republish this page. The one command, run anywhere <code>gh</code> is logged in:</p>
-<pre class="cmd">gh workflow run pipeline.yml -R EmmaLeonhart/genealogy -f force=true</pre>
+<pre class="cmd">gh workflow run pipeline.yml -R EmmaLeonhart/genealogy</pre>
 <p class="sub">Or in the browser: <a href="https://github.com/EmmaLeonhart/genealogy/actions/workflows/pipeline.yml"
-   target="_blank" rel="noopener">Run the pipeline</a>, then <em>Run workflow</em>, tick <em>force</em>, and the
-green <em>Run workflow</em> button. Without <em>force</em> it stops at once unless the account edited in the last six
-hours. Only a repository writer can start it.</p>
+   target="_blank" rel="noopener">Run the pipeline</a>, then <em>Run workflow</em> and the green <em>Run workflow</em>
+button. Only a repository writer can start it.</p>
 <pre id="qs">CREATE
+LAST	Lmul	&quot;Henry Cowperthwaite&quot;
+LAST	Len	&quot;Henry Cowperthwaite&quot;
+LAST	Lja	&quot;ヘンリー・コヴペルトヴァイテ&quot;
+LAST	Lzh	&quot;亨利·科夫佩尔特瓦伊特&quot;
+LAST	Lko	&quot;헨리 코우페르트우아이테&quot;
+LAST	P31	Q5
+LAST	Den	&quot;4 Feb 1816 Burton in Kendal, Westmorland, England, United Kingdom - 14 May 1892 Underbarrow, Westmorland, England, United Kingdom&quot;
+LAST	P21	Q6581097	S2600	&quot;6000000148794522104&quot;	S2889	&quot;MKDZ-5VH&quot;
+LAST	P569	+1816-00-00T00:00:00Z/9	S2600	&quot;6000000148794522104&quot;	S2889	&quot;MKDZ-5VH&quot;
+LAST	P570	+1892-00-00T00:00:00Z/9	S2600	&quot;6000000148794522104&quot;	S2889	&quot;MKDZ-5VH&quot;
+LAST	P2889	&quot;MKDZ-5VH&quot;	P1810	&quot;Henry Cowperthwaite&quot;
+LAST	P2600	&quot;6000000148794522104&quot;	P1810	&quot;Henry Cowperthwaite&quot;
+LAST	P22	Q142366139	S2600	&quot;6000000148794522104&quot;	S2889	&quot;MKDZ-5VH&quot;
+Q142366139	P40	LAST
+CREATE
+LAST	Lmul	&quot;Elizabeth Cowperthwaite&quot;
+LAST	Len	&quot;Elizabeth Cowperthwaite&quot;
+LAST	Lja	&quot;エリザベス・コヴペルトヴァイテ&quot;
+LAST	Lzh	&quot;伊丽莎白·科夫佩尔特瓦伊特&quot;
+LAST	Lko	&quot;에리자베트 코우페르트우아이테&quot;
+LAST	P31	Q5
+LAST	Den	&quot;27 Apr 1824 Killington, Westmorland, England, United Kingdom - 23 Dec 1896 Iowa Falls, Hardin County, Iowa, United States&quot;
+LAST	P21	Q6581072	S2600	&quot;6000000148794522095&quot;	S2889	&quot;K6QS-G5N&quot;
+LAST	P569	+1824-00-00T00:00:00Z/9	S2600	&quot;6000000148794522095&quot;	S2889	&quot;K6QS-G5N&quot;
+LAST	P570	+1896-00-00T00:00:00Z/9	S2600	&quot;6000000148794522095&quot;	S2889	&quot;K6QS-G5N&quot;
+LAST	P2889	&quot;K6QS-G5N&quot;	P1810	&quot;Elizabeth Cowperthwaite&quot;
+LAST	P2600	&quot;6000000148794522095&quot;	P1810	&quot;Elizabeth Cowperthwaite&quot;
+LAST	P22	Q142366139	S2600	&quot;6000000148794522095&quot;	S2889	&quot;K6QS-G5N&quot;
+Q142366139	P40	LAST
+CREATE
+LAST	Lmul	&quot;Ann Cowperthwaite&quot;
+LAST	Len	&quot;Ann Cowperthwaite&quot;
+LAST	Lja	&quot;アン・コヴペルトヴァイテ&quot;
+LAST	Lzh	&quot;安·科夫佩尔特瓦伊特&quot;
+LAST	Lko	&quot;안 코우페르트우아이테&quot;
+LAST	P31	Q5
+LAST	Den	&quot;22 Feb 1832 Killington, Westmorland, England, United Kingdom - Jul 1881 Carnforth, Lancashire, England, United Kingdom&quot;
+LAST	P21	Q6581072	S2600	&quot;6000000148794522055&quot;	S2889	&quot;MK8S-SQ9&quot;
+LAST	P569	+1832-00-00T00:00:00Z/9	S2600	&quot;6000000148794522055&quot;	S2889	&quot;MK8S-SQ9&quot;
+LAST	P570	+1881-00-00T00:00:00Z/9	S2600	&quot;6000000148794522055&quot;	S2889	&quot;MK8S-SQ9&quot;
+LAST	P2889	&quot;MK8S-SQ9&quot;	P1810	&quot;Ann Cowperthwaite&quot;
+LAST	P2600	&quot;6000000148794522055&quot;	P1810	&quot;Ann Cowperthwaite&quot;
+LAST	P22	Q142366139	S2600	&quot;6000000148794522055&quot;	S2889	&quot;MK8S-SQ9&quot;
+Q142366139	P40	LAST
+CREATE
+LAST	Lmul	&quot;Alan Cowperthwaite&quot;
+LAST	Len	&quot;Alan Cowperthwaite&quot;
+LAST	Lja	&quot;アラン・コヴペルトヴァイテ&quot;
+LAST	Lzh	&quot;艾伦·科夫佩尔特瓦伊特&quot;
+LAST	Lko	&quot;아란 코우페르트우아이테&quot;
+LAST	P31	Q5
+LAST	Den	&quot;1818 Burton, Westmorland, England, United Kingdom - 1879 Sedbergh, Westmorland, England, United Kingdom&quot;
+LAST	P21	Q6581097	S2600	&quot;6000000148794522086&quot;	S2889	&quot;MKVF-DMG&quot;
+LAST	P569	+1818-00-00T00:00:00Z/9	S2600	&quot;6000000148794522086&quot;	S2889	&quot;MKVF-DMG&quot;
+LAST	P570	+1879-00-00T00:00:00Z/9	S2600	&quot;6000000148794522086&quot;	S2889	&quot;MKVF-DMG&quot;
+LAST	P2889	&quot;MKVF-DMG&quot;	P1810	&quot;Alan Cowperthwaite&quot;
+LAST	P2600	&quot;6000000148794522086&quot;	P1810	&quot;Alan Cowperthwaite&quot;
+LAST	P22	Q142366139	S2600	&quot;6000000148794522086&quot;	S2889	&quot;MKVF-DMG&quot;
+Q142366139	P40	LAST
+CREATE
+LAST	Lmul	&quot;George Cowperthwaite&quot;
+LAST	Len	&quot;George Cowperthwaite&quot;
+LAST	Lja	&quot;ジョージ・コヴペルトヴァイテ&quot;
+LAST	Lzh	&quot;乔治·科夫佩尔特瓦伊特&quot;
+LAST	Lko	&quot;게오르게 코우페르트우아이테&quot;
+LAST	P31	Q5
+LAST	Den	&quot;Oct 1834 Killington, Westmorland, England, United Kingdom - 1834 England, United Kingdom&quot;
+LAST	P21	Q6581097	S2600	&quot;6000000148794522035&quot;	S2889	&quot;MK8M-PWV&quot;
+LAST	P569	+1834-00-00T00:00:00Z/9	S2600	&quot;6000000148794522035&quot;	S2889	&quot;MK8M-PWV&quot;
+LAST	P570	+1834-00-00T00:00:00Z/9	S2600	&quot;6000000148794522035&quot;	S2889	&quot;MK8M-PWV&quot;
+LAST	P2889	&quot;MK8M-PWV&quot;	P1810	&quot;George Cowperthwaite&quot;
+LAST	P2600	&quot;6000000148794522035&quot;	P1810	&quot;George Cowperthwaite&quot;
+LAST	P22	Q142366139	S2600	&quot;6000000148794522035&quot;	S2889	&quot;MK8M-PWV&quot;
+Q142366139	P40	LAST
+CREATE
+LAST	Lmul	&quot;Thomas Cowperthwaite&quot;
+LAST	Len	&quot;Thomas Cowperthwaite&quot;
+LAST	Lja	&quot;トマス・コヴペルトヴァイテ&quot;
+LAST	Lzh	&quot;托马斯·科夫佩尔特瓦伊特&quot;
+LAST	Lko	&quot;토마스 코우페르트우아이테&quot;
+LAST	P31	Q5
+LAST	Den	&quot;born 1822 Burton-in-Kendal, Westmorland, England, United Kingdom&quot;
+LAST	P21	Q6581097	S2600	&quot;6000000148794522073&quot;	S2889	&quot;MKDD-7ZV&quot;
+LAST	P569	+1822-00-00T00:00:00Z/9	S2600	&quot;6000000148794522073&quot;	S2889	&quot;MKDD-7ZV&quot;
+LAST	P2889	&quot;MKDD-7ZV&quot;	P1810	&quot;Thomas Cowperthwaite&quot;
+LAST	P2600	&quot;6000000148794522073&quot;	P1810	&quot;Thomas Cowperthwaite&quot;
+LAST	P22	Q142366139	S2600	&quot;6000000148794522073&quot;	S2889	&quot;MKDD-7ZV&quot;
+Q142366139	P40	LAST
+CREATE
 LAST	Lmul	&quot;Thomas Warbrick&quot;
 LAST	Len	&quot;Thomas Warbrick&quot;
 LAST	Den	&quot;born 1889 Whittle le Woods, Lancashire, England, United Kingdom&quot;
@@ -149,21 +237,6 @@ LAST	P25	Q142326153	S2889	&quot;PHKP-4YW&quot;
 LAST	P3373	Q142308835	S2889	&quot;PHKP-4YW&quot;
 Q142326153	P40	LAST	S2889	&quot;PHKP-4YW&quot;
 CREATE
-LAST	Lmul	&quot;Ellen Warbrick&quot;
-LAST	Len	&quot;Ellen Warbrick&quot;
-LAST	Den	&quot;31 Aug 1887 Clayton Le Woods, Lancashire, England, United Kingdom - 17 Aug 1956&quot;
-LAST	Lja	&quot;エレン・ヴァルブリク&quot;
-LAST	Lzh	&quot;艾伦·瓦尔布里克&quot;
-LAST	Lko	&quot;엘렌 와릅리크&quot;
-LAST	P31	Q5
-LAST	P21	Q6581072
-LAST	P2889	&quot;GQRR-RT1&quot;	P1810	&quot;Ellen Warbrick&quot;
-LAST	P569	+1887-08-31T00:00:00Z/11	S2889	&quot;GQRR-RT1&quot;
-LAST	P570	+1956-08-17T00:00:00Z/11	S2889	&quot;GQRR-RT1&quot;
-LAST	P22	Q142331314	S2889	&quot;GQRR-RT1&quot;
-LAST	P3373	Q142337058	S2889	&quot;GQRR-RT1&quot;
-Q142331314	P40	LAST	S2889	&quot;GQRR-RT1&quot;
-CREATE
 LAST	Lmul	&quot;Winifred Baxendale&quot;
 LAST	Len	&quot;Winifred Baxendale&quot;
 LAST	Den	&quot;born 1897 Whittle le Woods, Lancashire, England, United Kingdom&quot;
@@ -191,6 +264,175 @@ LAST	P569	+1901-00-00T00:00:00Z/9	S2889	&quot;PHKG-V36&quot;
 LAST	P25	Q142326153	S2889	&quot;PHKG-V36&quot;
 LAST	P3373	Q142308835	S2889	&quot;PHKG-V36&quot;
 Q142326153	P40	LAST	S2889	&quot;PHKG-V36&quot;
+CREATE
+LAST	Lmul	&quot;Robert Baxendale&quot;
+LAST	Len	&quot;Robert Baxendale&quot;
+LAST	Den	&quot;born 1868 Whittle le Woods, Lancashire, England, United Kingdom&quot;
+LAST	Lja	&quot;ロバート・バクスエンダレ&quot;
+LAST	Lzh	&quot;罗伯特·巴克斯恩达莱&quot;
+LAST	Lko	&quot;로베르트 바그센다레&quot;
+LAST	P31	Q5
+LAST	P21	Q6581097
+LAST	P2889	&quot;PHKG-LDC&quot;	P1810	&quot;Robert Baxendale&quot;
+LAST	P569	+1868-00-00T00:00:00Z/9	S2889	&quot;PHKG-LDC&quot;
+LAST	P26	Q142326153	S2889	&quot;PHKG-LDC&quot;
+LAST	P40	Q142308835	S2889	&quot;PHKG-LDC&quot;
+Q142326153	P26	LAST	S2889	&quot;PHKG-LDC&quot;
+CREATE
+LAST	Lmul	&quot;Elisabeth Cowperthwaite&quot;
+LAST	Len	&quot;Elisabeth Cowperthwaite&quot;
+LAST	Den	&quot;FamilySearch MK8M-TPF&quot;
+LAST	Lja	&quot;エリーザベト・コヴペルトヴァイテ&quot;
+LAST	Lzh	&quot;伊丽莎白·科夫佩尔特瓦伊特&quot;
+LAST	Lko	&quot;에리사베트 코우페르트우아이테&quot;
+LAST	P31	Q5
+LAST	P21	Q6581072
+LAST	P2889	&quot;MK8M-TPF&quot;	P1810	&quot;Elisabeth Cowperthwaite&quot;
+LAST	P22	Q142366139	S2889	&quot;MK8M-TPF&quot;
+LAST	P3373	Q142375895	S2889	&quot;MK8M-TPF&quot;
+Q142366139	P40	LAST	S2889	&quot;MK8M-TPF&quot;
+CREATE
+LAST	Lmul	&quot;Dorothy Grimbaldeston&quot;
+LAST	Len	&quot;Dorothy Grimbaldeston&quot;
+LAST	Den	&quot;1639 Kirkham, Lancashire, England - 1716 Kirkham, Lancashire, England&quot;
+LAST	Lja	&quot;ドロシー・グリムバルデストン&quot;
+LAST	Lzh	&quot;多萝西·格里姆巴尔德斯通&quot;
+LAST	Lko	&quot;도로티 그림발데스톤&quot;
+LAST	P31	Q5
+LAST	P21	Q6581072
+LAST	P2889	&quot;LX2W-NDY&quot;	P1810	&quot;Dorothy Grimbaldeston&quot;
+LAST	P569	+1639-00-00T00:00:00Z/9	S2889	&quot;LX2W-NDY&quot;
+LAST	P570	+1716-00-00T00:00:00Z/9	S2889	&quot;LX2W-NDY&quot;
+LAST	P26	Q142338127	S2889	&quot;LX2W-NDY&quot;
+LAST	P40	Q142339701	S2889	&quot;LX2W-NDY&quot;
+Q142338127	P26	LAST	S2889	&quot;LX2W-NDY&quot;
+CREATE
+LAST	Lmul	&quot;Alice Porter&quot;
+LAST	Len	&quot;Alice Porter&quot;
+LAST	Den	&quot;22 Jul 1606 Kirkham, Lancashire, England - 26 Jan 1660 Catforth, Lancashire, England&quot;
+LAST	Lja	&quot;アリス・ポーター&quot;
+LAST	Lzh	&quot;爱丽丝·波特&quot;
+LAST	Lko	&quot;아리스 포르테르&quot;
+LAST	P31	Q5
+LAST	P21	Q6581072
+LAST	P2889	&quot;LX28-M63&quot;	P1810	&quot;Alice Porter&quot;
+LAST	P569	+1606-07-22T00:00:00Z/11	S2889	&quot;LX28-M63&quot;
+LAST	P570	+1660-01-26T00:00:00Z/11	S2889	&quot;LX28-M63&quot;
+LAST	P26	Q142338033	S2889	&quot;LX28-M63&quot;
+LAST	P40	Q142338127	S2889	&quot;LX28-M63&quot;
+Q142338033	P26	LAST	S2889	&quot;LX28-M63&quot;
+CREATE
+LAST	Lmul	&quot;Jane Bell&quot;
+LAST	Len	&quot;Jane Bell&quot;
+LAST	Den	&quot;died 23 Jan 1670 Woodplumpton, Lancashire, England&quot;
+LAST	Lja	&quot;ジェーン・ベル&quot;
+LAST	Lzh	&quot;简·贝尔&quot;
+LAST	Lko	&quot;자네 벨&quot;
+LAST	P31	Q5
+LAST	P21	Q6581072
+LAST	P2889	&quot;L7DN-G3D&quot;	P1810	&quot;Jane Bell&quot;
+LAST	P570	+1670-01-23T00:00:00Z/11	S2889	&quot;L7DN-G3D&quot;
+LAST	P26	Q142338033	S2889	&quot;L7DN-G3D&quot;
+Q142338033	P26	LAST	S2889	&quot;L7DN-G3D&quot;
+CREATE
+LAST	Lmul	&quot;Ann Morecroft&quot;
+LAST	Len	&quot;Ann Morecroft&quot;
+LAST	Den	&quot;1584 Hollowforth, Woodplumpton, Preston, Lancashire, England - circa 1638 Lancashire, England&quot;
+LAST	Lja	&quot;アン・モレクロフト&quot;
+LAST	Lzh	&quot;安·莫雷克罗夫特&quot;
+LAST	Lko	&quot;안 모레크로프트&quot;
+LAST	P31	Q5
+LAST	P21	Q6581072
+LAST	P2889	&quot;LRK6-43R&quot;	P1810	&quot;Ann Morecroft&quot;
+LAST	P569	+1584-00-00T00:00:00Z/9	S2889	&quot;LRK6-43R&quot;
+LAST	P570	+1638-00-00T00:00:00Z/9	P1480	Q5727902	S2889	&quot;LRK6-43R&quot;
+LAST	P40	Q142338033	S2889	&quot;LRK6-43R&quot;
+Q142338033	P25	LAST	S2889	&quot;LRK6-43R&quot;
+CREATE
+LAST	Lmul	&quot;Mary Ann Cowperthwaite Sarginson&quot;
+LAST	Len	&quot;Mary Ann Cowperthwaite Sarginson&quot;
+LAST	Den	&quot;born 1859 Killington, Westmorland, England&quot;
+LAST	Lja	&quot;メアリー・アン・コヴペルトヴァイテ・サルギンソン&quot;
+LAST	Lzh	&quot;玛丽·安·科夫佩尔特瓦伊特·萨尔金松&quot;
+LAST	Lko	&quot;마리 안 코우페르트우아이테 사르긴손&quot;
+LAST	P31	Q5
+LAST	P21	Q6581072
+LAST	P2889	&quot;MK8Y-CB4&quot;	P1810	&quot;Mary Ann Cowperthwaite Sarginson&quot;
+LAST	P569	+1859-00-00T00:00:00Z/9	S2889	&quot;MK8Y-CB4&quot;
+LAST	P25	Q142375895	S2889	&quot;MK8Y-CB4&quot;
+Q142375895	P40	LAST	S2889	&quot;MK8Y-CB4&quot;
+CREATE
+LAST	Lmul	&quot;William Sarginson&quot;
+LAST	Len	&quot;William Sarginson&quot;
+LAST	Den	&quot;2 Jun 1823 Old Hutton, Westmorland, England, United Kingdom - 2 Mar 1901 Barrow in Furness, Lancashire, England, United Kingdom&quot;
+LAST	Lja	&quot;ウィリアム・サルギンソン&quot;
+LAST	Lzh	&quot;威廉·萨尔金松&quot;
+LAST	Lko	&quot;윌리엄 사르긴손&quot;
+LAST	P31	Q5
+LAST	P21	Q6581097
+LAST	P2889	&quot;MK8Y-PGH&quot;	P1810	&quot;William Sarginson&quot;
+LAST	P569	+1823-06-02T00:00:00Z/11	S2889	&quot;MK8Y-PGH&quot;
+LAST	P570	+1901-03-02T00:00:00Z/11	S2889	&quot;MK8Y-PGH&quot;
+LAST	P26	Q142375895	S2889	&quot;MK8Y-PGH&quot;
+Q142375895	P26	LAST	S2889	&quot;MK8Y-PGH&quot;
+CREATE
+LAST	Lmul	&quot;Ellen Warbrick&quot;
+LAST	Len	&quot;Ellen Warbrick&quot;
+LAST	Den	&quot;31 Aug 1887 Clayton Le Woods, Lancashire, England, United Kingdom - 17 Aug 1956&quot;
+LAST	Lja	&quot;エレン・ヴァルブリク&quot;
+LAST	Lzh	&quot;艾伦·瓦尔布里克&quot;
+LAST	Lko	&quot;엘렌 와릅리크&quot;
+LAST	P31	Q5
+LAST	P21	Q6581072
+LAST	P2889	&quot;GQRR-RT1&quot;	P1810	&quot;Ellen Warbrick&quot;
+LAST	P569	+1887-08-31T00:00:00Z/11	S2889	&quot;GQRR-RT1&quot;
+LAST	P570	+1956-08-17T00:00:00Z/11	S2889	&quot;GQRR-RT1&quot;
+LAST	P22	Q142331314	S2889	&quot;GQRR-RT1&quot;
+LAST	P3373	Q142337058	S2889	&quot;GQRR-RT1&quot;
+Q142331314	P40	LAST	S2889	&quot;GQRR-RT1&quot;
+CREATE
+LAST	Lmul	&quot;Thomas Moon&quot;
+LAST	Len	&quot;Thomas Moon&quot;
+LAST	Den	&quot;29 Jul 1849 Euxton, Lancashire, England - 16 Dec 1849 Euxton, Lancashire, England, United Kingdom&quot;
+LAST	Lja	&quot;トマス・ムーン&quot;
+LAST	Lzh	&quot;托马斯·穆恩&quot;
+LAST	Lko	&quot;토마스 문&quot;
+LAST	P31	Q5
+LAST	P21	Q6581097
+LAST	P2889	&quot;LXSY-B1N&quot;	P1810	&quot;Thomas Moon&quot;
+LAST	P569	+1849-07-29T00:00:00Z/11	S2889	&quot;LXSY-B1N&quot;
+LAST	P570	+1849-12-16T00:00:00Z/11	S2889	&quot;LXSY-B1N&quot;
+LAST	P22	Q142339698	S2889	&quot;LXSY-B1N&quot;
+LAST	P3373	Q142340143	S2889	&quot;LXSY-B1N&quot;
+Q142339698	P40	LAST	S2889	&quot;LXSY-B1N&quot;
+CREATE
+LAST	Lmul	&quot;Alice Osliff&quot;
+LAST	Len	&quot;Alice Osliff&quot;
+LAST	Den	&quot;born 3 Apr 1794 Burton in Kendal, Westmorland, England, United Kingdom&quot;
+LAST	Lja	&quot;アリス・オスリッフ&quot;
+LAST	Lzh	&quot;爱丽丝·奥斯利夫&quot;
+LAST	Lko	&quot;아리스 오스리프&quot;
+LAST	P31	Q5
+LAST	P21	Q6581072
+LAST	P2889	&quot;LJ1K-KCD&quot;	P1810	&quot;Alice Osliff&quot;
+LAST	P569	+1794-04-03T00:00:00Z/11	S2889	&quot;LJ1K-KCD&quot;
+LAST	P26	Q142366139	S2889	&quot;LJ1K-KCD&quot;
+LAST	P40	Q142375895	S2889	&quot;LJ1K-KCD&quot;
+Q142366139	P26	LAST	S2889	&quot;LJ1K-KCD&quot;
+CREATE
+LAST	Lmul	&quot;Henry Moone&quot;
+LAST	Len	&quot;Henry Moone&quot;
+LAST	Den	&quot;1582 Newsham, Lancashire, England - 3 Feb 1630 Woodplumpton, Lancashire, England&quot;
+LAST	Lja	&quot;ヘンリー・モオネ&quot;
+LAST	Lzh	&quot;亨利·莫奥内&quot;
+LAST	Lko	&quot;헨리 무네&quot;
+LAST	P31	Q5
+LAST	P21	Q6581097
+LAST	P2889	&quot;LZYQ-7HR&quot;	P1810	&quot;Henry Moone&quot;
+LAST	P569	+1582-00-00T00:00:00Z/9	S2889	&quot;LZYQ-7HR&quot;
+LAST	P570	+1630-02-03T00:00:00Z/11	S2889	&quot;LZYQ-7HR&quot;
+LAST	P40	Q142338033	S2889	&quot;LZYQ-7HR&quot;
+Q142338033	P22	LAST	S2889	&quot;LZYQ-7HR&quot;
 </pre>
 <script>
 /* **The copy button did not work and this is three fixes, not one.** 2026-09-04:
