@@ -8236,8 +8236,12 @@ def main():
         # eligible to be picked at all.
         family_source("", "", "")                       # loads `_FS_IDS`
         _removed_fs = removed_fs_ids()
+        # A person keyed without a Geni id (`FS…`, `L…`) is never written by this builder (it skips any key that is not
+        # digits; FamilySearch-only people go through build-familysearch-day.py), so picking one wastes the slot: run
+        # 48303806612 picked 25 and wrote 0.
         not_eligible = {g for g in fam_rows
-                        if g not in our_items and (not _FS_IDS.get(g) or _FS_IDS.get(g) in _removed_fs)}
+                        if g not in our_items and (not g.isdigit() or not _FS_IDS.get(g)
+                                                   or _FS_IDS.get(g) in _removed_fs)}
         # The duplicate guard, before the pick too (the same test as the guard after it, read from the
         # derived family): a person whose parent item has a child item nobody accounts for, or whose child item
         # already names a parent item nobody accounts for, may already exist, and is not eligible.

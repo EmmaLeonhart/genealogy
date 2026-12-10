@@ -529,6 +529,16 @@ def familysearch_test_units(ring_ids):
         return [], []
     units = [u for u in build_units(blocks(FAMILYSEARCH_FILE.read_text(encoding="utf-8")))
              if is_person_create(u)]
+    # ⛔ A PERSON ALREADY ON WIKIDATA IS NOT TAKEN (2026-12-09). The ten were the file's first ten, and on run
+    # 48303806612 all ten already had items, so the batch carried no FamilySearch creation at all while the file
+    # held 144. The P2889 roster (refreshed earlier in the pipeline) says who exists.
+    live = set()
+    roster = REPO / "out" / "wikidata" / "p2889-all.tsv"
+    if roster.exists():
+        live = set(re.findall(r"[0-9A-Z]{4}-[0-9A-Z]{3,4}", roster.read_text(encoding="utf-8")))
+    fs_id = re.compile(r'^LAST	P2889	"([^"]+)"')
+    units = [u for u in units
+             if not any((m := fs_id.match(l.strip())) and m.group(1) in live for l in u)]
     ring, test = [], []
     for u in units:
         start = next(k for k, l in enumerate(u) if l.strip().upper() == "CREATE")
