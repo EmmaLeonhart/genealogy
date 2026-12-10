@@ -45,7 +45,9 @@ on:
       force:
         description: "Run even if the last contribution is older than six hours"
         type: boolean
-        default: false
+        # True by default (2026-12-09): a person or session starting the pipeline by hand wants it to run, and the
+        # run-the-pipeline link on genealogy.order.life must be one thing with nothing to work out (Emma, 2026-12-02).
+        default: true
       # ⛔ **THE LEAN RUN FOR THE BROWSER QUICKSTATEMENTS LOOP** (Emma, 2026-09-27): only the
       # ledger refresh and the day batch (compose, split, pairs, gates, order, commit), about
       # an hour instead of nearly three. The decks, the backfills, the site, the inventories and

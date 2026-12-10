@@ -39,11 +39,10 @@ a{color:var(--accent)}
      The site is public and the link is safe to publish: workflow_dispatch requires WRITE access,
      so a visitor can read the page and only somebody who can push can start it. -->
 <p class="sub">Recompose the batch and republish this page. The one command, run anywhere <code>gh</code> is logged in:</p>
-<pre class="cmd">gh workflow run pipeline.yml -R EmmaLeonhart/genealogy -f force=true</pre>
+<pre class="cmd">gh workflow run pipeline.yml -R EmmaLeonhart/genealogy</pre>
 <p class="sub">Or in the browser: <a href="https://github.com/EmmaLeonhart/genealogy/actions/workflows/pipeline.yml"
-   target="_blank" rel="noopener">Run the pipeline</a>, then <em>Run workflow</em>, tick <em>force</em>, and the
-green <em>Run workflow</em> button. Without <em>force</em> it stops at once unless the account edited in the last six
-hours. Only a repository writer can start it.</p>
+   target="_blank" rel="noopener">Run the pipeline</a>, then <em>Run workflow</em> and the green <em>Run workflow</em>
+button. Only a repository writer can start it.</p>
 <pre id="qs">%s</pre>
 <script>
 /* **The copy button did not work and this is three fixes, not one.** 2026-09-04:
