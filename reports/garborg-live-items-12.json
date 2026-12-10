@@ -46557,6 +46557,80 @@
       }
      ],
      "type": "statement"
+    },
+    {
+     "id": "Q121029260$682143d5-4b49-8eef-442d-2ee2f7bce482",
+     "mainsnak": {
+      "datatype": "time",
+      "hash": "47120b7358ae3d3ae5f0762e83028363c1caef4a",
+      "property": "P570",
+      "snaktype": "somevalue"
+     },
+     "qualifiers": {
+      "P1326": [
+       {
+        "datatype": "time",
+        "datavalue": {
+         "type": "time",
+         "value": {
+          "after": 0,
+          "before": 0,
+          "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+          "precision": 9,
+          "time": "+1659-00-00T00:00:00Z",
+          "timezone": 0
+         }
+        },
+        "hash": "bbf97be778d179d122b6dc80fd2a4aeee210d9e6",
+        "property": "P1326",
+        "snaktype": "value"
+       }
+      ]
+     },
+     "qualifiers-order": [
+      "P1326"
+     ],
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "ce95fc02480e8fb79c740af8a250ba7b32f6eaf0",
+       "snaks": {
+        "P248": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q142438885",
+            "numeric-id": 142438885
+           }
+          },
+          "hash": "021e2ee703cb45e1fbbc9ebf0792e8a334832ae8",
+          "property": "P248",
+          "snaktype": "value"
+         }
+        ],
+        "P304": [
+         {
+          "datatype": "string",
+          "datavalue": {
+           "type": "string",
+           "value": "231"
+          },
+          "hash": "98dfee6ed848599934a4c83b76b4bcd05931ad8b",
+          "property": "P304",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P248",
+        "P304"
+       ]
+      }
+     ],
+     "type": "statement"
     }
    ],
    "P7929": [
@@ -46648,8 +46722,8 @@
     "value": "Anna Wołłowicz"
    }
   },
-  "lastrevid": 2547832607,
-  "modified": "2026-09-20T00:45:16Z",
+  "lastrevid": 2580177786,
+  "modified": "2026-12-09T19:57:48Z",
   "ns": 0,
   "pageid": 115471935,
   "sitelinks": {},
@@ -876967,6 +877041,10 @@
     "language": "ca",
     "value": "rabí italià"
    },
+   "de": {
+    "language": "de",
+    "value": "Rabbiner (1440–1525)"
+   },
    "en": {
     "language": "en",
     "value": "Italian rabbi"
@@ -877055,8 +877133,8 @@
     "value": "Abraham ben Judah Minz"
    }
   },
-  "lastrevid": 2569510988,
-  "modified": "2026-11-15T03:10:11Z",
+  "lastrevid": 2580013807,
+  "modified": "2026-12-09T14:01:49Z",
   "ns": 0,
   "pageid": 4461032,
   "sitelinks": {
@@ -894110,6 +894188,10 @@
     "language": "en",
     "value": "Duke of Bohemia (c. 1160 – 1222)"
    },
+   "fa": {
+    "language": "fa",
+    "value": "از اعضای دودمان پرمیسل بود که در سال ۱۱۹۷ به‌عنوان دوک بوهم (با نام «ولادیسلاو سوم») انتخاب شد و از همان سال تا زمان مرگش به‌عنوان مارگراف موراویا حکومت کرد"
+   },
    "it": {
     "language": "it",
     "value": "duca di Boemia"
@@ -894156,6 +894238,10 @@
    "es": {
     "language": "es",
     "value": "Vladislaus III, Duke of Bohemia"
+   },
+   "fa": {
+    "language": "fa",
+    "value": "ولادیسلاو سوم، دوک بوهم"
    },
    "fr": {
     "language": "fr",
@@ -894226,8 +894312,8 @@
     "value": "弗拉迪斯拉夫三世"
    }
   },
-  "lastrevid": 2559532860,
-  "modified": "2026-10-21T16:14:59Z",
+  "lastrevid": 2580079481,
+  "modified": "2026-12-09T16:22:51Z",
   "ns": 0,
   "pageid": 475840,
   "sitelinks": {
@@ -894260,6 +894346,11 @@
     "badges": [],
     "site": "enwiki",
     "title": "Vladislaus III of Bohemia"
+   },
+   "fawiki": {
+    "badges": [],
+    "site": "fawiki",
+    "title": "ولادیسلاو سوم، دوک بوهم"
    },
    "frwiki": {
     "badges": [],
@@ -908285,6 +908376,65 @@
      "type": "statement"
     }
    ],
+   "P1889": [
+    {
+     "id": "Q5563964$023a866f-4936-5595-8e2c-15fc3a70c86d",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q113216825",
+        "numeric-id": 113216825
+       }
+      },
+      "hash": "c80c49ed0580f7c351f4a414b1b8b6d28f2ca67c",
+      "property": "P1889",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "type": "statement"
+    },
+    {
+     "id": "Q5563964$73c5cde2-43b3-8f77-a7cd-7cdb34ace052",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142435934",
+        "numeric-id": 142435934
+       }
+      },
+      "hash": "69eca1990d0c44738d5a84b6f3ba54ea215d523c",
+      "property": "P1889",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "type": "statement"
+    },
+    {
+     "id": "Q5563964$aa140dd6-4f32-3b46-5c34-f1b4f390b059",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q5563979",
+        "numeric-id": 5563979
+       }
+      },
+      "hash": "8925fb2b07f0d6c6e7550298efae210c73bc3fd9",
+      "property": "P1889",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "type": "statement"
+    }
+   ],
    "P19": [
     {
      "id": "Q5563964$90deb289-4c72-e257-dfac-62b8f5f26775",
@@ -909689,8 +909839,8 @@
     "value": "Fredrik Bagge"
    }
   },
-  "lastrevid": 2574464062,
-  "modified": "2026-11-24T13:59:15Z",
+  "lastrevid": 2579998247,
+  "modified": "2026-12-09T13:28:16Z",
   "ns": 0,
   "pageid": 5324352,
   "sitelinks": {
