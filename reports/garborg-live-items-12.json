@@ -421115,6 +421115,93 @@
         "P304",
         "P433"
        ]
+      },
+      {
+       "hash": "8f5038fc06887700cffa95cdd2b7941c9f50530f",
+       "snaks": {
+        "P248": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q109265170",
+            "numeric-id": 109265170
+           }
+          },
+          "hash": "347a706b0972309319e35d9cb7c8e52310b1ce7f",
+          "property": "P248",
+          "snaktype": "value"
+         }
+        ],
+        "P304": [
+         {
+          "datatype": "string",
+          "datavalue": {
+           "type": "string",
+           "value": "327"
+          },
+          "hash": "c480570d89a13dd629f94088ccf57336ad96eb41",
+          "property": "P304",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P248",
+        "P304"
+       ]
+      },
+      {
+       "hash": "85cabb2fea8357ac564f1fd54c4a5945ce845aac",
+       "snaks": {
+        "P248": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q79019465",
+            "numeric-id": 79019465
+           }
+          },
+          "hash": "21d301cc2d9e923bcce2814606ae3454b49cc96c",
+          "property": "P248",
+          "snaktype": "value"
+         }
+        ],
+        "P304": [
+         {
+          "datatype": "string",
+          "datavalue": {
+           "type": "string",
+           "value": "102"
+          },
+          "hash": "d6be8060930f47acaf7fff3cb29646cceeeddfa4",
+          "property": "P304",
+          "snaktype": "value"
+         }
+        ],
+        "P433": [
+         {
+          "datatype": "string",
+          "datavalue": {
+           "type": "string",
+           "value": "1982:3"
+          },
+          "hash": "145f0802c060d01442e636a367006dc00c069069",
+          "property": "P433",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P248",
+        "P304",
+        "P433"
+       ]
       }
      ],
      "type": "statement"
@@ -421603,26 +421690,6 @@
      "rank": "normal",
      "references": [
       {
-       "hash": "6cf18301217fd39044790787da885c20517d000b",
-       "snaks": {
-        "P2600": [
-         {
-          "datatype": "external-id",
-          "datavalue": {
-           "type": "string",
-           "value": "6000000009367008921"
-          },
-          "hash": "b36f215c77fc8fc5cae1079d691cf3721b0cb0f4",
-          "property": "P2600",
-          "snaktype": "value"
-         }
-        ]
-       },
-       "snaks-order": [
-        "P2600"
-       ]
-      },
-      {
        "hash": "85cabb2fea8357ac564f1fd54c4a5945ce845aac",
        "snaks": {
         "P248": [
@@ -421814,27 +421881,6 @@
       "property": "P5056",
       "snaktype": "value"
      },
-     "qualifiers": {
-      "P144": [
-       {
-        "datatype": "wikibase-item",
-        "datavalue": {
-         "type": "wikibase-entityid",
-         "value": {
-          "entity-type": "item",
-          "id": "Q141583483",
-          "numeric-id": 141583483
-         }
-        },
-        "hash": "c6baa4d2b2df8f252e616a5714c95296dbd59779",
-        "property": "P144",
-        "snaktype": "value"
-       }
-      ]
-     },
-     "qualifiers-order": [
-      "P144"
-     ],
      "rank": "normal",
      "type": "statement"
     }
@@ -422048,6 +422094,160 @@
      ],
      "type": "statement"
     }
+   ],
+   "P937": [
+    {
+     "id": "Q141580028$6181badc-4eda-01ad-6b6c-ac2d8309933a",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q10602624",
+        "numeric-id": 10602624
+       }
+      },
+      "hash": "cd71813da28b4e69753b0bd3f699b0a59df9dd73",
+      "property": "P937",
+      "snaktype": "value"
+     },
+     "qualifiers": {
+      "P580": [
+       {
+        "datatype": "time",
+        "datavalue": {
+         "type": "time",
+         "value": {
+          "after": 0,
+          "before": 0,
+          "calendarmodel": "http://www.wikidata.org/entity/Q1985786",
+          "precision": 9,
+          "time": "+1554-00-00T00:00:00Z",
+          "timezone": 0
+         }
+        },
+        "hash": "ba28ac29f286e19a3e8e35eb5ed6ccbec210db8a",
+        "property": "P580",
+        "snaktype": "value"
+       }
+      ],
+      "P582": [
+       {
+        "datatype": "time",
+        "datavalue": {
+         "type": "time",
+         "value": {
+          "after": 0,
+          "before": 0,
+          "calendarmodel": "http://www.wikidata.org/entity/Q1985786",
+          "precision": 9,
+          "time": "+1587-00-00T00:00:00Z",
+          "timezone": 0
+         }
+        },
+        "hash": "853964fe59683db4e9a8b6af96b41410ad619a91",
+        "property": "P582",
+        "snaktype": "value"
+       }
+      ]
+     },
+     "qualifiers-order": [
+      "P580",
+      "P582"
+     ],
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "8f5038fc06887700cffa95cdd2b7941c9f50530f",
+       "snaks": {
+        "P248": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q109265170",
+            "numeric-id": 109265170
+           }
+          },
+          "hash": "347a706b0972309319e35d9cb7c8e52310b1ce7f",
+          "property": "P248",
+          "snaktype": "value"
+         }
+        ],
+        "P304": [
+         {
+          "datatype": "string",
+          "datavalue": {
+           "type": "string",
+           "value": "327"
+          },
+          "hash": "c480570d89a13dd629f94088ccf57336ad96eb41",
+          "property": "P304",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P248",
+        "P304"
+       ]
+      },
+      {
+       "hash": "85cabb2fea8357ac564f1fd54c4a5945ce845aac",
+       "snaks": {
+        "P248": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q79019465",
+            "numeric-id": 79019465
+           }
+          },
+          "hash": "21d301cc2d9e923bcce2814606ae3454b49cc96c",
+          "property": "P248",
+          "snaktype": "value"
+         }
+        ],
+        "P304": [
+         {
+          "datatype": "string",
+          "datavalue": {
+           "type": "string",
+           "value": "102"
+          },
+          "hash": "d6be8060930f47acaf7fff3cb29646cceeeddfa4",
+          "property": "P304",
+          "snaktype": "value"
+         }
+        ],
+        "P433": [
+         {
+          "datatype": "string",
+          "datavalue": {
+           "type": "string",
+           "value": "1982:3"
+          },
+          "hash": "145f0802c060d01442e636a367006dc00c069069",
+          "property": "P433",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P248",
+        "P304",
+        "P433"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
    ]
   },
   "descriptions": {
@@ -422087,8 +422287,8 @@
     "value": "哈尔瓦尔杜斯·佩特里"
    }
   },
-  "lastrevid": 2579976673,
-  "modified": "2026-12-09T12:39:59Z",
+  "lastrevid": 2580488128,
+  "modified": "2026-12-10T11:41:22Z",
   "ns": 0,
   "pageid": 135135189,
   "sitelinks": {},
@@ -682922,6 +683122,10 @@
     "language": "ms",
     "value": "Tora Skagesdatter"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Tora Skagesdatter"
+   },
    "nap": {
     "language": "nap",
     "value": "Tora Skagesdatter"
@@ -683063,8 +683267,8 @@
     "value": "Tora Skagesdatter"
    }
   },
-  "lastrevid": 2553761354,
-  "modified": "2026-10-06T04:23:50Z",
+  "lastrevid": 2580347881,
+  "modified": "2026-12-10T03:56:36Z",
   "ns": 0,
   "pageid": 20999502,
   "sitelinks": {

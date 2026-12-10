@@ -304574,6 +304574,44 @@
  "Q141533706": {
   "aliases": {},
   "claims": {
+   "P1248": [
+    {
+     "id": "Q141533706$472DDEE7-8DF5-4ACC-AC08-65C5DDC8F469",
+     "mainsnak": {
+      "datatype": "external-id",
+      "datavalue": {
+       "type": "string",
+       "value": "f3ab3839-a7e3-41a9-a3e5-302b8aa12c10"
+      },
+      "hash": "05f723020f12d59781ad4c47ad12e23d884fda05",
+      "property": "P1248",
+      "snaktype": "value"
+     },
+     "qualifiers": {
+      "P972": [
+       {
+        "datatype": "wikibase-item",
+        "datavalue": {
+         "type": "wikibase-entityid",
+         "value": {
+          "entity-type": "item",
+          "id": "Q120820043",
+          "numeric-id": 120820043
+         }
+        },
+        "hash": "d7d35a29953ee2c96059e9bea68d33512f9d3c03",
+        "property": "P972",
+        "snaktype": "value"
+       }
+      ]
+     },
+     "qualifiers-order": [
+      "P972"
+     ],
+     "rank": "normal",
+     "type": "statement"
+    }
+   ],
    "P21": [
     {
      "id": "Q141533706$778FEC15-F2F7-4B87-B2C4-EDAF132269D8",
@@ -305021,8 +305059,8 @@
     "value": "尼尔斯·科拉厄斯·夫兰曾"
    }
   },
-  "lastrevid": 2552429384,
-  "modified": "2026-10-03T04:23:16Z",
+  "lastrevid": 2580456759,
+  "modified": "2026-12-10T09:56:49Z",
   "ns": 0,
   "pageid": 135093695,
   "sitelinks": {},
@@ -314916,6 +314954,56 @@
         "P304",
         "P433"
        ]
+      },
+      {
+       "hash": "85cabb2fea8357ac564f1fd54c4a5945ce845aac",
+       "snaks": {
+        "P248": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q79019465",
+            "numeric-id": 79019465
+           }
+          },
+          "hash": "21d301cc2d9e923bcce2814606ae3454b49cc96c",
+          "property": "P248",
+          "snaktype": "value"
+         }
+        ],
+        "P304": [
+         {
+          "datatype": "string",
+          "datavalue": {
+           "type": "string",
+           "value": "102"
+          },
+          "hash": "d6be8060930f47acaf7fff3cb29646cceeeddfa4",
+          "property": "P304",
+          "snaktype": "value"
+         }
+        ],
+        "P433": [
+         {
+          "datatype": "string",
+          "datavalue": {
+           "type": "string",
+           "value": "1982:3"
+          },
+          "hash": "145f0802c060d01442e636a367006dc00c069069",
+          "property": "P433",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P248",
+        "P304",
+        "P433"
+       ]
       }
      ],
      "type": "statement"
@@ -314938,6 +315026,27 @@
       "property": "P26",
       "snaktype": "value"
      },
+     "qualifiers": {
+      "P1480": [
+       {
+        "datatype": "wikibase-item",
+        "datavalue": {
+         "type": "wikibase-entityid",
+         "value": {
+          "entity-type": "item",
+          "id": "Q18122778",
+          "numeric-id": 18122778
+         }
+        },
+        "hash": "9818a0fd3fce9ef046b3fee90c6845026501322d",
+        "property": "P1480",
+        "snaktype": "value"
+       }
+      ]
+     },
+     "qualifiers-order": [
+      "P1480"
+     ],
      "rank": "normal",
      "references": [
       {
@@ -315060,6 +315169,43 @@
         "P304",
         "P433"
        ]
+      },
+      {
+       "hash": "a8f436bc27a19844dba3dfa37ddeae2096a306e9",
+       "snaks": {
+        "P248": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q109265170",
+            "numeric-id": 109265170
+           }
+          },
+          "hash": "347a706b0972309319e35d9cb7c8e52310b1ce7f",
+          "property": "P248",
+          "snaktype": "value"
+         }
+        ],
+        "P304": [
+         {
+          "datatype": "string",
+          "datavalue": {
+           "type": "string",
+           "value": "374"
+          },
+          "hash": "acf5d7164962393a05844546f2f0d068bad067c3",
+          "property": "P304",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P248",
+        "P304"
+       ]
       }
      ],
      "type": "statement"
@@ -315130,6 +315276,43 @@
         "P248",
         "P304",
         "P433"
+       ]
+      },
+      {
+       "hash": "a8f436bc27a19844dba3dfa37ddeae2096a306e9",
+       "snaks": {
+        "P248": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q109265170",
+            "numeric-id": 109265170
+           }
+          },
+          "hash": "347a706b0972309319e35d9cb7c8e52310b1ce7f",
+          "property": "P248",
+          "snaktype": "value"
+         }
+        ],
+        "P304": [
+         {
+          "datatype": "string",
+          "datavalue": {
+           "type": "string",
+           "value": "374"
+          },
+          "hash": "acf5d7164962393a05844546f2f0d068bad067c3",
+          "property": "P304",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P248",
+        "P304"
        ]
       }
      ],
@@ -315547,6 +315730,43 @@
         "P304",
         "P433"
        ]
+      },
+      {
+       "hash": "a8f436bc27a19844dba3dfa37ddeae2096a306e9",
+       "snaks": {
+        "P248": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q109265170",
+            "numeric-id": 109265170
+           }
+          },
+          "hash": "347a706b0972309319e35d9cb7c8e52310b1ce7f",
+          "property": "P248",
+          "snaktype": "value"
+         }
+        ],
+        "P304": [
+         {
+          "datatype": "string",
+          "datavalue": {
+           "type": "string",
+           "value": "374"
+          },
+          "hash": "acf5d7164962393a05844546f2f0d068bad067c3",
+          "property": "P304",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P248",
+        "P304"
+       ]
       }
      ],
      "type": "statement"
@@ -315688,6 +315908,43 @@
         "P248",
         "P304",
         "P433"
+       ]
+      },
+      {
+       "hash": "a8f436bc27a19844dba3dfa37ddeae2096a306e9",
+       "snaks": {
+        "P248": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q109265170",
+            "numeric-id": 109265170
+           }
+          },
+          "hash": "347a706b0972309319e35d9cb7c8e52310b1ce7f",
+          "property": "P248",
+          "snaktype": "value"
+         }
+        ],
+        "P304": [
+         {
+          "datatype": "string",
+          "datavalue": {
+           "type": "string",
+           "value": "374"
+          },
+          "hash": "acf5d7164962393a05844546f2f0d068bad067c3",
+          "property": "P304",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P248",
+        "P304"
        ]
       }
      ],
@@ -316583,8 +316840,8 @@
     "value": "克里斯蒂娜·哈尔瓦尔德斯多特"
    }
   },
-  "lastrevid": 2579993002,
-  "modified": "2026-12-09T13:18:24Z",
+  "lastrevid": 2580491147,
+  "modified": "2026-12-10T11:49:12Z",
   "ns": 0,
   "pageid": 135098496,
   "sitelinks": {
@@ -912766,6 +913023,10 @@
    ]
   },
   "descriptions": {
+   "de": {
+    "language": "de",
+    "value": "schwedischer Jurist (1666–1722)"
+   },
    "sv": {
     "language": "sv",
     "value": "svensk lagman"
@@ -912806,8 +913067,8 @@
     "value": "Carl Broman"
    }
   },
-  "lastrevid": 2572294416,
-  "modified": "2026-11-19T22:17:24Z",
+  "lastrevid": 2580372241,
+  "modified": "2026-12-10T04:59:37Z",
   "ns": 0,
   "pageid": 51325164,
   "sitelinks": {
@@ -1026172,6 +1026433,10 @@
    ]
   },
   "descriptions": {
+   "de": {
+    "language": "de",
+    "value": "schwedischer Priester (1647–1709)"
+   },
    "sv": {
     "language": "sv",
     "value": "Kyrkoherde, senare pastor primarius, vid Tyska kyrkan i Stockholm"
@@ -1026216,8 +1026481,8 @@
     "value": "Aegidius Strauch"
    }
   },
-  "lastrevid": 2573369827,
-  "modified": "2026-11-21T21:12:01Z",
+  "lastrevid": 2580527852,
+  "modified": "2026-12-10T13:23:44Z",
   "ns": 0,
   "pageid": 64432224,
   "sitelinks": {
