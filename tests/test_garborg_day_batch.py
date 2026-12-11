@@ -290,11 +290,22 @@ def _creation_relatives():
     return qs_v1.creation_relatives(list(lines()))
 
 
+def _edit_universe():
+    """The items of `out/wikidata/edit-universe.json` (universe and one step beyond), read live by the
+    builder, so they exist. `build-reciprocal-repairs.py` writes links between them (2026-12-10)."""
+    import json as _j
+    path = REPO / "out" / "wikidata" / "edit-universe.json"
+    if not path.exists():
+        return set()
+    u = _j.loads(path.read_text(encoding="utf-8"))
+    return {x.removeprefix("wd:") for k in ("universe", "one_step") for x in (u.get(k) or [])}
+
+
 def test_every_qid_the_batch_points_at_already_exists():
     """The single-run rule. A value not in the ledger cannot resolve mid-run."""
     known = (known_qids() | VOCABULARY | known_name_items() | known_place_items()
              | known_place_items(REPO / "reports" / "occupation-qids.tsv") | known_live_values()
-             | _creation_relatives() | known_court_ranks())
+             | _creation_relatives() | known_court_ranks() | _edit_universe())
     unknown = []
     for ln in lines():
         m = QID_VALUE.match(ln)
