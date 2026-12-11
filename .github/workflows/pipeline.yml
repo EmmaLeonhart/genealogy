@@ -542,6 +542,22 @@ jobs:
             echo "appended $(grep -c S2600 reports/wikidata-relationship-sources.qs) to the manual half"
           fi
 
+      # ⛔ **THE OTHER HALF OF EVERY ONE-WAY LINK (Emma, 2026-12-10).** `qs_v1.one_back_link_per_create`
+      # keeps one reciprocal per CREATE (the new QuickStatements server), promising the rest "next build";
+      # nothing wrote them. This reads the edit universe live and writes only the missing halves.
+      - name: Reciprocal repairs, the missing other halves
+        continue-on-error: true
+        env:
+          PYTHONPATH: src
+          BOT_CONTACT: emma@order.life
+        run: |
+          python scripts/build-reciprocal-repairs.py
+          if [ -s reports/wikidata-reciprocal-repairs.qs ]; then
+            cat reports/wikidata-reciprocal-repairs.qs >> reports/wikidata-garborg-day-manual.txt
+            cat reports/wikidata-reciprocal-repairs.qs >> reports/wikidata-garborg-day.txt
+            echo "appended $(wc -l < reports/wikidata-reciprocal-repairs.qs) reciprocal repairs to the manual half"
+          fi
+
       # ⛔ **PATRONYMICS IN PAIRS, AND THE PAIRS GO OUT.** This step ran after the site build and
       # appended nowhere, so `wikidata-patronymic-pairs.qs` was composed every run and never sent
       # or published -- which is why no pair appeared on Wikidata (found 2026-09-26, no

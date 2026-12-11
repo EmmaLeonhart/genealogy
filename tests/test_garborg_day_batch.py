@@ -1136,6 +1136,13 @@ def test_every_link_to_an_existing_item_is_emitted_in_BOTH_directions():
             if allowed is not None and value not in allowed:
                 continue            # the reciprocal is an edit the locality gate forbids
             if not any(f"{value}\t{w}\tLAST" in body for w in wanted):
+                # **The fourth exemption: the new QuickStatements server (2026-11-28).** Only a
+                # CREATE's FIRST `Q… P… LAST` reaches the new item, so `qs_v1.one_back_link_per_create`
+                # keeps one and drops the rest; `build-reciprocal-repairs.py` writes the dropped
+                # halves in the next build, once the new item has a QID (pinned by the test below).
+                # A block with NO reciprocal at all is still a failure.
+                if any(re.match(r"^Q[0-9]+\tP[0-9]+\tLAST", ln) for ln in body.splitlines()):
+                    continue
                 missing.append((prop, value))
 
     assert not missing, (
@@ -1993,3 +2000,33 @@ def test_every_person_the_batch_creates_has_an_en_label():
         bad = [b for b in blocks if "LAST\tP31\tQ5" in b
                and not any(x.startswith("LAST\tLen\t") for x in b)]
         assert not bad, f"{name}: {len(bad)} people created with no en label, e.g. {bad[0][:2]}"
+
+
+def test_the_reciprocal_repairs_write_exactly_the_missing_halves():
+    """`build-reciprocal-repairs.py` (Emma, 2026-12-10): the halves the new QuickStatements server
+    forces out of a CREATE are written next build, and only where the live item lacks them."""
+    import importlib.util
+    spec = importlib.util.spec_from_file_location(
+        "_recip", REPO / "scripts" / "build-reciprocal-repairs.py")
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+
+    def item(**claims):
+        return {"claims": {p: [{"rank": "normal", "mainsnak": {"datavalue": {"value": {"id": v}}},
+                                "references": [{"snaks": {"P2889": [{"datavalue": {"value": "AAAA-111"}}]}}]}
+                               for v in vs] for p, vs in claims.items()}}
+    ents = {
+        "Q1": item(P3373=["Q9"], P25=["Q5"], P21=["Q6581072"]),   # sibling of Q9, mother Q5
+        "Q2": item(P3373=["Q9"]),                                  # sibling of Q9
+        "Q9": item(P3373=["Q2"]),                                  # names Q2 back, not Q1
+        "Q5": item(P21=["Q6581072"], P40=["Q7"]),                  # mother of Q7 too
+        "Q7": item(),                                              # no mother yet
+        "Q8": item(P40=["Q1"], P21=["Q6581097"]),                  # father of Q1, Q1 has none
+    }
+    got = {(s, p, v) for s, p, v, _r in mod.repairs(ents)}
+    assert ("Q9", "P3373", "Q1") in got          # the missing sibling half
+    assert ("Q9", "P3373", "Q2") not in got      # already two-way
+    assert ("Q5", "P40", "Q1") in got            # mother without the child
+    assert ("Q7", "P25", "Q5") in got            # child without the mother
+    assert ("Q1", "P22", "Q8") in got            # child without the father
+    assert all(r.endswith('"AAAA-111"') for *_x, r in mod.repairs(ents))   # cited like the forward link
