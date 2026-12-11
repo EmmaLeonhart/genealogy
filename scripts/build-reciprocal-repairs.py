@@ -137,7 +137,9 @@ def main():
     qids = {x.removeprefix("wd:") for k in ("universe", "one_step") for x in (u.get(k) or [])}
     entities = fetch(qids)
     rows = repairs(entities)
-    lines = [f"wd:{s}\t{p}\twd:{v}{ref}" for s, p, v, ref in rows]
+    # Bare, like every batch file at this point of the pipeline: the namespacing step adds `wd:`
+    # later, and the order pass (qs_v1.parse) refuses a prefixed subject (run 48737853032).
+    lines = [f"{s}\t{p}\t{v}{ref}" for s, p, v, ref in rows]
     OUT.write_text(("\n".join(lines) + "\n") if lines else "", encoding="utf-8", newline="\n")
     by = {}
     for _s, p, _v, _r in rows:

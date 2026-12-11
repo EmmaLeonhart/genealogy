@@ -797,7 +797,8 @@ jobs:
           # wikidata-garborg-name-items.txt too: build-garborg-day.py --compose rebuilds it (bare) before it reads it,
           # so the stored wd: copy never reaches a reader inside the run.
           for name in ("wikidata-garborg-day.txt", "wikidata-garborg-day-auto.txt", "wikidata-garborg-day-manual.txt",
-                       "wikidata-familysearch-day.txt", "wikidata-garborg-name-items.txt"):
+                       "wikidata-familysearch-day.txt", "wikidata-garborg-name-items.txt",
+                       "wikidata-reciprocal-repairs.qs"):
               p = Path("reports") / name
               if p.exists():
                   text = p.read_text(encoding="utf-8")
