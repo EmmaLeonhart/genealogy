@@ -16635,18 +16635,18 @@
    ],
    "P735": [
     {
-     "id": "Q1045763$a4cd3d98-4b4e-553f-db49-c350807291b2",
+     "id": "Q1045763$453CDB55-C93E-4E51-8718-B1B2441B7269",
      "mainsnak": {
       "datatype": "wikibase-item",
       "datavalue": {
        "type": "wikibase-entityid",
        "value": {
         "entity-type": "item",
-        "id": "Q8055328",
-        "numeric-id": 8055328
+        "id": "Q142462969",
+        "numeric-id": 142462969
        }
       },
-      "hash": "d5c9967a869436bc920d610349cf0dff67bd0cd2",
+      "hash": "a720247170d6c8cac54bf9d332303337f4d1483e",
       "property": "P735",
       "snaktype": "value"
      },
@@ -16843,8 +16843,8 @@
     "value": "德川賴宣"
    }
   },
-  "lastrevid": 2556894950,
-  "modified": "2026-10-14T10:48:57Z",
+  "lastrevid": 2580903876,
+  "modified": "2026-12-11T07:13:09Z",
   "ns": 0,
   "pageid": 994843,
   "sitelinks": {
@@ -91788,6 +91788,51 @@
       }
      ],
      "type": "statement"
+    },
+    {
+     "id": "Q136376355$542CE3AA-DF6F-4411-B4A6-801E4B001DDA",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q5040253",
+        "numeric-id": 5040253
+       }
+      },
+      "hash": "66f6943271f506a7559bf3dd5041e897854aadd2",
+      "property": "P40",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "ecce4e2279e18c8b4aa96396e18c5d29fb05c746",
+       "snaks": {
+        "P3452": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q5040253",
+            "numeric-id": 5040253
+           }
+          },
+          "hash": "94559b99bbff767b35e88a608fa17b4a16dac4be",
+          "property": "P3452",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P3452"
+       ]
+      }
+     ],
+     "type": "statement"
     }
    ],
    "P735": [
@@ -91915,8 +91960,8 @@
     "value": "卡尔·古斯塔夫·洛文耶尔姆"
    }
   },
-  "lastrevid": 2553632833,
-  "modified": "2026-10-05T21:24:26Z",
+  "lastrevid": 2580881355,
+  "modified": "2026-12-11T06:04:34Z",
   "ns": 0,
   "pageid": 130067226,
   "sitelinks": {},
@@ -716911,6 +716956,96 @@
      },
      "rank": "normal",
      "type": "statement"
+    },
+    {
+     "id": "Q231827$BF1B7C58-586F-4482-A09D-5B05FAC11EE2",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q24013772",
+        "numeric-id": 24013772
+       }
+      },
+      "hash": "d62d17c93ec450f27915a5c3c87a3e51e963b052",
+      "property": "P40",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "f17d4aca12a03e0140480321c26f433c1f2bf25f",
+       "snaks": {
+        "P3452": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q24013772",
+            "numeric-id": 24013772
+           }
+          },
+          "hash": "b65720e242db7483800a49ef879f00a6f7dbe45f",
+          "property": "P3452",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P3452"
+       ]
+      }
+     ],
+     "type": "statement"
+    },
+    {
+     "id": "Q231827$F5E2C558-9B0F-4D37-AC6A-AC78CF7F6671",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q75382898",
+        "numeric-id": 75382898
+       }
+      },
+      "hash": "8ddb2ce229d3c7f500ac871c3cd54980acbeb40e",
+      "property": "P40",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "7e04a94ff6e460f5763245e0e5fd2584d97e9806",
+       "snaks": {
+        "P3452": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q75382898",
+            "numeric-id": 75382898
+           }
+          },
+          "hash": "b9913cf6e4aef1aca789a68d8cd880994be00c1c",
+          "property": "P3452",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P3452"
+       ]
+      }
+     ],
+     "type": "statement"
     }
    ],
    "P4159": [
@@ -717885,8 +718020,8 @@
     "value": "埃斯拜的埃芒加德"
    }
   },
-  "lastrevid": 2573044727,
-  "modified": "2026-11-21T06:18:19Z",
+  "lastrevid": 2580928030,
+  "modified": "2026-12-11T08:43:10Z",
   "ns": 0,
   "pageid": 225671,
   "sitelinks": {

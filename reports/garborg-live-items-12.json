@@ -721181,6 +721181,51 @@
      },
      "rank": "normal",
      "type": "statement"
+    },
+    {
+     "id": "Q246812$9A0C6D76-8E2E-4931-8964-086B447C6E0B",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q75385223",
+        "numeric-id": 75385223
+       }
+      },
+      "hash": "80db535584d1ec330f06142b604f0f2ca923d5b2",
+      "property": "P40",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "4b1e8b7df63d3cd1d9ab690f93cd59cdd94f7b78",
+       "snaks": {
+        "P3452": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q75385223",
+            "numeric-id": 75385223
+           }
+          },
+          "hash": "59f6a24a06abca912e6a83d52a8f6c941af6249d",
+          "property": "P3452",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P3452"
+       ]
+      }
+     ],
+     "type": "statement"
     }
    ],
    "P4159": [
@@ -722436,8 +722481,8 @@
     "value": "斯文·埃斯特里德森"
    }
   },
-  "lastrevid": 2558248943,
-  "modified": "2026-10-18T04:34:07Z",
+  "lastrevid": 2580897067,
+  "modified": "2026-12-11T06:48:37Z",
   "ns": 0,
   "pageid": 239668,
   "sitelinks": {

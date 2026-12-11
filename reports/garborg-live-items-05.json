@@ -102354,6 +102354,53 @@
      "type": "statement"
     }
    ],
+   "P22": [
+    {
+     "id": "Q135524789$A582A44A-BA27-4E48-8257-D5A34961B73A",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q1466794",
+        "numeric-id": 1466794
+       }
+      },
+      "hash": "35fcae88cd234cba100e97634afa74b7d6c8dfde",
+      "property": "P22",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "04758036a8eef6c13c510af4c4cc93bc90cd6df8",
+       "snaks": {
+        "P3452": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q1466794",
+            "numeric-id": 1466794
+           }
+          },
+          "hash": "525d10f9d9691f17df17c454e71386f02d62e8b4",
+          "property": "P3452",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P3452"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
    "P31": [
     {
      "id": "Q135524789$D731E297-8E13-4948-9898-DAB15EC9A2CB",
@@ -102443,8 +102490,8 @@
     "value": "丹波重明"
    }
   },
-  "lastrevid": 2526978157,
-  "modified": "2026-08-04T03:23:32Z",
+  "lastrevid": 2580936258,
+  "modified": "2026-12-11T09:18:18Z",
   "ns": 0,
   "pageid": 129260719,
   "sitelinks": {},
@@ -835985,6 +836032,51 @@
       }
      ],
      "type": "statement"
+    },
+    {
+     "id": "Q447333$E4667682-B94F-45EF-A675-470EA1334D95",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q747939",
+        "numeric-id": 747939
+       }
+      },
+      "hash": "8963db6467d7434437b6ddfc7b7137d94d322f1e",
+      "property": "P40",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "8a8347cd81c3dcc5c5e9dd3a596cdf4d19a694e7",
+       "snaks": {
+        "P3452": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q747939",
+            "numeric-id": 747939
+           }
+          },
+          "hash": "c0bca6b78fdce811ce5489f8e051656a7979edc1",
+          "property": "P3452",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P3452"
+       ]
+      }
+     ],
+     "type": "statement"
     }
    ],
    "P4159": [
@@ -836605,8 +836697,8 @@
     "value": "波蘭的Richeza"
    }
   },
-  "lastrevid": 2572024018,
-  "modified": "2026-11-19T12:23:32Z",
+  "lastrevid": 2580928639,
+  "modified": "2026-12-11T08:46:04Z",
   "ns": 0,
   "pageid": 422071,
   "sitelinks": {
@@ -871754,6 +871846,96 @@
      ],
      "rank": "normal",
      "type": "statement"
+    },
+    {
+     "id": "Q47365$C6BEA9BE-FAC0-4D61-B812-504AEB0C119B",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q5394093",
+        "numeric-id": 5394093
+       }
+      },
+      "hash": "caf95defd39047371dbafa7f62947f5448aa1c46",
+      "property": "P40",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "565d88b84664f374597bfcb00815de8e8e625716",
+       "snaks": {
+        "P3452": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q5394093",
+            "numeric-id": 5394093
+           }
+          },
+          "hash": "5fe19d3fa0c639df110dbda57e0ccf0f2ccc39d1",
+          "property": "P3452",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P3452"
+       ]
+      }
+     ],
+     "type": "statement"
+    },
+    {
+     "id": "Q47365$7154A23D-86A9-4D4F-AA13-87AF5F99AEA8",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q98241908",
+        "numeric-id": 98241908
+       }
+      },
+      "hash": "8f7ca88c852dfb5a54de221633676a4cc6f371f8",
+      "property": "P40",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "0b9f35909e26895701c5b3911d4a277f9e3bfd2e",
+       "snaks": {
+        "P3452": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q98241908",
+            "numeric-id": 98241908
+           }
+          },
+          "hash": "c0aa7478cb763a411737a79359740deafb0c9980",
+          "property": "P3452",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P3452"
+       ]
+      }
+     ],
+     "type": "statement"
     }
    ],
    "P409": [
@@ -878085,8 +878267,8 @@
     "value": "瑪麗·安托瓦內特"
    }
   },
-  "lastrevid": 2576418618,
-  "modified": "2026-11-30T19:28:44Z",
+  "lastrevid": 2580928721,
+  "modified": "2026-12-11T08:46:31Z",
   "ns": 0,
   "pageid": 49478,
   "sitelinks": {
@@ -903496,6 +903678,53 @@
      "type": "statement"
     }
    ],
+   "P40": [
+    {
+     "id": "Q50475909$29D0609C-83ED-4057-BBEE-502ACCCD8BD6",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q75759110",
+        "numeric-id": 75759110
+       }
+      },
+      "hash": "a185761dfc6e477e6682280858ec54f957896a3e",
+      "property": "P40",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "2f22099d6add2d26269015431bd216b1a4cf3cc6",
+       "snaks": {
+        "P3452": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q75759110",
+            "numeric-id": 75759110
+           }
+          },
+          "hash": "ae16ae87b9f9b399c8938e7aad720278f7f9a4d0",
+          "property": "P3452",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P3452"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
    "P4638": [
     {
      "id": "Q50475909$2573B945-4C75-4607-9669-B7B5CD48943B",
@@ -904457,8 +904686,8 @@
     "value": "奧地利-托斯卡納的瑪麗亞·路易莎 (1798-1857)"
    }
   },
-  "lastrevid": 2569277287,
-  "modified": "2026-11-14T16:59:39Z",
+  "lastrevid": 2580928763,
+  "modified": "2026-12-11T08:46:43Z",
   "ns": 0,
   "pageid": 51432882,
   "sitelinks": {

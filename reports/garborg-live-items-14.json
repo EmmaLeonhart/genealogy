@@ -668604,6 +668604,53 @@
      "type": "statement"
     }
    ],
+   "P40": [
+    {
+     "id": "Q163102$1BD98E33-47E5-4AB3-A122-33F562DB8339",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142423396",
+        "numeric-id": 142423396
+       }
+      },
+      "hash": "c70f6b6c76f32d187a76098778af0db3abdb10e0",
+      "property": "P40",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "707138faeebb117003c15d6594fd00c836310580",
+       "snaks": {
+        "P3452": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q142423396",
+            "numeric-id": 142423396
+           }
+          },
+          "hash": "ceed16103bc8e3987bce851b9983ecc0b984de58",
+          "property": "P3452",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P3452"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
    "P4159": [
     {
      "id": "Q163102$58C95710-1FCF-41B4-94E1-1866C7AF130B",
@@ -670099,8 +670146,8 @@
     "value": "亨利七世"
    }
   },
-  "lastrevid": 2579176555,
-  "modified": "2026-12-08T02:07:35Z",
+  "lastrevid": 2580888267,
+  "modified": "2026-12-11T06:25:24Z",
   "ns": 0,
   "pageid": 163894,
   "sitelinks": {
@@ -708864,6 +708911,51 @@
       }
      ],
      "type": "statement"
+    },
+    {
+     "id": "Q18239134$C25EE784-53D9-4CF7-9D08-86CD3DA6A4D1",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q123671334",
+        "numeric-id": 123671334
+       }
+      },
+      "hash": "b037ab64e91ff627be3a9a6469293a57b0b289e1",
+      "property": "P40",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "d11ab18be7ac7139192615abf1812b142ea9a23e",
+       "snaks": {
+        "P3452": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q123671334",
+            "numeric-id": 123671334
+           }
+          },
+          "hash": "91d4f49084a93e1081bbe8ec8e134ae278689d98",
+          "property": "P3452",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P3452"
+       ]
+      }
+     ],
+     "type": "statement"
     }
    ],
    "P5587": [
@@ -709529,8 +709621,8 @@
     "value": "Emanuel af Geijerstam"
    }
   },
-  "lastrevid": 2568788084,
-  "modified": "2026-11-13T17:20:58Z",
+  "lastrevid": 2580891699,
+  "modified": "2026-12-11T06:33:50Z",
   "ns": 0,
   "pageid": 19768227,
   "sitelinks": {
@@ -784426,6 +784518,51 @@
       }
      ],
      "type": "statement"
+    },
+    {
+     "id": "Q29042590$59DBA129-BB96-4328-AE73-A36F004A243A",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q313436",
+        "numeric-id": 313436
+       }
+      },
+      "hash": "f920e12a07e3f9506f78cfbeb8d4ad0190590a4b",
+      "property": "P22",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "50cd756a9d8e93cec66c61ba4c4f91c9b2410324",
+       "snaks": {
+        "P3452": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q313436",
+            "numeric-id": 313436
+           }
+          },
+          "hash": "d7fc75639b330dc6e0a3b98bb204d61d1f1e3b8f",
+          "property": "P3452",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P3452"
+       ]
+      }
+     ],
+     "type": "statement"
     }
    ],
    "P25": [
@@ -785105,8 +785242,8 @@
     "value": "Holmfrid Eriksdotter"
    }
   },
-  "lastrevid": 2553761114,
-  "modified": "2026-10-06T04:23:10Z",
+  "lastrevid": 2580941467,
+  "modified": "2026-12-11T09:35:40Z",
   "ns": 0,
   "pageid": 30701808,
   "sitelinks": {
@@ -860083,14 +860220,6 @@
     {
      "language": "cs",
      "value": "Theodor I. Laskaris"
-    },
-    {
-     "language": "cs",
-     "value": "Theodóros"
-    },
-    {
-     "language": "cs",
-     "value": "Theodore"
     }
    ],
    "de": [
@@ -864002,8 +864131,8 @@
     "value": "狄奥多一世"
    }
   },
-  "lastrevid": 2577054422,
-  "modified": "2026-12-02T18:47:57Z",
+  "lastrevid": 2580935605,
+  "modified": "2026-12-11T09:16:17Z",
   "ns": 0,
   "pageid": 39658,
   "sitelinks": {

@@ -1008704,6 +1008704,51 @@
       }
      ],
      "type": "statement"
+    },
+    {
+     "id": "Q9002343$FE72B7CB-158E-4AE0-9C5E-C4BF52019333",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q141150158",
+        "numeric-id": 141150158
+       }
+      },
+      "hash": "1067bc922b3eed57d69c16b5fa50af3c3411ad77",
+      "property": "P40",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "b7c9d465369019a795e20c399da54c2f92c29d83",
+       "snaks": {
+        "P3452": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q141150158",
+            "numeric-id": 141150158
+           }
+          },
+          "hash": "6289d85deb75410d0ba801e58ab8b4da7bf0574a",
+          "property": "P3452",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P3452"
+       ]
+      }
+     ],
+     "type": "statement"
     }
    ],
    "P4629": [
@@ -1009890,8 +1009935,8 @@
     "value": "Heber C. Kimball"
    }
   },
-  "lastrevid": 2575933004,
-  "modified": "2026-11-29T02:01:37Z",
+  "lastrevid": 2580917411,
+  "modified": "2026-12-11T08:00:32Z",
   "ns": 0,
   "pageid": 9061671,
   "sitelinks": {

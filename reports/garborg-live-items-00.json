@@ -89780,6 +89780,27 @@
      "type": "statement"
     }
    ],
+   "P735": [
+    {
+     "id": "Q1329792$DBB79400-358E-49F9-BE3F-5945BB2DBC58",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142463473",
+        "numeric-id": 142463473
+       }
+      },
+      "hash": "4d31e7303db6c6e82b690f3d1f1729111f26e0c7",
+      "property": "P735",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "type": "statement"
+    }
+   ],
    "P97": [
     {
      "id": "Q1329792$36b581c2-6131-4334-9a04-1ccc082789ee",
@@ -90001,8 +90022,8 @@
     "value": "宇喜多秀家"
    }
   },
-  "lastrevid": 2553773295,
-  "modified": "2026-10-06T05:13:57Z",
+  "lastrevid": 2580924281,
+  "modified": "2026-12-11T08:27:12Z",
   "ns": 0,
   "pageid": 1269500,
   "sitelinks": {
@@ -671161,6 +671182,51 @@
       }
      ],
      "type": "statement"
+    },
+    {
+     "id": "Q152256$29A424A7-E022-40DF-83AC-68E9EE764DC7",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q75247652",
+        "numeric-id": 75247652
+       }
+      },
+      "hash": "262e9b316dafe53bb405c9984f2d7c06761c1a83",
+      "property": "P40",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "a60dc1db6ac104b1950b331f43288fef94608c20",
+       "snaks": {
+        "P3452": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q75247652",
+            "numeric-id": 75247652
+           }
+          },
+          "hash": "5b142c25a6ffafc1f5f3881f430027ca360a1ee0",
+          "property": "P3452",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P3452"
+       ]
+      }
+     ],
+     "type": "statement"
     }
    ],
    "P4159": [
@@ -673517,8 +673583,8 @@
     "value": "康拉德二世"
    }
   },
-  "lastrevid": 2579278711,
-  "modified": "2026-12-08T09:06:23Z",
+  "lastrevid": 2580885817,
+  "modified": "2026-12-11T06:18:27Z",
   "ns": 0,
   "pageid": 153650,
   "sitelinks": {
@@ -861391,6 +861457,51 @@
      },
      "rank": "normal",
      "type": "statement"
+    },
+    {
+     "id": "Q363968$B63C547F-4C3B-4398-94A5-6999F4032B8D",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q132562134",
+        "numeric-id": 132562134
+       }
+      },
+      "hash": "e0a68f57d3847ffe526d559dc0685e74fb4c8171",
+      "property": "P40",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "3984e1fe854d6f2c99ac358682b309f97a852bc1",
+       "snaks": {
+        "P3452": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q132562134",
+            "numeric-id": 132562134
+           }
+          },
+          "hash": "0d209fd2f51ab634348c2def06311c93d4b18b31",
+          "property": "P3452",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P3452"
+       ]
+      }
+     ],
+     "type": "statement"
     }
    ],
    "P4145": [
@@ -862935,8 +863046,8 @@
     "value": "Fritz von Dardel"
    }
   },
-  "lastrevid": 2572215369,
-  "modified": "2026-11-19T19:16:17Z",
+  "lastrevid": 2580901272,
+  "modified": "2026-12-11T07:02:26Z",
   "ns": 0,
   "pageid": 346748,
   "sitelinks": {
