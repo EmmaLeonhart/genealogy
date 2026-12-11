@@ -46,7 +46,10 @@ def no_names(lines):
     for b in blocks:
         if b and b[0] == "CREATE" and not any(l.split("\t")[1:3] == ["P31", "Q5"] for l in b if l.startswith("LAST\t")):
             dropped += 1
-            continue
+            # Only the name item's OWN lines go: the CREATE and every line naming LAST. Edits on existing items that
+            # follow it in the file stay (2026-12-10: with no "other individuals" the order pass put all 122 of a
+            # day's existing-item edits after the last name item, and dropping the whole block lost every one).
+            b = [l for l in b if l != "CREATE" and not l.startswith("LAST\t") and l.split("\t")[2:3] != ["LAST"]]
         out.extend(l for l in b if l.split("\t")[1:2] not in (["P734"], ["P735"]))
     return out, dropped
 
