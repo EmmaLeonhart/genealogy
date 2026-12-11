@@ -849404,6 +849404,53 @@
      "type": "statement"
     }
    ],
+   "P25": [
+    {
+     "id": "Q38156577$61C1A742-1C7B-48E9-834C-3286C63FBC5C",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q57339629",
+        "numeric-id": 57339629
+       }
+      },
+      "hash": "f4a051abc2fd8b5e28fb20880e77d0147975951c",
+      "property": "P25",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "5ac7078a1b4b6d6e206fc66460a31ea55ecdf02d",
+       "snaks": {
+        "P3452": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q57339629",
+            "numeric-id": 57339629
+           }
+          },
+          "hash": "3c01bb362813361fba3703cf5eccabec59e57253",
+          "property": "P3452",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P3452"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
    "P26": [
     {
      "id": "Q38156577$46b802d1-4d64-1dbd-5c2f-3de612de849f",
@@ -849815,8 +849862,8 @@
     "value": "Jacob Sahlgren"
    }
   },
-  "lastrevid": 2577712460,
-  "modified": "2026-12-04T12:30:51Z",
+  "lastrevid": 2580955081,
+  "modified": "2026-12-11T10:21:38Z",
   "ns": 0,
   "pageid": 39524069,
   "sitelinks": {

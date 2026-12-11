@@ -580428,7 +580428,28 @@
       "property": "P22",
       "snaktype": "value"
      },
-     "rank": "normal",
+     "qualifiers": {
+      "P1480": [
+       {
+        "datatype": "wikibase-item",
+        "datavalue": {
+         "type": "wikibase-entityid",
+         "value": {
+          "entity-type": "item",
+          "id": "Q22979588",
+          "numeric-id": 22979588
+         }
+        },
+        "hash": "5248bf4afdf0317af8473189e076a5f4538e2387",
+        "property": "P1480",
+        "snaktype": "value"
+       }
+      ]
+     },
+     "qualifiers-order": [
+      "P1480"
+     ],
+     "rank": "deprecated",
      "references": [
       {
        "hash": "f7de488a2851fff8efde183ea2da6303bb1dc6b5",
@@ -580685,11 +580706,27 @@
       "property": "P40",
       "snaktype": "value"
      },
-     "rank": "normal",
+     "rank": "deprecated",
      "references": [
       {
-       "hash": "181da5af328956ef83bc108b39266af02f3e0368",
+       "hash": "2da648ad01ee14044b05d279fd6d0b090113a43b",
        "snaks": {
+        "P1480": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q22979588",
+            "numeric-id": 22979588
+           }
+          },
+          "hash": "5248bf4afdf0317af8473189e076a5f4538e2387",
+          "property": "P1480",
+          "snaktype": "value"
+         }
+        ],
         "P2889": [
          {
           "datatype": "external-id",
@@ -580704,29 +580741,11 @@
         ]
        },
        "snaks-order": [
-        "P2889"
+        "P2889",
+        "P1480"
        ]
       }
      ],
-     "type": "statement"
-    },
-    {
-     "id": "Q141626573$77846EAC-3579-4F62-8436-8B19288BAAB4",
-     "mainsnak": {
-      "datatype": "wikibase-item",
-      "datavalue": {
-       "type": "wikibase-entityid",
-       "value": {
-        "entity-type": "item",
-        "id": "Q141628167",
-        "numeric-id": 141628167
-       }
-      },
-      "hash": "20ca1fd227a364c1114542bb3e11e6912b8db462",
-      "property": "P40",
-      "snaktype": "value"
-     },
-     "rank": "normal",
      "type": "statement"
     }
    ],
@@ -580915,8 +580934,8 @@
     "value": "阿尔伯特·德·盖内韦"
    }
   },
-  "lastrevid": 2554215337,
-  "modified": "2026-10-06T23:33:15Z",
+  "lastrevid": 2580960816,
+  "modified": "2026-12-11T10:42:59Z",
   "ns": 0,
   "pageid": 135203693,
   "sitelinks": {},

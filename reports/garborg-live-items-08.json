@@ -678061,6 +678061,51 @@
       }
      ],
      "type": "statement"
+    },
+    {
+     "id": "Q181896$C9572271-040C-4DAC-8DF1-D0CF0342566D",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q25173318",
+        "numeric-id": 25173318
+       }
+      },
+      "hash": "696ca34aea2f42cfa1a1f734e54a5058019eb4f5",
+      "property": "P26",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "508e62d4978e3db0ece3c954676dcbe79c24d4da",
+       "snaks": {
+        "P3452": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q25173318",
+            "numeric-id": 25173318
+           }
+          },
+          "hash": "0d59b3ae561208241be01167951f58351a54787d",
+          "property": "P3452",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P3452"
+       ]
+      }
+     ],
+     "type": "statement"
     }
    ],
    "P2600": [
@@ -681156,8 +681201,8 @@
     "value": "斯溫"
    }
   },
-  "lastrevid": 2580891544,
-  "modified": "2026-12-11T06:33:25Z",
+  "lastrevid": 2580974534,
+  "modified": "2026-12-11T11:30:25Z",
   "ns": 0,
   "pageid": 181030,
   "sitelinks": {

@@ -790178,6 +790178,53 @@
      "type": "statement"
     }
    ],
+   "P25": [
+    {
+     "id": "Q41830$70DAF5B3-1ED7-4BF7-9360-379A19FA945C",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q136816772",
+        "numeric-id": 136816772
+       }
+      },
+      "hash": "d508a2f4b905c84523ca06da5f252121daf20d2f",
+      "property": "P25",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "3159fe5218e3b992de2f2ba469b4a2955bcdfb3c",
+       "snaks": {
+        "P3452": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q136816772",
+            "numeric-id": 136816772
+           }
+          },
+          "hash": "f7912e6c9accff833d43c72acabaa0e9afce2620",
+          "property": "P3452",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P3452"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
    "P26": [
     {
      "id": "Q41830$4C1C5215-416E-4F18-8633-2A83A9E03CBA",
@@ -793299,8 +793346,8 @@
     "value": "安德洛尼卡一世"
    }
   },
-  "lastrevid": 2574323418,
-  "modified": "2026-11-24T05:47:07Z",
+  "lastrevid": 2580955134,
+  "modified": "2026-12-11T10:21:49Z",
   "ns": 0,
   "pageid": 44091,
   "sitelinks": {

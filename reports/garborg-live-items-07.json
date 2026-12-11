@@ -31960,6 +31960,53 @@
      "type": "statement"
     }
    ],
+   "P26": [
+    {
+     "id": "Q110621143$8570F2A7-2CE9-4B6C-AB6B-E36AA80CBCDE",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q110621142",
+        "numeric-id": 110621142
+       }
+      },
+      "hash": "28b716f5aba136ade3cbfc0221a40d1149618b46",
+      "property": "P26",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "101fa6f537b337d7aff84a9b7e70241aa0bc9f4c",
+       "snaks": {
+        "P3452": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q110621142",
+            "numeric-id": 110621142
+           }
+          },
+          "hash": "b8255e7ceaab8a678b4c70aff9783cc856a6a6d7",
+          "property": "P3452",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P3452"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
    "P2600": [
     {
      "id": "Q110621143$8d5c0b31-48f8-0790-c6cf-9657635c0cb2",
@@ -32929,8 +32976,8 @@
     "value": "Brita Stuart"
    }
   },
-  "lastrevid": 2553863910,
-  "modified": "2026-10-06T10:15:39Z",
+  "lastrevid": 2580959677,
+  "modified": "2026-12-11T10:38:32Z",
   "ns": 0,
   "pageid": 105666368,
   "sitelinks": {},
@@ -56779,6 +56826,51 @@
       }
      ],
      "type": "statement"
+    },
+    {
+     "id": "Q11855015$BD46683F-777C-4F95-BFA0-3919FF61A94D",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q139242569",
+        "numeric-id": 139242569
+       }
+      },
+      "hash": "cd18fb7caa7841bc9461cf9a90c42c63dbb37c2f",
+      "property": "P26",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "3a7090ac48b8279ef24104035803bdf0b41f1fbd",
+       "snaks": {
+        "P3452": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q139242569",
+            "numeric-id": 139242569
+           }
+          },
+          "hash": "ce782ac1bc7ded40597cc34ac90f4005887f7f1d",
+          "property": "P3452",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P3452"
+       ]
+      }
+     ],
+     "type": "statement"
     }
    ],
    "P2600": [
@@ -58110,8 +58202,8 @@
     "value": "卡爾·羅伯特·曼納海姆"
    }
   },
-  "lastrevid": 2574717007,
-  "modified": "2026-11-25T05:58:30Z",
+  "lastrevid": 2580961391,
+  "modified": "2026-12-11T10:44:59Z",
   "ns": 0,
   "pageid": 12987822,
   "sitelinks": {
@@ -535029,27 +535121,6 @@
      "type": "statement"
     }
    ],
-   "P3373": [
-    {
-     "id": "Q141628167$CCF3681E-82EB-4CA7-B661-22930C07DA2A",
-     "mainsnak": {
-      "datatype": "wikibase-item",
-      "datavalue": {
-       "type": "wikibase-entityid",
-       "value": {
-        "entity-type": "item",
-        "id": "Q623233",
-        "numeric-id": 623233
-       }
-      },
-      "hash": "1c5bf75945558e886011f9cbde5e92949a19939e",
-      "property": "P3373",
-      "snaktype": "value"
-     },
-     "rank": "normal",
-     "type": "statement"
-    }
-   ],
    "P40": [
     {
      "id": "Q141628167$DCC4FAFA-8A7E-4710-AD4C-8EB9777FEC87",
@@ -535202,8 +535273,8 @@
     "value": "阿伊蒙"
    }
   },
-  "lastrevid": 2554769417,
-  "modified": "2026-10-07T23:49:58Z",
+  "lastrevid": 2580960713,
+  "modified": "2026-12-11T10:42:33Z",
   "ns": 0,
   "pageid": 135205673,
   "sitelinks": {},
