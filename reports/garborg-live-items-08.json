@@ -477953,11 +477953,11 @@
        "type": "wikibase-entityid",
        "value": {
         "entity-type": "item",
-        "id": "Q141581285",
-        "numeric-id": 141581285
+        "id": "Q110080741",
+        "numeric-id": 110080741
        }
       },
-      "hash": "db83be8ce5e5feba3fc899b4d3a689489fc74056",
+      "hash": "654948649e3f4bf987ed9a37ab4a110f1abb4c6a",
       "property": "P22",
       "snaktype": "value"
      },
@@ -478298,8 +478298,8 @@
     "value": "玛尔塔·卡塔里娜·贝尔恩斯特罗姆"
    }
   },
-  "lastrevid": 2550373249,
-  "modified": "2026-09-28T07:24:47Z",
+  "lastrevid": 2580737903,
+  "modified": "2026-12-10T23:21:49Z",
   "ns": 0,
   "pageid": 135145711,
   "sitelinks": {},
@@ -496913,11 +496913,11 @@
        "type": "wikibase-entityid",
        "value": {
         "entity-type": "item",
-        "id": "Q141612328",
-        "numeric-id": 141612328
+        "id": "Q59510241",
+        "numeric-id": 59510241
        }
       },
-      "hash": "e483b10bc9a3dfc7805bbf103a066887db7d5ad9",
+      "hash": "42850eae03ced528c985b566062240dd87fe6ccd",
       "property": "P40",
       "snaktype": "value"
      },
@@ -497090,8 +497090,8 @@
     "value": "埃巴·翁·夫里埃德里克斯"
    }
   },
-  "lastrevid": 2551700338,
-  "modified": "2026-10-01T09:03:46Z",
+  "lastrevid": 2580737728,
+  "modified": "2026-12-10T23:21:32Z",
   "ns": 0,
   "pageid": 135149553,
   "sitelinks": {},
@@ -816584,6 +816584,64 @@
      },
      "rank": "normal",
      "type": "statement"
+    },
+    {
+     "id": "Q332376$82934ED7-A95A-4A41-8C9B-B73C056ECFAD",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q12717862",
+        "numeric-id": 12717862
+       }
+      },
+      "hash": "3035dcb178b6e690f889b87abec1affcf1eb765b",
+      "property": "P20",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "211372965a2c3b751a55604c293c86c5da505923",
+       "snaks": {
+        "P143": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q328",
+            "numeric-id": 328
+           }
+          },
+          "hash": "e4f6d9441d0600513c4533c672b5ab472dc73694",
+          "property": "P143",
+          "snaktype": "value"
+         }
+        ],
+        "P4656": [
+         {
+          "datatype": "url",
+          "datavalue": {
+           "type": "string",
+           "value": "https://en.wikipedia.org/w/index.php?oldid=1331631828"
+          },
+          "hash": "89f4515f5086fd5098607e066b7ffea81d047df0",
+          "property": "P4656",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P143",
+        "P4656"
+       ]
+      }
+     ],
+     "type": "statement"
     }
    ],
    "P21": [
@@ -817073,8 +817131,8 @@
     "value": "Heini Havreki"
    }
   },
-  "lastrevid": 2553969600,
-  "modified": "2026-10-06T14:30:51Z",
+  "lastrevid": 2580800280,
+  "modified": "2026-12-11T02:46:17Z",
   "ns": 0,
   "pageid": 318549,
   "sitelinks": {

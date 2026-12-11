@@ -16276,11 +16276,11 @@
        "type": "wikibase-entityid",
        "value": {
         "entity-type": "item",
-        "id": "Q106580724",
-        "numeric-id": 106580724
+        "id": "Q5177051",
+        "numeric-id": 5177051
        }
       },
-      "hash": "928105c914b31329ab89576510ade0ae6c645257",
+      "hash": "56f907bb638189bbc9746c2ab961362d2873c275",
       "property": "P39",
       "snaktype": "value"
      },
@@ -16691,11 +16691,11 @@
        "type": "wikibase-entityid",
        "value": {
         "entity-type": "item",
-        "id": "Q106580724",
-        "numeric-id": 106580724
+        "id": "Q5177051",
+        "numeric-id": 5177051
        }
       },
-      "hash": "a62a23f8af8cb3edaea2d904601348a8414141fb",
+      "hash": "29780770d53f5e801d0be9b2a57ad66c06370ef5",
       "property": "P97",
       "snaktype": "value"
      },
@@ -16749,8 +16749,8 @@
     "value": "卡尔洛塔·克里斯蒂娜·派珀"
    }
   },
-  "lastrevid": 2552404766,
-  "modified": "2026-10-03T03:08:07Z",
+  "lastrevid": 2580806742,
+  "modified": "2026-12-11T03:14:25Z",
   "ns": 0,
   "pageid": 103968070,
   "sitelinks": {},
@@ -189179,11 +189179,11 @@
        "type": "wikibase-entityid",
        "value": {
         "entity-type": "item",
-        "id": "Q141492653",
-        "numeric-id": 141492653
+        "id": "Q56875709",
+        "numeric-id": 56875709
        }
       },
-      "hash": "82c5185dce6fa25b9577e116aa083dea90a3aca4",
+      "hash": "21c6f22203e2cb216dd4a2a2a753a6618ca7047e",
       "property": "P40",
       "snaktype": "value"
      },
@@ -189434,8 +189434,8 @@
     "value": "埃里克·约翰松·罗奥斯"
    }
   },
-  "lastrevid": 2555308811,
-  "modified": "2026-10-09T11:25:13Z",
+  "lastrevid": 2580739275,
+  "modified": "2026-12-10T23:26:19Z",
   "ns": 0,
   "pageid": 135057762,
   "sitelinks": {},
@@ -702343,6 +702343,25 @@
      ],
      "rank": "normal",
      "type": "statement"
+    },
+    {
+     "id": "Q230073$b2afeeb5-4da0-0234-226f-7d00e4b3b741",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q114922184",
+        "numeric-id": 114922184
+       }
+      },
+      "hash": "e9891e63616c501f74ee2821b7186a167cf4602c",
+      "property": "P1343",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "type": "statement"
     }
    ],
    "P13591": [
@@ -705615,8 +705634,8 @@
     "value": "安娜·雅羅斯拉夫娜"
    }
   },
-  "lastrevid": 2552933035,
-  "modified": "2026-10-04T06:24:22Z",
+  "lastrevid": 2580717773,
+  "modified": "2026-12-10T22:23:53Z",
   "ns": 0,
   "pageid": 224079,
   "sitelinks": {
@@ -777662,6 +777681,64 @@
      },
      "rank": "normal",
      "type": "statement"
+    },
+    {
+     "id": "Q314457$3354C9FD-95DB-459A-A4D9-6C1AB2A62D4C",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q1805954",
+        "numeric-id": 1805954
+       }
+      },
+      "hash": "613b0243e680cb70a813755f81b77a5e0037cca6",
+      "property": "P20",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "6a882f93dc5697598d50e7cba8faea1a728a6796",
+       "snaks": {
+        "P143": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q328",
+            "numeric-id": 328
+           }
+          },
+          "hash": "e4f6d9441d0600513c4533c672b5ab472dc73694",
+          "property": "P143",
+          "snaktype": "value"
+         }
+        ],
+        "P4656": [
+         {
+          "datatype": "url",
+          "datavalue": {
+           "type": "string",
+           "value": "https://en.wikipedia.org/w/index.php?oldid=1379239173"
+          },
+          "hash": "3fcc36cde43ee049018a876479400000e6ce4810",
+          "property": "P4656",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P143",
+        "P4656"
+       ]
+      }
+     ],
+     "type": "statement"
     }
    ],
    "P21": [
@@ -781165,8 +781242,8 @@
     "value": "馬格努斯四世"
    }
   },
-  "lastrevid": 2558143940,
-  "modified": "2026-10-17T22:58:41Z",
+  "lastrevid": 2580806947,
+  "modified": "2026-12-11T03:15:22Z",
   "ns": 0,
   "pageid": 302319,
   "sitelinks": {

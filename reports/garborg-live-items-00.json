@@ -822817,6 +822817,85 @@
       }
      ],
      "type": "statement"
+    },
+    {
+     "id": "Q3356544$9FD03E09-69A8-4A40-B366-31E07EC4729D",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q1777771",
+        "numeric-id": 1777771
+       }
+      },
+      "hash": "5565c2a823b38132cd4c93355a76cad66ce13320",
+      "property": "P19",
+      "snaktype": "value"
+     },
+     "qualifiers": {
+      "P7452": [
+       {
+        "datatype": "wikibase-item",
+        "datavalue": {
+         "type": "wikibase-entityid",
+         "value": {
+          "entity-type": "item",
+          "id": "Q71536040",
+          "numeric-id": 71536040
+         }
+        },
+        "hash": "f9f842b41f249e5504d48025c7ad6d7b5bfc7496",
+        "property": "P7452",
+        "snaktype": "value"
+       }
+      ]
+     },
+     "qualifiers-order": [
+      "P7452"
+     ],
+     "rank": "preferred",
+     "references": [
+      {
+       "hash": "181e3f2350c07b012efcbe55980f45f882816974",
+       "snaks": {
+        "P143": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q328",
+            "numeric-id": 328
+           }
+          },
+          "hash": "e4f6d9441d0600513c4533c672b5ab472dc73694",
+          "property": "P143",
+          "snaktype": "value"
+         }
+        ],
+        "P4656": [
+         {
+          "datatype": "url",
+          "datavalue": {
+           "type": "string",
+           "value": "https://en.wikipedia.org/w/index.php?oldid=1381648527"
+          },
+          "hash": "dba3a3497497706cbcb9904c37fd89283876c75c",
+          "property": "P4656",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P143",
+        "P4656"
+       ]
+      }
+     ],
+     "type": "statement"
     }
    ],
    "P21": [
@@ -824043,8 +824122,8 @@
     "value": "托拉·托爾格斯多特"
    }
   },
-  "lastrevid": 2559996630,
-  "modified": "2026-10-23T13:58:03Z",
+  "lastrevid": 2580748166,
+  "modified": "2026-12-10T23:57:54Z",
   "ns": 0,
   "pageid": 3199297,
   "sitelinks": {

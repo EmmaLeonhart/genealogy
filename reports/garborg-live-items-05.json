@@ -571098,11 +571098,11 @@
        "type": "wikibase-entityid",
        "value": {
         "entity-type": "item",
-        "id": "Q141632085",
-        "numeric-id": 141632085
+        "id": "Q2561592",
+        "numeric-id": 2561592
        }
       },
-      "hash": "1eceda21a2c0e38453bad22254187451b2608fc6",
+      "hash": "7a591ccde7ca164078f24139488b596156ce1812",
       "property": "P26",
       "snaktype": "value"
      },
@@ -571580,8 +571580,8 @@
     "value": "伊姆加德·内伦布尔格"
    }
   },
-  "lastrevid": 2559551754,
-  "modified": "2026-10-21T18:04:55Z",
+  "lastrevid": 2580737637,
+  "modified": "2026-12-10T23:21:23Z",
   "ns": 0,
   "pageid": 135229225,
   "sitelinks": {},
@@ -794522,6 +794522,64 @@
       }
      ],
      "type": "statement"
+    },
+    {
+     "id": "Q350213$E31B9D85-43AA-42DB-91AE-FFCEF791BD2C",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q1799094",
+        "numeric-id": 1799094
+       }
+      },
+      "hash": "73ae39be8a202868cd942c40a174095d7a5d4d8c",
+      "property": "P19",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "c2b803fc0ea23298b0978de1347a561582caec3d",
+       "snaks": {
+        "P143": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q328",
+            "numeric-id": 328
+           }
+          },
+          "hash": "e4f6d9441d0600513c4533c672b5ab472dc73694",
+          "property": "P143",
+          "snaktype": "value"
+         }
+        ],
+        "P4656": [
+         {
+          "datatype": "url",
+          "datavalue": {
+           "type": "string",
+           "value": "https://en.wikipedia.org/w/index.php?oldid=1379191908"
+          },
+          "hash": "7f7e3e37f0a515a0d61f6116fddbc36ef41cc0ab",
+          "property": "P4656",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P143",
+        "P4656"
+       ]
+      }
+     ],
+     "type": "statement"
     }
    ],
    "P20": [
@@ -796726,8 +796784,8 @@
     "value": "馬格努斯埃林鬆"
    }
   },
-  "lastrevid": 2571732730,
-  "modified": "2026-11-19T00:02:12Z",
+  "lastrevid": 2580716862,
+  "modified": "2026-12-10T22:20:36Z",
   "ns": 0,
   "pageid": 334649,
   "sitelinks": {
