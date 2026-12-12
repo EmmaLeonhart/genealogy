@@ -1,4 +1,4 @@
-# ▶ NAME ITEMS: 10, each followed by the links to the people who bear it
+# ▶ NAME ITEMS: 11, each followed by the links to the people who bear it
 
 # Ardolf -- given, 1 bearer(s) in the batches
 # create a new item
@@ -110,8 +110,62 @@ LAST	P1705	mul:"Gherbod"
 #   P282 writing system = Q8229 Latin script
 LAST	P282	wd:Q8229
 
-# McKerney -- family, 2 bearer(s) in the batches
+# Sarginson -- patronymic, 1 bearer(s) in the batches
 # create a new item
+CREATE
+#   the item just created: set the en label to "Sarginson"
+LAST	Len	"Sarginson"
+#   set the mul label to "Sarginson"
+LAST	Lmul	"Sarginson"
+#   set the ja label to "サルギンソン"
+LAST	Lja	"サルギンソン"
+#   set the zh label to "萨尔金松"
+LAST	Lzh	"萨尔金松"
+#   set the ko label to "사르긴손"
+LAST	Lko	"사르긴손"
+#   set the en description to "patronymic"
+LAST	Den	"patronymic"
+#   P31 instance of = Q110874 patronymic
+LAST	P31	wd:Q110874
+#   P31 instance of = Q130444148
+LAST	P31	wd:Q130444148
+#   P31 instance of = Q10673705
+LAST	P31	wd:Q10673705
+#   P31 instance of = Q141584760
+LAST	P31	wd:Q141584760
+#   P1705 native label = mul:"Sarginson"
+LAST	P1705	mul:"Sarginson"
+#   P282 writing system = Q8229 Latin script
+LAST	P282	wd:Q8229
+#   Q142494427 Margaret Sarginson McKerney: P5056 patronym or matronym = the item just created, qualified P144 based on Q142494414 Hugh McKerney
+
+# Osliff -- family, 1 bearer(s) in the batches
+# create a new item
+wd:Q142494427	P5056	LAST	P144	wd:Q142494414	S2600	"6000000148776619412"
+CREATE
+#   the item just created: set the en label to "Osliff"
+LAST	Len	"Osliff"
+#   set the mul label to "Osliff"
+LAST	Lmul	"Osliff"
+#   set the ja label to "オスリッフ"
+LAST	Lja	"オスリッフ"
+#   set the zh label to "奥斯利夫"
+LAST	Lzh	"奥斯利夫"
+#   set the ko label to "오스리프"
+LAST	Lko	"오스리프"
+#   set the en description to "family name"
+LAST	Den	"family name"
+#   P31 instance of = Q101352
+LAST	P31	wd:Q101352
+#   P1705 native label = mul:"Osliff"
+LAST	P1705	mul:"Osliff"
+#   P282 writing system = Q8229 Latin script
+LAST	P282	wd:Q8229
+#   Q142449321 Alice Osliff: P734 family name = the item just created
+
+# McKerney -- family, 4 bearer(s) in the batches
+# create a new item
+wd:Q142449321	P734	LAST	S2600	"6000000148794521980"
 CREATE
 #   the item just created: set the en label to "McKerney"
 LAST	Len	"McKerney"
@@ -133,6 +187,8 @@ LAST	P1705	mul:"McKerney"
 LAST	P282	wd:Q8229
 #   Q142393104 Edith McKerney: P734 family name = the item just created, qualified P3831 object of statement has role Q2507958 birth name
 #   Q142392393 William F McKerney: P734 family name = the item just created
+#   Q142494414 Hugh McKerney: P734 family name = the item just created
+#   Q142494427 Margaret Sarginson McKerney: P734 family name = the item just created
 
 # de Clinton -- family, 2 bearer(s) in the batches
 # create a new item
@@ -201,46 +257,104 @@ LAST	P1705	mul:"DeGournay"
 #   P282 writing system = Q8229 Latin script
 LAST	P282	wd:Q8229
 
-# Dunkeld -- family, 1 bearer(s) in the batches
-# create a new item
-CREATE
-#   set the en label to "Dunkeld"
-LAST	Len	"Dunkeld"
-#   set the mul label to "Dunkeld"
-LAST	Lmul	"Dunkeld"
-#   set the ja label to "ドンケルド"
-LAST	Lja	"ドンケルド"
-#   set the zh label to "敦凯尔德"
-LAST	Lzh	"敦凯尔德"
-#   set the ko label to "둔켈드"
-LAST	Lko	"둔켈드"
-#   set the en description to "family name"
-LAST	Den	"family name"
-#   P31 instance of = Q101352
-LAST	P31	wd:Q101352
-#   P1705 native label = mul:"Dunkeld"
-LAST	P1705	mul:"Dunkeld"
-#   P282 writing system = Q8229 Latin script
-LAST	P282	wd:Q8229
-
-# ▶ THE OTHER INDIVIDUALS, ONE AT A TIME: 0 people, each followed by up to 61 edits on items that already exist (4 relationship statements, 2 pairs sent both ways together; 59 properties)
-#   Q142392379 Derrick Taylor: P26 spouse = Q142392380 Irene Mary Hardacre
-wd:Q142392379	P26	wd:Q142392380	S2600	"6000000124983723171"
-#   Q142392380 Irene Mary Hardacre: P26 spouse = Q142392379 Derrick Taylor
-wd:Q142392380	P26	wd:Q142392379	S2600	"6000000124984953854"
-#   Q142392385: P3373 sibling = Q142392386
-wd:Q142392385	P3373	wd:Q142392386	S2600	"6000000135524673050"
-#   Q142392386: P3373 sibling = Q142392385
-wd:Q142392386	P3373	wd:Q142392385	S2600	"6000000135525304051"
+# ▶ THE OTHER INDIVIDUALS, ONE AT A TIME: 0 people, each followed by up to 94 edits on items that already exist (25 relationship statements, 12 pairs sent both ways together; 81 properties)
+#   Q142392393 William F McKerney: P22 father = Q142494414 Hugh McKerney
+wd:Q142392393	P22	wd:Q142494414	S2600	"6000000148776564243"
+#   Q142494414 Hugh McKerney: P40 child = Q142392393 William F McKerney
+wd:Q142494414	P40	wd:Q142392393	S2600	"6000000148776619339"
+#   P3373 sibling = Q142494427 Margaret Sarginson McKerney
+wd:Q142392393	P3373	wd:Q142494427	S2600	"6000000148776564243"
+#   Q142391940 Alice SARGINSON: P22 father = Q142449318 William SARGINSON
+wd:Q142391940	P22	wd:Q142449318	S2600	"6000000148776619311"
+#   Q142449318 William SARGINSON: P40 child = Q142391940 Alice SARGINSON
+wd:Q142449318	P40	wd:Q142391940	S2600	"6000000148794521850"
+#   P40 child = Q142494427 Margaret Sarginson McKerney
+wd:Q142494414	P40	wd:Q142494427	S2600	"6000000148776619339"
+#   Q142494427 Margaret Sarginson McKerney: P22 father = Q142494414 Hugh McKerney
+wd:Q142494427	P22	wd:Q142494414	S2600	"6000000148776619412"
+#   P40 child = Q142494372 William Sarginson
+wd:Q142449318	P40	wd:Q142494372	S2600	"6000000148794521850"
+#   Q142494372 William Sarginson: P22 father = Q142449318 William SARGINSON
+wd:Q142494372	P22	wd:Q142449318	S2600	"6000000148794521937"
+#   P40 child = Q142494357 Margaret Parrington Sarginson
+wd:Q142449318	P40	wd:Q142494357	S2600	"6000000148794521850"
+#   Q142494357 Margaret Parrington Sarginson: P22 father = Q142449318 William SARGINSON
+wd:Q142494357	P22	wd:Q142449318	S2600	"6000000148794521953"
+#   P40 child = Q142449317 Mary Ann Sarginson
+wd:Q142449318	P40	wd:Q142449317	S2600	"6000000148794521850"
+#   Q142449317 Mary Ann Sarginson: P22 father = Q142449318 William SARGINSON
+wd:Q142449317	P22	wd:Q142449318	S2600	"6000000148794521966"
+#   Q142449321 Alice Osliff: P40 child = Q142449297 George Cowperthwaite
+wd:Q142449321	P40	wd:Q142449297	S2600	"6000000148794521980"
+#   Q142449297 George Cowperthwaite: P25 mother = Q142449321 Alice Osliff
+wd:Q142449297	P25	wd:Q142449321	S2600	"6000000148794522035"
+#   P40 child = Q142449295 Ann Cowperthwaite
+wd:Q142449321	P40	wd:Q142449295	S2600	"6000000148794521980"
+#   Q142449295 Ann Cowperthwaite: P25 mother = Q142449321 Alice Osliff
+wd:Q142449295	P25	wd:Q142449321	S2600	"6000000148794522055"
+#   P40 child = Q142449298 Thomas Cowperthwaite
+wd:Q142449321	P40	wd:Q142449298	S2600	"6000000148794521980"
+#   Q142449298 Thomas Cowperthwaite: P25 mother = Q142449321 Alice Osliff
+wd:Q142449298	P25	wd:Q142449321	S2600	"6000000148794522073"
+#   P40 child = Q142449296 Alan Cowperthwaite
+wd:Q142449321	P40	wd:Q142449296	S2600	"6000000148794521980"
+#   Q142449296 Alan Cowperthwaite: P25 mother = Q142449321 Alice Osliff
+wd:Q142449296	P25	wd:Q142449321	S2600	"6000000148794522086"
+#   P40 child = Q142449294 Elizabeth Cowperthwaite
+wd:Q142449321	P40	wd:Q142449294	S2600	"6000000148794521980"
+#   Q142449294 Elizabeth Cowperthwaite: P25 mother = Q142449321 Alice Osliff
+wd:Q142449294	P25	wd:Q142449321	S2600	"6000000148794522095"
+#   P40 child = Q142449293 Henry Cowperthwaite
+wd:Q142449321	P40	wd:Q142449293	S2600	"6000000148794521980"
+#   Q142449293 Henry Cowperthwaite: P25 mother = Q142449321 Alice Osliff
+wd:Q142449293	P25	wd:Q142449321	S2600	"6000000148794522104"
+#   add a mul alias "Margaret Sarginson McKerney"
+wd:Q142494427	Amul	"Margaret Sarginson McKerney"
+#   add a mul alias "Margaret Parrington Sarginson"
+wd:Q142494357	Amul	"Margaret Parrington Sarginson"
+#   add a mul alias "William SARGINSON"
+wd:Q142449318	Amul	"William SARGINSON"
+#   add a mul alias "Mary Ann Sarginson"
+wd:Q142449317	Amul	"Mary Ann Sarginson"
+#   Q142392386: set the ja label to "ザラ・タイロリアン"
+wd:Q142392386	Lja	"ザラ・タイロリアン"
+#   set the zh label to "扎拉·塔伊洛里安"
+wd:Q142392386	Lzh	"扎拉·塔伊洛里安"
+#   set the ko label to "자라 타이로리안"
+wd:Q142392386	Lko	"자라 타이로리안"
+#   Q142392385: set the ja label to "キエラン・エイダン・タイロリアン"
+wd:Q142392385	Lja	"キエラン・エイダン・タイロリアン"
+#   set the zh label to "基埃兰·艾丹·塔伊洛里安"
+wd:Q142392385	Lzh	"基埃兰·艾丹·塔伊洛里安"
+#   set the ko label to "키에란 아이단 타이로리안"
+wd:Q142392385	Lko	"키에란 아이단 타이로리안"
+#   Q142392383: set the ja label to "ジュリアン・ダグラス・コウンセル"
+wd:Q142392383	Lja	"ジュリアン・ダグラス・コウンセル"
+#   set the zh label to "朱利安·道格拉斯·科温塞尔"
+wd:Q142392383	Lzh	"朱利安·道格拉斯·科温塞尔"
+#   set the ko label to "주리안 두그라스 쿤셀"
+wd:Q142392383	Lko	"주리안 두그라스 쿤셀"
+#   Q142392379: set the ja label
+wd:Q142392379	Lja	"デリク・テイラー"
+#   set the ja label to "デリク・テイラー"
+wd:Q142392379	Lja	"デリク・テイラー"
+#   Q142392379: set the zh label
+wd:Q142392379	Lzh	"德里克·泰勒"
+#   set the zh label to "德里克·泰勒"
+wd:Q142392379	Lzh	"德里克·泰勒"
+#   Q142392379: set the ko label
+wd:Q142392379	Lko	"데르리크 타이로르"
+#   set the ko label to "데르리크 타이로르"
+wd:Q142392379	Lko	"데르리크 타이로르"
 #   Q142393249 Thomas Prescott: P735 given name = Q16428906
 wd:Q142393249	P735	wd:Q16428906
-#   P734 family name = Q15080511 Taylor
+#   Q142392379 Derrick Taylor: P734 family name = Q15080511 Taylor
 wd:Q142392379	P734	wd:Q15080511
 #   Q142339699 Hilda Cottam: P735 given name = Q15303198 Hilda
 wd:Q142339699	P735	wd:Q15303198
 #   Q142094657 Brandon Reece Taylor: P734 family name = Q15080511 Taylor, qualified P3831 object of statement has role Q2507958 birth name
 wd:Q142094657	P734	wd:Q15080511	P3831	wd:Q2507958
-#   P735 given name = Q389528 Irene, qualified P1545 series ordinal 1
+#   Q142392380 Irene Mary Hardacre: P735 given name = Q389528 Irene, qualified P1545 series ordinal 1
 wd:Q142392380	P735	wd:Q389528	P1545	"1"
 #   P735 given name = Q734578 Mary, qualified P1545 series ordinal 2, P3831 object of statement has role Q245025 middle name
 wd:Q142392380	P735	wd:Q734578	P1545	"2"	P3831	wd:Q245025
@@ -250,10 +364,6 @@ wd:Q142392380	P734	wd:Q15080511
 wd:Q142386063	P735	wd:Q13553631	P1545	"1"
 #   P735 given name = Q3215140 Louise, qualified P1545 series ordinal 2, P3831 object of statement has role Q245025 middle name
 wd:Q142386063	P735	wd:Q3215140	P1545	"2"	P3831	wd:Q245025
-#   P3448 stepparent = Q142386063 Janet Louise Counsell
-wd:Q142392385	P3448	wd:Q142386063	S2600	"6000000135524673050"
-#   P3448 stepparent = Q142386063 Janet Louise Counsell
-wd:Q142392386	P3448	wd:Q142386063	S2600	"6000000135525304051"
 #   Q142393104 Edith McKerney: P735 given name = Q987673
 wd:Q142393104	P735	wd:Q987673
 #   Q142392387 Karen Elizabeth Warbrick: P735 given name = Q1221747 Karen, qualified P1545 series ordinal 1
@@ -266,7 +376,7 @@ wd:Q142386061	P735	wd:Q1682564
 wd:Q142386061	P734	wd:Q12804512
 #   Q142338126 Richard Cottam: P735 given name = Q1249148 Richard
 wd:Q142338126	P735	wd:Q1249148
-#   Q142392393 William F McKerney: P735 given name = Q12344159 William, qualified P1545 series ordinal 1
+#   P735 given name = Q12344159 William, qualified P1545 series ordinal 1
 wd:Q142392393	P735	wd:Q12344159	P1545	"1"
 #   P735 given name = Q19803502 F., qualified P1545 series ordinal 2, P3831 object of statement has role Q245025 middle name
 wd:Q142392393	P735	wd:Q19803502	P1545	"2"	P3831	wd:Q245025
@@ -310,25 +420,41 @@ wd:Q142392426	P735	wd:Q2793617
 wd:Q142392000	P735	wd:Q4925477
 #   Q142402047 Agnes Prescott: P735 given name = Q394431 Agnes
 wd:Q142402047	P735	wd:Q394431
-#   Q142391940 Alice SARGINSON: P735 given name = Q650689 Alice
+#   P735 given name = Q650689 Alice
 wd:Q142391940	P735	wd:Q650689
+#   P735 given name = Q839387 Hugh
+wd:Q142494414	P735	wd:Q839387
+#   P735 given name = Q4963612 Margaret
+wd:Q142494427	P735	wd:Q4963612
 #   Q142393253 Thomas Warbrick: P735 given name = Q16428906
 wd:Q142393253	P735	wd:Q16428906
 #   Q142375895 Mary Cowperthwaite: P735 given name = Q734578 Mary
 wd:Q142375895	P735	wd:Q734578
+#   P735 given name = Q12344159 William
+wd:Q142449318	P735	wd:Q12344159
+#   P735 given name = Q12344159 William
+wd:Q142494372	P735	wd:Q12344159
+#   P735 given name = Q4963612 Margaret, qualified P1545 series ordinal 1
+wd:Q142494357	P735	wd:Q4963612	P1545	"1"
+#   P735 given name = Q734578 Mary, qualified P1545 series ordinal 1
+wd:Q142449317	P735	wd:Q734578	P1545	"1"
+#   P735 given name = Q558067 Ann, qualified P1545 series ordinal 2, P3831 object of statement has role Q245025 middle name
+wd:Q142449317	P735	wd:Q558067	P1545	"2"	P3831	wd:Q245025
+#   P735 given name = Q650689 Alice
+wd:Q142449321	P735	wd:Q650689
 #   Q142366139 George Cowperthwaite: P735 given name = Q15921732
 wd:Q142366139	P735	wd:Q15921732
-#   Q142449297 George Cowperthwaite: P735 given name = Q15921732
+#   P735 given name = Q15921732
 wd:Q142449297	P735	wd:Q15921732
-#   Q142449295 Ann Cowperthwaite: P735 given name = Q558067 Ann
+#   P735 given name = Q558067 Ann
 wd:Q142449295	P735	wd:Q558067
-#   Q142449298 Thomas Cowperthwaite: P735 given name = Q16428906
+#   P735 given name = Q16428906
 wd:Q142449298	P735	wd:Q16428906
-#   Q142449296 Alan Cowperthwaite: P735 given name = Q294833 Alan
+#   P735 given name = Q294833 Alan
 wd:Q142449296	P735	wd:Q294833
-#   Q142449294 Elizabeth Cowperthwaite: P735 given name = Q385468 Elizabeth
+#   P735 given name = Q385468 Elizabeth
 wd:Q142449294	P735	wd:Q385468
-#   Q142449293 Henry Cowperthwaite: P735 given name = Q1158477
+#   P735 given name = Q1158477
 wd:Q142449293	P735	wd:Q1158477
 #   Q142365699 Elizabeth Airey: P735 given name = Q385468 Elizabeth
 wd:Q142365699	P735	wd:Q385468
@@ -344,9 +470,3 @@ wd:Q142391982	P735	wd:Q12241622
 wd:Q142392423	P735	wd:Q606764
 #   Q142393230 Margaret Prescott: P735 given name = Q4963612 Margaret
 wd:Q142393230	P735	wd:Q4963612
-#   Q142392413 Henry Prescott: P735 given name = Q1158477
-wd:Q142392413	P735	wd:Q1158477
-#   Q142386067 Raymond Turner: P735 given name = Q2127728 Raymond
-wd:Q142386067	P735	wd:Q2127728
-#   P734 family name = Q12804512 Turner
-wd:Q142386067	P734	wd:Q12804512

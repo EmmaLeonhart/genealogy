@@ -16,7 +16,61 @@
 # can never resolve anybody. reports/patronymic-items-to-create.tsv resolves
 # them, and leaves out any given name whose label is ambiguous or has no item.
 
-# McKerney -- family, 2 bearer(s) in the batches
+# Osliff -- family, 1 bearer(s) in the batches
+# create a new item
+CREATE
+#   the item just created: set the en label to "Osliff"
+LAST	Len	"Osliff"
+#   set the mul label to "Osliff"
+LAST	Lmul	"Osliff"
+#   set the ja label to "オスリッフ"
+LAST	Lja	"オスリッフ"
+#   set the zh label to "奥斯利夫"
+LAST	Lzh	"奥斯利夫"
+#   set the ko label to "오스리프"
+LAST	Lko	"오스리프"
+#   set the en description to "family name"
+LAST	Den	"family name"
+#   P31 instance of = Q101352
+LAST	P31	wd:Q101352
+#   P1705 native label = mul:"Osliff"
+LAST	P1705	mul:"Osliff"
+#   P282 writing system = Q8229 Latin script
+LAST	P282	wd:Q8229
+#   Q142449321 Alice Osliff: P734 family name = the item just created
+wd:Q142449321	P734	LAST	S2600	"6000000148794521980"
+
+# Sarginson -- patronymic, 1 bearer(s) in the batches
+# create a new item
+CREATE
+#   the item just created: set the en label to "Sarginson"
+LAST	Len	"Sarginson"
+#   set the mul label to "Sarginson"
+LAST	Lmul	"Sarginson"
+#   set the ja label to "サルギンソン"
+LAST	Lja	"サルギンソン"
+#   set the zh label to "萨尔金松"
+LAST	Lzh	"萨尔金松"
+#   set the ko label to "사르긴손"
+LAST	Lko	"사르긴손"
+#   set the en description to "patronymic"
+LAST	Den	"patronymic"
+#   P31 instance of = Q110874 patronymic
+LAST	P31	wd:Q110874
+#   P31 instance of = Q130444148
+LAST	P31	wd:Q130444148
+#   P31 instance of = Q10673705
+LAST	P31	wd:Q10673705
+#   P31 instance of = Q141584760
+LAST	P31	wd:Q141584760
+#   P1705 native label = mul:"Sarginson"
+LAST	P1705	mul:"Sarginson"
+#   P282 writing system = Q8229 Latin script
+LAST	P282	wd:Q8229
+#   Q142494427 Margaret Sarginson McKerney: P5056 patronym or matronym = the item just created, qualified P144 based on Q142494414 Hugh McKerney
+wd:Q142494427	P5056	LAST	P144	wd:Q142494414	S2600	"6000000148776619412"
+
+# McKerney -- family, 4 bearer(s) in the batches
 # create a new item
 CREATE
 #   the item just created: set the en label to "McKerney"
@@ -41,6 +95,10 @@ LAST	P282	wd:Q8229
 wd:Q142393104	P734	LAST	P3831	wd:Q2507958	S2600	"6000000135525638871"
 #   Q142392393 William F McKerney: P734 family name = the item just created
 wd:Q142392393	P734	LAST	S2600	"6000000148776564243"
+#   Q142494414 Hugh McKerney: P734 family name = the item just created
+wd:Q142494414	P734	LAST	S2600	"6000000148776619339"
+#   Q142494427 Margaret Sarginson McKerney: P734 family name = the item just created
+wd:Q142494427	P734	LAST	S2600	"6000000148776619412"
 
 # de Clinton -- family, 2 bearer(s) in the batches
 # create a new item
@@ -858,25 +916,7 @@ LAST	P1705	mul:"van Antoing"
 #   P282 writing system = Q8229 Latin script
 LAST	P282	wd:Q8229
 
-# Ælflæda -- given, 1 bearer(s) in the batches
-# create a new item
-CREATE
-#   set the en label to "Ælflæda"
-LAST	Len	"Ælflæda"
-#   set the mul label to "Ælflæda"
-LAST	Lmul	"Ælflæda"
-#   set the ja label to "エルフレダ"
-LAST	Lja	"エルフレダ"
-#   set the zh label to "埃尔夫莱达"
-LAST	Lzh	"埃尔夫莱达"
-#   set the ko label to "앨프래다"
-LAST	Lko	"앨프래다"
-#   set the en description to "given name"
-LAST	Den	"given name"
-#   P31 instance of = Q202444 given name
-LAST	P31	wd:Q202444
-#   P1705 native label = mul:"Ælflæda"
-LAST	P1705	mul:"Ælflæda"
-#   P282 writing system = Q8229 Latin script
-LAST	P282	wd:Q8229
+# 1 more name items are needed and wait for a later
+# run -- 40 a day is the cap, not a limit of the data:
+#   Ælflæda (given), 1 bearer(s)
 
