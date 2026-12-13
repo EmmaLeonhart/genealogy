@@ -68,7 +68,9 @@ AUTOMATIC_TRIGGERS = {"push", "pull_request_target"}
 # if it gains `push:`, which is what stops the ban eroding one file at a time.
 # `pipeline.yml` left this set on 2026-12-04: its push trigger is dropped for one 03:00 Pacific run a day (Emma,
 # 2026-11-29), so the ban covers it again.
-RUNS_ON_PUSH = {"tree.yml"}
+# `ci.yml` joined it on 2026-12-13: the tests run on every commit (Emma, 2026-12-02: "all the tests run as soon as
+# any commit has ever goes through").
+RUNS_ON_PUSH = {"tree.yml", "ci.yml"}
 
 
 def _triggers(text: str) -> set[str]:
