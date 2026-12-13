@@ -4,10 +4,12 @@ name: CI
 # is retired. `CLAUDE.md` section *Cost* was written for a
 # private repo and no longer binds.
 #
-# Still no `push:` on every commit: this repo receives large generated files many times a day
-# (the 2026-09-01 label rebuild alone rewrote 3 million lines), and a run per push would queue
-# behind itself for no signal. A daily schedule plus manual dispatch is the useful cadence.
+# ⛔ THE TESTS RUN ON EVERY COMMIT TO MAIN (Emma, 2026-12-02: "all the tests run as soon as any commit
+# has ever goes through"). This replaces the 2026-09-01 rule of no `push:` trigger. A newer push
+# cancels the older run (the concurrency group below), so a burst of commits tests only the last.
 on:
+  push:
+    branches: [main]
   workflow_dispatch:
   schedule:
     # 05:17 UTC daily. Off the hour on purpose: :00 is when every scheduled workflow on GitHub

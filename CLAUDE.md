@@ -1041,7 +1041,7 @@ noticed by Emma rather than by me: *"hold the fuck on, have you been requesting 
 
 ## CI and the pipeline → [ci-and-pipeline](docs/rules/ci-and-pipeline.md)
 
-- **The repo is public; CI runs on a schedule, on dispatch and on PRs.** Only `tree.yml` runs on push (exports only).
+- **The repo is public; CI (the tests) runs on every push to `main`, plus schedule, dispatch and PRs (Emma, 2026-12-02).** `tree.yml` also runs on push (exports only). Morning batch, Places and Ring watch were deleted 2026-12-13 (disabled since the scale-back).
   **`pipeline.yml` runs once a day at 03:00 Pacific, plus a `workflow_dispatch` at the end of every session, never
   watched (Emma, 2026-11-29; push trigger dropped 2026-12-04).** The push-cancellation notes below are history.
 - **⛔ AND THE 45-MINUTE PATH TICK PUSHES, SO THE PIPELINE CAN NEVER REACH THE FRONT.** Measured
