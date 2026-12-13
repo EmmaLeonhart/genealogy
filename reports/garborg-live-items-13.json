@@ -689359,6 +689359,49 @@
      "type": "statement"
     }
    ],
+   "P25": [
+    {
+     "id": "Q142449293$4322E60F-D913-405B-A28C-AA5AD1C2BBC4",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142449321",
+        "numeric-id": 142449321
+       }
+      },
+      "hash": "b2e3e43733c67b599af1f8e24c660570f42d49b1",
+      "property": "P25",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "cc11d27401a5952ed88b8fe5ceb3c48c1d2441a8",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000148794522104"
+          },
+          "hash": "46a15807885b372a9f1b85aea43c9906a16bdcd2",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
    "P26": [
     {
      "id": "Q142449293$92845DBB-3849-4C03-A1EB-F6F50ED9A3CA",
@@ -689377,6 +689420,41 @@
       "snaktype": "value"
      },
      "rank": "normal",
+     "references": [
+      {
+       "hash": "a85381b6e858a9fb3ed52a5deab5c8b0fc1992e2",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000148794522104"
+          },
+          "hash": "46a15807885b372a9f1b85aea43c9906a16bdcd2",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ],
+        "P2889": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "MKDZ-5VH"
+          },
+          "hash": "9d12e4fba7872c8617566a5e20f148f466f127da",
+          "property": "P2889",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600",
+        "P2889"
+       ]
+      }
+     ],
      "type": "statement"
     }
    ],
@@ -689617,8 +689695,8 @@
     "value": "亨利·科夫佩尔特瓦伊特"
    }
   },
-  "lastrevid": 2581294107,
-  "modified": "2026-12-12T00:58:06Z",
+  "lastrevid": 2581751111,
+  "modified": "2026-12-12T21:58:32Z",
   "ns": 0,
   "pageid": 136084411,
   "sitelinks": {},

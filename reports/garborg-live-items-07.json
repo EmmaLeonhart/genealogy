@@ -58092,23 +58092,6 @@
      "type": "statement"
     }
    ],
-   "P7902": [
-    {
-     "id": "Q11855015$310C705B-1F9A-4C46-B69F-3C95EEA6C22B",
-     "mainsnak": {
-      "datatype": "external-id",
-      "datavalue": {
-       "type": "string",
-       "value": "105123218X"
-      },
-      "hash": "c15d0d7b16dacac197a8fd024c47e5fd6688fe28",
-      "property": "P7902",
-      "snaktype": "value"
-     },
-     "rank": "normal",
-     "type": "statement"
-    }
-   ],
    "P8094": [
     {
      "id": "Q11855015$1BF56035-59E9-4644-80C3-F575E348C1DF",
@@ -58294,8 +58277,8 @@
     "value": "卡爾·羅伯特·曼納海姆"
    }
   },
-  "lastrevid": 2580961391,
-  "modified": "2026-12-11T10:44:59Z",
+  "lastrevid": 2581832429,
+  "modified": "2026-12-13T02:33:07Z",
   "ns": 0,
   "pageid": 12987822,
   "sitelinks": {
@@ -310228,25 +310211,6 @@
      "type": "statement"
     },
     {
-     "id": "Q141550119$253D4561-C449-47FA-9444-24838A835C5B",
-     "mainsnak": {
-      "datatype": "wikibase-item",
-      "datavalue": {
-       "type": "wikibase-entityid",
-       "value": {
-        "entity-type": "item",
-        "id": "Q128277799",
-        "numeric-id": 128277799
-       }
-      },
-      "hash": "5bcd9bdbfbbe3757449ccedaacc456e5e12030d3",
-      "property": "P734",
-      "snaktype": "value"
-     },
-     "rank": "normal",
-     "type": "statement"
-    },
-    {
      "id": "Q141550119$2DC43FC5-1761-4867-A452-DD93C954F184",
      "mainsnak": {
       "datatype": "wikibase-item",
@@ -310408,8 +310372,8 @@
     "value": "贝尔塔·克丽丝汀·拉斯穆斯达特·图"
    }
   },
-  "lastrevid": 2556382689,
-  "modified": "2026-10-12T23:34:38Z",
+  "lastrevid": 2581685896,
+  "modified": "2026-12-12T18:28:10Z",
   "ns": 0,
   "pageid": 135109312,
   "sitelinks": {},
@@ -322028,25 +321992,6 @@
      "type": "statement"
     },
     {
-     "id": "Q141551143$B6D71511-7A27-4ECC-8EAE-E1F06C580EDC",
-     "mainsnak": {
-      "datatype": "wikibase-item",
-      "datavalue": {
-       "type": "wikibase-entityid",
-       "value": {
-        "entity-type": "item",
-        "id": "Q128277799",
-        "numeric-id": 128277799
-       }
-      },
-      "hash": "5bcd9bdbfbbe3757449ccedaacc456e5e12030d3",
-      "property": "P734",
-      "snaktype": "value"
-     },
-     "rank": "normal",
-     "type": "statement"
-    },
-    {
      "id": "Q141551143$35264BC5-25C8-487E-8E9E-7CE4B79B80C6",
      "mainsnak": {
       "datatype": "wikibase-item",
@@ -322138,8 +322083,8 @@
     "value": "奥拉·奥蒙德森·图"
    }
   },
-  "lastrevid": 2575031654,
-  "modified": "2026-11-26T04:56:43Z",
+  "lastrevid": 2581685901,
+  "modified": "2026-12-12T18:28:11Z",
   "ns": 0,
   "pageid": 135110173,
   "sitelinks": {},
@@ -631581,6 +631526,61 @@
       "snaktype": "value"
      },
      "rank": "normal",
+     "references": [
+      {
+       "hash": "0358647ba0cf0bb9db89e1d5a8ec3905e2a8a915",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000148794521823"
+          },
+          "hash": "3894ee6d0973a77175651bbc85feeb250b605f19",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ],
+        "P2889": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "MK8Y-PGL"
+          },
+          "hash": "912cbd08a0df5ab3fb1cfe23f41ff8bf971fc5e7",
+          "property": "P2889",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600",
+        "P2889"
+       ]
+      },
+      {
+       "hash": "e49ed51bd7fffc1317582c1ddef6f30a95111515",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000148794521823"
+          },
+          "hash": "3894ee6d0973a77175651bbc85feeb250b605f19",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600"
+       ]
+      }
+     ],
      "type": "statement"
     },
     {
@@ -631600,6 +631600,61 @@
       "snaktype": "value"
      },
      "rank": "normal",
+     "references": [
+      {
+       "hash": "0358647ba0cf0bb9db89e1d5a8ec3905e2a8a915",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000148794521823"
+          },
+          "hash": "3894ee6d0973a77175651bbc85feeb250b605f19",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ],
+        "P2889": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "MK8Y-PGL"
+          },
+          "hash": "912cbd08a0df5ab3fb1cfe23f41ff8bf971fc5e7",
+          "property": "P2889",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600",
+        "P2889"
+       ]
+      },
+      {
+       "hash": "e49ed51bd7fffc1317582c1ddef6f30a95111515",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000148794521823"
+          },
+          "hash": "3894ee6d0973a77175651bbc85feeb250b605f19",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600"
+       ]
+      }
+     ],
      "type": "statement"
     },
     {
@@ -631796,8 +631851,8 @@
     "value": "玛丽·科夫佩尔特瓦伊特"
    }
   },
-  "lastrevid": 2581324324,
-  "modified": "2026-12-12T01:50:17Z",
+  "lastrevid": 2581751188,
+  "modified": "2026-12-12T21:58:36Z",
   "ns": 0,
   "pageid": 136009908,
   "sitelinks": {},
@@ -728986,6 +729041,10 @@
     "language": "eo",
     "value": "merovida nobelino"
    },
+   "es": {
+    "language": "es",
+    "value": "noble merovingia"
+   },
    "fr": {
     "language": "fr",
     "value": "religieuse (670-721)"
@@ -729094,8 +729153,8 @@
     "value": "Bertrada of Prüm"
    }
   },
-  "lastrevid": 2572200070,
-  "modified": "2026-11-19T18:41:48Z",
+  "lastrevid": 2581549094,
+  "modified": "2026-12-12T11:23:46Z",
   "ns": 0,
   "pageid": 257993,
   "sitelinks": {
@@ -879796,25 +879855,6 @@
      ],
      "rank": "normal",
      "type": "statement"
-    },
-    {
-     "id": "Q550343$B44061BD-9F04-4901-A491-8FDBCA4BAE79",
-     "mainsnak": {
-      "datatype": "wikibase-item",
-      "datavalue": {
-       "type": "wikibase-entityid",
-       "value": {
-        "entity-type": "item",
-        "id": "Q73006108",
-        "numeric-id": 73006108
-       }
-      },
-      "hash": "fcd890dde5b96e8c1534ac4efb36d865f575ed1e",
-      "property": "P735",
-      "snaktype": "value"
-     },
-     "rank": "normal",
-     "type": "statement"
     }
    ],
    "P7902": [
@@ -880395,8 +880435,8 @@
     "value": "韋爾夫一世"
    }
   },
-  "lastrevid": 2568439408,
-  "modified": "2026-11-12T22:27:23Z",
+  "lastrevid": 2581677568,
+  "modified": "2026-12-12T18:03:20Z",
   "ns": 0,
   "pageid": 518595,
   "sitelinks": {
@@ -968977,23 +969017,6 @@
      "type": "statement"
     }
    ],
-   "P7902": [
-    {
-     "id": "Q68567$838E48F0-3350-4C4A-8EDE-C5941D0FEC62",
-     "mainsnak": {
-      "datatype": "external-id",
-      "datavalue": {
-       "type": "string",
-       "value": "1069680230"
-      },
-      "hash": "9d571d317a7934fb1346d3bced0e381420952bbd",
-      "property": "P7902",
-      "snaktype": "value"
-     },
-     "rank": "normal",
-     "type": "statement"
-    }
-   ],
    "P7929": [
     {
      "id": "Q68567$5EF3C0D3-B98A-46C6-B504-40A3B4B2EB8D",
@@ -969396,8 +969419,8 @@
     "value": "柏格的薩洛美婭"
    }
   },
-  "lastrevid": 2571770147,
-  "modified": "2026-11-19T01:44:00Z",
+  "lastrevid": 2581870408,
+  "modified": "2026-12-13T05:01:26Z",
   "ns": 0,
   "pageid": 71281,
   "sitelinks": {

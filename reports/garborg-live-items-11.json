@@ -652552,6 +652552,47 @@
       }
      ],
      "type": "statement"
+    },
+    {
+     "id": "Q142352907$1C16D161-C3D5-4CC2-AFAA-6A1E7BA1ED76",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142494693",
+        "numeric-id": 142494693
+       }
+      },
+      "hash": "f04cb2c75065bc007b43dbdf2678457a352bad1b",
+      "property": "P40",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "d533da1613fa85b46d8ecb8645f7268699bd6871",
+       "snaks": {
+        "P2889": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "P791-JH9"
+          },
+          "hash": "c22e616be1d11caaf7f60701396421d3b0f12521",
+          "property": "P2889",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2889"
+       ]
+      }
+     ],
+     "type": "statement"
     }
    ],
    "P569": [
@@ -652727,8 +652768,8 @@
     "value": "玛丽·普雷斯科特"
    }
   },
-  "lastrevid": 2579961933,
-  "modified": "2026-12-09T12:10:07Z",
+  "lastrevid": 2581751432,
+  "modified": "2026-12-12T21:58:52Z",
   "ns": 0,
   "pageid": 135987168,
   "sitelinks": {},
@@ -655228,13 +655269,25 @@
     "language": "en",
     "value": "Derrick Taylor"
    },
+   "ja": {
+    "language": "ja",
+    "value": "デリク・テイラー"
+   },
+   "ko": {
+    "language": "ko",
+    "value": "데르리크 타이로르"
+   },
    "mul": {
     "language": "mul",
     "value": "Derrick Taylor"
+   },
+   "zh": {
+    "language": "zh",
+    "value": "德里克·泰勒"
    }
   },
-  "lastrevid": 2581296673,
-  "modified": "2026-12-12T01:03:41Z",
+  "lastrevid": 2581751719,
+  "modified": "2026-12-12T21:59:16Z",
   "ns": 0,
   "pageid": 136026758,
   "sitelinks": {},
@@ -656497,7 +656550,14 @@
   "type": "item"
  },
  "Q142494427": {
-  "aliases": {},
+  "aliases": {
+   "mul": [
+    {
+     "language": "mul",
+     "value": "Margaret Sarginson McKerney"
+    }
+   ]
+  },
   "claims": {
    "P21": [
     {
@@ -656549,6 +656609,49 @@
        "snaks-order": [
         "P2600",
         "P2889"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
+   "P22": [
+    {
+     "id": "Q142494427$EF280E09-9DA3-481D-938E-B0116A189852",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142494414",
+        "numeric-id": 142494414
+       }
+      },
+      "hash": "e4d9e8cf93acaaa807cb46dd910cf5cdc8de37e7",
+      "property": "P22",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "725aa18c0f3a59d1ee6ad7fd821e8b97f168041f",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000148776619412"
+          },
+          "hash": "78185b167d72b8a742dc16be95960ae8a93add53",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600"
        ]
       }
      ],
@@ -656848,8 +656951,8 @@
     "value": "玛格丽特·姆凯尔内伊"
    }
   },
-  "lastrevid": 2581294334,
-  "modified": "2026-12-12T00:58:36Z",
+  "lastrevid": 2581751513,
+  "modified": "2026-12-12T21:58:59Z",
   "ns": 0,
   "pageid": 136129336,
   "sitelinks": {},
@@ -801228,6 +801331,23 @@
      "type": "statement"
     }
    ],
+   "P227": [
+    {
+     "id": "Q2742379$2B6A40D9-192F-42E0-8379-9B89FD43D7B1",
+     "mainsnak": {
+      "datatype": "external-id",
+      "datavalue": {
+       "type": "string",
+       "value": "1427702942"
+      },
+      "hash": "11a8b3473e78eecf37b7f3029d8a03a5c6ea8e5e",
+      "property": "P227",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "type": "statement"
+    }
+   ],
    "P25": [
     {
      "id": "Q2742379$ace07f16-a6df-4793-bb18-8526872fdbca",
@@ -802209,8 +802329,8 @@
     "value": "迭戈·乌尔塔多·德·门多萨·伊·莱莫斯"
    }
   },
-  "lastrevid": 2545002921,
-  "modified": "2026-09-13T11:22:27Z",
+  "lastrevid": 2581623129,
+  "modified": "2026-12-12T15:25:07Z",
   "ns": 0,
   "pageid": 2633586,
   "sitelinks": {
@@ -842860,23 +842980,6 @@
      "type": "statement"
     }
    ],
-   "P7902": [
-    {
-     "id": "Q355579$FE36D568-2F51-4619-9DC8-90AABF414969",
-     "mainsnak": {
-      "datatype": "external-id",
-      "datavalue": {
-       "type": "string",
-       "value": "1074247256"
-      },
-      "hash": "b0a727c1d1628619ab220d77965ab390ec48247f",
-      "property": "P7902",
-      "snaktype": "value"
-     },
-     "rank": "normal",
-     "type": "statement"
-    }
-   ],
    "P841": [
     {
      "id": "Q355579$DE9CDDDF-90EB-4D25-A8CA-5029CF9532A7",
@@ -843119,8 +843222,8 @@
     "value": "阿尔德特鲁德·迪·马乌贝乌盖"
    }
   },
-  "lastrevid": 2575154723,
-  "modified": "2026-11-26T13:42:47Z",
+  "lastrevid": 2581859176,
+  "modified": "2026-12-13T04:20:02Z",
   "ns": 0,
   "pageid": 339311,
   "sitelinks": {
@@ -892429,6 +892532,10 @@
     "language": "en",
     "value": "duke"
    },
+   "es": {
+    "language": "es",
+    "value": "noble francés, ancestro de Carlomagno"
+   },
    "fa": {
     "language": "fa",
     "value": "دوک"
@@ -892597,8 +892704,8 @@
     "value": "安塞吉塞"
    }
   },
-  "lastrevid": 2557776205,
-  "modified": "2026-10-16T23:08:44Z",
+  "lastrevid": 2581695357,
+  "modified": "2026-12-12T18:53:15Z",
   "ns": 0,
   "pageid": 428150,
   "sitelinks": {
@@ -1062063,64 +1062170,6 @@
       }
      ],
      "type": "statement"
-    },
-    {
-     "id": "Q64250379$4481ef8f-420d-8693-f984-b388599506b6",
-     "mainsnak": {
-      "datatype": "wikibase-item",
-      "datavalue": {
-       "type": "wikibase-entityid",
-       "value": {
-        "entity-type": "item",
-        "id": "Q132344760",
-        "numeric-id": 132344760
-       }
-      },
-      "hash": "1c16c0bb7683b6cf3d9e5e9b4ab7b3dd6738ef8a",
-      "property": "P40",
-      "snaktype": "value"
-     },
-     "rank": "normal",
-     "references": [
-      {
-       "hash": "174a8c36cdfa10df0a7f0504a9bbc68b1d7aca5f",
-       "snaks": {
-        "P248": [
-         {
-          "datatype": "wikibase-item",
-          "datavalue": {
-           "type": "wikibase-entityid",
-           "value": {
-            "entity-type": "item",
-            "id": "Q142453281",
-            "numeric-id": 142453281
-           }
-          },
-          "hash": "1194c61569204fed31eb311e484a117519ba6c1f",
-          "property": "P248",
-          "snaktype": "value"
-         }
-        ],
-        "P304": [
-         {
-          "datatype": "string",
-          "datavalue": {
-           "type": "string",
-           "value": "166"
-          },
-          "hash": "ff7ad3502ff7a4a9b0feeb4248a7bed9767a1ec6",
-          "property": "P304",
-          "snaktype": "value"
-         }
-        ]
-       },
-       "snaks-order": [
-        "P248",
-        "P304"
-       ]
-      }
-     ],
-     "type": "statement"
     }
    ],
    "P53": [
@@ -1062502,8 +1062551,8 @@
     "value": "Вильгельм Богданович Стеткевич"
    }
   },
-  "lastrevid": 2580902694,
-  "modified": "2026-12-11T07:08:40Z",
+  "lastrevid": 2581683238,
+  "modified": "2026-12-12T18:20:12Z",
   "ns": 0,
   "pageid": 63951994,
   "sitelinks": {},

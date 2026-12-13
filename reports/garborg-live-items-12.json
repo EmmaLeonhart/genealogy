@@ -15652,6 +15652,62 @@
      "type": "statement"
     }
    ],
+   "P18": [
+    {
+     "id": "Q10897596$5CEB05FB-1645-4D68-BAE5-7496861D50F1",
+     "mainsnak": {
+      "datatype": "commonsMedia",
+      "datavalue": {
+       "type": "string",
+       "value": "Chinese - The Twenty-Four Ministers of the Tang -T'ang- Dynasty Emperor Taizong -T'ai-Tsung- - Walters 3557 - Liu Zhenghui.jpg"
+      },
+      "hash": "0d0b7035ef7ac2ac12849d9395af58eda6bce0b5",
+      "property": "P18",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "c1641cfd6bc6f5861f60fba27e40c9fd5c3d316b",
+       "snaks": {
+        "P143": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q328",
+            "numeric-id": 328
+           }
+          },
+          "hash": "e4f6d9441d0600513c4533c672b5ab472dc73694",
+          "property": "P143",
+          "snaktype": "value"
+         }
+        ],
+        "P4656": [
+         {
+          "datatype": "url",
+          "datavalue": {
+           "type": "string",
+           "value": "https://en.wikipedia.org/w/index.php?title=Liu_Zhenghui&oldid=1291206208"
+          },
+          "hash": "88ed15dcaf0cb88e6c68213fec44b51fc0346b9f",
+          "property": "P4656",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P143",
+        "P4656"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
    "P20": [
     {
      "id": "Q10897596$40298434-C425-4627-B968-304CFA9F1C99",
@@ -16472,8 +16528,8 @@
     "value": "劉政會"
    }
   },
-  "lastrevid": 2579109208,
-  "modified": "2026-12-07T21:45:42Z",
+  "lastrevid": 2581772871,
+  "modified": "2026-12-12T23:06:08Z",
   "ns": 0,
   "pageid": 12169468,
   "sitelinks": {

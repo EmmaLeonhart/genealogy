@@ -206222,6 +206222,25 @@
       }
      ],
      "type": "statement"
+    },
+    {
+     "id": "Q141492673$3df5e294-4c66-c7c8-fc25-a9220b15fdf0",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q116885408",
+        "numeric-id": 116885408
+       }
+      },
+      "hash": "35ff2451170f50c6a9d64fe4a0b1ed63bf282654",
+      "property": "P26",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "type": "statement"
     }
    ],
    "P2600": [
@@ -206607,8 +206626,8 @@
     "value": "卡塔里娜·瓦莱尼阿"
    }
   },
-  "lastrevid": 2553018407,
-  "modified": "2026-10-04T11:44:37Z",
+  "lastrevid": 2581545646,
+  "modified": "2026-12-12T11:07:02Z",
   "ns": 0,
   "pageid": 135051839,
   "sitelinks": {},
@@ -666349,13 +666368,25 @@
     "language": "en",
     "value": "Kieran Aidan Taylorian"
    },
+   "ja": {
+    "language": "ja",
+    "value": "キエラン・エイダン・タイロリアン"
+   },
+   "ko": {
+    "language": "ko",
+    "value": "키에란 아이단 타이로리안"
+   },
    "mul": {
     "language": "mul",
     "value": "Kieran Aidan Taylorian"
+   },
+   "zh": {
+    "language": "zh",
+    "value": "基埃兰·艾丹·塔伊洛里安"
    }
   },
-  "lastrevid": 2581299577,
-  "modified": "2026-12-12T01:07:47Z",
+  "lastrevid": 2581751619,
+  "modified": "2026-12-12T21:59:08Z",
   "ns": 0,
   "pageid": 136026764,
   "sitelinks": {},
@@ -667919,6 +667950,49 @@
      "type": "statement"
     }
    ],
+   "P25": [
+    {
+     "id": "Q142449297$8012D056-C13D-4B01-A68B-16ACDBBB23BE",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142449321",
+        "numeric-id": 142449321
+       }
+      },
+      "hash": "b2e3e43733c67b599af1f8e24c660570f42d49b1",
+      "property": "P25",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "4e604a6580ca888599fb85d181a3ad37fe55ad8c",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000148794522035"
+          },
+          "hash": "7109b710655ab8e176cf3b7aa89a32dc73e5a9a2",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
    "P2600": [
     {
      "id": "Q142449297$95AF351C-78B4-439E-83E9-1093CF0AA8F8",
@@ -668156,8 +668230,8 @@
     "value": "乔治·科夫佩尔特瓦伊特"
    }
   },
-  "lastrevid": 2580563995,
-  "modified": "2026-12-10T15:02:44Z",
+  "lastrevid": 2581750644,
+  "modified": "2026-12-12T21:58:12Z",
   "ns": 0,
   "pageid": 136084415,
   "sitelinks": {},
@@ -922069,7 +922143,7 @@
    },
    "fr": {
     "language": "fr",
-    "value": "Ladislas V Jagellon"
+    "value": "Ladislas II Jagellon"
    },
    "gd": {
     "language": "gd",
@@ -922264,8 +922338,8 @@
     "value": "雅盖沃"
    }
   },
-  "lastrevid": 2578345258,
-  "modified": "2026-12-05T22:00:16Z",
+  "lastrevid": 2581460994,
+  "modified": "2026-12-12T06:57:00Z",
   "ns": 0,
   "pageid": 56570,
   "sitelinks": {

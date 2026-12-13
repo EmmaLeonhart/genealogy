@@ -16,31 +16,7 @@
 # can never resolve anybody. reports/patronymic-items-to-create.tsv resolves
 # them, and leaves out any given name whose label is ambiguous or has no item.
 
-# Osliff -- family, 1 bearer(s) in the batches
-# create a new item
-CREATE
-#   the item just created: set the en label to "Osliff"
-LAST	Len	"Osliff"
-#   set the mul label to "Osliff"
-LAST	Lmul	"Osliff"
-#   set the ja label to "オスリッフ"
-LAST	Lja	"オスリッフ"
-#   set the zh label to "奥斯利夫"
-LAST	Lzh	"奥斯利夫"
-#   set the ko label to "오스리프"
-LAST	Lko	"오스리프"
-#   set the en description to "family name"
-LAST	Den	"family name"
-#   P31 instance of = Q101352
-LAST	P31	wd:Q101352
-#   P1705 native label = mul:"Osliff"
-LAST	P1705	mul:"Osliff"
-#   P282 writing system = Q8229 Latin script
-LAST	P282	wd:Q8229
-#   Q142449321 Alice Osliff: P734 family name = the item just created
-wd:Q142449321	P734	LAST	S2600	"6000000148794521980"
-
-# Sarginson -- patronymic, 1 bearer(s) in the batches
+# Sarginson -- patronymic, 2 bearer(s) in the batches
 # create a new item
 CREATE
 #   the item just created: set the en label to "Sarginson"
@@ -69,6 +45,32 @@ LAST	P1705	mul:"Sarginson"
 LAST	P282	wd:Q8229
 #   Q142494427 Margaret Sarginson McKerney: P5056 patronym or matronym = the item just created, qualified P144 based on Q142494414 Hugh McKerney
 wd:Q142494427	P5056	LAST	P144	wd:Q142494414	S2600	"6000000148776619412"
+#   Q142536958 William Sarginson: P5056 patronym or matronym = the item just created
+wd:Q142536958	P5056	LAST	S2600	"6000000148794521909"
+
+# Osliff -- family, 1 bearer(s) in the batches
+# create a new item
+CREATE
+#   the item just created: set the en label to "Osliff"
+LAST	Len	"Osliff"
+#   set the mul label to "Osliff"
+LAST	Lmul	"Osliff"
+#   set the ja label to "オスリッフ"
+LAST	Lja	"オスリッフ"
+#   set the zh label to "奥斯利夫"
+LAST	Lzh	"奥斯利夫"
+#   set the ko label to "오스리프"
+LAST	Lko	"오스리프"
+#   set the en description to "family name"
+LAST	Den	"family name"
+#   P31 instance of = Q101352
+LAST	P31	wd:Q101352
+#   P1705 native label = mul:"Osliff"
+LAST	P1705	mul:"Osliff"
+#   P282 writing system = Q8229 Latin script
+LAST	P282	wd:Q8229
+#   Q142449321 Alice Osliff: P734 family name = the item just created
+wd:Q142449321	P734	LAST	S2600	"6000000148794521980"
 
 # McKerney -- family, 4 bearer(s) in the batches
 # create a new item

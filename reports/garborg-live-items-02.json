@@ -676859,6 +676859,47 @@
       }
      ],
      "type": "statement"
+    },
+    {
+     "id": "Q142337058$230A78D3-D928-4BE3-AA4C-FBED5D61C21F",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142494545",
+        "numeric-id": 142494545
+       }
+      },
+      "hash": "42de32f79bb9e4096310314e3621cbff26ce59d8",
+      "property": "P3373",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "595139682610e018c18a3a7c0ac22eb6ac732ec7",
+       "snaks": {
+        "P2889": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "GQRR-GZR"
+          },
+          "hash": "230f0abd24eb2640d978d77d1c36b3dbc5c9ac7a",
+          "property": "P2889",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2889"
+       ]
+      }
+     ],
+     "type": "statement"
     }
    ],
    "P40": [
@@ -677246,8 +677287,8 @@
     "value": "亨利·瓦尔布里克"
    }
   },
-  "lastrevid": 2581324305,
-  "modified": "2026-12-12T01:50:14Z",
+  "lastrevid": 2581751387,
+  "modified": "2026-12-12T21:58:48Z",
   "ns": 0,
   "pageid": 135971015,
   "sitelinks": {},
@@ -677670,6 +677711,47 @@
       }
      ],
      "type": "statement"
+    },
+    {
+     "id": "Q142339698$4C7E3A68-A9A3-487D-9905-DB91B4FE6401",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142537063",
+        "numeric-id": 142537063
+       }
+      },
+      "hash": "6feb1bf39eced10ba35a4f60fe8a911d81511b12",
+      "property": "P40",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "9b9613b9ac8ab3b332913d54fe0e273a24d2f00b",
+       "snaks": {
+        "P2889": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "LZ42-1D3"
+          },
+          "hash": "ac146e9f7cdb142f72f24db8ed242b06b01dec9d",
+          "property": "P2889",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2889"
+       ]
+      }
+     ],
+     "type": "statement"
     }
    ],
    "P569": [
@@ -677866,8 +677948,8 @@
     "value": "约翰·穆恩"
    }
   },
-  "lastrevid": 2581296426,
-  "modified": "2026-12-12T01:03:10Z",
+  "lastrevid": 2581745809,
+  "modified": "2026-12-12T21:35:25Z",
   "ns": 0,
   "pageid": 135973789,
   "sitelinks": {},
@@ -678714,13 +678796,25 @@
     "language": "en",
     "value": "Zara Taylorian"
    },
+   "ja": {
+    "language": "ja",
+    "value": "ザラ・タイロリアン"
+   },
+   "ko": {
+    "language": "ko",
+    "value": "자라 타이로리안"
+   },
    "mul": {
     "language": "mul",
     "value": "Zara Taylorian"
+   },
+   "zh": {
+    "language": "zh",
+    "value": "扎拉·塔伊洛里安"
    }
   },
-  "lastrevid": 2581299614,
-  "modified": "2026-12-12T01:07:49Z",
+  "lastrevid": 2581751578,
+  "modified": "2026-12-12T21:59:05Z",
   "ns": 0,
   "pageid": 136026765,
   "sitelinks": {},
@@ -679344,6 +679438,49 @@
      "type": "statement"
     }
    ],
+   "P25": [
+    {
+     "id": "Q142449298$87FBBF11-80B7-4591-9C07-9C654265F20D",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142449321",
+        "numeric-id": 142449321
+       }
+      },
+      "hash": "b2e3e43733c67b599af1f8e24c660570f42d49b1",
+      "property": "P25",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "f199ff272233778681451edbf5db5d35da6038f0",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000148794522073"
+          },
+          "hash": "49d5d56a099eb40162cf1ecfaa863d185f1dabcf",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
    "P2600": [
     {
      "id": "Q142449298$DE3BFF39-5F98-4470-AB5F-7376C2BBA243",
@@ -679522,8 +679659,8 @@
     "value": "托马斯·科夫佩尔特瓦伊特"
    }
   },
-  "lastrevid": 2580564009,
-  "modified": "2026-12-10T15:02:45Z",
+  "lastrevid": 2581750853,
+  "modified": "2026-12-12T21:58:20Z",
   "ns": 0,
   "pageid": 136084416,
   "sitelinks": {},
@@ -703048,6 +703185,63 @@
        "snaks-order": [
         "P143"
        ]
+      },
+      {
+       "hash": "7be6f57c9cf0922a74d1623573ab3dc4f58673de",
+       "snaks": {
+        "P248": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q1202222",
+            "numeric-id": 1202222
+           }
+          },
+          "hash": "feb50d85f98ce31b4fa9fda26cd9b5433763580f",
+          "property": "P248",
+          "snaktype": "value"
+         }
+        ],
+        "P7902": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "118535730"
+          },
+          "hash": "51b597c1a5d1fe6d6d48d6b9755b5602bbcda0f1",
+          "property": "P7902",
+          "snaktype": "value"
+         }
+        ],
+        "P813": [
+         {
+          "datatype": "time",
+          "datavalue": {
+           "type": "time",
+           "value": {
+            "after": 0,
+            "before": 0,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+            "precision": 11,
+            "time": "+2026-12-13T00:00:00Z",
+            "timezone": 0
+           }
+          },
+          "hash": "8b1f71afde853ea1ab4bb04ac79c78f07011f8b3",
+          "property": "P813",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P248",
+        "P7902",
+        "P813"
+       ]
       }
      ],
      "type": "statement"
@@ -704165,6 +704359,63 @@
        },
        "snaks-order": [
         "P248",
+        "P813"
+       ]
+      },
+      {
+       "hash": "7be6f57c9cf0922a74d1623573ab3dc4f58673de",
+       "snaks": {
+        "P248": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q1202222",
+            "numeric-id": 1202222
+           }
+          },
+          "hash": "feb50d85f98ce31b4fa9fda26cd9b5433763580f",
+          "property": "P248",
+          "snaktype": "value"
+         }
+        ],
+        "P7902": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "118535730"
+          },
+          "hash": "51b597c1a5d1fe6d6d48d6b9755b5602bbcda0f1",
+          "property": "P7902",
+          "snaktype": "value"
+         }
+        ],
+        "P813": [
+         {
+          "datatype": "time",
+          "datavalue": {
+           "type": "time",
+           "value": {
+            "after": 0,
+            "before": 0,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+            "precision": 11,
+            "time": "+2026-12-13T00:00:00Z",
+            "timezone": 0
+           }
+          },
+          "hash": "8b1f71afde853ea1ab4bb04ac79c78f07011f8b3",
+          "property": "P813",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P248",
+        "P7902",
         "P813"
        ]
       }
@@ -708483,6 +708734,63 @@
         "P8313",
         "P813"
        ]
+      },
+      {
+       "hash": "7be6f57c9cf0922a74d1623573ab3dc4f58673de",
+       "snaks": {
+        "P248": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q1202222",
+            "numeric-id": 1202222
+           }
+          },
+          "hash": "feb50d85f98ce31b4fa9fda26cd9b5433763580f",
+          "property": "P248",
+          "snaktype": "value"
+         }
+        ],
+        "P7902": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "118535730"
+          },
+          "hash": "51b597c1a5d1fe6d6d48d6b9755b5602bbcda0f1",
+          "property": "P7902",
+          "snaktype": "value"
+         }
+        ],
+        "P813": [
+         {
+          "datatype": "time",
+          "datavalue": {
+           "type": "time",
+           "value": {
+            "after": 0,
+            "before": 0,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+            "precision": 11,
+            "time": "+2026-12-13T00:00:00Z",
+            "timezone": 0
+           }
+          },
+          "hash": "8b1f71afde853ea1ab4bb04ac79c78f07011f8b3",
+          "property": "P813",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P248",
+        "P7902",
+        "P813"
+       ]
       }
      ],
      "type": "statement"
@@ -710459,8 +710767,8 @@
     "value": "腓特烈一世"
    }
   },
-  "lastrevid": 2577034410,
-  "modified": "2026-12-02T17:11:04Z",
+  "lastrevid": 2581842151,
+  "modified": "2026-12-13T03:13:52Z",
   "ns": 0,
   "pageid": 153222,
   "sitelinks": {
@@ -722887,8 +723195,8 @@
     "value": "Генрих I"
    }
   },
-  "lastrevid": 2577535459,
-  "modified": "2026-12-04T00:24:51Z",
+  "lastrevid": 2581860474,
+  "modified": "2026-12-13T04:25:09Z",
   "ns": 0,
   "pageid": 1530859,
   "sitelinks": {
@@ -722916,6 +723224,11 @@
     "badges": [],
     "site": "enwiki",
     "title": "Henry I of Nassau"
+   },
+   "jawiki": {
+    "badges": [],
+    "site": "jawiki",
+    "title": "ハインリヒ1世 (ナッサウ伯)"
    },
    "nlwiki": {
     "badges": [],
@@ -807784,6 +808097,84 @@
      ],
      "rank": "normal",
      "type": "statement"
+    },
+    {
+     "id": "Q275106$CC6A6086-0D66-41FF-9FDB-91022A0241B6",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q13028710",
+        "numeric-id": 13028710
+       }
+      },
+      "hash": "29abe4cefbcf757859967a40b2ef2f0b27fec0b2",
+      "property": "P1343",
+      "snaktype": "value"
+     },
+     "qualifiers": {
+      "P1476": [
+       {
+        "datatype": "monolingualtext",
+        "datavalue": {
+         "type": "monolingualtext",
+         "value": {
+          "language": "be",
+          "text": "ДАЛГАРУКІ"
+         }
+        },
+        "hash": "b87b5783e497bd318b2094cecd68d1259260e09c",
+        "property": "P1476",
+        "snaktype": "value"
+       }
+      ],
+      "P304": [
+       {
+        "datatype": "string",
+        "datavalue": {
+         "type": "string",
+         "value": "16"
+        },
+        "hash": "9e3a3e56e2ab5aabb24914b09a6ad436f6c40ce6",
+        "property": "P304",
+        "snaktype": "value"
+       }
+      ],
+      "P478": [
+       {
+        "datatype": "string",
+        "datavalue": {
+         "type": "string",
+         "value": "6"
+        },
+        "hash": "7ec55205f2db1067ff9cc258d63c9c187f3bc517",
+        "property": "P478",
+        "snaktype": "value"
+       }
+      ],
+      "P953": [
+       {
+        "datatype": "url",
+        "datavalue": {
+         "type": "string",
+         "value": "https://verbum.by/belen/%D0%94%D0%90%D0%9B%D0%93%D0%90%D0%A0%D0%A3%D0%9A%D0%86"
+        },
+        "hash": "210b37a7ef3a44be485d48c2b45c6711ed0d9a21",
+        "property": "P953",
+        "snaktype": "value"
+       }
+      ]
+     },
+     "qualifiers-order": [
+      "P478",
+      "P304",
+      "P1476",
+      "P953"
+     ],
+     "rank": "normal",
+     "type": "statement"
     }
    ],
    "P1368": [
@@ -811418,8 +811809,8 @@
     "value": "尤里·多爾戈魯基"
    }
   },
-  "lastrevid": 2553754922,
-  "modified": "2026-10-06T04:03:31Z",
+  "lastrevid": 2581718896,
+  "modified": "2026-12-12T20:06:27Z",
   "ns": 0,
   "pageid": 266072,
   "sitelinks": {
@@ -933762,8 +934153,8 @@
     "value": "Arnold II van Laurenburg"
    }
   },
-  "lastrevid": 2581324122,
-  "modified": "2026-12-12T01:49:47Z",
+  "lastrevid": 2581459503,
+  "modified": "2026-12-12T06:51:29Z",
   "ns": 0,
   "pageid": 47819895,
   "sitelinks": {
@@ -933786,6 +934177,11 @@
     "badges": [],
     "site": "enwiki",
     "title": "Arnold II of Laurenburg"
+   },
+   "jawiki": {
+    "badges": [],
+    "site": "jawiki",
+    "title": "アルノルト2世・フォン・ラウレンブルク"
    },
    "nlwiki": {
     "badges": [],
@@ -1018920,6 +1019316,69 @@
      "type": "statement"
     }
    ],
+   "P7902": [
+    {
+     "id": "Q6004738$A89B0A49-A034-41D9-BAE7-1E57100341A1",
+     "mainsnak": {
+      "datatype": "external-id",
+      "datavalue": {
+       "type": "string",
+       "value": "100532683"
+      },
+      "hash": "7375055e6fb4692f8a5f1d57495b6d6d80d7d1ff",
+      "property": "P7902",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "497a01bf658b24add3d519f4dd53cc787819aba9",
+       "snaks": {
+        "P248": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q1202222",
+            "numeric-id": 1202222
+           }
+          },
+          "hash": "feb50d85f98ce31b4fa9fda26cd9b5433763580f",
+          "property": "P248",
+          "snaktype": "value"
+         }
+        ],
+        "P813": [
+         {
+          "datatype": "time",
+          "datavalue": {
+           "type": "time",
+           "value": {
+            "after": 0,
+            "before": 0,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+            "precision": 11,
+            "time": "+2026-12-12T00:00:00Z",
+            "timezone": 0
+           }
+          },
+          "hash": "0b83ba6d07166e191f15f5e96d427db6fe9f1423",
+          "property": "P813",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P248",
+        "P813"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
    "P8189": [
     {
      "id": "Q6004738$FD1414AE-396B-4436-8A9F-1C74D6D6C5DD",
@@ -1019111,8 +1019570,8 @@
     "value": "雅各布·弗雷德里克·内伊克特尔"
    }
   },
-  "lastrevid": 2564361776,
-  "modified": "2026-11-03T14:52:32Z",
+  "lastrevid": 2581929103,
+  "modified": "2026-12-13T08:21:30Z",
   "ns": 0,
   "pageid": 5784550,
   "sitelinks": {

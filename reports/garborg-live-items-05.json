@@ -448552,25 +448552,6 @@
    ],
    "P734": [
     {
-     "id": "Q141583701$AEBA5AF8-862F-4B02-8852-71A89F97BE8E",
-     "mainsnak": {
-      "datatype": "wikibase-item",
-      "datavalue": {
-       "type": "wikibase-entityid",
-       "value": {
-        "entity-type": "item",
-        "id": "Q128277799",
-        "numeric-id": 128277799
-       }
-      },
-      "hash": "5bcd9bdbfbbe3757449ccedaacc456e5e12030d3",
-      "property": "P734",
-      "snaktype": "value"
-     },
-     "rank": "normal",
-     "type": "statement"
-    },
-    {
      "id": "Q141583701$307DD86C-ED14-4C63-827B-D72C7DC1FFD3",
      "mainsnak": {
       "datatype": "wikibase-item",
@@ -448662,8 +448643,8 @@
     "value": "耶尔蒙德·拉森·图"
    }
   },
-  "lastrevid": 2556382726,
-  "modified": "2026-10-12T23:34:48Z",
+  "lastrevid": 2581685914,
+  "modified": "2026-12-12T18:28:13Z",
   "ns": 0,
   "pageid": 135142522,
   "sitelinks": {},
@@ -617543,7 +617524,14 @@
   "type": "item"
  },
  "Q142449317": {
-  "aliases": {},
+  "aliases": {
+   "mul": [
+    {
+     "language": "mul",
+     "value": "Mary Ann Sarginson"
+    }
+   ]
+  },
   "claims": {
    "P21": [
     {
@@ -617601,6 +617589,49 @@
      "type": "statement"
     }
    ],
+   "P22": [
+    {
+     "id": "Q142449317$6736476B-F188-44A9-958D-23D2E1CF6454",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142449318",
+        "numeric-id": 142449318
+       }
+      },
+      "hash": "27f5e86f416e58b079eeedcc504dc6bdc5a0959d",
+      "property": "P22",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "471c5c7d1d3244e4b9603d9c387814fd5723a6d9",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000148794521966"
+          },
+          "hash": "3ae9b5a62a505d100dd81ed1de034cba5800ba16",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
    "P25": [
     {
      "id": "Q142449317$47B63589-C7BB-4F7E-BB0A-61042C5DDF1A",
@@ -617641,6 +617672,46 @@
        ]
       }
      ],
+     "type": "statement"
+    }
+   ],
+   "P26": [
+    {
+     "id": "Q142449317$1816EFA0-E6AF-434E-A580-571582F66042",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142536960",
+        "numeric-id": 142536960
+       }
+      },
+      "hash": "91d7d24d9f4ef132dbab6efec5ab1c7056e87c65",
+      "property": "P26",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "type": "statement"
+    },
+    {
+     "id": "Q142449317$E14D832B-741D-4E6B-AB62-AF75A6077FC9",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142536962",
+        "numeric-id": 142536962
+       }
+      },
+      "hash": "445e9f618ed053c3acc81e740bb249e96bcb7c3b",
+      "property": "P26",
+      "snaktype": "value"
+     },
+     "rank": "normal",
      "type": "statement"
     }
    ],
@@ -617809,8 +617880,8 @@
     "value": "玛丽·安·科夫佩尔特瓦伊特·萨尔金松"
    }
   },
-  "lastrevid": 2581293388,
-  "modified": "2026-12-12T00:56:32Z",
+  "lastrevid": 2581751547,
+  "modified": "2026-12-12T21:59:02Z",
   "ns": 0,
   "pageid": 136084435,
   "sitelinks": {},
@@ -617818,7 +617889,14 @@
   "type": "item"
  },
  "Q142494357": {
-  "aliases": {},
+  "aliases": {
+   "mul": [
+    {
+     "language": "mul",
+     "value": "Margaret Parrington Sarginson"
+    }
+   ]
+  },
   "claims": {
    "P21": [
     {
@@ -617870,6 +617948,49 @@
        "snaks-order": [
         "P2600",
         "P2889"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
+   "P22": [
+    {
+     "id": "Q142494357$2AAF46FE-1679-4308-9460-03773AFA599D",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142449318",
+        "numeric-id": 142449318
+       }
+      },
+      "hash": "27f5e86f416e58b079eeedcc504dc6bdc5a0959d",
+      "property": "P22",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "23824039dad7e3efdc1540d896aacff749969d02",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000148794521953"
+          },
+          "hash": "aac071a76ed708327366aa9fc8e9d293b580a2e7",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600"
        ]
       }
      ],
@@ -617929,6 +618050,27 @@
        ]
       }
      ],
+     "type": "statement"
+    }
+   ],
+   "P26": [
+    {
+     "id": "Q142494357$AB8EAA7B-8477-4036-A9DC-340F81D0FC83",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142536963",
+        "numeric-id": 142536963
+       }
+      },
+      "hash": "65c7332ffcd57c1e1408df8437d2aa3fe9f19abb",
+      "property": "P26",
+      "snaktype": "value"
+     },
+     "rank": "normal",
      "type": "statement"
     }
    ],
@@ -618169,8 +618311,8 @@
     "value": "玛格丽特·萨尔金松"
    }
   },
-  "lastrevid": 2581293842,
-  "modified": "2026-12-12T00:57:33Z",
+  "lastrevid": 2581751528,
+  "modified": "2026-12-12T21:59:00Z",
   "ns": 0,
   "pageid": 136129266,
   "sitelinks": {},

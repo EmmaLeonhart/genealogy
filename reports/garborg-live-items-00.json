@@ -31628,6 +31628,10 @@
    ]
   },
   "descriptions": {
+   "bn": {
+    "language": "bn",
+    "value": "তাং রাজবংশের ব্যক্তি (সিবিডিবি = ১৮৯১৬৭)"
+   },
    "en": {
     "language": "en",
     "value": "Tang dynasty person CBDB = 189167"
@@ -31684,8 +31688,8 @@
     "value": "李逾"
    }
   },
-  "lastrevid": 2553864208,
-  "modified": "2026-10-06T10:16:26Z",
+  "lastrevid": 2581626822,
+  "modified": "2026-12-12T15:35:44Z",
   "ns": 0,
   "pageid": 12306231,
   "sitelinks": {
@@ -161432,25 +161436,6 @@
    ],
    "P734": [
     {
-     "id": "Q141422096$183047F0-B1A5-4E20-872F-8BDD3AFF3F5A",
-     "mainsnak": {
-      "datatype": "wikibase-item",
-      "datavalue": {
-       "type": "wikibase-entityid",
-       "value": {
-        "entity-type": "item",
-        "id": "Q128277799",
-        "numeric-id": 128277799
-       }
-      },
-      "hash": "5bcd9bdbfbbe3757449ccedaacc456e5e12030d3",
-      "property": "P734",
-      "snaktype": "value"
-     },
-     "rank": "normal",
-     "type": "statement"
-    },
-    {
      "id": "Q141422096$8C2E578F-9591-479C-96BD-754C8A4FB0AF",
      "mainsnak": {
       "datatype": "wikibase-item",
@@ -161537,8 +161522,8 @@
     "value": "耶尔蒙德·汉松·图"
    }
   },
-  "lastrevid": 2556382589,
-  "modified": "2026-10-12T23:34:21Z",
+  "lastrevid": 2581685872,
+  "modified": "2026-12-12T18:28:05Z",
   "ns": 0,
   "pageid": 134952740,
   "sitelinks": {},
@@ -333382,6 +333367,65 @@
       }
      ],
      "type": "statement"
+    },
+    {
+     "id": "Q141550272$04e9cfde-4f48-9572-6dda-d12c4d5fa20d",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q94775188",
+        "numeric-id": 94775188
+       }
+      },
+      "hash": "61ac5c3343edbc3ee0be88fdefc20679dff6ccbd",
+      "property": "P40",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "type": "statement"
+    },
+    {
+     "id": "Q141550272$3878030a-46af-8231-a8dd-31c3200fe6cf",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q19977097",
+        "numeric-id": 19977097
+       }
+      },
+      "hash": "e273e58f3d7ede638751182c46de158099bdeff8",
+      "property": "P40",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "type": "statement"
+    }
+   ],
+   "P460": [
+    {
+     "id": "Q141550272$abe5a723-4499-1374-c68e-980fbc43dfd4",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q116885408",
+        "numeric-id": 116885408
+       }
+      },
+      "hash": "263b4da137c158b8f4d91db07d29399a41dc2d9b",
+      "property": "P460",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "type": "statement"
     }
    ],
    "P5056": [
@@ -333569,8 +333613,8 @@
     "value": "埃洛夫·安德松·斯克拉盖"
    }
   },
-  "lastrevid": 2552430774,
-  "modified": "2026-10-03T04:27:40Z",
+  "lastrevid": 2581545428,
+  "modified": "2026-12-12T11:06:17Z",
   "ns": 0,
   "pageid": 135109445,
   "sitelinks": {},
@@ -658803,6 +658847,129 @@
       }
      ],
      "type": "statement"
+    },
+    {
+     "id": "Q142338032$A4B28557-17B6-4AEF-926A-ED99C88C9E57",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142536969",
+        "numeric-id": 142536969
+       }
+      },
+      "hash": "630f5b663f4ba976714fa8cef002cefe3ee03a33",
+      "property": "P40",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "29d6c2c1e2844028ac9af44b97d2141b7ca884e2",
+       "snaks": {
+        "P2889": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "GHY5-XSP"
+          },
+          "hash": "149f1779f1202d7982765ea4f044ac7c6e7fdd96",
+          "property": "P2889",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2889"
+       ]
+      }
+     ],
+     "type": "statement"
+    },
+    {
+     "id": "Q142338032$10E27315-84E9-406C-9D7A-BE813AD4E7DA",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142536970",
+        "numeric-id": 142536970
+       }
+      },
+      "hash": "76895183765752df5e5d118b1d805d9172a0121c",
+      "property": "P40",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "c035f2249214ae389d67b13efd6ece6db7196852",
+       "snaks": {
+        "P2889": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "GTCZ-6X7"
+          },
+          "hash": "f5a70b9af05c21aba83a939195f8d8e1d7e85b6a",
+          "property": "P2889",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2889"
+       ]
+      }
+     ],
+     "type": "statement"
+    },
+    {
+     "id": "Q142338032$B39D3780-9615-49D3-B344-AF11F3A08BA3",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142537053",
+        "numeric-id": 142537053
+       }
+      },
+      "hash": "27d3f4e2f523de5d411c64d408cfcaf17a420c88",
+      "property": "P40",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "177b45b3359711cabac2b70191c2b341beb6612f",
+       "snaks": {
+        "P2889": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "P7SF-2DW"
+          },
+          "hash": "1ed59f3509510be83e32bcbfd34dcee05aea9222",
+          "property": "P2889",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2889"
+       ]
+      }
+     ],
+     "type": "statement"
     }
    ],
    "P569": [
@@ -658957,8 +659124,8 @@
     "value": "尼古拉斯·科塔姆"
    }
   },
-  "lastrevid": 2579331776,
-  "modified": "2026-12-08T11:11:31Z",
+  "lastrevid": 2581745260,
+  "modified": "2026-12-12T21:32:52Z",
   "ns": 0,
   "pageid": 135972012,
   "sitelinks": {},
@@ -661995,6 +662162,49 @@
      "type": "statement"
     }
    ],
+   "P25": [
+    {
+     "id": "Q142449296$1D3557FA-114D-435C-A312-3EBC4669F475",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142449321",
+        "numeric-id": 142449321
+       }
+      },
+      "hash": "b2e3e43733c67b599af1f8e24c660570f42d49b1",
+      "property": "P25",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "33bd1426e5525f9c62e14a06fc3a6d7fdd110a1f",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000148794522086"
+          },
+          "hash": "632d7d6d493b355eef74ba9583b7e4e32b259129",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
    "P2600": [
     {
      "id": "Q142449296$53FFCDF9-0785-4825-9DA5-246BDF2F3DC2",
@@ -662232,8 +662442,8 @@
     "value": "艾伦·科夫佩尔特瓦伊特"
    }
   },
-  "lastrevid": 2580563962,
-  "modified": "2026-12-10T15:02:42Z",
+  "lastrevid": 2581750947,
+  "modified": "2026-12-12T21:58:24Z",
   "ns": 0,
   "pageid": 136084414,
   "sitelinks": {},
@@ -705582,6 +705792,10 @@
    ]
   },
   "descriptions": {
+   "bn": {
+    "language": "bn",
+    "value": "খ্রিস্টপূর্ব চতুর্থ শতাব্দীর ম্যাসেডোনীয় অভিজাত ব্যক্তি ও সৈনিক"
+   },
    "de": {
     "language": "de",
     "value": "Soldat von Alexander dem Großen und Sohn des Agathokles"
@@ -705694,8 +705908,8 @@
     "value": "菲利普"
    }
   },
-  "lastrevid": 2545918684,
-  "modified": "2026-09-15T01:15:56Z",
+  "lastrevid": 2581637993,
+  "modified": "2026-12-12T16:12:37Z",
   "ns": 0,
   "pageid": 176572,
   "sitelinks": {
@@ -1133555,6 +1133769,69 @@
      "type": "statement"
     }
    ],
+   "P7902": [
+    {
+     "id": "Q98593776$D40850C9-03AF-4577-B99C-9B910193961C",
+     "mainsnak": {
+      "datatype": "external-id",
+      "datavalue": {
+       "type": "string",
+       "value": "1089477066"
+      },
+      "hash": "9543044d4a119ff4476f1bb3f3743a33049179ac",
+      "property": "P7902",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "497a01bf658b24add3d519f4dd53cc787819aba9",
+       "snaks": {
+        "P248": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q1202222",
+            "numeric-id": 1202222
+           }
+          },
+          "hash": "feb50d85f98ce31b4fa9fda26cd9b5433763580f",
+          "property": "P248",
+          "snaktype": "value"
+         }
+        ],
+        "P813": [
+         {
+          "datatype": "time",
+          "datavalue": {
+           "type": "time",
+           "value": {
+            "after": 0,
+            "before": 0,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+            "precision": 11,
+            "time": "+2026-12-12T00:00:00Z",
+            "timezone": 0
+           }
+          },
+          "hash": "0b83ba6d07166e191f15f5e96d427db6fe9f1423",
+          "property": "P813",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P248",
+        "P813"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
    "P7929": [
     {
      "id": "Q98593776$4ff3f916-4ecf-0072-e068-fd57b38fb09a",
@@ -1133675,8 +1133952,8 @@
     "value": "Edmond-Henry-Etienne-Victurnien de Beauvau, prince de Craon"
    }
   },
-  "lastrevid": 2574539753,
-  "modified": "2026-11-24T19:34:54Z",
+  "lastrevid": 2581935839,
+  "modified": "2026-12-13T08:40:49Z",
   "ns": 0,
   "pageid": 96797248,
   "sitelinks": {},
