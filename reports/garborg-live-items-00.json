@@ -12620,6 +12620,27 @@
      "type": "statement"
     }
    ],
+   "P26": [
+    {
+     "id": "Q107417504$7aa15fb5-49c6-565c-c2c5-3b9dd5811c4a",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142544681",
+        "numeric-id": 142544681
+       }
+      },
+      "hash": "c551b288bb3facd31901d6ce389ae601b68de934",
+      "property": "P26",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "type": "statement"
+    }
+   ],
    "P2600": [
     {
      "id": "Q107417504$d37b41e2-4011-aeee-0280-a122fd3d69c8",
@@ -12777,8 +12798,8 @@
     "value": "Федір Андрійович"
    }
   },
-  "lastrevid": 2549781684,
-  "modified": "2026-09-26T20:21:35Z",
+  "lastrevid": 2581973610,
+  "modified": "2026-12-13T11:05:53Z",
   "ns": 0,
   "pageid": 102696890,
   "sitelinks": {
@@ -658477,6 +658498,49 @@
      "type": "statement"
     }
    ],
+   "P22": [
+    {
+     "id": "Q142338032$BCDB5578-D189-4A1C-8204-1626EBDAA416",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142536972",
+        "numeric-id": 142536972
+       }
+      },
+      "hash": "abf17ae0efc2de2e90aca7c37e6da799e8df23d4",
+      "property": "P22",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "2b9060b6563897c53dde4e2ad79a5e691bac46b8",
+       "snaks": {
+        "P2889": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "M79W-1WQ"
+          },
+          "hash": "3378b1c77b938e0d00c74d2972089b340011d7f2",
+          "property": "P2889",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2889"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
    "P25": [
     {
      "id": "Q142338032$0D928A14-FFB5-479D-B632-53EA44416E2D",
@@ -659124,8 +659188,8 @@
     "value": "尼古拉斯·科塔姆"
    }
   },
-  "lastrevid": 2581745260,
-  "modified": "2026-12-12T21:32:52Z",
+  "lastrevid": 2582139608,
+  "modified": "2026-12-13T20:42:23Z",
   "ns": 0,
   "pageid": 135972012,
   "sitelinks": {},
@@ -661532,6 +661596,70 @@
      "type": "statement"
     }
    ],
+   "P25": [
+    {
+     "id": "Q142393104$072C514D-B40A-432D-A1F1-E64EEF2AC739",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142536964",
+        "numeric-id": 142536964
+       }
+      },
+      "hash": "c8ab768e4aa6d751f9da38db0dd2dce8ff6d66e2",
+      "property": "P25",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "27b049ff9ccc8074061ab554a5913de74e696dc3",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000135525638871"
+          },
+          "hash": "2deee8b0b4c21fc0e717d463fe90278ee5301e99",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
+   "P26": [
+    {
+     "id": "Q142393104$0ADC8830-3AC9-4450-A3FC-D2C789DFD7C1",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142555707",
+        "numeric-id": 142555707
+       }
+      },
+      "hash": "5cc9c1c865f15b26fd4790de774575d1cc67bde6",
+      "property": "P26",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "type": "statement"
+    }
+   ],
    "P2600": [
     {
      "id": "Q142393104$7A16C03D-BF50-4DE6-8465-6F0DF4430D74",
@@ -661829,8 +661957,8 @@
     "value": "伊迪丝·姆凯尔内伊"
    }
   },
-  "lastrevid": 2579963047,
-  "modified": "2026-12-09T12:12:49Z",
+  "lastrevid": 2582126497,
+  "modified": "2026-12-13T19:53:14Z",
   "ns": 0,
   "pageid": 136027570,
   "sitelinks": {},
@@ -677594,7 +677722,70 @@
       "property": "P227",
       "snaktype": "value"
      },
+     "qualifiers": {
+      "P1810": [
+       {
+        "datatype": "string",
+        "datavalue": {
+         "type": "string",
+         "value": "Aurivillius, Karl"
+        },
+        "hash": "461bf29e6c9b3810b741178455e9cb03e27e3d03",
+        "property": "P1810",
+        "snaktype": "value"
+       }
+      ]
+     },
+     "qualifiers-order": [
+      "P1810"
+     ],
      "rank": "normal",
+     "references": [
+      {
+       "hash": "d6f0dbe01cf78da9514dbafe6f48b744dcb2278e",
+       "snaks": {
+        "P10551": [
+         {
+          "datatype": "wikibase-property",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "property",
+            "id": "P1810",
+            "numeric-id": 1810
+           }
+          },
+          "hash": "0f70bde62137b265c3cba900d9872232dc553c3b",
+          "property": "P10551",
+          "snaktype": "value"
+         }
+        ],
+        "P813": [
+         {
+          "datatype": "time",
+          "datavalue": {
+           "type": "time",
+           "value": {
+            "after": 0,
+            "before": 0,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+            "precision": 11,
+            "time": "+2026-12-13T00:00:00Z",
+            "timezone": 0
+           }
+          },
+          "hash": "8b1f71afde853ea1ab4bb04ac79c78f07011f8b3",
+          "property": "P813",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P813",
+        "P10551"
+       ]
+      }
+     ],
      "type": "statement"
     }
    ],
@@ -678897,8 +679088,8 @@
     "value": "Carl Aurivillius"
    }
   },
-  "lastrevid": 2574996214,
-  "modified": "2026-11-26T02:07:56Z",
+  "lastrevid": 2582185703,
+  "modified": "2026-12-13T23:05:35Z",
   "ns": 0,
   "pageid": 1464698,
   "sitelinks": {
@@ -761024,6 +761215,10 @@
     "language": "en",
     "value": "Christina Ingesdotter of Sweden"
    },
+   "eo": {
+    "language": "eo",
+    "value": "Christina Ingesdotter de Svedio"
+   },
    "es": {
     "language": "es",
     "value": "Cristina Ingesdotter de Suecia"
@@ -761105,8 +761300,8 @@
     "value": "克里斯蒂娜·英格斯多塔"
    }
   },
-  "lastrevid": 2581317263,
-  "modified": "2026-12-12T01:34:38Z",
+  "lastrevid": 2581944777,
+  "modified": "2026-12-13T09:16:08Z",
   "ns": 0,
   "pageid": 2523059,
   "sitelinks": {
@@ -815394,6 +815589,49 @@
      "type": "statement"
     }
    ],
+   "P14983": [
+    {
+     "id": "Q317984$8E99F3D3-D401-44DF-A2B1-112B8E3F4C8E",
+     "mainsnak": {
+      "datatype": "external-id",
+      "datavalue": {
+       "type": "string",
+       "value": "5015742"
+      },
+      "hash": "76bd0f0762845563dbb95d885dd4810ed632a01c",
+      "property": "P14983",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "d1b99edcc8372801b791985653a96bbb6de0e5a9",
+       "snaks": {
+        "P248": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q10856286",
+            "numeric-id": 10856286
+           }
+          },
+          "hash": "65fbf6f41413d0307df7f7c510274078ae50061a",
+          "property": "P248",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P248"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
    "P1559": [
     {
      "id": "Q317984$F7F19597-50C8-468A-99B0-7C2718D67175",
@@ -818619,8 +818857,8 @@
     "value": "後白河天皇"
    }
   },
-  "lastrevid": 2556125463,
-  "modified": "2026-10-12T04:34:17Z",
+  "lastrevid": 2582137533,
+  "modified": "2026-12-13T20:35:23Z",
   "ns": 0,
   "pageid": 305564,
   "sitelinks": {
@@ -1063329,6 +1063567,49 @@
      "type": "statement"
     }
    ],
+   "P15129": [
+    {
+     "id": "Q641632$2D649E64-53CF-4191-99B3-65EEA2266EB5",
+     "mainsnak": {
+      "datatype": "external-id",
+      "datavalue": {
+       "type": "string",
+       "value": "CUL/ジョカ"
+      },
+      "hash": "85c766d6aa982e309df4075668945b3215658efb",
+      "property": "P15129",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "533bb8505afd58359e47a303a7ad7ffde2a414b5",
+       "snaks": {
+        "P248": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q120598802",
+            "numeric-id": 120598802
+           }
+          },
+          "hash": "5b538cd988a2a613b74fcac11e161d0940c8d0cc",
+          "property": "P248",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P248"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
    "P1552": [
     {
      "id": "Q641632$cf1d7d01-463f-93fd-f438-d84113716cc0",
@@ -1064455,8 +1064736,8 @@
     "value": "女媧"
    }
   },
-  "lastrevid": 2578718858,
-  "modified": "2026-12-06T22:14:03Z",
+  "lastrevid": 2582083698,
+  "modified": "2026-12-13T17:37:30Z",
   "ns": 0,
   "pageid": 603713,
   "sitelinks": {

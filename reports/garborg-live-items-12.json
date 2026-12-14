@@ -632775,6 +632775,92 @@
      "type": "statement"
     }
    ],
+   "P14983": [
+    {
+     "id": "Q157052$466A5D29-FD2B-495F-8EB0-AC0049D856F9",
+     "mainsnak": {
+      "datatype": "external-id",
+      "datavalue": {
+       "type": "string",
+       "value": "4863569"
+      },
+      "hash": "21f21ed4b2dc136add157faefe4c68ca00bf18fb",
+      "property": "P14983",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "d1b99edcc8372801b791985653a96bbb6de0e5a9",
+       "snaks": {
+        "P248": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q10856286",
+            "numeric-id": 10856286
+           }
+          },
+          "hash": "65fbf6f41413d0307df7f7c510274078ae50061a",
+          "property": "P248",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P248"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
+   "P15129": [
+    {
+     "id": "Q157052$38BC9790-8727-4177-9C3F-51551566CE33",
+     "mainsnak": {
+      "datatype": "external-id",
+      "datavalue": {
+       "type": "string",
+       "value": "CUL/大正天皇"
+      },
+      "hash": "379ebd3e1b64971fa3ddec9869713276c569b08d",
+      "property": "P15129",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "533bb8505afd58359e47a303a7ad7ffde2a414b5",
+       "snaks": {
+        "P248": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q120598802",
+            "numeric-id": 120598802
+           }
+          },
+          "hash": "5b538cd988a2a613b74fcac11e161d0940c8d0cc",
+          "property": "P248",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P248"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
    "P1559": [
     {
      "id": "Q157052$9E9FD5AA-FEC9-44A1-97D3-2569D7DF4EE2",
@@ -638843,8 +638929,8 @@
     "value": "大正天皇"
    }
   },
-  "lastrevid": 2555227800,
-  "modified": "2026-10-09T04:28:38Z",
+  "lastrevid": 2582123518,
+  "modified": "2026-12-13T19:44:05Z",
   "ns": 0,
   "pageid": 158128,
   "sitelinks": {
@@ -709183,6 +709269,49 @@
      "type": "statement"
     }
    ],
+   "P15129": [
+    {
+     "id": "Q236972$3F23C1D8-C57F-4FBD-B39D-ECB243941CD7",
+     "mainsnak": {
+      "datatype": "external-id",
+      "datavalue": {
+       "type": "string",
+       "value": "CUL/伏羲"
+      },
+      "hash": "386af14a4e3eb5c74193ce2ad46db621028ff5f1",
+      "property": "P15129",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "533bb8505afd58359e47a303a7ad7ffde2a414b5",
+       "snaks": {
+        "P248": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q120598802",
+            "numeric-id": 120598802
+           }
+          },
+          "hash": "5b538cd988a2a613b74fcac11e161d0940c8d0cc",
+          "property": "P248",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P248"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
    "P1552": [
     {
      "id": "Q236972$e856f66f-4652-050f-46de-77b39fcf508e",
@@ -710318,8 +710447,8 @@
     "value": "伏羲"
    }
   },
-  "lastrevid": 2578718963,
-  "modified": "2026-12-06T22:14:36Z",
+  "lastrevid": 2582083884,
+  "modified": "2026-12-13T17:38:00Z",
   "ns": 0,
   "pageid": 230407,
   "sitelinks": {

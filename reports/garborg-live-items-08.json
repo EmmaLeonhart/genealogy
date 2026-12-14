@@ -721473,6 +721473,133 @@
      "type": "statement"
     }
    ],
+   "P14983": [
+    {
+     "id": "Q217096$34D4A362-8952-4B33-A487-B64D42171236",
+     "mainsnak": {
+      "datatype": "external-id",
+      "datavalue": {
+       "type": "string",
+       "value": "5562188"
+      },
+      "hash": "dfac9134d8faa48b75d119b9f8ebf5c322090e27",
+      "property": "P14983",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "d1b99edcc8372801b791985653a96bbb6de0e5a9",
+       "snaks": {
+        "P248": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q10856286",
+            "numeric-id": 10856286
+           }
+          },
+          "hash": "65fbf6f41413d0307df7f7c510274078ae50061a",
+          "property": "P248",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P248"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
+   "P15129": [
+    {
+     "id": "Q217096$BE33C39C-7942-4C98-9371-C19C1468D0BE",
+     "mainsnak": {
+      "datatype": "external-id",
+      "datavalue": {
+       "type": "string",
+       "value": "CUL/徳仁"
+      },
+      "hash": "9d9eb7283b98311eed088c670023eb71358bc6ce",
+      "property": "P15129",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "533bb8505afd58359e47a303a7ad7ffde2a414b5",
+       "snaks": {
+        "P248": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q120598802",
+            "numeric-id": 120598802
+           }
+          },
+          "hash": "5b538cd988a2a613b74fcac11e161d0940c8d0cc",
+          "property": "P248",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P248"
+       ]
+      }
+     ],
+     "type": "statement"
+    },
+    {
+     "id": "Q217096$C4D1C311-6B04-4C8A-8990-163A7AF93E09",
+     "mainsnak": {
+      "datatype": "external-id",
+      "datavalue": {
+       "type": "string",
+       "value": "CUL/浩宮徳仁親王"
+      },
+      "hash": "52a678e32de8b51739976e25dfd73a894bd153b4",
+      "property": "P15129",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "533bb8505afd58359e47a303a7ad7ffde2a414b5",
+       "snaks": {
+        "P248": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q120598802",
+            "numeric-id": 120598802
+           }
+          },
+          "hash": "5b538cd988a2a613b74fcac11e161d0940c8d0cc",
+          "property": "P248",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P248"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
    "P1559": [
     {
      "id": "Q217096$F7ACD38F-B756-48DB-9195-6EF856890C44",
@@ -730023,8 +730150,8 @@
     "value": "Naruhito"
    }
   },
-  "lastrevid": 2576838991,
-  "modified": "2026-12-02T01:42:45Z",
+  "lastrevid": 2582130686,
+  "modified": "2026-12-13T20:09:28Z",
   "ns": 0,
   "pageid": 212246,
   "sitelinks": {
