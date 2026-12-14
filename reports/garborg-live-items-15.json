@@ -754766,6 +754766,66 @@
      "type": "statement"
     }
    ],
+   "P20": [
+    {
+     "id": "Q232223$40B80355-3192-46F2-B4B8-E18E45C9A587",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q406",
+        "numeric-id": 406
+       }
+      },
+      "hash": "efed09951a104d9512b9a9017c3c6647c3909a94",
+      "property": "P20",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "d5ace69f3d51882c3f86bbb914988c25051d5aff",
+       "snaks": {
+        "P143": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q192582",
+            "numeric-id": 192582
+           }
+          },
+          "hash": "af025082f35abebefc84316507546572827c0738",
+          "property": "P143",
+          "snaktype": "value"
+         }
+        ],
+        "P4656": [
+         {
+          "datatype": "url",
+          "datavalue": {
+           "type": "string",
+           "value": "https://sk.wikipedia.org/w/index.php?title=Eudokia_Makrembolitissa&oldid=8355756"
+          },
+          "hash": "e0ee0602e8a6dee96a8c6318f3815cedd710701e",
+          "property": "P4656",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P143",
+        "P4656"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
    "P21": [
     {
      "id": "q232223$D5500012-E838-4743-815D-83CB929A1EAA",
@@ -757656,8 +757716,8 @@
     "value": "尤多西亞·馬克林伯利提薩"
    }
   },
-  "lastrevid": 2552901802,
-  "modified": "2026-10-04T04:50:01Z",
+  "lastrevid": 2582277077,
+  "modified": "2026-12-14T04:26:15Z",
   "ns": 0,
   "pageid": 226030,
   "sitelinks": {
@@ -818485,28 +818545,6 @@
       }
      ],
      "type": "statement"
-    },
-    {
-     "id": "Q299663$09CEEAD5-2015-40F8-BD95-395045E4DD92",
-     "mainsnak": {
-      "datatype": "time",
-      "datavalue": {
-       "type": "time",
-       "value": {
-        "after": 0,
-        "before": 0,
-        "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
-        "precision": 11,
-        "time": "+1469-12-02T00:00:00Z",
-        "timezone": 0
-       }
-      },
-      "hash": "57e54cf32f805a2abc6974d005706cb8ca776bb0",
-      "property": "P570",
-      "snaktype": "value"
-     },
-     "rank": "deprecated",
-     "type": "statement"
     }
    ],
    "P6404": [
@@ -819566,8 +819604,8 @@
     "value": "皮耶羅一世·德·麥地奇"
    }
   },
-  "lastrevid": 2567566451,
-  "modified": "2026-11-10T13:19:25Z",
+  "lastrevid": 2582275189,
+  "modified": "2026-12-14T04:21:24Z",
   "ns": 0,
   "pageid": 288791,
   "sitelinks": {
