@@ -632912,6 +632912,49 @@
      "type": "statement"
     }
    ],
+   "P25": [
+    {
+     "id": "Q142555511$CC3C74F3-B05B-4827-BB99-51E2A0A6DC52",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142536959",
+        "numeric-id": 142536959
+       }
+      },
+      "hash": "fdd7668821efe88fa478e168e06096d62b1d2889",
+      "property": "P25",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "0a4a12c0a50e94f82396d18efa30738e7efd4fc3",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000148794522229"
+          },
+          "hash": "6c9b8ffad9d6f0d917e7872013d8173aa52e360e",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
    "P2600": [
     {
      "id": "Q142555511$3A6A6648-EF77-4155-BF91-82FF1FE31717",
@@ -633149,8 +633192,8 @@
     "value": "阿格尼丝·萨尔金松"
    }
   },
-  "lastrevid": 2582101100,
-  "modified": "2026-12-13T18:34:55Z",
+  "lastrevid": 2582403569,
+  "modified": "2026-12-14T10:22:46Z",
   "ns": 0,
   "pageid": 136189680,
   "sitelinks": {},

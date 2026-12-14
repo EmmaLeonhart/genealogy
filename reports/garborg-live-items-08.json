@@ -646158,6 +646158,366 @@
   "title": "Q142392424",
   "type": "item"
  },
+ "Q142567592": {
+  "aliases": {},
+  "claims": {
+   "P21": [
+    {
+     "id": "Q142567592$7F495B24-0C24-46B9-9EB7-3D354867862C",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q6581097",
+        "numeric-id": 6581097
+       }
+      },
+      "hash": "85ad4b1c7348f7a5aac521135040d74e91fb5939",
+      "property": "P21",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "e41d7d03f0ed3cdf7dcd1a40920887d9c4c62a8a",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000148776637920"
+          },
+          "hash": "1895a98840295f0dce587ac3b848c3a03d5d8961",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ],
+        "P2889": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "M642-7V2"
+          },
+          "hash": "aeaccc46e2a17c89464dd5ed358744136b6fb842",
+          "property": "P2889",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600",
+        "P2889"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
+   "P2600": [
+    {
+     "id": "Q142567592$964ECC47-73A7-48F7-A77B-3200BE6E97BD",
+     "mainsnak": {
+      "datatype": "external-id",
+      "datavalue": {
+       "type": "string",
+       "value": "6000000148776637920"
+      },
+      "hash": "1895a98840295f0dce587ac3b848c3a03d5d8961",
+      "property": "P2600",
+      "snaktype": "value"
+     },
+     "qualifiers": {
+      "P1810": [
+       {
+        "datatype": "string",
+        "datavalue": {
+         "type": "string",
+         "value": "William Hope"
+        },
+        "hash": "25703b7630a0e5a328cf5b6f1de7ff71a320b122",
+        "property": "P1810",
+        "snaktype": "value"
+       }
+      ]
+     },
+     "qualifiers-order": [
+      "P1810"
+     ],
+     "rank": "normal",
+     "type": "statement"
+    }
+   ],
+   "P2889": [
+    {
+     "id": "Q142567592$B26114A0-7DE7-45AA-80C5-53846BD2460D",
+     "mainsnak": {
+      "datatype": "external-id",
+      "datavalue": {
+       "type": "string",
+       "value": "M642-7V2"
+      },
+      "hash": "aeaccc46e2a17c89464dd5ed358744136b6fb842",
+      "property": "P2889",
+      "snaktype": "value"
+     },
+     "qualifiers": {
+      "P1810": [
+       {
+        "datatype": "string",
+        "datavalue": {
+         "type": "string",
+         "value": "William Hope"
+        },
+        "hash": "25703b7630a0e5a328cf5b6f1de7ff71a320b122",
+        "property": "P1810",
+        "snaktype": "value"
+       }
+      ]
+     },
+     "qualifiers-order": [
+      "P1810"
+     ],
+     "rank": "normal",
+     "type": "statement"
+    }
+   ],
+   "P31": [
+    {
+     "id": "Q142567592$F815BBA5-4F07-418A-9FA6-BB4EC7F94E4B",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q5",
+        "numeric-id": 5
+       }
+      },
+      "hash": "ad7d38a03cdd40cdc373de0dc4e7b7fcbccb31d9",
+      "property": "P31",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "type": "statement"
+    }
+   ],
+   "P40": [
+    {
+     "id": "Q142567592$B9E1384A-F048-4308-92CF-50752740FB80",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142536964",
+        "numeric-id": 142536964
+       }
+      },
+      "hash": "e81dd4fb649ed71b5308f2ddd203e4a0cfb612a2",
+      "property": "P40",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "e41d7d03f0ed3cdf7dcd1a40920887d9c4c62a8a",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000148776637920"
+          },
+          "hash": "1895a98840295f0dce587ac3b848c3a03d5d8961",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ],
+        "P2889": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "M642-7V2"
+          },
+          "hash": "aeaccc46e2a17c89464dd5ed358744136b6fb842",
+          "property": "P2889",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600",
+        "P2889"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
+   "P569": [
+    {
+     "id": "Q142567592$8A922C74-56A4-4A69-949D-909678D78139",
+     "mainsnak": {
+      "datatype": "time",
+      "datavalue": {
+       "type": "time",
+       "value": {
+        "after": 0,
+        "before": 0,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+        "precision": 9,
+        "time": "+1844-00-00T00:00:00Z",
+        "timezone": 0
+       }
+      },
+      "hash": "a23915be1f227f36c2138ffc0b3dd0e164c3d868",
+      "property": "P569",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "e41d7d03f0ed3cdf7dcd1a40920887d9c4c62a8a",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000148776637920"
+          },
+          "hash": "1895a98840295f0dce587ac3b848c3a03d5d8961",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ],
+        "P2889": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "M642-7V2"
+          },
+          "hash": "aeaccc46e2a17c89464dd5ed358744136b6fb842",
+          "property": "P2889",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600",
+        "P2889"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
+   "P570": [
+    {
+     "id": "Q142567592$C7398E11-3A3F-4CAB-B488-59FB98CC3F57",
+     "mainsnak": {
+      "datatype": "time",
+      "datavalue": {
+       "type": "time",
+       "value": {
+        "after": 0,
+        "before": 0,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+        "precision": 9,
+        "time": "+1878-00-00T00:00:00Z",
+        "timezone": 0
+       }
+      },
+      "hash": "f22595a13f236f2e8f37be30283dc6ff7e1e0774",
+      "property": "P570",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "e41d7d03f0ed3cdf7dcd1a40920887d9c4c62a8a",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000148776637920"
+          },
+          "hash": "1895a98840295f0dce587ac3b848c3a03d5d8961",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ],
+        "P2889": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "M642-7V2"
+          },
+          "hash": "aeaccc46e2a17c89464dd5ed358744136b6fb842",
+          "property": "P2889",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600",
+        "P2889"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ]
+  },
+  "descriptions": {
+   "en": {
+    "language": "en",
+    "value": "24 Apr 1844 Further Gate, Blackburn, Lancashire, England, United Kingdom - 13 Aug 1878 15 Aldams Grove, Kirkdale, Liverpool, Merseyside, England, United Kingdom"
+   }
+  },
+  "id": "Q142567592",
+  "labels": {
+   "en": {
+    "language": "en",
+    "value": "William Hope"
+   },
+   "ja": {
+    "language": "ja",
+    "value": "ウィリアム・ホープ"
+   },
+   "ko": {
+    "language": "ko",
+    "value": "윌리엄 호페"
+   },
+   "mul": {
+    "language": "mul",
+    "value": "William Hope"
+   },
+   "zh": {
+    "language": "zh",
+    "value": "威廉·霍普"
+   }
+  },
+  "lastrevid": 2582401040,
+  "modified": "2026-12-14T10:15:18Z",
+  "ns": 0,
+  "pageid": 136201522,
+  "sitelinks": {},
+  "title": "Q142567592",
+  "type": "item"
+ },
  "Q1445064": {
   "aliases": {
    "de": [
@@ -671849,7 +672209,7 @@
    },
    "he": {
     "language": "he",
-    "value": "דיפולמט שוודי"
+    "value": "דיפלומט שוודי"
    },
    "hr": {
     "language": "hr",
@@ -671927,8 +672287,8 @@
     "value": "Anders Lindhielm"
    }
   },
-  "lastrevid": 2574619526,
-  "modified": "2026-11-24T23:58:47Z",
+  "lastrevid": 2582346667,
+  "modified": "2026-12-14T07:24:28Z",
   "ns": 0,
   "pageid": 18978425,
   "sitelinks": {
@@ -876876,8 +877236,8 @@
     "value": "君士坦丁七世"
    }
   },
-  "lastrevid": 2573866871,
-  "modified": "2026-11-22T22:43:07Z",
+  "lastrevid": 2582359877,
+  "modified": "2026-12-14T08:09:13Z",
   "ns": 0,
   "pageid": 43886,
   "sitelinks": {
@@ -877117,6 +877477,11 @@
     "badges": [],
     "site": "nlwiki",
     "title": "Constantijn VII Porphyrogennetos"
+   },
+   "nnwiki": {
+    "badges": [],
+    "site": "nnwiki",
+    "title": "Konstantin VII Porfyrogenetos"
    },
    "nowiki": {
     "badges": [],

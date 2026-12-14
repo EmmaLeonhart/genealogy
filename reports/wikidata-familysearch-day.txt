@@ -11,39 +11,23 @@
 
 # ancestor ring: parent of nobody on Wikidata
 CREATE
-LAST	Lmul	"Jane Warbrick"
-LAST	Len	"Jane Warbrick"
-LAST	Den	"born 1865 Lancashire, England, United Kingdom"
-LAST	Lja	"ジェーン・ヴァルブリク"
-LAST	Lzh	"简·瓦尔布里克"
-LAST	Lko	"자네 와릅리크"
+LAST	Lmul	"John Warbrick"
+LAST	Len	"John Warbrick"
+LAST	Den	"1862 Clayton Green, Lancashire, England, United Kingdom - 1926 Lancashire, England, United Kingdom"
+LAST	Lja	"ジョン・ヴァルブリク"
+LAST	Lzh	"约翰·瓦尔布里克"
+LAST	Lko	"존 와릅리크"
 LAST	P31	wd:Q5
-LAST	P21	wd:Q6581072
-LAST	P2889	"GTX9-SDS"	P1810	"Jane Warbrick"
-LAST	P569	+1865-00-00T00:00:00Z/9	S2889	"GTX9-SDS"
-LAST	P22	wd:Q142328209	S2889	"GTX9-SDS"
-LAST	P3373	wd:Q142331314	S2889	"GTX9-SDS"
-LAST	P3373	wd:Q142326153	S2889	"GTX9-SDS"
-wd:Q142328209	P40	LAST	S2889	"GTX9-SDS"
-wd:Q142331314	P3373	LAST	S2889	"GTX9-SDS"
-wd:Q142326153	P3373	LAST	S2889	"GTX9-SDS"
-
-# ancestor ring: parent of nobody on Wikidata
-CREATE
-LAST	Lmul	"Isabella Warbrick"
-LAST	Len	"Isabella Warbrick"
-LAST	Den	"born 20 Apr 1891 Whittle le Woods, Lancashire, England, United Kingdom"
-LAST	Lja	"イザベラ・ヴァルブリク"
-LAST	Lzh	"伊莎贝拉·瓦尔布里克"
-LAST	Lko	"이사벨라 와릅리크"
-LAST	P31	wd:Q5
-LAST	P21	wd:Q6581072
-LAST	P2889	"GQRR-G7R"	P1810	"Isabella Warbrick"
-LAST	P569	+1891-04-20T00:00:00Z/11	S2889	"GQRR-G7R"
-LAST	P22	wd:Q142331314	S2889	"GQRR-G7R"
-LAST	P3373	wd:Q142337058	S2889	"GQRR-G7R"
-wd:Q142331314	P40	LAST	S2889	"GQRR-G7R"
-wd:Q142337058	P3373	LAST	S2889	"GQRR-G7R"
+LAST	P21	wd:Q6581097
+LAST	P2889	"GPL3-Z74"	P1810	"John Warbrick"
+LAST	P569	+1862-00-00T00:00:00Z/9	S2889	"GPL3-Z74"
+LAST	P570	+1926-00-00T00:00:00Z/9	S2889	"GPL3-Z74"
+LAST	P22	wd:Q142328209	S2889	"GPL3-Z74"
+LAST	P3373	wd:Q142331314	S2889	"GPL3-Z74"
+LAST	P3373	wd:Q142326153	S2889	"GPL3-Z74"
+wd:Q142328209	P40	LAST	S2889	"GPL3-Z74"
+wd:Q142331314	P3373	LAST	S2889	"GPL3-Z74"
+wd:Q142326153	P3373	LAST	S2889	"GPL3-Z74"
 
 # ancestor ring: parent of Q142337058
 CREATE
@@ -62,6 +46,24 @@ LAST	P26	wd:Q142331314	S2889	"GQRR-PWM"
 LAST	P40	wd:Q142337058	S2889	"GQRR-PWM"
 wd:Q142331314	P26	LAST	S2889	"GQRR-PWM"
 wd:Q142337058	P25	LAST	S2889	"GQRR-PWM"
+
+# ancestor ring: parent of nobody on Wikidata
+CREATE
+LAST	Lmul	"Mary Warbrick"
+LAST	Len	"Mary Warbrick"
+LAST	Den	"8 Jan 1893 Clayton Le Woods, Lancashire, England, United Kingdom - 5 Jul 1972 Southport, Lancashire, England, United Kingdom"
+LAST	Lja	"メアリー・ヴァルブリク"
+LAST	Lzh	"玛丽·瓦尔布里克"
+LAST	Lko	"마리 와릅리크"
+LAST	P31	wd:Q5
+LAST	P21	wd:Q6581072
+LAST	P2889	"GQRR-GZR"	P1810	"Mary Warbrick"
+LAST	P569	+1893-01-08T00:00:00Z/11	S2889	"GQRR-GZR"
+LAST	P570	+1972-07-05T00:00:00Z/11	S2889	"GQRR-GZR"
+LAST	P22	wd:Q142331314	S2889	"GQRR-GZR"
+LAST	P3373	wd:Q142337058	S2889	"GQRR-GZR"
+wd:Q142331314	P40	LAST	S2889	"GQRR-GZR"
+wd:Q142337058	P3373	LAST	S2889	"GQRR-GZR"
 
 # ancestor ring: parent of nobody on Wikidata
 CREATE
@@ -211,21 +213,21 @@ wd:Q142352907	P22	LAST	S2889	"LTGH-QG6"
 
 # ancestor ring: parent of nobody on Wikidata
 CREATE
-LAST	Lmul	"Joseph Prescott"
-LAST	Len	"Joseph Prescott"
-LAST	Den	"1894 Wheelton, Lancashire, England, United Kingdom - 1895 Wheelton, Lancashire, England, United Kingdom"
-LAST	Lja	"ジョーゼフ・プレスコット"
-LAST	Lzh	"约瑟夫·普雷斯科特"
-LAST	Lko	"조세프 프레스코트"
+LAST	Lmul	"Ann Prescott"
+LAST	Len	"Ann Prescott"
+LAST	Den	"13 Sep 1877 Euxton, Lancashire, England, United Kingdom - 14 Feb 1920 Whittle-le-Woods, Lancashire, England, United Kingdom"
+LAST	Lja	"アン・プレスコット"
+LAST	Lzh	"安·普雷斯科特"
+LAST	Lko	"안 프레스코트"
 LAST	P31	wd:Q5
-LAST	P21	wd:Q6581097
-LAST	P2889	"GM7R-Z8C"	P1810	"Joseph Prescott"
-LAST	P569	+1894-00-00T00:00:00Z/9	S2889	"GM7R-Z8C"
-LAST	P570	+1895-00-00T00:00:00Z/9	S2889	"GM7R-Z8C"
-LAST	P25	wd:Q142340143	S2889	"GM7R-Z8C"
-LAST	P3373	wd:Q142352907	S2889	"GM7R-Z8C"
-wd:Q142340143	P40	LAST	S2889	"GM7R-Z8C"
-wd:Q142352907	P3373	LAST	S2889	"GM7R-Z8C"
+LAST	P21	wd:Q6581072
+LAST	P2889	"LD1S-SBH"	P1810	"Ann Prescott"
+LAST	P569	+1877-09-13T00:00:00Z/11	S2889	"LD1S-SBH"
+LAST	P570	+1920-02-14T00:00:00Z/11	S2889	"LD1S-SBH"
+LAST	P25	wd:Q142340143	S2889	"LD1S-SBH"
+LAST	P3373	wd:Q142352907	S2889	"LD1S-SBH"
+wd:Q142340143	P40	LAST	S2889	"LD1S-SBH"
+wd:Q142352907	P3373	LAST	S2889	"LD1S-SBH"
 
 # ancestor ring: parent of Q142340143
 CREATE
@@ -247,37 +249,21 @@ wd:Q142340143	P25	LAST	S2889	"MHWH-JT8"
 
 # ancestor ring: parent of nobody on Wikidata
 CREATE
-LAST	Lmul	"Alice Sarginson"
-LAST	Len	"Alice Sarginson"
-LAST	Den	"Jul 1851 Old Hutton, Kendal, Westmorland, England, United Kingdom - 17 Apr 1891 Preston, Lancashire, England, United Kingdom"
-LAST	Lja	"アリス・サルギンソン"
-LAST	Lzh	"爱丽丝·萨尔金松"
-LAST	Lko	"아리스 사르긴손"
+LAST	Lmul	"Thomas Moon"
+LAST	Len	"Thomas Moon"
+LAST	Den	"29 Jul 1849 Euxton, Lancashire, England - 16 Dec 1849 Euxton, Lancashire, England, United Kingdom"
+LAST	Lja	"トマス・ムーン"
+LAST	Lzh	"托马斯·穆恩"
+LAST	Lko	"토마스 문"
 LAST	P31	wd:Q5
-LAST	P21	wd:Q6581072
-LAST	P2889	"9JPL-6BW"	P1810	"Alice Sarginson"
-LAST	P569	+1851-07-00T00:00:00Z/10	S2889	"9JPL-6BW"
-LAST	P570	+1891-04-17T00:00:00Z/11	S2889	"9JPL-6BW"
-LAST	P25	wd:Q142375895	S2889	"9JPL-6BW"
-wd:Q142375895	P40	LAST	S2889	"9JPL-6BW"
-
-# ancestor ring: parent of nobody on Wikidata
-CREATE
-LAST	Lmul	"Catherine Moon"
-LAST	Len	"Catherine Moon"
-LAST	Den	"20 Sep 1845 Chorley, Lancashire, England, United Kingdom - 5 Jan 1912 Euxton, Lancashire, England, United Kingdom"
-LAST	Lja	"キャサリン・ムーン"
-LAST	Lzh	"凯瑟琳·穆恩"
-LAST	Lko	"카테리네 문"
-LAST	P31	wd:Q5
-LAST	P21	wd:Q6581072
-LAST	P2889	"LDHS-WVX"	P1810	"Catherine Moon"
-LAST	P569	+1845-09-20T00:00:00Z/11	S2889	"LDHS-WVX"
-LAST	P570	+1912-01-05T00:00:00Z/11	S2889	"LDHS-WVX"
-LAST	P22	wd:Q142339698	S2889	"LDHS-WVX"
-LAST	P3373	wd:Q142340143	S2889	"LDHS-WVX"
-wd:Q142339698	P40	LAST	S2889	"LDHS-WVX"
-wd:Q142340143	P3373	LAST	S2889	"LDHS-WVX"
+LAST	P21	wd:Q6581097
+LAST	P2889	"LXSY-B1N"	P1810	"Thomas Moon"
+LAST	P569	+1849-07-29T00:00:00Z/11	S2889	"LXSY-B1N"
+LAST	P570	+1849-12-16T00:00:00Z/11	S2889	"LXSY-B1N"
+LAST	P22	wd:Q142339698	S2889	"LXSY-B1N"
+LAST	P3373	wd:Q142340143	S2889	"LXSY-B1N"
+wd:Q142339698	P40	LAST	S2889	"LXSY-B1N"
+wd:Q142340143	P3373	LAST	S2889	"LXSY-B1N"
 
 # ancestor ring: parent of nobody on Wikidata
 CREATE
@@ -294,6 +280,21 @@ LAST	P569	+1823-06-02T00:00:00Z/11	S2889	"MK8Y-PGH"
 LAST	P570	+1901-03-02T00:00:00Z/11	S2889	"MK8Y-PGH"
 LAST	P26	wd:Q142375895	S2889	"MK8Y-PGH"
 wd:Q142375895	P26	LAST	S2889	"MK8Y-PGH"
+
+# ancestor ring: parent of nobody on Wikidata
+CREATE
+LAST	Lmul	"William Sarginson"
+LAST	Len	"William Sarginson"
+LAST	Den	"born 1850"
+LAST	Lja	"ウィリアム・サルギンソン"
+LAST	Lzh	"威廉·萨尔金松"
+LAST	Lko	"윌리엄 사르긴손"
+LAST	P31	wd:Q5
+LAST	P21	wd:Q6581097
+LAST	P2889	"GRJ8-V3J"	P1810	"William Sarginson"
+LAST	P569	+1850-00-00T00:00:00Z/9	S2889	"GRJ8-V3J"
+LAST	P25	wd:Q142375895	S2889	"GRJ8-V3J"
+wd:Q142375895	P40	LAST	S2889	"GRJ8-V3J"
 
 # ancestor ring: parent of Q142375895
 CREATE
@@ -314,19 +315,19 @@ wd:Q142375895	P25	LAST	S2889	"LJ1K-KCD"
 
 # ancestor ring: parent of nobody on Wikidata
 CREATE
-LAST	Lmul	"Elisabeth Cowperthwaite"
-LAST	Len	"Elisabeth Cowperthwaite"
-LAST	Den	"FamilySearch MK8M-TPF"
-LAST	Lja	"エリーザベト・コヴペルトヴァイテ"
-LAST	Lzh	"伊丽莎白·科夫佩尔特瓦伊特"
-LAST	Lko	"에리사베트 코우페르트우아이테"
+LAST	Lmul	"George Cowperthwaite"
+LAST	Len	"George Cowperthwaite"
+LAST	Den	"FamilySearch MK8M-PWV"
+LAST	Lja	"ジョージ・コヴペルトヴァイテ"
+LAST	Lzh	"乔治·科夫佩尔特瓦伊特"
+LAST	Lko	"게오르게 코우페르트우아이테"
 LAST	P31	wd:Q5
-LAST	P21	wd:Q6581072
-LAST	P2889	"MK8M-TPF"	P1810	"Elisabeth Cowperthwaite"
-LAST	P22	wd:Q142366139	S2889	"MK8M-TPF"
-LAST	P3373	wd:Q142375895	S2889	"MK8M-TPF"
-wd:Q142366139	P40	LAST	S2889	"MK8M-TPF"
-wd:Q142375895	P3373	LAST	S2889	"MK8M-TPF"
+LAST	P21	wd:Q6581097
+LAST	P2889	"MK8M-PWV"	P1810	"George Cowperthwaite"
+LAST	P22	wd:Q142366139	S2889	"MK8M-PWV"
+LAST	P3373	wd:Q142375895	S2889	"MK8M-PWV"
+wd:Q142366139	P40	LAST	S2889	"MK8M-PWV"
+wd:Q142375895	P3373	LAST	S2889	"MK8M-PWV"
 
 # ancestor ring: parent of Q142339701
 CREATE
@@ -394,6 +395,24 @@ LAST	P3373	wd:Q142326153	S2889	"P7SW-HM5"
 wd:Q142328209	P40	LAST	S2889	"P7SW-HM5"
 wd:Q142331314	P3373	LAST	S2889	"P7SW-HM5"
 wd:Q142326153	P3373	LAST	S2889	"P7SW-HM5"
+
+CREATE
+LAST	Lmul	"Jane Warbrick"
+LAST	Len	"Jane Warbrick"
+LAST	Den	"born 1865 Lancashire, England, United Kingdom"
+LAST	Lja	"ジェーン・ヴァルブリク"
+LAST	Lzh	"简·瓦尔布里克"
+LAST	Lko	"자네 와릅리크"
+LAST	P31	wd:Q5
+LAST	P21	wd:Q6581072
+LAST	P2889	"GTX9-SDS"	P1810	"Jane Warbrick"
+LAST	P569	+1865-00-00T00:00:00Z/9	S2889	"GTX9-SDS"
+LAST	P22	wd:Q142328209	S2889	"GTX9-SDS"
+LAST	P3373	wd:Q142331314	S2889	"GTX9-SDS"
+LAST	P3373	wd:Q142326153	S2889	"GTX9-SDS"
+wd:Q142328209	P40	LAST	S2889	"GTX9-SDS"
+wd:Q142331314	P3373	LAST	S2889	"GTX9-SDS"
+wd:Q142326153	P3373	LAST	S2889	"GTX9-SDS"
 
 CREATE
 LAST	Lmul	"Ellen Warbrick"
@@ -487,25 +506,6 @@ wd:Q142331314	P3373	LAST	S2889	"GTX9-QSY"
 wd:Q142326153	P3373	LAST	S2889	"GTX9-QSY"
 
 CREATE
-LAST	Lmul	"John Warbrick"
-LAST	Len	"John Warbrick"
-LAST	Den	"1862 Clayton Green, Lancashire, England, United Kingdom - 1926 Lancashire, England, United Kingdom"
-LAST	Lja	"ジョン・ヴァルブリク"
-LAST	Lzh	"约翰·瓦尔布里克"
-LAST	Lko	"존 와릅리크"
-LAST	P31	wd:Q5
-LAST	P21	wd:Q6581097
-LAST	P2889	"GPL3-Z74"	P1810	"John Warbrick"
-LAST	P569	+1862-00-00T00:00:00Z/9	S2889	"GPL3-Z74"
-LAST	P570	+1926-00-00T00:00:00Z/9	S2889	"GPL3-Z74"
-LAST	P22	wd:Q142328209	S2889	"GPL3-Z74"
-LAST	P3373	wd:Q142331314	S2889	"GPL3-Z74"
-LAST	P3373	wd:Q142326153	S2889	"GPL3-Z74"
-wd:Q142328209	P40	LAST	S2889	"GPL3-Z74"
-wd:Q142331314	P3373	LAST	S2889	"GPL3-Z74"
-wd:Q142326153	P3373	LAST	S2889	"GPL3-Z74"
-
-CREATE
 LAST	Lmul	"Elizabeth Ridge"
 LAST	Len	"Elizabeth Ridge"
 LAST	Den	"FamilySearch 9KCC-V31"
@@ -546,6 +546,22 @@ LAST	P22	wd:Q142331314	S2889	"GQRR-RBC"
 LAST	P3373	wd:Q142337058	S2889	"GQRR-RBC"
 wd:Q142331314	P40	LAST	S2889	"GQRR-RBC"
 wd:Q142337058	P3373	LAST	S2889	"GQRR-RBC"
+
+CREATE
+LAST	Lmul	"Isabella Warbrick"
+LAST	Len	"Isabella Warbrick"
+LAST	Den	"born 20 Apr 1891 Whittle le Woods, Lancashire, England, United Kingdom"
+LAST	Lja	"イザベラ・ヴァルブリク"
+LAST	Lzh	"伊莎贝拉·瓦尔布里克"
+LAST	Lko	"이사벨라 와릅리크"
+LAST	P31	wd:Q5
+LAST	P21	wd:Q6581072
+LAST	P2889	"GQRR-G7R"	P1810	"Isabella Warbrick"
+LAST	P569	+1891-04-20T00:00:00Z/11	S2889	"GQRR-G7R"
+LAST	P22	wd:Q142331314	S2889	"GQRR-G7R"
+LAST	P3373	wd:Q142337058	S2889	"GQRR-G7R"
+wd:Q142331314	P40	LAST	S2889	"GQRR-G7R"
+wd:Q142337058	P3373	LAST	S2889	"GQRR-G7R"
 
 CREATE
 LAST	Lmul	"Anastasia Warbrick"
@@ -763,23 +779,6 @@ wd:Q142326153	P40	LAST	S2889	"PHKG-63T"
 wd:Q142308835	P3373	LAST	S2889	"PHKG-63T"
 
 CREATE
-LAST	Lmul	"Mary Warbrick"
-LAST	Len	"Mary Warbrick"
-LAST	Den	"8 Jan 1893 Clayton Le Woods, Lancashire, England, United Kingdom - 5 Jul 1972 Southport, Lancashire, England, United Kingdom"
-LAST	Lja	"メアリー・ヴァルブリク"
-LAST	Lzh	"玛丽·瓦尔布里克"
-LAST	Lko	"마리 와릅리크"
-LAST	P31	wd:Q5
-LAST	P21	wd:Q6581072
-LAST	P2889	"GQRR-GZR"	P1810	"Mary Warbrick"
-LAST	P569	+1893-01-08T00:00:00Z/11	S2889	"GQRR-GZR"
-LAST	P570	+1972-07-05T00:00:00Z/11	S2889	"GQRR-GZR"
-LAST	P22	wd:Q142331314	S2889	"GQRR-GZR"
-LAST	P3373	wd:Q142337058	S2889	"GQRR-GZR"
-wd:Q142331314	P40	LAST	S2889	"GQRR-GZR"
-wd:Q142337058	P3373	LAST	S2889	"GQRR-GZR"
-
-CREATE
 LAST	Lmul	"Lawrence Baxendale"
 LAST	Len	"Lawrence Baxendale"
 LAST	Den	"born 1893 Whittle le Woods, Lancashire, England, United Kingdom"
@@ -981,23 +980,6 @@ wd:Q142337060	P26	LAST	S2889	"M79W-1WQ"
 wd:Q142338032	P22	LAST	S2889	"M79W-1WQ"
 
 CREATE
-LAST	Lmul	"Ann Prescott"
-LAST	Len	"Ann Prescott"
-LAST	Den	"13 Sep 1877 Euxton, Lancashire, England, United Kingdom - 14 Feb 1920 Whittle-le-Woods, Lancashire, England, United Kingdom"
-LAST	Lja	"アン・プレスコット"
-LAST	Lzh	"安·普雷斯科特"
-LAST	Lko	"안 프레스코트"
-LAST	P31	wd:Q5
-LAST	P21	wd:Q6581072
-LAST	P2889	"LD1S-SBH"	P1810	"Ann Prescott"
-LAST	P569	+1877-09-13T00:00:00Z/11	S2889	"LD1S-SBH"
-LAST	P570	+1920-02-14T00:00:00Z/11	S2889	"LD1S-SBH"
-LAST	P25	wd:Q142340143	S2889	"LD1S-SBH"
-LAST	P3373	wd:Q142352907	S2889	"LD1S-SBH"
-wd:Q142340143	P40	LAST	S2889	"LD1S-SBH"
-wd:Q142352907	P3373	LAST	S2889	"LD1S-SBH"
-
-CREATE
 LAST	Lmul	"John Prescott"
 LAST	Len	"John Prescott"
 LAST	Den	"28 Dec 1878 Wheelton, Lancashire, England, United Kingdom - 22 Feb 1879 Wheelton, Lancashire, England, United Kingdom"
@@ -1047,6 +1029,23 @@ LAST	P25	wd:Q142340143	S2889	"GM7R-LW9"
 LAST	P3373	wd:Q142352907	S2889	"GM7R-LW9"
 wd:Q142340143	P40	LAST	S2889	"GM7R-LW9"
 wd:Q142352907	P3373	LAST	S2889	"GM7R-LW9"
+
+CREATE
+LAST	Lmul	"Joseph Prescott"
+LAST	Len	"Joseph Prescott"
+LAST	Den	"1894 Wheelton, Lancashire, England, United Kingdom - 1895 Wheelton, Lancashire, England, United Kingdom"
+LAST	Lja	"ジョーゼフ・プレスコット"
+LAST	Lzh	"约瑟夫·普雷斯科特"
+LAST	Lko	"조세프 프레스코트"
+LAST	P31	wd:Q5
+LAST	P21	wd:Q6581097
+LAST	P2889	"GM7R-Z8C"	P1810	"Joseph Prescott"
+LAST	P569	+1894-00-00T00:00:00Z/9	S2889	"GM7R-Z8C"
+LAST	P570	+1895-00-00T00:00:00Z/9	S2889	"GM7R-Z8C"
+LAST	P25	wd:Q142340143	S2889	"GM7R-Z8C"
+LAST	P3373	wd:Q142352907	S2889	"GM7R-Z8C"
+wd:Q142340143	P40	LAST	S2889	"GM7R-Z8C"
+wd:Q142352907	P3373	LAST	S2889	"GM7R-Z8C"
 
 CREATE
 LAST	Lmul	"Elizabeth Prescott"
@@ -1183,6 +1182,21 @@ LAST	P25	wd:Q142340143	S2889	"LD1S-36T"
 LAST	P3373	wd:Q142352907	S2889	"LD1S-36T"
 wd:Q142340143	P40	LAST	S2889	"LD1S-36T"
 wd:Q142352907	P3373	LAST	S2889	"LD1S-36T"
+
+CREATE
+LAST	Lmul	"Alice Sarginson"
+LAST	Len	"Alice Sarginson"
+LAST	Den	"Jul 1851 Old Hutton, Kendal, Westmorland, England, United Kingdom - 17 Apr 1891 Preston, Lancashire, England, United Kingdom"
+LAST	Lja	"アリス・サルギンソン"
+LAST	Lzh	"爱丽丝·萨尔金松"
+LAST	Lko	"아리스 사르긴손"
+LAST	P31	wd:Q5
+LAST	P21	wd:Q6581072
+LAST	P2889	"9JPL-6BW"	P1810	"Alice Sarginson"
+LAST	P569	+1851-07-00T00:00:00Z/10	S2889	"9JPL-6BW"
+LAST	P570	+1891-04-17T00:00:00Z/11	S2889	"9JPL-6BW"
+LAST	P25	wd:Q142375895	S2889	"9JPL-6BW"
+wd:Q142375895	P40	LAST	S2889	"9JPL-6BW"
 
 CREATE
 LAST	Lmul	"William Cottam"
@@ -1412,23 +1426,6 @@ wd:Q142339698	P40	LAST	S2889	"LZ42-1D3"
 wd:Q142340143	P3373	LAST	S2889	"LZ42-1D3"
 
 CREATE
-LAST	Lmul	"Thomas Moon"
-LAST	Len	"Thomas Moon"
-LAST	Den	"29 Jul 1849 Euxton, Lancashire, England - 16 Dec 1849 Euxton, Lancashire, England, United Kingdom"
-LAST	Lja	"トマス・ムーン"
-LAST	Lzh	"托马斯·穆恩"
-LAST	Lko	"토마스 문"
-LAST	P31	wd:Q5
-LAST	P21	wd:Q6581097
-LAST	P2889	"LXSY-B1N"	P1810	"Thomas Moon"
-LAST	P569	+1849-07-29T00:00:00Z/11	S2889	"LXSY-B1N"
-LAST	P570	+1849-12-16T00:00:00Z/11	S2889	"LXSY-B1N"
-LAST	P22	wd:Q142339698	S2889	"LXSY-B1N"
-LAST	P3373	wd:Q142340143	S2889	"LXSY-B1N"
-wd:Q142339698	P40	LAST	S2889	"LXSY-B1N"
-wd:Q142340143	P3373	LAST	S2889	"LXSY-B1N"
-
-CREATE
 LAST	Lmul	"Henry Moon"
 LAST	Len	"Henry Moon"
 LAST	Den	"12 Apr 1844 Chorley, Lancashire, England, United Kingdom - 17 May 1885 Euxton, Lancashire, England, United Kingdom"
@@ -1461,6 +1458,23 @@ LAST	P22	wd:Q142339698	S2889	"LDHS-WPZ"
 LAST	P3373	wd:Q142340143	S2889	"LDHS-WPZ"
 wd:Q142339698	P40	LAST	S2889	"LDHS-WPZ"
 wd:Q142340143	P3373	LAST	S2889	"LDHS-WPZ"
+
+CREATE
+LAST	Lmul	"Catherine Moon"
+LAST	Len	"Catherine Moon"
+LAST	Den	"20 Sep 1845 Chorley, Lancashire, England, United Kingdom - 5 Jan 1912 Euxton, Lancashire, England, United Kingdom"
+LAST	Lja	"キャサリン・ムーン"
+LAST	Lzh	"凯瑟琳·穆恩"
+LAST	Lko	"카테리네 문"
+LAST	P31	wd:Q5
+LAST	P21	wd:Q6581072
+LAST	P2889	"LDHS-WVX"	P1810	"Catherine Moon"
+LAST	P569	+1845-09-20T00:00:00Z/11	S2889	"LDHS-WVX"
+LAST	P570	+1912-01-05T00:00:00Z/11	S2889	"LDHS-WVX"
+LAST	P22	wd:Q142339698	S2889	"LDHS-WVX"
+LAST	P3373	wd:Q142340143	S2889	"LDHS-WVX"
+wd:Q142339698	P40	LAST	S2889	"LDHS-WVX"
+wd:Q142340143	P3373	LAST	S2889	"LDHS-WVX"
 
 CREATE
 LAST	Lmul	"Agnes Taylor"
@@ -1662,20 +1676,6 @@ wd:Q142338125	P25	LAST	S2889	"LZ8S-SKK"
 CREATE
 LAST	Lmul	"William Sarginson"
 LAST	Len	"William Sarginson"
-LAST	Den	"born 1850"
-LAST	Lja	"ウィリアム・サルギンソン"
-LAST	Lzh	"威廉·萨尔金松"
-LAST	Lko	"윌리엄 사르긴손"
-LAST	P31	wd:Q5
-LAST	P21	wd:Q6581097
-LAST	P2889	"GRJ8-V3J"	P1810	"William Sarginson"
-LAST	P569	+1850-00-00T00:00:00Z/9	S2889	"GRJ8-V3J"
-LAST	P25	wd:Q142375895	S2889	"GRJ8-V3J"
-wd:Q142375895	P40	LAST	S2889	"GRJ8-V3J"
-
-CREATE
-LAST	Lmul	"William Sarginson"
-LAST	Len	"William Sarginson"
 LAST	Den	"died 20 Mar 1850"
 LAST	Lja	"ウィリアム・サルギンソン"
 LAST	Lzh	"威廉·萨尔金松"
@@ -1867,19 +1867,19 @@ wd:Q142366139	P40	LAST	S2889	"MKDD-7ZV"
 wd:Q142375895	P3373	LAST	S2889	"MKDD-7ZV"
 
 CREATE
-LAST	Lmul	"George Cowperthwaite"
-LAST	Len	"George Cowperthwaite"
-LAST	Den	"FamilySearch MK8M-PWV"
-LAST	Lja	"ジョージ・コヴペルトヴァイテ"
-LAST	Lzh	"乔治·科夫佩尔特瓦伊特"
-LAST	Lko	"게오르게 코우페르트우아이테"
+LAST	Lmul	"Elisabeth Cowperthwaite"
+LAST	Len	"Elisabeth Cowperthwaite"
+LAST	Den	"FamilySearch MK8M-TPF"
+LAST	Lja	"エリーザベト・コヴペルトヴァイテ"
+LAST	Lzh	"伊丽莎白·科夫佩尔特瓦伊特"
+LAST	Lko	"에리사베트 코우페르트우아이테"
 LAST	P31	wd:Q5
-LAST	P21	wd:Q6581097
-LAST	P2889	"MK8M-PWV"	P1810	"George Cowperthwaite"
-LAST	P22	wd:Q142366139	S2889	"MK8M-PWV"
-LAST	P3373	wd:Q142375895	S2889	"MK8M-PWV"
-wd:Q142366139	P40	LAST	S2889	"MK8M-PWV"
-wd:Q142375895	P3373	LAST	S2889	"MK8M-PWV"
+LAST	P21	wd:Q6581072
+LAST	P2889	"MK8M-TPF"	P1810	"Elisabeth Cowperthwaite"
+LAST	P22	wd:Q142366139	S2889	"MK8M-TPF"
+LAST	P3373	wd:Q142375895	S2889	"MK8M-TPF"
+wd:Q142366139	P40	LAST	S2889	"MK8M-TPF"
+wd:Q142375895	P3373	LAST	S2889	"MK8M-TPF"
 
 CREATE
 LAST	Lmul	"Ann Cowperthwaite"

@@ -661657,6 +661657,61 @@
       "snaktype": "value"
      },
      "rank": "normal",
+     "references": [
+      {
+       "hash": "628c52eacc08669de4921852ace23ff094742100",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000135525638871"
+          },
+          "hash": "2deee8b0b4c21fc0e717d463fe90278ee5301e99",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ],
+        "P2889": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "GC6P-M7T"
+          },
+          "hash": "b4c7a87a7f8c2678bb87134fda15db18437efbf3",
+          "property": "P2889",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600",
+        "P2889"
+       ]
+      },
+      {
+       "hash": "27b049ff9ccc8074061ab554a5913de74e696dc3",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000135525638871"
+          },
+          "hash": "2deee8b0b4c21fc0e717d463fe90278ee5301e99",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600"
+       ]
+      }
+     ],
      "type": "statement"
     }
    ],
@@ -661802,6 +661857,25 @@
        ]
       }
      ],
+     "type": "statement"
+    },
+    {
+     "id": "Q142393104$8274490B-FD11-4C77-8077-6E47EDEBC8B1",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142567583",
+        "numeric-id": 142567583
+       }
+      },
+      "hash": "79b4bfd6c6fefb3cc2bb0fd8b7fb3999b5b79f6f",
+      "property": "P40",
+      "snaktype": "value"
+     },
+     "rank": "normal",
      "type": "statement"
     }
    ],
@@ -661957,8 +662031,8 @@
     "value": "伊迪丝·姆凯尔内伊"
    }
   },
-  "lastrevid": 2582126497,
-  "modified": "2026-12-13T19:53:14Z",
+  "lastrevid": 2582403591,
+  "modified": "2026-12-14T10:22:48Z",
   "ns": 0,
   "pageid": 136027570,
   "sitelinks": {},

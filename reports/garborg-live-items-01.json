@@ -5037,7 +5037,7 @@
    },
    "he": {
     "language": "he",
-    "value": "דיפולמט שוודי"
+    "value": "דיפלומט שוודי"
    },
    "hr": {
     "language": "hr",
@@ -5099,8 +5099,8 @@
     "value": "约翰·斯特罗姆费尔特"
    }
   },
-  "lastrevid": 2547650095,
-  "modified": "2026-09-19T03:56:39Z",
+  "lastrevid": 2582345208,
+  "modified": "2026-12-14T07:22:30Z",
   "ns": 0,
   "pageid": 99318659,
   "sitelinks": {
@@ -935145,6 +935145,82 @@
      "type": "statement"
     }
    ],
+   "P14977": [
+    {
+     "id": "Q555665$911F921D-BE71-409D-9940-8C531287018C",
+     "mainsnak": {
+      "datatype": "external-id",
+      "datavalue": {
+       "type": "string",
+       "value": "RETE095343"
+      },
+      "hash": "01f03ea170c9ac6b2214c261ace96213865e7643",
+      "property": "P14977",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "a2bbad820b60529c2debae5128c8d5bb4f41d8c1",
+       "snaks": {
+        "P248": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q141384645",
+            "numeric-id": 141384645
+           }
+          },
+          "hash": "6b5fa78dc3d24cf015eebbf2e466070512a1b46f",
+          "property": "P248",
+          "snaktype": "value"
+         }
+        ],
+        "P813": [
+         {
+          "datatype": "time",
+          "datavalue": {
+           "type": "time",
+           "value": {
+            "after": 0,
+            "before": 0,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+            "precision": 11,
+            "time": "+2026-12-14T00:00:00Z",
+            "timezone": 0
+           }
+          },
+          "hash": "6e30df93a6f162f644facea5bdf5b01c68c30dad",
+          "property": "P813",
+          "snaktype": "value"
+         }
+        ],
+        "P854": [
+         {
+          "datatype": "url",
+          "datavalue": {
+           "type": "string",
+           "value": "https://www.rete.uclouvain.be/"
+          },
+          "hash": "84edbef99e646dec4eb828b78f0e47d2e1065b67",
+          "property": "P854",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P248",
+        "P813",
+        "P854"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
    "P21": [
     {
      "id": "Q555665$86BBD697-74B4-4BBC-91DA-7E0947759BE7",
@@ -935467,8 +935543,8 @@
     "value": "Gissur Hallsson"
    }
   },
-  "lastrevid": 2553762651,
-  "modified": "2026-10-06T04:28:53Z",
+  "lastrevid": 2582395010,
+  "modified": "2026-12-14T09:55:06Z",
   "ns": 0,
   "pageid": 523576,
   "sitelinks": {

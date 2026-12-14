@@ -655298,6 +655298,48 @@
      "type": "statement"
     }
    ],
+   "P22": [
+    {
+     "id": "Q142536964$DABBEA46-F301-4C8D-A9FA-D7424412D58A",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142567592",
+        "numeric-id": 142567592
+       }
+      },
+      "hash": "23961009af7fe839a7cec1f887331ff7a047483f",
+      "property": "P22",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "type": "statement"
+    }
+   ],
+   "P25": [
+    {
+     "id": "Q142536964$7A90BC66-A47F-4E45-8182-836F66BF0239",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142567604",
+        "numeric-id": 142567604
+       }
+      },
+      "hash": "aec5940d5eade9c343f0209778d89506171e3e5e",
+      "property": "P25",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "type": "statement"
+    }
+   ],
    "P26": [
     {
      "id": "Q142536964$8652A7DF-9285-4DA0-A9C7-36BE18EBEC92",
@@ -655634,12 +655676,372 @@
     "value": "玛格丽特·简·霍普"
    }
   },
-  "lastrevid": 2582128007,
-  "modified": "2026-12-13T19:59:15Z",
+  "lastrevid": 2582401285,
+  "modified": "2026-12-14T10:16:09Z",
   "ns": 0,
   "pageid": 136171308,
   "sitelinks": {},
   "title": "Q142536964",
+  "type": "item"
+ },
+ "Q142567604": {
+  "aliases": {},
+  "claims": {
+   "P21": [
+    {
+     "id": "Q142567604$4994C212-9684-4711-82E1-9767C341B783",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q6581072",
+        "numeric-id": 6581072
+       }
+      },
+      "hash": "5760796ff6ebc63aae12cdcbf509b07ebf0bd201",
+      "property": "P21",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "67449acc11889ae709328b96c4d959c16596dd55",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000148776637896"
+          },
+          "hash": "781bfb6f43f9e18c9e47be44b1d4bc3831dac97e",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ],
+        "P2889": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "M642-7K4"
+          },
+          "hash": "d21db0dc4092c2cba5ad47a5fa124bb9a94bf4ae",
+          "property": "P2889",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600",
+        "P2889"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
+   "P2600": [
+    {
+     "id": "Q142567604$880916FA-2A35-4CF8-8CD8-ADB5AE71EB5E",
+     "mainsnak": {
+      "datatype": "external-id",
+      "datavalue": {
+       "type": "string",
+       "value": "6000000148776637896"
+      },
+      "hash": "781bfb6f43f9e18c9e47be44b1d4bc3831dac97e",
+      "property": "P2600",
+      "snaktype": "value"
+     },
+     "qualifiers": {
+      "P1810": [
+       {
+        "datatype": "string",
+        "datavalue": {
+         "type": "string",
+         "value": "Margaret Heaton"
+        },
+        "hash": "e601fb1e95769b945b91e7a40b5459a542a00390",
+        "property": "P1810",
+        "snaktype": "value"
+       }
+      ]
+     },
+     "qualifiers-order": [
+      "P1810"
+     ],
+     "rank": "normal",
+     "type": "statement"
+    }
+   ],
+   "P2889": [
+    {
+     "id": "Q142567604$4521D226-640F-44BA-8AD4-FBF019F58895",
+     "mainsnak": {
+      "datatype": "external-id",
+      "datavalue": {
+       "type": "string",
+       "value": "M642-7K4"
+      },
+      "hash": "d21db0dc4092c2cba5ad47a5fa124bb9a94bf4ae",
+      "property": "P2889",
+      "snaktype": "value"
+     },
+     "qualifiers": {
+      "P1810": [
+       {
+        "datatype": "string",
+        "datavalue": {
+         "type": "string",
+         "value": "Margaret Heaton"
+        },
+        "hash": "e601fb1e95769b945b91e7a40b5459a542a00390",
+        "property": "P1810",
+        "snaktype": "value"
+       }
+      ]
+     },
+     "qualifiers-order": [
+      "P1810"
+     ],
+     "rank": "normal",
+     "type": "statement"
+    }
+   ],
+   "P31": [
+    {
+     "id": "Q142567604$C91E82A7-EFA9-4412-A08D-B62777890B12",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q5",
+        "numeric-id": 5
+       }
+      },
+      "hash": "ad7d38a03cdd40cdc373de0dc4e7b7fcbccb31d9",
+      "property": "P31",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "type": "statement"
+    }
+   ],
+   "P40": [
+    {
+     "id": "Q142567604$30ECA6B9-2FF5-4CB4-9D75-67C47B48D82E",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142536964",
+        "numeric-id": 142536964
+       }
+      },
+      "hash": "e81dd4fb649ed71b5308f2ddd203e4a0cfb612a2",
+      "property": "P40",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "67449acc11889ae709328b96c4d959c16596dd55",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000148776637896"
+          },
+          "hash": "781bfb6f43f9e18c9e47be44b1d4bc3831dac97e",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ],
+        "P2889": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "M642-7K4"
+          },
+          "hash": "d21db0dc4092c2cba5ad47a5fa124bb9a94bf4ae",
+          "property": "P2889",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600",
+        "P2889"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
+   "P569": [
+    {
+     "id": "Q142567604$8E2D0A72-3DD2-42AE-AFD5-05669527ADD9",
+     "mainsnak": {
+      "datatype": "time",
+      "datavalue": {
+       "type": "time",
+       "value": {
+        "after": 0,
+        "before": 0,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+        "precision": 9,
+        "time": "+1846-00-00T00:00:00Z",
+        "timezone": 0
+       }
+      },
+      "hash": "a813580c04c99b2357150e229feb860b4df3a1da",
+      "property": "P569",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "67449acc11889ae709328b96c4d959c16596dd55",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000148776637896"
+          },
+          "hash": "781bfb6f43f9e18c9e47be44b1d4bc3831dac97e",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ],
+        "P2889": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "M642-7K4"
+          },
+          "hash": "d21db0dc4092c2cba5ad47a5fa124bb9a94bf4ae",
+          "property": "P2889",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600",
+        "P2889"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
+   "P570": [
+    {
+     "id": "Q142567604$73D1CDE5-72AA-4C63-9AA4-34CA9F6D3430",
+     "mainsnak": {
+      "datatype": "time",
+      "datavalue": {
+       "type": "time",
+       "value": {
+        "after": 0,
+        "before": 0,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+        "precision": 9,
+        "time": "+1910-00-00T00:00:00Z",
+        "timezone": 0
+       }
+      },
+      "hash": "faa9fa00e373aa0e5db2e0f8c997a8218cbf2d41",
+      "property": "P570",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "67449acc11889ae709328b96c4d959c16596dd55",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000148776637896"
+          },
+          "hash": "781bfb6f43f9e18c9e47be44b1d4bc3831dac97e",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ],
+        "P2889": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "M642-7K4"
+          },
+          "hash": "d21db0dc4092c2cba5ad47a5fa124bb9a94bf4ae",
+          "property": "P2889",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600",
+        "P2889"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ]
+  },
+  "descriptions": {
+   "en": {
+    "language": "en",
+    "value": "30 Jan 1846 Ince, Wigan, Lancashire, England, United Kingdom - 29 Dec 1910 43 Euston Street, Preston, Lancashire, England, United Kingdom"
+   }
+  },
+  "id": "Q142567604",
+  "labels": {
+   "en": {
+    "language": "en",
+    "value": "Margaret Heaton"
+   },
+   "ja": {
+    "language": "ja",
+    "value": "マーガレット・ヘアトン"
+   },
+   "ko": {
+    "language": "ko",
+    "value": "마르가레트 헤아톤"
+   },
+   "mul": {
+    "language": "mul",
+    "value": "Margaret Heaton"
+   },
+   "zh": {
+    "language": "zh",
+    "value": "玛格丽特·赫阿通"
+   }
+  },
+  "lastrevid": 2582401203,
+  "modified": "2026-12-14T10:15:52Z",
+  "ns": 0,
+  "pageid": 136201534,
+  "sitelinks": {},
+  "title": "Q142567604",
   "type": "item"
  },
  "Q14416420": {

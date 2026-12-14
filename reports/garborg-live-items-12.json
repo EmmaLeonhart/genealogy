@@ -611682,6 +611682,49 @@
      "type": "statement"
     }
    ],
+   "P22": [
+    {
+     "id": "Q142392380$9F031650-EA41-4AAE-AE65-410039DEEBF5",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142555707",
+        "numeric-id": 142555707
+       }
+      },
+      "hash": "eac8066177052c09659b450749c9aca9960f45ac",
+      "property": "P22",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "54b8eb151de18f19fc017a055b0d868fdf3d0436",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000124984953854"
+          },
+          "hash": "55336532ec3ceafd40e27d7bccf2d23edbf8f36f",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
    "P25": [
     {
      "id": "Q142392380$30455185-E5E3-42AE-A390-A2C64A17A1A0",
@@ -612142,8 +612185,8 @@
     "value": "艾琳·玛丽·哈尔达克雷"
    }
   },
-  "lastrevid": 2581296769,
-  "modified": "2026-12-12T01:03:53Z",
+  "lastrevid": 2582403452,
+  "modified": "2026-12-14T10:22:32Z",
   "ns": 0,
   "pageid": 136026759,
   "sitelinks": {},
@@ -1042424,6 +1042467,63 @@
         "P4342",
         "P813"
        ]
+      },
+      {
+       "hash": "1cc45977062bd297a8926ad6b5ace6a94cf6bb0e",
+       "snaks": {
+        "P248": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q18029622",
+            "numeric-id": 18029622
+           }
+          },
+          "hash": "3c979eda03c2f7d2774921aec8cf62409e72081e",
+          "property": "P248",
+          "snaktype": "value"
+         }
+        ],
+        "P7842": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "518"
+          },
+          "hash": "573b70a54a3b325f457f15168821b24530365482",
+          "property": "P7842",
+          "snaktype": "value"
+         }
+        ],
+        "P813": [
+         {
+          "datatype": "time",
+          "datavalue": {
+           "type": "time",
+           "value": {
+            "after": 0,
+            "before": 0,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+            "precision": 11,
+            "time": "+2026-12-14T00:00:00Z",
+            "timezone": 0
+           }
+          },
+          "hash": "6e30df93a6f162f644facea5bdf5b01c68c30dad",
+          "property": "P813",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P248",
+        "P7842",
+        "P813"
+       ]
       }
      ],
      "type": "statement"
@@ -1046774,8 +1046874,8 @@
     "value": "鲁道夫一世"
    }
   },
-  "lastrevid": 2575526563,
-  "modified": "2026-11-27T16:18:06Z",
+  "lastrevid": 2582344243,
+  "modified": "2026-12-14T07:21:08Z",
   "ns": 0,
   "pageid": 79559,
   "sitelinks": {

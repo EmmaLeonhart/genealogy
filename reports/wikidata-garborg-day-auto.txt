@@ -258,23 +258,19 @@ LAST	P1705	mul:"DeGournay"
 #   P282 writing system = Q8229 Latin script
 LAST	P282	wd:Q8229
 
-# ▶ THE OTHER INDIVIDUALS, ONE AT A TIME: 0 people, each followed by up to 69 edits on items that already exist (8 relationship statements, 4 pairs sent both ways together; 65 properties)
-#   Q142392380 Irene Mary Hardacre: P22 father = Q142555707 Richard Hardacre
-wd:Q142392380	P22	wd:Q142555707	S2600	"6000000124984953854"
-#   Q142555707 Richard Hardacre: P40 child = Q142392380 Irene Mary Hardacre
-wd:Q142555707	P40	wd:Q142392380	S2600	"6000000135525444883"
-#   Q142536959 Alice Whitehead: P40 child = Q142555535 Timothy Sarginson
-wd:Q142536959	P40	wd:Q142555535	S2600	"6000000148794521886"
-#   Q142555535 Timothy Sarginson: P25 mother = Q142536959 Alice Whitehead
-wd:Q142555535	P25	wd:Q142536959	S2600	"6000000148794522171"
-#   P40 child = Q142555619 NATHAN Sarginson
-wd:Q142536959	P40	wd:Q142555619	S2600	"6000000148794521886"
-#   Q142555619 NATHAN Sarginson: P25 mother = Q142536959 Alice Whitehead
-wd:Q142555619	P25	wd:Q142536959	S2600	"6000000148794522185"
-#   P40 child = Q142555511 Agnes Sarginson
-wd:Q142536959	P40	wd:Q142555511	S2600	"6000000148794521886"
-#   Q142555511 Agnes Sarginson: P25 mother = Q142536959 Alice Whitehead
-wd:Q142555511	P25	wd:Q142536959	S2600	"6000000148794522229"
+# ▶ THE OTHER INDIVIDUALS, ONE AT A TIME: 0 people, each followed by up to 68 edits on items that already exist (6 relationship statements, 3 pairs sent both ways together; 65 properties)
+#   Q142392380 Irene Mary Hardacre: P3373 sibling = Q142567583 Margaret Mary Hardacre
+wd:Q142392380	P3373	wd:Q142567583	S2600	"6000000124984953854"
+#   P3373 sibling = Q142392380 Irene Mary Hardacre
+wd:Q142567583	P3373	wd:Q142392380	S2600	"6000000135524989003"
+#   Q142567583 Margaret Mary Hardacre: P22 father = Q142555707 Richard Hardacre
+wd:Q142567583	P22	wd:Q142555707	S2600	"6000000135524989003"
+#   Q142555707 Richard Hardacre: P40 child = Q142567583 Margaret Mary Hardacre
+wd:Q142555707	P40	wd:Q142567583	S2600	"6000000135525444883"
+#   Q142567604 Margaret Heaton: P26 spouse = Q142567592 William Hope
+wd:Q142567604	P26	wd:Q142567592	S2600	"6000000148776637896"
+#   Q142567592 William Hope: P26 spouse = Q142567604 Margaret Heaton
+wd:Q142567592	P26	wd:Q142567604	S2600	"6000000148776637920"
 #   Q142393249 Thomas Prescott: P735 given name = Q16428906
 wd:Q142393249	P735	wd:Q16428906
 #   Q142392379 Derrick Taylor: P734 family name = Q15080511 Taylor
@@ -293,6 +289,10 @@ wd:Q142392380	P734	wd:Q15080511
 wd:Q142386063	P735	wd:Q13553631	P1545	"1"
 #   P735 given name = Q3215140 Louise, qualified P1545 series ordinal 2, P3831 object of statement has role Q245025 middle name
 wd:Q142386063	P735	wd:Q3215140	P1545	"2"	P3831	wd:Q245025
+#   P735 given name = Q4963612 Margaret, qualified P1545 series ordinal 1
+wd:Q142567583	P735	wd:Q4963612	P1545	"1"
+#   P735 given name = Q734578 Mary, qualified P1545 series ordinal 2, P3831 object of statement has role Q245025 middle name
+wd:Q142567583	P735	wd:Q734578	P1545	"2"	P3831	wd:Q245025
 #   P735 given name = Q1249148 Richard
 wd:Q142555707	P735	wd:Q1249148
 #   Q142393104 Edith McKerney: P735 given name = Q987673
@@ -361,13 +361,17 @@ wd:Q142391940	P735	wd:Q650689
 wd:Q142494414	P735	wd:Q839387
 #   Q142494427 Margaret Sarginson McKerney: P735 given name = Q4963612 Margaret
 wd:Q142494427	P735	wd:Q4963612
+#   P735 given name = Q4963612 Margaret
+wd:Q142567604	P735	wd:Q4963612
+#   P735 given name = Q12344159 William
+wd:Q142567592	P735	wd:Q12344159
 #   Q142393253 Thomas Warbrick: P735 given name = Q16428906
 wd:Q142393253	P735	wd:Q16428906
 #   Q142375895 Mary Cowperthwaite: P735 given name = Q734578 Mary
 wd:Q142375895	P735	wd:Q734578
 #   Q142449318 William SARGINSON: P735 given name = Q12344159 William
 wd:Q142449318	P735	wd:Q12344159
-#   P735 given name = Q650689 Alice
+#   Q142536959 Alice Whitehead: P735 given name = Q650689 Alice
 wd:Q142536959	P735	wd:Q650689
 #   P734 family name = Q15709639 Whitehead
 wd:Q142536959	P734	wd:Q15709639
@@ -397,11 +401,3 @@ wd:Q142449296	P735	wd:Q294833
 wd:Q142449294	P735	wd:Q385468
 #   Q142449293 Henry Cowperthwaite: P735 given name = Q1158477
 wd:Q142449293	P735	wd:Q1158477
-#   Q142365699 Elizabeth Airey: P735 given name = Q385468 Elizabeth
-wd:Q142365699	P735	wd:Q385468
-#   P735 given name = Q15885954 Timothy
-wd:Q142555535	P735	wd:Q15885954
-#   Q142555573 Esther Martin: P735 given name = Q837839 Esther
-wd:Q142555573	P735	wd:Q837839
-#   P734 family name = Q12035675 Martin
-wd:Q142555573	P734	wd:Q12035675
