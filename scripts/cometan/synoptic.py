@@ -277,6 +277,37 @@ FS_FOUND = {
 for a, f in FS_FOUND.items():
     if a not in a2f and f not in f2a:
         a2f[a], f2a[f], how[a] = f, a, "found on FamilySearch, 2026-11-28"
+# The parental debt (Emma, 2026-12-15: "create them on familysearch with the browser ... so they can go into the
+# pipeline"): each child's FamilySearch page was read in the browser, and these parents were already there, in the
+# right slot of the right child. Held back for her: Elizabeth Gascoigne (FamilySearch "Ellen" G1ZN-486), Anne Cockin
+# (FamilySearch "Agnes" 991W-B25), and the Warbricks (FamilySearch gives James other parents).
+FS_FOUND_1215 = {
+    "@I392351986300@": "M2N1-XY1",  # William Jones, father of Oliver Jones G2R1-JXW
+    "@I392351986311@": "ML3B-9PP",  # Eleanor Lewis, mother of Oliver Jones
+    "@I392160444572@": "GJB3-M6Q",  # Hugh McKerney 1789-1863, father of Hugh G7JD-NKN
+    "@I392160444536@": "GRJ8-4Z9",  # Mary (McKerney) 1809-1872, mother of Hugh G7JD-NKN
+    "@I392220479724@": "GC6R-1BD",  # Bertha Elizabeth Foden, mother of Geoffrey Thomas Whewell GC6R-F19
+    "@I392220487321@": "GKVC-X1G",  # Robert Hardacre 1831-1892, father of Richard GKBJ-WMF
+    "@I392220487324@": "GKVZ-QF5",  # Grace Hodgkinson 1832-1877, mother of Richard GKBJ-WMF
+    "@I392220167629@": "GQC6-FPJ",  # Margaret Cowan 1480-1584, mother of William Redman GL47-JCB
+    "@I392220161745@": "M4TY-85T",  # George Foxcrofte 1565, father of Mary GLT2-6F8
+    "@I392234807000@": "KWZD-3X9",  # Henry Moon 1819-1894, father of John Thomas Moon KWC2-QJ6
+    "@I392234810329@": "KWVM-PRL",  # Alice Plumb 1779-1841, mother of Lydia KWJX-S4D and Hannah LHVH-5J8
+    "@I392234820093@": "LC58-LLB",  # Hannah Kerfoot 1737-1801, mother of Matthias KWVM-PRG and Thomas LRJF-RD5
+    "@I392160445640@": "KHWS-SCC",  # Oswald Airey 1672-1720 (the tree's 1699 cannot be: son Charles b. 1702)
+    "@I392160445620@": "KF21-54V",  # Ann Willan 1707, mother of William Airey L5FS-DCJ
+    "@I392220152301@": "L5LS-LGG",  # William Clapham 1578, father of Richard L5LS-NZ2
+    "@I392219742690@": "MK89-5BX",  # Nathan Whitehead 1725, father of Nathan LH8D-RZ5
+    "@I392160445383@": "991W-B2X",  # Allan Oscliff, father of Alice Osliff LJ1K-KCD
+    "@I392309352499@": "LZL4-W59",  # Elizabeth Caterall 1715, mother of Richard Moon of Jamaica LZFV-RN8
+    "@I392165739157@": "MWB4-F9J",  # Adam Heaton 1817, father of Margaret M642-7K4
+    "@I392165739160@": "KCC3-84Y",  # Ann Ryding 1817, mother of Margaret M642-7K4
+    "@I392219737459@": "K67J-FWN",  # Timothy Serjeantson 1758-1845, father of Isaac MHPH-HLV
+    "@I392160445354@": "L4QD-MKT",  # Henry Cowperthwaite Jr 1766-1833, father of George MKDZ-5VG
+}
+for a, f in FS_FOUND_1215.items():
+    if a not in a2f and f not in f2a:
+        a2f[a], f2a[f], how[a] = f, a, "found on FamilySearch, 2026-12-15 (parental debt)"
 
 # ---------- join Geni profiles to joined people (needs a relative to agree) ----------
 REL = {"father": "F", "mother": "M", "son": "C", "daughter": "C", "husband": "S", "wife": "S"}
