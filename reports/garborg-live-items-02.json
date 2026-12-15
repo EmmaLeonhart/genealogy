@@ -677996,6 +677996,49 @@
      "type": "statement"
     }
    ],
+   "P25": [
+    {
+     "id": "Q142339698$A2BB78D0-6903-4F42-A994-A4A1179AA00F",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142577539",
+        "numeric-id": 142577539
+       }
+      },
+      "hash": "799be8d675385c7d37b537aac4952662501951d0",
+      "property": "P25",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "4fa9dc684b71c1ea117537c84ea3babab711b83d",
+       "snaks": {
+        "P2889": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "L7F9-N4R"
+          },
+          "hash": "bc9685f559ab05bdd42c4395f1e60833998e3ca6",
+          "property": "P2889",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2889"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
    "P26": [
     {
      "id": "Q142339698$89F2EE33-C49A-44BB-85F9-CE0A437B59AD",
@@ -678125,6 +678168,90 @@
       "snaktype": "value"
      },
      "rank": "normal",
+     "type": "statement"
+    }
+   ],
+   "P3373": [
+    {
+     "id": "Q142339698$7321041C-E277-4DF2-8F3B-D2BF30E6F3AD",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142577596",
+        "numeric-id": 142577596
+       }
+      },
+      "hash": "4928b8194d6061327de5471963939a39e576a3ab",
+      "property": "P3373",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "3158582900f394c9883475c4ac8cfaf854059bf3",
+       "snaks": {
+        "P2889": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "P9G5-KBW"
+          },
+          "hash": "df35d8c05de591ce2b5909bdb5f07f351d9003eb",
+          "property": "P2889",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2889"
+       ]
+      }
+     ],
+     "type": "statement"
+    },
+    {
+     "id": "Q142339698$FF70028B-BAB6-41F6-874F-61654FE5EAAC",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142577614",
+        "numeric-id": 142577614
+       }
+      },
+      "hash": "276a4500b7f922f96e7811368d0178cb163acbb6",
+      "property": "P3373",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "d32c8e85e01af3038db517b5009cc229ea338d5f",
+       "snaks": {
+        "P2889": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "LH58-6SW"
+          },
+          "hash": "f3f509d8e8a2c91e56a332df3dfb827fa677bcb8",
+          "property": "P2889",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2889"
+       ]
+      }
+     ],
      "type": "statement"
     }
    ],
@@ -678698,8 +678825,8 @@
     "value": "约翰·穆恩"
    }
   },
-  "lastrevid": 2582582400,
-  "modified": "2026-12-14T18:51:27Z",
+  "lastrevid": 2582957498,
+  "modified": "2026-12-15T10:53:36Z",
   "ns": 0,
   "pageid": 135973789,
   "sitelinks": {},
@@ -946516,6 +946643,143 @@
       }
      ],
      "type": "statement"
+    },
+    {
+     "id": "Q47842$25A62E1C-852B-479B-8470-83ECD592B709",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q190804",
+        "numeric-id": 190804
+       }
+      },
+      "hash": "5cbeb3e8820f0765367f2cd7f485242020024a66",
+      "property": "P6379",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "17b4b88bf1b1539869f87af3078905da1c36fb2a",
+       "snaks": {
+        "P1476": [
+         {
+          "datatype": "monolingualtext",
+          "datavalue": {
+           "type": "monolingualtext",
+           "value": {
+            "language": "nl",
+            "text": "Lang leven"
+           }
+          },
+          "hash": "cb046694f874bfe1a8086e7da95b643afe3e1ef9",
+          "property": "P1476",
+          "snaktype": "value"
+         }
+        ],
+        "P1810": [
+         {
+          "datatype": "string",
+          "datavalue": {
+           "type": "string",
+           "value": "Cixi (keizerin-regentes van China)"
+          },
+          "hash": "2ba613c7b8e3ad580e70023b5bce69f905ca2172",
+          "property": "P1810",
+          "snaktype": "value"
+         }
+        ],
+        "P217": [
+         {
+          "datatype": "string",
+          "datavalue": {
+           "type": "string",
+           "value": "AK-MAK-292"
+          },
+          "hash": "dc6aab142cdbe4f3728e060c8598b1b66624b9de",
+          "property": "P217",
+          "snaktype": "value"
+         }
+        ],
+        "P248": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q38704762",
+            "numeric-id": 38704762
+           }
+          },
+          "hash": "f6ae4c0df635fd0decacff5cee56e21427d5b52e",
+          "property": "P248",
+          "snaktype": "value"
+         }
+        ],
+        "P3865": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q3305213",
+            "numeric-id": 3305213
+           }
+          },
+          "hash": "fa269a42b6bf5764425c3e1931a092c2140017ef",
+          "property": "P3865",
+          "snaktype": "value"
+         }
+        ],
+        "P813": [
+         {
+          "datatype": "time",
+          "datavalue": {
+           "type": "time",
+           "value": {
+            "after": 0,
+            "before": 0,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+            "precision": 11,
+            "time": "+2026-12-15T00:00:00Z",
+            "timezone": 0
+           }
+          },
+          "hash": "7c9ed664712a73b740f20b4238543e75bbc4ec21",
+          "property": "P813",
+          "snaktype": "value"
+         }
+        ],
+        "P854": [
+         {
+          "datatype": "url",
+          "datavalue": {
+           "type": "string",
+           "value": "https://id.rijksmuseum.nl/20024072"
+          },
+          "hash": "cba7186b74ab7f54749e43513768ad673bfc8cb1",
+          "property": "P854",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P248",
+        "P854",
+        "P1476",
+        "P3865",
+        "P217",
+        "P1810",
+        "P813"
+       ]
+      }
+     ],
+     "type": "statement"
     }
    ],
    "P6404": [
@@ -948431,8 +948695,8 @@
     "value": "慈禧太后"
    }
   },
-  "lastrevid": 2582172555,
-  "modified": "2026-12-13T22:23:55Z",
+  "lastrevid": 2583012008,
+  "modified": "2026-12-15T13:19:26Z",
   "ns": 0,
   "pageid": 49909,
   "sitelinks": {

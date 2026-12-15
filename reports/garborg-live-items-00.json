@@ -659016,6 +659016,88 @@
       }
      ],
      "type": "statement"
+    },
+    {
+     "id": "Q142338032$248510DC-2755-4CA6-8BA5-7FE45E09B8B0",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142577495",
+        "numeric-id": 142577495
+       }
+      },
+      "hash": "93290d735b1e1aec232295959e8134c05d20b3fa",
+      "property": "P3373",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "6b0ee05872da2e531e113a4d72cb57b985817a7d",
+       "snaks": {
+        "P2889": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "GHY8-P6L"
+          },
+          "hash": "4a53d707c3e3b7efaa1d570dade2ae9fe6af6875",
+          "property": "P2889",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2889"
+       ]
+      }
+     ],
+     "type": "statement"
+    },
+    {
+     "id": "Q142338032$12B222C5-E60C-42B1-82B9-329E2327F66D",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142577501",
+        "numeric-id": 142577501
+       }
+      },
+      "hash": "bfccd7c816bd0a0eccbc92f0ac2223c1d09eaf13",
+      "property": "P3373",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "e29c36d1830a1fd924878ccae8b799bde992bb41",
+       "snaks": {
+        "P2889": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "G817-4FF"
+          },
+          "hash": "fdd7f7f543324ba014b2e8e2e5ca1141c61aa683",
+          "property": "P2889",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2889"
+       ]
+      }
+     ],
+     "type": "statement"
     }
    ],
    "P40": [
@@ -659477,8 +659559,8 @@
     "value": "尼古拉斯·科塔姆"
    }
   },
-  "lastrevid": 2582585987,
-  "modified": "2026-12-14T19:01:51Z",
+  "lastrevid": 2582957350,
+  "modified": "2026-12-15T10:53:24Z",
   "ns": 0,
   "pageid": 135972012,
   "sitelinks": {},
@@ -663055,6 +663137,49 @@
      "type": "statement"
     }
    ],
+   "P22": [
+    {
+     "id": "Q142577472$8F0BF070-ADF7-4897-B94E-5ECDB1279661",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142392379",
+        "numeric-id": 142392379
+       }
+      },
+      "hash": "20769a71c5f7513a7067922cc5016530ff83b076",
+      "property": "P22",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "a01ac41fdf5cb3aef27aa0a6fdf7a74fd2937590",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000148776564075"
+          },
+          "hash": "45de3628aadfdcde70041f0263f1a92e562e6714",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
    "P25": [
     {
      "id": "Q142577472$789BD53A-864E-48EC-BE8F-1335468E8A6F",
@@ -663197,6 +663322,49 @@
       "snaktype": "value"
      },
      "rank": "normal",
+     "type": "statement"
+    }
+   ],
+   "P3373": [
+    {
+     "id": "Q142577472$F0DAE2B3-A285-4147-AF13-78D760BD529D",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142391974",
+        "numeric-id": 142391974
+       }
+      },
+      "hash": "45b24e3c9fe7c54bd789a6f2945713113b4d6fb2",
+      "property": "P3373",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "a01ac41fdf5cb3aef27aa0a6fdf7a74fd2937590",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000148776564075"
+          },
+          "hash": "45de3628aadfdcde70041f0263f1a92e562e6714",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600"
+       ]
+      }
+     ],
      "type": "statement"
     }
    ],
@@ -663348,12 +663516,313 @@
     "value": "玛丽·路易丝·泰勒"
    }
   },
-  "lastrevid": 2582581064,
-  "modified": "2026-12-14T18:47:09Z",
+  "lastrevid": 2582957191,
+  "modified": "2026-12-15T10:53:10Z",
   "ns": 0,
   "pageid": 136212326,
   "sitelinks": {},
   "title": "Q142577472",
+  "type": "item"
+ },
+ "Q142594096": {
+  "aliases": {},
+  "claims": {
+   "P21": [
+    {
+     "id": "Q142594096$E0F94763-530C-4F31-896B-E8364273E7F7",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q6581072",
+        "numeric-id": 6581072
+       }
+      },
+      "hash": "5760796ff6ebc63aae12cdcbf509b07ebf0bd201",
+      "property": "P21",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "578932f137075600964ffbfc4dd4e26c54fcd9fa",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000148776637949"
+          },
+          "hash": "eeaa60553bc376ab7727becbee5c85310dadc512",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ],
+        "P2889": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "P7SF-2X2"
+          },
+          "hash": "326f961adfb22f1e521ff91892f3563684821639",
+          "property": "P2889",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600",
+        "P2889"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
+   "P22": [
+    {
+     "id": "Q142594096$D0747149-EA59-46D5-A61E-84C787AFDA60",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142567592",
+        "numeric-id": 142567592
+       }
+      },
+      "hash": "23961009af7fe839a7cec1f887331ff7a047483f",
+      "property": "P22",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "578932f137075600964ffbfc4dd4e26c54fcd9fa",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000148776637949"
+          },
+          "hash": "eeaa60553bc376ab7727becbee5c85310dadc512",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ],
+        "P2889": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "P7SF-2X2"
+          },
+          "hash": "326f961adfb22f1e521ff91892f3563684821639",
+          "property": "P2889",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600",
+        "P2889"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
+   "P2600": [
+    {
+     "id": "Q142594096$3478CD18-DBA2-4E9C-AF7C-15FEA5B26B0E",
+     "mainsnak": {
+      "datatype": "external-id",
+      "datavalue": {
+       "type": "string",
+       "value": "6000000148776637949"
+      },
+      "hash": "eeaa60553bc376ab7727becbee5c85310dadc512",
+      "property": "P2600",
+      "snaktype": "value"
+     },
+     "qualifiers": {
+      "P1810": [
+       {
+        "datatype": "string",
+        "datavalue": {
+         "type": "string",
+         "value": "Mary E. Hope"
+        },
+        "hash": "1f79fbc01d4fb3dfa0890ff348c9d26f7cfec0a9",
+        "property": "P1810",
+        "snaktype": "value"
+       }
+      ]
+     },
+     "qualifiers-order": [
+      "P1810"
+     ],
+     "rank": "normal",
+     "type": "statement"
+    }
+   ],
+   "P2889": [
+    {
+     "id": "Q142594096$724CA457-454C-409E-9E9A-B043CB2ADBD8",
+     "mainsnak": {
+      "datatype": "external-id",
+      "datavalue": {
+       "type": "string",
+       "value": "P7SF-2X2"
+      },
+      "hash": "326f961adfb22f1e521ff91892f3563684821639",
+      "property": "P2889",
+      "snaktype": "value"
+     },
+     "qualifiers": {
+      "P1810": [
+       {
+        "datatype": "string",
+        "datavalue": {
+         "type": "string",
+         "value": "Mary Elizabeth Hope"
+        },
+        "hash": "75e178befe45664c234037e99f1f90544f942894",
+        "property": "P1810",
+        "snaktype": "value"
+       }
+      ]
+     },
+     "qualifiers-order": [
+      "P1810"
+     ],
+     "rank": "normal",
+     "type": "statement"
+    }
+   ],
+   "P31": [
+    {
+     "id": "Q142594096$AFF0A46C-842D-4C08-AB2B-069C16EFF756",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q5",
+        "numeric-id": 5
+       }
+      },
+      "hash": "ad7d38a03cdd40cdc373de0dc4e7b7fcbccb31d9",
+      "property": "P31",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "type": "statement"
+    }
+   ],
+   "P569": [
+    {
+     "id": "Q142594096$96B10201-9ECD-4729-B9E6-A0286F13103A",
+     "mainsnak": {
+      "datatype": "time",
+      "datavalue": {
+       "type": "time",
+       "value": {
+        "after": 0,
+        "before": 0,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+        "precision": 9,
+        "time": "+1872-00-00T00:00:00Z",
+        "timezone": 0
+       }
+      },
+      "hash": "23ba4fc11b2e35ba69c416dcbf2aa4550d86d49c",
+      "property": "P569",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "578932f137075600964ffbfc4dd4e26c54fcd9fa",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000148776637949"
+          },
+          "hash": "eeaa60553bc376ab7727becbee5c85310dadc512",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ],
+        "P2889": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "P7SF-2X2"
+          },
+          "hash": "326f961adfb22f1e521ff91892f3563684821639",
+          "property": "P2889",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600",
+        "P2889"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ]
+  },
+  "descriptions": {
+   "en": {
+    "language": "en",
+    "value": "born 2 Jun 1872 59 Barlow Street, Kirkdale, Liverpool, Merseyside, England, United Kingdom"
+   }
+  },
+  "id": "Q142594096",
+  "labels": {
+   "en": {
+    "language": "en",
+    "value": "Mary Elizabeth Hope"
+   },
+   "ja": {
+    "language": "ja",
+    "value": "メアリー・エリザベス・ホープ"
+   },
+   "ko": {
+    "language": "ko",
+    "value": "마리 에리자베트 호페"
+   },
+   "mul": {
+    "language": "mul",
+    "value": "Mary Elizabeth Hope"
+   },
+   "zh": {
+    "language": "zh",
+    "value": "玛丽·伊丽莎白·霍普"
+   }
+  },
+  "lastrevid": 2582956529,
+  "modified": "2026-12-15T10:50:55Z",
+  "ns": 0,
+  "pageid": 136228116,
+  "sitelinks": {},
+  "title": "Q142594096",
   "type": "item"
  },
  "Q1433056": {
@@ -1089874,8 +1090343,8 @@
     "value": "Невая Крестос"
    }
   },
-  "lastrevid": 2556685312,
-  "modified": "2026-10-13T20:56:44Z",
+  "lastrevid": 2582964516,
+  "modified": "2026-12-15T11:16:51Z",
   "ns": 0,
   "pageid": 692271,
   "sitelinks": {
@@ -1089883,6 +1090352,11 @@
     "badges": [],
     "site": "amwiki",
     "title": "ንዋየ ክርስቶስ"
+   },
+   "arwiki": {
+    "badges": [],
+    "site": "arwiki",
+    "title": "نوايا كريستوس"
    },
    "arzwiki": {
     "badges": [],

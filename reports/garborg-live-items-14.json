@@ -643643,6 +643643,49 @@
      "type": "statement"
     }
    ],
+   "P26": [
+    {
+     "id": "Q142577486$090706A9-1C2D-4688-A25F-41A5A2442EAF",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142577479",
+        "numeric-id": 142577479
+       }
+      },
+      "hash": "d5686c04bb1f3e869c52e705ce64f45f58d9f19b",
+      "property": "P26",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "eb2b6ac777577c53625b8ba0fe0e5dce765e152f",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000148776564289"
+          },
+          "hash": "c0289fd110e2e083beb61d657455620f048a99b6",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
    "P2600": [
     {
      "id": "Q142577486$DBAC825A-645F-4A28-98B4-1106CBCECE61",
@@ -643936,8 +643979,8 @@
     "value": "玛丽·伊丽莎白·隆德"
    }
   },
-  "lastrevid": 2582581320,
-  "modified": "2026-12-14T18:48:04Z",
+  "lastrevid": 2582957206,
+  "modified": "2026-12-15T10:53:12Z",
   "ns": 0,
   "pageid": 136212339,
   "sitelinks": {},

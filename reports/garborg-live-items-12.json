@@ -153360,6 +153360,40 @@
      "type": "statement"
     }
    ],
+   "P2949": [
+    {
+     "id": "Q141442284$4996B1D5-79AE-49D1-B110-19FF692E5C30",
+     "mainsnak": {
+      "datatype": "external-id",
+      "datavalue": {
+       "type": "string",
+       "value": "Adlerbielke-2"
+      },
+      "hash": "8969171c1f871847ef7b526a2675337e61aa6e6b",
+      "property": "P2949",
+      "snaktype": "value"
+     },
+     "qualifiers": {
+      "P1810": [
+       {
+        "datatype": "string",
+        "datavalue": {
+         "type": "string",
+         "value": "Carl Johan Adlerbielke (9 Dec 1755 - 1 Nov 1808)"
+        },
+        "hash": "0ad634cb3d49bd7c1c58b4ce9709bf44f4d3af9e",
+        "property": "P1810",
+        "snaktype": "value"
+       }
+      ]
+     },
+     "qualifiers-order": [
+      "P1810"
+     ],
+     "rank": "normal",
+     "type": "statement"
+    }
+   ],
    "P31": [
     {
      "id": "Q141442284$D038C90B-E04B-45D0-B390-9F85DEE0673B",
@@ -153731,8 +153765,8 @@
     "value": "卡尔·约翰·阿德莱尔比埃尔凯"
    }
   },
-  "lastrevid": 2548237546,
-  "modified": "2026-09-22T00:23:08Z",
+  "lastrevid": 2582904735,
+  "modified": "2026-12-15T08:43:08Z",
   "ns": 0,
   "pageid": 135001710,
   "sitelinks": {},
@@ -612160,6 +612194,41 @@
       "snaktype": "value"
      },
      "rank": "normal",
+     "references": [
+      {
+       "hash": "9a32dc9d29c99a9d3883e07f928faf60f3b05414",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000124984953854"
+          },
+          "hash": "55336532ec3ceafd40e27d7bccf2d23edbf8f36f",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ],
+        "P2889": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "GC6R-87C"
+          },
+          "hash": "6ab0cfed0739d3125b3bd72fd168083b219861d7",
+          "property": "P2889",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600",
+        "P2889"
+       ]
+      }
+     ],
      "type": "statement"
     },
     {
@@ -612179,6 +612248,41 @@
       "snaktype": "value"
      },
      "rank": "normal",
+     "references": [
+      {
+       "hash": "9a32dc9d29c99a9d3883e07f928faf60f3b05414",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000124984953854"
+          },
+          "hash": "55336532ec3ceafd40e27d7bccf2d23edbf8f36f",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ],
+        "P2889": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "GC6R-87C"
+          },
+          "hash": "6ab0cfed0739d3125b3bd72fd168083b219861d7",
+          "property": "P2889",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600",
+        "P2889"
+       ]
+      }
+     ],
      "type": "statement"
     },
     {
@@ -612198,6 +612302,61 @@
       "snaktype": "value"
      },
      "rank": "normal",
+     "references": [
+      {
+       "hash": "9a32dc9d29c99a9d3883e07f928faf60f3b05414",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000124984953854"
+          },
+          "hash": "55336532ec3ceafd40e27d7bccf2d23edbf8f36f",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ],
+        "P2889": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "GC6R-87C"
+          },
+          "hash": "6ab0cfed0739d3125b3bd72fd168083b219861d7",
+          "property": "P2889",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600",
+        "P2889"
+       ]
+      },
+      {
+       "hash": "54b8eb151de18f19fc017a055b0d868fdf3d0436",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000124984953854"
+          },
+          "hash": "55336532ec3ceafd40e27d7bccf2d23edbf8f36f",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600"
+       ]
+      }
+     ],
      "type": "statement"
     }
    ],
@@ -612393,8 +612552,8 @@
     "value": "艾琳·玛丽·哈尔达克雷"
    }
   },
-  "lastrevid": 2582584027,
-  "modified": "2026-12-14T18:56:40Z",
+  "lastrevid": 2582957240,
+  "modified": "2026-12-15T10:53:16Z",
   "ns": 0,
   "pageid": 136026759,
   "sitelinks": {},

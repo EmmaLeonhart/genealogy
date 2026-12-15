@@ -629539,6 +629539,49 @@
      "type": "statement"
     }
    ],
+   "P3373": [
+    {
+     "id": "Q142391974$0AA4485A-472B-47B4-861E-B2509CFF8A5E",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142577472",
+        "numeric-id": 142577472
+       }
+      },
+      "hash": "69867fcb258a5be033e0e3c4033db0b17eabcb1d",
+      "property": "P3373",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "cd12b95b031ab349974b479bd940dfcdad1bd111",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000124983635191"
+          },
+          "hash": "7ee457cd164cf59cc5dfeb102787fe7685cbbe39",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
    "P40": [
     {
      "id": "Q142391974$6387B74A-1E22-40E0-A2F4-C7970F0CC47B",
@@ -629790,8 +629833,8 @@
     "value": "塞安·弗雷德里克·泰勒"
    }
   },
-  "lastrevid": 2579962703,
-  "modified": "2026-12-09T12:11:59Z",
+  "lastrevid": 2582957121,
+  "modified": "2026-12-15T10:52:59Z",
   "ns": 0,
   "pageid": 136026229,
   "sitelinks": {},
@@ -702972,6 +703015,25 @@
      },
      "rank": "normal",
      "type": "statement"
+    },
+    {
+     "id": "Q234246$51ba7b6c-494b-67ef-86c4-72221adbe804",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q1646408",
+        "numeric-id": 1646408
+       }
+      },
+      "hash": "9e1796bfe40b44a60372cb38bc7d23c1beba64e9",
+      "property": "P106",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "type": "statement"
     }
    ],
    "P10799": [
@@ -707068,8 +707130,8 @@
     "value": "林格爾海姆的瑪蒂爾德"
    }
   },
-  "lastrevid": 2572434871,
-  "modified": "2026-11-20T04:38:38Z",
+  "lastrevid": 2583000288,
+  "modified": "2026-12-15T12:49:35Z",
   "ns": 0,
   "pageid": 227856,
   "sitelinks": {
@@ -707122,6 +707184,11 @@
     "badges": [],
     "site": "enwiki",
     "title": "Matilda of Ringelheim"
+   },
+   "eowiki": {
+    "badges": [],
+    "site": "eowiki",
+    "title": "Matilda de Ringelheim"
    },
    "eswiki": {
     "badges": [],
@@ -1052700,34 +1052767,17 @@
    ],
    "P2949": [
     {
-     "id": "Q765430$A047CFF2-1ED8-4F97-92D5-AF176F795AEF",
+     "id": "Q765430$98F9A54A-7899-4DBE-A337-FE63F3317267",
      "mainsnak": {
       "datatype": "external-id",
       "datavalue": {
        "type": "string",
-       "value": "Montferrat-13"
+       "value": "Monferrato-10"
       },
-      "hash": "9418d7e9c5c328a7a885251d12d2363ae45fb703",
+      "hash": "a52eca33df8cd39130a4d5a82760037dd9cfc222",
       "property": "P2949",
       "snaktype": "value"
      },
-     "qualifiers": {
-      "P1810": [
-       {
-        "datatype": "string",
-        "datavalue": {
-         "type": "string",
-         "value": "Guillaume Guillaume III Marquis de Montferrat, comte de Vado Montferrat (970 - before 29 Jan 1042)"
-        },
-        "hash": "b36f4979133ce763c7ac1de745604ca81e59649f",
-        "property": "P1810",
-        "snaktype": "value"
-       }
-      ]
-     },
-     "qualifiers-order": [
-      "P1810"
-     ],
      "rank": "normal",
      "type": "statement"
     }
@@ -1053425,8 +1053475,8 @@
     "value": "古列爾莫三世"
    }
   },
-  "lastrevid": 2552728318,
-  "modified": "2026-10-03T19:14:57Z",
+  "lastrevid": 2582907334,
+  "modified": "2026-12-15T08:50:55Z",
   "ns": 0,
   "pageid": 719064,
   "sitelinks": {
