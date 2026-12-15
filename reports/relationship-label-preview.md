@@ -16,9 +16,9 @@ Both populations were asked for before deciding whether the generated label runs
 
 | relation | bare `NN` | `NN` + surname |
 | --- | ---: | ---: |
-| father | 51 | 136 |
+| father | 56 | 136 |
 | mother | 6 | 3 |
-| spouse | 125 | 546 |
+| spouse | 126 | 546 |
 | child | 12 | 99 |
 
 ## The rules applied here, and what they cost
@@ -37,13 +37,13 @@ Both of these were ruled on 2026-08-15 after seeing the first version of this pr
 | --- | --- | --- | --- |
 | NN | son of Derrick Taylor | father | M |
 | NN | daughter of Janet Louise Counsell | mother | F |
-| NN | grandson of Derrick Taylor | grandparent | M |
-| NN | grandson of Derrick Taylor | grandparent | M |
-| NN | daughter-in-law of Derrick Taylor | spouse_parent | F |
-| NN | granddaughter of Derrick Taylor | grandparent | F |
+| NN | son of Sean Frederick Taylor | father | M |
+| NN | son of Sean Frederick Taylor | father | M |
+| NN | wife of Sean Frederick Taylor | spouse | F |
+| NN | daughter of Sean Frederick Taylor | father | F |
 | NN | husband of Janet Louise Counsell | spouse | M |
-| NN | granddaughter of Derrick Taylor | grandparent | F |
-| NN | grandson of Derrick Taylor | grandparent | M |
+| NN | daughter of Sean Frederick Taylor | father | F |
+| NN | son of Sean Frederick Taylor | father | M |
 | NN | daughter of Janet Louise Counsell | mother | F |
 | NN | husband of Janet Louise Counsell | spouse | M |
 | NN | wife of Brandon Reece Taylor | spouse | F |
