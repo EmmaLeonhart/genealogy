@@ -343,6 +343,67 @@ while frontier and made < NEIGHBOURHOOD and looked < LOOKUPS:
                                                     f"{r_} is {anc[j]['name']} ({have[j]})", PROP.get(rel(j, i)))
 print(f"neighbourhood: {made} creations, {looked} lookups, from "
       f"{'George Cowperthwaite' if entry in have else 'no entry point'}")
+
+# ⛔ BOTH PARENTS, ALL AT ONCE: THE PARENT RING (Emma, 2026-12-15: "we are always supposed to be creating both parents
+# at a time if there are two parents. And we have a bunch of 'parental debt' where one of two parents exists there. And
+# that needs to be addressed immediately in one go"; "a 'ring' thing where these parents that exist in our data but were
+# not added are added pretty much all at once. They are as essential as two-way linking"). The chains above walk one
+# line, so each chain person got only the parent on the chain. Here every person with an item gets every parent our
+# tree has: found on Wikidata by FamilySearch id, the two-way parent/child links are written; not found, the parent is
+# created this run, linked both ways, with no cap. The rules for every creation hold: never the living, never without
+# a FamilySearch id, never onto Cometan's item beyond cometan_ok. What cannot be created is listed in
+# reports/cometan/parental-debt.tsv, so the debt stays visible. Two parents who both have items get P26 both ways.
+debt = []
+have.update(qid_of)
+for x in sorted(list(have), key=str):
+    if x not in anc or x == ME:
+        continue
+    for role in ("F", "M"):
+        p = A_par[x][role]
+        if p is None or p not in anc:
+            continue
+        up = "P22" if role == "F" else "P25"   # the parent, stated on the child
+        if p in have:
+            status = "has item " + have[p]
+        elif p in created:
+            status = "created this run"
+        elif living(p):
+            status = "living: not created"
+        elif p not in a2f:
+            status = "no FamilySearch id: not created"
+        else:
+            q_ = wd_by_familysearch(a2f[p]); time.sleep(1)
+            if q_:
+                have[p] = qid_of[p] = q_
+                new_ledger.append((p, q_, anc[p]["name"]))
+                status = "found " + q_
+            else:
+                created.add(p)
+                batch += creation(p, "P40", have[x], f"parent ring: {anc[p]['name']}, "
+                                                                f"{'father' if role == 'F' else 'mother'} of "
+                                                                f"{anc[x]['name']} ({have[x]})", up)
+                status = "created this run"
+        if p in have:                    # the two-way links between items, Q numbers only
+            src = ref(p) or ref(x)
+            if src:
+                back.append(f"{have[x]}\t{up}\t{have[p]}{src}")
+                back.append(f"{have[p]}\tP40\t{have[x]}{src}")
+        debt.append({"child": anc[x]["name"], "child_qid": "wd:" + have[x], "role": "father" if role == "F" else "mother",
+                     "parent": anc[p]["name"], "born": year(anc[p]["bt"]) or "", "died": year(anc[p]["dt"]) or "",
+                     "familysearch": a2f.get(p, ""), "geni": a2g.get(p, ""),
+                     "status": status.replace("has item Q", "has item wd:Q").replace("found Q", "found wd:Q")})
+    f_, m_ = A_par[x]["F"], A_par[x]["M"]
+    if f_ in have and m_ in have and m_ in A_sp[f_]:
+        src = ref(f_) or ref(m_)
+        if src:
+            back.append(f"{have[f_]}\tP26\t{have[m_]}{src}")
+            back.append(f"{have[m_]}\tP26\t{have[f_]}{src}")
+if debt:
+    with open(f"{OUT}/parental-debt.tsv", "w", encoding="utf-8", newline="\n") as fh:
+        w = csv.DictWriter(fh, fieldnames=list(debt[0]), delimiter="\t")
+        w.writeheader(); w.writerows(debt)
+print("parent ring: " + ", ".join(f"{k}: {v}" for k, v in collections.Counter(
+    d["status"].split(" wd:")[0] for d in debt).items()))
 # ⛔ COMETAN'S ITEM LINKS ONLY TO HIS PARENTS, HALF-SIBLINGS AND STEP-PARENTS (Emma, 2026-11-30): "Cometan's item
     # links to his parents and half siblings and step parents when they are added onto wikidata but no rando
     # relatives." Until then a chain that reached the living gap linked Cometan to its nearest dead ancestor with P1038
