@@ -304,6 +304,11 @@ FS_FOUND_1215 = {
     "@I392165739160@": "KCC3-84Y",  # Ann Ryding 1817, mother of Margaret M642-7K4
     "@I392219737459@": "K67J-FWN",  # Timothy Serjeantson 1758-1845, father of Isaac MHPH-HLV
     "@I392160445354@": "L4QD-MKT",  # Henry Cowperthwaite Jr 1766-1833, father of George MKDZ-5VG
+    "@I392320581725@": "K8R4-C71",  # Henry Fox 1742, husband of Ellen Higinson; made Ambrose KD1M-X8N's father 12-15
+    "@I392316280912@": "K6MJ-69F",  # Alice Robinson 1774, wife of Ambrose Fox KD1M-X8N
+    "@I392160445593@": "KZSR-P3Y",  # Alice Thistlethwaite 1735-1770; made Elizabeth L4QD-988's mother 12-15
+    "@I392219746137@": "K858-1SV",  # William Martin 1734, m. 1759; made Esther KZBC-7YX's father 12-15
+    "@I392219746138@": "KHVN-MVQ",  # Mary Allinson (Alinson) 1738 Dacre; made Esther KZBC-7YX's mother 12-15
 }
 for a, f in FS_FOUND_1215.items():
     if a not in a2f and f not in f2a:

@@ -84,7 +84,12 @@ def living(i):
     if p["dt"]:
         return False
     by = year(p["bt"])
-    return by is None or by > THIS_YEAR - 100   # no dates at all: treated as possibly living
+    if by is None:
+        # No dates at all: possibly living, unless a child was born over 100 years ago (William Martin, father of
+        # Esther Martin b. 1760, was held as "living" by the parent ring on 2026-12-15).
+        kids = [year(anc[c]["bt"]) for c in A_ch.get(i, ()) if c in anc]
+        return not any(k is not None and k <= THIS_YEAR - 100 for k in kids)
+    return by > THIS_YEAR - 100
 
 def rel(x, y):
     """y's relation to x: father, mother, child or spouse."""
