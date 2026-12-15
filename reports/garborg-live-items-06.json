@@ -1014232,6 +1014232,49 @@
      "type": "statement"
     }
    ],
+   "P12450": [
+    {
+     "id": "Q688566$971B7C7F-3EBF-4B00-A1D2-AEDA8820514D",
+     "mainsnak": {
+      "datatype": "external-id",
+      "datavalue": {
+       "type": "string",
+       "value": "k/kari"
+      },
+      "hash": "502403d98603c63870faeb1bf02915cdb7e9bcc4",
+      "property": "P12450",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "3fc4c1a3ea5872827aa285767192c9a08fd6367d",
+       "snaks": {
+        "P248": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q2906341",
+            "numeric-id": 2906341
+           }
+          },
+          "hash": "6ec1ea6a1339dd3623e95c29b389035376329ff6",
+          "property": "P248",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P248"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
    "P1343": [
     {
      "id": "Q688566$a8a87e1c-45e8-e9f9-e12e-2e1079010ce9",
@@ -1014724,8 +1014767,8 @@
     "value": "Kare"
    }
   },
-  "lastrevid": 2574893253,
-  "modified": "2026-11-25T18:22:52Z",
+  "lastrevid": 2582599984,
+  "modified": "2026-12-14T19:39:55Z",
   "ns": 0,
   "pageid": 648740,
   "sitelinks": {

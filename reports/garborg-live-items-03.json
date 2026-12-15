@@ -64758,6 +64758,44 @@
      "type": "statement"
     }
    ],
+   "P1343": [
+    {
+     "id": "Q128045475$e2485fec-4b8b-02a0-4ab0-904ff05bc5d9",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142573459",
+        "numeric-id": 142573459
+       }
+      },
+      "hash": "eb42664986a14fd052afc40b2833c4d56d2228e2",
+      "property": "P1343",
+      "snaktype": "value"
+     },
+     "qualifiers": {
+      "P304": [
+       {
+        "datatype": "string",
+        "datavalue": {
+         "type": "string",
+         "value": "188-189"
+        },
+        "hash": "b4037ea497d75c3a13a6e489fdd7d3252f7396ee",
+        "property": "P304",
+        "snaktype": "value"
+       }
+      ]
+     },
+     "qualifiers-order": [
+      "P304"
+     ],
+     "rank": "normal",
+     "type": "statement"
+    }
+   ],
    "P20": [
     {
      "id": "Q128045475$62b2cc10-4c40-9101-93ee-a1b65e39ef99",
@@ -64870,20 +64908,21 @@
        ]
       },
       {
-       "hash": "28902b75a68693f995158c6e5de4c842394eb186",
+       "hash": "74576372fd7a2dcc03741938522f46d07cbc8510",
        "snaks": {
-        "P1476": [
+        "P248": [
          {
-          "datatype": "monolingualtext",
+          "datatype": "wikibase-item",
           "datavalue": {
-           "type": "monolingualtext",
+           "type": "wikibase-entityid",
            "value": {
-            "language": "sv",
-            "text": "Laurentius Ludenius, minnesdikt över Petrus Arvidi Guthemius, Dorpat: J. Vogelius, 1644/45"
+            "entity-type": "item",
+            "id": "Q142573459",
+            "numeric-id": 142573459
            }
           },
-          "hash": "fafa78d390a3d9b80de4ad1edb7416acca530dd7",
-          "property": "P1476",
+          "hash": "d0bd3430b89f6570f79bbe6eb3ccc47e4cb96c32",
+          "property": "P248",
           "snaktype": "value"
          }
         ],
@@ -64913,9 +64952,9 @@
         ]
        },
        "snaks-order": [
-        "P1476",
         "P854",
-        "P304"
+        "P304",
+        "P248"
        ]
       }
      ],
@@ -64992,20 +65031,21 @@
        ]
       },
       {
-       "hash": "28902b75a68693f995158c6e5de4c842394eb186",
+       "hash": "74576372fd7a2dcc03741938522f46d07cbc8510",
        "snaks": {
-        "P1476": [
+        "P248": [
          {
-          "datatype": "monolingualtext",
+          "datatype": "wikibase-item",
           "datavalue": {
-           "type": "monolingualtext",
+           "type": "wikibase-entityid",
            "value": {
-            "language": "sv",
-            "text": "Laurentius Ludenius, minnesdikt över Petrus Arvidi Guthemius, Dorpat: J. Vogelius, 1644/45"
+            "entity-type": "item",
+            "id": "Q142573459",
+            "numeric-id": 142573459
            }
           },
-          "hash": "fafa78d390a3d9b80de4ad1edb7416acca530dd7",
-          "property": "P1476",
+          "hash": "d0bd3430b89f6570f79bbe6eb3ccc47e4cb96c32",
+          "property": "P248",
           "snaktype": "value"
          }
         ],
@@ -65035,9 +65075,9 @@
         ]
        },
        "snaks-order": [
-        "P1476",
         "P854",
-        "P304"
+        "P304",
+        "P248"
        ]
       }
      ],
@@ -65425,8 +65465,8 @@
     "value": "Petrus Arvidi Guthemius"
    }
   },
-  "lastrevid": 2582129181,
-  "modified": "2026-12-13T20:03:39Z",
+  "lastrevid": 2582508658,
+  "modified": "2026-12-14T15:08:03Z",
   "ns": 0,
   "pageid": 122028617,
   "sitelinks": {},
@@ -585211,6 +585251,10 @@
    "en": {
     "language": "en",
     "value": "born 1117 Vaudemont , France"
+   },
+   "fr": {
+    "language": "fr",
+    "value": "abbesse de l'abbaye de Droiteval"
    }
   },
   "id": "Q141648211",
@@ -585218,6 +585262,10 @@
    "en": {
     "language": "en",
     "value": "Judith de Vaudemont"
+   },
+   "fr": {
+    "language": "fr",
+    "value": "Judith de Vaudémont"
    },
    "ja": {
     "language": "ja",
@@ -585229,15 +585277,15 @@
    },
    "mul": {
     "language": "mul",
-    "value": "Judith de Vaudemont"
+    "value": "Judith de Vaudémont"
    },
    "zh": {
     "language": "zh",
     "value": "朱迪丝·德·瓦乌德蒙特"
    }
   },
-  "lastrevid": 2553743702,
-  "modified": "2026-10-06T03:29:49Z",
+  "lastrevid": 2582890633,
+  "modified": "2026-12-15T08:06:36Z",
   "ns": 0,
   "pageid": 135224019,
   "sitelinks": {},
@@ -643807,6 +643855,41 @@
       "snaktype": "value"
      },
      "rank": "normal",
+     "references": [
+      {
+       "hash": "3d8bd6b22e8f49e22b61b5ab8752e3b34004815f",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000148794522185"
+          },
+          "hash": "64b346840f2bba98e2385a34d92ef2ba76d6a5e8",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ],
+        "P2889": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "LHZT-SL8"
+          },
+          "hash": "be8d081a63ad0eedacc14a52431fa8eeb9321899",
+          "property": "P2889",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600",
+        "P2889"
+       ]
+      }
+     ],
      "type": "statement"
     }
    ],
@@ -644047,8 +644130,8 @@
     "value": "内森·萨尔金松"
    }
   },
-  "lastrevid": 2582403540,
-  "modified": "2026-12-14T10:22:42Z",
+  "lastrevid": 2582579901,
+  "modified": "2026-12-14T18:43:13Z",
   "ns": 0,
   "pageid": 136189779,
   "sitelinks": {},
@@ -644275,6 +644358,41 @@
       "snaktype": "value"
      },
      "rank": "normal",
+     "references": [
+      {
+       "hash": "f062102079fbe2f84cd8acdad0271835909d4d02",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000148794522258"
+          },
+          "hash": "ad9a073fcba23fc5efdf48382a4e41a64c6055a9",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ],
+        "P2889": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "LH8D-RZ5"
+          },
+          "hash": "cd7105db81ead4f5d7c2baf5f22d81a4f8940464",
+          "property": "P2889",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600",
+        "P2889"
+       ]
+      }
+     ],
      "type": "statement"
     },
     {
@@ -644294,6 +644412,41 @@
       "snaktype": "value"
      },
      "rank": "normal",
+     "references": [
+      {
+       "hash": "f062102079fbe2f84cd8acdad0271835909d4d02",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000148794522258"
+          },
+          "hash": "ad9a073fcba23fc5efdf48382a4e41a64c6055a9",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ],
+        "P2889": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "LH8D-RZ5"
+          },
+          "hash": "cd7105db81ead4f5d7c2baf5f22d81a4f8940464",
+          "property": "P2889",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600",
+        "P2889"
+       ]
+      }
+     ],
      "type": "statement"
     },
     {
@@ -644313,6 +644466,41 @@
       "snaktype": "value"
      },
      "rank": "normal",
+     "references": [
+      {
+       "hash": "f062102079fbe2f84cd8acdad0271835909d4d02",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000148794522258"
+          },
+          "hash": "ad9a073fcba23fc5efdf48382a4e41a64c6055a9",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ],
+        "P2889": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "LH8D-RZ5"
+          },
+          "hash": "cd7105db81ead4f5d7c2baf5f22d81a4f8940464",
+          "property": "P2889",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600",
+        "P2889"
+       ]
+      }
+     ],
      "type": "statement"
     },
     {
@@ -644328,6 +644516,117 @@
        }
       },
       "hash": "0f240008f3c7318f6af08743946f7dbe4a4ba36c",
+      "property": "P40",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "f062102079fbe2f84cd8acdad0271835909d4d02",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000148794522258"
+          },
+          "hash": "ad9a073fcba23fc5efdf48382a4e41a64c6055a9",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ],
+        "P2889": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "LH8D-RZ5"
+          },
+          "hash": "cd7105db81ead4f5d7c2baf5f22d81a4f8940464",
+          "property": "P2889",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600",
+        "P2889"
+       ]
+      }
+     ],
+     "type": "statement"
+    },
+    {
+     "id": "Q142555651$D73A70E2-AAD8-416A-A315-61409817910D",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142577405",
+        "numeric-id": 142577405
+       }
+      },
+      "hash": "3d6f1b46d2c707f1cb52dbc3ab44d0c4df677295",
+      "property": "P40",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "type": "statement"
+    },
+    {
+     "id": "Q142555651$46A0F3B8-6ED3-4B82-966E-6C583A9DF940",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142577421",
+        "numeric-id": 142577421
+       }
+      },
+      "hash": "60d84d28d35dc1db22170c22f8783ff00229a8dd",
+      "property": "P40",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "type": "statement"
+    },
+    {
+     "id": "Q142555651$E72C4720-F9FE-46CB-8DAE-AF3C3D762726",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142577433",
+        "numeric-id": 142577433
+       }
+      },
+      "hash": "c1595f047996fc05ad59374907b9736861049050",
+      "property": "P40",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "type": "statement"
+    },
+    {
+     "id": "Q142555651$F5F171ED-F983-4E54-80FB-E88E5719E2E0",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142577444",
+        "numeric-id": 142577444
+       }
+      },
+      "hash": "63a3c0e600b60404dd04a08041376f8f6192950b",
       "property": "P40",
       "snaktype": "value"
      },
@@ -644483,8 +644782,8 @@
     "value": "内森·怀特海德"
    }
   },
-  "lastrevid": 2582402252,
-  "modified": "2026-12-14T10:19:33Z",
+  "lastrevid": 2582580736,
+  "modified": "2026-12-14T18:46:01Z",
   "ns": 0,
   "pageid": 136189810,
   "sitelinks": {},
@@ -1030760,8 +1031059,8 @@
     "value": "亞當"
    }
   },
-  "lastrevid": 2582089231,
-  "modified": "2026-12-13T17:53:49Z",
+  "lastrevid": 2582831628,
+  "modified": "2026-12-15T05:18:56Z",
   "ns": 0,
   "pageid": 73608,
   "sitelinks": {
@@ -1031168,6 +1031467,11 @@
     "badges": [],
     "site": "mgwiki",
     "title": "Adama (Baiboly)"
+   },
+   "minwiki": {
+    "badges": [],
+    "site": "minwiki",
+    "title": "Adam (Alkitab)"
    },
    "mkwiki": {
     "badges": [],

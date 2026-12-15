@@ -316073,6 +316073,78 @@
      ],
      "rank": "normal",
      "type": "statement"
+    },
+    {
+     "id": "Q141538730$5f8bfc62-4b92-17c9-c21a-6756f88a3961",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142573316",
+        "numeric-id": 142573316
+       }
+      },
+      "hash": "3e947bd25706f5a87d305b8d7154d4ac1edff2f1",
+      "property": "P1343",
+      "snaktype": "value"
+     },
+     "qualifiers": {
+      "P478": [
+       {
+        "datatype": "string",
+        "datavalue": {
+         "type": "string",
+         "value": "1"
+        },
+        "hash": "585f4382f4aab7434102d16f63881d1c957b43a4",
+        "property": "P478",
+        "snaktype": "value"
+       }
+      ]
+     },
+     "qualifiers-order": [
+      "P478"
+     ],
+     "rank": "normal",
+     "type": "statement"
+    },
+    {
+     "id": "Q141538730$d22068fc-4905-0295-e7e2-d47702abd6aa",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142573459",
+        "numeric-id": 142573459
+       }
+      },
+      "hash": "eb42664986a14fd052afc40b2833c4d56d2228e2",
+      "property": "P1343",
+      "snaktype": "value"
+     },
+     "qualifiers": {
+      "P304": [
+       {
+        "datatype": "string",
+        "datavalue": {
+         "type": "string",
+         "value": "188"
+        },
+        "hash": "92b5506fe607d14d9b77c3ab0c6f9bc71090a008",
+        "property": "P304",
+        "snaktype": "value"
+       }
+      ]
+     },
+     "qualifiers-order": [
+      "P304"
+     ],
+     "rank": "normal",
+     "type": "statement"
     }
    ],
    "P1971": [
@@ -316408,20 +316480,21 @@
        ]
       },
       {
-       "hash": "28902b75a68693f995158c6e5de4c842394eb186",
+       "hash": "74576372fd7a2dcc03741938522f46d07cbc8510",
        "snaks": {
-        "P1476": [
+        "P248": [
          {
-          "datatype": "monolingualtext",
+          "datatype": "wikibase-item",
           "datavalue": {
-           "type": "monolingualtext",
+           "type": "wikibase-entityid",
            "value": {
-            "language": "sv",
-            "text": "Laurentius Ludenius, minnesdikt över Petrus Arvidi Guthemius, Dorpat: J. Vogelius, 1644/45"
+            "entity-type": "item",
+            "id": "Q142573459",
+            "numeric-id": 142573459
            }
           },
-          "hash": "fafa78d390a3d9b80de4ad1edb7416acca530dd7",
-          "property": "P1476",
+          "hash": "d0bd3430b89f6570f79bbe6eb3ccc47e4cb96c32",
+          "property": "P248",
           "snaktype": "value"
          }
         ],
@@ -316451,9 +316524,9 @@
         ]
        },
        "snaks-order": [
-        "P1476",
         "P854",
-        "P304"
+        "P304",
+        "P248"
        ]
       }
      ],
@@ -317252,20 +317325,21 @@
        ]
       },
       {
-       "hash": "28902b75a68693f995158c6e5de4c842394eb186",
+       "hash": "74576372fd7a2dcc03741938522f46d07cbc8510",
        "snaks": {
-        "P1476": [
+        "P248": [
          {
-          "datatype": "monolingualtext",
+          "datatype": "wikibase-item",
           "datavalue": {
-           "type": "monolingualtext",
+           "type": "wikibase-entityid",
            "value": {
-            "language": "sv",
-            "text": "Laurentius Ludenius, minnesdikt över Petrus Arvidi Guthemius, Dorpat: J. Vogelius, 1644/45"
+            "entity-type": "item",
+            "id": "Q142573459",
+            "numeric-id": 142573459
            }
           },
-          "hash": "fafa78d390a3d9b80de4ad1edb7416acca530dd7",
-          "property": "P1476",
+          "hash": "d0bd3430b89f6570f79bbe6eb3ccc47e4cb96c32",
+          "property": "P248",
           "snaktype": "value"
          }
         ],
@@ -317295,9 +317369,9 @@
         ]
        },
        "snaks-order": [
-        "P1476",
         "P854",
-        "P304"
+        "P304",
+        "P248"
        ]
       }
      ],
@@ -318421,8 +318495,8 @@
     "value": "克里斯蒂娜·哈尔瓦尔德斯多特"
    }
   },
-  "lastrevid": 2582153747,
-  "modified": "2026-12-13T21:30:40Z",
+  "lastrevid": 2582507231,
+  "modified": "2026-12-14T15:04:26Z",
   "ns": 0,
   "pageid": 135098496,
   "sitelinks": {
@@ -660805,6 +660879,63 @@
         "P248",
         "P1810"
        ]
+      },
+      {
+       "hash": "d3376c909dcccfa684e663cd0f74c6087758427f",
+       "snaks": {
+        "P248": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q136450325",
+            "numeric-id": 136450325
+           }
+          },
+          "hash": "69299389a9d996309dfd0fc9baab81dcff51212f",
+          "property": "P248",
+          "snaktype": "value"
+         }
+        ],
+        "P813": [
+         {
+          "datatype": "time",
+          "datavalue": {
+           "type": "time",
+           "value": {
+            "after": 0,
+            "before": 0,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+            "precision": 11,
+            "time": "+2026-12-15T00:00:00Z",
+            "timezone": 0
+           }
+          },
+          "hash": "7c9ed664712a73b740f20b4238543e75bbc4ec21",
+          "property": "P813",
+          "snaktype": "value"
+         }
+        ],
+        "P8313": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "Johan_Eklund"
+          },
+          "hash": "90204cccde7ebc3a928dea8608393e63daf28778",
+          "property": "P8313",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P248",
+        "P8313",
+        "P813"
+       ]
       }
      ],
      "type": "statement"
@@ -661097,6 +661228,63 @@
        "snaks-order": [
         "P248",
         "P1810"
+       ]
+      },
+      {
+       "hash": "d3376c909dcccfa684e663cd0f74c6087758427f",
+       "snaks": {
+        "P248": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q136450325",
+            "numeric-id": 136450325
+           }
+          },
+          "hash": "69299389a9d996309dfd0fc9baab81dcff51212f",
+          "property": "P248",
+          "snaktype": "value"
+         }
+        ],
+        "P813": [
+         {
+          "datatype": "time",
+          "datavalue": {
+           "type": "time",
+           "value": {
+            "after": 0,
+            "before": 0,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+            "precision": 11,
+            "time": "+2026-12-15T00:00:00Z",
+            "timezone": 0
+           }
+          },
+          "hash": "7c9ed664712a73b740f20b4238543e75bbc4ec21",
+          "property": "P813",
+          "snaktype": "value"
+         }
+        ],
+        "P8313": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "Johan_Eklund"
+          },
+          "hash": "90204cccde7ebc3a928dea8608393e63daf28778",
+          "property": "P8313",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P248",
+        "P8313",
+        "P813"
        ]
       }
      ],
@@ -661743,8 +661931,8 @@
     "value": "Johan Alfred Eklund"
    }
   },
-  "lastrevid": 2566155516,
-  "modified": "2026-11-08T00:38:08Z",
+  "lastrevid": 2582791941,
+  "modified": "2026-12-15T03:32:24Z",
   "ns": 0,
   "pageid": 1625255,
   "sitelinks": {
@@ -988567,6 +988755,10 @@
     {
      "language": "en",
      "value": "Eudocia"
+    },
+    {
+     "language": "en",
+     "value": "Bertha-Eudokia"
     }
    ],
    "fr": [
@@ -989409,8 +989601,8 @@
     "value": "Verta da Provença"
    }
   },
-  "lastrevid": 2555998802,
-  "modified": "2026-10-11T21:01:11Z",
+  "lastrevid": 2582559099,
+  "modified": "2026-12-14T17:36:39Z",
   "ns": 0,
   "pageid": 59919517,
   "sitelinks": {
@@ -1021018,6 +1021210,122 @@
      "type": "statement"
     }
    ],
+   "P3373": [
+    {
+     "id": "Q62287082$0705c36b-43fd-54b1-fca5-a3a639be6713",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142540964",
+        "numeric-id": 142540964
+       }
+      },
+      "hash": "698898a33990d6cfdebbc2c8fd4bbf08084e800b",
+      "property": "P3373",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "type": "statement"
+    },
+    {
+     "id": "Q62287082$4e382d75-46d2-745d-d9a8-f154c17317f8",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142540979",
+        "numeric-id": 142540979
+       }
+      },
+      "hash": "104ab095dd633572c6743c7864c40ac81b2bfe83",
+      "property": "P3373",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "type": "statement"
+    },
+    {
+     "id": "Q62287082$a293d541-44e4-0f5a-6e99-1df77ffe4e89",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q968929",
+        "numeric-id": 968929
+       }
+      },
+      "hash": "fecde5dfbe7f36af344cee751988d842f2b9b1f3",
+      "property": "P3373",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "type": "statement"
+    },
+    {
+     "id": "Q62287082$4036b079-4a63-2ac8-aedb-890807bddf70",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q715711",
+        "numeric-id": 715711
+       }
+      },
+      "hash": "cc1201de51e6c177c1bd1f53e57a834cc7a635e9",
+      "property": "P3373",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "type": "statement"
+    },
+    {
+     "id": "Q62287082$1ebe778d-4548-dea2-f7a8-8d55ea3f96dd",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q1131862",
+        "numeric-id": 1131862
+       }
+      },
+      "hash": "5c63c1d6c24498213e871c330229a70615dd548f",
+      "property": "P3373",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "type": "statement"
+    },
+    {
+     "id": "Q62287082$87cc05cb-4313-1024-cedf-975bf46957db",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q2874908",
+        "numeric-id": 2874908
+       }
+      },
+      "hash": "bce018c717504c63fe7f36cc4da6f15a6b17ac2c",
+      "property": "P3373",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "type": "statement"
+    }
+   ],
    "P40": [
     {
      "id": "Q62287082$02acd3b0-416c-f7bf-2fe4-67cc8c63fab1",
@@ -1021203,8 +1021511,8 @@
     "value": "Charlotte de Cossé-Brissac"
    }
   },
-  "lastrevid": 2542578593,
-  "modified": "2026-09-09T06:37:53Z",
+  "lastrevid": 2582803760,
+  "modified": "2026-12-15T04:04:31Z",
   "ns": 0,
   "pageid": 62108647,
   "sitelinks": {

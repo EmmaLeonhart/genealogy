@@ -30520,6 +30520,108 @@
       }
      ],
      "type": "statement"
+    },
+    {
+     "id": "Q110153585$0D782B65-802C-459B-B010-571BA34922B9",
+     "mainsnak": {
+      "datatype": "time",
+      "datavalue": {
+       "type": "time",
+       "value": {
+        "after": 0,
+        "before": 0,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985786",
+        "precision": 11,
+        "time": "+1383-02-16T00:00:00Z",
+        "timezone": 0
+       }
+      },
+      "hash": "0dd0fa208a05b061bebfda00cb1053a262bf4088",
+      "property": "P570",
+      "snaktype": "value"
+     },
+     "qualifiers": {
+      "P7452": [
+       {
+        "datatype": "wikibase-item",
+        "datavalue": {
+         "type": "wikibase-entityid",
+         "value": {
+          "entity-type": "item",
+          "id": "Q71536040",
+          "numeric-id": 71536040
+         }
+        },
+        "hash": "f9f842b41f249e5504d48025c7ad6d7b5bfc7496",
+        "property": "P7452",
+        "snaktype": "value"
+       }
+      ]
+     },
+     "qualifiers-order": [
+      "P7452"
+     ],
+     "rank": "preferred",
+     "references": [
+      {
+       "hash": "ee4e8b1c36d1f2df1cedf60bc0fb2687e6c8355b",
+       "snaks": {
+        "P13226": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "3579"
+          },
+          "hash": "63e086a6b2a4367f4711a43c6adfd057715f537d",
+          "property": "P13226",
+          "snaktype": "value"
+         }
+        ],
+        "P248": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q14564246",
+            "numeric-id": 14564246
+           }
+          },
+          "hash": "612148da5082fd8eb3e3c72c17690726b09c4279",
+          "property": "P248",
+          "snaktype": "value"
+         }
+        ],
+        "P813": [
+         {
+          "datatype": "time",
+          "datavalue": {
+           "type": "time",
+           "value": {
+            "after": 0,
+            "before": 0,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+            "precision": 11,
+            "time": "+2026-12-15T00:00:00Z",
+            "timezone": 0
+           }
+          },
+          "hash": "7c9ed664712a73b740f20b4238543e75bbc4ec21",
+          "property": "P813",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P248",
+        "P13226",
+        "P813"
+       ]
+      }
+     ],
+     "type": "statement"
     }
    ],
    "P734": [
@@ -30642,8 +30744,8 @@
     "value": "Johann II, Rheingraf vom Stein, Wildgraf zu Dhaun"
    }
   },
-  "lastrevid": 2555711126,
-  "modified": "2026-10-10T22:48:23Z",
+  "lastrevid": 2582772003,
+  "modified": "2026-12-15T02:39:28Z",
   "ns": 0,
   "pageid": 105234277,
   "sitelinks": {

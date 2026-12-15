@@ -667050,6 +667050,10 @@
     {
      "language": "en",
      "value": "Konstanze von Hohenstaufen"
+    },
+    {
+     "language": "en",
+     "value": "Constance"
     }
    ],
    "es": [
@@ -669020,7 +669024,7 @@
    },
    "en": {
     "language": "en",
-    "value": "Empress Consort of Nicaea and Illegitimate daughter:Frederick II, Holy Roman Emperor and his mistress, Bianca Lancia"
+    "value": "empress consort of Nicaea and illegitimate daughter of Frederick II, Holy Roman Emperor"
    },
    "es": {
     "language": "es",
@@ -669194,8 +669198,8 @@
     "value": "霍亨斯陶芬的安娜"
    }
   },
-  "lastrevid": 2553940687,
-  "modified": "2026-10-06T13:26:43Z",
+  "lastrevid": 2582553963,
+  "modified": "2026-12-14T17:12:07Z",
   "ns": 0,
   "pageid": 179980,
   "sitelinks": {
@@ -675049,6 +675053,23 @@
      "type": "statement"
     }
    ],
+   "P227": [
+    {
+     "id": "Q1866153$F5A05A3B-6153-46E9-B2DE-6EFFF31DC74A",
+     "mainsnak": {
+      "datatype": "external-id",
+      "datavalue": {
+       "type": "string",
+       "value": "1238922481"
+      },
+      "hash": "2b13a2084278f0c14f974f32c2bcc7d5d3ab91f4",
+      "property": "P227",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "type": "statement"
+    }
+   ],
    "P25": [
     {
      "id": "Q1866153$E57AC535-D58B-4C96-ADF2-490733C10FB8",
@@ -675897,8 +675918,8 @@
     "value": "卢伊特加尔德·翁·凯尔恩滕"
    }
   },
-  "lastrevid": 2565655231,
-  "modified": "2026-11-06T23:36:28Z",
+  "lastrevid": 2582640845,
+  "modified": "2026-12-14T21:29:56Z",
   "ns": 0,
   "pageid": 1796502,
   "sitelinks": {
@@ -733372,6 +733393,63 @@
         "P3217",
         "P813"
        ]
+      },
+      {
+       "hash": "05f48ddbc2fca99e80383ae88ef8075402fc59c7",
+       "snaks": {
+        "P248": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q136450325",
+            "numeric-id": 136450325
+           }
+          },
+          "hash": "69299389a9d996309dfd0fc9baab81dcff51212f",
+          "property": "P248",
+          "snaktype": "value"
+         }
+        ],
+        "P813": [
+         {
+          "datatype": "time",
+          "datavalue": {
+           "type": "time",
+           "value": {
+            "after": 0,
+            "before": 0,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+            "precision": 11,
+            "time": "+2026-12-15T00:00:00Z",
+            "timezone": 0
+           }
+          },
+          "hash": "7c9ed664712a73b740f20b4238543e75bbc4ec21",
+          "property": "P813",
+          "snaktype": "value"
+         }
+        ],
+        "P8313": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "Johan_Skytte"
+          },
+          "hash": "ae56e6c2d2828c8a803f2bfab40825f4921d74be",
+          "property": "P8313",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P248",
+        "P8313",
+        "P813"
+       ]
       }
      ],
      "type": "statement"
@@ -734143,7 +734221,102 @@
       "property": "P8313",
       "snaktype": "value"
      },
+     "qualifiers": {
+      "P2241": [
+       {
+        "datatype": "wikibase-item",
+        "datavalue": {
+         "type": "wikibase-entityid",
+         "value": {
+          "entity-type": "item",
+          "id": "Q45403344",
+          "numeric-id": 45403344
+         }
+        },
+        "hash": "74bd46d0bbe97d05804856f1f73b6a7480c68cec",
+        "property": "P2241",
+        "snaktype": "value"
+       }
+      ]
+     },
+     "qualifiers-order": [
+      "P2241"
+     ],
+     "rank": "deprecated",
+     "type": "statement"
+    },
+    {
+     "id": "Q2661641$D5AE8BD6-E5D8-4B28-90B2-45266D22139B",
+     "mainsnak": {
+      "datatype": "external-id",
+      "datavalue": {
+       "type": "string",
+       "value": "Johan_Skytte"
+      },
+      "hash": "ae56e6c2d2828c8a803f2bfab40825f4921d74be",
+      "property": "P8313",
+      "snaktype": "value"
+     },
      "rank": "normal",
+     "references": [
+      {
+       "hash": "05f48ddbc2fca99e80383ae88ef8075402fc59c7",
+       "snaks": {
+        "P248": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q136450325",
+            "numeric-id": 136450325
+           }
+          },
+          "hash": "69299389a9d996309dfd0fc9baab81dcff51212f",
+          "property": "P248",
+          "snaktype": "value"
+         }
+        ],
+        "P813": [
+         {
+          "datatype": "time",
+          "datavalue": {
+           "type": "time",
+           "value": {
+            "after": 0,
+            "before": 0,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+            "precision": 11,
+            "time": "+2026-12-15T00:00:00Z",
+            "timezone": 0
+           }
+          },
+          "hash": "7c9ed664712a73b740f20b4238543e75bbc4ec21",
+          "property": "P813",
+          "snaktype": "value"
+         }
+        ],
+        "P8313": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "Johan_Skytte"
+          },
+          "hash": "ae56e6c2d2828c8a803f2bfab40825f4921d74be",
+          "property": "P8313",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P248",
+        "P8313",
+        "P813"
+       ]
+      }
+     ],
      "type": "statement"
     }
    ],
@@ -734520,8 +734693,8 @@
     "value": "Юган Шютте"
    }
   },
-  "lastrevid": 2575066907,
-  "modified": "2026-11-26T07:35:15Z",
+  "lastrevid": 2582785812,
+  "modified": "2026-12-15T03:17:19Z",
   "ns": 0,
   "pageid": 2564885,
   "sitelinks": {
@@ -852214,6 +852387,40 @@
      "type": "statement"
     }
    ],
+   "P3365": [
+    {
+     "id": "Q41833$4a25f009-4985-5882-53a3-d49d716d8632",
+     "mainsnak": {
+      "datatype": "external-id",
+      "datavalue": {
+       "type": "string",
+       "value": "basilio-ii-bulgaroctono-imperatore-d-oriente"
+      },
+      "hash": "6a6b6f6147aa297233f9f4a05871aab9516a6bab",
+      "property": "P3365",
+      "snaktype": "value"
+     },
+     "qualifiers": {
+      "P1810": [
+       {
+        "datatype": "string",
+        "datavalue": {
+         "type": "string",
+         "value": "Basìlio II Bulgaroctono imperatore d'Oriente"
+        },
+        "hash": "8bffed81d95a8544b0e0e02ff126aa6a763b00b6",
+        "property": "P1810",
+        "snaktype": "value"
+       }
+      ]
+     },
+     "qualifiers-order": [
+      "P1810"
+     ],
+     "rank": "normal",
+     "type": "statement"
+    }
+   ],
    "P3373": [
     {
      "id": "Q41833$00F748E8-D5D0-474B-A066-A217DD5E4325",
@@ -852400,6 +852607,77 @@
       "property": "P4212",
       "snaktype": "value"
      },
+     "rank": "normal",
+     "type": "statement"
+    }
+   ],
+   "P4223": [
+    {
+     "id": "Q41833$18c50a32-4ea2-43b1-fd1a-1072b8a1168e",
+     "mainsnak": {
+      "datatype": "external-id",
+      "datavalue": {
+       "type": "string",
+       "value": "basilio-ii-soprannominato-bulgaroctono-imperatore-d-oriente"
+      },
+      "hash": "3c2cfc726a4003ff580876e399ab7445acff0db9",
+      "property": "P4223",
+      "snaktype": "value"
+     },
+     "qualifiers": {
+      "P1810": [
+       {
+        "datatype": "string",
+        "datavalue": {
+         "type": "string",
+         "value": "BASILIO II, soprannominato Bulgaroctono, imperatore d'Oriente"
+        },
+        "hash": "20d13bdc56fb5995395afa72221f692db87efa28",
+        "property": "P1810",
+        "snaktype": "value"
+       }
+      ],
+      "P50": [
+       {
+        "datatype": "wikibase-item",
+        "datavalue": {
+         "type": "wikibase-entityid",
+         "value": {
+          "entity-type": "item",
+          "id": "Q80180225",
+          "numeric-id": 80180225
+         }
+        },
+        "hash": "6f20e04ae5b04cb78ceed4bc1b966d32f0ed87ab",
+        "property": "P50",
+        "snaktype": "value"
+       }
+      ],
+      "P577": [
+       {
+        "datatype": "time",
+        "datavalue": {
+         "type": "time",
+         "value": {
+          "after": 0,
+          "before": 0,
+          "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+          "precision": 9,
+          "time": "+1930-00-00T00:00:00Z",
+          "timezone": 0
+         }
+        },
+        "hash": "13076626c860d3ee88a92550342f35bc579a45e6",
+        "property": "P577",
+        "snaktype": "value"
+       }
+      ]
+     },
+     "qualifiers-order": [
+      "P577",
+      "P50",
+      "P1810"
+     ],
      "rank": "normal",
      "type": "statement"
     }
@@ -854407,8 +854685,8 @@
     "value": "巴茲爾二世"
    }
   },
-  "lastrevid": 2582348659,
-  "modified": "2026-12-14T07:30:47Z",
+  "lastrevid": 2582525779,
+  "modified": "2026-12-14T15:46:12Z",
   "ns": 0,
   "pageid": 44093,
   "sitelinks": {

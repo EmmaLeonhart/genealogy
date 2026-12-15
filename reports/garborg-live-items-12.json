@@ -422464,6 +422464,29 @@
         "P304",
         "P433"
        ]
+      },
+      {
+       "hash": "b43216d70c53d773b18e3ba8a687ae72281a36f0",
+       "snaks": {
+        "P1476": [
+         {
+          "datatype": "monolingualtext",
+          "datavalue": {
+           "type": "monolingualtext",
+           "value": {
+            "language": "sv",
+            "text": "Riksarkivet, Älvsborgs lösen 1571, Västergötland, vol. 13 (SE/RA/5116/13), Skånings härad, Vånga gäll, 8 juli 1571, bild 132, 136–137"
+           }
+          },
+          "hash": "12977f2f2415cabc85c404b2a8eea4137cc1d64e",
+          "property": "P1476",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P1476"
+       ]
       }
      ],
      "type": "statement"
@@ -422602,6 +422625,68 @@
       "P304"
      ],
      "rank": "normal",
+     "type": "statement"
+    }
+   ],
+   "P158": [
+    {
+     "id": "Q141580028$3ff39baf-40bc-7c52-1dff-b3377a7aead3",
+     "mainsnak": {
+      "datatype": "commonsMedia",
+      "datavalue": {
+       "type": "string",
+       "value": "Halvardus Petris sigill, Älvsborgs lösen 1571.jpg"
+      },
+      "hash": "66bdbd461a0cf8fd912fec37377344e797dcafe1",
+      "property": "P158",
+      "snaktype": "value"
+     },
+     "qualifiers": {
+      "P2096": [
+       {
+        "datatype": "monolingualtext",
+        "datavalue": {
+         "type": "monolingualtext",
+         "value": {
+          "language": "sv",
+          "text": "sigill under kvittensen vid Älvsborgs lösen i Vånga gäll, 8 juli 1571"
+         }
+        },
+        "hash": "d6322b60e54688b2ecbb6aa39f43149f83c54c12",
+        "property": "P2096",
+        "snaktype": "value"
+       }
+      ]
+     },
+     "qualifiers-order": [
+      "P2096"
+     ],
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "5d8d39783ec9793e7de9cbec77322e8992aada2b",
+       "snaks": {
+        "P1476": [
+         {
+          "datatype": "monolingualtext",
+          "datavalue": {
+           "type": "monolingualtext",
+           "value": {
+            "language": "sv",
+            "text": "Riksarkivet, Älvsborgs lösen 1571, Västergötland, vol. 13 (SE/RA/5116/13), Vånga gäll, 8 juli 1571, bild 137"
+           }
+          },
+          "hash": "035808d13c42bb85b5ccb95872db4e0581ce080a",
+          "property": "P1476",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P1476"
+       ]
+      }
+     ],
      "type": "statement"
     }
    ],
@@ -423506,6 +423591,29 @@
         "P304",
         "P433"
        ]
+      },
+      {
+       "hash": "b43216d70c53d773b18e3ba8a687ae72281a36f0",
+       "snaks": {
+        "P1476": [
+         {
+          "datatype": "monolingualtext",
+          "datavalue": {
+           "type": "monolingualtext",
+           "value": {
+            "language": "sv",
+            "text": "Riksarkivet, Älvsborgs lösen 1571, Västergötland, vol. 13 (SE/RA/5116/13), Skånings härad, Vånga gäll, 8 juli 1571, bild 132, 136–137"
+           }
+          },
+          "hash": "12977f2f2415cabc85c404b2a8eea4137cc1d64e",
+          "property": "P1476",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P1476"
+       ]
       }
      ],
      "type": "statement"
@@ -423549,8 +423657,8 @@
     "value": "哈尔瓦尔杜斯·佩特里"
    }
   },
-  "lastrevid": 2581019023,
-  "modified": "2026-12-11T13:40:56Z",
+  "lastrevid": 2582495177,
+  "modified": "2026-12-14T14:34:03Z",
   "ns": 0,
   "pageid": 135135189,
   "sitelinks": {},
@@ -611930,6 +612038,49 @@
      "type": "statement"
     }
    ],
+   "P3373": [
+    {
+     "id": "Q142392380$620F1460-AEB4-4D59-A59E-ACC930AC8EE2",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142567583",
+        "numeric-id": 142567583
+       }
+      },
+      "hash": "f09910dc44eafa08b42cacdbee9e429c442c0e8e",
+      "property": "P3373",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "54b8eb151de18f19fc017a055b0d868fdf3d0436",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000124984953854"
+          },
+          "hash": "55336532ec3ceafd40e27d7bccf2d23edbf8f36f",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
    "P40": [
     {
      "id": "Q142392380$A06158E2-09EE-40B7-9658-DE70FECD5873",
@@ -611990,6 +612141,63 @@
        ]
       }
      ],
+     "type": "statement"
+    },
+    {
+     "id": "Q142392380$978CF23A-75AA-4809-B22F-ED10ACAAED9E",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142577455",
+        "numeric-id": 142577455
+       }
+      },
+      "hash": "60fb300dfee9c698f434365f7c6cba0f61d9f812",
+      "property": "P40",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "type": "statement"
+    },
+    {
+     "id": "Q142392380$3A560722-00C5-47B6-932B-8A205968B13B",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142577464",
+        "numeric-id": 142577464
+       }
+      },
+      "hash": "d17b22ff26608c16862cc9c405a429f46f661985",
+      "property": "P40",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "type": "statement"
+    },
+    {
+     "id": "Q142392380$8FCEBA9D-DD11-4F2B-99FC-74FB648A1AB0",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142577472",
+        "numeric-id": 142577472
+       }
+      },
+      "hash": "c06bc0a04034338ed7a3fb5d7589ef33f4c936ab",
+      "property": "P40",
+      "snaktype": "value"
+     },
+     "rank": "normal",
      "type": "statement"
     }
    ],
@@ -612185,8 +612393,8 @@
     "value": "艾琳·玛丽·哈尔达克雷"
    }
   },
-  "lastrevid": 2582403452,
-  "modified": "2026-12-14T10:22:32Z",
+  "lastrevid": 2582584027,
+  "modified": "2026-12-14T18:56:40Z",
   "ns": 0,
   "pageid": 136026759,
   "sitelinks": {},
@@ -616952,6 +617160,63 @@
        "snaks-order": [
         "P143"
        ]
+      },
+      {
+       "hash": "b985721ab37669f7cb9200edc656983515a8886c",
+       "snaks": {
+        "P248": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q1202222",
+            "numeric-id": 1202222
+           }
+          },
+          "hash": "feb50d85f98ce31b4fa9fda26cd9b5433763580f",
+          "property": "P248",
+          "snaktype": "value"
+         }
+        ],
+        "P7902": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "11854831X"
+          },
+          "hash": "b0cabde4d03ba1d4bcb1f593e6adb0e0ce235d50",
+          "property": "P7902",
+          "snaktype": "value"
+         }
+        ],
+        "P813": [
+         {
+          "datatype": "time",
+          "datavalue": {
+           "type": "time",
+           "value": {
+            "after": 0,
+            "before": 0,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+            "precision": 11,
+            "time": "+2026-12-15T00:00:00Z",
+            "timezone": 0
+           }
+          },
+          "hash": "7c9ed664712a73b740f20b4238543e75bbc4ec21",
+          "property": "P813",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P248",
+        "P7902",
+        "P813"
+       ]
       }
      ],
      "type": "statement"
@@ -618763,6 +619028,65 @@
       "snaktype": "value"
      },
      "rank": "normal",
+     "references": [
+      {
+       "hash": "b985721ab37669f7cb9200edc656983515a8886c",
+       "snaks": {
+        "P248": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q1202222",
+            "numeric-id": 1202222
+           }
+          },
+          "hash": "feb50d85f98ce31b4fa9fda26cd9b5433763580f",
+          "property": "P248",
+          "snaktype": "value"
+         }
+        ],
+        "P7902": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "11854831X"
+          },
+          "hash": "b0cabde4d03ba1d4bcb1f593e6adb0e0ce235d50",
+          "property": "P7902",
+          "snaktype": "value"
+         }
+        ],
+        "P813": [
+         {
+          "datatype": "time",
+          "datavalue": {
+           "type": "time",
+           "value": {
+            "after": 0,
+            "before": 0,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+            "precision": 11,
+            "time": "+2026-12-15T00:00:00Z",
+            "timezone": 0
+           }
+          },
+          "hash": "7c9ed664712a73b740f20b4238543e75bbc4ec21",
+          "property": "P813",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P248",
+        "P7902",
+        "P813"
+       ]
+      }
+     ],
      "type": "statement"
     }
    ],
@@ -620482,6 +620806,63 @@
         "P8313",
         "P813"
        ]
+      },
+      {
+       "hash": "b985721ab37669f7cb9200edc656983515a8886c",
+       "snaks": {
+        "P248": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q1202222",
+            "numeric-id": 1202222
+           }
+          },
+          "hash": "feb50d85f98ce31b4fa9fda26cd9b5433763580f",
+          "property": "P248",
+          "snaktype": "value"
+         }
+        ],
+        "P7902": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "11854831X"
+          },
+          "hash": "b0cabde4d03ba1d4bcb1f593e6adb0e0ce235d50",
+          "property": "P7902",
+          "snaktype": "value"
+         }
+        ],
+        "P813": [
+         {
+          "datatype": "time",
+          "datavalue": {
+           "type": "time",
+           "value": {
+            "after": 0,
+            "before": 0,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+            "precision": 11,
+            "time": "+2026-12-15T00:00:00Z",
+            "timezone": 0
+           }
+          },
+          "hash": "7c9ed664712a73b740f20b4238543e75bbc4ec21",
+          "property": "P813",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P248",
+        "P7902",
+        "P813"
+       ]
       }
      ],
      "type": "statement"
@@ -621920,8 +622301,8 @@
     "value": "亨利一世"
    }
   },
-  "lastrevid": 2577602325,
-  "modified": "2026-12-04T04:53:18Z",
+  "lastrevid": 2582712597,
+  "modified": "2026-12-15T00:20:29Z",
   "ns": 0,
   "pageid": 152072,
   "sitelinks": {
@@ -634419,6 +634800,63 @@
        "snaks-order": [
         "P143"
        ]
+      },
+      {
+       "hash": "14e2b3e9714f1d920d9eb83b3945ae2f3baf7aca",
+       "snaks": {
+        "P248": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q1234408",
+            "numeric-id": 1234408
+           }
+          },
+          "hash": "11794bc314be781c9e9782bdf7e254f6ad87f863",
+          "property": "P248",
+          "snaktype": "value"
+         }
+        ],
+        "P701": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "P38088"
+          },
+          "hash": "7a89b0d7e2b09ce467679c06e58aee2084075c4c",
+          "property": "P701",
+          "snaktype": "value"
+         }
+        ],
+        "P813": [
+         {
+          "datatype": "time",
+          "datavalue": {
+           "type": "time",
+           "value": {
+            "after": 0,
+            "before": 0,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+            "precision": 11,
+            "time": "+2026-12-15T00:00:00Z",
+            "timezone": 0
+           }
+          },
+          "hash": "7c9ed664712a73b740f20b4238543e75bbc4ec21",
+          "property": "P813",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P248",
+        "P701",
+        "P813"
+       ]
       }
      ],
      "type": "statement"
@@ -637299,6 +637737,63 @@
        "snaks-order": [
         "P143"
        ]
+      },
+      {
+       "hash": "14e2b3e9714f1d920d9eb83b3945ae2f3baf7aca",
+       "snaks": {
+        "P248": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q1234408",
+            "numeric-id": 1234408
+           }
+          },
+          "hash": "11794bc314be781c9e9782bdf7e254f6ad87f863",
+          "property": "P248",
+          "snaktype": "value"
+         }
+        ],
+        "P701": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "P38088"
+          },
+          "hash": "7a89b0d7e2b09ce467679c06e58aee2084075c4c",
+          "property": "P701",
+          "snaktype": "value"
+         }
+        ],
+        "P813": [
+         {
+          "datatype": "time",
+          "datavalue": {
+           "type": "time",
+           "value": {
+            "after": 0,
+            "before": 0,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+            "precision": 11,
+            "time": "+2026-12-15T00:00:00Z",
+            "timezone": 0
+           }
+          },
+          "hash": "7c9ed664712a73b740f20b4238543e75bbc4ec21",
+          "property": "P813",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P248",
+        "P701",
+        "P813"
+       ]
       }
      ],
      "type": "statement"
@@ -637386,6 +637881,63 @@
        },
        "snaks-order": [
         "P143"
+       ]
+      },
+      {
+       "hash": "14e2b3e9714f1d920d9eb83b3945ae2f3baf7aca",
+       "snaks": {
+        "P248": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q1234408",
+            "numeric-id": 1234408
+           }
+          },
+          "hash": "11794bc314be781c9e9782bdf7e254f6ad87f863",
+          "property": "P248",
+          "snaktype": "value"
+         }
+        ],
+        "P701": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "P38088"
+          },
+          "hash": "7a89b0d7e2b09ce467679c06e58aee2084075c4c",
+          "property": "P701",
+          "snaktype": "value"
+         }
+        ],
+        "P813": [
+         {
+          "datatype": "time",
+          "datavalue": {
+           "type": "time",
+           "value": {
+            "after": 0,
+            "before": 0,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+            "precision": 11,
+            "time": "+2026-12-15T00:00:00Z",
+            "timezone": 0
+           }
+          },
+          "hash": "7c9ed664712a73b740f20b4238543e75bbc4ec21",
+          "property": "P813",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P248",
+        "P701",
+        "P813"
        ]
       }
      ],
@@ -638972,8 +639524,8 @@
     "value": "大正天皇"
    }
   },
-  "lastrevid": 2582123518,
-  "modified": "2026-12-13T19:44:05Z",
+  "lastrevid": 2582773312,
+  "modified": "2026-12-15T02:42:21Z",
   "ns": 0,
   "pageid": 158128,
   "sitelinks": {
@@ -849124,6 +849676,63 @@
         "P4342",
         "P813"
        ]
+      },
+      {
+       "hash": "19e6a4cad4eaae44231914a7b55dd10c15d48ad7",
+       "snaks": {
+        "P248": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q136450325",
+            "numeric-id": 136450325
+           }
+          },
+          "hash": "69299389a9d996309dfd0fc9baab81dcff51212f",
+          "property": "P248",
+          "snaktype": "value"
+         }
+        ],
+        "P813": [
+         {
+          "datatype": "time",
+          "datavalue": {
+           "type": "time",
+           "value": {
+            "after": 0,
+            "before": 0,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+            "precision": 11,
+            "time": "+2026-12-15T00:00:00Z",
+            "timezone": 0
+           }
+          },
+          "hash": "7c9ed664712a73b740f20b4238543e75bbc4ec21",
+          "property": "P813",
+          "snaktype": "value"
+         }
+        ],
+        "P8313": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "Johannes_2._Komnenos"
+          },
+          "hash": "c8e0f3358d421df2851e59d90f58b3fdcba60d62",
+          "property": "P8313",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P248",
+        "P8313",
+        "P813"
+       ]
       }
      ],
      "type": "statement"
@@ -849331,6 +849940,63 @@
        "snaks-order": [
         "P248",
         "P4342",
+        "P813"
+       ]
+      },
+      {
+       "hash": "19e6a4cad4eaae44231914a7b55dd10c15d48ad7",
+       "snaks": {
+        "P248": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q136450325",
+            "numeric-id": 136450325
+           }
+          },
+          "hash": "69299389a9d996309dfd0fc9baab81dcff51212f",
+          "property": "P248",
+          "snaktype": "value"
+         }
+        ],
+        "P813": [
+         {
+          "datatype": "time",
+          "datavalue": {
+           "type": "time",
+           "value": {
+            "after": 0,
+            "before": 0,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+            "precision": 11,
+            "time": "+2026-12-15T00:00:00Z",
+            "timezone": 0
+           }
+          },
+          "hash": "7c9ed664712a73b740f20b4238543e75bbc4ec21",
+          "property": "P813",
+          "snaktype": "value"
+         }
+        ],
+        "P8313": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "Johannes_2._Komnenos"
+          },
+          "hash": "c8e0f3358d421df2851e59d90f58b3fdcba60d62",
+          "property": "P8313",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P248",
+        "P8313",
         "P813"
        ]
       }
@@ -850847,8 +851513,8 @@
     "value": "约翰二世"
    }
   },
-  "lastrevid": 2577786409,
-  "modified": "2026-12-04T16:49:03Z",
+  "lastrevid": 2582864033,
+  "modified": "2026-12-15T06:52:21Z",
   "ns": 0,
   "pageid": 43905,
   "sitelinks": {
