@@ -309,6 +309,10 @@ FS_FOUND_1215 = {
     "@I392160445593@": "KZSR-P3Y",  # Alice Thistlethwaite 1735-1770; made Elizabeth L4QD-988's mother 12-15
     "@I392219746137@": "K858-1SV",  # William Martin 1734, m. 1759; made Esther KZBC-7YX's father 12-15
     "@I392219746138@": "KHVN-MVQ",  # Mary Allinson (Alinson) 1738 Dacre; made Esther KZBC-7YX's mother 12-15
+    "@I392220479717@": "PJB9-66N",  # Albert Whewell 1910-1995, CREATED on FamilySearch 12-15 as father of Geoffrey GC6R-F19
+    "@I392220175677@": "LY2S-9K5",  # Sir Thomas Strickland 1380-1455, father of Cecilia LVVV-XKL
+    "@I392220175678@": "LH6Y-PD7",  # Lady Mabel de Bethom (Mabel Beetham) 1380-1460, mother of Cecilia LVVV-XKL
+    "@I392309338609@": "LHYM-4SH",  # Ellen 1635-Jun 1709 Woodplumpton; made John Moone LZL4-WXT's mother 12-15
 }
 for a, f in FS_FOUND_1215.items():
     if a not in a2f and f not in f2a:
