@@ -4,7 +4,7 @@ Usage: python compare_ah.py MERGED TEST OUT_TSV WIKIDATA_ANCESTORS_GED"""
 import sys, re, unicodedata, collections
 from ged_lib import load, ancestors
 
-ME = '@I6000000001846508982@'
+ME = '@I6000000087535357291@'  # the owner; 6000000001846508982 is Empress Jingū
 AH = '@I1@'  # Gregory-Abuhamza Artsruni, root of test.ged
 PLACEHOLDER = {'nn', 'unknown', 'ukjent', 'okand', 'okänd', 'unbekannt', 'desconocido', 'mrs', 'mr', 'daughter', 'son', 'wife', 'nnn'}
 STOP = {'von', 'zu', 'de', 'of', 'the', 'der', 'die', 'van', 'da', 'di', 'du', 'la', 'le', 'y', 'und', 'and', 'af', 'av'}

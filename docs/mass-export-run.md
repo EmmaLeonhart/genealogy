@@ -81,7 +81,7 @@ remain.
 | 6000000227335224861 | `Q135579480` | Yasutaka Kitajima |
 | 6000000227335393824 | `Q135579474` | Tokitaka Kitajima |
 
-`6000000001846508982` → `Q232803` is **the account owner and is skipped**.
+`6000000001846508982` → `Q232803` is Empress Jingū's Geni profile (the scripts once took it for the account owner by mistake); it is not the account owner.
 
 ### 4. The Bureätten people — COVERAGE of 251, not an export each
 

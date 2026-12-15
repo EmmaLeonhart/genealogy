@@ -84,7 +84,7 @@ second path stayed at **0 of 16 steps** while appearing to run.
 
 **The hand identifications are folded into the ledger**, because they are the only record of an
 item that carries no `P2600` yet. Without it the spine walk hit step 1 of the Bergitte path — a
-person who already has `Q232803` — and emitted a `CREATE` that would have minted a second item
+person who already has an item — and emitted a `CREATE` that would have minted a second item
 beside it.
 
 ## Step 2 — creation of names
