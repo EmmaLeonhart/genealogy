@@ -361,6 +361,7 @@ for a, f in FS_JUDGED.items():
 # that name a different mother are left apart: Grace Reed, Margaret Ellen Roscoe, Mary Wilding, Ruth Waterhouse; and
 # Hannah Kerfoot's FamilySearch parents (James Kerfoot 1695, Ann Marsden) are not the tree's (Edward Kerfoot c1723).
 FS_READ = {
+    "@I392220632976@": "PC8H-5JM",  # Thomas Turner 1786, husband of Ann Seddon PC84-34K (read 2026-12-16)
     "@I392220908220@": "GZWP-H1D",  # Joseph Brierley 03 SEP 1827, child of William Brierley 9KC4-4C1 (read 2026-12-16)
     "@I392220908219@": "GZWG-RXQ",  # James Brierley 25 Jun 1835, child of William Brierley 9KC4-4C1 (read 2026-12-16)
     "@I392220908221@": "GZWP-CFD",  # Sarah Brierley 26 JAN 1838, child of William Brierley 9KC4-4C1 (read 2026-12-16)
