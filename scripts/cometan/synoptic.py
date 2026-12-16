@@ -361,6 +361,16 @@ for a, f in FS_JUDGED.items():
 # that name a different mother are left apart: Grace Reed, Margaret Ellen Roscoe, Mary Wilding, Ruth Waterhouse; and
 # Hannah Kerfoot's FamilySearch parents (James Kerfoot 1695, Ann Marsden) are not the tree's (Edward Kerfoot c1723).
 FS_READ = {
+    "@I392220908220@": "GZWP-H1D",  # Joseph Brierley 03 SEP 1827, child of William Brierley 9KC4-4C1 (read 2026-12-16)
+    "@I392220908219@": "GZWG-RXQ",  # James Brierley 25 Jun 1835, child of William Brierley 9KC4-4C1 (read 2026-12-16)
+    "@I392220908221@": "GZWP-CFD",  # Sarah Brierley 26 JAN 1838, child of William Brierley 9KC4-4C1 (read 2026-12-16)
+    "@I392222058997@": "GZWP-M4B",  # Matthew Brierley 14 NOV 1845, child of William Brierley 9KC4-4C1 (read 2026-12-16)
+    "@I392220676720@": "M1MF-RY7",  # Mary Berry 1829, child of Henry Berry LZ4L-PPV (read 2026-12-16)
+    "@I392220676719@": "LHTZ-Q5J",  # Ellen Berry 1831, child of Henry Berry LZ4L-PPV (read 2026-12-16)
+    "@I392220676718@": "LZ4L-591",  # Robert Berry 1836, child of Henry Berry LZ4L-PPV (read 2026-12-16)
+    "@I392220676714@": "LHTZ-QT4",  # elizabeth berry 1843, child of Henry Berry LZ4L-PPV (read 2026-12-16)
+    "@I392220676716@": "M6D3-ZX3",  # Henry Berry 1845, child of Henry Berry LZ4L-PPV (read 2026-12-16)
+    "@I392220676721@": "LHTZ-QB4",  # Richard Berry 1850, child of Henry Berry LZ4L-PPV (read 2026-12-16)
     "@I392220675324@": "M4B9-Q23",  # Alice Turner b. 1 Jan 1807 (found by the Add Child form, attached to Thomas Turner PC8H-5JM and Ann Seddon, 2026-12-16)
     "@I392220675337@": "PJBB-43K",  # Mary Turner 1809 Wrightington (created 2026-12-16 as child of Thomas Turner and Ann Seddon; no match with date and place)
     "@I392220675336@": "PJBB-PFQ",  # Jane Turner 1813 Wrightington (created 2026-12-16, same)
