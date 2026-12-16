@@ -232,6 +232,15 @@ def try_join(a, f, why):
         return False
     a2f[a], f2a[f], how[a] = f, a, why
     return True
+# Joins the walk would make wrongly, set before it runs so it cannot (a hand dict below only fills gaps). Each one read
+# on FamilySearch, with the evidence in reports/cometan/synoptic/familysearch-parent-additions.tsv.
+FS_CORRECTED = {
+    # Robert Moon, husband of Ellen Dickinson and father of Henry 1764: 99SB-LLQ (1735-1785). The tree carries the
+    # June 1722 christening of his elder brother of the same name, GLKX-F33, which the walk matched (2026-12-16).
+    "@I392217615034@": "99SB-LLQ",
+}
+for a, f in FS_CORRECTED.items():
+    a2f[a], f2a[f], how[a] = f, a, "corrected by hand on FamilySearch evidence, 2026-12-16"
 def walk(seeds):
     """From each joined seed outward: father to father, mother to mother, child to child, spouse to spouse."""
     q = collections.deque(seeds)
@@ -352,6 +361,8 @@ for a, f in FS_JUDGED.items():
 # that name a different mother are left apart: Grace Reed, Margaret Ellen Roscoe, Mary Wilding, Ruth Waterhouse; and
 # Hannah Kerfoot's FamilySearch parents (James Kerfoot 1695, Ann Marsden) are not the tree's (Edward Kerfoot c1723).
 FS_READ = {
+    "@I392221986662@": "LZKM-T17",  # Ellen Dicconson = Ellen Dickinson 1738-1809 (read 2026-12-16)
+    "@I392234743857@": "M6W6-BMZ",  # Henry Moon 1764-1802 (read 2026-12-16)
     "@I392160445434@": "991W-B25",  # Anne Cockin = "Agnes", wife of Allan Oscliff 991W-B2X (read 2026-12-16)
     "@I392220661131@": "K88S-82Q",  # William Baldwin, father of Ellen Baldwin KD3V-Y3L (read 2026-12-16; FS b. 1766, Ancestry 1748)
     "@I392220661133@": "KZ6J-7QP",  # Sally Prince (read 2026-12-16)
