@@ -361,6 +361,17 @@ for a, f in FS_JUDGED.items():
 # that name a different mother are left apart: Grace Reed, Margaret Ellen Roscoe, Mary Wilding, Ruth Waterhouse; and
 # Hannah Kerfoot's FamilySearch parents (James Kerfoot 1695, Ann Marsden) are not the tree's (Edward Kerfoot c1723).
 FS_READ = {
+    "@I392220664853@": "L237-6Z9",  # John Hailwood 24 Mar 1806 (FS 1805), child of Richard Hailwood L237-HD6 (read 2026-12-16)
+    "@I392220664855@": "KVBC-JMK",  # Alice Hailwood 18 Mar 1810, child of Richard Hailwood L237-HD6 (read 2026-12-16)
+    "@I392220664857@": "KCV7-RB7",  # Hester Hailwood 1812 = Esther Hailwood 1812-1892, child of Richard Hailwood L237-HD6 (read 2026-12-16)
+    "@I392220664859@": "M6HV-Z8K",  # Edward Hailwood Abt. 1818, child of Richard Hailwood L237-HD6 (read 2026-12-16)
+    "@I392220664860@": "L237-JF6",  # Margaret Hailwood 16 Jun 1827, child of Richard Hailwood L237-HD6 (read 2026-12-16)
+    "@I392165740367@": "L237-HD6",  # Richard Hailwood 8 Nov 1778-14 Feb 1857, father of William Halewood M4JM-QRV (read 2026-12-16)
+    "@I392165740368@": "L237-ZDF",  # Margaret Stopford Feb 1781-28 Dec 1850, mother of William Halewood M4JM-QRV (1781-1850; read 2026-12-16)
+    "@I392220570932@": "M4NM-11G",  # Samuel Mosscrop 1785-Apr 1857 = Samuel Moscrop, father of Mary Mosscrop KZ52-CPL (read 2026-12-16)
+    "@I392165740380@": "M4N9-MM4",  # Ann Baxendale 1785 = Ann Baxondale (FS 1789), mother of Mary Mosscrop KZ52-CPL (m. 15 Jul 1810; read 2026-12-16)
+    "@I392153189949@": "L6LK-D6C",  # Mathew Parkinson 1792-Jan 1865 (FS 1797-1865), father of Agnes Parkinson LC89-4HM (read 2026-12-16)
+    "@I392153189940@": "MLGW-8BN",  # Mary Ellen Smith 17 Dec 1800-26 Feb 1870 = Mary Smith 1800-1870, mother of Agnes Parkinson LC89-4HM (read 2026-12-16)
     "@I392220660181@": "9H57-NGD",  # Richard Turner 13 Jun 1876, child of Richard Turner LLC2-7SF and Jane Fowler (read 2026-12-16)
     "@I392287264120@": "9H57-LFF",  # James Turner 24 Oct 1878, child of Richard Turner LLC2-7SF and Jane Fowler (read 2026-12-16)
     "@I392220660182@": "9H57-L6N",  # John Turner 26 Jul 1880, child of Richard Turner LLC2-7SF and Jane Fowler (read 2026-12-16)
