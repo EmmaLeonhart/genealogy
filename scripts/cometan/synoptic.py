@@ -361,6 +361,17 @@ for a, f in FS_JUDGED.items():
 # that name a different mother are left apart: Grace Reed, Margaret Ellen Roscoe, Mary Wilding, Ruth Waterhouse; and
 # Hannah Kerfoot's FamilySearch parents (James Kerfoot 1695, Ann Marsden) are not the tree's (Edward Kerfoot c1723).
 FS_READ = {
+    "@I392220633740@": "LB4C-JZ9",  # Edward Stringfellow Oct 1902, child of Alfred Stringfellow LH5J-27L (read 2026-12-16)
+    "@I392220633743@": "LB4C-LWS",  # Margaret Stringfellow 1905, child of Alfred Stringfellow LH5J-27L (read 2026-12-16)
+    "@I392220633742@": "LB4C-LGR",  # Annie Stringfellow 25 Aug 1906, child of Alfred Stringfellow LH5J-27L (read 2026-12-16)
+    "@I392220633745@": "PHK5-WMJ",  # Harold Stringfellow Jan 1908, child of Alfred Stringfellow LH5J-27L (read 2026-12-16)
+    "@I392220630292@": "PHKR-MMD",  # William Stringfellow 1911, child of Alfred Stringfellow LH5J-27L (read 2026-12-16)
+    "@I392220630130@": "GR79-ZDQ",  # Alice Stringfellow 10 Feb 1913, child of Alfred Stringfellow LH5J-27L (read 2026-12-16)
+    "@I392220630131@": "PQDM-RJ1",  # Mary Stringfellow 28 Jul 1914, child of Alfred Stringfellow LH5J-27L (read 2026-12-16)
+    "@I392220633737@": "PHKR-LTT",  # John Stringfellow Jul 1918, child of Alfred Stringfellow LH5J-27L (read 2026-12-16)
+    "@I392285401911@": "PHKT-9PJ",  # Jennie Stringfellow Oct 1920, child of Alfred Stringfellow LH5J-27L (read 2026-12-16)
+    "@I392220633739@": "PHKR-4M6",  # Edna M Stringfellow Apr 1922, child of Alfred Stringfellow LH5J-27L (read 2026-12-16)
+    "@I392165740292@": "96DR-SBC",  # Ellen Parkinson 28 Jan 1879 Coppull-Sep 1953, wife of Alfred Stringfellow LH5J-27L (m. 26 Jun 1902 Coppull; read 2026-12-16)
     "@I392221777349@": "GSPK-4NH",  # Alice Longton abt 1877 Wheelton = GSPK-4NH b. 1877 Wheelton; FamilySearch parents James Longton LRZR-82W and Margaret Tinsley K8QZ-M2M, tree mother Margaret Prescott G94S-D19: mother disputed (read 2026-12-16)
     "@I392221011881@": "9H5W-3V5",  # William Henry Hardacre 8 May 1870, child of Richard Hardacre 9H5W-373 (read 2026-12-16)
     "@I392221011882@": "9H5W-Q4D",  # John Thomas Hardacre 4 May 1871, child of Richard Hardacre 9H5W-373 (read 2026-12-16)
