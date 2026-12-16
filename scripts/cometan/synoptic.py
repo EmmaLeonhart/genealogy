@@ -361,6 +361,15 @@ for a, f in FS_JUDGED.items():
 # that name a different mother are left apart: Grace Reed, Margaret Ellen Roscoe, Mary Wilding, Ruth Waterhouse; and
 # Hannah Kerfoot's FamilySearch parents (James Kerfoot 1695, Ann Marsden) are not the tree's (Edward Kerfoot c1723).
 FS_READ = {
+    "@I392220943635@": "G2QF-HS2",  # Ann (abt 1843), wife of James Hardacre GNNX-1S5 = Ann Turner 1843-1918, his only wife on FamilySearch, m. 26 Jan 1867 (read 2026-12-16)
+    "@I392220943636@": "GNDC-Y4C",  # Alice Hardacre abt 1868, child of James Hardacre GNNX-1S5 (read 2026-12-16)
+    "@I392220943638@": "GFPS-QR9",  # Richard Hardacre abt 1869, child of James Hardacre GNNX-1S5 (read 2026-12-16)
+    "@I392220943639@": "GNDC-LYV",  # Elizabeth Jane Hardacre abt 1870 = Elizabeth 1869, child of James Hardacre GNNX-1S5 (read 2026-12-16)
+    "@I392220943641@": "GNDC-25N",  # Jane Hardacre abt 1872, child of James Hardacre GNNX-1S5 (read 2026-12-16)
+    "@I392220943645@": "GNDC-X8V",  # Margaret Hardacre April 1877, child of James Hardacre GNNX-1S5 (read 2026-12-16)
+    "@I392220943647@": "GNDC-YHH",  # William Henry Hardacre 1881 (FS 1880), child of James Hardacre GNNX-1S5 (read 2026-12-16)
+    "@I392221010429@": "GPZ4-2TJ",  # Joseph H Hardacre 2 May 1884 (FS 1883), child of James Hardacre GNNX-1S5 (read 2026-12-16)
+    "@I392221009919@": "G2QF-CBF",  # Thomas George Hardacre 12 Mar 1888, child of James Hardacre GNNX-1S5 (read 2026-12-16)
     "@I392220908217@": "PJB1-DZC",  # Ann Brierley abt 1831 Walton-le-Dale - Oct 1885 (created 2026-12-16 as child of William Brierley 9KC4-4C1 and Alice Walmsley; no match)
     "@I392220908214@": "PJBB-KRR",  # Edward Brierley 1833 Brindle - 28 Mar 1873 (created 2026-12-16; no match)
     "@I392220908216@": "PJB1-NG6",  # John Albert Brierley 15 Jul 1840 Walton-le-Dale (created 2026-12-16; no match; the tree's death "abt 1818" is before his birth and was left off)
