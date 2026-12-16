@@ -361,6 +361,16 @@ for a, f in FS_JUDGED.items():
 # that name a different mother are left apart: Grace Reed, Margaret Ellen Roscoe, Mary Wilding, Ruth Waterhouse; and
 # Hannah Kerfoot's FamilySearch parents (James Kerfoot 1695, Ann Marsden) are not the tree's (Edward Kerfoot c1723).
 FS_READ = {
+    "@I392220675989@": "LH5F-YSP",  # Thomas Stringfellow 24 Nov 1834-1894 = Thomas Eastwood Stringfellow 1834-1894, child of James Stringfellow LZ4L-5BJ and Elizabeth Turner LZ4L-RWV (read 2026-12-16)
+    "@I392220676006@": "LHT2-S4H",  # James Stringfellow 15 Feb 1836-1890, child of James Stringfellow LZ4L-5BJ and Elizabeth Turner LZ4L-RWV (read 2026-12-16)
+    "@I392220675985@": "LH5N-WD4",  # Sarah Ann Stringfellow 26 Apr 1838-1891, child of James Stringfellow LZ4L-5BJ and Elizabeth Turner LZ4L-RWV (read 2026-12-16)
+    "@I392165740266@": "LH5F-YST",  # Edward Stringfellow 8 Dec 1840, child of James Stringfellow LZ4L-5BJ and Elizabeth Turner LZ4L-RWV (read 2026-12-16)
+    "@I392220675978@": "LH5F-YSB",  # Alice Stringfellow 19 Aug 1844 (FS 1843), child of James Stringfellow LZ4L-5BJ and Elizabeth Turner LZ4L-RWV (read 2026-12-16)
+    "@I392220675999@": "LHRR-J29",  # Elizabeth Stringfellow Dec 1845 (FS 1846), child of James Stringfellow LZ4L-5BJ and Elizabeth Turner LZ4L-RWV (read 2026-12-16)
+    "@I392220675984@": "GMT5-LXJ",  # John Stringfellow 23 Jun 1849 (FS 1848), child of James Stringfellow LZ4L-5BJ and Elizabeth Turner LZ4L-RWV (read 2026-12-16)
+    "@I392220675987@": "LH5J-L2Q",  # Richard Stringfellow Jan 1851 (FS 1850), child of James Stringfellow LZ4L-5BJ and Elizabeth Turner LZ4L-RWV (read 2026-12-16)
+    "@I392220675988@": "LH5F-Y3S",  # Alfred Stringfellow Oct 1852 (FS 1853), child of James Stringfellow LZ4L-5BJ and Elizabeth Turner LZ4L-RWV (read 2026-12-16)
+    "@I392220676004@": "LH5J-LL9",  # Jane Stringfellow Dec 1855-1894, child of James Stringfellow LZ4L-5BJ and Elizabeth Turner LZ4L-RWV (read 2026-12-16)
     "@I392220943635@": "G2QF-HS2",  # Ann (abt 1843), wife of James Hardacre GNNX-1S5 = Ann Turner 1843-1918, his only wife on FamilySearch, m. 26 Jan 1867 (read 2026-12-16)
     "@I392220943636@": "GNDC-Y4C",  # Alice Hardacre abt 1868, child of James Hardacre GNNX-1S5 (read 2026-12-16)
     "@I392220943638@": "GFPS-QR9",  # Richard Hardacre abt 1869, child of James Hardacre GNNX-1S5 (read 2026-12-16)
