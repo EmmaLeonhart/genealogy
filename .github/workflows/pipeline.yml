@@ -711,6 +711,13 @@ jobs:
         continue-on-error: true
         run: python scripts/build-gothic-labels-drip.py
 
+      # Emma, 2026-12-15/16 (via inochi-no-michikyo): every given-name statement on Wikidata that points at a family-name
+      # item (Joseph first) is corrected by the pipeline, sources kept: swaps appended to the corrections file, which
+      # the next step composes on top of the batch. Read-only; on any error it writes nothing.
+      - name: Given names pointing at family-name items
+        continue-on-error: true
+        run: python scripts/name_kind_fixes.py
+
       - name: Compose the one published batch
         run: python scripts/compose-published-batch.py
 
