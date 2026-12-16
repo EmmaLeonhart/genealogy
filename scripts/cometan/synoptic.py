@@ -361,6 +361,13 @@ for a, f in FS_JUDGED.items():
 # that name a different mother are left apart: Grace Reed, Margaret Ellen Roscoe, Mary Wilding, Ruth Waterhouse; and
 # Hannah Kerfoot's FamilySearch parents (James Kerfoot 1695, Ann Marsden) are not the tree's (Edward Kerfoot c1723).
 FS_READ = {
+    "@I392220631477@": "M6HD-2WJ",  # Richard Hailwood 1836, child of William Hailwood M4JM-QRV (read 2026-12-16)
+    "@I392220631344@": "KHVG-1ZT",  # Esther Hailwood Abt. 1839 (FS 1837), child of William Hailwood M4JM-QRV (read 2026-12-16)
+    "@I392220631345@": "M4B4-GFJ",  # Ellen Hailwood abt 1848 (FS 1847), child of William Hailwood M4JM-QRV (read 2026-12-16)
+    "@I392220631346@": "M6HK-Y31",  # William Hailwood Jun 1850, child of William Hailwood M4JM-QRV (read 2026-12-16)
+    "@I392220631407@": "M4Y1-RPP",  # John Hailwood 1854 (FS 1853), child of William Hailwood M4JM-QRV (read 2026-12-16)
+    "@I392165740340@": "M4JM-QRV",  # William Hailwood 1808-17 Mar 1888 = William Halewood 1809-1888, father of Margaret Hailwood LH5F-YQY (read 2026-12-16)
+    "@I392165740357@": "KZ52-CPL",  # Mary Mosscrop 31 Mar 1811-3 Sep 1880, mother of Margaret Hailwood LH5F-YQY (read 2026-12-16)
     "@I392165740299@": "LH5F-YQY",  # Margaret Hailwood b. 29 Jan 1842, wife of Edward Stringfellow LH5F-YST (m. 1869 Charnock Richard; read 2026-12-16)
     "@I392220631479@": "PH2M-XG2",  # Elizabeth Ann Stringfellow 18 Jan 1870, child of Edward Stringfellow LH5F-YST (read 2026-12-16)
     "@I392220630353@": "LH5F-YQB",  # William Henry Stringfellow 14 Oct 1871, child of Edward Stringfellow LH5F-YST (read 2026-12-16)
