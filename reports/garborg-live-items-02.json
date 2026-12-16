@@ -681285,6 +681285,49 @@
      "type": "statement"
     }
    ],
+   "P25": [
+    {
+     "id": "Q142613026$B2AA4041-D324-4CFA-ACC9-5F2F9F792212",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142594121",
+        "numeric-id": 142594121
+       }
+      },
+      "hash": "e0b75ffe3c3d41740b688326c3b5e8a6c4ad09c5",
+      "property": "P25",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "c8a0c8bc68b0163268e3fe18db1380bc9ed374d9",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000148776618978"
+          },
+          "hash": "b0a7ee79e58a123698f0fcb3b7422f292dc05a7f",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
    "P2600": [
     {
      "id": "Q142613026$E7E146F1-4FF6-4949-B7C6-D76B08C0112B",
@@ -681463,8 +681506,8 @@
     "value": "爱丽丝·哈尔达克雷"
    }
   },
-  "lastrevid": 2583272584,
-  "modified": "2026-12-16T02:18:41Z",
+  "lastrevid": 2583431396,
+  "modified": "2026-12-16T09:08:52Z",
   "ns": 0,
   "pageid": 136247391,
   "sitelinks": {},

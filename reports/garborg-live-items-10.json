@@ -271586,6 +271586,23 @@
      "type": "statement"
     }
    ],
+   "P13049": [
+    {
+     "id": "Q141524202$F40143BE-E4F0-4874-887F-488A97D9B73B",
+     "mainsnak": {
+      "datatype": "external-id",
+      "datavalue": {
+       "type": "string",
+       "value": "10405770X"
+      },
+      "hash": "89ac36a3d5db0f8f6925b911dc005fc87a0b2ea1",
+      "property": "P13049",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "type": "statement"
+    }
+   ],
    "P19": [
     {
      "id": "Q141524202$7D0EA6F3-92D5-4FFA-8BA1-1A69EF07CBE8",
@@ -272233,8 +272250,8 @@
     "value": "奥劳斯·佩特里·利内里乌斯"
    }
   },
-  "lastrevid": 2582094165,
-  "modified": "2026-12-13T18:13:09Z",
+  "lastrevid": 2583412510,
+  "modified": "2026-12-16T08:11:20Z",
   "ns": 0,
   "pageid": 135083675,
   "sitelinks": {},
@@ -637910,6 +637927,74 @@
       "snaktype": "value"
      },
      "rank": "normal",
+     "references": [
+      {
+       "hash": "ee5ca9c48aa90ba34b91bf5d70548ef6546eaf39",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000188561986824"
+          },
+          "hash": "00519d95e4a0fd0983501345196bc887b71b999c",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ],
+        "P2889": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "LZYQ-7HR"
+          },
+          "hash": "52f6ef403003b117abec79cc87e209e755bb95dc",
+          "property": "P2889",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600",
+        "P2889"
+       ]
+      },
+      {
+       "hash": "cd38b8a88e4d2466d63abf74ceb289ced4544bb1",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000006150455340"
+          },
+          "hash": "c0394828e09f379403e57e50036ff274455f3d11",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ],
+        "P2889": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "L63B-TX2"
+          },
+          "hash": "f68c08072a3994b8543ded4a0833c6e20cd9ed9d",
+          "property": "P2889",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600",
+        "P2889"
+       ]
+      }
+     ],
      "type": "statement"
     }
    ],
@@ -637931,6 +638016,61 @@
       "snaktype": "value"
      },
      "rank": "normal",
+     "references": [
+      {
+       "hash": "ee5ca9c48aa90ba34b91bf5d70548ef6546eaf39",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000188561986824"
+          },
+          "hash": "00519d95e4a0fd0983501345196bc887b71b999c",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ],
+        "P2889": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "LZYQ-7HR"
+          },
+          "hash": "52f6ef403003b117abec79cc87e209e755bb95dc",
+          "property": "P2889",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600",
+        "P2889"
+       ]
+      },
+      {
+       "hash": "fb5fe24db8c78e84038da5328fad3250f155bce0",
+       "snaks": {
+        "P2889": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "LC7R-DDT"
+          },
+          "hash": "c1da86211f424c30860285220270cd0022bcacc9",
+          "property": "P2889",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2889"
+       ]
+      }
+     ],
      "type": "statement"
     }
    ],
@@ -638097,6 +638237,47 @@
       }
      ],
      "type": "statement"
+    },
+    {
+     "id": "Q142449322$86AEFAE1-3BD8-4321-8DA2-A37F3E113E1D",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142619230",
+        "numeric-id": 142619230
+       }
+      },
+      "hash": "f0e398ea69dabc4f60480c020e953f9ef1954027",
+      "property": "P40",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "6923616badd7ac23c6d7f110b19966e5a9165f31",
+       "snaks": {
+        "P2889": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "G71Q-QRH"
+          },
+          "hash": "b4eacf376064a7a655e0d9b408dbc928a2c9bb6d",
+          "property": "P2889",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2889"
+       ]
+      }
+     ],
+     "type": "statement"
     }
    ],
    "P569": [
@@ -638221,8 +638402,8 @@
     "value": "亨利·莫奥内"
    }
   },
-  "lastrevid": 2583273123,
-  "modified": "2026-12-16T02:19:29Z",
+  "lastrevid": 2583430197,
+  "modified": "2026-12-16T09:05:32Z",
   "ns": 0,
   "pageid": 136084440,
   "sitelinks": {},
@@ -638247,6 +638428,62 @@
       },
       "hash": "85ad4b1c7348f7a5aac521135040d74e91fb5939",
       "property": "P21",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "cd38b8a88e4d2466d63abf74ceb289ced4544bb1",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000006150455340"
+          },
+          "hash": "c0394828e09f379403e57e50036ff274455f3d11",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ],
+        "P2889": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "L63B-TX2"
+          },
+          "hash": "f68c08072a3994b8543ded4a0833c6e20cd9ed9d",
+          "property": "P2889",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600",
+        "P2889"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
+   "P26": [
+    {
+     "id": "Q142613082$454BC35F-5562-40CA-88AE-28956292D5D3",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142613083",
+        "numeric-id": 142613083
+       }
+      },
+      "hash": "187372fac6d5ad109c1ff9c38159d5e0608c4a2c",
+      "property": "P26",
       "snaktype": "value"
      },
      "rank": "normal",
@@ -638581,8 +638818,8 @@
     "value": "西尔·罗伯特·莫奥内"
    }
   },
-  "lastrevid": 2583273087,
-  "modified": "2026-12-16T02:19:26Z",
+  "lastrevid": 2583422148,
+  "modified": "2026-12-16T08:41:09Z",
   "ns": 0,
   "pageid": 136247446,
   "sitelinks": {},
@@ -638978,6 +639215,23 @@
        ]
       }
      ],
+     "type": "statement"
+    }
+   ],
+   "P13049": [
+    {
+     "id": "Q1466794$844EB2A3-285A-43FF-9145-3BB64D137E47",
+     "mainsnak": {
+      "datatype": "external-id",
+      "datavalue": {
+       "type": "string",
+       "value": "1083273558"
+      },
+      "hash": "9009cb6b4b85a62fb42098e765c1b2764660fb57",
+      "property": "P13049",
+      "snaktype": "value"
+     },
+     "rank": "normal",
      "type": "statement"
     }
    ],
@@ -640450,8 +640704,8 @@
     "value": "丹波康賴"
    }
   },
-  "lastrevid": 2576637508,
-  "modified": "2026-12-01T11:41:27Z",
+  "lastrevid": 2583434735,
+  "modified": "2026-12-16T09:17:45Z",
   "ns": 0,
   "pageid": 1404864,
   "sitelinks": {
@@ -694366,7 +694620,7 @@
    "kn": [
     {
      "language": "kn",
-     "value": "ಸೀತಾ"
+     "value": "ಸೀತಾ, ಜಾನಕಿ"
     }
    ],
    "mag": [
@@ -694537,6 +694791,12 @@
     {
      "language": "ta",
      "value": "சீதா"
+    }
+   ],
+   "tcy": [
+    {
+     "language": "tcy",
+     "value": "ಸೀತಾ, ಜಾನಕಿ"
     }
    ],
    "te": [
@@ -695177,25 +695437,6 @@
    ],
    "P31": [
     {
-     "id": "Q191114$2B314B77-D665-4474-8BDC-F28B82DCF0B5",
-     "mainsnak": {
-      "datatype": "wikibase-item",
-      "datavalue": {
-       "type": "wikibase-entityid",
-       "value": {
-        "entity-type": "item",
-        "id": "Q21070568",
-        "numeric-id": 21070568
-       }
-      },
-      "hash": "53241971c9837a798bb6c42eef425c4b31ec19ed",
-      "property": "P31",
-      "snaktype": "value"
-     },
-     "rank": "normal",
-     "type": "statement"
-    },
-    {
      "id": "Q191114$ecffbb75-45b8-e771-cf21-6b6694a8376e",
      "mainsnak": {
       "datatype": "wikibase-item",
@@ -695653,6 +695894,10 @@
     "language": "ja",
     "value": "叙事詩の『ラーマーヤナ』のヒロイン"
    },
+   "kn": {
+    "language": "kn",
+    "value": "ಹಿಂದೂ ದೇವತೆ; ರಾಮನ ಪತ್ನಿ ಮತ್ತು ಶಾಶ್ವತ ಸಂಗಾತಿ, ಲಕ್ಷ್ಮಿಯ ಅವತಾರ"
+   },
    "ko": {
     "language": "ko",
     "value": "서사시 『라마야나』의 등장 히로인"
@@ -695704,6 +695949,10 @@
    "sl": {
     "language": "sl",
     "value": "hindujska boginja"
+   },
+   "tcy": {
+    "language": "tcy",
+    "value": "ಹಿಂದೂ ದೇವತೆ; ರಾಮನ ಬುಡೆದಿಬುಕ್ಕೊ ಶಾಶ್ವತ ಸಂಗಾತಿ, ಲಕ್ಷ್ಮಿ ಅವತಾರೊ"
    },
    "te": {
     "language": "te",
@@ -696013,8 +696262,8 @@
     "value": "悉多"
    }
   },
-  "lastrevid": 2567575432,
-  "modified": "2026-11-10T13:45:36Z",
+  "lastrevid": 2583397176,
+  "modified": "2026-12-16T07:28:50Z",
   "ns": 0,
   "pageid": 189445,
   "sitelinks": {
