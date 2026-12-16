@@ -361,6 +361,8 @@ for a, f in FS_JUDGED.items():
 # that name a different mother are left apart: Grace Reed, Margaret Ellen Roscoe, Mary Wilding, Ruth Waterhouse; and
 # Hannah Kerfoot's FamilySearch parents (James Kerfoot 1695, Ann Marsden) are not the tree's (Edward Kerfoot c1723).
 FS_READ = {
+    "@I392220908222@": "PJBB-T1X",  # Thomas Brierley Jul 1824 Pleasington - 9 Mar 1852 (created 2026-12-16 as child of William Brierley 9KC4-4C1 and Alice Walmsley; no match)
+    "@I392220908215@": "PJBB-LS4",  # Nancy Brierley 1830 - 1884 (created 2026-12-16 as child of William Brierley 9KC4-4C1 and Alice Walmsley; the one offer, G1DV-3TY, was buried 1850 at Bury)
     "@I392220675329@": "PJBB-LDL",  # Sarah Turner 1829-1895 Wrightington (created 2026-12-16 as child of Thomas Turner PC8H-5JM and Ann Seddon; no match)
     "@I392220675327@": "GBTX-65B",  # John Turner b. 1833 Wrightington (the only one born there that year; m. Dorothy Brack; attached 2026-12-16)
     "@I392220675333@": "PJB1-C6F",  # Ann Turner 1822 Wrightington (created 2026-12-16 as child of Thomas Turner PC8H-5JM and Ann Seddon; the one offer, M4RV-XX9, was an infant b. and d. 1 Oct 1821 at Preston)
