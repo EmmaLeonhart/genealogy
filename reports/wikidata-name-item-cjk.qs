@@ -3,8 +3,6 @@
 # surnames themselves. PURELY ADDITIVE -- a language already holding a label is
 # never written. Readings from build-garborg-day.label_in, the one source.
 
-# Q15297160 JOSEPH -- adding ko (2403 bearer(s))
-Q15297160	Lko	"조세프"
 # Q15897419 pedro -- adding ko (1903 bearer(s))
 Q15897419	Lko	"페드로"
 # Q51885688 Olsdatter -- adding ja, zh, ko (1622 bearer(s))
@@ -209,3 +207,5 @@ Q2588576	Lzh	"沃尔夫"
 Q2588576	Lko	"월프"
 # Q1114146 Clara -- adding ko (410 bearer(s))
 Q1114146	Lko	"크라라"
+# Q18201530 Sofie -- adding ko (408 bearer(s))
+Q18201530	Lko	"소피에"
