@@ -361,6 +361,9 @@ for a, f in FS_JUDGED.items():
 # that name a different mother are left apart: Grace Reed, Margaret Ellen Roscoe, Mary Wilding, Ruth Waterhouse; and
 # Hannah Kerfoot's FamilySearch parents (James Kerfoot 1695, Ann Marsden) are not the tree's (Edward Kerfoot c1723).
 FS_READ = {
+    "@I392220908361@": "LRNQ-TVV",  # Peter Brierley b. 8 Mar 1795 School Lane, d. abt Dec 1859 (found by FamilySearch's Add form; attached to Thomas Brierley M4JD-TMT and Ann Turner, 2026-12-16)
+    "@I392220908356@": "KZ82-35B",  # John Brierley b. 5 May 1802 Walton-le-Dale, same date (under Thomas Brierley 29SH-5H3, a copy of M4JD-TMT; read 2026-12-16)
+    "@I392220908355@": "M4K8-2ZJ",  # Samuel Brierley b. 17 Apr 1804, same date (under Thomas Brierley M4K8-28M; read 2026-12-16)
     "@I392220908206@": "MQ11-TSG",  # Betty Walmsley b. 2 Sep 1798, same date both sides; parents disputed: tree John Walmsley and Ann Marsden, FamilySearch Thomas John Walmsley M42K-NDC and Ann Dewhurst M3DX-5T3 (read 2026-12-16)
     "@I392220676113@": "L4CV-RW3",  # Henry Whittle 1734-1808 (tree 1737), father of Elizabeth Whittle LZ4L-PZL (read 2026-12-16)
     "@I392220676114@": "KK96-6G8",  # Jane Astley 1740-1804 (tree 1744), m. Wrightington 1765 (read 2026-12-16)
