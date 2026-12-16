@@ -361,6 +361,15 @@ for a, f in FS_JUDGED.items():
 # that name a different mother are left apart: Grace Reed, Margaret Ellen Roscoe, Mary Wilding, Ruth Waterhouse; and
 # Hannah Kerfoot's FamilySearch parents (James Kerfoot 1695, Ann Marsden) are not the tree's (Edward Kerfoot c1723).
 FS_READ = {
+    "@I392455794158@": "GS9J-65K",  # Alice Midghall 11 Jul 1891 (FS 1892), child of Richard Midghall LBN9-TR2 and Margaret McKerney L5GJ-TFX (read 2026-12-16)
+    "@I392455794159@": "L5GJ-G3B",  # Ernest Raymond Midghall 1 Jan 1894, child of Richard Midghall LBN9-TR2 and Margaret McKerney L5GJ-TFX (read 2026-12-16)
+    "@I392455794160@": "GHFD-KL9",  # Frederick Midghall 10 Nov 1895 (FS 1896), child of Richard Midghall LBN9-TR2 and Margaret McKerney L5GJ-TFX (read 2026-12-16)
+    "@I392455794162@": "L1TJ-P5Z",  # Hugh Midghall 20 Dec 1898 (FS 1899), child of Richard Midghall LBN9-TR2 and Margaret McKerney L5GJ-TFX (read 2026-12-16)
+    "@I392455794161@": "L1TV-N2T",  # Richard Midghall 7 Apr 1900, child of Richard Midghall LBN9-TR2 and Margaret McKerney L5GJ-TFX (read 2026-12-16)
+    "@I392160444422@": "L1TJ-KRG",  # Margaret Midghall 21 Dec 1901 (FS 1902), child of Richard Midghall LBN9-TR2 and Margaret McKerney L5GJ-TFX (read 2026-12-16)
+    "@I392455795510@": "LBN9-TP4",  # Florence Midghall 12 Jan 1903 (FS 1905), child of Richard Midghall LBN9-TR2 and Margaret McKerney L5GJ-TFX (read 2026-12-16)
+    "@I392320070161@": "GHFD-KKD",  # Marion Christina Midghall 21 Jul 1905, child of Richard Midghall LBN9-TR2 and Margaret McKerney L5GJ-TFX (read 2026-12-16)
+    "@I392160444696@": "LBN9-TR2",  # Richard Midghall 3 Aug 1864-1929 (FS 1872-1929), husband of Margaret McKerney L5GJ-TFX; birth year disputed (read 2026-12-16)
     "@I392220943650@": "GNDZ-MJK",  # Edmund Turner Oct 1863 Samlesbury-19 Apr 1938 (FS 1864-17 Apr 1938 Preston), son of Ann Turner G2QF-HS2 (read 2026-12-16)
     "@I392153194575@": "PJ1S-K7S",  # Mary Farnworth 16 Nov 1885-19 Apr 1886 Preston (created 2026-12-16 as child of Edward Farnworth G3ZW-M58 and Elizabeth G3Z7-YMH; no match)
     "@I392153194571@": "G3ZW-SX9",  # William Farnworth 18 Nov 1889, child of Edward Farnworth G3ZW-M58 and Elizabeth Holden G3Z7-YMH (read 2026-12-16)
