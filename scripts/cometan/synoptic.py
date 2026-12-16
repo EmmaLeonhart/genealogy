@@ -364,6 +364,9 @@ for a, f in FS_JUDGED.items():
 # that name a different mother are left apart: Grace Reed, Margaret Ellen Roscoe, Mary Wilding, Ruth Waterhouse; and
 # Hannah Kerfoot's FamilySearch parents (James Kerfoot 1695, Ann Marsden) are not the tree's (Edward Kerfoot c1723).
 FS_READ = {
+    "@I392221987143@": "G35W-C3V",  # Elizabeth Ann Kellett 27 Oct 1879-2 Apr 1969, wife of John Prescott LD1S-34H (m. 1907 Chorley; read 2026-12-16)
+    "@I392222106886@": "GQMY-MFW",  # Margaret Prescott 28 Aug 1908-2 Feb 1991, child of John Prescott LD1S-34H and Elizabeth Ann Kellett (read 2026-12-16)
+    "@I392221987144@": "GF34-FM3",  # Henry Prescott 3 Oct 1913-6 Mar 1985, child of John Prescott LD1S-34H and Elizabeth Ann Kellett (read 2026-12-16)
     "@I392217261657@": "LD1S-3NR",  # Theresa Prescott 14 Dec 1899-2 Mar 1976 = Teresa Prescott 1899-1976, child of Joseph Prescott LTGH-QG6 (read 2026-12-16)
     "@I392165740309@": "L42C-XLK",  # William Parkinson 11 Nov 1841-23 Nov 1923 Chorley (FS 1840), father of Ellen Parkinson 96DR-SBC (read 2026-12-16)
     "@I392165740313@": "L42C-XL2",  # Rosannah Heald 3 Nov 1842 (FS 1842-1910), mother of Ellen Parkinson 96DR-SBC (m. 17 Apr 1865 Chorley; read 2026-12-16)
