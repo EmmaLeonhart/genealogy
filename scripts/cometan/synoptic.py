@@ -361,6 +361,7 @@ for a, f in FS_JUDGED.items():
 # that name a different mother are left apart: Grace Reed, Margaret Ellen Roscoe, Mary Wilding, Ruth Waterhouse; and
 # Hannah Kerfoot's FamilySearch parents (James Kerfoot 1695, Ann Marsden) are not the tree's (Edward Kerfoot c1723).
 FS_READ = {
+    "@I392221777349@": "GSPK-4NH",  # Alice Longton abt 1877 Wheelton = GSPK-4NH b. 1877 Wheelton; FamilySearch parents James Longton LRZR-82W and Margaret Tinsley K8QZ-M2M, tree mother Margaret Prescott G94S-D19: mother disputed (read 2026-12-16)
     "@I392221011881@": "9H5W-3V5",  # William Henry Hardacre 8 May 1870, child of Richard Hardacre 9H5W-373 (read 2026-12-16)
     "@I392221011882@": "9H5W-Q4D",  # John Thomas Hardacre 4 May 1871, child of Richard Hardacre 9H5W-373 (read 2026-12-16)
     "@I392221011200@": "9H5W-3NB",  # Margaret A Hardacre 1873, child of Richard Hardacre 9H5W-373 (read 2026-12-16)
