@@ -7,8 +7,17 @@ with contextlib.redirect_stdout(buf):
     g = runpy.run_path("scripts/cometan/synoptic.py")
 a2f, a2g, anc, year = g["a2f"], g["a2g"], g["anc"], g["year"]
 A_par, A_ch, A_sp = g["A_par"], g["A_ch"], g["A_sp"]
+# People already decided and left unjoined (a disputed parentage, a parent held for her) are not worked again.
+import re
+decided = set()
+for line in open("reports/cometan/synoptic/familysearch-parent-additions.tsv", encoding="utf-8"):
+    f = line.rstrip("\n").split("\t")
+    if len(f) > 5 and re.match(r"(left apart|not added|not joined)", f[5]):
+        decided |= set(re.findall(r"@I\d+@", f[2]))
 rows = []
 for a in a2g:
+    if a in decided:
+        continue
     if a in a2f:
         continue
     p = anc[a]
