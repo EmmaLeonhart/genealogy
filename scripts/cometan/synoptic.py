@@ -361,6 +361,8 @@ for a, f in FS_JUDGED.items():
 # that name a different mother are left apart: Grace Reed, Margaret Ellen Roscoe, Mary Wilding, Ruth Waterhouse; and
 # Hannah Kerfoot's FamilySearch parents (James Kerfoot 1695, Ann Marsden) are not the tree's (Edward Kerfoot c1723).
 FS_READ = {
+    "@I392153931069@": "L6LK-DRT",  # Thomas Smith Mar 1778-19 Jan 1866 Colne (FS 1782-1862), father of Mary Smith MLGW-8BN; dates differ (read 2026-12-16)
+    "@I392153931081@": "L6LK-69Z",  # Margret "Peggy" Turner Apr 1778-21 Jan 1855 (FS 1780-1830), mother of Mary Smith MLGW-8BN (m. 1799 Colne); death differs by 25 years (read 2026-12-16)
     "@I392220664849@": "27J4-F4T",  # John Hailwood b. 23 Jan 1757, father of Richard Hailwood L237-HD6 (m. 1775; read 2026-12-16)
     "@I392220664850@": "27J4-F4B",  # Elizabeth 1755-1811, mother of Richard Hailwood L237-HD6 (read 2026-12-16)
     "@I392165740392@": "MQZD-D8Q",  # William Stopford 1755, father of Margaret Stopford L237-ZDF (her second parent set on FamilySearch; read 2026-12-16)
