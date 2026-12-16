@@ -352,6 +352,11 @@ for a, f in FS_JUDGED.items():
 # that name a different mother are left apart: Grace Reed, Margaret Ellen Roscoe, Mary Wilding, Ruth Waterhouse; and
 # Hannah Kerfoot's FamilySearch parents (James Kerfoot 1695, Ann Marsden) are not the tree's (Edward Kerfoot c1723).
 FS_READ = {
+    "@I392220661131@": "K88S-82Q",  # William Baldwin, father of Ellen Baldwin KD3V-Y3L (read 2026-12-16; FS b. 1766, Ancestry 1748)
+    "@I392220661133@": "KZ6J-7QP",  # Sally Prince (read 2026-12-16)
+    "@I392220908352@": "M4JD-TMT",  # Thomas Brierley 1753-1820, father of William Brierley 9KC4-4C1 (read 2026-12-16)
+    "@I392199935162@": "M6HY-FFM",  # Edward Serjeant, father of Sarah Sergeant KDQM-THT (attached 2026-12-16)
+    "@I392199935090@": "M6HY-FF6",  # Mary Smith (attached 2026-12-16)
     "@I392391266802@": "PJBT-HVZ",  # George Mason, father of Thomas Waddington Mason MK8S-X2V (created 2026-12-16)
     "@I392308416733@": "PJBT-8TH",  # Stringfellow (1635), father of Thomas Stringfellow L1WD-Z35 (created 2026-12-16)
     "@I392309567861@": "K4PF-SH3",  # James Dobson, father of Elizabeth Dobson L6Y3-Q9Z (attached 2026-12-16)
