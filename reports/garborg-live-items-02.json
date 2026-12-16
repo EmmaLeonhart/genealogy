@@ -932541,6 +932541,84 @@
      },
      "rank": "normal",
      "type": "statement"
+    },
+    {
+     "id": "Q4569362$3EA59D29-4CDC-4CF3-B300-F2015311AC1E",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q10480598",
+        "numeric-id": 10480598
+       }
+      },
+      "hash": "35cd2fcee20d6486d493ef464386f2dbbf39ec13",
+      "property": "P20",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "b9eea5c8d34f80af2949ede2ba9a02388ebc4355",
+       "snaks": {
+        "P248": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q379406",
+            "numeric-id": 379406
+           }
+          },
+          "hash": "80035aecf152addff2b5f7a4157e50c0ee7bc029",
+          "property": "P248",
+          "snaktype": "value"
+         }
+        ],
+        "P3217": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6911"
+          },
+          "hash": "67232d4c52fd32e6c2d09ba9f0f7a1273872cd4c",
+          "property": "P3217",
+          "snaktype": "value"
+         }
+        ],
+        "P813": [
+         {
+          "datatype": "time",
+          "datavalue": {
+           "type": "time",
+           "value": {
+            "after": 0,
+            "before": 0,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+            "precision": 11,
+            "time": "+2026-12-16T00:00:00Z",
+            "timezone": 0
+           }
+          },
+          "hash": "6373dbdcbe4525d2507479ee21cd2bf1b00cebf8",
+          "property": "P813",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P248",
+        "P3217",
+        "P813"
+       ]
+      }
+     ],
+     "type": "statement"
     }
    ],
    "P21": [
@@ -934891,8 +934969,8 @@
     "value": "Mathias Rosenblad"
    }
   },
-  "lastrevid": 2567806121,
-  "modified": "2026-11-11T03:12:29Z",
+  "lastrevid": 2583656388,
+  "modified": "2026-12-16T19:00:05Z",
   "ns": 0,
   "pageid": 4361587,
   "sitelinks": {
@@ -1015903,18 +1015981,35 @@
    ],
    "P1559": [
     {
-     "id": "Q594626$1E01FF6A-EAD5-466A-92F4-BD6BE04C3C93",
+     "id": "Q594626$B34DE05F-FA9F-405D-A10F-167909BB7905",
      "mainsnak": {
       "datatype": "monolingualtext",
       "datavalue": {
        "type": "monolingualtext",
        "value": {
         "language": "ja",
-        "text": "鷹司政通"
+        "text": "鷹司 政通"
        }
       },
-      "hash": "f9887dc931a76479762b7ceb3b1abae41e134b47",
+      "hash": "1c34397058aacda1eee60d798cc4ff04c5199ba2",
       "property": "P1559",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "type": "statement"
+    }
+   ],
+   "P1814": [
+    {
+     "id": "Q594626$12372014-8D39-4CD4-BB56-936F06CF1055",
+     "mainsnak": {
+      "datatype": "string",
+      "datavalue": {
+       "type": "string",
+       "value": "たかつかさ まさみち"
+      },
+      "hash": "752199356f1d94f0ec05c70e737734a0603d435c",
+      "property": "P1814",
       "snaktype": "value"
      },
      "rank": "normal",
@@ -1016949,6 +1017044,27 @@
      "type": "statement"
     }
    ],
+   "P734": [
+    {
+     "id": "Q594626$AFF2F4CC-CF35-4A7B-97C1-7168A0481338",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q110069903",
+        "numeric-id": 110069903
+       }
+      },
+      "hash": "d132a3a9a332576bcd42589f86f4e993a277406c",
+      "property": "P734",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "type": "statement"
+    }
+   ],
    "P735": [
     {
      "id": "Q594626$A18C9DAC-163C-4DB1-A7D8-771EA77671AE",
@@ -1017132,8 +1017248,8 @@
     "value": "鷹司政通"
    }
   },
-  "lastrevid": 2553865484,
-  "modified": "2026-10-06T10:19:29Z",
+  "lastrevid": 2583704764,
+  "modified": "2026-12-16T20:41:06Z",
   "ns": 0,
   "pageid": 559578,
   "sitelinks": {

@@ -783885,6 +783885,108 @@
       }
      ],
      "type": "statement"
+    },
+    {
+     "id": "Q310433$FE9E300F-6512-4D60-B248-D0F2F7B09F55",
+     "mainsnak": {
+      "datatype": "time",
+      "datavalue": {
+       "type": "time",
+       "value": {
+        "after": 0,
+        "before": 0,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985786",
+        "precision": 11,
+        "time": "+1408-10-01T00:00:00Z",
+        "timezone": 0
+       }
+      },
+      "hash": "454dc5fc7b44739c24e4c430e6f5c69d52d58764",
+      "property": "P569",
+      "snaktype": "value"
+     },
+     "qualifiers": {
+      "P7452": [
+       {
+        "datatype": "wikibase-item",
+        "datavalue": {
+         "type": "wikibase-entityid",
+         "value": {
+          "entity-type": "item",
+          "id": "Q98386534",
+          "numeric-id": 98386534
+         }
+        },
+        "hash": "2ac5dea245f7e025415b34879bbe73844a754747",
+        "property": "P7452",
+        "snaktype": "value"
+       }
+      ]
+     },
+     "qualifiers-order": [
+      "P7452"
+     ],
+     "rank": "preferred",
+     "references": [
+      {
+       "hash": "7935ba2ab8b3ad8a468858242b16a6f01a7f7029",
+       "snaks": {
+        "P2180": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "96"
+          },
+          "hash": "f37108113ebf3944e46f6fab9c7b086ef28b3e1c",
+          "property": "P2180",
+          "snaktype": "value"
+         }
+        ],
+        "P248": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q4349956",
+            "numeric-id": 4349956
+           }
+          },
+          "hash": "d70ffa325094b7d0630731b0678702ce4a4cf6a1",
+          "property": "P248",
+          "snaktype": "value"
+         }
+        ],
+        "P813": [
+         {
+          "datatype": "time",
+          "datavalue": {
+           "type": "time",
+           "value": {
+            "after": 0,
+            "before": 0,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+            "precision": 11,
+            "time": "+2026-12-16T00:00:00Z",
+            "timezone": 0
+           }
+          },
+          "hash": "6373dbdcbe4525d2507479ee21cd2bf1b00cebf8",
+          "property": "P813",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P248",
+        "P2180",
+        "P813"
+       ]
+      }
+     ],
+     "type": "statement"
     }
    ],
    "P570": [
@@ -785422,8 +785524,8 @@
     "value": "卡爾八世"
    }
   },
-  "lastrevid": 2576058436,
-  "modified": "2026-11-29T12:46:21Z",
+  "lastrevid": 2583684115,
+  "modified": "2026-12-16T19:56:26Z",
   "ns": 0,
   "pageid": 298688,
   "sitelinks": {
@@ -813388,6 +813490,23 @@
      "type": "statement"
     }
    ],
+   "P6802": [
+    {
+     "id": "Q326817$BAEC0471-BD8F-47CE-B0D5-370BF27E10A3",
+     "mainsnak": {
+      "datatype": "commonsMedia",
+      "datavalue": {
+       "type": "string",
+       "value": "Gustav Düben -Sinfonia a 4 - partie violon (imhs003,001 p01) Uppsala.jpg"
+      },
+      "hash": "4a53f46f631ed59bf0175611e885a95f85021df7",
+      "property": "P6802",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "type": "statement"
+    }
+   ],
    "P6821": [
     {
      "id": "Q326817$94c85658-4113-7418-7fd0-60896cdfb23c",
@@ -814484,8 +814603,8 @@
     "value": "Gustaf Düben den äldre"
    }
   },
-  "lastrevid": 2580587566,
-  "modified": "2026-12-10T16:06:56Z",
+  "lastrevid": 2583575915,
+  "modified": "2026-12-16T15:22:31Z",
   "ns": 0,
   "pageid": 313788,
   "sitelinks": {
@@ -829179,6 +829298,23 @@
      "type": "statement"
     }
    ],
+   "P13049": [
+    {
+     "id": "Q337057$1FF8FFD2-ED5D-4865-9AF9-FD3531BAA6DE",
+     "mainsnak": {
+      "datatype": "external-id",
+      "datavalue": {
+       "type": "string",
+       "value": "119096986"
+      },
+      "hash": "a7a0ce1bc49734eb0aabace078453e45d93ba9c5",
+      "property": "P13049",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "type": "statement"
+    }
+   ],
    "P1343": [
     {
      "id": "Q337057$6EA7342C-83EA-4C81-B4BD-FCF45137F7E0",
@@ -832440,8 +832576,8 @@
     "value": "路易一世"
    }
   },
-  "lastrevid": 2558706733,
-  "modified": "2026-10-19T08:00:49Z",
+  "lastrevid": 2583479736,
+  "modified": "2026-12-16T11:10:44Z",
   "ns": 0,
   "pageid": 323008,
   "sitelinks": {

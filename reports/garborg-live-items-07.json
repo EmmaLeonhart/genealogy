@@ -35350,6 +35350,10 @@
     {
      "language": "da",
      "value": "Judas Makkabæus"
+    },
+    {
+     "language": "da",
+     "value": "Judas Makkabi"
     }
    ],
    "de": [
@@ -40361,8 +40365,8 @@
     "value": "猶大·馬加比"
    }
   },
-  "lastrevid": 2580448341,
-  "modified": "2026-12-10T09:25:49Z",
+  "lastrevid": 2583684514,
+  "modified": "2026-12-16T19:56:53Z",
   "ns": 0,
   "pageid": 114187,
   "sitelinks": {
@@ -91080,6 +91084,23 @@
      "type": "statement"
     }
    ],
+   "P13049": [
+    {
+     "id": "Q137639$C54EA103-08C2-409B-8909-F04B418DBDA5",
+     "mainsnak": {
+      "datatype": "external-id",
+      "datavalue": {
+       "type": "string",
+       "value": "140824758"
+      },
+      "hash": "f119c9e44d5160e9db4134a6456eed7d94b22cc9",
+      "property": "P13049",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "type": "statement"
+    }
+   ],
    "P1343": [
     {
      "id": "Q137639$09ED92CC-1F3E-4198-995A-73C49455F1D4",
@@ -92974,8 +92995,8 @@
     "value": "威廉四世"
    }
   },
-  "lastrevid": 2569847351,
-  "modified": "2026-11-15T15:40:41Z",
+  "lastrevid": 2583580044,
+  "modified": "2026-12-16T15:33:01Z",
   "ns": 0,
   "pageid": 139377,
   "sitelinks": {
@@ -662445,6 +662466,86 @@
      "type": "statement"
     }
    ],
+   "P19": [
+    {
+     "id": "Q168647$48AFD0C8-90A1-47B0-B2BB-A9FE4F8F7F8C",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q487522",
+        "numeric-id": 487522
+       }
+      },
+      "hash": "16409e67c1135b60c0bd38f1ea1b8232a6a779fe",
+      "property": "P19",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "b1827bea9fc1c4adee1fccf952cd88b827863ed3",
+       "snaks": {
+        "P248": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q18029622",
+            "numeric-id": 18029622
+           }
+          },
+          "hash": "3c979eda03c2f7d2774921aec8cf62409e72081e",
+          "property": "P248",
+          "snaktype": "value"
+         }
+        ],
+        "P7842": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "8070"
+          },
+          "hash": "a1b7c2c4953224b4001b4d51bcb82fd0634c8670",
+          "property": "P7842",
+          "snaktype": "value"
+         }
+        ],
+        "P813": [
+         {
+          "datatype": "time",
+          "datavalue": {
+           "type": "time",
+           "value": {
+            "after": 0,
+            "before": 0,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+            "precision": 11,
+            "time": "+2026-12-16T00:00:00Z",
+            "timezone": 0
+           }
+          },
+          "hash": "6373dbdcbe4525d2507479ee21cd2bf1b00cebf8",
+          "property": "P813",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P248",
+        "P7842",
+        "P813"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
    "P20": [
     {
      "id": "q168647$B02BB2B5-ED84-4E4B-9EB6-714E5307F088",
@@ -664652,6 +664753,63 @@
         "P7902",
         "P813"
        ]
+      },
+      {
+       "hash": "b1827bea9fc1c4adee1fccf952cd88b827863ed3",
+       "snaks": {
+        "P248": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q18029622",
+            "numeric-id": 18029622
+           }
+          },
+          "hash": "3c979eda03c2f7d2774921aec8cf62409e72081e",
+          "property": "P248",
+          "snaktype": "value"
+         }
+        ],
+        "P7842": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "8070"
+          },
+          "hash": "a1b7c2c4953224b4001b4d51bcb82fd0634c8670",
+          "property": "P7842",
+          "snaktype": "value"
+         }
+        ],
+        "P813": [
+         {
+          "datatype": "time",
+          "datavalue": {
+           "type": "time",
+           "value": {
+            "after": 0,
+            "before": 0,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+            "precision": 11,
+            "time": "+2026-12-16T00:00:00Z",
+            "timezone": 0
+           }
+          },
+          "hash": "6373dbdcbe4525d2507479ee21cd2bf1b00cebf8",
+          "property": "P813",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P248",
+        "P7842",
+        "P813"
+       ]
       }
      ],
      "type": "statement"
@@ -665369,8 +665527,8 @@
     "value": "亨利二世 (奧地利)"
    }
   },
-  "lastrevid": 2573941022,
-  "modified": "2026-11-23T05:31:59Z",
+  "lastrevid": 2583501975,
+  "modified": "2026-12-16T12:01:08Z",
   "ns": 0,
   "pageid": 169117,
   "sitelinks": {
@@ -771936,8 +772094,8 @@
     "value": "候昆四世"
    }
   },
-  "lastrevid": 2577644855,
-  "modified": "2026-12-04T08:00:50Z",
+  "lastrevid": 2583547660,
+  "modified": "2026-12-16T13:53:30Z",
   "ns": 0,
   "pageid": 303762,
   "sitelinks": {
@@ -772169,6 +772327,11 @@
     "badges": [],
     "site": "ukwiki",
     "title": "Гокон IV (король Норвегії)"
+   },
+   "urwiki": {
+    "badges": [],
+    "site": "urwiki",
+    "title": "ہاکون چہارم"
    },
    "zhwiki": {
     "badges": [],
