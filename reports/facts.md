@@ -4,7 +4,7 @@ Plan items 3 and 4. Occupation is string work, and so are birthplace,
 birth date, death date, death place, burial date and burial place.
 
 One row per person in `reports/derived-facts.csv` — **42,419 people**, 
-of whom 2,747 carry a Wikidata item.
+of whom 2,749 carry a Wikidata item.
 
 ## What is actually present
 
