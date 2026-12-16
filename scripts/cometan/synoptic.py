@@ -361,6 +361,7 @@ for a, f in FS_JUDGED.items():
 # that name a different mother are left apart: Grace Reed, Margaret Ellen Roscoe, Mary Wilding, Ruth Waterhouse; and
 # Hannah Kerfoot's FamilySearch parents (James Kerfoot 1695, Ann Marsden) are not the tree's (Edward Kerfoot c1723).
 FS_READ = {
+    "@I392220676717@": "LHTZ-QYG",  # William Berry 1844 Billinge-Mar 1879 = William Berry 1847 Bickerstaffe (no death on FS); the only William of Henry Berry LZ4L-PPV and Jane Stringfellow on both sides; birth year disputed (read 2026-12-16)
     "@I392220489237@": "K85B-6FT",  # William Parkinson 1823, child of Mathew Parkinson L6LK-D6C and Mary Smith MLGW-8BN (read 2026-12-16)
     "@I392220489241@": "L6LR-F3G",  # James Parkinson 1829-Apr 1910, child of Mathew Parkinson L6LK-D6C (FS 1829-1910; read 2026-12-16)
     "@I392220489243@": "L6LR-FWC",  # Joseph Parkinson 1834 (FS 1835), child of Mathew Parkinson L6LK-D6C (read 2026-12-16)
