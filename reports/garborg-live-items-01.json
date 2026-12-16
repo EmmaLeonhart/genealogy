@@ -668842,6 +668842,49 @@
      "type": "statement"
     }
    ],
+   "P26": [
+    {
+     "id": "Q142594129$C7D997BF-C379-42CC-AD1E-A795F64F2C2C",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142619069",
+        "numeric-id": 142619069
+       }
+      },
+      "hash": "5027c6bd7a5a3a1268d0426139806d43eea2a248",
+      "property": "P26",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "eecc66d67bb15c670da0984099c1ed044fb13c72",
+       "snaks": {
+        "P2889": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "GC6G-T8R"
+          },
+          "hash": "e1616cfb4a9b6250a90db48000d614ceb0339fb2",
+          "property": "P2889",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2889"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
    "P2600": [
     {
      "id": "Q142594129$BA82433D-A204-4960-9995-44CD05E46A2A",
@@ -669122,8 +669165,8 @@
     "value": "爱丽丝·哈尔达克雷"
    }
   },
-  "lastrevid": 2583273894,
-  "modified": "2026-12-16T02:20:35Z",
+  "lastrevid": 2583428507,
+  "modified": "2026-12-16T09:00:39Z",
   "ns": 0,
   "pageid": 136228150,
   "sitelinks": {},
@@ -669183,6 +669226,82 @@
        "snaks-order": [
         "P2600",
         "P2889"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
+   "P26": [
+    {
+     "id": "Q142613073$86AFC52D-FBC6-48E4-A81D-1A17B45DBF61",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142613033",
+        "numeric-id": 142613033
+       }
+      },
+      "hash": "616641352b642e7cb83fb53387d14def2d23a826",
+      "property": "P26",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "d612ceb032f1e6983c81f92ccf27991f08d2308d",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000148793289849"
+          },
+          "hash": "e9cc0cb6124186da8c1f2931b301789fefa76f8d",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ],
+        "P2889": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "LY3M-NWH"
+          },
+          "hash": "a51d617923be01a3ee62879838743c86534d6d9f",
+          "property": "P2889",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600",
+        "P2889"
+       ]
+      },
+      {
+       "hash": "bf33e2b5120e3cf75517cc9dbc16c7fe99aa85ad",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000148793289823"
+          },
+          "hash": "6258d6591635d71602d5b5c4bfc76047ce175707",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600"
        ]
       }
      ],
@@ -669482,8 +669601,8 @@
     "value": "艾伦·布里埃尔莱伊"
    }
   },
-  "lastrevid": 2583272975,
-  "modified": "2026-12-16T02:19:18Z",
+  "lastrevid": 2583432141,
+  "modified": "2026-12-16T09:10:42Z",
   "ns": 0,
   "pageid": 136247437,
   "sitelinks": {},

@@ -644338,7 +644338,14 @@
   "type": "item"
  },
  "Q142385000": {
-  "aliases": {},
+  "aliases": {
+   "mul": [
+    {
+     "language": "mul",
+     "value": "Ellen Tootell"
+    }
+   ]
+  },
   "claims": {
    "P21": [
     {
@@ -644787,8 +644794,8 @@
     "value": "艾伦·托奥特莱"
    }
   },
-  "lastrevid": 2583270881,
-  "modified": "2026-12-16T02:15:13Z",
+  "lastrevid": 2583433315,
+  "modified": "2026-12-16T09:13:49Z",
   "ns": 0,
   "pageid": 136019028,
   "sitelinks": {},
@@ -644847,6 +644854,49 @@
        },
        "snaks-order": [
         "P2600",
+        "P2889"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
+   "P22": [
+    {
+     "id": "Q142386040$F9B11AC4-FE16-49BA-9C56-145F9D5F6FD4",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142619156",
+        "numeric-id": 142619156
+       }
+      },
+      "hash": "f0cc99950002a91892f06f9046c0d82b7aec466c",
+      "property": "P22",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "08e21e3a541bf7395ee36b2a0c6fcd1bfa97a7f1",
+       "snaks": {
+        "P2889": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "P4WD-19B"
+          },
+          "hash": "844a382f5584d89a1023a0ff7416573d07476311",
+          "property": "P2889",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
         "P2889"
        ]
       }
@@ -645217,8 +645267,8 @@
     "value": "安·基尔克哈姆"
    }
   },
-  "lastrevid": 2583273672,
-  "modified": "2026-12-16T02:20:15Z",
+  "lastrevid": 2583429297,
+  "modified": "2026-12-16T09:02:50Z",
   "ns": 0,
   "pageid": 136020366,
   "sitelinks": {},
@@ -645576,6 +645626,92 @@
        },
        "snaks-order": [
         "P2600",
+        "P2889"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
+   "P22": [
+    {
+     "id": "Q142391976$9320BEF0-45D4-4710-9584-4723F5E6F967",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142619135",
+        "numeric-id": 142619135
+       }
+      },
+      "hash": "02641a8316e74847ae3230c584155a321c09daac",
+      "property": "P22",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "a80703a52ad2639fe1905fb31314fada9e787cc8",
+       "snaks": {
+        "P2889": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "P64Q-TGD"
+          },
+          "hash": "9552fa8e08f71f1ca37f97e51da7495162fcd777",
+          "property": "P2889",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2889"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
+   "P25": [
+    {
+     "id": "Q142391976$899819DD-E528-4B28-AD3B-8E5593E7950E",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142618963",
+        "numeric-id": 142618963
+       }
+      },
+      "hash": "45f404d9731f1c413be1c0d16bd078ea140cd450",
+      "property": "P25",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "38c7050d669fb8bd9ad95ae497ef36ddeefcfdcb",
+       "snaks": {
+        "P2889": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "P647-PDG"
+          },
+          "hash": "b7d5aede407b6310f7a394ba073b6b10cdab7526",
+          "property": "P2889",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
         "P2889"
        ]
       }
@@ -646100,8 +646236,8 @@
     "value": "爱丽丝·皮尔金顿·奥尔·哈伊托尔恩"
    }
   },
-  "lastrevid": 2583262441,
-  "modified": "2026-12-16T01:55:42Z",
+  "lastrevid": 2583429080,
+  "modified": "2026-12-16T09:02:13Z",
   "ns": 0,
   "pageid": 136026232,
   "sitelinks": {},
@@ -667136,6 +667272,23 @@
      "type": "statement"
     }
    ],
+   "P13049": [
+    {
+     "id": "Q16649224$635E1CB9-8826-4BD2-BAEB-1FFF90907744",
+     "mainsnak": {
+      "datatype": "external-id",
+      "datavalue": {
+       "type": "string",
+       "value": "1058117769"
+      },
+      "hash": "1a5826acad0b49650b0299380335e273a270c736",
+      "property": "P13049",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "type": "statement"
+    }
+   ],
    "P1343": [
     {
      "id": "Q16649224$FE967ACB-8356-4DF8-A90B-37A52F461357",
@@ -668955,8 +669108,8 @@
     "value": "Gottfrid Fineman"
    }
   },
-  "lastrevid": 2558931346,
-  "modified": "2026-10-19T21:30:58Z",
+  "lastrevid": 2583424309,
+  "modified": "2026-12-16T08:47:37Z",
   "ns": 0,
   "pageid": 18256269,
   "sitelinks": {

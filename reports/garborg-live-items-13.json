@@ -690605,6 +690605,49 @@
      "type": "statement"
     }
    ],
+   "P25": [
+    {
+     "id": "Q142613021$A17B3C13-59D0-4EB9-BBED-D07F8C373D0E",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142594121",
+        "numeric-id": 142594121
+       }
+      },
+      "hash": "e0b75ffe3c3d41740b688326c3b5e8a6c4ad09c5",
+      "property": "P25",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "f82f45b0ffdd62c9a6726f3f7241e4dd08996fb5",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000148776619020"
+          },
+          "hash": "5d7a0ca1ae1298e6254577d3daa77e911f54129e",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
    "P2600": [
     {
      "id": "Q142613021$E1F66AAD-DC91-4AA0-9C63-3DE244124166",
@@ -690842,8 +690885,8 @@
     "value": "约翰·托马斯·哈尔达克雷"
    }
   },
-  "lastrevid": 2583272533,
-  "modified": "2026-12-16T02:18:35Z",
+  "lastrevid": 2583431917,
+  "modified": "2026-12-16T09:10:07Z",
   "ns": 0,
   "pageid": 136247386,
   "sitelinks": {},

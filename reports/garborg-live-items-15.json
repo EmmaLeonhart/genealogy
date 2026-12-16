@@ -650730,6 +650730,49 @@
      "type": "statement"
     }
    ],
+   "P26": [
+    {
+     "id": "Q142555535$5AFEFB0A-7C75-4573-AA86-D05BD8B65921",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142619177",
+        "numeric-id": 142619177
+       }
+      },
+      "hash": "7e783305de4489e8cc36d3153622153cc2465094",
+      "property": "P26",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "1c6bbb4145e21328f272864f1abad1e813074374",
+       "snaks": {
+        "P2889": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "G38B-FMC"
+          },
+          "hash": "bd615abf99f4f296f798845444a3f3c8c5c78934",
+          "property": "P2889",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2889"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
    "P2600": [
     {
      "id": "Q142555535$9C4D3232-5017-4176-9C36-2458F7FA8834",
@@ -650967,8 +651010,8 @@
     "value": "蒂莫西·萨尔金松"
    }
   },
-  "lastrevid": 2583266929,
-  "modified": "2026-12-16T02:04:46Z",
+  "lastrevid": 2583429518,
+  "modified": "2026-12-16T09:03:27Z",
   "ns": 0,
   "pageid": 136189709,
   "sitelinks": {},
@@ -652115,6 +652158,47 @@
       }
      ],
      "type": "statement"
+    },
+    {
+     "id": "Q142594111$5D602B07-806F-4BC2-B8A1-E912DC3C0E55",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142619042",
+        "numeric-id": 142619042
+       }
+      },
+      "hash": "707ea6adfb13cb8c22bd34d7e3538920d20988f2",
+      "property": "P40",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "2cf61eceec647d131ed502255b52c6ebbf0d8fc3",
+       "snaks": {
+        "P2889": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "P7SF-W8S"
+          },
+          "hash": "f0f947ed5b242ee15664230a281161dbfe90b171",
+          "property": "P2889",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2889"
+       ]
+      }
+     ],
+     "type": "statement"
     }
    ],
    "P569": [
@@ -652265,8 +652349,8 @@
     "value": "弗雷德里克·泰勒"
    }
   },
-  "lastrevid": 2583271791,
-  "modified": "2026-12-16T02:17:26Z",
+  "lastrevid": 2583428099,
+  "modified": "2026-12-16T08:59:26Z",
   "ns": 0,
   "pageid": 136228134,
   "sitelinks": {},
