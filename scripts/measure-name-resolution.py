@@ -76,6 +76,27 @@ def main() -> int:
                 given.add(row["qid"])
             if row["as_family_name"] == "yes":
                 family.add(row["qid"])
+    # ⛔ An item's own P31 decides its kind, not what people point at it with (2026-12-15).
+    # wd:Q15297160 "Joseph" is a family name (P31 Q101352); 95 people carried it as P735 by
+    # mistake, so it sat in `given`, was the only "joseph" there, and the plan linked the given
+    # name Joseph (2,403 bearers) to it -- which then went out on new items. Seventeen plan rows
+    # had this fault (reports/joseph-fix/plan-wrong-kind-2026-12-15.csv), Elisabeth and Warren
+    # among them. So an item the store knows is dropped from a role its P31 does not have.
+    store = REPO_ROOT / "out" / "wikidata" / "name-items-in-store.tsv.gz"
+    if store.exists():
+        import gzip
+        store_kinds: dict[str, set[str]] = {}
+        with gzip.open(store, "rt", encoding="utf-8") as fh:
+            next(fh, None)
+            for line in fh:
+                parts = line.rstrip("\n").split("\t")
+                if len(parts) == 4:
+                    store_kinds[parts[0]] = set(parts[1].split("|"))
+        given = {q for q in given if q not in store_kinds or "given" in store_kinds[q]}
+        family = {q for q in family if q not in store_kinds or "family" in store_kinds[q]}
+    else:
+        print(f"WARNING: {store.name} missing -- name items cannot be checked against their P31",
+              file=sys.stderr)
     print(f"{len(given):,} given-name items, {len(family):,} family-name items", flush=True)
 
     labels: dict[str, str] = {}
