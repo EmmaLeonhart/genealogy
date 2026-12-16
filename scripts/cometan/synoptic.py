@@ -349,8 +349,39 @@ for a, f in FS_JUDGED.items():
 # Read on FamilySearch, 2026-12-15: the joined child's own page names this parent, whom the exports did not have
 # (reports/cometan/synoptic/familysearch-parent-reads.tsv); each judged the same person as the tree's (married name
 # against maiden name, a spelling, unnamed against named; the Dickinsons' surnames are swapped on FamilySearch). Four
-# that name a different mother are left apart: Grace Reed, Margaret Ellen Roscoe, Mary Wilding, Ruth Waterhouse.
+# that name a different mother are left apart: Grace Reed, Margaret Ellen Roscoe, Mary Wilding, Ruth Waterhouse; and
+# Hannah Kerfoot's FamilySearch parents (James Kerfoot 1695, Ann Marsden) are not the tree's (Edward Kerfoot c1723).
 FS_READ = {
+    "@I392316280721@": "KCJ7-KY2",  # Nicholas Rigby, father of Alice Rigby K67V-8XX (attached on FamilySearch 2026-12-15)
+    "@I392316280723@": "K8SW-BY3",  # Catherine Smith, Nicholas's wife on FamilySearch
+    "@I392358447973@": "PJB5-1G6",  # William Tootell, father of Alice Tootell GGLY-L8L (created on FamilySearch 2026-12-15)
+    "@I392358447975@": "PJB5-C8G",  # Ellen, his wife (created 2026-12-15)
+    "@I392165747973@": "M6C8-67R",  # John Osliff, father of Allan Osliff 991W-B2X (attached 2026-12-15)
+    "@I392165747987@": "M6C8-6W4",  # Jane Edmundson (attached 2026-12-15)
+    "@I392150452432@": "LT94-B4C",  # Thomas Kirkham = Thomas Kirkham 1779, father of Ann Kirkham L1PB-3MR (re-read)
+    "@I392217635967@": "LT94-YVB",  # Jane Yates = Jane 1788, mother of Ann Kirkham L1PB-3MR (re-read)
+    "@I392220652207@": "K8HQ-75T",  # Thomas Smith = Thomas Smith 1840, father of Barbara Smith GC63-47Z (re-read)
+    "@I392220652208@": "KCDL-V5X",  # Ellen Smith = Ellen Ashworth 1843, mother of Barbara Smith GC63-47Z (re-read)
+    "@I392312247963@": "M41W-3W3",  # Henry Tattersall = Henry Tattersall 1785, father of Eleanor Tattersall LH58-6QY (re-read)
+    "@I392312247964@": "LH58-6W7",  # Alice = Alice Woodruff 1785, mother of Eleanor Tattersall LH58-6QY (re-read)
+    "@I392261354437@": "GV4W-8MM",  # William Moulding = William Moulding 1784, father of Grace Moulding L2P1-BCY (re-read)
+    "@I392261354457@": "MH4R-RZN",  # Ellen Moss = Ellen Moss 1786, mother of Grace Moulding L2P1-BCY (re-read)
+    "@I392308541636@": "LWCD-7KD",  # Thomas Robinson = Thomas Robinson 1805, father of Hugh Robinson L5X5-LY5 (re-read)
+    "@I392308541637@": "LCX8-4H2",  # Mary Riding = Mary Riding 1806, mother of Hugh Robinson L5X5-LY5 (re-read)
+    "@I392239901536@": "LV68-YTD",  # James Massam = James Massam 1850, father of James Massam LV68-198 (re-read)
+    "@I392239901644@": "2CNB-S7Q",  # Elizabeth Barton = Elizabeth Barton 1858, mother of James Massam LV68-198 (re-read)
+    "@I392426324301@": "KCQJ-243",  # Adam Howarth = Adam Howarth 1809, father of Jane Howarth LX71-PYR (re-read)
+    "@I392426324321@": "KHBW-4YF",  # Alice Caldwell = Alice Caldwell 1811, mother of Jane Howarth LX71-PYR (re-read)
+    "@I392295275708@": "K8SQ-HC4",  # Thomas Bamber = Thomas Bamber 1820, father of Mark Ambrose Bamber LKRG-F5Q (re-read)
+    "@I392295275709@": "LKRG-8F6",  # Ann Holmes = Ann Holmes 1822, mother of Mark Ambrose Bamber LKRG-F5Q (re-read)
+    "@I392244696578@": "PJ75-Y1J",  # George Woodcock = George Woodcock 1829, father of Mary Alice Woodcock GMGB-B2W (re-read)
+    "@I392244696590@": "GMG1-ZM4",  # Margaret Trafford = Margaret Trafford 1832, mother of Mary Alice Woodcock GMGB-B2W (re-read)
+    "@I392257232339@": "PSCX-TGZ",  # John Baldwin = John Baldwin 1809, father of Mary Baldwin GK1G-KXX (re-read)
+    "@I392257232340@": "PSC6-1R7",  # Betty Baldwin = Elizabeth Worden 1813, mother of Mary Baldwin GK1G-KXX (re-read)
+    "@I392291592458@": "KZR8-524",  # John Brierley = John Brierley 1759, father of Matthew Brierley LRNQ-PR4 (re-read)
+    "@I392291592459@": "KDQ3-2R2",  # Elizabeth Parkinson = Elizabeth Parkinson 1763, mother of Matthew Brierley LRNQ-PR4 (re-read)
+    "@I392290630044@": "L2JR-56V",  # William Draper = William Draper 1797, father of William Draper LT8Z-5VX (re-read)
+    "@I392290630300@": "M4BQ-DFH",  # Jane Draper = Jenny Draper 1795, mother of William Draper LT8Z-5VX (re-read)
     "@I392256807994@": "LFZD-29X",  # John Gardner = John Gardner 1851, father of Agnes Gardner G8QV-19N
     "@I392256807997@": "G8QV-Y2Z",  # Elizabeth Gardner = Elizabeth Seed 1854, mother of Agnes Gardner G8QV-19N
     "@I392295270161@": "M4F1-CQ6",  # James Dickinson = James Yates 1818, father of Alice Jane Dickinson LDHS-WF1
