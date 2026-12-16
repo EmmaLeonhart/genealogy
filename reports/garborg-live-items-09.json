@@ -621211,6 +621211,49 @@
      "type": "statement"
     }
    ],
+   "P26": [
+    {
+     "id": "Q142594121$A771D6A6-0E45-4D65-8C8D-385B2E7EDC67",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142594116",
+        "numeric-id": 142594116
+       }
+      },
+      "hash": "7ca10571d5b0a03123657566c76cef7e9f3e37f9",
+      "property": "P26",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "ae7e1b6b7fe9c79dc7fcf9098c49088b94e4fd60",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000148776618837"
+          },
+          "hash": "f3ae6a46b1c13424952dad2747347bdb94800247",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
    "P2600": [
     {
      "id": "Q142594121$398C66B6-3DE1-4E60-B48A-001AA6743B4F",
@@ -621504,8 +621547,8 @@
     "value": "爱丽丝·沃奥德鲁夫"
    }
   },
-  "lastrevid": 2582956810,
-  "modified": "2026-12-15T10:51:56Z",
+  "lastrevid": 2583167443,
+  "modified": "2026-12-15T19:37:48Z",
   "ns": 0,
   "pageid": 136228144,
   "sitelinks": {},
@@ -922434,6 +922477,63 @@
         "P13226",
         "P813"
        ]
+      },
+      {
+       "hash": "c66d2a0bf9337374629bc6f1c154447c9221d6d9",
+       "snaks": {
+        "P248": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q1868372",
+            "numeric-id": 1868372
+           }
+          },
+          "hash": "7772e7098fd6c4840bf66c9e92d202d49298e6f4",
+          "property": "P248",
+          "snaktype": "value"
+         }
+        ],
+        "P651": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "34917615"
+          },
+          "hash": "4b859afeb936bb5a8635f83f66162acb816427f5",
+          "property": "P651",
+          "snaktype": "value"
+         }
+        ],
+        "P813": [
+         {
+          "datatype": "time",
+          "datavalue": {
+           "type": "time",
+           "value": {
+            "after": 0,
+            "before": 0,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+            "precision": 11,
+            "time": "+2026-12-15T00:00:00Z",
+            "timezone": 0
+           }
+          },
+          "hash": "7c9ed664712a73b740f20b4238543e75bbc4ec21",
+          "property": "P813",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P248",
+        "P651",
+        "P813"
+       ]
       }
      ],
      "type": "statement"
@@ -922539,6 +922639,63 @@
        "snaks-order": [
         "P248",
         "P13226",
+        "P813"
+       ]
+      },
+      {
+       "hash": "c66d2a0bf9337374629bc6f1c154447c9221d6d9",
+       "snaks": {
+        "P248": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q1868372",
+            "numeric-id": 1868372
+           }
+          },
+          "hash": "7772e7098fd6c4840bf66c9e92d202d49298e6f4",
+          "property": "P248",
+          "snaktype": "value"
+         }
+        ],
+        "P651": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "34917615"
+          },
+          "hash": "4b859afeb936bb5a8635f83f66162acb816427f5",
+          "property": "P651",
+          "snaktype": "value"
+         }
+        ],
+        "P813": [
+         {
+          "datatype": "time",
+          "datavalue": {
+           "type": "time",
+           "value": {
+            "after": 0,
+            "before": 0,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+            "precision": 11,
+            "time": "+2026-12-15T00:00:00Z",
+            "timezone": 0
+           }
+          },
+          "hash": "7c9ed664712a73b740f20b4238543e75bbc4ec21",
+          "property": "P813",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P248",
+        "P651",
         "P813"
        ]
       }
@@ -923032,8 +923189,8 @@
     "value": "亨德里克二世"
    }
   },
-  "lastrevid": 2578473429,
-  "modified": "2026-12-06T06:12:44Z",
+  "lastrevid": 2583104272,
+  "modified": "2026-12-15T16:45:54Z",
   "ns": 0,
   "pageid": 502152,
   "sitelinks": {

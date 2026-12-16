@@ -647272,11 +647272,11 @@
        "type": "wikibase-entityid",
        "value": {
         "entity-type": "item",
-        "id": "Q142392404",
-        "numeric-id": 142392404
+        "id": "Q142392382",
+        "numeric-id": 142392382
        }
       },
-      "hash": "43790682eb25402926baa5e2b38ffde5a602bccc",
+      "hash": "1649bfc98f874a655746d35a94ac183df58f8726",
       "property": "P26",
       "snaktype": "value"
      },
@@ -647503,11 +647503,11 @@
        "type": "wikibase-entityid",
        "value": {
         "entity-type": "item",
-        "id": "Q142392422",
-        "numeric-id": 142392422
+        "id": "Q142392387",
+        "numeric-id": 142392387
        }
       },
-      "hash": "a25326ae6f7fdbba010d7fb0561191d1bf91e94c",
+      "hash": "38472f4c96e92227d73142e487537ffe726b68fe",
       "property": "P3373",
       "snaktype": "value"
      },
@@ -647587,11 +647587,11 @@
        "type": "wikibase-entityid",
        "value": {
         "entity-type": "item",
-        "id": "Q142391988",
-        "numeric-id": 142391988
+        "id": "Q142094657",
+        "numeric-id": 142094657
        }
       },
-      "hash": "77e560de3d168f8e8a2234c396652fcfbafeb2a5",
+      "hash": "857673719e85d45bff11e73b7ccd902368cc7335",
       "property": "P40",
       "snaktype": "value"
      },
@@ -647628,11 +647628,11 @@
        "type": "wikibase-entityid",
        "value": {
         "entity-type": "item",
-        "id": "Q142392395",
-        "numeric-id": 142392395
+        "id": "Q142392381",
+        "numeric-id": 142392381
        }
       },
-      "hash": "732dd88b5f9e8a4f1073473aaf6d7015135ae7a8",
+      "hash": "65ac66d5c4b6a4680302b7b8a18d78091643046b",
       "property": "P40",
       "snaktype": "value"
      },
@@ -647983,8 +647983,8 @@
     "value": "珍妮特·路易丝·科温塞尔"
    }
   },
-  "lastrevid": 2579967720,
-  "modified": "2026-12-09T12:22:03Z",
+  "lastrevid": 2583103096,
+  "modified": "2026-12-15T16:44:11Z",
   "ns": 0,
   "pageid": 136020389,
   "sitelinks": {},
@@ -650855,6 +650855,41 @@
       "snaktype": "value"
      },
      "rank": "normal",
+     "references": [
+      {
+       "hash": "f9a44075069b8799b206559d4d9bdd4b89289063",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000135524989003"
+          },
+          "hash": "48885b007c3769cb43146314940ed20dd8236645",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ],
+        "P2889": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "GC6R-KR7"
+          },
+          "hash": "173fdaabf2d12f47273a33190a6e3574bd7580a3",
+          "property": "P2889",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600",
+        "P2889"
+       ]
+      }
+     ],
      "type": "statement"
     }
    ],
@@ -651138,8 +651173,8 @@
     "value": "玛格丽特·玛丽·哈尔达克雷"
    }
   },
-  "lastrevid": 2582956442,
-  "modified": "2026-12-15T10:50:37Z",
+  "lastrevid": 2583160654,
+  "modified": "2026-12-15T19:14:57Z",
   "ns": 0,
   "pageid": 136201514,
   "sitelinks": {},
@@ -651202,6 +651237,48 @@
        ]
       }
      ],
+     "type": "statement"
+    }
+   ],
+   "P22": [
+    {
+     "id": "Q142594111$644B2D03-2709-43F2-A3DB-C7D6FBDEA96D",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142607029",
+        "numeric-id": 142607029
+       }
+      },
+      "hash": "5bbae40b367090698036a8fd8dafe6424ba5c76b",
+      "property": "P22",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "type": "statement"
+    }
+   ],
+   "P25": [
+    {
+     "id": "Q142594111$437CD99B-F975-4F1E-802A-9D85D7D90A49",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142607044",
+        "numeric-id": 142607044
+       }
+      },
+      "hash": "fdb8d6ffefd0819cdea7e87e27334050816a3b79",
+      "property": "P25",
+      "snaktype": "value"
+     },
+     "rank": "normal",
      "type": "statement"
     }
    ],
@@ -651498,8 +651575,8 @@
     "value": "弗雷德里克·泰勒"
    }
   },
-  "lastrevid": 2582956685,
-  "modified": "2026-12-15T10:51:32Z",
+  "lastrevid": 2583162669,
+  "modified": "2026-12-15T19:21:20Z",
   "ns": 0,
   "pageid": 136228134,
   "sitelinks": {},
@@ -659174,8 +659251,8 @@
     "value": "洛泰爾一世"
    }
   },
-  "lastrevid": 2576712022,
-  "modified": "2026-12-01T16:32:53Z",
+  "lastrevid": 2583076258,
+  "modified": "2026-12-15T15:41:33Z",
   "ns": 0,
   "pageid": 152183,
   "sitelinks": {
@@ -659352,6 +659429,11 @@
    "itwiki": {
     "badges": [],
     "site": "itwiki",
+    "title": "Lotario I"
+   },
+   "itwikiquote": {
+    "badges": [],
+    "site": "itwikiquote",
     "title": "Lotario I"
    },
    "jawiki": {
@@ -664846,11 +664928,11 @@
        "type": "wikibase-entityid",
        "value": {
         "entity-type": "item",
-        "id": "Q141622070",
-        "numeric-id": 141622070
+        "id": "Q115819240",
+        "numeric-id": 115819240
        }
       },
-      "hash": "3f335aec00bba94af39335bd139c4b522faf4db2",
+      "hash": "b172e357cdcfbb7c2ee8552ec3694fbe88a2f501",
       "property": "P734",
       "snaktype": "value"
      },
@@ -665815,8 +665897,8 @@
     "value": "日耳曼人路易"
    }
   },
-  "lastrevid": 2577033120,
-  "modified": "2026-12-02T17:06:49Z",
+  "lastrevid": 2583109673,
+  "modified": "2026-12-15T16:59:08Z",
   "ns": 0,
   "pageid": 153855,
   "sitelinks": {

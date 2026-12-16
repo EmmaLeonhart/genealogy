@@ -15168,6 +15168,69 @@
      "type": "statement"
     }
    ],
+   "P20": [
+    {
+     "id": "Q1045763$D81B6D25-2658-4CEF-9481-14EA4FA28FBB",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q200747",
+        "numeric-id": 200747
+       }
+      },
+      "hash": "28db6a612edb9e491ebb0f14fb1dadf8b0e08399",
+      "property": "P20",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "dff7aaae91a1810814d7f77c740d56b95bbf2e81",
+       "snaks": {
+        "P813": [
+         {
+          "datatype": "time",
+          "datavalue": {
+           "type": "time",
+           "value": {
+            "after": 0,
+            "before": 0,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+            "precision": 11,
+            "time": "+2026-12-15T00:00:00Z",
+            "timezone": 0
+           }
+          },
+          "hash": "7c9ed664712a73b740f20b4238543e75bbc4ec21",
+          "property": "P813",
+          "snaktype": "value"
+         }
+        ],
+        "P854": [
+         {
+          "datatype": "url",
+          "datavalue": {
+           "type": "string",
+           "value": "https://kotobank.jp/word/%E5%BE%B3%E5%B7%9D%E9%A0%BC%E5%AE%A3-19116"
+          },
+          "hash": "3a863ae20fbce50eed01662102210271ab23979b",
+          "property": "P854",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P854",
+        "P813"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
    "P21": [
     {
      "id": "q1045763$9975A929-DCB7-48F9-BD2B-ED8F0013EDD7",
@@ -16890,8 +16953,8 @@
     "value": "德川賴宣"
    }
   },
-  "lastrevid": 2580903876,
-  "modified": "2026-12-11T07:13:09Z",
+  "lastrevid": 2583071576,
+  "modified": "2026-12-15T15:33:20Z",
   "ns": 0,
   "pageid": 994843,
   "sitelinks": {
@@ -556683,11 +556746,11 @@
        "type": "wikibase-entityid",
        "value": {
         "entity-type": "item",
-        "id": "Q141622070",
-        "numeric-id": 141622070
+        "id": "Q115819240",
+        "numeric-id": 115819240
        }
       },
-      "hash": "3f335aec00bba94af39335bd139c4b522faf4db2",
+      "hash": "b172e357cdcfbb7c2ee8552ec3694fbe88a2f501",
       "property": "P734",
       "snaktype": "value"
      },
@@ -556746,8 +556809,8 @@
     "value": "西埃格哈尔德·I·翁·巴耶尔恩"
    }
   },
-  "lastrevid": 2554302886,
-  "modified": "2026-10-07T02:48:26Z",
+  "lastrevid": 2583109741,
+  "modified": "2026-12-15T16:59:13Z",
   "ns": 0,
   "pageid": 135209064,
   "sitelinks": {},
@@ -641931,11 +641994,11 @@
        "type": "wikibase-entityid",
        "value": {
         "entity-type": "item",
-        "id": "Q142392422",
-        "numeric-id": 142392422
+        "id": "Q142392387",
+        "numeric-id": 142392387
        }
       },
-      "hash": "3b1a4bf85d5d70bb5328ef30bce8b48f3c08b38d",
+      "hash": "3f53fbfd850638e1b83b5e77952cb16c73e8cd07",
       "property": "P40",
       "snaktype": "value"
      },
@@ -642158,8 +642221,8 @@
     "value": "希尔达·科塔姆"
    }
   },
-  "lastrevid": 2579332499,
-  "modified": "2026-12-08T11:12:02Z",
+  "lastrevid": 2583102132,
+  "modified": "2026-12-15T16:41:49Z",
   "ns": 0,
   "pageid": 135973791,
   "sitelinks": {},
@@ -928817,6 +928880,143 @@
      },
      "rank": "normal",
      "type": "statement"
+    },
+    {
+     "id": "Q5759363$206BDE23-5869-4050-9416-3BADA12FF0E5",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q190804",
+        "numeric-id": 190804
+       }
+      },
+      "hash": "5cbeb3e8820f0765367f2cd7f485242020024a66",
+      "property": "P6379",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "3af996cd1bd698d7f5e4713c20b730bf6d1a79e8",
+       "snaks": {
+        "P1476": [
+         {
+          "datatype": "monolingualtext",
+          "datavalue": {
+           "type": "monolingualtext",
+           "value": {
+            "language": "nl",
+            "text": "Portret van Lorenz Muhrbeck"
+           }
+          },
+          "hash": "30e1f795679d6fafd2a68b38f42e21d775cc2846",
+          "property": "P1476",
+          "snaktype": "value"
+         }
+        ],
+        "P1810": [
+         {
+          "datatype": "string",
+          "datavalue": {
+           "type": "string",
+           "value": "Jakob Gillberg"
+          },
+          "hash": "ba6a8b03a68410f22fba1100bf65157fbb7249ed",
+          "property": "P1810",
+          "snaktype": "value"
+         }
+        ],
+        "P217": [
+         {
+          "datatype": "string",
+          "datavalue": {
+           "type": "string",
+           "value": "RP-P-1908-1879"
+          },
+          "hash": "595045b49117e4f0382d1f514e852485c9e44d87",
+          "property": "P217",
+          "snaktype": "value"
+         }
+        ],
+        "P248": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q38704762",
+            "numeric-id": 38704762
+           }
+          },
+          "hash": "f6ae4c0df635fd0decacff5cee56e21427d5b52e",
+          "property": "P248",
+          "snaktype": "value"
+         }
+        ],
+        "P3865": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q11060274",
+            "numeric-id": 11060274
+           }
+          },
+          "hash": "ef6339cf1349b2351275b761f6bb590932588753",
+          "property": "P3865",
+          "snaktype": "value"
+         }
+        ],
+        "P813": [
+         {
+          "datatype": "time",
+          "datavalue": {
+           "type": "time",
+           "value": {
+            "after": 0,
+            "before": 0,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+            "precision": 11,
+            "time": "+2026-12-15T00:00:00Z",
+            "timezone": 0
+           }
+          },
+          "hash": "7c9ed664712a73b740f20b4238543e75bbc4ec21",
+          "property": "P813",
+          "snaktype": "value"
+         }
+        ],
+        "P854": [
+         {
+          "datatype": "url",
+          "datavalue": {
+           "type": "string",
+           "value": "https://id.rijksmuseum.nl/200196828"
+          },
+          "hash": "8cf696a4cdb415cb33bd5f7152d86cca78777419",
+          "property": "P854",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P248",
+        "P854",
+        "P1476",
+        "P3865",
+        "P217",
+        "P1810",
+        "P813"
+       ]
+      }
+     ],
+     "type": "statement"
     }
    ],
    "P6821": [
@@ -929451,8 +929651,8 @@
     "value": "Jacob Gillberg"
    }
   },
-  "lastrevid": 2543083481,
-  "modified": "2026-09-10T05:50:09Z",
+  "lastrevid": 2583028375,
+  "modified": "2026-12-15T14:02:21Z",
   "ns": 0,
   "pageid": 5528761,
   "sitelinks": {

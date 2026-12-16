@@ -660412,11 +660412,11 @@
        "type": "wikibase-entityid",
        "value": {
         "entity-type": "item",
-        "id": "Q142392395",
-        "numeric-id": 142392395
+        "id": "Q142392381",
+        "numeric-id": 142392381
        }
       },
-      "hash": "a13e43de56763e4f2b0ce775985372ec630aed7c",
+      "hash": "93ba407d9d8f0723afcfa0875043d63343309956",
       "property": "P3373",
       "snaktype": "value"
      },
@@ -660724,11 +660724,11 @@
        "type": "wikibase-entityid",
        "value": {
         "entity-type": "item",
-        "id": "Q142392404",
-        "numeric-id": 142392404
+        "id": "Q142392382",
+        "numeric-id": 142392382
        }
       },
-      "hash": "d8ba513cb76043b7285255c5649a5cec51510410",
+      "hash": "9218013c3a613afe347673f7a4a99ebae099e5ce",
       "property": "P3448",
       "snaktype": "value"
      },
@@ -660932,8 +660932,8 @@
     "value": "布兰登·雷埃塞·塔伊洛里安"
    }
   },
-  "lastrevid": 2581297015,
-  "modified": "2026-12-12T01:04:27Z",
+  "lastrevid": 2583102234,
+  "modified": "2026-12-15T16:42:00Z",
   "ns": 0,
   "pageid": 135728727,
   "sitelinks": {},
@@ -668535,6 +668535,49 @@
      "type": "statement"
     }
    ],
+   "P25": [
+    {
+     "id": "Q142594129$7C40ABB9-8662-4BD4-AD6B-86BEF1F8FF73",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142577486",
+        "numeric-id": 142577486
+       }
+      },
+      "hash": "01ee72fc8077a69b75d0915d381ffcc38ca1de05",
+      "property": "P25",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "2ec84035adb9d7ae829c5cbf62b2680de0d8f351",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000148776618886"
+          },
+          "hash": "5555b34c8fc321f2c6e8d20a4c3998f1e2a8250a",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
    "P2600": [
     {
      "id": "Q142594129$BA82433D-A204-4960-9995-44CD05E46A2A",
@@ -668772,8 +668815,8 @@
     "value": "爱丽丝·哈尔达克雷"
    }
   },
-  "lastrevid": 2582956859,
-  "modified": "2026-12-15T10:52:09Z",
+  "lastrevid": 2583167166,
+  "modified": "2026-12-15T19:36:55Z",
   "ns": 0,
   "pageid": 136228150,
   "sitelinks": {},
@@ -889647,8 +889690,8 @@
     "value": "奧索爾孔二世"
    }
   },
-  "lastrevid": 2580902617,
-  "modified": "2026-12-11T07:08:18Z",
+  "lastrevid": 2583195459,
+  "modified": "2026-12-15T21:36:40Z",
   "ns": 0,
   "pageid": 433116,
   "sitelinks": {
@@ -889710,7 +889753,7 @@
    "fawiki": {
     "badges": [],
     "site": "fawiki",
-    "title": "اوسورکون دوم"
+    "title": "اوسرکن دوم"
    },
    "frwiki": {
     "badges": [],
@@ -912475,6 +912518,23 @@
      "type": "statement"
     }
    ],
+   "P1801": [
+    {
+     "id": "Q53441$3224e0c4-4609-4a5c-98a7-9e462a010fbe",
+     "mainsnak": {
+      "datatype": "commonsMedia",
+      "datavalue": {
+       "type": "string",
+       "value": "Bolesław III. Płock.JPG"
+      },
+      "hash": "84b4cc35a723485fa32aac75466b7766ccadcbc8",
+      "property": "P1801",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "type": "statement"
+    }
+   ],
    "P1819": [
     {
      "id": "Q53441$e8dea1e5-ee74-4c1c-b38c-791823beba98",
@@ -915888,8 +915948,8 @@
     "value": "波列斯瓦夫三世"
    }
   },
-  "lastrevid": 2574894830,
-  "modified": "2026-11-25T18:27:51Z",
+  "lastrevid": 2583083885,
+  "modified": "2026-12-15T15:59:17Z",
   "ns": 0,
   "pageid": 55902,
   "sitelinks": {

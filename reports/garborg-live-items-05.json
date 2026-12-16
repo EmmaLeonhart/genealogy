@@ -618839,7 +618839,14 @@
   "type": "item"
  },
  "Q142594101": {
-  "aliases": {},
+  "aliases": {
+   "mul": [
+    {
+     "language": "mul",
+     "value": "Richard A. Hope"
+    }
+   ]
+  },
   "claims": {
    "P21": [
     {
@@ -618947,6 +618954,49 @@
        "snaks-order": [
         "P2600",
         "P2889"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
+   "P25": [
+    {
+     "id": "Q142594101$7FD2F985-A703-4C03-9620-3A89E6DD7B1C",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142567604",
+        "numeric-id": 142567604
+       }
+      },
+      "hash": "aec5940d5eade9c343f0209778d89506171e3e5e",
+      "property": "P25",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "920bb8aa261dfbe6e7b979e19189e4d46a0cf29b",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000148776637929"
+          },
+          "hash": "337395678e41b4cd39c00a99c3ca1b5fad85bd2f",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600"
        ]
       }
      ],
@@ -619190,12 +619240,372 @@
     "value": "理查德·亚当·霍普"
    }
   },
-  "lastrevid": 2582956566,
-  "modified": "2026-12-15T10:51:07Z",
+  "lastrevid": 2583170323,
+  "modified": "2026-12-15T19:51:03Z",
   "ns": 0,
   "pageid": 136228123,
   "sitelinks": {},
   "title": "Q142594101",
+  "type": "item"
+ },
+ "Q142606917": {
+  "aliases": {},
+  "claims": {
+   "P21": [
+    {
+     "id": "Q142606917$55443A6E-D7CF-4683-8E85-A107A61EF214",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q6581072",
+        "numeric-id": 6581072
+       }
+      },
+      "hash": "5760796ff6ebc63aae12cdcbf509b07ebf0bd201",
+      "property": "P21",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "a1872ff6321f1e8ee9ef7f421563daf2e3a540d8",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000148776618900"
+          },
+          "hash": "b91173ad790b1ff9dd260cf599078cd7e9a27c6b",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ],
+        "P2889": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "27F3-TR9"
+          },
+          "hash": "28d2190003f21875a76e23ca7e959ab5fa7c1ffb",
+          "property": "P2889",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600",
+        "P2889"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
+   "P2600": [
+    {
+     "id": "Q142606917$51F6B2AD-A11C-4FA3-99DD-B16425B48F16",
+     "mainsnak": {
+      "datatype": "external-id",
+      "datavalue": {
+       "type": "string",
+       "value": "6000000148776618900"
+      },
+      "hash": "b91173ad790b1ff9dd260cf599078cd7e9a27c6b",
+      "property": "P2600",
+      "snaktype": "value"
+     },
+     "qualifiers": {
+      "P1810": [
+       {
+        "datatype": "string",
+        "datavalue": {
+         "type": "string",
+         "value": "Alice Orrell"
+        },
+        "hash": "ffd146d2160bf4aca9baf2cf217446fe08680e19",
+        "property": "P1810",
+        "snaktype": "value"
+       }
+      ]
+     },
+     "qualifiers-order": [
+      "P1810"
+     ],
+     "rank": "normal",
+     "type": "statement"
+    }
+   ],
+   "P2889": [
+    {
+     "id": "Q142606917$1A861975-7552-4C74-913A-9FE8377CD70B",
+     "mainsnak": {
+      "datatype": "external-id",
+      "datavalue": {
+       "type": "string",
+       "value": "27F3-TR9"
+      },
+      "hash": "28d2190003f21875a76e23ca7e959ab5fa7c1ffb",
+      "property": "P2889",
+      "snaktype": "value"
+     },
+     "qualifiers": {
+      "P1810": [
+       {
+        "datatype": "string",
+        "datavalue": {
+         "type": "string",
+         "value": "Alice Orrell"
+        },
+        "hash": "ffd146d2160bf4aca9baf2cf217446fe08680e19",
+        "property": "P1810",
+        "snaktype": "value"
+       }
+      ]
+     },
+     "qualifiers-order": [
+      "P1810"
+     ],
+     "rank": "normal",
+     "type": "statement"
+    }
+   ],
+   "P31": [
+    {
+     "id": "Q142606917$14047B52-CF68-4ADB-8CE8-D67F2484E51F",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q5",
+        "numeric-id": 5
+       }
+      },
+      "hash": "ad7d38a03cdd40cdc373de0dc4e7b7fcbccb31d9",
+      "property": "P31",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "type": "statement"
+    }
+   ],
+   "P40": [
+    {
+     "id": "Q142606917$B4CA5DBA-5FFD-4417-9F7C-64BFEA4F254C",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142577486",
+        "numeric-id": 142577486
+       }
+      },
+      "hash": "3eb529130740084d8788940a2fb6f2c533b2315b",
+      "property": "P40",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "a1872ff6321f1e8ee9ef7f421563daf2e3a540d8",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000148776618900"
+          },
+          "hash": "b91173ad790b1ff9dd260cf599078cd7e9a27c6b",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ],
+        "P2889": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "27F3-TR9"
+          },
+          "hash": "28d2190003f21875a76e23ca7e959ab5fa7c1ffb",
+          "property": "P2889",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600",
+        "P2889"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
+   "P569": [
+    {
+     "id": "Q142606917$F51173BD-E220-4618-B21D-26DA14A0F710",
+     "mainsnak": {
+      "datatype": "time",
+      "datavalue": {
+       "type": "time",
+       "value": {
+        "after": 0,
+        "before": 0,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+        "precision": 9,
+        "time": "+1853-00-00T00:00:00Z",
+        "timezone": 0
+       }
+      },
+      "hash": "624fd5d22aa295f31180e360408ad8eda756ffd8",
+      "property": "P569",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "a1872ff6321f1e8ee9ef7f421563daf2e3a540d8",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000148776618900"
+          },
+          "hash": "b91173ad790b1ff9dd260cf599078cd7e9a27c6b",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ],
+        "P2889": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "27F3-TR9"
+          },
+          "hash": "28d2190003f21875a76e23ca7e959ab5fa7c1ffb",
+          "property": "P2889",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600",
+        "P2889"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
+   "P570": [
+    {
+     "id": "Q142606917$07C65D4D-0AE1-4E08-B54D-32C3CAEE8A08",
+     "mainsnak": {
+      "datatype": "time",
+      "datavalue": {
+       "type": "time",
+       "value": {
+        "after": 0,
+        "before": 0,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+        "precision": 9,
+        "time": "+1901-00-00T00:00:00Z",
+        "timezone": 0
+       }
+      },
+      "hash": "45d9668db3f0d6749447bc6114024baa0ac69524",
+      "property": "P570",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "a1872ff6321f1e8ee9ef7f421563daf2e3a540d8",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000148776618900"
+          },
+          "hash": "b91173ad790b1ff9dd260cf599078cd7e9a27c6b",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ],
+        "P2889": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "27F3-TR9"
+          },
+          "hash": "28d2190003f21875a76e23ca7e959ab5fa7c1ffb",
+          "property": "P2889",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600",
+        "P2889"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ]
+  },
+  "descriptions": {
+   "en": {
+    "language": "en",
+    "value": "13 Apr 1853 Mawdesley, Lancashire, England, United Kingdom - Jun 1901 Preston, Lancashire, England, United Kingdom"
+   }
+  },
+  "id": "Q142606917",
+  "labels": {
+   "en": {
+    "language": "en",
+    "value": "Alice Orrell"
+   },
+   "ja": {
+    "language": "ja",
+    "value": "アリス・オレル"
+   },
+   "ko": {
+    "language": "ko",
+    "value": "아리스 오르렐"
+   },
+   "mul": {
+    "language": "mul",
+    "value": "Alice Orrell"
+   },
+   "zh": {
+    "language": "zh",
+    "value": "爱丽丝·奥雷尔"
+   }
+  },
+  "lastrevid": 2583161340,
+  "modified": "2026-12-15T19:16:49Z",
+  "ns": 0,
+  "pageid": 136241147,
+  "sitelinks": {},
+  "title": "Q142606917",
   "type": "item"
  },
  "Q144565": {

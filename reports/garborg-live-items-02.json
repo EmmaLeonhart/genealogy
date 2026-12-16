@@ -115597,6 +115597,27 @@
  "Q135579362": {
   "aliases": {},
   "claims": {
+   "P21": [
+    {
+     "id": "Q135579362$4be59785-444a-2c2e-f558-6e61bb520b6a",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q6581097",
+        "numeric-id": 6581097
+       }
+      },
+      "hash": "85ad4b1c7348f7a5aac521135040d74e91fb5939",
+      "property": "P21",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "type": "statement"
+    }
+   ],
    "P22": [
     {
      "id": "Q135579362$241B1A37-AC4D-499C-AE4E-B31C31EB5BEB",
@@ -115779,6 +115800,27 @@
      "type": "statement"
     }
    ],
+   "P511": [
+    {
+     "id": "Q135579362$5e063d43-45c7-8997-3d52-1685ed32b9f8",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q140588459",
+        "numeric-id": 140588459
+       }
+      },
+      "hash": "71a4720c28f57278f9e3a6b39887a54ca1544ecf",
+      "property": "P511",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "type": "statement"
+    }
+   ],
    "P53": [
     {
      "id": "Q135579362$A45CB31E-E538-43AF-A1FD-22B2ED9F5E1E",
@@ -115799,6 +115841,27 @@
      "rank": "normal",
      "type": "statement"
     }
+   ],
+   "P734": [
+    {
+     "id": "Q135579362$b4305e20-4e7d-47d4-8e91-844ef2c12b61",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q127324643",
+        "numeric-id": 127324643
+       }
+      },
+      "hash": "7499fadd826116e5078f7bf88a0b486d21d3e8af",
+      "property": "P734",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "type": "statement"
+    }
    ]
   },
   "descriptions": {},
@@ -115813,8 +115876,8 @@
     "value": "阿多命"
    }
   },
-  "lastrevid": 2552560182,
-  "modified": "2026-10-03T11:33:05Z",
+  "lastrevid": 2583093249,
+  "modified": "2026-12-15T16:17:03Z",
   "ns": 0,
   "pageid": 129315007,
   "sitelinks": {},
@@ -678253,6 +678316,47 @@
       }
      ],
      "type": "statement"
+    },
+    {
+     "id": "Q142339698$3134C48F-F404-4C31-9C15-E6379D99C6FD",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142594133",
+        "numeric-id": 142594133
+       }
+      },
+      "hash": "700e59e54456a9a5fbdb3ff8dd4a9d05b2044643",
+      "property": "P3373",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "dd04286b8e3c469955ec9a28fdf513e8ce440c2b",
+       "snaks": {
+        "P2889": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "LDHM-TB5"
+          },
+          "hash": "d0d81ea670f02c453a7e269c8c9eebe29769df92",
+          "property": "P2889",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2889"
+       ]
+      }
+     ],
+     "type": "statement"
     }
    ],
    "P40": [
@@ -678825,8 +678929,8 @@
     "value": "约翰·穆恩"
    }
   },
-  "lastrevid": 2582957498,
-  "modified": "2026-12-15T10:53:36Z",
+  "lastrevid": 2583170127,
+  "modified": "2026-12-15T19:50:21Z",
   "ns": 0,
   "pageid": 135973789,
   "sitelinks": {},
@@ -1099589,6 +1099693,23 @@
      "type": "statement"
     }
    ],
+   "P2949": [
+    {
+     "id": "Q76267330$86BA9EB7-0E3C-4368-8065-E7F0690F3A1A",
+     "mainsnak": {
+      "datatype": "external-id",
+      "datavalue": {
+       "type": "string",
+       "value": "Somery-16"
+      },
+      "hash": "3e01cf8c702ec1166d490f92f76a9122b1c485b7",
+      "property": "P2949",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "type": "statement"
+    }
+   ],
    "P31": [
     {
      "id": "Q76267330$2E43CA62-5C01-4033-A6C8-134C94625DB9",
@@ -1099604,6 +1099725,23 @@
       },
       "hash": "ad7d38a03cdd40cdc373de0dc4e7b7fcbccb31d9",
       "property": "P31",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "type": "statement"
+    }
+   ],
+   "P4159": [
+    {
+     "id": "Q76267330$FF8EC97C-A131-430B-AC46-0F9390344B90",
+     "mainsnak": {
+      "datatype": "external-id",
+      "datavalue": {
+       "type": "string",
+       "value": "Mabel_De_Somery_(1)"
+      },
+      "hash": "b4d6c5ed7208e6e64c8b767062daf43db64492a8",
+      "property": "P4159",
       "snaktype": "value"
      },
      "rank": "normal",
@@ -1099847,8 +1099985,8 @@
     "value": "Mabel de Somery"
    }
   },
-  "lastrevid": 2543615423,
-  "modified": "2026-09-11T00:12:19Z",
+  "lastrevid": 2583083526,
+  "modified": "2026-12-15T15:58:15Z",
   "ns": 0,
   "pageid": 75756311,
   "sitelinks": {},

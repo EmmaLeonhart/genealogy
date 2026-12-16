@@ -90019,6 +90019,46 @@
        "snaks-order": [
         "P143"
        ]
+      },
+      {
+       "hash": "55ffc57e0075d78479f8a5f058983dd111a2ba09",
+       "snaks": {
+        "P813": [
+         {
+          "datatype": "time",
+          "datavalue": {
+           "type": "time",
+           "value": {
+            "after": 0,
+            "before": 0,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+            "precision": 11,
+            "time": "+2026-12-15T00:00:00Z",
+            "timezone": 0
+           }
+          },
+          "hash": "7c9ed664712a73b740f20b4238543e75bbc4ec21",
+          "property": "P813",
+          "snaktype": "value"
+         }
+        ],
+        "P854": [
+         {
+          "datatype": "url",
+          "datavalue": {
+           "type": "string",
+           "value": "https://kotobank.jp/word/%E5%AE%87%E5%96%9C%E5%A4%9A%E7%A7%80%E5%AE%B6-34359"
+          },
+          "hash": "72d3650e3a5e65cf947ed4f4f4513ec382f0b5e9",
+          "property": "P854",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P854",
+        "P813"
+       ]
       }
      ],
      "type": "statement"
@@ -90062,6 +90102,70 @@
        },
        "snaks-order": [
         "P2600"
+       ]
+      }
+     ],
+     "type": "statement"
+    },
+    {
+     "id": "Q1329792$2BE8FB62-F77E-4B3C-9DA1-50216805A550",
+     "mainsnak": {
+      "datatype": "time",
+      "datavalue": {
+       "type": "time",
+       "value": {
+        "after": 0,
+        "before": 0,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985786",
+        "precision": 9,
+        "time": "+1573-00-00T00:00:00Z",
+        "timezone": 0
+       }
+      },
+      "hash": "dda295e2494dbc2d8e0195c27f78555dc504b504",
+      "property": "P569",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "55ffc57e0075d78479f8a5f058983dd111a2ba09",
+       "snaks": {
+        "P813": [
+         {
+          "datatype": "time",
+          "datavalue": {
+           "type": "time",
+           "value": {
+            "after": 0,
+            "before": 0,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+            "precision": 11,
+            "time": "+2026-12-15T00:00:00Z",
+            "timezone": 0
+           }
+          },
+          "hash": "7c9ed664712a73b740f20b4238543e75bbc4ec21",
+          "property": "P813",
+          "snaktype": "value"
+         }
+        ],
+        "P854": [
+         {
+          "datatype": "url",
+          "datavalue": {
+           "type": "string",
+           "value": "https://kotobank.jp/word/%E5%AE%87%E5%96%9C%E5%A4%9A%E7%A7%80%E5%AE%B6-34359"
+          },
+          "hash": "72d3650e3a5e65cf947ed4f4f4513ec382f0b5e9",
+          "property": "P854",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P854",
+        "P813"
        ]
       }
      ],
@@ -90507,8 +90611,8 @@
     "value": "宇喜多秀家"
    }
   },
-  "lastrevid": 2580962081,
-  "modified": "2026-12-11T10:47:02Z",
+  "lastrevid": 2583037486,
+  "modified": "2026-12-15T14:23:25Z",
   "ns": 0,
   "pageid": 1269500,
   "sitelinks": {
@@ -570184,11 +570288,11 @@
        "type": "wikibase-entityid",
        "value": {
         "entity-type": "item",
-        "id": "Q141622070",
-        "numeric-id": 141622070
+        "id": "Q115819240",
+        "numeric-id": 115819240
        }
       },
-      "hash": "3f335aec00bba94af39335bd139c4b522faf4db2",
+      "hash": "b172e357cdcfbb7c2ee8552ec3694fbe88a2f501",
       "property": "P734",
       "snaktype": "value"
      },
@@ -570226,8 +570330,8 @@
     "value": "夫里德伦达·馮·巴耶尔恩"
    }
   },
-  "lastrevid": 2552791205,
-  "modified": "2026-10-03T22:26:31Z",
+  "lastrevid": 2583109732,
+  "modified": "2026-12-15T16:59:12Z",
   "ns": 0,
   "pageid": 135205762,
   "sitelinks": {},
@@ -661280,11 +661384,11 @@
        "type": "wikibase-entityid",
        "value": {
         "entity-type": "item",
-        "id": "Q142392395",
-        "numeric-id": 142392395
+        "id": "Q142392381",
+        "numeric-id": 142392381
        }
       },
-      "hash": "a13e43de56763e4f2b0ce775985372ec630aed7c",
+      "hash": "93ba407d9d8f0723afcfa0875043d63343309956",
       "property": "P3373",
       "snaktype": "value"
      },
@@ -661447,11 +661551,11 @@
        "type": "wikibase-entityid",
        "value": {
         "entity-type": "item",
-        "id": "Q142392404",
-        "numeric-id": 142392404
+        "id": "Q142392382",
+        "numeric-id": 142392382
        }
       },
-      "hash": "d8ba513cb76043b7285255c5649a5cec51510410",
+      "hash": "9218013c3a613afe347673f7a4a99ebae099e5ce",
       "property": "P3448",
       "snaktype": "value"
      },
@@ -661598,8 +661702,8 @@
     "value": "夏洛特·索菲娅·路易丝·科温塞尔"
    }
   },
-  "lastrevid": 2579333048,
-  "modified": "2026-12-08T11:12:37Z",
+  "lastrevid": 2583102243,
+  "modified": "2026-12-15T16:42:01Z",
   "ns": 0,
   "pageid": 136026763,
   "sitelinks": {},
@@ -663525,7 +663629,14 @@
   "type": "item"
  },
  "Q142594096": {
-  "aliases": {},
+  "aliases": {
+   "mul": [
+    {
+     "language": "mul",
+     "value": "Mary E. Hope"
+    }
+   ]
+  },
   "claims": {
    "P21": [
     {
@@ -663633,6 +663744,49 @@
        "snaks-order": [
         "P2600",
         "P2889"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
+   "P25": [
+    {
+     "id": "Q142594096$8EAE3F1B-08C4-43E0-9513-B221DE731E64",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142567604",
+        "numeric-id": 142567604
+       }
+      },
+      "hash": "aec5940d5eade9c343f0209778d89506171e3e5e",
+      "property": "P25",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "ed4f363efbdd8554b0f798910882375e810c2888",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000148776637949"
+          },
+          "hash": "eeaa60553bc376ab7727becbee5c85310dadc512",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600"
        ]
       }
      ],
@@ -663817,8 +663971,8 @@
     "value": "玛丽·伊丽莎白·霍普"
    }
   },
-  "lastrevid": 2582956529,
-  "modified": "2026-12-15T10:50:55Z",
+  "lastrevid": 2583170581,
+  "modified": "2026-12-15T19:51:45Z",
   "ns": 0,
   "pageid": 136228116,
   "sitelinks": {},

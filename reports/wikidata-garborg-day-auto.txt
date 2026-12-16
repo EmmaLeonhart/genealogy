@@ -258,39 +258,19 @@ LAST	P1705	mul:"DeGournay"
 #   P282 writing system = Q8229 Latin script
 LAST	P282	wd:Q8229
 
-# ▶ THE OTHER INDIVIDUALS, ONE AT A TIME: 0 people, each followed by up to 82 edits on items that already exist (14 relationship statements, 5 pairs sent both ways together; 73 properties)
-#   Q142555707 Richard Hardacre: P3373 sibling = Q142594129 Alice Hardacre
-wd:Q142555707	P3373	wd:Q142594129	S2600	"6000000135525444883"
-#   Q142536964 Margaret Jane Hope: P3373 sibling = Q142594101 Richard A. Hope
-wd:Q142536964	P3373	wd:Q142594101	S2600	"6000000148776564211"
-#   P3373 sibling = Q142594096 Mary E. Hope
-wd:Q142536964	P3373	wd:Q142594096	S2600	"6000000148776564211"
-#   P3373 sibling = Q142594091 Ann Hope
-wd:Q142536964	P3373	wd:Q142594091	S2600	"6000000148776564211"
-#   Q142577486 Mary Elizabeth Lund: P40 child = Q142594129 Alice Hardacre
-wd:Q142577486	P40	wd:Q142594129	S2600	"6000000148776564289"
-#   Q142594129 Alice Hardacre: P25 mother = Q142577486 Mary Elizabeth Lund
-wd:Q142594129	P25	wd:Q142577486	S2600	"6000000148776618886"
-#   Q142594121 Alice Woodruff: P26 spouse = Q142594116 Richard Hardacre
-wd:Q142594121	P26	wd:Q142594116	S2600	"6000000148776618837"
-#   Q142594116 Richard Hardacre: P26 spouse = Q142594121 Alice Woodruff
-wd:Q142594116	P26	wd:Q142594121	S2600	"6000000148776618856"
-#   Q142567604 Margaret Heaton: P40 child = Q142594101 Richard A. Hope
-wd:Q142567604	P40	wd:Q142594101	S2600	"6000000148776637896"
-#   Q142594101 Richard A. Hope: P25 mother = Q142567604 Margaret Heaton
-wd:Q142594101	P25	wd:Q142567604	S2600	"6000000148776637929"
-#   P40 child = Q142594096 Mary E. Hope
-wd:Q142567604	P40	wd:Q142594096	S2600	"6000000148776637896"
-#   Q142594096 Mary E. Hope: P25 mother = Q142567604 Margaret Heaton
-wd:Q142594096	P25	wd:Q142567604	S2600	"6000000148776637949"
-#   P40 child = Q142594091 Ann Hope
-wd:Q142567604	P40	wd:Q142594091	S2600	"6000000148776637896"
-#   Q142594091 Ann Hope: P25 mother = Q142567604 Margaret Heaton
-wd:Q142594091	P25	wd:Q142567604	S2600	"6000000148776637957"
-#   add a mul alias "Richard A. Hope"
-wd:Q142594101	Amul	"Richard A. Hope"
-#   add a mul alias "Mary E. Hope"
-wd:Q142594096	Amul	"Mary E. Hope"
+# ▶ THE OTHER INDIVIDUALS, ONE AT A TIME: 0 people, each followed by up to 75 edits on items that already exist (6 relationship statements, 3 pairs sent both ways together; 72 properties)
+#   Q142386052 David Prescott: P26 spouse = Q142386040 Ann Kirkham
+wd:Q142386052	P26	wd:Q142386040	S2600	"6000000148776599161"
+#   Q142386040 Ann Kirkham: P26 spouse = Q142386052 David Prescott
+wd:Q142386040	P26	wd:Q142386052	S2600	"6000000148776599429"
+#   Q142391998 Isabella Lee: P26 spouse = Q142391999 John Lancaster
+wd:Q142391998	P26	wd:Q142391999	S2600	"6000000148776599481"
+#   Q142391999 John Lancaster: P26 spouse = Q142391998 Isabella Lee
+wd:Q142391999	P26	wd:Q142391998	S2600	"6000000148776599505"
+#   Q142606917 Alice Orrell: P26 spouse = Q142606902 John Lund
+wd:Q142606917	P26	wd:Q142606902	S2600	"6000000148776618900"
+#   Q142606902 John Lund: P26 spouse = Q142606917 Alice Orrell
+wd:Q142606902	P26	wd:Q142606917	S2600	"6000000148776618925"
 #   Q142393249 Thomas Prescott: P735 given name = Q16428906
 wd:Q142393249	P735	wd:Q16428906
 #   Q142392379 Derrick Taylor: P734 family name = Q15080511 Taylor
@@ -313,7 +293,7 @@ wd:Q142386063	P735	wd:Q3215140	P1545	"2"	P3831	wd:Q245025
 wd:Q142567583	P735	wd:Q4963612	P1545	"1"
 #   P735 given name = Q734578 Mary, qualified P1545 series ordinal 2, P3831 object of statement has role Q245025 middle name
 wd:Q142567583	P735	wd:Q734578	P1545	"2"	P3831	wd:Q245025
-#   P735 given name = Q1249148 Richard
+#   Q142555707 Richard Hardacre: P735 given name = Q1249148 Richard
 wd:Q142555707	P735	wd:Q1249148
 #   Q142393104 Edith McKerney: P735 given name = Q987673
 wd:Q142393104	P735	wd:Q987673
@@ -339,7 +319,7 @@ wd:Q142577472	P734	wd:Q2782528
 wd:Q142594111	P735	wd:Q3273004
 #   P734 family name = Q15080511 Taylor
 wd:Q142594111	P734	wd:Q15080511
-#   P735 given name = Q4963612 Margaret, qualified P1545 series ordinal 1
+#   Q142536964 Margaret Jane Hope: P735 given name = Q4963612 Margaret, qualified P1545 series ordinal 1
 wd:Q142536964	P735	wd:Q4963612	P1545	"1"
 #   P735 given name = Q1682564 Jane, qualified P1545 series ordinal 2, P3831 object of statement has role Q245025 middle name
 wd:Q142536964	P735	wd:Q1682564	P1545	"2"	P3831	wd:Q245025
@@ -347,7 +327,7 @@ wd:Q142536964	P735	wd:Q1682564	P1545	"2"	P3831	wd:Q245025
 wd:Q142392393	P735	wd:Q12344159	P1545	"1"
 #   P735 given name = Q19803502 F., qualified P1545 series ordinal 2, P3831 object of statement has role Q245025 middle name
 wd:Q142392393	P735	wd:Q19803502	P1545	"2"	P3831	wd:Q245025
-#   P735 given name = Q734578 Mary, qualified P1545 series ordinal 1
+#   Q142577486 Mary Elizabeth Lund: P735 given name = Q734578 Mary, qualified P1545 series ordinal 1
 wd:Q142577486	P735	wd:Q734578	P1545	"1"
 #   P735 given name = Q385468 Elizabeth, qualified P1545 series ordinal 2, P3831 object of statement has role Q245025 middle name
 wd:Q142577486	P735	wd:Q385468	P1545	"2"	P3831	wd:Q245025
@@ -369,6 +349,14 @@ wd:Q142392424	P735	wd:Q605834	P1545	"2"	P3831	wd:Q245025
 wd:Q142386064	P735	wd:Q734578
 #   Q142338032 Nicholas Cottam: P735 given name = Q42771 Nicholas
 wd:Q142338032	P735	wd:Q42771
+#   Q142391993 Elizabeth Alice Farnworth: P735 given name = Q385468 Elizabeth, qualified P1545 series ordinal 1
+wd:Q142391993	P735	wd:Q385468	P1545	"1"
+#   P735 given name = Q650689 Alice, qualified P1545 series ordinal 2, P3831 object of statement has role Q245025 middle name
+wd:Q142391993	P735	wd:Q650689	P1545	"2"	P3831	wd:Q245025
+#   Q142392421 Joseph Turner: P735 given name = Q15297160 Joseph
+wd:Q142392421	P735	wd:Q15297160
+#   P734 family name = Q12804512 Turner
+wd:Q142392421	P734	wd:Q12804512
 #   Q142393238 Mary Warbrick: P735 given name = Q734578 Mary
 wd:Q142393238	P735	wd:Q734578
 #   Q142401506 Thomas Edward Warbrick: P735 given name = Q16428906, qualified P1545 series ordinal 1
@@ -383,53 +371,46 @@ wd:Q142393195	P735	wd:Q781387
 wd:Q142392417	P735	wd:Q4925477	P1545	"1"
 #   P735 given name = Q677191 James, qualified P1545 series ordinal 2, P3831 object of statement has role Q245025 middle name
 wd:Q142392417	P735	wd:Q677191	P1545	"2"	P3831	wd:Q245025
+#   Q142391976 Alice Pilkington or Haythorn: P735 given name = Q650689 Alice
+wd:Q142391976	P735	wd:Q650689
+#   Q142392427 William Eccles: P735 given name = Q12344159 William
+wd:Q142392427	P735	wd:Q12344159
+#   P735 given name = Q18057751
+wd:Q142386052	P735	wd:Q18057751
 #   Q142402029 Joseph Prescott: P735 given name = Q15297160 Joseph
 wd:Q142402029	P735	wd:Q15297160
 #   Q142386059 James Prescott: P735 given name = Q677191 James
 wd:Q142386059	P735	wd:Q677191
 #   Q142392426 Teresa Prescott: P735 given name = Q2793617 Teresa
 wd:Q142392426	P735	wd:Q2793617
+#   P735 given name = Q558067 Ann
+wd:Q142386040	P735	wd:Q558067
 #   Q142392000 John Prescott: P735 given name = Q4925477 John
 wd:Q142392000	P735	wd:Q4925477
 #   Q142402047 Agnes Prescott: P735 given name = Q394431 Agnes
 wd:Q142402047	P735	wd:Q394431
-#   P735 given name = Q650689 Alice
+#   P735 given name = Q16290308 Isabella
+wd:Q142391998	P735	wd:Q16290308
+#   P734 family name = Q12794688 Lee
+wd:Q142391998	P734	wd:Q12794688
+#   P735 given name = Q4925477 John
+wd:Q142391999	P735	wd:Q4925477
+#   Q142594121 Alice Woodruff: P735 given name = Q650689 Alice
 wd:Q142594121	P735	wd:Q650689
-#   P735 given name = Q1249148 Richard
+#   Q142594116 Richard Hardacre: P735 given name = Q1249148 Richard
 wd:Q142594116	P735	wd:Q1249148
-#   P735 given name = Q650689 Alice
+#   Q142594129 Alice Hardacre: P735 given name = Q650689 Alice
 wd:Q142594129	P735	wd:Q650689
+#   P735 given name = Q650689 Alice
+wd:Q142606917	P735	wd:Q650689
+#   P735 given name = Q4925477 John
+wd:Q142606902	P735	wd:Q4925477
 #   Q142391940 Alice SARGINSON: P735 given name = Q650689 Alice
 wd:Q142391940	P735	wd:Q650689
 #   Q142494414 Hugh McKerney: P735 given name = Q839387 Hugh
 wd:Q142494414	P735	wd:Q839387
 #   Q142494427 Margaret Sarginson McKerney: P735 given name = Q4963612 Margaret
 wd:Q142494427	P735	wd:Q4963612
-#   P735 given name = Q4963612 Margaret
+#   Q142567604 Margaret Heaton: P735 given name = Q4963612 Margaret
 wd:Q142567604	P735	wd:Q4963612
-#   Q142567592 William Hope: P735 given name = Q12344159 William
-wd:Q142567592	P735	wd:Q12344159
-#   P735 given name = Q1249148 Richard, qualified P1545 series ordinal 1
-wd:Q142594101	P735	wd:Q1249148	P1545	"1"
-#   P735 given name = Q19803442 A., qualified P1545 series ordinal 2, P3831 object of statement has role Q245025 middle name
-wd:Q142594101	P735	wd:Q19803442	P1545	"2"	P3831	wd:Q245025
-#   P735 given name = Q734578 Mary, qualified P1545 series ordinal 1
-wd:Q142594096	P735	wd:Q734578	P1545	"1"
-#   P735 given name = Q19803501 E., qualified P1545 series ordinal 2, P3831 object of statement has role Q245025 middle name
-wd:Q142594096	P735	wd:Q19803501	P1545	"2"	P3831	wd:Q245025
-#   P735 given name = Q558067 Ann
-wd:Q142594091	P735	wd:Q558067
-#   Q142393253 Thomas Warbrick: P735 given name = Q16428906
-wd:Q142393253	P735	wd:Q16428906
-#   Q142375895 Mary Cowperthwaite: P735 given name = Q734578 Mary
-wd:Q142375895	P735	wd:Q734578
-#   Q142449318 William SARGINSON: P735 given name = Q12344159 William
-wd:Q142449318	P735	wd:Q12344159
-#   Q142536959 Alice Whitehead: P735 given name = Q650689 Alice
-wd:Q142536959	P735	wd:Q650689
-#   P734 family name = Q15709639 Whitehead
-wd:Q142536959	P734	wd:Q15709639
-#   Q142536958 William Sarginson: P735 given name = Q12344159 William
-wd:Q142536958	P735	wd:Q12344159
-#   Q142494372 William Sarginson: P735 given name = Q12344159 William
-wd:Q142494372	P735	wd:Q12344159
+wd:Q142386052	P2889	"L1PB-QVL"	P1810	"David Prescott"

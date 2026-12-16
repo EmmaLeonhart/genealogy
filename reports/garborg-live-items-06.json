@@ -252633,6 +252633,40 @@
      "type": "statement"
     }
    ],
+   "P2949": [
+    {
+     "id": "Q141528886$FEDF3390-3F47-49DD-A455-D06869FF8565",
+     "mainsnak": {
+      "datatype": "external-id",
+      "datavalue": {
+       "type": "string",
+       "value": "Ingerman-19"
+      },
+      "hash": "d4df18d0f2266a6c2a689ba86bc531f5cd4beb61",
+      "property": "P2949",
+      "snaktype": "value"
+     },
+     "qualifiers": {
+      "P1810": [
+       {
+        "datatype": "string",
+        "datavalue": {
+         "type": "string",
+         "value": "Lorentz Anders Adlerbielke (Ingerman) (7 Mar 1713 - 10 Nov 1767)"
+        },
+        "hash": "2fcaad8295a5745969d7cbc8519a8126e828d381",
+        "property": "P1810",
+        "snaktype": "value"
+       }
+      ]
+     },
+     "qualifiers-order": [
+      "P1810"
+     ],
+     "rank": "normal",
+     "type": "statement"
+    }
+   ],
    "P31": [
     {
      "id": "Q141528886$B5038E16-BD30-424E-996A-D992C9A9FBD0",
@@ -252961,8 +252995,8 @@
     "value": "洛伦特兹·安德斯·安德斯·阿德莱尔比埃尔凯"
    }
   },
-  "lastrevid": 2549592542,
-  "modified": "2026-09-26T09:20:58Z",
+  "lastrevid": 2583095874,
+  "modified": "2026-12-15T16:24:08Z",
   "ns": 0,
   "pageid": 135088859,
   "sitelinks": {},
@@ -631005,6 +631039,307 @@
   "pageid": 136084436,
   "sitelinks": {},
   "title": "Q142449318",
+  "type": "item"
+ },
+ "Q142606902": {
+  "aliases": {},
+  "claims": {
+   "P21": [
+    {
+     "id": "Q142606902$EB7832E5-D5E4-4161-92A7-AC60F4FED976",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q6581097",
+        "numeric-id": 6581097
+       }
+      },
+      "hash": "85ad4b1c7348f7a5aac521135040d74e91fb5939",
+      "property": "P21",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "fc5a47f2962dabca9fe7fc8c393d53ae497bdb2e",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000148776618925"
+          },
+          "hash": "62534354d7ac657156f55521cf82785cc719a6ab",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ],
+        "P2889": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "GC4P-VZW"
+          },
+          "hash": "a63846b1455f283a0e8e38e602f2cf82b227c5aa",
+          "property": "P2889",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600",
+        "P2889"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
+   "P2600": [
+    {
+     "id": "Q142606902$8923F1E0-1415-4C54-A9F3-CF9A7010DE38",
+     "mainsnak": {
+      "datatype": "external-id",
+      "datavalue": {
+       "type": "string",
+       "value": "6000000148776618925"
+      },
+      "hash": "62534354d7ac657156f55521cf82785cc719a6ab",
+      "property": "P2600",
+      "snaktype": "value"
+     },
+     "qualifiers": {
+      "P1810": [
+       {
+        "datatype": "string",
+        "datavalue": {
+         "type": "string",
+         "value": "John Lund"
+        },
+        "hash": "3929ddb1e0adef2b447ccb3a08e55790bdf2015a",
+        "property": "P1810",
+        "snaktype": "value"
+       }
+      ]
+     },
+     "qualifiers-order": [
+      "P1810"
+     ],
+     "rank": "normal",
+     "type": "statement"
+    }
+   ],
+   "P2889": [
+    {
+     "id": "Q142606902$981D32F5-CA88-4D8C-98DC-DF9AB9A27C51",
+     "mainsnak": {
+      "datatype": "external-id",
+      "datavalue": {
+       "type": "string",
+       "value": "GC4P-VZW"
+      },
+      "hash": "a63846b1455f283a0e8e38e602f2cf82b227c5aa",
+      "property": "P2889",
+      "snaktype": "value"
+     },
+     "qualifiers": {
+      "P1810": [
+       {
+        "datatype": "string",
+        "datavalue": {
+         "type": "string",
+         "value": "John Lund"
+        },
+        "hash": "3929ddb1e0adef2b447ccb3a08e55790bdf2015a",
+        "property": "P1810",
+        "snaktype": "value"
+       }
+      ]
+     },
+     "qualifiers-order": [
+      "P1810"
+     ],
+     "rank": "normal",
+     "type": "statement"
+    }
+   ],
+   "P31": [
+    {
+     "id": "Q142606902$799C8B28-65C8-4BBF-82A4-E3CE1C933F85",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q5",
+        "numeric-id": 5
+       }
+      },
+      "hash": "ad7d38a03cdd40cdc373de0dc4e7b7fcbccb31d9",
+      "property": "P31",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "type": "statement"
+    }
+   ],
+   "P40": [
+    {
+     "id": "Q142606902$10E725EE-8BAF-4173-9007-ED7B9350F4F7",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142577486",
+        "numeric-id": 142577486
+       }
+      },
+      "hash": "3eb529130740084d8788940a2fb6f2c533b2315b",
+      "property": "P40",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "fc5a47f2962dabca9fe7fc8c393d53ae497bdb2e",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000148776618925"
+          },
+          "hash": "62534354d7ac657156f55521cf82785cc719a6ab",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ],
+        "P2889": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "GC4P-VZW"
+          },
+          "hash": "a63846b1455f283a0e8e38e602f2cf82b227c5aa",
+          "property": "P2889",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600",
+        "P2889"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
+   "P569": [
+    {
+     "id": "Q142606902$330FD557-2D22-420D-BBB0-6D6A39CE0627",
+     "mainsnak": {
+      "datatype": "time",
+      "datavalue": {
+       "type": "time",
+       "value": {
+        "after": 0,
+        "before": 0,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+        "precision": 9,
+        "time": "+1846-00-00T00:00:00Z",
+        "timezone": 0
+       }
+      },
+      "hash": "a813580c04c99b2357150e229feb860b4df3a1da",
+      "property": "P569",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "fc5a47f2962dabca9fe7fc8c393d53ae497bdb2e",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000148776618925"
+          },
+          "hash": "62534354d7ac657156f55521cf82785cc719a6ab",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ],
+        "P2889": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "GC4P-VZW"
+          },
+          "hash": "a63846b1455f283a0e8e38e602f2cf82b227c5aa",
+          "property": "P2889",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600",
+        "P2889"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ]
+  },
+  "descriptions": {
+   "en": {
+    "language": "en",
+    "value": "2 Oct 1846 39 Bow Lane, Preston, Lancashire, England, United Kingdom - Higher Walton, Lancashire, England, United Kingdom"
+   }
+  },
+  "id": "Q142606902",
+  "labels": {
+   "en": {
+    "language": "en",
+    "value": "John Lund"
+   },
+   "ja": {
+    "language": "ja",
+    "value": "ジョン・ルンド"
+   },
+   "ko": {
+    "language": "ko",
+    "value": "존 룬드"
+   },
+   "mul": {
+    "language": "mul",
+    "value": "John Lund"
+   },
+   "zh": {
+    "language": "zh",
+    "value": "约翰·隆德"
+   }
+  },
+  "lastrevid": 2583161189,
+  "modified": "2026-12-15T19:16:26Z",
+  "ns": 0,
+  "pageid": 136241132,
+  "sitelinks": {},
+  "title": "Q142606902",
   "type": "item"
  },
  "Q1468374": {
