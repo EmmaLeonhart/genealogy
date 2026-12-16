@@ -364,6 +364,8 @@ for a, f in FS_JUDGED.items():
 # that name a different mother are left apart: Grace Reed, Margaret Ellen Roscoe, Mary Wilding, Ruth Waterhouse; and
 # Hannah Kerfoot's FamilySearch parents (James Kerfoot 1695, Ann Marsden) are not the tree's (Edward Kerfoot c1723).
 FS_READ = {
+    "@I392309591921@": "GNDB-2DX",  # John Hardacre 1892-9 Dec 1917 Walton-le-Dale = John Hunter Hardacre b. 17 Jun 1892 d. 1917 France; FS father Richard 1869 GFPS-QR9, tree father Richard 1847 9H5W-373 (disputed; read 2026-12-16)
+    "@I392309591701@": "GNDB-BBD",  # Martha 1869-11 Dec 1928 = Martha Hunter 1869-1928, mother of John Hunter Hardacre GNDB-2DX (read 2026-12-16)
     "@I392220550918@": "GPCD-2ZZ",  # Grace Hardacre 15 Aug 1886, child of John Hardacre GKBJ-FDP (read 2026-12-16)
     "@I392220550920@": "GPC6-5GR",  # Mary Jane Hardacre 24 Feb 1888, child of John Hardacre GKBJ-FDP (read 2026-12-16)
     "@I392220550923@": "GPCD-KW4",  # Bridget Broadhurst Hardacre 26 Oct 1891, child of John Hardacre GKBJ-FDP (read 2026-12-16)
