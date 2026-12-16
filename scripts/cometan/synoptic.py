@@ -361,6 +361,7 @@ for a, f in FS_JUDGED.items():
 # that name a different mother are left apart: Grace Reed, Margaret Ellen Roscoe, Mary Wilding, Ruth Waterhouse; and
 # Hannah Kerfoot's FamilySearch parents (James Kerfoot 1695, Ann Marsden) are not the tree's (Edward Kerfoot c1723).
 FS_READ = {
+    "@I392153149124@": "LKDV-HC7",  # John Hardacre b. 4 Jun 1826 Walton-le-Dale, d. 1871 Chorley (both exact; no parents on FamilySearch; read 2026-12-16)
     "@I392220675994@": "LHG2-NVF",  # Noah Amos Stringfellow b. 26 Jan 1847 Wrightington = Noah Stringfellow LHG2-NVF (same date and place; FamilySearch parents William Stringfellow LBYY-CK1 and Elizabeth Benson, not James and Elizabeth Turner: disputed; read 2026-12-16)
     "@I392220675989@": "LH5F-YSP",  # Thomas Stringfellow 24 Nov 1834-1894 = Thomas Eastwood Stringfellow 1834-1894, child of James Stringfellow LZ4L-5BJ and Elizabeth Turner LZ4L-RWV (read 2026-12-16)
     "@I392220676006@": "LHT2-S4H",  # James Stringfellow 15 Feb 1836-1890, child of James Stringfellow LZ4L-5BJ and Elizabeth Turner LZ4L-RWV (read 2026-12-16)
