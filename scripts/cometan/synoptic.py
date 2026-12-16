@@ -320,9 +320,35 @@ FS_FOUND_1215 = {
 for a, f in FS_FOUND_1215.items():
     if a not in a2f and f not in f2a:
         a2f[a], f2a[f], how[a] = f, a, "found on FamilySearch, 2026-12-15 (parental debt)"
-# The walk goes on from the hand-found people too (2026-12-15): they were joined after it had ended, so their parents,
-# children and spouses were never tried (Richard Hardacre 1810 and four more, same name and year on both sides).
-walk([a for a in {**FS_FOUND, **FS_FOUND_1215} if a2f.get(a) in fs])
+# Judged one by one, 2026-12-15 (the session's verdicts, under her written principles, never a looser rule in code):
+# parents of joined children that the name or year check refused, but are the same person -- a spelling or language
+# form of one name (Europe is one namosphere), an unnamed record against a named one in the same slot, or before 1900
+# the same name with the same children and a different year. The rest of reports/cometan/synoptic/unjoined-parents.tsv
+# names different people: disputed parentage, both kept. Anne Cockin/"Agnes" and the Warbricks stay hers to decide.
+FS_JUDGED = {
+    "@I392166240899@": "LVLG-4S5",  # Jenet Raby c1584 = Janet Rabye 1578, mother of Alice Porter LX28-M63
+    "@I392241424731@": "GNZT-SSC",  # Ann Crook 1864 = "Ann" 1865, mother of five Warbrick children
+    "@I392740657793@": "P37R-C5J",  # Richard Leach = "Rici." (Ricardus) Leach 1592, father of Anne MY8J-Q1R
+    "@I392220853345@": "G288-QHS",  # Richard Leach c1582 = "Rici." Leach 1592, father of Elizabeth LR3S-7SS
+    "@I392350182645@": "GSBJ-G5Y",  # Ann Haworth 1681 = Anne Haworth 1681, mother of Anne Ramsbottom 97PN-QJJ
+    "@I392352018747@": "G66J-CNM",  # Ellinor S = "Ellinor" 1635, mother of George Sarginson KLGJ-NM5
+    "@I392219086746@": "G8SQ-W46",  # James Dilworth I 1500 = James Dillworth 1500, father of James 9X6F-CQT
+    "@I392248066693@": "LRGF-MFC",  # Ann Stringfellow 1670 = "Anne" 1670, mother of James KZS2-TZ9
+    "@I392219051933@": "K8SH-ZVN",  # Henry Barns c1755 = "Henrico" Barns, father of Mary KH38-SP7
+    "@I392150453954@": "KCCL-8V9",  # Elizabeth Holmes c1755 = "Eliz." Holmes, mother of Mary Barns KH38-SP7
+    "@I392352996105@": "M6WF-YJB",  # Elizabeth Riding 1802 = Elizabeth Ryding 1802, mother of Robert Gee GH1H-FC1
+    "@I392352018998@": "M4R2-RY2",  # George Sergerson 1607 = George Sargerson 1610, father of Thomas M4R2-RTX
+    "@I392150457542@": "KHP5-DZ1",  # Samuel Cottam 1801 / 1791: the same five children on both sides
+    "@I392194052132@": "9H45-YQR",  # Margaret Greson 1678 / 1654, mother of Alice Porter LTHN-6LZ
+    "@I392220931803@": "PS6D-YTP",  # John Walker 1769 / 1762, father of Ann Walker GKVZ-74M
+    "@I392219744754@": "G3SS-Q9X",  # Mary Todd c1730 / 1720, mother of Timothy Sarginson K67J-FWN
+}
+for a, f in FS_JUDGED.items():
+    if a not in a2f and f not in f2a:
+        a2f[a], f2a[f], how[a] = f, a, "judged the same person, 2026-12-15 (unjoined-parents.tsv)"
+# The walk goes on from the hand-found and judged people too (2026-12-15): they were joined after it had ended, so
+# their parents, children and spouses were never tried (Richard Hardacre 1810 and four more, same name and year).
+walk([a for a in {**FS_FOUND, **FS_FOUND_1215, **FS_JUDGED} if a2f.get(a) in fs])
 
 # ---------- join Geni profiles to joined people (needs a relative to agree) ----------
 REL = {"father": "F", "mother": "M", "son": "C", "daughter": "C", "husband": "S", "wife": "S"}
