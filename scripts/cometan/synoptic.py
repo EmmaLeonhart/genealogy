@@ -361,6 +361,20 @@ for a, f in FS_JUDGED.items():
 # that name a different mother are left apart: Grace Reed, Margaret Ellen Roscoe, Mary Wilding, Ruth Waterhouse; and
 # Hannah Kerfoot's FamilySearch parents (James Kerfoot 1695, Ann Marsden) are not the tree's (Edward Kerfoot c1723).
 FS_READ = {
+    "@I392221011881@": "9H5W-3V5",  # William Henry Hardacre 8 May 1870, child of Richard Hardacre 9H5W-373 (read 2026-12-16)
+    "@I392221011882@": "9H5W-Q4D",  # John Thomas Hardacre 4 May 1871, child of Richard Hardacre 9H5W-373 (read 2026-12-16)
+    "@I392221011200@": "9H5W-3NB",  # Margaret A Hardacre 1873, child of Richard Hardacre 9H5W-373 (read 2026-12-16)
+    "@I392221011202@": "9H5W-3N2",  # Lucy Hardacre 1874, child of Richard Hardacre 9H5W-373 (read 2026-12-16)
+    "@I392221011205@": "G5V1-236",  # James Hardacre 5 May 1876, child of Richard Hardacre 9H5W-373 (read 2026-12-16)
+    "@I392221011207@": "9H5W-3F6",  # Elizabeth Ellen Hardacre 9 July 1877, child of Richard Hardacre 9H5W-373 (read 2026-12-16)
+    "@I392221011209@": "9H5W-3NC",  # Jane Hardacre 21 Oct 1879, child of Richard Hardacre 9H5W-373 (read 2026-12-16)
+    "@I392221011208@": "G5V1-KJH",  # Mary Hardacre 1879, child of Richard Hardacre 9H5W-373 (read 2026-12-16)
+    "@I392221011214@": "9H5W-3F5",  # Isabella Hardacre 22 Nov 1882, child of Richard Hardacre 9H5W-373 (read 2026-12-16)
+    "@I392221011211@": "9H5W-3V7",  # Sarah Hardacre 1882, child of Richard Hardacre 9H5W-373 (read 2026-12-16)
+    "@I392221011879@": "9H5W-3JN",  # Richard Hardacre 17 May 1885, child of Richard Hardacre 9H5W-373 (read 2026-12-16)
+    "@I392221011885@": "9H5W-3FQ",  # Catherine Hardacre 27 Jul 1887, child of Richard Hardacre 9H5W-373 (read 2026-12-16)
+    "@I392221011216@": "9H5W-3VF",  # William Hardacre 1887, child of Richard Hardacre 9H5W-373 (read 2026-12-16)
+    "@I392221011217@": "G5V1-XCZ",  # Richard Hardacre 28 Feb 1889, child of Richard Hardacre 9H5W-373 (read 2026-12-16)
     "@I392455794158@": "GS9J-65K",  # Alice Midghall 11 Jul 1891 (FS 1892), child of Richard Midghall LBN9-TR2 and Margaret McKerney L5GJ-TFX (read 2026-12-16)
     "@I392455794159@": "L5GJ-G3B",  # Ernest Raymond Midghall 1 Jan 1894, child of Richard Midghall LBN9-TR2 and Margaret McKerney L5GJ-TFX (read 2026-12-16)
     "@I392455794160@": "GHFD-KL9",  # Frederick Midghall 10 Nov 1895 (FS 1896), child of Richard Midghall LBN9-TR2 and Margaret McKerney L5GJ-TFX (read 2026-12-16)
