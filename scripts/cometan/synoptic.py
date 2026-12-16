@@ -361,6 +361,13 @@ for a, f in FS_JUDGED.items():
 # that name a different mother are left apart: Grace Reed, Margaret Ellen Roscoe, Mary Wilding, Ruth Waterhouse; and
 # Hannah Kerfoot's FamilySearch parents (James Kerfoot 1695, Ann Marsden) are not the tree's (Edward Kerfoot c1723).
 FS_READ = {
+    "@I392165740299@": "LH5F-YQY",  # Margaret Hailwood b. 29 Jan 1842, wife of Edward Stringfellow LH5F-YST (m. 1869 Charnock Richard; read 2026-12-16)
+    "@I392220631479@": "PH2M-XG2",  # Elizabeth Ann Stringfellow 18 Jan 1870, child of Edward Stringfellow LH5F-YST (read 2026-12-16)
+    "@I392220630353@": "LH5F-YQB",  # William Henry Stringfellow 14 Oct 1871, child of Edward Stringfellow LH5F-YST (read 2026-12-16)
+    "@I392220630407@": "GNFJ-44G",  # James Stringfellow 13 Jun 1874, child of Edward Stringfellow LH5F-YST (read 2026-12-16)
+    "@I392220630354@": "LH5F-Y7M",  # Mary Jane Stringfellow 30 Sep 1877, child of Edward Stringfellow LH5F-YST (read 2026-12-16)
+    "@I392165740258@": "LH5J-27L",  # Alfred Stringfellow 9 Jun 1879, child of Edward Stringfellow LH5F-YST (read 2026-12-16)
+    "@I392220630355@": "LH5J-2WD",  # Edward Stringfellow 27 May 1883 (FS 1884), child of Edward Stringfellow LH5F-YST (read 2026-12-16)
     "@I392153149124@": "LKDV-HC7",  # John Hardacre b. 4 Jun 1826 Walton-le-Dale, d. 1871 Chorley (both exact; no parents on FamilySearch; read 2026-12-16)
     "@I392220675994@": "LHG2-NVF",  # Noah Amos Stringfellow b. 26 Jan 1847 Wrightington = Noah Stringfellow LHG2-NVF (same date and place; FamilySearch parents William Stringfellow LBYY-CK1 and Elizabeth Benson, not James and Elizabeth Turner: disputed; read 2026-12-16)
     "@I392220675989@": "LH5F-YSP",  # Thomas Stringfellow 24 Nov 1834-1894 = Thomas Eastwood Stringfellow 1834-1894, child of James Stringfellow LZ4L-5BJ and Elizabeth Turner LZ4L-RWV (read 2026-12-16)
