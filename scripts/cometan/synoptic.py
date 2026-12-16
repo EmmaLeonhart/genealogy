@@ -361,6 +361,8 @@ for a, f in FS_JUDGED.items():
 # that name a different mother are left apart: Grace Reed, Margaret Ellen Roscoe, Mary Wilding, Ruth Waterhouse; and
 # Hannah Kerfoot's FamilySearch parents (James Kerfoot 1695, Ann Marsden) are not the tree's (Edward Kerfoot c1723).
 FS_READ = {
+    "@I392220676113@": "L4CV-RW3",  # Henry Whittle 1734-1808 (tree 1737), father of Elizabeth Whittle LZ4L-PZL (read 2026-12-16)
+    "@I392220676114@": "KK96-6G8",  # Jane Astley 1740-1804 (tree 1744), m. Wrightington 1765 (read 2026-12-16)
     "@I392166146985@": "KD9X-W4J",  # William Lee = William Leigh 1797-1867 (tree b. Oct 1792), m. Elizabeth Mackrell Leyland 1820 (read 2026-12-16 on Martha GPCY-7WD)
     "@I392166146987@": "KZKH-H68",  # Elizabeth Mackarell = Elizabeth Mackrell 1801-1877 (read 2026-12-16)
     "@I392241508183@": "GPCY-HFZ",  # Helen Lee 19 Dec 1834, child of William Leigh KD9X-W4J (read 2026-12-16)
