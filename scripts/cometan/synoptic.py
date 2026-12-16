@@ -361,6 +361,10 @@ for a, f in FS_JUDGED.items():
 # that name a different mother are left apart: Grace Reed, Margaret Ellen Roscoe, Mary Wilding, Ruth Waterhouse; and
 # Hannah Kerfoot's FamilySearch parents (James Kerfoot 1695, Ann Marsden) are not the tree's (Edward Kerfoot c1723).
 FS_READ = {
+    "@I392220664849@": "27J4-F4T",  # John Hailwood b. 23 Jan 1757, father of Richard Hailwood L237-HD6 (m. 1775; read 2026-12-16)
+    "@I392220664850@": "27J4-F4B",  # Elizabeth 1755-1811, mother of Richard Hailwood L237-HD6 (read 2026-12-16)
+    "@I392165740392@": "MQZD-D8Q",  # William Stopford 1755, father of Margaret Stopford L237-ZDF (her second parent set on FamilySearch; read 2026-12-16)
+    "@I392165740407@": "MQZD-D8D",  # Esther Ellison 1755-abt 1811 = Esther, wife of William Stopford, mother of Margaret Stopford L237-ZDF (read 2026-12-16)
     "@I392220664853@": "L237-6Z9",  # John Hailwood 24 Mar 1806 (FS 1805), child of Richard Hailwood L237-HD6 (read 2026-12-16)
     "@I392220664855@": "KVBC-JMK",  # Alice Hailwood 18 Mar 1810, child of Richard Hailwood L237-HD6 (read 2026-12-16)
     "@I392220664857@": "KCV7-RB7",  # Hester Hailwood 1812 = Esther Hailwood 1812-1892, child of Richard Hailwood L237-HD6 (read 2026-12-16)
