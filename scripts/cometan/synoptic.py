@@ -232,18 +232,21 @@ def try_join(a, f, why):
         return False
     a2f[a], f2a[f], how[a] = f, a, why
     return True
-q = collections.deque([ANC_ME])
-while q:
-    a = q.popleft(); f = a2f[a]
-    for role in "FM":
-        pa, pf = A_par[a][role], F_par[f][role]
-        if try_join(pa, pf, f"{'father' if role == 'F' else 'mother'} of {anc[a]['name']}"): q.append(pa)
-    for ca in A_ch[a]:
-        for cf in F_ch[f]:
-            if try_join(ca, cf, f"child of {anc[a]['name']}"): q.append(ca); break
-    for sa in A_sp[a]:
-        for sf in F_sp[f]:
-            if try_join(sa, sf, f"spouse of {anc[a]['name']}"): q.append(sa); break
+def walk(seeds):
+    """From each joined seed outward: father to father, mother to mother, child to child, spouse to spouse."""
+    q = collections.deque(seeds)
+    while q:
+        a = q.popleft(); f = a2f[a]
+        for role in "FM":
+            pa, pf = A_par[a][role], F_par[f][role]
+            if try_join(pa, pf, f"{'father' if role == 'F' else 'mother'} of {anc[a]['name']}"): q.append(pa)
+        for ca in A_ch[a]:
+            for cf in F_ch[f]:
+                if try_join(ca, cf, f"child of {anc[a]['name']}"): q.append(ca); break
+        for sa in A_sp[a]:
+            for sf in F_sp[f]:
+                if try_join(sa, sf, f"spouse of {anc[a]['name']}"): q.append(sa); break
+walk([ANC_ME])
 
 # FamilySearch ids found by searching FamilySearch's tree for the chain people the exports did not reach (Emma,
 # 2026-11-28: "once you've found them, then like set it up so that they're in the thing"). Matched on name, dates,
@@ -317,6 +320,9 @@ FS_FOUND_1215 = {
 for a, f in FS_FOUND_1215.items():
     if a not in a2f and f not in f2a:
         a2f[a], f2a[f], how[a] = f, a, "found on FamilySearch, 2026-12-15 (parental debt)"
+# The walk goes on from the hand-found people too (2026-12-15): they were joined after it had ended, so their parents,
+# children and spouses were never tried (Richard Hardacre 1810 and four more, same name and year on both sides).
+walk([a for a in {**FS_FOUND, **FS_FOUND_1215} if a2f.get(a) in fs])
 
 # ---------- join Geni profiles to joined people (needs a relative to agree) ----------
 REL = {"father": "F", "mother": "M", "son": "C", "daughter": "C", "husband": "S", "wife": "S"}
