@@ -361,6 +361,15 @@ for a, f in FS_JUDGED.items():
 # that name a different mother are left apart: Grace Reed, Margaret Ellen Roscoe, Mary Wilding, Ruth Waterhouse; and
 # Hannah Kerfoot's FamilySearch parents (James Kerfoot 1695, Ann Marsden) are not the tree's (Edward Kerfoot c1723).
 FS_READ = {
+    "@I392220908363@": "LRF9-X1G",  # Thomas Brierley 6 Oct 1779, child of Thomas Brierley M4JD-TMT (read 2026-12-16)
+    "@I392220908364@": "LRF1-8NX",  # Sarah Brierley 08 JAN 1782, child of Thomas Brierley M4JD-TMT (read 2026-12-16)
+    "@I392220908359@": "LRF1-DZS",  # James Brierley 01 SEP 1784, child of Thomas Brierley M4JD-TMT (read 2026-12-16)
+    "@I392220908362@": "LRF1-XFV",  # John Brierley 13 JUN 1786, child of Thomas Brierley M4JD-TMT (read 2026-12-16)
+    "@I392220908365@": "LRFR-GBM",  # Richard Brierley 25 Oct 1788, child of Thomas Brierley M4JD-TMT (read 2026-12-16)
+    "@I392220908366@": "LRF1-XSG",  # Sally Brierley 07 DEC 1789, child of Thomas Brierley M4JD-TMT (read 2026-12-16)
+    "@I392220908357@": "M671-N6T",  # Richard Brierley 25 Oct 1792, child of Thomas Brierley M4JD-TMT (read 2026-12-16)
+    "@I392220672991@": "LWH9-7N4",  # James Stringfellow 1777-1777, child of James Stringfellow L7WV-L1T (read 2026-12-16; died 1777 both sides)
+    "@I392220632927@": "G3DK-2LX",  # James Stringfellow 8 Nov 1778, child of James Stringfellow L7WV-L1T (read 2026-12-16)
     "@I392234743918@": "LCTJ-FCD",  # Jane Latham 31 Jan 1762, family of Henry Moon M6W6-BMZ (read 2026-12-16)
     "@I392234745382@": "KL6L-D6N",  # Robert Moon 3 Oct 1784, family of Henry Moon M6W6-BMZ (read 2026-12-16)
     "@I392235626630@": "GCW4-1HQ",  # Alice Moon 24 Sep 1786, family of Henry Moon M6W6-BMZ (read 2026-12-16)
