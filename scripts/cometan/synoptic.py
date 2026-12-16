@@ -361,6 +361,7 @@ for a, f in FS_JUDGED.items():
 # that name a different mother are left apart: Grace Reed, Margaret Ellen Roscoe, Mary Wilding, Ruth Waterhouse; and
 # Hannah Kerfoot's FamilySearch parents (James Kerfoot 1695, Ann Marsden) are not the tree's (Edward Kerfoot c1723).
 FS_READ = {
+    "@I392220943650@": "GNDZ-MJK",  # Edmund Turner Oct 1863 Samlesbury-19 Apr 1938 (FS 1864-17 Apr 1938 Preston), son of Ann Turner G2QF-HS2 (read 2026-12-16)
     "@I392153194575@": "PJ1S-K7S",  # Mary Farnworth 16 Nov 1885-19 Apr 1886 Preston (created 2026-12-16 as child of Edward Farnworth G3ZW-M58 and Elizabeth G3Z7-YMH; no match)
     "@I392153194571@": "G3ZW-SX9",  # William Farnworth 18 Nov 1889, child of Edward Farnworth G3ZW-M58 and Elizabeth Holden G3Z7-YMH (read 2026-12-16)
     "@I392153194572@": "G3Z7-BJ7",  # John Farnworth 1 Jan 1891, child of Edward Farnworth G3ZW-M58 and Elizabeth Holden G3Z7-YMH (read 2026-12-16)
