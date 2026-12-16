@@ -361,6 +361,18 @@ for a, f in FS_JUDGED.items():
 # that name a different mother are left apart: Grace Reed, Margaret Ellen Roscoe, Mary Wilding, Ruth Waterhouse; and
 # Hannah Kerfoot's FamilySearch parents (James Kerfoot 1695, Ann Marsden) are not the tree's (Edward Kerfoot c1723).
 FS_READ = {
+    "@I392153194571@": "G3ZW-SX9",  # William Farnworth 18 Nov 1889, child of Edward Farnworth G3ZW-M58 and Elizabeth Holden G3Z7-YMH (read 2026-12-16)
+    "@I392153194572@": "G3Z7-BJ7",  # John Farnworth 1 Jan 1891, child of Edward Farnworth G3ZW-M58 and Elizabeth Holden G3Z7-YMH (read 2026-12-16)
+    "@I392153194574@": "G3Z7-L99",  # Edward Farnworth 28 Dec 1892 (FS 1893), child of Edward Farnworth G3ZW-M58 and Elizabeth Holden G3Z7-YMH (read 2026-12-16)
+    "@I392291442452@": "G3Z7-2FM",  # Mary Ann Farnworth 23 Mar 1895, child of Edward Farnworth G3ZW-M58 and Elizabeth Holden G3Z7-YMH (read 2026-12-16)
+    "@I392153194577@": "G3Z7-L94",  # Ellen Farnworth 6 Aug 1897 = Nellie Farnworth 1898, child of Edward Farnworth G3ZW-M58 and Elizabeth Holden G3Z7-YMH (read 2026-12-16)
+    "@I392153194578@": "G3ZW-7G6",  # Margaret Farnworth 9 Aug 1899, child of Edward Farnworth G3ZW-M58 and Elizabeth Holden G3Z7-YMH (read 2026-12-16)
+    "@I392202224335@": "GDRS-3LB",  # Winifred Farnworth 15 May 1902 = Winnifede Farnworth 1902, child of Edward Farnworth G3ZW-M58 and Elizabeth Holden G3Z7-YMH (read 2026-12-16)
+    "@I392202224384@": "GDRS-FVV",  # Thomas Farnworth 29 Sep 1904 (FS 1905), child of Edward Farnworth G3ZW-M58 and Elizabeth Holden G3Z7-YMH (read 2026-12-16)
+    "@I392202224367@": "GDRS-7TF",  # Hilda Farnworth 10 Apr 1907, child of Edward Farnworth G3ZW-M58 and Elizabeth Holden G3Z7-YMH (read 2026-12-16)
+    "@I392220431422@": "GDRS-8DZ",  # Joseph Farnworth 3 Jan 1909, child of Edward Farnworth G3ZW-M58 and Elizabeth Holden G3Z7-YMH (read 2026-12-16)
+    "@I392153194570@": "G3ZW-M58",  # Edward Farnworth 4 Oct 1860-29 Jan 1943 Preston, father of Elizabeth Alice Farnworth G3Z7-RTC (read 2026-12-16)
+    "@I392150449004@": "G3Z7-YMH",  # Elizabeth Holden 24 Mar 1867-22 Apr 1949 = Elizabeth (FS 1864), mother of Elizabeth Alice Farnworth G3Z7-RTC; birth year differs (read 2026-12-16)
     "@I392554732106@": "PJ1S-59Q",  # John Hardacre 19 May 1857 Walton-le-Dale (created 2026-12-16 as child of Robert Hardacre GKVC-X1G and Grace Hodgkinson GKVZ-QF5; no match; a later John 1865 GKBJ-FDP suggests he died young)
     "@I392312266979@": "GKVZ-7S4",  # Elizabeth Hardacre 1853 = Elizabeth Hodgkinson 1852-1909, wife of James Reed GKVC-LX4 and mother of Grace Reed GC62-1M9; on FamilySearch already the daughter of Robert Hardacre GKVC-X1G and Grace Hodgkinson, born before their 1853 marriage (read 2026-12-16)
     "@I392220551579@": "PJ1S-66W",  # Ann Hardacre 1 Apr 1852-13 Apr 1853 Walton-le-Dale (created 2026-12-16 as child of Richard Hardacre GKVZ-SXD and Ann Walker GKVZ-74M; no match)
