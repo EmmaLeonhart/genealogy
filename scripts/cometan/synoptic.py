@@ -361,6 +361,8 @@ for a, f in FS_JUDGED.items():
 # that name a different mother are left apart: Grace Reed, Margaret Ellen Roscoe, Mary Wilding, Ruth Waterhouse; and
 # Hannah Kerfoot's FamilySearch parents (James Kerfoot 1695, Ann Marsden) are not the tree's (Edward Kerfoot c1723).
 FS_READ = {
+    "@I392220908207@": "KHR5-BLD",  # Ann Walmsley b. 18 Mar 1811 Mellor, same date; FamilySearch parents John Walmsley K4V5-DY3 and Ann KZXC-KQP (a bare copy); parentage disputed (read 2026-12-16)
+    "@I392220908212@": "GVD6-LD2",  # John Walmsley chr. 22 Jan 1815 Blackburn, same date; FamilySearch parents John Walmsley MQVH-2YD and Ann Smith GM33-12V: parentage disputed (read 2026-12-16)
     "@I392220676536@": "KHTN-H92",  # James Whittle 1766, child of Henry Whittle L4CV-RW3 (read 2026-12-16)
     "@I392220676537@": "M4YY-K5D",  # Betty Whittle 1767, child of Henry Whittle L4CV-RW3 (read 2026-12-16)
     "@I392220676539@": "M4BS-RLZ",  # Thomas Whittle 1769, child of Henry Whittle L4CV-RW3 (read 2026-12-16)
