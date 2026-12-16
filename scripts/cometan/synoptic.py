@@ -235,6 +235,9 @@ def try_join(a, f, why):
 # Joins the walk would make wrongly, set before it runs so it cannot (a hand dict below only fills gaps). Each one read
 # on FamilySearch, with the evidence in reports/cometan/synoptic/familysearch-parent-additions.tsv.
 FS_CORRECTED = {
+    # John Prescott b. 7 Dec 1881, d. 1959, son of Joseph Prescott LTGH-QG6: LD1S-34H (1881-1959). The walk took his
+    # infant brother GM7R-K3S (28 Dec 1878-22 Feb 1879), who could not have married Elizabeth Ann Kellett. (2026-12-16)
+    "@I392217254474@": "LD1S-34H",
     # Robert Moon, husband of Ellen Dickinson and father of Henry 1764: 99SB-LLQ (1735-1785). The tree carries the
     # June 1722 christening of his elder brother of the same name, GLKX-F33, which the walk matched (2026-12-16).
     "@I392217615034@": "99SB-LLQ",
@@ -361,6 +364,9 @@ for a, f in FS_JUDGED.items():
 # that name a different mother are left apart: Grace Reed, Margaret Ellen Roscoe, Mary Wilding, Ruth Waterhouse; and
 # Hannah Kerfoot's FamilySearch parents (James Kerfoot 1695, Ann Marsden) are not the tree's (Edward Kerfoot c1723).
 FS_READ = {
+    "@I392217261657@": "LD1S-3NR",  # Theresa Prescott 14 Dec 1899-2 Mar 1976 = Teresa Prescott 1899-1976, child of Joseph Prescott LTGH-QG6 (read 2026-12-16)
+    "@I392165740309@": "L42C-XLK",  # William Parkinson 11 Nov 1841-23 Nov 1923 Chorley (FS 1840), father of Ellen Parkinson 96DR-SBC (read 2026-12-16)
+    "@I392165740313@": "L42C-XL2",  # Rosannah Heald 3 Nov 1842 (FS 1842-1910), mother of Ellen Parkinson 96DR-SBC (m. 17 Apr 1865 Chorley; read 2026-12-16)
     "@I392220633740@": "LB4C-JZ9",  # Edward Stringfellow Oct 1902, child of Alfred Stringfellow LH5J-27L (read 2026-12-16)
     "@I392220633743@": "LB4C-LWS",  # Margaret Stringfellow 1905, child of Alfred Stringfellow LH5J-27L (read 2026-12-16)
     "@I392220633742@": "LB4C-LGR",  # Annie Stringfellow 25 Aug 1906, child of Alfred Stringfellow LH5J-27L (read 2026-12-16)
