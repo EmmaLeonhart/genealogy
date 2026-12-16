@@ -361,6 +361,17 @@ for a, f in FS_JUDGED.items():
 # that name a different mother are left apart: Grace Reed, Margaret Ellen Roscoe, Mary Wilding, Ruth Waterhouse; and
 # Hannah Kerfoot's FamilySearch parents (James Kerfoot 1695, Ann Marsden) are not the tree's (Edward Kerfoot c1723).
 FS_READ = {
+    "@I392220483269@": "LC89-4N9",  # Mary Ann Hardeker 1852, child of John Hardacre G5KS-Q3H and Agnes Parkinson LC89-4HM (read 2026-12-16)
+    "@I392220489249@": "GNF6-9XT",  # Richard Hardacre 11 Apr 1853, child of John Hardacre G5KS-Q3H and Agnes Parkinson LC89-4HM (read 2026-12-16)
+    "@I392220483467@": "LC89-HS6",  # James Hardacre 26 Mar 1855, child of John Hardacre G5KS-Q3H and Agnes Parkinson LC89-4HM (read 2026-12-16)
+    "@I392220483469@": "LC89-HCQ",  # Matthew Hardacre 20 Mar 1857, child of John Hardacre G5KS-Q3H and Agnes Parkinson LC89-4HM (read 2026-12-16)
+    "@I392160446025@": "LC89-HDT",  # Jane Hardacre 6 Dec 1858, child of John Hardacre G5KS-Q3H and Agnes Parkinson LC89-4HM (read 2026-12-16)
+    "@I392220483271@": "LC89-H2Y",  # William Hardeker 1861, child of John Hardacre G5KS-Q3H and Agnes Parkinson LC89-4HM (read 2026-12-16)
+    "@I392220483470@": "2793-21H",  # John Hardacre 9 Dec 1862, child of John Hardacre G5KS-Q3H and Agnes Parkinson LC89-4HM (read 2026-12-16)
+    "@I392220483471@": "LC89-HY9",  # Agnes Hardacre 15 Jul 1865 (FS 1866), child of John Hardacre G5KS-Q3H and Agnes Parkinson LC89-4HM (read 2026-12-16)
+    "@I392220483472@": "LC89-C96",  # Margaret Hardacre 23 Jan 1868, child of John Hardacre G5KS-Q3H and Agnes Parkinson LC89-4HM (read 2026-12-16)
+    "@I392220483474@": "LC89-CW5",  # Elizabeth Ellen Hardacre 1870, child of John Hardacre G5KS-Q3H and Agnes Parkinson LC89-4HM (read 2026-12-16)
+    "@I392220483475@": "LC89-C85",  # Thomas Hardacre 1873 (FS 1872), child of John Hardacre G5KS-Q3H and Agnes Parkinson LC89-4HM (read 2026-12-16)
     "@I392220631477@": "M6HD-2WJ",  # Richard Hailwood 1836, child of William Hailwood M4JM-QRV (read 2026-12-16)
     "@I392220631344@": "KHVG-1ZT",  # Esther Hailwood Abt. 1839 (FS 1837), child of William Hailwood M4JM-QRV (read 2026-12-16)
     "@I392220631345@": "M4B4-GFJ",  # Ellen Hailwood abt 1848 (FS 1847), child of William Hailwood M4JM-QRV (read 2026-12-16)
@@ -375,7 +386,8 @@ FS_READ = {
     "@I392220630354@": "LH5F-Y7M",  # Mary Jane Stringfellow 30 Sep 1877, child of Edward Stringfellow LH5F-YST (read 2026-12-16)
     "@I392165740258@": "LH5J-27L",  # Alfred Stringfellow 9 Jun 1879, child of Edward Stringfellow LH5F-YST (read 2026-12-16)
     "@I392220630355@": "LH5J-2WD",  # Edward Stringfellow 27 May 1883 (FS 1884), child of Edward Stringfellow LH5F-YST (read 2026-12-16)
-    "@I392153149124@": "LKDV-HC7",  # John Hardacre b. 4 Jun 1826 Walton-le-Dale, d. 1871 Chorley (both exact; no parents on FamilySearch; read 2026-12-16)
+    "@I392153149124@": "G5KS-Q3H",  # John Hardacre b. 4 Jun 1826 = G5KS-Q3H (b. 1824), husband of Agnes Parkinson LC89-4HM with the same 11 children as the tree; LKDV-HC7 (b. 4 Jun 1826, d. 1871 Chorley, no family) is likely the same man: merge candidate (read 2026-12-16)
+    "@I392153149187@": "LC89-4HM",  # Agnes Parkinson b. 9 Oct 1831 (FS 1825), d. 8 Jan 1885 (FS Mar quarter 1885, Chorley), wife of John Hardacre G5KS-Q3H (read 2026-12-16)
     "@I392220675994@": "LHG2-NVF",  # Noah Amos Stringfellow b. 26 Jan 1847 Wrightington = Noah Stringfellow LHG2-NVF (same date and place; FamilySearch parents William Stringfellow LBYY-CK1 and Elizabeth Benson, not James and Elizabeth Turner: disputed; read 2026-12-16)
     "@I392220675989@": "LH5F-YSP",  # Thomas Stringfellow 24 Nov 1834-1894 = Thomas Eastwood Stringfellow 1834-1894, child of James Stringfellow LZ4L-5BJ and Elizabeth Turner LZ4L-RWV (read 2026-12-16)
     "@I392220676006@": "LHT2-S4H",  # James Stringfellow 15 Feb 1836-1890, child of James Stringfellow LZ4L-5BJ and Elizabeth Turner LZ4L-RWV (read 2026-12-16)
