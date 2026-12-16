@@ -352,6 +352,7 @@ for a, f in FS_JUDGED.items():
 # that name a different mother are left apart: Grace Reed, Margaret Ellen Roscoe, Mary Wilding, Ruth Waterhouse; and
 # Hannah Kerfoot's FamilySearch parents (James Kerfoot 1695, Ann Marsden) are not the tree's (Edward Kerfoot c1723).
 FS_READ = {
+    "@I392556125860@": "L56X-G9J",  # Robert Gee, father of John Gee GH1H-VXG (attached 2026-12-16)
     "@I392238037507@": "KD17-9JY",  # Edward Smith, father of Ellen Smith LW6T-WLS (attached 2026-12-16)
     "@I392238037588@": "K8MG-B85",  # Ellen (attached 2026-12-16)
     "@I392359901112@": "PJBR-D3D",  # Thomas Fish, father of John Fish LW6T-WVX (created 2026-12-16)
