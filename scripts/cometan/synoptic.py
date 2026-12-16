@@ -361,6 +361,15 @@ for a, f in FS_JUDGED.items():
 # that name a different mother are left apart: Grace Reed, Margaret Ellen Roscoe, Mary Wilding, Ruth Waterhouse; and
 # Hannah Kerfoot's FamilySearch parents (James Kerfoot 1695, Ann Marsden) are not the tree's (Edward Kerfoot c1723).
 FS_READ = {
+    "@I392234743918@": "LCTJ-FCD",  # Jane Latham 31 Jan 1762, family of Henry Moon M6W6-BMZ (read 2026-12-16)
+    "@I392234745382@": "KL6L-D6N",  # Robert Moon 3 Oct 1784, family of Henry Moon M6W6-BMZ (read 2026-12-16)
+    "@I392235626630@": "GCW4-1HQ",  # Alice Moon 24 Sep 1786, family of Henry Moon M6W6-BMZ (read 2026-12-16)
+    "@I392235626632@": "LZDJ-467",  # Henry Moon 4 Jan 1789, family of Henry Moon M6W6-BMZ (read 2026-12-16)
+    "@I392235626633@": "GLTR-DMJ",  # Mary Moon 3 Feb 1799, family of Henry Moon M6W6-BMZ (read 2026-12-16)
+    "@I392235626634@": "LHVR-CKX",  # Peter Moon 19 Jul 1801, family of Henry Moon M6W6-BMZ (read 2026-12-16)
+    "@I392235626635@": "PMK7-YDY",  # John Moon 06 Mar 1791, family of Henry Moon M6W6-BMZ (read 2026-12-16)
+    "@I392235626636@": "LD5J-ZCK",  # Elizabeth Moon 8 Sep 1793, family of Henry Moon M6W6-BMZ (read 2026-12-16)
+    "@I392235634756@": "LZ5F-SDW",  # Thomas Moon 17 Apr 1796, family of Henry Moon M6W6-BMZ (read 2026-12-16)
     "@I392221986662@": "LZKM-T17",  # Ellen Dicconson = Ellen Dickinson 1738-1809 (read 2026-12-16)
     "@I392234743857@": "M6W6-BMZ",  # Henry Moon 1764-1802 (read 2026-12-16)
     "@I392160445434@": "991W-B25",  # Anne Cockin = "Agnes", wife of Allan Oscliff 991W-B2X (read 2026-12-16)
