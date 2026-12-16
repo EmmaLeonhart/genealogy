@@ -361,6 +361,12 @@ for a, f in FS_JUDGED.items():
 # that name a different mother are left apart: Grace Reed, Margaret Ellen Roscoe, Mary Wilding, Ruth Waterhouse; and
 # Hannah Kerfoot's FamilySearch parents (James Kerfoot 1695, Ann Marsden) are not the tree's (Edward Kerfoot c1723).
 FS_READ = {
+    "@I392166146985@": "KD9X-W4J",  # William Lee = William Leigh 1797-1867 (tree b. Oct 1792), m. Elizabeth Mackrell Leyland 1820 (read 2026-12-16 on Martha GPCY-7WD)
+    "@I392166146987@": "KZKH-H68",  # Elizabeth Mackarell = Elizabeth Mackrell 1801-1877 (read 2026-12-16)
+    "@I392241508183@": "GPCY-HFZ",  # Helen Lee 19 Dec 1834, child of William Leigh KD9X-W4J (read 2026-12-16)
+    "@I392241508087@": "L2YC-NMX",  # Ann Lee 31 May 1837, child of William Leigh KD9X-W4J (read 2026-12-16)
+    "@I392241508957@": "GPCT-SWS",  # Robert Lee 1824, child of William Leigh KD9X-W4J (read 2026-12-16)
+    "@I392241507994@": "GPCB-XFC",  # William Lee 1845, child of William Leigh KD9X-W4J (read 2026-12-16)
     "@I392220078437@": "MHC1-1NM",  # Henry Cowperthwaite 25 Oct 1791, child of Henry Cowperthwaite L4QD-MKT (read 2026-12-16)
     "@I392220078436@": "MHZM-7WQ",  # Elizabeth Cowperthwaite 5 Sep 1793, child of Henry Cowperthwaite L4QD-MKT (read 2026-12-16)
     "@I392220078435@": "MHZQ-GNW",  # Thomas Airey Cowperthwaite 24 Jul 1797, child of Henry Cowperthwaite L4QD-MKT (read 2026-12-16)
