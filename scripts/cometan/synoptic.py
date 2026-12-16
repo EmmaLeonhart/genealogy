@@ -361,6 +361,11 @@ for a, f in FS_JUDGED.items():
 # that name a different mother are left apart: Grace Reed, Margaret Ellen Roscoe, Mary Wilding, Ruth Waterhouse; and
 # Hannah Kerfoot's FamilySearch parents (James Kerfoot 1695, Ann Marsden) are not the tree's (Edward Kerfoot c1723).
 FS_READ = {
+    "@I392220675324@": "M4B9-Q23",  # Alice Turner b. 1 Jan 1807 (found by the Add Child form, attached to Thomas Turner PC8H-5JM and Ann Seddon, 2026-12-16)
+    "@I392220675337@": "PJBB-43K",  # Mary Turner 1809 Wrightington (created 2026-12-16 as child of Thomas Turner and Ann Seddon; no match with date and place)
+    "@I392220675336@": "PJBB-PFQ",  # Jane Turner 1813 Wrightington (created 2026-12-16, same)
+    "@I392220675334@": "PJBB-8M8",  # Peter Turner 1818 Wrightington (created 2026-12-16, same)
+    "@I392220675335@": "M4BS-Y68",  # Thomas Turner b. 28 May 1815, chr. Eccleston by Chorley 25 Jun 1815, under a bare Thomas Turner M4BS-Y6P and Ann M4BS-YX7 (read 2026-12-16)
     "@I392220662745@": "M46Q-SJ9",  # James Seddon 7 May 1783, child of Robert Seddon G2PC-86Y (read 2026-12-16)
     "@I392220662746@": "G2PC-W4J",  # John Seddon 28 Oct 1788, child of Robert Seddon G2PC-86Y (read 2026-12-16)
     "@I392220662747@": "G4JY-S2F",  # Margaret Seddon 20 Jul 1790, child of Robert Seddon G2PC-86Y (read 2026-12-16)
