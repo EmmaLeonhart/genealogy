@@ -20,7 +20,7 @@ ROOT = Path(__file__).resolve().parents[1]
 TABLE = ROOT / "reports" / "name-kind-fixes.tsv"
 FIX = ROOT / "reports" / "wikidata-corrections.txt"
 API = "https://www.wikidata.org/w/api.php"
-UA = {"User-Agent": "genealogy-name-kind-fixes/1.0 (github.com/EmmaLeonhart/genealogy; read-only lookups)"}
+UA = {"User-Agent": "genealogy-name-kind-fixes/1.0 (read-only lookups)"}
 
 
 def _get(params):
