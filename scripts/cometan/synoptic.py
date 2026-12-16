@@ -346,9 +346,65 @@ FS_JUDGED = {
 for a, f in FS_JUDGED.items():
     if a not in a2f and f not in f2a:
         a2f[a], f2a[f], how[a] = f, a, "judged the same person, 2026-12-15 (unjoined-parents.tsv)"
+# Read on FamilySearch, 2026-12-15: the joined child's own page names this parent, whom the exports did not have
+# (reports/cometan/synoptic/familysearch-parent-reads.tsv); each judged the same person as the tree's (married name
+# against maiden name, a spelling, unnamed against named; the Dickinsons' surnames are swapped on FamilySearch). Four
+# that name a different mother are left apart: Grace Reed, Margaret Ellen Roscoe, Mary Wilding, Ruth Waterhouse.
+FS_READ = {
+    "@I392256807994@": "LFZD-29X",  # John Gardner = John Gardner 1851, father of Agnes Gardner G8QV-19N
+    "@I392256807997@": "G8QV-Y2Z",  # Elizabeth Gardner = Elizabeth Seed 1854, mother of Agnes Gardner G8QV-19N
+    "@I392295270161@": "M4F1-CQ6",  # James Dickinson = James Yates 1818, father of Alice Jane Dickinson LDHS-WF1
+    "@I392295270189@": "KLZ4-7HZ",  # Jane Yates = Jane Dickinson 1819, mother of Alice Jane Dickinson LDHS-WF1
+    "@I392221852190@": "L2M6-FSP",  # William Kerfoot = William Kerfoot 1868, father of Beatrice Kerfoot LTGQ-33P
+    "@I392221852192@": "L21W-VTT",  # Ann Walmsley = Ann Walmsley 1870, mother of Beatrice Kerfoot LTGQ-33P
+    "@I392350179953@": "KGM7-4WX",  # John Marsden = John Marsden 1841, father of Benjamin George Marsden LHRL-R9B
+    "@I392350179954@": "LW3Q-FH5",  # Mary Ann Marsden = Mary Ann Rostron 1844, mother of Benjamin George Marsden LHRL-R9B
+    "@I392353657285@": "LCDD-K67",  # William Turner = William Turner 1803, father of Catherine Turner KHLN-L1S
+    "@I392353657305@": "9H5W-3KP",  # Lucy Goodshaw = Lucy Goodshaw 1810, mother of Catherine Turner KHLN-L1S
+    "@I392260776842@": "PJGL-VVF",  # Henry Prescot = Henry Prescot 1776, father of David Prescott L1PB-QVL
+    "@I392221777328@": "M4NK-LMY",  # Ann Whittle = Ann Whittle 1787, mother of David Prescott L1PB-QVL
+    "@I392234648569@": "M6WL-GHJ",  # Jeremiah Rosbottom = Jeremiah Rosbottom 1777, father of Dorothy Rosbottom LD4R-MHN
+    "@I392234648576@": "M6WL-GC9",  # Winifred Whittle = Winefred Whittle 1783, mother of Dorothy Rosbottom LD4R-MHN
+    "@I392150451172@": "PJGG-733",  # Isabella Lee = Isabella Lee 1846, mother of Elizabeth Ellen Lancaster GQRR-PWM
+    "@I392220853346@": "49VR-X51",  # Ellena Holland = Ellena Holland 1593, mother of Elizabeth Leach LR3S-7SS
+    "@I392393380011@": "G3JM-6FD",  # Michael Gray = Michael Gray 1819, father of Ellen Gray LH28-XTJ
+    "@I392393428206@": "G3JM-YBL",  # Ann Prince = Ann Prince 1823, mother of Ellen Gray LH28-XTJ
+    "@I392220632964@": "KHGQ-TXJ",  # John Roper = John Roper 1734, father of Ellen Roper LCCJ-LZW
+    "@I392220675591@": "LVN9-X7M",  # Elizabeth Parker = Elizabeth 1730, mother of Ellen Roper LCCJ-LZW
+    "@I392350181183@": "L42C-J3B",  # Thomas Harrison = Thomas Harrison 1870, father of Fanny Harrison LTZ3-1VZ
+    "@I392350181184@": "M1SG-S7H",  # Dorothy B Harrison = Dorothy Boardman Greenwood 1875, mother of Fanny Harrison LTZ3-1VZ
+    "@I392222032302@": "G7J8-2GM",  # William McMellon = William McMellon 1860, father of Francis McMellon GSLL-9JF
+    "@I392222034557@": "G7J8-L5T",  # Annie Cotton = Ann Cotton 1857, mother of Francis McMellon GSLL-9JF
+    "@I392241423568@": "GNFX-WXL",  # Richard Dickinson = Richard Dickinson 1874, father of Gertrude Dickinson G5PW-VYW
+    "@I392241423570@": "PHK6-C6J",  # Teresa Dickinson = Theresa Newsham 1873, mother of Gertrude Dickinson G5PW-VYW
+    "@I392312266976@": "GKVC-LX4",  # James Reed = James Reed 1854, father of Grace Reed GC62-1M9
+    "@I392286299001@": "GNDS-CV3",  # James Livesey = James Livesey 1858, father of James Livesey GXDJ-6X1
+    "@I392286299052@": "GNDS-QGS",  # Cicely Jane Waring = Cecily Jane Waring 1861, mother of James Livesey GXDJ-6X1
+    "@I392153194633@": "GNFX-F44",  # Joseph Turner = Joseph Turner 1885, father of Jane Turner GHYT-73V
+    "@I392150440184@": "G3Z7-RTC",  # Elizabeth Alice Farnworth = Elizabeth Alice Farnworth 1887, mother of Jane Turner GHYT-73V
+    "@I392351991053@": "MNFV-TJ1",  # Richard Gaulter = Richard Gaulter 1830, father of John Gaulter MH97-LLR
+    "@I392299316825@": "M45P-5PL",  # Thomas Clark = Thomas Clark 1862, father of John James Clark PH8B-BVM
+    "@I392299316826@": "PH8B-9XP",  # Mary Dewhurst = Mary Dewhurst 1868, mother of John James Clark PH8B-BVM
+    "@I392290630097@": "MHMS-535",  # Lawrence Turner = Lawrence Turner 1790, father of John Turner MHMS-53S
+    "@I392290630117@": "MHMS-5QZ",  # Margaret "Peggy" BAMBER (Turner) = Margaret Bamber 1797, mother of John Turner MHMS-53S
+    "@I392239865896@": "GQT7-WTF",  # Roger Roscoe = Roger Roscoe 1848, father of Margaret Ellen Roscoe G4J7-Q5Y
+    "@I392220562547@": "K6HV-643",  # James Turner = James Turner 1733, father of Margaret Turner GFVD-BKT
+    "@I392220562551@": "KC1G-RG3",  # Isabel Walmsley = Isabel Walmsley 1737, mother of Margaret Turner GFVD-BKT
+    "@I392359853725@": "M41Q-TK3",  # James Wilding = James Wilding, father of Mary Wilding LCCS-ZCR
+    "@I392350180176@": "PQGX-TTP",  # William Jas Morris = William James Morris 1858, father of Nellie Morris G7Q8-YKC
+    "@I392350180177@": "21RP-XQT",  # Jane Ann Morris = Jane Ann Gillett 1859, mother of Nellie Morris G7Q8-YKC
+    "@I392309232810@": "GMZH-VMF",  # Rowland Cornay of Roseacre = Rowland Cornall 1671, father of Richard Cornish M4YY-RVQ
+    "@I392353699665@": "MH7T-WCF",  # Rosamond Welsh\Walsh, 8thGGM = Rosamond Welsh 1674, mother of Richard Cornish M4YY-RVQ
+    "@I392220490653@": "LT24-SH9",  # Thomas Balshaw = Thomas Balshaw 1866, father of Thomas Balshaw GC6G-T8R
+    "@I392220490659@": "LYVY-65T",  # Alice Mills = Alice Mills 1862, mother of Thomas Balshaw GC6G-T8R
+    "@I392244651954@": "GTDG-BFN",  # Ellen "Helen" Nixon = Nixon, mother of Wilfred Gerard Cutler GTDG-R55
+}
+for a, f in FS_READ.items():
+    if a not in a2f and f not in f2a:
+        a2f[a], f2a[f], how[a] = f, a, "read on the child's FamilySearch page, 2026-12-15"
 # The walk goes on from the hand-found and judged people too (2026-12-15): they were joined after it had ended, so
 # their parents, children and spouses were never tried (Richard Hardacre 1810 and four more, same name and year).
-walk([a for a in {**FS_FOUND, **FS_FOUND_1215, **FS_JUDGED} if a2f.get(a) in fs])
+walk([a for a in {**FS_FOUND, **FS_FOUND_1215, **FS_JUDGED, **FS_READ} if a2f.get(a) in fs])
 
 # ---------- join Geni profiles to joined people (needs a relative to agree) ----------
 REL = {"father": "F", "mother": "M", "son": "C", "daughter": "C", "husband": "S", "wife": "S"}
