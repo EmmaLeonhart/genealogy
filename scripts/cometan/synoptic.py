@@ -361,6 +361,22 @@ for a, f in FS_JUDGED.items():
 # that name a different mother are left apart: Grace Reed, Margaret Ellen Roscoe, Mary Wilding, Ruth Waterhouse; and
 # Hannah Kerfoot's FamilySearch parents (James Kerfoot 1695, Ann Marsden) are not the tree's (Edward Kerfoot c1723).
 FS_READ = {
+    "@I392220078437@": "MHC1-1NM",  # Henry Cowperthwaite 25 Oct 1791, child of Henry Cowperthwaite L4QD-MKT (read 2026-12-16)
+    "@I392220078436@": "MHZM-7WQ",  # Elizabeth Cowperthwaite 5 Sep 1793, child of Henry Cowperthwaite L4QD-MKT (read 2026-12-16)
+    "@I392220078435@": "MHZQ-GNW",  # Thomas Airey Cowperthwaite 24 Jul 1797, child of Henry Cowperthwaite L4QD-MKT (read 2026-12-16)
+    "@I392220078434@": "L4QD-MJ1",  # Margaret Cowperthwaite 28 Feb 1799, child of Henry Cowperthwaite L4QD-MKT (read 2026-12-16)
+    "@I392403391565@": "MHZ4-68W",  # Agnes Cowperthwaite Aug 1803, child of Henry Cowperthwaite L4QD-MKT (read 2026-12-16)
+    "@I392220675964@": "LH5N-W4Y",  # Ellen Stringfellow 1800, child of James Stringfellow G3DK-2LX (read 2026-12-16)
+    "@I392220675969@": "LYYY-195",  # Ellen Stringfellow 1805, child of James Stringfellow G3DK-2LX (read 2026-12-16)
+    "@I392220675970@": "LZ4L-PGR",  # Jane Stringfellow May 1807, child of James Stringfellow G3DK-2LX (read 2026-12-16)
+    "@I392220675973@": "LY15-5ZQ",  # Elizabeth Stringfellow 27 Mar 1809, child of James Stringfellow G3DK-2LX (read 2026-12-16)
+    "@I392220632916@": "LZ4L-5BJ",  # James Stringfellow 27 Mar 1809, child of James Stringfellow G3DK-2LX (read 2026-12-16)
+    "@I392220675975@": "LH5N-WCS",  # Henry Stringfellow 15 Nov 1811, child of James Stringfellow G3DK-2LX (read 2026-12-16)
+    "@I392296669136@": "LWH9-7NW",  # William Stringfellow 14 Nov 1818, child of James Stringfellow G3DK-2LX (read 2026-12-16)
+    "@I392296669500@": "LWH9-W7B",  # Thomas Stringfellow 10 Jun 1821, child of James Stringfellow G3DK-2LX (read 2026-12-16)
+    "@I392220078433@": "G3F4-KPP",  # Ann Cowperthwaite 1787 = Anne Nancy (read 2026-12-16)
+    "@I392220675966@": "LH5N-WH3",  # Catherine Stringfellow 1802 = Catharine (read 2026-12-16)
+    "@I392220632932@": "LZ4L-PZL",  # Elizabeth Whittle 1781-1837, wife of James Stringfellow G3DK-2LX (read 2026-12-16)
     "@I392220661144@": "M4C9-CDV",  # John Baldwin 9 Nov 1787, child of William Baldwin K88S-82Q (read 2026-12-16)
     "@I392220661146@": "M483-YNY",  # William Baldwin 1792-1793 (read 2026-12-16)
     "@I392220661138@": "M46F-3J3",  # Sarah Baldwin 5 May 1794 = Sally Baldwin 1794 (read 2026-12-16)
