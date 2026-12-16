@@ -240,11 +240,11 @@ def walk(seeds):
         for role in "FM":
             pa, pf = A_par[a][role], F_par[f][role]
             if try_join(pa, pf, f"{'father' if role == 'F' else 'mother'} of {anc[a]['name']}"): q.append(pa)
-        for ca in A_ch[a]:
-            for cf in F_ch[f]:
+        for ca in sorted(A_ch[a], key=str):
+            for cf in sorted(F_ch[f], key=str):
                 if try_join(ca, cf, f"child of {anc[a]['name']}"): q.append(ca); break
-        for sa in A_sp[a]:
-            for sf in F_sp[f]:
+        for sa in sorted(A_sp[a], key=str):
+            for sf in sorted(F_sp[f], key=str):
                 if try_join(sa, sf, f"spouse of {anc[a]['name']}"): q.append(sa); break
 walk([ANC_ME])
 
