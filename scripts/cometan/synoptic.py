@@ -364,6 +364,15 @@ for a, f in FS_JUDGED.items():
 # that name a different mother are left apart: Grace Reed, Margaret Ellen Roscoe, Mary Wilding, Ruth Waterhouse; and
 # Hannah Kerfoot's FamilySearch parents (James Kerfoot 1695, Ann Marsden) are not the tree's (Edward Kerfoot c1723).
 FS_READ = {
+    "@I392221679321@": "GK6Z-3S2",  # Francis McMellon 25 May 1920, child of Francis McMellon GSLL-9JF (read 2026-12-16)
+    "@I392222031707@": "G5NC-XC9",  # Monica McMellon 13 Jun 1921, child of Francis McMellon GSLL-9JF (read 2026-12-16)
+    "@I392222032266@": "G5NC-6WG",  # Mary McMellon 25 Aug 1922, child of Francis McMellon GSLL-9JF (read 2026-12-16)
+    "@I392222031385@": "G5NC-CCB",  # Anthony McMellon 30 Jul 1923, child of Francis McMellon GSLL-9JF (read 2026-12-16)
+    "@I392222031920@": "G5NZ-J5M",  # Anne McMellon 11 Mar 1925, child of Francis McMellon GSLL-9JF (read 2026-12-16)
+    "@I392222030897@": "G5NC-XZQ",  # Leo McMellon 14 Mar 1926, child of Francis McMellon GSLL-9JF (read 2026-12-16)
+    "@I392222031608@": "G5NC-LDW",  # Bernard McMellon 21 Feb 1929, child of Francis McMellon GSLL-9JF (read 2026-12-16)
+    "@I392222034059@": "G5NZ-L3F",  # Agnes McMellon 20 Aug 1930, child of Francis McMellon GSLL-9JF (read 2026-12-16)
+    "@I392153194634@": "GNFX-CGH",  # Edward Turner 7 Jan 1911, child of Joseph Turner GNFX-F44 (read 2026-12-16)
     "@I392222106888@": "PJ1D-MH9",  # Martha Ann Tuson Jan 1908-Jan 1965 Chorley (created 2026-12-16 as wife of Henry Prescott GF34-FM3; no match as Tuson or Lancaster)
     "@I392220239406@": "PM4V-QRW",  # John Samuel Bacon 9 Sep 1898 Horwich-11 Oct 1981 (FS b. 1899 Horwich), same parents (read 2026-12-16)
     "@I392220372955@": "PMQ2-QZ1",  # Frederick Bacon 1863 = Frederick William Bacon (FS 1861), father of John Samuel Bacon PM4V-QRW (read 2026-12-16)
