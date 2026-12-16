@@ -364,6 +364,15 @@ for a, f in FS_JUDGED.items():
 # that name a different mother are left apart: Grace Reed, Margaret Ellen Roscoe, Mary Wilding, Ruth Waterhouse; and
 # Hannah Kerfoot's FamilySearch parents (James Kerfoot 1695, Ann Marsden) are not the tree's (Edward Kerfoot c1723).
 FS_READ = {
+    "@I392220631794@": "LX37-RL5",  # John Thomas Parkinson Jan 1862, child of William Parkinson L42C-XLK (read 2026-12-16)
+    "@I392220631796@": "L428-Y93",  # Joseph Parkinson 28 Sep 1865, child of William Parkinson L42C-XLK (read 2026-12-16)
+    "@I392220630997@": "LYDM-FB7",  # Jane Ann Parkinson 21 Feb 1867, child of William Parkinson L42C-XLK (read 2026-12-16)
+    "@I392220630998@": "L42C-XLV",  # James Parkinson 10 Aug 1868, child of William Parkinson L42C-XLK (read 2026-12-16)
+    "@I392220631795@": "L429-BGS",  # William Parkinson 17 Aug 1870, child of William Parkinson L42C-XLK (read 2026-12-16)
+    "@I392220631000@": "L42Q-9VC",  # Robert Parkinson 29 Jan 1872, child of William Parkinson L42C-XLK (read 2026-12-16)
+    "@I392308506080@": "96DR-SG6",  # Eliza Alice Parkinson 31 Jan 1875, child of William Parkinson L42C-XLK (read 2026-12-16)
+    "@I392220631002@": "96DR-ST9",  # Margaret Parkinson 25 Feb 1877, child of William Parkinson L42C-XLK (read 2026-12-16)
+    "@I392220631003@": "L42W-VR4",  # George Parkinson 26 Jan 1882, child of William Parkinson L42C-XLK (read 2026-12-16)
     "@I392221987143@": "G35W-C3V",  # Elizabeth Ann Kellett 27 Oct 1879-2 Apr 1969, wife of John Prescott LD1S-34H (m. 1907 Chorley; read 2026-12-16)
     "@I392222106886@": "GQMY-MFW",  # Margaret Prescott 28 Aug 1908-2 Feb 1991, child of John Prescott LD1S-34H and Elizabeth Ann Kellett (read 2026-12-16)
     "@I392221987144@": "GF34-FM3",  # Henry Prescott 3 Oct 1913-6 Mar 1985, child of John Prescott LD1S-34H and Elizabeth Ann Kellett (read 2026-12-16)
