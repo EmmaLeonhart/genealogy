@@ -364,6 +364,9 @@ for a, f in FS_JUDGED.items():
 # that name a different mother are left apart: Grace Reed, Margaret Ellen Roscoe, Mary Wilding, Ruth Waterhouse; and
 # Hannah Kerfoot's FamilySearch parents (James Kerfoot 1695, Ann Marsden) are not the tree's (Edward Kerfoot c1723).
 FS_READ = {
+    "@I392202224901@": "PJ4L-YK6",  # John Thomas Arrowsmith 20 Apr 1897 Leagram-25 Jan 1962 = John Arrowsmith b. 1898 Leagram (1901 census), same parents (read 2026-12-16)
+    "@I392202224982@": "L5TB-SF5",  # John Arrowsmith abt 1862 (FS 1862), father of John Thomas Arrowsmith PJ4L-YK6 (m. 15 May 1895 Chipping; read 2026-12-16)
+    "@I392202225002@": "PJ4G-D43",  # Sarah Agnes Cross 16 Apr 1874 (FS 1875), mother of John Thomas Arrowsmith PJ4L-YK6 (read 2026-12-16)
     "@I392309591921@": "GNDB-2DX",  # John Hardacre 1892-9 Dec 1917 Walton-le-Dale = John Hunter Hardacre b. 17 Jun 1892 d. 1917 France; FS father Richard 1869 GFPS-QR9, tree father Richard 1847 9H5W-373 (disputed; read 2026-12-16)
     "@I392309591701@": "GNDB-BBD",  # Martha 1869-11 Dec 1928 = Martha Hunter 1869-1928, mother of John Hunter Hardacre GNDB-2DX (read 2026-12-16)
     "@I392220550918@": "GPCD-2ZZ",  # Grace Hardacre 15 Aug 1886, child of John Hardacre GKBJ-FDP (read 2026-12-16)
