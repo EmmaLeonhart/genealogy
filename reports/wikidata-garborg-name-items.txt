@@ -78,6 +78,62 @@ wd:Q142494427	P5056	LAST	P144	wd:Q142494414	S2600	"6000000148776619412"
 #   Q142536958 William Sarginson: P5056 patronym or matronym = the item just created
 wd:Q142536958	P5056	LAST	S2600	"6000000148794521909"
 
+# Hodgkinson -- patronymic, 1 bearer(s) in the batches
+# create a new item
+CREATE
+#   the item just created: set the en label to "Hodgkinson"
+LAST	Len	"Hodgkinson"
+#   set the mul label to "Hodgkinson"
+LAST	Lmul	"Hodgkinson"
+#   set the ja label to "ホドグキンソン"
+LAST	Lja	"ホドグキンソン"
+#   set the zh label to "霍德格金松"
+LAST	Lzh	"霍德格金松"
+#   set the ko label to "호득킨손"
+LAST	Lko	"호득킨손"
+#   set the en description to "patronymic"
+LAST	Den	"patronymic"
+#   P31 instance of = Q110874 patronymic
+LAST	P31	wd:Q110874
+#   P31 instance of = Q130444148
+LAST	P31	wd:Q130444148
+#   P31 instance of = Q10673705
+LAST	P31	wd:Q10673705
+#   P31 instance of = Q141584760
+LAST	P31	wd:Q141584760
+#   P1705 native label = mul:"Hodgkinson"
+LAST	P1705	mul:"Hodgkinson"
+#   P282 writing system = Q8229 Latin script
+LAST	P282	wd:Q8229
+#   Q142618999 John Hodgkinson Lund: P5056 patronym or matronym = the item just created, qualified P144 based on Q142606902 John Lund
+wd:Q142618999	P5056	LAST	P144	wd:Q142606902	S2600	"6000000148776618942"
+
+# Osliff -- family, 2 bearer(s) in the batches
+# create a new item
+CREATE
+#   the item just created: set the en label to "Osliff"
+LAST	Len	"Osliff"
+#   set the mul label to "Osliff"
+LAST	Lmul	"Osliff"
+#   set the ja label to "オスリッフ"
+LAST	Lja	"オスリッフ"
+#   set the zh label to "奥斯利夫"
+LAST	Lzh	"奥斯利夫"
+#   set the ko label to "오스리프"
+LAST	Lko	"오스리프"
+#   set the en description to "family name"
+LAST	Den	"family name"
+#   P31 instance of = Q101352
+LAST	P31	wd:Q101352
+#   P1705 native label = mul:"Osliff"
+LAST	P1705	mul:"Osliff"
+#   P282 writing system = Q8229 Latin script
+LAST	P282	wd:Q8229
+#   Q142449321 Alice Osliff: P734 family name = the item just created
+wd:Q142449321	P734	LAST	S2600	"6000000148794521980"
+#   Q142619077 Allan Osliff: P734 family name = the item just created
+wd:Q142619077	P734	LAST	S2600	"6000000148794522161"
+
 # de Clinton -- family, 2 bearer(s) in the batches
 # create a new item
 CREATE
@@ -408,34 +464,10 @@ LAST	P1705	mul:"Nd"
 #   P282 writing system = Q8229 Latin script
 LAST	P282	wd:Q8229
 
-# Osliff -- family, 1 bearer(s) in the batches
-# create a new item
-CREATE
-#   set the en label to "Osliff"
-LAST	Len	"Osliff"
-#   set the mul label to "Osliff"
-LAST	Lmul	"Osliff"
-#   set the ja label to "オスリッフ"
-LAST	Lja	"オスリッフ"
-#   set the zh label to "奥斯利夫"
-LAST	Lzh	"奥斯利夫"
-#   set the ko label to "오스리프"
-LAST	Lko	"오스리프"
-#   set the en description to "family name"
-LAST	Den	"family name"
-#   P31 instance of = Q101352
-LAST	P31	wd:Q101352
-#   P1705 native label = mul:"Osliff"
-LAST	P1705	mul:"Osliff"
-#   P282 writing system = Q8229 Latin script
-LAST	P282	wd:Q8229
-#   Q142449321 Alice Osliff: P734 family name = the item just created
-wd:Q142449321	P734	LAST	S2600	"6000000148794521980"
-
 # Pilkington Haythorn -- family, 1 bearer(s) in the batches
 # create a new item
 CREATE
-#   the item just created: set the en label to "Pilkington Haythorn"
+#   set the en label to "Pilkington Haythorn"
 LAST	Len	"Pilkington Haythorn"
 #   set the mul label to "Pilkington Haythorn"
 LAST	Lmul	"Pilkington Haythorn"
@@ -455,6 +487,36 @@ LAST	P1705	mul:"Pilkington Haythorn"
 LAST	P282	wd:Q8229
 #   Q142391976 Alice Pilkington or Haythorn: P734 family name = the item just created, qualified P3831 object of statement has role Q2507958 birth name
 wd:Q142391976	P734	LAST	P3831	wd:Q2507958	S2600	"6000000148776599116"
+
+# Sargantson -- patronymic, 1 bearer(s) in the batches
+# create a new item
+CREATE
+#   the item just created: set the en label to "Sargantson"
+LAST	Len	"Sargantson"
+#   set the mul label to "Sargantson"
+LAST	Lmul	"Sargantson"
+#   set the ja label to "サルガントソン"
+LAST	Lja	"サルガントソン"
+#   set the zh label to "萨尔甘特松"
+LAST	Lzh	"萨尔甘特松"
+#   set the ko label to "사르간트손"
+LAST	Lko	"사르간트손"
+#   set the en description to "patronymic"
+LAST	Den	"patronymic"
+#   P31 instance of = Q110874 patronymic
+LAST	P31	wd:Q110874
+#   P31 instance of = Q130444148
+LAST	P31	wd:Q130444148
+#   P31 instance of = Q10673705
+LAST	P31	wd:Q10673705
+#   P31 instance of = Q141584760
+LAST	P31	wd:Q141584760
+#   P1705 native label = mul:"Sargantson"
+LAST	P1705	mul:"Sargantson"
+#   P282 writing system = Q8229 Latin script
+LAST	P282	wd:Q8229
+#   Q142619168 Timothy Sargantson: P5056 patronym or matronym = the item just created
+wd:Q142619168	P5056	LAST	S2600	"6000000148794522209"
 
 # Taylorian -- family, 1 bearer(s) in the batches
 # create a new item
@@ -876,51 +938,9 @@ LAST	P1705	mul:"ingen Gilledoman"
 #   P282 writing system = Q8229 Latin script
 LAST	P282	wd:Q8229
 
-# maîtresses -- given, 1 bearer(s) in the batches
-# create a new item
-CREATE
-#   set the en label to "maîtresses"
-LAST	Len	"maîtresses"
-#   set the mul label to "maîtresses"
-LAST	Lmul	"maîtresses"
-#   set the ja label to "マイトレッセス"
-LAST	Lja	"マイトレッセス"
-#   set the zh label to "马伊特雷塞斯"
-LAST	Lzh	"马伊特雷塞斯"
-#   set the ko label to "마이트레세스"
-LAST	Lko	"마이트레세스"
-#   set the en description to "given name"
-LAST	Den	"given name"
-#   P31 instance of = Q202444 given name
-LAST	P31	wd:Q202444
-#   P1705 native label = mul:"maîtresses"
-LAST	P1705	mul:"maîtresses"
-#   P282 writing system = Q8229 Latin script
-LAST	P282	wd:Q8229
-
-# van Antoing -- family, 1 bearer(s) in the batches
-# create a new item
-CREATE
-#   set the en label to "van Antoing"
-LAST	Len	"van Antoing"
-#   set the mul label to "van Antoing"
-LAST	Lmul	"van Antoing"
-#   set the ja label to "ヴァン・アントイング"
-LAST	Lja	"ヴァン・アントイング"
-#   set the zh label to "万·安托因"
-LAST	Lzh	"万·安托因"
-#   set the ko label to "반 안토잉"
-LAST	Lko	"반 안토잉"
-#   set the en description to "family name"
-LAST	Den	"family name"
-#   P31 instance of = Q101352
-LAST	P31	wd:Q101352
-#   P1705 native label = mul:"van Antoing"
-LAST	P1705	mul:"van Antoing"
-#   P282 writing system = Q8229 Latin script
-LAST	P282	wd:Q8229
-
-# 1 more name items are needed and wait for a later
+# 3 more name items are needed and wait for a later
 # run -- 40 a day is the cap, not a limit of the data:
+#   maîtresses (given), 1 bearer(s)
+#   van Antoing (family), 1 bearer(s)
 #   Ælflæda (given), 1 bearer(s)
 
