@@ -361,6 +361,12 @@ for a, f in FS_JUDGED.items():
 # that name a different mother are left apart: Grace Reed, Margaret Ellen Roscoe, Mary Wilding, Ruth Waterhouse; and
 # Hannah Kerfoot's FamilySearch parents (James Kerfoot 1695, Ann Marsden) are not the tree's (Edward Kerfoot c1723).
 FS_READ = {
+    "@I392220660181@": "9H57-NGD",  # Richard Turner 13 Jun 1876, child of Richard Turner LLC2-7SF and Jane Fowler (read 2026-12-16)
+    "@I392287264120@": "9H57-LFF",  # James Turner 24 Oct 1878, child of Richard Turner LLC2-7SF and Jane Fowler (read 2026-12-16)
+    "@I392220660182@": "9H57-L6N",  # John Turner 26 Jul 1880, child of Richard Turner LLC2-7SF and Jane Fowler (read 2026-12-16)
+    "@I392220660183@": "9H57-LXH",  # Henry Turner 1 Sep 1882, child of Richard Turner LLC2-7SF and Jane Fowler (read 2026-12-16)
+    "@I392153196394@": "LLC2-7SF",  # Richard Turner 16 Jan 1846-18 Jul 1911 Walton-le-Dale, father of Joseph Turner GNFX-F44 (read 2026-12-16)
+    "@I392221674252@": "9H57-LFT",  # Jane Fowler 25 Jun 1846, mother of Joseph Turner GNFX-F44 (m. 8 Oct 1870; read 2026-12-16)
     "@I392220483269@": "LC89-4N9",  # Mary Ann Hardeker 1852, child of John Hardacre G5KS-Q3H and Agnes Parkinson LC89-4HM (read 2026-12-16)
     "@I392220489249@": "GNF6-9XT",  # Richard Hardacre 11 Apr 1853, child of John Hardacre G5KS-Q3H and Agnes Parkinson LC89-4HM (read 2026-12-16)
     "@I392220483467@": "LC89-HS6",  # James Hardacre 26 Mar 1855, child of John Hardacre G5KS-Q3H and Agnes Parkinson LC89-4HM (read 2026-12-16)
