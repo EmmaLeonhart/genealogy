@@ -361,6 +361,15 @@ for a, f in FS_JUDGED.items():
 # that name a different mother are left apart: Grace Reed, Margaret Ellen Roscoe, Mary Wilding, Ruth Waterhouse; and
 # Hannah Kerfoot's FamilySearch parents (James Kerfoot 1695, Ann Marsden) are not the tree's (Edward Kerfoot c1723).
 FS_READ = {
+    "@I392220676536@": "KHTN-H92",  # James Whittle 1766, child of Henry Whittle L4CV-RW3 (read 2026-12-16)
+    "@I392220676537@": "M4YY-K5D",  # Betty Whittle 1767, child of Henry Whittle L4CV-RW3 (read 2026-12-16)
+    "@I392220676539@": "M4BS-RLZ",  # Thomas Whittle 1769, child of Henry Whittle L4CV-RW3 (read 2026-12-16)
+    "@I392220676540@": "M4Y1-1HV",  # Catherine Whittle 1774, child of Henry Whittle L4CV-RW3 (read 2026-12-16)
+    "@I392220676544@": "M4B4-TB3",  # Jane Whittle 1783, child of Henry Whittle L4CV-RW3 (read 2026-12-16)
+    "@I392220676545@": "M4B9-RQG",  # William Whittle 1785, child of Henry Whittle L4CV-RW3 (read 2026-12-16)
+    "@I392220676542@": "M4YY-Q8H",  # Henry Whittle 1779 (FamilySearch has Henry 1777 and 1779; the exact year; read 2026-12-16)
+    "@I392220676712@": "LZ4L-PPV",  # Henry Berry 1808-1891, m. Jane Stringfellow LZ4L-PGR 1829 (read 2026-12-16)
+    "@I392220632906@": "LZ4L-RWV",  # Elizabeth Turner 1812 (tree 23 Jun 1811), m. James Stringfellow LZ4L-5BJ 1833 (read 2026-12-16)
     "@I392220908361@": "LRNQ-TVV",  # Peter Brierley b. 8 Mar 1795 School Lane, d. abt Dec 1859 (found by FamilySearch's Add form; attached to Thomas Brierley M4JD-TMT and Ann Turner, 2026-12-16)
     "@I392220908356@": "KZ82-35B",  # John Brierley b. 5 May 1802 Walton-le-Dale, same date (under Thomas Brierley 29SH-5H3, a copy of M4JD-TMT; read 2026-12-16)
     "@I392220908355@": "M4K8-2ZJ",  # Samuel Brierley b. 17 Apr 1804, same date (under Thomas Brierley M4K8-28M; read 2026-12-16)
