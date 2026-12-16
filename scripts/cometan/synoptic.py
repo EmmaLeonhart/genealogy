@@ -364,6 +364,9 @@ for a, f in FS_JUDGED.items():
 # that name a different mother are left apart: Grace Reed, Margaret Ellen Roscoe, Mary Wilding, Ruth Waterhouse; and
 # Hannah Kerfoot's FamilySearch parents (James Kerfoot 1695, Ann Marsden) are not the tree's (Edward Kerfoot c1723).
 FS_READ = {
+    "@I392220239406@": "PM4V-QRW",  # John Samuel Bacon 9 Sep 1898 Horwich-11 Oct 1981 (FS b. 1899 Horwich), same parents (read 2026-12-16)
+    "@I392220372955@": "PMQ2-QZ1",  # Frederick Bacon 1863 = Frederick William Bacon (FS 1861), father of John Samuel Bacon PM4V-QRW (read 2026-12-16)
+    "@I392220372968@": "PMQL-3MR",  # Lucy Brownhill 20 Oct 1861 (FS 1862-1912), mother of John Samuel Bacon PM4V-QRW (read 2026-12-16)
     "@I392202224901@": "PJ4L-YK6",  # John Thomas Arrowsmith 20 Apr 1897 Leagram-25 Jan 1962 = John Arrowsmith b. 1898 Leagram (1901 census), same parents (read 2026-12-16)
     "@I392202224982@": "L5TB-SF5",  # John Arrowsmith abt 1862 (FS 1862), father of John Thomas Arrowsmith PJ4L-YK6 (m. 15 May 1895 Chipping; read 2026-12-16)
     "@I392202225002@": "PJ4G-D43",  # Sarah Agnes Cross 16 Apr 1874 (FS 1875), mother of John Thomas Arrowsmith PJ4L-YK6 (read 2026-12-16)
