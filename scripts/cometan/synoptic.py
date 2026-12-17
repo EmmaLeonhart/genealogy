@@ -378,6 +378,7 @@ FS_READ = {
     "@I392222033741@": "PSV5-P18",  # Margaret Rose Bankos 1956-2002, child of Victor Bankos LR4F-4SL and Mary McMellon G5NC-6WG (read 2026-12-17)
     "@I392220491252@": "K4LL-M8J",  # William Knight chr 22 Feb 1674 Stonebreaks-21 Jul 1757, husband of Alice (read 2026-12-17)
     "@I392220491179@": "K483-7QW",  # John Knight b 1 Dec 1702 (chr 1 Feb 1703 Saddleworth)-8 Aug 1792, child of William K4LL-M8J (read 2026-12-17)
+    "@I392220546427@": "PJ1G-ZFD",  # William Knight d 6 Nov 1731 Stonebreaks (created 2026-12-17 as child of William K4LL-M8J and Alice MQQR-MWR; no match in Add Child with death date and Saddleworth)
     "@I392221679321@": "GK6Z-3S2",  # Francis McMellon 25 May 1920, child of Francis McMellon GSLL-9JF (read 2026-12-16)
     "@I392222031707@": "G5NC-XC9",  # Monica McMellon 13 Jun 1921, child of Francis McMellon GSLL-9JF (read 2026-12-16)
     "@I392222032266@": "G5NC-6WG",  # Mary McMellon 25 Aug 1922, child of Francis McMellon GSLL-9JF (read 2026-12-16)
