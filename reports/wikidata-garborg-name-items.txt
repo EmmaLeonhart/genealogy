@@ -442,10 +442,34 @@ LAST	P1705	mul:"Lescelina"
 #   P282 writing system = Q8229 Latin script
 LAST	P282	wd:Q8229
 
+# Mackral -- family, 1 bearer(s) in the batches
+# create a new item
+CREATE
+#   set the en label to "Mackral"
+LAST	Len	"Mackral"
+#   set the mul label to "Mackral"
+LAST	Lmul	"Mackral"
+#   set the ja label to "マクラル"
+LAST	Lja	"マクラル"
+#   set the zh label to "马克拉尔"
+LAST	Lzh	"马克拉尔"
+#   set the ko label to "마크랄"
+LAST	Lko	"마크랄"
+#   set the en description to "family name"
+LAST	Den	"family name"
+#   P31 instance of = Q101352
+LAST	P31	wd:Q101352
+#   P1705 native label = mul:"Mackral"
+LAST	P1705	mul:"Mackral"
+#   P282 writing system = Q8229 Latin script
+LAST	P282	wd:Q8229
+#   Q142647007 Elizabeth Mackral: P734 family name = the item just created
+wd:Q142647007	P734	LAST	S2600	"6000000148776919822"
+
 # Nd -- given, 1 bearer(s) in the batches
 # create a new item
 CREATE
-#   set the en label to "Nd"
+#   the item just created: set the en label to "Nd"
 LAST	Len	"Nd"
 #   set the mul label to "Nd"
 LAST	Lmul	"Nd"
@@ -916,30 +940,9 @@ LAST	P1705	mul:"inconnues"
 #   P282 writing system = Q8229 Latin script
 LAST	P282	wd:Q8229
 
-# ingen Gilledoman -- family, 1 bearer(s) in the batches
-# create a new item
-CREATE
-#   set the en label to "ingen Gilledoman"
-LAST	Len	"ingen Gilledoman"
-#   set the mul label to "ingen Gilledoman"
-LAST	Lmul	"ingen Gilledoman"
-#   set the ja label to "インゲン・ギレドマン"
-LAST	Lja	"インゲン・ギレドマン"
-#   set the zh label to "因根·吉莱多曼"
-LAST	Lzh	"因根·吉莱多曼"
-#   set the ko label to "이엔 길레도만"
-LAST	Lko	"이엔 길레도만"
-#   set the en description to "family name"
-LAST	Den	"family name"
-#   P31 instance of = Q101352
-LAST	P31	wd:Q101352
-#   P1705 native label = mul:"ingen Gilledoman"
-LAST	P1705	mul:"ingen Gilledoman"
-#   P282 writing system = Q8229 Latin script
-LAST	P282	wd:Q8229
-
-# 3 more name items are needed and wait for a later
+# 4 more name items are needed and wait for a later
 # run -- 40 a day is the cap, not a limit of the data:
+#   ingen Gilledoman (family), 1 bearer(s)
 #   maîtresses (given), 1 bearer(s)
 #   van Antoing (family), 1 bearer(s)
 #   Ælflæda (given), 1 bearer(s)

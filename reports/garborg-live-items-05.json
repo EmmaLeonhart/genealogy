@@ -615424,6 +615424,94 @@
       "snaktype": "value"
      },
      "rank": "normal",
+     "references": [
+      {
+       "hash": "457b3ac2ff582e9e557e07ac80ec4490f6c36afb",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000148776564404"
+          },
+          "hash": "b5430003e2e08db55cece27bbf7f116321bf703a",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ],
+        "P2889": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "GQRR-PWM"
+          },
+          "hash": "7f4aac8a3e0497fd1e56eb1546d2d29e527b6bfc",
+          "property": "P2889",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600",
+        "P2889"
+       ]
+      },
+      {
+       "hash": "ba947d681bec6f2eb4d0fdfa53ac13a027fa8037",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000148776599481"
+          },
+          "hash": "7c651bf350222b811b78a4895bb96de307af6132",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ],
+        "P2889": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "PJGG-733"
+          },
+          "hash": "9c974a76e5c2c4283021129ac7a31aac8259eb62",
+          "property": "P2889",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600",
+        "P2889"
+       ]
+      },
+      {
+       "hash": "cb1111246eb9a9ce543d06e1a285c903035d21cd",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000148776564404"
+          },
+          "hash": "b5430003e2e08db55cece27bbf7f116321bf703a",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600"
+       ]
+      }
+     ],
      "type": "statement"
     }
    ],
@@ -615995,8 +616083,8 @@
     "value": "伊丽莎白·艾伦·兰开斯特"
    }
   },
-  "lastrevid": 2583725748,
-  "modified": "2026-12-16T21:39:51Z",
+  "lastrevid": 2583862808,
+  "modified": "2026-12-17T03:48:15Z",
   "ns": 0,
   "pageid": 136020380,
   "sitelinks": {},
@@ -616062,6 +616150,48 @@
      "type": "statement"
     }
    ],
+   "P22": [
+    {
+     "id": "Q142392421$501DC7EF-A6EF-4491-B486-533678C7F07C",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142647023",
+        "numeric-id": 142647023
+       }
+      },
+      "hash": "d8e123e8818a0157b95798817e79a7a862a5883a",
+      "property": "P22",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "type": "statement"
+    }
+   ],
+   "P25": [
+    {
+     "id": "Q142392421$A507AA51-667C-45B5-BD87-A6D69E130E75",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142647024",
+        "numeric-id": 142647024
+       }
+      },
+      "hash": "f8bac1a6d892515f3b8483653c550e5b71b1306b",
+      "property": "P25",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "type": "statement"
+    }
+   ],
    "P26": [
     {
      "id": "Q142392421$3AE5A7A4-D461-4374-8FD6-CE04D6A56EF7",
@@ -616081,6 +616211,80 @@
      },
      "rank": "normal",
      "references": [
+      {
+       "hash": "0e6bc9a9f1f4eaf35c7a17ea28224111ce2b5083",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000148776564589"
+          },
+          "hash": "4b8ad6a40c926a929966007ce14792a797348b99",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600"
+       ]
+      }
+     ],
+     "type": "statement"
+    },
+    {
+     "id": "Q142392421$C0D29749-FBC5-40DA-A2C8-9A133304501C",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142642931",
+        "numeric-id": 142642931
+       }
+      },
+      "hash": "33a397a461aad19bf71128ae27e1450cb116c5e9",
+      "property": "P26",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "1dcc4384482b717714f2a49e8b6728b159f73928",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000148776564589"
+          },
+          "hash": "4b8ad6a40c926a929966007ce14792a797348b99",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ],
+        "P2889": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "GNFX-F44"
+          },
+          "hash": "564622442cdacd98c268b90e3482337c5e25c93c",
+          "property": "P2889",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600",
+        "P2889"
+       ]
+      },
       {
        "hash": "0e6bc9a9f1f4eaf35c7a17ea28224111ce2b5083",
        "snaks": {
@@ -616411,8 +616615,8 @@
     "value": "约瑟夫·特纳"
    }
   },
-  "lastrevid": 2583719018,
-  "modified": "2026-12-16T21:22:59Z",
+  "lastrevid": 2583862741,
+  "modified": "2026-12-17T03:48:01Z",
   "ns": 0,
   "pageid": 136026794,
   "sitelinks": {},
@@ -618867,6 +619071,47 @@
       }
      ],
      "type": "statement"
+    },
+    {
+     "id": "Q142555573$6484FB10-9B86-415D-B9A5-D3425F5B1A58",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142647076",
+        "numeric-id": 142647076
+       }
+      },
+      "hash": "0091b14d9a960ad28258870d30228155ac379041",
+      "property": "P40",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "e42f541f0a131f8ca6df15f392baf165c5537eaa",
+       "snaks": {
+        "P2889": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "9WJ9-GVW"
+          },
+          "hash": "9d09b0fb076153219699d8af546cb6cccee5a07e",
+          "property": "P2889",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2889"
+       ]
+      }
+     ],
+     "type": "statement"
     }
    ],
    "P569": [
@@ -619017,8 +619262,8 @@
     "value": "埃丝特·马丁"
    }
   },
-  "lastrevid": 2583721075,
-  "modified": "2026-12-16T21:29:11Z",
+  "lastrevid": 2583862694,
+  "modified": "2026-12-17T03:47:51Z",
   "ns": 0,
   "pageid": 136189744,
   "sitelinks": {},
@@ -620882,6 +621127,61 @@
       "snaktype": "value"
      },
      "rank": "normal",
+     "references": [
+      {
+       "hash": "72d1e32a7b78b7cadddd8e8a867ae424fdc8bd32",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000148794522161"
+          },
+          "hash": "32cbf99d0d2d5dbb6824365619e7b133c82f0cc2",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ],
+        "P2889": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "991W-B2X"
+          },
+          "hash": "00c2df6e43465b70bfadbc3b791239764fe625a7",
+          "property": "P2889",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600",
+        "P2889"
+       ]
+      },
+      {
+       "hash": "74ff84d5051926bf228a4efb076436e41f63a68e",
+       "snaks": {
+        "P2889": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "M6C8-67R"
+          },
+          "hash": "47d78d78b3d46cadb7e372fd3786501484b30d1a",
+          "property": "P2889",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2889"
+       ]
+      }
+     ],
      "type": "statement"
     }
    ],
@@ -620903,6 +621203,61 @@
       "snaktype": "value"
      },
      "rank": "normal",
+     "references": [
+      {
+       "hash": "72d1e32a7b78b7cadddd8e8a867ae424fdc8bd32",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000148794522161"
+          },
+          "hash": "32cbf99d0d2d5dbb6824365619e7b133c82f0cc2",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ],
+        "P2889": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "991W-B2X"
+          },
+          "hash": "00c2df6e43465b70bfadbc3b791239764fe625a7",
+          "property": "P2889",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600",
+        "P2889"
+       ]
+      },
+      {
+       "hash": "58c9b700ade34fb856ab865dfb9cc456a0233c82",
+       "snaks": {
+        "P2889": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "M6C8-6W4"
+          },
+          "hash": "af063021df7935697a68dc4b4a5af6f3503d446a",
+          "property": "P2889",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2889"
+       ]
+      }
+     ],
      "type": "statement"
     }
    ],
@@ -621157,8 +621512,8 @@
     "value": "艾伦·奥斯克利夫"
    }
   },
-  "lastrevid": 2583724975,
-  "modified": "2026-12-16T21:37:55Z",
+  "lastrevid": 2583860568,
+  "modified": "2026-12-17T03:42:38Z",
   "ns": 0,
   "pageid": 136253918,
   "sitelinks": {},
@@ -621218,6 +621573,124 @@
        "snaks-order": [
         "P2600",
         "P2889"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
+   "P22": [
+    {
+     "id": "Q142642933$2407F570-2554-4CD9-9C66-CBDD06003F87",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142647005",
+        "numeric-id": 142647005
+       }
+      },
+      "hash": "b23c377b073aeacf7f32be3b83183e0fff15ed82",
+      "property": "P22",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "type": "statement"
+    }
+   ],
+   "P25": [
+    {
+     "id": "Q142642933$D2FFDCF5-32A1-4470-AC89-2F9527344AB7",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142647007",
+        "numeric-id": 142647007
+       }
+      },
+      "hash": "5bbffe6fd3ba33e217d0ebfdbcc884d7f7d4723d",
+      "property": "P25",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "type": "statement"
+    }
+   ],
+   "P26": [
+    {
+     "id": "Q142642933$ECC1A9D9-659E-4088-9DB0-368A3C58E686",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142613036",
+        "numeric-id": 142613036
+       }
+      },
+      "hash": "0044c092ca49b38c5883c50d178e8b68d26bb9b7",
+      "property": "P26",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "e75b971c4f69bbfa914c3d4d10cc4e59f7215430",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000148776599505"
+          },
+          "hash": "843cd9be1c27d9eecdfb56073b36457c27ac341e",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ],
+        "P2889": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "P7S7-51D"
+          },
+          "hash": "c7f64e8b7bceaf16bbfe5795312115e229efa3ea",
+          "property": "P2889",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600",
+        "P2889"
+       ]
+      },
+      {
+       "hash": "77a9a11e9936c4f24309bdfedc6d1c08c1f41ae7",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000148776599481"
+          },
+          "hash": "7c651bf350222b811b78a4895bb96de307af6132",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600"
        ]
       }
      ],
@@ -621517,8 +621990,8 @@
     "value": "伊莎贝拉·李"
    }
   },
-  "lastrevid": 2583725714,
-  "modified": "2026-12-16T21:39:44Z",
+  "lastrevid": 2583862751,
+  "modified": "2026-12-17T03:48:03Z",
   "ns": 0,
   "pageid": 136276996,
   "sitelinks": {},
@@ -621578,6 +622051,82 @@
        "snaks-order": [
         "P2600",
         "P2889"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
+   "P26": [
+    {
+     "id": "Q142642965$072A6471-26A1-4C87-AEE6-D433BCFD1282",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142642967",
+        "numeric-id": 142642967
+       }
+      },
+      "hash": "4a037fd0d4787d6af665232a5d295efe75d777d3",
+      "property": "P26",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "405ba27cdb31d6cbf279f269f828e5483c8649de",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000148794345958"
+          },
+          "hash": "5c86b42fb449f9b6d16f747ae34fd0960d0ee5fa",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ],
+        "P2889": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "KCYB-7PX"
+          },
+          "hash": "8ed785501d1539ff2e540f70c07e8049e1f1c60d",
+          "property": "P2889",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600",
+        "P2889"
+       ]
+      },
+      {
+       "hash": "d49d091c5300c63869b50309e98dac0d39f37047",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000148794345958"
+          },
+          "hash": "5c86b42fb449f9b6d16f747ae34fd0960d0ee5fa",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600"
        ]
       }
      ],
@@ -621877,12 +622426,372 @@
     "value": "詹姆斯·奥雷尔"
    }
   },
-  "lastrevid": 2583726824,
-  "modified": "2026-12-16T21:42:37Z",
+  "lastrevid": 2583862796,
+  "modified": "2026-12-17T03:48:13Z",
   "ns": 0,
   "pageid": 136277027,
   "sitelinks": {},
   "title": "Q142642965",
+  "type": "item"
+ },
+ "Q142646997": {
+  "aliases": {},
+  "claims": {
+   "P21": [
+    {
+     "id": "Q142646997$26B38DB2-FA8B-4161-8909-F4F23BBF9EC4",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q6581097",
+        "numeric-id": 6581097
+       }
+      },
+      "hash": "85ad4b1c7348f7a5aac521135040d74e91fb5939",
+      "property": "P21",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "e7e3d6f75d5498c6c1fc1377bf69ce5a5c8ad44e",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000148794522282"
+          },
+          "hash": "4be45b86c6716fb6f4f90abc3dd35eb22af81085",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ],
+        "P2889": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "MHC1-1NM"
+          },
+          "hash": "a1e76c866f6f6fbb5f23a737e585df931c2212bf",
+          "property": "P2889",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600",
+        "P2889"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
+   "P22": [
+    {
+     "id": "Q142646997$7C972654-FC60-4277-9D4E-F0545B4AE4CF",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142618774",
+        "numeric-id": 142618774
+       }
+      },
+      "hash": "61e4a568f45efbc700f9642fa6ae51937a2a9b76",
+      "property": "P22",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "e7e3d6f75d5498c6c1fc1377bf69ce5a5c8ad44e",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000148794522282"
+          },
+          "hash": "4be45b86c6716fb6f4f90abc3dd35eb22af81085",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ],
+        "P2889": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "MHC1-1NM"
+          },
+          "hash": "a1e76c866f6f6fbb5f23a737e585df931c2212bf",
+          "property": "P2889",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600",
+        "P2889"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
+   "P2600": [
+    {
+     "id": "Q142646997$433402E3-8C6E-42AA-9086-071427994EFB",
+     "mainsnak": {
+      "datatype": "external-id",
+      "datavalue": {
+       "type": "string",
+       "value": "6000000148794522282"
+      },
+      "hash": "4be45b86c6716fb6f4f90abc3dd35eb22af81085",
+      "property": "P2600",
+      "snaktype": "value"
+     },
+     "qualifiers": {
+      "P1810": [
+       {
+        "datatype": "string",
+        "datavalue": {
+         "type": "string",
+         "value": "Henry Cowperthwaite"
+        },
+        "hash": "b945c8d08c7d60ec92b8275a3ee1695375f2d339",
+        "property": "P1810",
+        "snaktype": "value"
+       }
+      ]
+     },
+     "qualifiers-order": [
+      "P1810"
+     ],
+     "rank": "normal",
+     "type": "statement"
+    }
+   ],
+   "P2889": [
+    {
+     "id": "Q142646997$48A9BA7D-EEA4-4A75-9856-F9CC13DDD309",
+     "mainsnak": {
+      "datatype": "external-id",
+      "datavalue": {
+       "type": "string",
+       "value": "MHC1-1NM"
+      },
+      "hash": "a1e76c866f6f6fbb5f23a737e585df931c2212bf",
+      "property": "P2889",
+      "snaktype": "value"
+     },
+     "qualifiers": {
+      "P1810": [
+       {
+        "datatype": "string",
+        "datavalue": {
+         "type": "string",
+         "value": "Henry Cowperthwaite"
+        },
+        "hash": "b945c8d08c7d60ec92b8275a3ee1695375f2d339",
+        "property": "P1810",
+        "snaktype": "value"
+       }
+      ]
+     },
+     "qualifiers-order": [
+      "P1810"
+     ],
+     "rank": "normal",
+     "type": "statement"
+    }
+   ],
+   "P31": [
+    {
+     "id": "Q142646997$41A6906E-18B5-4250-8800-6EC7505C9946",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q5",
+        "numeric-id": 5
+       }
+      },
+      "hash": "ad7d38a03cdd40cdc373de0dc4e7b7fcbccb31d9",
+      "property": "P31",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "type": "statement"
+    }
+   ],
+   "P569": [
+    {
+     "id": "Q142646997$8BF3EE46-B162-4682-A5CA-7D476DFF85E7",
+     "mainsnak": {
+      "datatype": "time",
+      "datavalue": {
+       "type": "time",
+       "value": {
+        "after": 0,
+        "before": 0,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+        "precision": 9,
+        "time": "+1791-00-00T00:00:00Z",
+        "timezone": 0
+       }
+      },
+      "hash": "77b3026d10190329853ba65e9b9e447bae517c91",
+      "property": "P569",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "e7e3d6f75d5498c6c1fc1377bf69ce5a5c8ad44e",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000148794522282"
+          },
+          "hash": "4be45b86c6716fb6f4f90abc3dd35eb22af81085",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ],
+        "P2889": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "MHC1-1NM"
+          },
+          "hash": "a1e76c866f6f6fbb5f23a737e585df931c2212bf",
+          "property": "P2889",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600",
+        "P2889"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
+   "P570": [
+    {
+     "id": "Q142646997$7F58C0E7-A051-4239-A063-9F4B8C4A1BE1",
+     "mainsnak": {
+      "datatype": "time",
+      "datavalue": {
+       "type": "time",
+       "value": {
+        "after": 0,
+        "before": 0,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+        "precision": 9,
+        "time": "+1867-00-00T00:00:00Z",
+        "timezone": 0
+       }
+      },
+      "hash": "32825e6f0bde7f27a5bf4e672e6c9380d6e989dc",
+      "property": "P570",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "e7e3d6f75d5498c6c1fc1377bf69ce5a5c8ad44e",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000148794522282"
+          },
+          "hash": "4be45b86c6716fb6f4f90abc3dd35eb22af81085",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ],
+        "P2889": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "MHC1-1NM"
+          },
+          "hash": "a1e76c866f6f6fbb5f23a737e585df931c2212bf",
+          "property": "P2889",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600",
+        "P2889"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ]
+  },
+  "descriptions": {
+   "en": {
+    "language": "en",
+    "value": "25 Oct 1791 Cartmel, Lancashire, England, Kingdom of Great Britain - Jan 1867 Preston, Lancashire, England, United Kingdom"
+   }
+  },
+  "id": "Q142646997",
+  "labels": {
+   "en": {
+    "language": "en",
+    "value": "Henry Cowperthwaite"
+   },
+   "ja": {
+    "language": "ja",
+    "value": "ヘンリー・コヴペルトヴァイテ"
+   },
+   "ko": {
+    "language": "ko",
+    "value": "헨리 코우페르트우아이테"
+   },
+   "mul": {
+    "language": "mul",
+    "value": "Henry Cowperthwaite"
+   },
+   "zh": {
+    "language": "zh",
+    "value": "亨利·科夫佩尔特瓦伊特"
+   }
+  },
+  "lastrevid": 2583861678,
+  "modified": "2026-12-17T03:45:36Z",
+  "ns": 0,
+  "pageid": 136280979,
+  "sitelinks": {},
+  "title": "Q142646997",
   "type": "item"
  },
  "Q144565": {
@@ -1029132,6 +1030041,63 @@
         "P4342",
         "P813"
        ]
+      },
+      {
+       "hash": "a768c719c60228c6d9cbb91d8eb7912b75317299",
+       "snaks": {
+        "P248": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q136450325",
+            "numeric-id": 136450325
+           }
+          },
+          "hash": "69299389a9d996309dfd0fc9baab81dcff51212f",
+          "property": "P248",
+          "snaktype": "value"
+         }
+        ],
+        "P813": [
+         {
+          "datatype": "time",
+          "datavalue": {
+           "type": "time",
+           "value": {
+            "after": 0,
+            "before": 0,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+            "precision": 11,
+            "time": "+2026-12-17T00:00:00Z",
+            "timezone": 0
+           }
+          },
+          "hash": "2e43d31ea2f11b02169637c035b16e06b426caf2",
+          "property": "P813",
+          "snaktype": "value"
+         }
+        ],
+        "P8313": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "Jón_Loftsson"
+          },
+          "hash": "32177e653c069e1a6b77b8307982c99ef4082e23",
+          "property": "P8313",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P248",
+        "P8313",
+        "P813"
+       ]
       }
      ],
      "type": "statement"
@@ -1029538,8 +1030504,8 @@
     "value": "Jón Loftsson"
    }
   },
-  "lastrevid": 2558017358,
-  "modified": "2026-10-17T15:30:05Z",
+  "lastrevid": 2583871783,
+  "modified": "2026-12-17T04:12:25Z",
   "ns": 0,
   "pageid": 614705,
   "sitelinks": {
