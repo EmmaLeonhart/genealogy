@@ -365,6 +365,7 @@ for a, f in FS_JUDGED.items():
 # Hannah Kerfoot's FamilySearch parents (James Kerfoot 1695, Ann Marsden) are not the tree's (Edward Kerfoot c1723).
 FS_READ = {
     "@I392215914071@": "PJ16-7N1",  # Elizabeth Lily Turner 22 Sep 1913 Higher Walton-5 Feb 1996 (created 2026-12-16 as child of Joseph Turner GNFX-F44 and Elizabeth Alice Farnworth G3Z7-RTC; no match)
+    "@I392168483422@": "PJGL-5WG",  # George Bolton 9 Jun 1923-19 Sep 1990, spouse of Monica Ann Warbrick P79B-7NN (read 2026-12-16)
     "@I392221679321@": "GK6Z-3S2",  # Francis McMellon 25 May 1920, child of Francis McMellon GSLL-9JF (read 2026-12-16)
     "@I392222031707@": "G5NC-XC9",  # Monica McMellon 13 Jun 1921, child of Francis McMellon GSLL-9JF (read 2026-12-16)
     "@I392222032266@": "G5NC-6WG",  # Mary McMellon 25 Aug 1922, child of Francis McMellon GSLL-9JF (read 2026-12-16)
