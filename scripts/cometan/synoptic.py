@@ -408,6 +408,8 @@ FS_READ = {
     "@I392220680851@": "PVMS-RLL",  # Sarah Staniforth bef 24 Sep 1609 Breadsall (created 2026-12-17 as spouse of John Coldwell PWY6-Y3P; no match in Add Spouse with 1609 and Breadsall)
     "@I392220680856@": "PVMS-CVQ",  # Sara Coldwell Mar 1634 Almondbury (created 2026-12-17 as child of John Coldwell PWY6-Y3P and Sarah Staniforth PVMS-RLL; no match in Add Child with Mar 1634 and Almondbury)
     "@I392220680854@": "PVMS-2WX",  # Grace Coldwell 1633-16 Jun 1633 Field End, Austonley (created 2026-12-17 as child of John Coldwell PWY6-Y3P and Sarah Staniforth PVMS-RLL; no match in Add Child with dates and Austonley)
+    "@I392220680023@": "MDD1-N8Y",  # Dinah Coldwell abt 1637 Barnsley = FS Dinah Coldwell, wife of Guilielmus Wimpenny MDD1-N86 (the tree's Willim Wimpenie); found by Add Child and linked to John PWY6-Y3P and Sarah PVMS-RLL 2026-12-17; merge candidate M5KH-TVV (chr 18 Mar 1636/37 St Mary Barnsley)
+    "@I392220680020@": "MDD1-N86",  # Willim Wimpenie bp 6 Apr 1628 Almondbury = FS Guilielmus Wimpenny, spouse of Dinah Coldwell MDD1-N8Y (read 2026-12-17)
     "@I392221679321@": "GK6Z-3S2",  # Francis McMellon 25 May 1920, child of Francis McMellon GSLL-9JF (read 2026-12-16)
     "@I392222031707@": "G5NC-XC9",  # Monica McMellon 13 Jun 1921, child of Francis McMellon GSLL-9JF (read 2026-12-16)
     "@I392222032266@": "G5NC-6WG",  # Mary McMellon 25 Aug 1922, child of Francis McMellon GSLL-9JF (read 2026-12-16)
