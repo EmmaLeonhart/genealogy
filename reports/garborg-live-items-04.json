@@ -1013196,6 +1013196,51 @@
      },
      "rank": "normal",
      "type": "statement"
+    },
+    {
+     "id": "Q59604$D6956030-B05D-4675-9CDE-2B00E0E1BEF3",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q75384351",
+        "numeric-id": 75384351
+       }
+      },
+      "hash": "7a8da953a5bafdf16e24c0f317a2d15abe28cf09",
+      "property": "P40",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "3913844e06e055e8cd81608f22bad0e604d89d2d",
+       "snaks": {
+        "P248": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q21401824",
+            "numeric-id": 21401824
+           }
+          },
+          "hash": "2cb827dc711b8ec4594187170c0bce6d67f54fbe",
+          "property": "P248",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P248"
+       ]
+      }
+     ],
+     "type": "statement"
     }
    ],
    "P4159": [
@@ -1014748,8 +1014793,8 @@
     "value": "卡斯蒂亞的艾莉諾"
    }
   },
-  "lastrevid": 2571577943,
-  "modified": "2026-11-18T17:28:46Z",
+  "lastrevid": 2583767257,
+  "modified": "2026-12-16T23:36:53Z",
   "ns": 0,
   "pageid": 62419,
   "sitelinks": {

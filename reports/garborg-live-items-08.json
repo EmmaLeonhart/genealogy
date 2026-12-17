@@ -906316,6 +906316,84 @@
       }
      ],
      "type": "statement"
+    },
+    {
+     "id": "Q456456$D1BD9250-9C3B-48A6-8BE5-CEC82F538D7C",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q10497271",
+        "numeric-id": 10497271
+       }
+      },
+      "hash": "ed31be8ff9f4e9aa1031a83da3cd96bd936f36d5",
+      "property": "P19",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "f53507a34141c18344d98754696761a7ca1b100e",
+       "snaks": {
+        "P248": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q379406",
+            "numeric-id": 379406
+           }
+          },
+          "hash": "80035aecf152addff2b5f7a4157e50c0ee7bc029",
+          "property": "P248",
+          "snaktype": "value"
+         }
+        ],
+        "P3217": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "20156"
+          },
+          "hash": "f02cfa8e98b2aa7d8c364f4e6cb912b771b850b9",
+          "property": "P3217",
+          "snaktype": "value"
+         }
+        ],
+        "P813": [
+         {
+          "datatype": "time",
+          "datavalue": {
+           "type": "time",
+           "value": {
+            "after": 0,
+            "before": 0,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+            "precision": 11,
+            "time": "+2026-12-17T00:00:00Z",
+            "timezone": 0
+           }
+          },
+          "hash": "2e43d31ea2f11b02169637c035b16e06b426caf2",
+          "property": "P813",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P248",
+        "P3217",
+        "P813"
+       ]
+      }
+     ],
+     "type": "statement"
     }
    ],
    "P20": [
@@ -909453,8 +909531,8 @@
     "value": "Mathias Steuchius"
    }
   },
-  "lastrevid": 2575009860,
-  "modified": "2026-11-26T03:20:44Z",
+  "lastrevid": 2583823354,
+  "modified": "2026-12-17T01:50:14Z",
   "ns": 0,
   "pageid": 430616,
   "sitelinks": {
@@ -976889,6 +976967,84 @@
      },
      "rank": "normal",
      "type": "statement"
+    },
+    {
+     "id": "Q5754056$8185959D-2877-4C9E-8661-959C0467699D",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q10539290",
+        "numeric-id": 10539290
+       }
+      },
+      "hash": "b8b7d49edae7abd5e6d6e3697d4526a7beba7b36",
+      "property": "P20",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "8134f2e097af0b2e2b77e9777d593d0abae65496",
+       "snaks": {
+        "P248": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q379406",
+            "numeric-id": 379406
+           }
+          },
+          "hash": "80035aecf152addff2b5f7a4157e50c0ee7bc029",
+          "property": "P248",
+          "snaktype": "value"
+         }
+        ],
+        "P3217": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "14688"
+          },
+          "hash": "f5e879a0629c76ee86bcf4ca64b0dc34acade1e9",
+          "property": "P3217",
+          "snaktype": "value"
+         }
+        ],
+        "P813": [
+         {
+          "datatype": "time",
+          "datavalue": {
+           "type": "time",
+           "value": {
+            "after": 0,
+            "before": 0,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+            "precision": 11,
+            "time": "+2026-12-17T00:00:00Z",
+            "timezone": 0
+           }
+          },
+          "hash": "2e43d31ea2f11b02169637c035b16e06b426caf2",
+          "property": "P813",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P248",
+        "P3217",
+        "P813"
+       ]
+      }
+     ],
+     "type": "statement"
     }
    ],
    "P21": [
@@ -977988,8 +978144,8 @@
     "value": "Peter Niklas von Gedda"
    }
   },
-  "lastrevid": 2574682370,
-  "modified": "2026-11-25T03:41:22Z",
+  "lastrevid": 2583824256,
+  "modified": "2026-12-17T01:51:59Z",
   "ns": 0,
   "pageid": 5522875,
   "sitelinks": {

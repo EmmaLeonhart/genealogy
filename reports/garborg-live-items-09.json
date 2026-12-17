@@ -534236,6 +534236,23 @@
      "type": "statement"
     }
    ],
+   "P2949": [
+    {
+     "id": "Q141628169$540753C1-C065-4338-941E-7725F4BB6794",
+     "mainsnak": {
+      "datatype": "external-id",
+      "datavalue": {
+       "type": "string",
+       "value": "Basset-33"
+      },
+      "hash": "8a01900b66f062dead05f4fc683cb798c8121a8b",
+      "property": "P2949",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "type": "statement"
+    }
+   ],
    "P31": [
     {
      "id": "Q141628169$DD4EE974-5014-439C-98FD-AFFD96EB02B4",
@@ -534297,6 +534314,23 @@
        ]
       }
      ],
+     "type": "statement"
+    }
+   ],
+   "P4159": [
+    {
+     "id": "Q141628169$19D7BD22-F5A7-4F8A-990E-BBF87AE55B13",
+     "mainsnak": {
+      "datatype": "external-id",
+      "datavalue": {
+       "type": "string",
+       "value": "Thurston_Basset_(1)"
+      },
+      "hash": "5a0f294a38c2ebb8f4a73260b64357b852f3e321",
+      "property": "P4159",
+      "snaktype": "value"
+     },
+     "rank": "normal",
      "type": "statement"
     }
    ],
@@ -534391,6 +534425,23 @@
      ],
      "type": "statement"
     }
+   ],
+   "P7929": [
+    {
+     "id": "Q141628169$675BEF28-A1ED-43D9-A4EA-87039C2AEAA0",
+     "mainsnak": {
+      "datatype": "external-id",
+      "datavalue": {
+       "type": "string",
+       "value": "p=thurstan;n=basset;oc=1"
+      },
+      "hash": "af65d2f96730e93b590377450bded864349de518",
+      "property": "P7929",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "type": "statement"
+    }
    ]
   },
   "descriptions": {
@@ -534422,8 +534473,8 @@
     "value": "图尔斯通"
    }
   },
-  "lastrevid": 2552534677,
-  "modified": "2026-10-03T10:09:18Z",
+  "lastrevid": 2583776041,
+  "modified": "2026-12-16T23:58:10Z",
   "ns": 0,
   "pageid": 135205675,
   "sitelinks": {},
@@ -1047567,6 +1047618,108 @@
       }
      ],
      "type": "statement"
+    },
+    {
+     "id": "Q64329$1E59F43D-40B8-442D-910F-2634115D8C7B",
+     "mainsnak": {
+      "datatype": "time",
+      "datavalue": {
+       "type": "time",
+       "value": {
+        "after": 0,
+        "before": 0,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985786",
+        "precision": 9,
+        "time": "+1065-00-00T00:00:00Z",
+        "timezone": 0
+       }
+      },
+      "hash": "2ef471b23b6b6b76db3a1a36fa9a6fb9b1dc7ce1",
+      "property": "P569",
+      "snaktype": "value"
+     },
+     "qualifiers": {
+      "P7452": [
+       {
+        "datatype": "wikibase-item",
+        "datavalue": {
+         "type": "wikibase-entityid",
+         "value": {
+          "entity-type": "item",
+          "id": "Q98386534",
+          "numeric-id": 98386534
+         }
+        },
+        "hash": "2ac5dea245f7e025415b34879bbe73844a754747",
+        "property": "P7452",
+        "snaktype": "value"
+       }
+      ]
+     },
+     "qualifiers-order": [
+      "P7452"
+     ],
+     "rank": "preferred",
+     "references": [
+      {
+       "hash": "e238b595c18aa3d1a53a3edb586284e13c0c4697",
+       "snaks": {
+        "P1710": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "1690"
+          },
+          "hash": "39af16947c1156aa9107526da779d0b3fa146f19",
+          "property": "P1710",
+          "snaktype": "value"
+         }
+        ],
+        "P248": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q1228663",
+            "numeric-id": 1228663
+           }
+          },
+          "hash": "99f377e6845086ca7293af74d02687f0a766976e",
+          "property": "P248",
+          "snaktype": "value"
+         }
+        ],
+        "P813": [
+         {
+          "datatype": "time",
+          "datavalue": {
+           "type": "time",
+           "value": {
+            "after": 0,
+            "before": 0,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+            "precision": 11,
+            "time": "+2026-12-17T00:00:00Z",
+            "timezone": 0
+           }
+          },
+          "hash": "2e43d31ea2f11b02169637c035b16e06b426caf2",
+          "property": "P813",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P248",
+        "P1710",
+        "P813"
+       ]
+      }
+     ],
+     "type": "statement"
     }
    ],
    "P570": [
@@ -1048273,8 +1048426,8 @@
     "value": "Gertrude of Brunswick"
    }
   },
-  "lastrevid": 2569157881,
-  "modified": "2026-11-14T11:14:35Z",
+  "lastrevid": 2583835860,
+  "modified": "2026-12-17T02:24:55Z",
   "ns": 0,
   "pageid": 67050,
   "sitelinks": {

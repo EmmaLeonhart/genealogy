@@ -681347,6 +681347,63 @@
         "P4342",
         "P813"
        ]
+      },
+      {
+       "hash": "bc2387ce1c72764e9735857c72f516f2372ca431",
+       "snaks": {
+        "P248": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q1234408",
+            "numeric-id": 1234408
+           }
+          },
+          "hash": "11794bc314be781c9e9782bdf7e254f6ad87f863",
+          "property": "P248",
+          "snaktype": "value"
+         }
+        ],
+        "P701": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "P4692"
+          },
+          "hash": "652e6125515d27c368d32fb723cd1b9cea6cd2d6",
+          "property": "P701",
+          "snaktype": "value"
+         }
+        ],
+        "P813": [
+         {
+          "datatype": "time",
+          "datavalue": {
+           "type": "time",
+           "value": {
+            "after": 0,
+            "before": 0,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+            "precision": 11,
+            "time": "+2026-12-16T00:00:00Z",
+            "timezone": 0
+           }
+          },
+          "hash": "6373dbdcbe4525d2507479ee21cd2bf1b00cebf8",
+          "property": "P813",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P248",
+        "P701",
+        "P813"
+       ]
       }
      ],
      "type": "statement"
@@ -681490,6 +681547,63 @@
        "snaks-order": [
         "P248",
         "P4342",
+        "P813"
+       ]
+      },
+      {
+       "hash": "bc2387ce1c72764e9735857c72f516f2372ca431",
+       "snaks": {
+        "P248": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q1234408",
+            "numeric-id": 1234408
+           }
+          },
+          "hash": "11794bc314be781c9e9782bdf7e254f6ad87f863",
+          "property": "P248",
+          "snaktype": "value"
+         }
+        ],
+        "P701": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "P4692"
+          },
+          "hash": "652e6125515d27c368d32fb723cd1b9cea6cd2d6",
+          "property": "P701",
+          "snaktype": "value"
+         }
+        ],
+        "P813": [
+         {
+          "datatype": "time",
+          "datavalue": {
+           "type": "time",
+           "value": {
+            "after": 0,
+            "before": 0,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+            "precision": 11,
+            "time": "+2026-12-16T00:00:00Z",
+            "timezone": 0
+           }
+          },
+          "hash": "6373dbdcbe4525d2507479ee21cd2bf1b00cebf8",
+          "property": "P813",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P248",
+        "P701",
         "P813"
        ]
       }
@@ -683853,8 +683967,8 @@
     "value": "明治天皇"
    }
   },
-  "lastrevid": 2582126322,
-  "modified": "2026-12-13T19:52:39Z",
+  "lastrevid": 2583771348,
+  "modified": "2026-12-16T23:47:38Z",
   "ns": 0,
   "pageid": 174175,
   "sitelinks": {

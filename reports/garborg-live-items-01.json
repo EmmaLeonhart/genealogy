@@ -779203,6 +779203,87 @@
       }
      ],
      "type": "statement"
+    },
+    {
+     "id": "Q310065$16A7DB11-2DD1-491B-9BFB-E097254C05E7",
+     "mainsnak": {
+      "datatype": "time",
+      "datavalue": {
+       "type": "time",
+       "value": {
+        "after": 0,
+        "before": 0,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985786",
+        "precision": 9,
+        "time": "+1313-00-00T00:00:00Z",
+        "timezone": 0
+       }
+      },
+      "hash": "cd6708cb92f3057ab867b869d6d96126b44687ad",
+      "property": "P570",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "0f258c8e6c61f883c48b4118146369733097573a",
+       "snaks": {
+        "P248": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q136450325",
+            "numeric-id": 136450325
+           }
+          },
+          "hash": "69299389a9d996309dfd0fc9baab81dcff51212f",
+          "property": "P248",
+          "snaktype": "value"
+         }
+        ],
+        "P813": [
+         {
+          "datatype": "time",
+          "datavalue": {
+           "type": "time",
+           "value": {
+            "after": 0,
+            "before": 0,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+            "precision": 11,
+            "time": "+2026-12-16T00:00:00Z",
+            "timezone": 0
+           }
+          },
+          "hash": "6373dbdcbe4525d2507479ee21cd2bf1b00cebf8",
+          "property": "P813",
+          "snaktype": "value"
+         }
+        ],
+        "P8313": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "John_Balliol"
+          },
+          "hash": "547e5852f35e3365509231e4108c4145a9ff54cb",
+          "property": "P8313",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P248",
+        "P8313",
+        "P813"
+       ]
+      }
+     ],
+     "type": "statement"
     }
    ],
    "P607": [
@@ -779952,8 +780033,8 @@
     "value": "約翰·巴里奧"
    }
   },
-  "lastrevid": 2567831363,
-  "modified": "2026-11-11T05:10:16Z",
+  "lastrevid": 2583763790,
+  "modified": "2026-12-16T23:29:29Z",
   "ns": 0,
   "pageid": 298325,
   "sitelinks": {
