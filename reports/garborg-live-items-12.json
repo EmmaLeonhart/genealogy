@@ -727955,7 +727955,7 @@
    },
    "ca": {
     "language": "ca",
-    "value": "Svend II de Dinamarca"
+    "value": "Sven II de Dinamarca"
    },
    "cs": {
     "language": "cs",
@@ -728106,8 +728106,8 @@
     "value": "斯文·埃斯特里德森"
    }
   },
-  "lastrevid": 2580897067,
-  "modified": "2026-12-11T06:48:37Z",
+  "lastrevid": 2584009570,
+  "modified": "2026-12-17T11:12:15Z",
   "ns": 0,
   "pageid": 239668,
   "sitelinks": {
@@ -728144,7 +728144,7 @@
    "cawiki": {
     "badges": [],
     "site": "cawiki",
-    "title": "Svend II de Dinamarca"
+    "title": "Sven II de Dinamarca"
    },
    "cswiki": {
     "badges": [],
@@ -797347,6 +797347,84 @@
       }
      ],
      "type": "statement"
+    },
+    {
+     "id": "Q31900316$6C567628-3861-4247-A3BC-6F78F437C80E",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q18292528",
+        "numeric-id": 18292528
+       }
+      },
+      "hash": "6b31f208399ca1a873e785ff7704f284dd0d60f9",
+      "property": "P20",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "b40690adf7d9e1b1a0c3d76307072658a1cc5fef",
+       "snaks": {
+        "P248": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q379406",
+            "numeric-id": 379406
+           }
+          },
+          "hash": "80035aecf152addff2b5f7a4157e50c0ee7bc029",
+          "property": "P248",
+          "snaktype": "value"
+         }
+        ],
+        "P3217": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "10385"
+          },
+          "hash": "a9de3ddfe00013bb184ff76f28075453bc691863",
+          "property": "P3217",
+          "snaktype": "value"
+         }
+        ],
+        "P813": [
+         {
+          "datatype": "time",
+          "datavalue": {
+           "type": "time",
+           "value": {
+            "after": 0,
+            "before": 0,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+            "precision": 11,
+            "time": "+2026-12-17T00:00:00Z",
+            "timezone": 0
+           }
+          },
+          "hash": "2e43d31ea2f11b02169637c035b16e06b426caf2",
+          "property": "P813",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P248",
+        "P3217",
+        "P813"
+       ]
+      }
+     ],
+     "type": "statement"
     }
    ],
    "P21": [
@@ -798234,8 +798312,8 @@
     "value": "Per Ulrik Lilliehorn"
    }
   },
-  "lastrevid": 2549679722,
-  "modified": "2026-09-26T14:49:02Z",
+  "lastrevid": 2583908343,
+  "modified": "2026-12-17T06:17:21Z",
   "ns": 0,
   "pageid": 33383866,
   "sitelinks": {
@@ -843842,6 +843920,108 @@
       }
      ],
      "type": "statement"
+    },
+    {
+     "id": "Q382156$84762CB8-0DB8-470B-AD1F-CCFAA3311463",
+     "mainsnak": {
+      "datatype": "time",
+      "datavalue": {
+       "type": "time",
+       "value": {
+        "after": 0,
+        "before": 0,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985786",
+        "precision": 9,
+        "time": "+1000-00-00T00:00:00Z",
+        "timezone": 0
+       }
+      },
+      "hash": "d352efc371879f6b13c264b872c77bcf221cd200",
+      "property": "P569",
+      "snaktype": "value"
+     },
+     "qualifiers": {
+      "P7452": [
+       {
+        "datatype": "wikibase-item",
+        "datavalue": {
+         "type": "wikibase-entityid",
+         "value": {
+          "entity-type": "item",
+          "id": "Q98386534",
+          "numeric-id": 98386534
+         }
+        },
+        "hash": "2ac5dea245f7e025415b34879bbe73844a754747",
+        "property": "P7452",
+        "snaktype": "value"
+       }
+      ]
+     },
+     "qualifiers-order": [
+      "P7452"
+     ],
+     "rank": "preferred",
+     "references": [
+      {
+       "hash": "7b8f2854bf1681e69b11a84973a2d406cbcf93de",
+       "snaks": {
+        "P2180": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "8156"
+          },
+          "hash": "a7dfa2e95f3c6eb4a87b8830361d8648d6f8e7fc",
+          "property": "P2180",
+          "snaktype": "value"
+         }
+        ],
+        "P248": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q4349956",
+            "numeric-id": 4349956
+           }
+          },
+          "hash": "d70ffa325094b7d0630731b0678702ce4a4cf6a1",
+          "property": "P248",
+          "snaktype": "value"
+         }
+        ],
+        "P813": [
+         {
+          "datatype": "time",
+          "datavalue": {
+           "type": "time",
+           "value": {
+            "after": 0,
+            "before": 0,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+            "precision": 11,
+            "time": "+2026-12-17T00:00:00Z",
+            "timezone": 0
+           }
+          },
+          "hash": "2e43d31ea2f11b02169637c035b16e06b426caf2",
+          "property": "P813",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P248",
+        "P2180",
+        "P813"
+       ]
+      }
+     ],
+     "type": "statement"
     }
    ],
    "P570": [
@@ -844416,8 +844596,8 @@
     "value": "老人埃蒙德"
    }
   },
-  "lastrevid": 2583789427,
-  "modified": "2026-12-17T00:28:54Z",
+  "lastrevid": 2583894146,
+  "modified": "2026-12-17T05:24:00Z",
   "ns": 0,
   "pageid": 363626,
   "sitelinks": {

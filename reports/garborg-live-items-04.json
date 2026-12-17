@@ -822279,6 +822279,87 @@
       }
      ],
      "type": "statement"
+    },
+    {
+     "id": "Q3044$B4B8A0FE-63B6-448B-9C8D-3C0CA83B52F7",
+     "mainsnak": {
+      "datatype": "time",
+      "datavalue": {
+       "type": "time",
+       "value": {
+        "after": 0,
+        "before": 0,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985786",
+        "precision": 11,
+        "time": "+0747-04-02T00:00:00Z",
+        "timezone": 0
+       }
+      },
+      "hash": "1a9ed54e129f88fb0a152073f561f9c5b26b27ad",
+      "property": "P569",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "811c61ff2fd5b52965098440f5271458a24c5e4a",
+       "snaks": {
+        "P13079": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "Karl_der_Grosse"
+          },
+          "hash": "c8e2681adac3460874420406ed6bd54b9fb80477",
+          "property": "P13079",
+          "snaktype": "value"
+         }
+        ],
+        "P248": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q59035927",
+            "numeric-id": 59035927
+           }
+          },
+          "hash": "ec7b8553495413e6f962882188babdaa9aa7cb1a",
+          "property": "P248",
+          "snaktype": "value"
+         }
+        ],
+        "P813": [
+         {
+          "datatype": "time",
+          "datavalue": {
+           "type": "time",
+           "value": {
+            "after": 0,
+            "before": 0,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+            "precision": 11,
+            "time": "+2026-12-17T00:00:00Z",
+            "timezone": 0
+           }
+          },
+          "hash": "2e43d31ea2f11b02169637c035b16e06b426caf2",
+          "property": "P813",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P248",
+        "P13079",
+        "P813"
+       ]
+      }
+     ],
+     "type": "statement"
     }
    ],
    "P570": [
@@ -827683,8 +827764,8 @@
     "value": "查理曼"
    }
   },
-  "lastrevid": 2583459563,
-  "modified": "2026-12-16T10:16:05Z",
+  "lastrevid": 2583908435,
+  "modified": "2026-12-17T06:17:34Z",
   "ns": 0,
   "pageid": 4031,
   "sitelinks": {
@@ -879150,6 +879231,49 @@
      "type": "statement"
     }
    ],
+   "P10757": [
+    {
+     "id": "Q378356$767FFCA6-0369-4338-AC02-E2E619F2130B",
+     "mainsnak": {
+      "datatype": "external-id",
+      "datavalue": {
+       "type": "string",
+       "value": "296272"
+      },
+      "hash": "7d03d4b7d331aef0f5b499332093c9d2f9c73c80",
+      "property": "P10757",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "29966c5ba20e88ef2315f3669ffead63915e79f1",
+       "snaks": {
+        "P248": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q111599788",
+            "numeric-id": 111599788
+           }
+          },
+          "hash": "7abd75c16c42efb3a81fc7836423fb95281a4b0c",
+          "property": "P248",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P248"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
    "P10832": [
     {
      "id": "Q378356$CBE700BD-8EF8-4CEF-BFBA-B7915640B958",
@@ -883012,8 +883136,8 @@
     "value": "魏徵"
    }
   },
-  "lastrevid": 2552869629,
-  "modified": "2026-10-04T03:12:18Z",
+  "lastrevid": 2583924711,
+  "modified": "2026-12-17T07:14:13Z",
   "ns": 0,
   "pageid": 360108,
   "sitelinks": {
@@ -950243,6 +950367,87 @@
       }
      ],
      "type": "statement"
+    },
+    {
+     "id": "Q5575620$DF8396E9-D1F5-478B-9126-D277EF02CCB0",
+     "mainsnak": {
+      "datatype": "time",
+      "datavalue": {
+       "type": "time",
+       "value": {
+        "after": 0,
+        "before": 0,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985786",
+        "precision": 9,
+        "time": "+1300-00-00T00:00:00Z",
+        "timezone": 0
+       }
+      },
+      "hash": "e7847cdcfc6cc88ce8d774cd9230a8840e0b0845",
+      "property": "P569",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "f5795f10cac542844827d85608f84b43ca33e371",
+       "snaks": {
+        "P2180": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "142"
+          },
+          "hash": "bec4669e69084e5c6ddd3b7de0a652fb10bf8da5",
+          "property": "P2180",
+          "snaktype": "value"
+         }
+        ],
+        "P248": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q4349956",
+            "numeric-id": 4349956
+           }
+          },
+          "hash": "d70ffa325094b7d0630731b0678702ce4a4cf6a1",
+          "property": "P248",
+          "snaktype": "value"
+         }
+        ],
+        "P813": [
+         {
+          "datatype": "time",
+          "datavalue": {
+           "type": "time",
+           "value": {
+            "after": 0,
+            "before": 0,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+            "precision": 11,
+            "time": "+2026-12-17T00:00:00Z",
+            "timezone": 0
+           }
+          },
+          "hash": "2e43d31ea2f11b02169637c035b16e06b426caf2",
+          "property": "P813",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P248",
+        "P2180",
+        "P813"
+       ]
+      }
+     ],
+     "type": "statement"
     }
    ],
    "P570": [
@@ -950684,8 +950889,8 @@
     "value": "尼尔斯·图雷松"
    }
   },
-  "lastrevid": 2568170078,
-  "modified": "2026-11-12T05:36:11Z",
+  "lastrevid": 2583914819,
+  "modified": "2026-12-17T06:41:17Z",
   "ns": 0,
   "pageid": 5336064,
   "sitelinks": {
@@ -982394,6 +982599,84 @@
       }
      ],
      "type": "statement"
+    },
+    {
+     "id": "Q5773252$876BB707-F3C3-4703-9A66-27C7097236ED",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q10562793",
+        "numeric-id": 10562793
+       }
+      },
+      "hash": "fe61f73334bf19784b403a70f0b2e4daca3e6be3",
+      "property": "P19",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "5f6c10cf7bd0495f4550de0d76e6390bda82b81d",
+       "snaks": {
+        "P248": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q379406",
+            "numeric-id": 379406
+           }
+          },
+          "hash": "80035aecf152addff2b5f7a4157e50c0ee7bc029",
+          "property": "P248",
+          "snaktype": "value"
+         }
+        ],
+        "P3217": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "13244"
+          },
+          "hash": "d9abeac6caba18149105d8e7b9cdafb76eebd844",
+          "property": "P3217",
+          "snaktype": "value"
+         }
+        ],
+        "P813": [
+         {
+          "datatype": "time",
+          "datavalue": {
+           "type": "time",
+           "value": {
+            "after": 0,
+            "before": 0,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+            "precision": 11,
+            "time": "+2026-12-17T00:00:00Z",
+            "timezone": 0
+           }
+          },
+          "hash": "2e43d31ea2f11b02169637c035b16e06b426caf2",
+          "property": "P813",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P248",
+        "P3217",
+        "P813"
+       ]
+      }
+     ],
+     "type": "statement"
     }
    ],
    "P20": [
@@ -983657,8 +983940,8 @@
     "value": "Lars Grubbe"
    }
   },
-  "lastrevid": 2552390258,
-  "modified": "2026-10-03T02:18:39Z",
+  "lastrevid": 2583887659,
+  "modified": "2026-12-17T05:02:38Z",
   "ns": 0,
   "pageid": 5543856,
   "sitelinks": {
