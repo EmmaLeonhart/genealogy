@@ -426,6 +426,7 @@ FS_READ = {
     "@I392220699877@": "LR9F-6Z6",  # George Grinnell 12 Apr 1702-18 Dec 1759, child of Daniel and Lydia (FS 1702-1759) (read 2026-12-17)
     "@I392220699682@": "LZBG-KV2",  # Jemima Grinnell-Chalker 26 Jan 1704-3 Feb 1762, child of Daniel and Lydia (FS 1705-1762, Old Style) (read 2026-12-17)
     "@I392220877648@": "MST4-YDL",  # John Stopford 7 Mar 1675 Ashton under Lyne-Apr 1766 = FS John Stopford chr 7 Mar 1675 St Michael Ashton under Lyne, son of William MST4-Y6J (tree search, 2026-12-17)
+    "@I392220877649@": "KHKS-9CS",  # Rowland Stopford abt 1700 Ashton under Lyne = FS Rowland Stopford abt 1697 Ashton-1731, m. Mary Williamson KC9Q-5SY 1722 (the only Rowland Stopford of Ashton then; FS had no parents for him; linked to John MST4-YDL 2026-12-17)
     "@I392221679321@": "GK6Z-3S2",  # Francis McMellon 25 May 1920, child of Francis McMellon GSLL-9JF (read 2026-12-16)
     "@I392222031707@": "G5NC-XC9",  # Monica McMellon 13 Jun 1921, child of Francis McMellon GSLL-9JF (read 2026-12-16)
     "@I392222032266@": "G5NC-6WG",  # Mary McMellon 25 Aug 1922, child of Francis McMellon GSLL-9JF (read 2026-12-16)
