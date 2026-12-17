@@ -401,6 +401,8 @@ FS_READ = {
     "@I392220546360@": "FRHR-W5N",  # Sarah Taylor 1708-abt 1802, child of John Taylor GLJZ-C7M and Esther Lawton LXQT-DBK (FS 1708; merge candidate Sally Taylor GLYL-39G d. 1802 in the same family) (read 2026-12-17)
     "@I392220546352@": "LXQT-DDQ",  # James Taylor abt 1712, child of John Taylor GLJZ-C7M and Esther Lawton LXQT-DBK (FS 1712) (read 2026-12-17)
     "@I392220546358@": "KZBS-V9B",  # Alice Taylor Feb 1722-1764, child of John Taylor GLJZ-C7M and Esther Lawton LXQT-DBK (FS 1721, Old Style) (read 2026-12-17)
+    "@I392220546164@": "LHCC-P3C",  # Nicolas Taylor 1679-22 Feb 1681, child of Abraham Taylor LHCC-PD1 and Miriam Wheawall LH2L-5CV (FS 1679-1681) (read 2026-12-17)
+    "@I392220546166@": "KH2Z-JSF",  # George Taylor chr 19 Feb 1681, child of Abraham Taylor LHCC-PD1 and Miriam Wheawall LH2L-5CV (FS 1681) (read 2026-12-17)
     "@I392221679321@": "GK6Z-3S2",  # Francis McMellon 25 May 1920, child of Francis McMellon GSLL-9JF (read 2026-12-16)
     "@I392222031707@": "G5NC-XC9",  # Monica McMellon 13 Jun 1921, child of Francis McMellon GSLL-9JF (read 2026-12-16)
     "@I392222032266@": "G5NC-6WG",  # Mary McMellon 25 Aug 1922, child of Francis McMellon GSLL-9JF (read 2026-12-16)
