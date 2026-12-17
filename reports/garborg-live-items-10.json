@@ -30891,6 +30891,65 @@
      "type": "statement"
     }
    ],
+   "P4574": [
+    {
+     "id": "Q109660986$D3DF62A0-EAD9-4DA2-8C63-F09209481CF8",
+     "mainsnak": {
+      "datatype": "external-id",
+      "datavalue": {
+       "type": "string",
+       "value": "pc00000002300175"
+      },
+      "hash": "03ecac12bef5569ca7b4ded2eb54c69d648e576f",
+      "property": "P4574",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "25d65377109186b55e5332da612c848855ea906f",
+       "snaks": {
+        "P813": [
+         {
+          "datatype": "time",
+          "datavalue": {
+           "type": "time",
+           "value": {
+            "after": 0,
+            "before": 0,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+            "precision": 11,
+            "time": "+2026-12-17T00:00:00Z",
+            "timezone": 0
+           }
+          },
+          "hash": "2e43d31ea2f11b02169637c035b16e06b426caf2",
+          "property": "P813",
+          "snaktype": "value"
+         }
+        ],
+        "P854": [
+         {
+          "datatype": "url",
+          "datavalue": {
+           "type": "string",
+           "value": "https://www.digitalarkivet.no/view/387/pc00000002300175"
+          },
+          "hash": "08dfd02de4abae4096fd05879d0eb21db2cb28b0",
+          "property": "P854",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P854",
+        "P813"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
    "P512": [
     {
      "id": "Q109660986$0d54d3ca-43ac-eeb4-7b5d-e0f0a42214ad",
@@ -31208,8 +31267,8 @@
     "value": "伊娃·瓦洛斯"
    }
   },
-  "lastrevid": 2553993735,
-  "modified": "2026-10-06T15:30:03Z",
+  "lastrevid": 2583987202,
+  "modified": "2026-12-17T10:09:13Z",
   "ns": 0,
   "pageid": 104774397,
   "sitelinks": {

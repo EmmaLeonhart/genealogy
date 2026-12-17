@@ -773665,6 +773665,106 @@
      "type": "statement"
     }
    ],
+   "P8669": [
+    {
+     "id": "Q316039$5739ae07-4b12-4dea-5bdb-53b5d3767399",
+     "mainsnak": {
+      "datatype": "external-id",
+      "datavalue": {
+       "type": "string",
+       "value": "hakon-iv-hakonsson"
+      },
+      "hash": "656c85bd73522250f01f9328ca584b407c848f53",
+      "property": "P8669",
+      "snaktype": "value"
+     },
+     "qualifiers": {
+      "P1810": [
+       {
+        "datatype": "string",
+        "datavalue": {
+         "type": "string",
+         "value": "Håkon IV. Håkonsson"
+        },
+        "hash": "e7d20832dfeaa95d10314bd82819fc078addc6dd",
+        "property": "P1810",
+        "snaktype": "value"
+       }
+      ],
+      "P407": [
+       {
+        "datatype": "wikibase-item",
+        "datavalue": {
+         "type": "wikibase-entityid",
+         "value": {
+          "entity-type": "item",
+          "id": "Q9058",
+          "numeric-id": 9058
+         }
+        },
+        "hash": "44da625a3ae10060686d6729c546a67d4d69235f",
+        "property": "P407",
+        "snaktype": "value"
+       }
+      ],
+      "P577": [
+       {
+        "datatype": "time",
+        "datavalue": {
+         "type": "time",
+         "value": {
+          "after": 0,
+          "before": 0,
+          "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+          "precision": 10,
+          "time": "+2008-02-00T00:00:00Z",
+          "timezone": 0
+         }
+        },
+        "hash": "055be7178b5a4453af47b31639267f9c00f965b7",
+        "property": "P577",
+        "snaktype": "value"
+       }
+      ]
+     },
+     "qualifiers-order": [
+      "P1810",
+      "P407",
+      "P577"
+     ],
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "f773791472db845c127cc41b16ed6bc1dbfec3df",
+       "snaks": {
+        "P813": [
+         {
+          "datatype": "time",
+          "datavalue": {
+           "type": "time",
+           "value": {
+            "after": 0,
+            "before": 0,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+            "precision": 11,
+            "time": "+2026-12-17T00:00:00Z",
+            "timezone": 0
+           }
+          },
+          "hash": "2e43d31ea2f11b02169637c035b16e06b426caf2",
+          "property": "P813",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P813"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
    "P94": [
     {
      "id": "Q316039$32fe5165-44b4-a995-e003-787e8a55be5e",
@@ -774072,8 +774172,8 @@
     "value": "候昆四世"
    }
   },
-  "lastrevid": 2583547660,
-  "modified": "2026-12-16T13:53:30Z",
+  "lastrevid": 2583990066,
+  "modified": "2026-12-17T10:17:16Z",
   "ns": 0,
   "pageid": 303762,
   "sitelinks": {
@@ -795484,8 +795584,8 @@
     "value": "安娜·玛丽亚·埃伦斯特拉尔"
    }
   },
-  "lastrevid": 2574796687,
-  "modified": "2026-11-25T10:57:36Z",
+  "lastrevid": 2584027327,
+  "modified": "2026-12-17T12:13:55Z",
   "ns": 0,
   "pageid": 353371,
   "sitelinks": {
