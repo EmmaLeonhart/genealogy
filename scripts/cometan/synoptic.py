@@ -394,6 +394,8 @@ FS_READ = {
     "@I392220546586@": "MNTS-JCM",  # Martha Knight 7-31 May 1755 (FS chr 7 May 1755 Saddleworth, found by Add Child and linked to John K483-7QW and Mary Taylor 2026-12-17)
     "@I392220491288@": "GLJZ-C7M",  # John Taylor chr 7 Apr 1678 Saddleworth-15 Jul 1749, father of Mary Taylor KF5P-CFG (FS also gives birth 1690; merge candidate L44D-JXN John Taylor 1678, listed as his brother) (read 2026-12-17)
     "@I392220491322@": "LXQT-DBK",  # Esther Lawton abt 1670-22 Apr 1763, mother of Mary Taylor KF5P-CFG (FS 1670-1762) (read 2026-12-17)
+    "@I392220700098@": "MXPJ-JDM",  # Joseph Wrigley 1755 Dobcross-21 Jun 1825 (FS "Joseph Wigley" 1755 Saddleworth-21 Jun 1825 New House, spouse Anna Knight MXPJ-JDV d. 1788) (read 2026-12-17)
+    "@I392220491117@": "MXPJ-JDM",  # Joseph Wrigley 1755-abt 1833, the tree's duplicate of @I392220700098@ (same Geni 6000000149459320215) (read 2026-12-17)
     "@I392221679321@": "GK6Z-3S2",  # Francis McMellon 25 May 1920, child of Francis McMellon GSLL-9JF (read 2026-12-16)
     "@I392222031707@": "G5NC-XC9",  # Monica McMellon 13 Jun 1921, child of Francis McMellon GSLL-9JF (read 2026-12-16)
     "@I392222032266@": "G5NC-6WG",  # Mary McMellon 25 Aug 1922, child of Francis McMellon GSLL-9JF (read 2026-12-16)
