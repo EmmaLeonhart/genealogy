@@ -62,12 +62,14 @@ def main() -> None:
     for path in sorted(FS_DIR.glob("*.ged")):
         if "-test" in path.stem:
             continue
-        people, fs = 0, set()
+        people, fs, indi = 0, set(), False
         with open(path, encoding="utf-8-sig", errors="replace") as f:
             for line in f:
-                if line.startswith("0 @") and line.rstrip().endswith("INDI"):
-                    people += 1
-                elif "_FSFTID" in line:
+                if line.startswith("0 "):
+                    # FAM records carry FamilySearch relationship ids under _FSFTID too
+                    indi = line.rstrip().endswith("INDI")
+                    people += indi
+                elif indi and line.startswith("1 _FSFTID"):
                     fs.add(line.split()[-1])
         all_fs |= fs
         all_people += people
