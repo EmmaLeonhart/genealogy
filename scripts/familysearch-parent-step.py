@@ -1,4 +1,4 @@
-"""Parent steps from FamilySearch people already matched to Wikidata / Geni, to their parents who are not.
+"""Parent and child steps from FamilySearch people already matched to Wikidata / Geni, to relatives who are not.
 
     python scripts/familysearch-parent-step.py [--rounds N]      default 8 rounds
 
@@ -20,6 +20,11 @@ names at least vaguely match (Emma, 2026-12-18: "They need to have names that at
 each other"); an unnamed side passes ("an nn on one with a name on another is not two different
 people", Emma, 2026-10-07). Vague match: a name word on each side ~80% alike after accents and filler
 words (de, of, ibn, titles) are dropped; translations it misses (Heinrich/Henry) are skipped as hard.
+
+Down a generation too (2026-12-18, for descendants exports, whose matched people are at the top, such
+as Eve in the Adam export): a FamilySearch child of a matched parent is matched to the one child of the
+parent's item (P22/P25 pointing at it, or its P40) or Geni profile whose name vaguely matches; an
+unnamed child is skipped, since only the name tells siblings apart.
 
 Rounds (Emma, 2026-12-18: "continue running it"): each round's kept pairs are anchors for the next.
 The positional walk's error grew 3.9% -> 27.1% over 8 rounds that way, so every round's counts and
@@ -191,6 +196,8 @@ def decide(props, why_extra):
     """Shared refusals. props: (child, child_anchor, slot, candidate or None, n_candidates)."""
     cands = {c[3] for c in props}
     if None in cands:
+        if props[0][2] == "child":
+            return None, cands, "no single child of the matched parent whose name matches"
         return None, cands, "a child has " + ("no" if any(c[4] == 0 for c in props) else "several") + " parents in that slot"
     if len(cands) > 1:
         return None, cands, "children point at different parents"
@@ -256,6 +263,101 @@ def geni_round(parents, fs_geni, geni_fs, done):
     return proposals, extra
 
 
+def given_match(a: str, others: list[str]) -> bool:
+    """The first name word of a vaguely matches the first name word of one of the others. Siblings
+    share a patronymic or surname, so for a child only the given name tells them apart (2026-12-18:
+    any-word matching paired Jorundur Atlason with his brother Mar Atlason)."""
+    wa = name_words(a)
+    if not wa:
+        return False
+    for b in others:
+        wb = name_words(b)
+        if wb and SequenceMatcher(None, wa[0], wb[0]).ratio() >= 0.8:
+            return True
+    return False
+
+
+def pick_child(c, cand_names, name):
+    """The one candidate child whose given name vaguely matches FamilySearch child c, or None."""
+    if unnamed(name.get(c, "")):
+        return None
+    hits = [x for x, ns in cand_names.items() if not all(unnamed(n) for n in ns)
+            and given_match(name.get(c, ""), ns)]
+    return hits[0] if len(hits) == 1 else None
+
+
+def wikidata_child_round(name, fs_children, fs_to_q, q_to_fs, kids_wd, done):
+    """Down a generation (2026-12-18, for descendants exports such as the Adam one, whose matched
+    people are at the top): FamilySearch child c of a matched parent -> the one Wikidata child of
+    the parent's item whose name vaguely matches."""
+    want = collections.defaultdict(list)          # c -> [(parent_fs, parent_q)]
+    for p, cs in fs_children.items():
+        qs = fs_to_q.get(p, set())
+        if len(qs) != 1:
+            continue
+        (qp,) = qs
+        for c in cs:
+            if c not in fs_to_q and c not in done:
+                want[c].append((p, qp))
+    labels = wd_labels({k for lst in want.values() for _, qp in lst for k in kids_wd.get(qp, ())})
+    props = collections.defaultdict(list)
+    for c, lst in want.items():
+        for p, qp in lst:
+            cands = kids_wd.get(qp, set())
+            x = pick_child(c, {k: labels.get(k, [""]) for k in cands}, name)
+            props[c].append((p, qp, "child", x, len(cands)))
+
+    def extra(q):
+        if q_to_fs.get(q):
+            return "the item already carries FamilySearch id " + ",".join(sorted(q_to_fs[q]))
+        return ""
+    return props, extra
+
+
+def geni_child_round(name, fs_children, fs_geni, geni_fs, done):
+    """The same down step on the Geni side, through the synoptic tree's FAMS and CHIL."""
+    want = collections.defaultdict(list)
+    for p, cs in fs_children.items():
+        if len(fs_geni.get(p, ())) != 1:
+            continue
+        g = next(iter(fs_geni[p]))
+        for c in cs:
+            if not fs_geni.get(c) and c not in done:
+                want[c].append((p, g))
+    par = {"@I" + g + "@" for lst in want.values() for _, g in lst}
+    fams_of, cur = collections.defaultdict(list), None
+    with open(TREE, encoding="utf-8", errors="replace") as f:     # the parents' FAMS
+        for line in f:
+            if line[0] == "0":
+                cur = line.split()[1] if line.split()[1] in par else None
+            elif cur and line.startswith("1 FAMS"):
+                fams_of[cur].append(line.split()[2])
+    fams = {x for v in fams_of.values() for x in v}
+    chil, cur = collections.defaultdict(list), None
+    with open(TREE, encoding="utf-8", errors="replace") as f:     # those families' children
+        for line in f:
+            if line[0] == "0":
+                cur = line.split()[1] if line.split()[1] in fams else None
+            elif cur and line.startswith("1 CHIL"):
+                chil[cur].append(line.split()[2][2:-1])
+    kids = {g: {k for fm in fams_of.get("@I" + g + "@", []) for k in chil.get(fm, [])}
+            for g in {g for lst in want.values() for _, g in lst}}
+    g_name, _ = geni_names_years({k for v in kids.values() for k in v})
+    props = collections.defaultdict(list)
+    for c, lst in want.items():
+        for p, g in lst:
+            x = pick_child(c, {k: [g_name.get(k, "")] for k in kids.get(g, set())}, name)
+            props[c].append((p, g, "child", x, len(kids.get(g, ()))))
+
+    def extra(gid):
+        if gid.startswith("FS"):
+            return "the child in our tree is a FamilySearch render, not a Geni profile"
+        if geni_fs.get(gid):
+            return "the Geni profile is already joined to FamilySearch id " + ",".join(sorted(geni_fs[gid]))
+        return ""
+    return props, extra
+
+
 def geni_names_years(gids: set[str]):
     want = {"@I" + g + "@" for g in gids}
     g_year, g_name, cur, inb = {}, {}, None, False
@@ -300,10 +402,21 @@ def main() -> None:
             x = line.rstrip("\n").split("\t")
             if len(x) >= 2 and x[0].startswith("wd:Q"):
                 geni_of_q[x[0]].add(x[1])
-    rel = {}
+    rel, kids_wd = {}, collections.defaultdict(set)
     with open(WD / "relations.tsv", encoding="utf-8", newline="") as f:
         for r in csv.DictReader(f, delimiter="\t"):
             rel[r["qid"]] = (r["p22"], r["p25"])
+            for par in (r["p22"] + ";" + r["p25"]).split(";"):
+                if par:
+                    kids_wd[par].add(r["qid"])
+            for ch in (r["p40"] or "").split(";"):
+                if ch:
+                    kids_wd[r["qid"]].add(ch)
+    fs_children = collections.defaultdict(set)
+    for ch, ps in parents.items():
+        for role in ("HUSB", "WIFE"):
+            for par in ps[role]:
+                fs_children[par].add(ch)
     wd_year = {}
     with open(WD / "dates.tsv", encoding="utf-8", newline="") as f:
         for r in csv.DictReader(f, delimiter="\t"):
@@ -320,12 +433,23 @@ def main() -> None:
 
     kept_wd, kept_g, skip_wd, skip_g = [], [], [], []
     done_wd, done_g = set(), set()          # FS parents already decided on that side (kept or skipped)
-    head = ["round", "fs_id", "fs_name", "fs_birth", "slot", "via_child_fs"]
+    head = ["round", "fs_id", "fs_name", "fs_birth", "slot", "via_fs"]
     for rnd in range(1, args.rounds + 1):
         pw, extra_w = wikidata_round(name, year, parents, fs_to_q, q_to_fs, rel, wd_year, done_wd)
         pg, extra_g = geni_round(parents, fs_geni, geni_fs, done_g)
+        cw, _ = wikidata_child_round(name, fs_children, fs_to_q, q_to_fs, kids_wd, done_wd | set(pw))
+        cg, _ = geni_child_round(name, fs_children, fs_geni, geni_fs, done_g | set(pg))
+        up_w, up_g = set(pw), set(pg)
+        pw.update(cw); pg.update(cg)
         dec_w = {p: decide(v, extra_w) for p, v in pw.items()}
         dec_g = {p: decide(v, extra_g) for p, v in pg.items()}
+        # A down step that found no single child is not a decision: the person stays open for the up
+        # step in a later round, and is not written to the skipped file (it would repeat every round).
+        for dec, up in ((dec_w, up_w), (dec_g, up_g)):
+            for p in [p for p, (x, _, why) in dec.items() if p not in up and x is None]:
+                del dec[p]
+        pw = {p: v for p, v in pw.items() if p in dec_w}
+        pg = {p: v for p, v in pg.items() if p in dec_g}
         labels = wd_labels({x for x, _, why in dec_w.values() if x and not why})
         g_name, g_year = geni_names_years({x for x, _, why in dec_g.values() if x and not why})
 
