@@ -119,6 +119,9 @@ P2600_ALL = ROOT / "out" / "wikidata" / "p2600-all.tsv"
 #: The Geni-to-item correspondence union (`P2600` roster, structural, positional walk), the same file
 #: `build-garborg-day.py` links a creation's relatives through (`_known_qid`, 2026-09-28).
 CORRESPONDENCE = ROOT / "reports" / "synoptic-correspondence.tsv"
+#: The parent matching's kept pairs (scripts/familysearch-parent-step.py), read by `read_zipped_items`.
+PARENT_STEP = ROOT / "reports" / "familysearch-parent-step.tsv"
+PARENT_STEP_GENI = ROOT / "reports" / "familysearch-parent-step-geni.tsv"
 
 #: ⛔ **A person the positional walk put on a Geni profile that ALREADY HAS AN ITEM is not created.**
 #: Decided when asked, 2026-09-24: *"Skip them; add P2889 instead"*. The intentional-duplicates
@@ -539,6 +542,20 @@ def read_zipped_items(G, geni_q=None):
                 fs, g = (row.get("fs_id") or "").strip(), (row.get("geni_id") or "").strip()
                 if fs and geni_q.get(g):
                     out[fs] = geni_q[g]
+    # ⛔ THE PARENT MATCHING IS AN IDENTITY SOURCE (Emma, 2026-12-18: "start feeding those matches into
+    # the pipeline"; "the pipeline takes entity resolution data and then through the joins ... turns it into
+    # like data that actually goes on Wikidata"). scripts/familysearch-parent-step.py: a FamilySearch parent
+    # matched through an already matched child, kept only with no conflict, birth years within 30 and names
+    # that at least vaguely match. The positional walk above stays off; this is its own tagged source.
+    for path, col in ((PARENT_STEP, "wd_item"), (PARENT_STEP_GENI, "geni_id")):
+        if not path.exists():
+            continue
+        with open(path, encoding="utf-8") as fh:
+            for row in csv.DictReader(fh, delimiter="\t"):
+                fs, v = (row.get("fs_id") or "").strip(), (row.get(col) or "").strip()
+                q = v.removeprefix("wd:") if col == "wd_item" else geni_q.get(v, "")
+                if fs and q.startswith("Q"):
+                    out.setdefault(fs, q)
     return out
 
 
@@ -628,8 +645,8 @@ def build(args):
             continue
         q = zipped[fs]
         if q in universe and added < P2889_ADD_CAP:
-            lines.append(f"#   {q}: the positional walk put FamilySearch {fs} on this item's Geni "
-                         f"profile; the item takes the id instead of a duplicate")
+            lines.append(f"#   {q}: FamilySearch {fs} is matched to this item (parent matching or this "
+                         f"item's Geni profile); the item takes the id instead of a duplicate")
             lines.append(f'{q}\t{FS_PROP}\t"{fs}"')
             added += 1
     if added:
