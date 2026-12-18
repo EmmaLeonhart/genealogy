@@ -1,44 +1,128 @@
-"""One parent step from FamilySearch people already on Wikidata to their parents who are not.
+"""Parent steps from FamilySearch people already matched to Wikidata / Geni, to their parents who are not.
 
-    python scripts/familysearch-parent-step.py
+    python scripts/familysearch-parent-step.py [--rounds N]      default 8 rounds
 
 Entity resolution, easy cases only (the queue's identification item, rewritten 2026-12-17:
 "basic entity resolution between FamilySearch and Geni and Wikidata"; hard cases are skipped,
-never held or asked about). Graph traversal over our own data, no names compared:
+never held or asked about). Graph traversal over our own data:
 
-    child C in a FamilySearch export, C's _FSFTID on a Wikidata item q_C (P2889 roster)
-    C's FamilySearch father F (or mother M) has no Wikidata item by P2889
+    child C in a FamilySearch export, C matched to a Wikidata item q_C (P2889 roster, or an earlier round)
+    C's FamilySearch father F (or mother M) has no Wikidata item yet
     q_C has exactly one P22 (or P25) in out/wikidata/relations.tsv  ->  F = that item
 
-A proposal is kept only when every child of F that is on Wikidata points at the same item, the
-item carries no other FamilySearch id, and the item is not already claimed by another FS person.
-Birth years are reported beside it (FamilySearch vs out/wikidata/dates.tsv); a gap of more than
-30 years is skipped as a hard case. One step only: no proposal is fed back as an anchor.
+The same on the Geni side: C's Geni id (through q_C's P2600, or an earlier round) is in the synoptic
+tree, out/merged.ged; the Geni child's one father (or mother) there is F's Geni profile.
 
-It edits nothing. Writes reports/familysearch-parent-step.tsv (kept) and
-reports/familysearch-parent-step-skipped.tsv (why each other one was left).
+A proposal is kept only when every matched child of F points at the same item/profile, it carries
+no other FamilySearch id, it is not claimed by two FamilySearch people, birth years are within 30,
+the Wikidata and Geni sides agree where both exist (the item carries the proposed Geni id), and the
+names at least vaguely match (Emma, 2026-12-18: "They need to have names that at least vaguely match
+each other"); an unnamed side passes ("an nn on one with a name on another is not two different
+people", Emma, 2026-10-07). Vague match: a name word on each side ~80% alike after accents and filler
+words (de, of, ibn, titles) are dropped; translations it misses (Heinrich/Henry) are skipped as hard.
 
-The same step on the Geni side (2026-12-18): the child's Wikidata item carries a Geni id (P2600)
-present in the synoptic tree, out/merged.ged; the Geni child's one father (or mother) there is
-the FamilySearch parent's Geni profile. Same refusals; a parent who is our own FS<id> render of a
-FamilySearch person is not a Geni profile and is skipped. Writes
-reports/familysearch-parent-step-geni.tsv and its -skipped file.
+Rounds (Emma, 2026-12-18: "continue running it"): each round's kept pairs are anchors for the next.
+The positional walk's error grew 3.9% -> 27.1% over 8 rounds that way, so every round's counts and
+name-mismatch rate are printed and written, and the run stops when a round adds nothing.
+
+It edits nothing. Writes reports/familysearch-parent-step.tsv and -geni.tsv (kept, with the round)
+and their -skipped files. Wikidata labels for the name check come from the query service, one
+request per 1,000 items, cached in reports/familysearch-parent-step-wd-labels.tsv.
 """
 from __future__ import annotations
 
+import argparse
 import collections
 import csv
+import json
 import re
+import sys
+import time
+import unicodedata
+import urllib.parse
+import urllib.request
+from difflib import SequenceMatcher
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 FS_DIR = ROOT / "gedcom" / "familysearch"
 WD = ROOT / "out" / "wikidata"
-OUT = ROOT / "reports" / "familysearch-parent-step.tsv"
-SKIP = ROOT / "reports" / "familysearch-parent-step-skipped.tsv"
+REP = ROOT / "reports"
+OUT = REP / "familysearch-parent-step.tsv"
+OUT_G = REP / "familysearch-parent-step-geni.tsv"
+LABELS = REP / "familysearch-parent-step-wd-labels.tsv"
+TREE = ROOT / "out" / "merged.ged"
 YEAR = re.compile(r"(\d{3,4})")
 
+# ---------------------------------------------------------------- names
+STOP = set("""de of the von van af av ibn ben bin bat bar ap la le les del della da di du y and i ii iii iv v vi vii
+viii ix x mac mc o al el ha nn n unknown unk wife husband daughter son mrs mr sir king queen princess prince count
+countess duke duchess earl lord lady saint st jarl konge dronning graf grafin herzog younger elder great pharaoh
+emperor empress""".split())
+EMPTY_MARK = {"nn", "n", "unknown", "unk", "wife", "husband", "mrs", "mr"}
 
+
+def _fold(s: str) -> str:
+    s = unicodedata.normalize("NFKD", s or "")
+    s = "".join(c for c in s if not unicodedata.combining(c)).lower()
+    return s.replace("ø", "o").replace("æ", "ae").replace("ð", "d").replace("þ", "th").replace("ß", "ss")
+
+
+def name_words(s: str) -> list[str]:
+    return [t for t in re.findall(r"[a-z]+", _fold(s)) if len(t) >= 2 and t not in STOP]
+
+
+def unnamed(s: str) -> bool:
+    raw = re.findall(r"[a-z]+", _fold(s))
+    return not name_words(s) or (bool(raw) and raw[0] in EMPTY_MARK)
+
+
+def names_verdict(a: str, others: list[str]) -> str:
+    """'match', 'unnamed' or 'mismatch' between a FamilySearch name and the other side's names."""
+    if unnamed(a) or not others or all(unnamed(b) for b in others):
+        return "unnamed"
+    wa = name_words(a)
+    for b in others:
+        for x in wa:
+            for y in name_words(b):
+                if SequenceMatcher(None, x, y).ratio() >= 0.8:
+                    return "match"
+    return "mismatch"
+
+
+def wd_labels(qids: set[str]) -> dict[str, list[str]]:
+    """Labels and aliases of the items, from the cache, the rest from the query service."""
+    have = collections.defaultdict(list)
+    if LABELS.exists():
+        with open(LABELS, encoding="utf-8", newline="") as f:
+            for r in csv.reader(f, delimiter="\t"):
+                if r and r[0].startswith("wd:Q"):
+                    have[r[0]].extend(x for x in r[1:] if x)
+    miss = sorted(q for q in qids if q not in have)
+    for i in range(0, len(miss), 1000):
+        chunk = miss[i:i + 1000]
+        query = "SELECT ?i ?l WHERE { VALUES ?i { %s } ?i rdfs:label|skos:altLabel ?l }" % " ".join(chunk)
+        req = urllib.request.Request(
+            "https://query.wikidata.org/sparql",
+            data=urllib.parse.urlencode({"query": query, "format": "json"}).encode(),
+            headers={"User-Agent": "genealogy-check/1.0 (research script)",
+                     "Accept": "application/sparql-results+json"})
+        d = json.load(urllib.request.urlopen(req, timeout=180))
+        got = collections.defaultdict(list)
+        for b in d["results"]["bindings"]:
+            got["wd:" + b["i"]["value"].rsplit("/", 1)[1]].append(b["l"]["value"])
+        for q in chunk:
+            have[q] = sorted(set(got.get(q, []))) or [""]
+        time.sleep(2)
+    if miss:
+        with open(LABELS, "w", encoding="utf-8", newline="") as f:
+            w = csv.writer(f, delimiter="\t", lineterminator="\n")
+            for q in sorted(have):
+                w.writerow([q] + have[q])
+    return have
+
+
+# ---------------------------------------------------------------- FamilySearch
 def load_familysearch():
     """FS id -> name, sex, birth year, parents {'HUSB': set, 'WIFE': set}, union over exports."""
     name, sex, year = {}, {}, {}
@@ -102,75 +186,19 @@ def load_familysearch():
     return name, sex, year, parents
 
 
-def main() -> None:
-    name, sex, year, parents = load_familysearch()
-    main_wikidata(name, year, parents)
-    cross_check()
+# ---------------------------------------------------------------- one round, each side
+def decide(props, why_extra):
+    """Shared refusals. props: (child, child_anchor, slot, candidate or None, n_candidates)."""
+    cands = {c[3] for c in props}
+    if None in cands:
+        return None, cands, "a child has " + ("no" if any(c[4] == 0 for c in props) else "several") + " parents in that slot"
+    if len(cands) > 1:
+        return None, cands, "children point at different parents"
+    (x,) = cands
+    return x, cands, why_extra(x)
 
 
-def cross_check() -> None:
-    """Where both steps paired one FamilySearch parent, the Wikidata item must carry that Geni id.
-
-    Measured 2026-12-18: 505 parents paired on both sides, 95 agree, 389 items carry no Geni id,
-    21 disagree (mostly a second Geni profile for one person; a few different people, such as
-    Saher de Quincy against Ranulph de Bostock). A disagreement is a hard case: both pairs go to
-    the skipped files.
-    """
-    geni_of_q = collections.defaultdict(set)
-    with open(WD / "p2600-all.tsv", encoding="utf-8") as f:
-        for line in f:
-            x = line.rstrip("\n").split("\t")
-            if len(x) >= 2:
-                geni_of_q[x[0]].add(x[1])
-    files = {"wd": OUT, "geni": ROOT / "reports" / "familysearch-parent-step-geni.tsv"}
-    tables = {}
-    for k, path in files.items():
-        with open(path, encoding="utf-8", newline="") as f:
-            r = csv.reader(f, delimiter="\t")
-            tables[k] = (next(r), list(r))
-    wd = {row[0]: row for row in tables["wd"][1]}
-    ge = {row[0]: row for row in tables["geni"][1]}
-    bad = {fs for fs in set(wd) & set(ge)
-           if geni_of_q.get(wd[fs][6]) and ge[fs][6] not in geni_of_q[wd[fs][6]]}
-    for k, path in files.items():
-        head, rows = tables[k]
-        with open(path, "w", encoding="utf-8", newline="") as f:
-            w = csv.writer(f, delimiter="\t", lineterminator="\n")
-            w.writerow(head)
-            w.writerows(r for r in rows if r[0] not in bad)
-        skip = path.with_name(path.stem + "-skipped.tsv")
-        with open(skip, encoding="utf-8", newline="") as f:
-            r = csv.reader(f, delimiter="\t")
-            shead, srows = next(r), list(r)
-        srows += [row[:6] + [row[6], "the Wikidata item and the Geni profile disagree"]
-                  for row in rows if row[0] in bad]
-        srows.sort(key=lambda r: r[0])
-        with open(skip, "w", encoding="utf-8", newline="") as f:
-            w = csv.writer(f, delimiter="\t", lineterminator="\n")
-            w.writerow(shead)
-            w.writerows(srows)
-    print(f"cross-check: {len(set(wd) & set(ge)):,} paired on both sides, {len(bad)} disagree and are skipped")
-
-
-def main_wikidata(name, year, parents) -> None:
-    fs_to_q, q_to_fs = collections.defaultdict(set), collections.defaultdict(set)
-    with open(WD / "p2889-all.tsv", encoding="utf-8") as f:
-        for line in f:
-            x = line.rstrip("\n").split("\t")
-            if len(x) >= 2 and x[0].startswith("wd:Q"):
-                fs_to_q[x[1]].add(x[0])
-                q_to_fs[x[0]].add(x[1])
-    rel = {}
-    with open(WD / "relations.tsv", encoding="utf-8", newline="") as f:
-        for r in csv.DictReader(f, delimiter="\t"):
-            rel[r["qid"]] = (r["p22"], r["p25"])
-    wd_year = {}
-    with open(WD / "dates.tsv", encoding="utf-8", newline="") as f:
-        for r in csv.DictReader(f, delimiter="\t"):
-            if r["birth_year"].lstrip("-").isdigit():
-                wd_year[r["qid"]] = int(r["birth_year"])
-
-    # proposals[parent_fs] = list of (child_fs, child_q, slot, candidate_q or None)
+def wikidata_round(name, year, parents, fs_to_q, q_to_fs, rel, wd_year, done):
     proposals = collections.defaultdict(list)
     for child, ps in parents.items():
         qs = fs_to_q.get(child, set())
@@ -179,71 +207,23 @@ def main_wikidata(name, year, parents) -> None:
         (qc,) = qs
         for role, slot, col in (("HUSB", "father", 0), ("WIFE", "mother", 1)):
             for p in ps[role]:
-                if p in fs_to_q:
+                if p in fs_to_q or p in done:
                     continue
                 vals = [v for v in rel.get(qc, ("", ""))[col].split(";") if v]
                 proposals[p].append((child, qc, slot, vals[0] if len(vals) == 1 else None, len(vals)))
 
-    kept, skipped = [], []
-    claimed = collections.Counter()
-    for p, props in proposals.items():
-        cands = {c[3] for c in props}
-        why = ""
-        if None in cands:
-            why = "a child's item has " + ("no" if any(c[4] == 0 for c in props) else "several") + " parents in that slot"
-        elif len(cands) > 1:
-            why = "children's items point at different parents"
-        else:
-            (q,) = cands
-            if q_to_fs.get(q):
-                why = "the item already carries FamilySearch id " + ",".join(sorted(q_to_fs[q]))
-            elif p in year and q in wd_year and abs(year[p] - wd_year[q]) > 30:
-                why = f"birth years far apart ({year[p]} vs {wd_year[q]})"
-        row = [p, name.get(p, ""), year.get(p, ""), props[0][2],
-               ";".join(sorted({c[0] for c in props})), ";".join(sorted({c[1] for c in props}))]
-        if why:
-            skipped.append(row + [";".join(sorted(c for c in cands if c)), why])
-        else:
-            (q,) = cands
-            claimed[q] += 1
-            kept.append(row + [q, wd_year.get(q, "")])
-    dup = {q for q, n in claimed.items() if n > 1}
-    for row in [r for r in kept if r[6] in dup]:
-        kept.remove(row)
-        skipped.append(row[:6] + [row[6], "two FamilySearch people proposed for one item"])
-
-    head = ["fs_id", "fs_name", "fs_birth", "slot", "via_child_fs", "via_child_wd"]
-    for path, rows, tail in ((OUT, kept, ["wd_item", "wd_birth"]), (SKIP, skipped, ["candidates", "why"])):
-        rows.sort(key=lambda r: r[0])
-        with open(path, "w", encoding="utf-8", newline="") as f:
-            w = csv.writer(f, delimiter="\t", lineterminator="\n")
-            w.writerow(head + tail)
-            w.writerows(rows)
-    print(f"{len(proposals):,} FamilySearch parents without an item, of a child on Wikidata")
-    print(f"{len(kept):,} resolved to one Wikidata item, {len(skipped):,} skipped")
-    for why, n in collections.Counter(r[-1].split(" (")[0].split(" FamilySearch id")[0] for r in skipped).most_common():
-        print(f"  {n:>6}  {why}")
-    geni_step(name, year, parents, fs_to_q)
+    def extra(q):
+        if q_to_fs.get(q):
+            return "the item already carries FamilySearch id " + ",".join(sorted(q_to_fs[q]))
+        return ""
+    return proposals, extra
 
 
-def geni_step(name, year, parents, fs_to_q) -> None:
-    geni_of_q = collections.defaultdict(set)
-    with open(WD / "p2600-all.tsv", encoding="utf-8") as f:
-        for line in f:
-            x = line.rstrip("\n").split("\t")
-            if len(x) >= 2 and x[0].startswith("wd:Q"):
-                geni_of_q[x[0]].add(x[1])
-    fs_geni = {fs: {g for q in qs for g in geni_of_q.get(q, ())} for fs, qs in fs_to_q.items()}
-    geni_fs = collections.defaultdict(set)
-    for fs, gs in fs_geni.items():
-        for g in gs:
-            geni_fs[g].add(fs)
-    # children on both sides: FS child -> its one Geni id
+def geni_round(parents, fs_geni, geni_fs, done):
     child_g = {c: next(iter(fs_geni[c])) for c in parents if len(fs_geni.get(c, ())) == 1}
     want = {"@I" + g + "@" for g in child_g.values()}
-    tree = ROOT / "out" / "merged.ged"
     famc, cur = {}, None
-    with open(tree, encoding="utf-8", errors="replace") as f:     # pass 1: the children's FAMC
+    with open(TREE, encoding="utf-8", errors="replace") as f:     # pass 1: the children's FAMC
         for line in f:
             if line[0] == "0":
                 cur = line.split()[1] if line.split()[1] in want else None
@@ -251,18 +231,39 @@ def geni_step(name, year, parents, fs_to_q) -> None:
                 famc[cur] = line.split()[2]
     fams = set(famc.values())
     fam_par, cur = collections.defaultdict(dict), None
-    with open(tree, encoding="utf-8", errors="replace") as f:     # pass 2: those families' parents
+    with open(TREE, encoding="utf-8", errors="replace") as f:     # pass 2: those families' parents
         for line in f:
             if line[0] == "0":
                 cur = line.split()[1] if line.split()[1] in fams else None
             elif cur and line[:6] in ("1 HUSB", "1 WIFE"):
                 fam_par[cur].setdefault(line[2:6], []).append(line.split()[2])
-    par_ids = {x for d in fam_par.values() for v in d.values() for x in v}
+    proposals = collections.defaultdict(list)
+    for child, g in child_g.items():
+        fc = famc.get("@I" + g + "@")
+        for role, slot in (("HUSB", "father"), ("WIFE", "mother")):
+            for p in parents[child][role]:
+                if fs_geni.get(p) or p in done:
+                    continue
+                vals = fam_par.get(fc, {}).get(role, []) if fc else []
+                proposals[p].append((child, g, slot, vals[0][2:-1] if len(vals) == 1 else None, len(vals)))
+
+    def extra(gid):
+        if gid.startswith("FS"):
+            return "the parent in our tree is a FamilySearch render, not a Geni profile"
+        if geni_fs.get(gid):
+            return "the Geni profile is already joined to FamilySearch id " + ",".join(sorted(geni_fs[gid]))
+        return ""
+    return proposals, extra
+
+
+def geni_names_years(gids: set[str]):
+    want = {"@I" + g + "@" for g in gids}
     g_year, g_name, cur, inb = {}, {}, None, False
-    with open(tree, encoding="utf-8", errors="replace") as f:     # pass 3: the parents' name and birth year
+    with open(TREE, encoding="utf-8", errors="replace") as f:     # pass 3: the parents' name and birth year
         for line in f:
             if line[0] == "0":
-                cur = line.split()[1] if line.split()[1] in par_ids else None
+                x = line.split()[1]
+                cur = x[2:-1] if x in want else None
                 inb = False
             elif cur:
                 if line.startswith("1 NAME") and cur not in g_name:
@@ -275,58 +276,120 @@ def geni_step(name, year, parents, fs_to_q) -> None:
                     y = YEAR.search(line[7:])
                     if y:
                         g_year[cur] = int(y.group(1))
+    return g_name, g_year
 
-    proposals = collections.defaultdict(list)
-    for child, g in child_g.items():
-        fc = famc.get("@I" + g + "@")
-        for role, slot in (("HUSB", "father"), ("WIFE", "mother")):
-            for p in parents[child][role]:
-                if fs_geni.get(p):
+
+# ---------------------------------------------------------------- main
+def main() -> None:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--rounds", type=int, default=8)
+    args = ap.parse_args()
+    sys.stdout.reconfigure(encoding="utf-8")
+
+    name, sex, year, parents = load_familysearch()
+    fs_to_q, q_to_fs = collections.defaultdict(set), collections.defaultdict(set)
+    with open(WD / "p2889-all.tsv", encoding="utf-8") as f:
+        for line in f:
+            x = line.rstrip("\n").split("\t")
+            if len(x) >= 2 and x[0].startswith("wd:Q"):
+                fs_to_q[x[1]].add(x[0])
+                q_to_fs[x[0]].add(x[1])
+    geni_of_q = collections.defaultdict(set)
+    with open(WD / "p2600-all.tsv", encoding="utf-8") as f:
+        for line in f:
+            x = line.rstrip("\n").split("\t")
+            if len(x) >= 2 and x[0].startswith("wd:Q"):
+                geni_of_q[x[0]].add(x[1])
+    rel = {}
+    with open(WD / "relations.tsv", encoding="utf-8", newline="") as f:
+        for r in csv.DictReader(f, delimiter="\t"):
+            rel[r["qid"]] = (r["p22"], r["p25"])
+    wd_year = {}
+    with open(WD / "dates.tsv", encoding="utf-8", newline="") as f:
+        for r in csv.DictReader(f, delimiter="\t"):
+            if r["birth_year"].lstrip("-").isdigit():
+                wd_year[r["qid"]] = int(r["birth_year"])
+    fs_geni = collections.defaultdict(set)
+    for fs, qs in fs_to_q.items():
+        for q in qs:
+            fs_geni[fs] |= geni_of_q.get(q, set())
+    geni_fs = collections.defaultdict(set)
+    for fs, gs in fs_geni.items():
+        for g in gs:
+            geni_fs[g].add(fs)
+
+    kept_wd, kept_g, skip_wd, skip_g = [], [], [], []
+    done_wd, done_g = set(), set()          # FS parents already decided on that side (kept or skipped)
+    head = ["round", "fs_id", "fs_name", "fs_birth", "slot", "via_child_fs"]
+    for rnd in range(1, args.rounds + 1):
+        pw, extra_w = wikidata_round(name, year, parents, fs_to_q, q_to_fs, rel, wd_year, done_wd)
+        pg, extra_g = geni_round(parents, fs_geni, geni_fs, done_g)
+        dec_w = {p: decide(v, extra_w) for p, v in pw.items()}
+        dec_g = {p: decide(v, extra_g) for p, v in pg.items()}
+        labels = wd_labels({x for x, _, why in dec_w.values() if x and not why})
+        g_name, g_year = geni_names_years({x for x, _, why in dec_g.values() if x and not why})
+
+        def finish(dec, props, side):
+            kept, skipped, claimed = {}, [], collections.Counter()
+            for p, (x, cands, why) in dec.items():
+                base = [rnd, p, name.get(p, ""), year.get(p, ""), props[p][0][2],
+                        ";".join(sorted({c[0] for c in props[p]}))]
+                if not why and x:
+                    oy = wd_year.get(x) if side == "wd" else g_year.get(x)
+                    if p in year and oy is not None and abs(year[p] - oy) > 30:
+                        why = f"birth years far apart ({year[p]} vs {oy})"
+                if not why and x:
+                    others = labels.get(x, [""]) if side == "wd" else [g_name.get(x, "")]
+                    v = names_verdict(name.get(p, ""), others)
+                    if v == "mismatch":
+                        why = "names do not match (" + "; ".join(others[:3]) + ")"
+                if why:
+                    skipped.append(base + [";".join(sorted(c for c in cands if c)), why])
                     continue
-                vals = fam_par.get(fc, {}).get(role, []) if fc else []
-                proposals[p].append((child, g, slot, vals[0] if len(vals) == 1 else None, len(vals)))
-    kept, skipped, claimed = [], [], collections.Counter()
-    for p, props in proposals.items():
-        cands = {c[3] for c in props}
-        why = ""
-        if None in cands:
-            why = "the Geni child has " + ("no" if any(c[4] == 0 for c in props) else "several") + " parents in that slot"
-        elif len(cands) > 1:
-            why = "children point at different Geni parents"
-        else:
-            (x,) = cands
-            gid = x[2:-1]
-            if gid.startswith("FS"):
-                why = "the parent in our tree is a FamilySearch render, not a Geni profile"
-            elif geni_fs.get(gid):
-                why = "the Geni profile is already joined to FamilySearch id " + ",".join(sorted(geni_fs[gid]))
-            elif p in year and x in g_year and abs(year[p] - g_year[x]) > 30:
-                why = f"birth years far apart ({year[p]} vs {g_year[x]})"
-        row = [p, name.get(p, ""), year.get(p, ""), props[0][2],
-               ";".join(sorted({c[0] for c in props})), ";".join(sorted({c[1] for c in props}))]
-        if why:
-            skipped.append(row + [";".join(sorted(c[2:-1] for c in cands if c)), why])
-        else:
-            (x,) = cands
-            claimed[x] += 1
-            kept.append(row + [x[2:-1], g_name.get(x, ""), g_year.get(x, "")])
-    dup = {"@I" + r[6] + "@" for r in kept if claimed["@I" + r[6] + "@"] > 1}
-    for row in [r for r in kept if "@I" + r[6] + "@" in dup]:
-        kept.remove(row)
-        skipped.append(row[:6] + [row[6], "two FamilySearch people proposed for one Geni profile"])
-    head = ["fs_id", "fs_name", "fs_birth", "slot", "via_child_fs", "via_child_geni"]
-    out = ROOT / "reports" / "familysearch-parent-step-geni.tsv"
-    for path, rows, tail in ((out, kept, ["geni_id", "geni_name", "geni_birth"]),
-                             (out.with_name(out.stem + "-skipped.tsv"), skipped, ["candidates", "why"])):
-        rows.sort(key=lambda r: r[0])
+                claimed[x] += 1
+                if side == "wd":
+                    kept[p] = base + [x, wd_year.get(x, ""), (labels.get(x) or [""])[0], v]
+                else:
+                    kept[p] = base + [x, g_name.get(x, ""), g_year.get(x, ""), v]
+            for p in [p for p, r in kept.items() if claimed[r[6]] > 1]:
+                r = kept.pop(p)
+                skipped.append(r[:6] + [r[6], "two FamilySearch people proposed for one " + ("item" if side == "wd" else "Geni profile")])
+            return kept, skipped
+
+        kw, sw = finish(dec_w, pw, "wd")
+        kg, sg = finish(dec_g, pg, "geni")
+        bad = {p for p in set(kw) & set(kg) if geni_of_q.get(kw[p][6]) and kg[p][6] not in geni_of_q[kw[p][6]]}
+        for p in bad:
+            for kept, skipped in ((kw, sw), (kg, sg)):
+                r = kept.pop(p)
+                skipped.append(r[:6] + [r[6], "the Wikidata item and the Geni profile disagree"])
+        mism = sum("names do not match" in r[-1] for r in sw + sg)
+        print(f"round {rnd}: Wikidata {len(pw):,} proposed, {len(kw):,} kept; Geni {len(pg):,} proposed, {len(kg):,} kept; "
+              f"{len(bad)} disagree; names do not match {mism:,} "
+              f"({100 * mism / max(1, mism + len(kw) + len(kg)):.1f}% of name-checked)")
+        kept_wd += kw.values(); kept_g += kg.values(); skip_wd += sw; skip_g += sg
+        done_wd |= set(pw); done_g |= set(pg)
+        for p, r in kw.items():                 # anchors for the next round
+            fs_to_q[p].add(r[6]); q_to_fs[r[6]].add(p)
+            if not fs_geni.get(p):              # every Geni id of the item, so a run is the same every time
+                for g in sorted(geni_of_q.get(r[6], ())):
+                    fs_geni[p].add(g); geni_fs[g].add(p)
+        for p, r in kg.items():
+            fs_geni[p].add(r[6]); geni_fs[r[6]].add(p)
+        if not kw and not kg:
+            print("nothing new: stopped")
+            break
+
+    for path, rows, tail in ((OUT, kept_wd, ["wd_item", "wd_birth", "wd_label", "names"]),
+                             (OUT.with_name(OUT.stem + "-skipped.tsv"), skip_wd, ["candidates", "why"]),
+                             (OUT_G, kept_g, ["geni_id", "geni_name", "geni_birth", "names"]),
+                             (OUT_G.with_name(OUT_G.stem + "-skipped.tsv"), skip_g, ["candidates", "why"])):
+        rows.sort(key=lambda r: (r[0], r[1]))
         with open(path, "w", encoding="utf-8", newline="") as f:
             w = csv.writer(f, delimiter="\t", lineterminator="\n")
             w.writerow(head + tail)
             w.writerows(rows)
-    print(f"Geni side: {len(proposals):,} FamilySearch parents with no Geni id, of a child in the synoptic tree")
-    print(f"{len(kept):,} resolved to one Geni profile, {len(skipped):,} skipped")
-    for why, n in collections.Counter(r[-1].split(" (")[0].split(" FamilySearch id")[0] for r in skipped).most_common():
-        print(f"  {n:>6}  {why}")
+    print(f"total kept: Wikidata {len(kept_wd):,}, Geni {len(kept_g):,}")
 
 
 if __name__ == "__main__":
