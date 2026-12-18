@@ -105,6 +105,51 @@ def load_familysearch():
 def main() -> None:
     name, sex, year, parents = load_familysearch()
     main_wikidata(name, year, parents)
+    cross_check()
+
+
+def cross_check() -> None:
+    """Where both steps paired one FamilySearch parent, the Wikidata item must carry that Geni id.
+
+    Measured 2026-12-18: 505 parents paired on both sides, 95 agree, 389 items carry no Geni id,
+    21 disagree (mostly a second Geni profile for one person; a few different people, such as
+    Saher de Quincy against Ranulph de Bostock). A disagreement is a hard case: both pairs go to
+    the skipped files.
+    """
+    geni_of_q = collections.defaultdict(set)
+    with open(WD / "p2600-all.tsv", encoding="utf-8") as f:
+        for line in f:
+            x = line.rstrip("\n").split("\t")
+            if len(x) >= 2:
+                geni_of_q[x[0]].add(x[1])
+    files = {"wd": OUT, "geni": ROOT / "reports" / "familysearch-parent-step-geni.tsv"}
+    tables = {}
+    for k, path in files.items():
+        with open(path, encoding="utf-8", newline="") as f:
+            r = csv.reader(f, delimiter="\t")
+            tables[k] = (next(r), list(r))
+    wd = {row[0]: row for row in tables["wd"][1]}
+    ge = {row[0]: row for row in tables["geni"][1]}
+    bad = {fs for fs in set(wd) & set(ge)
+           if geni_of_q.get(wd[fs][6]) and ge[fs][6] not in geni_of_q[wd[fs][6]]}
+    for k, path in files.items():
+        head, rows = tables[k]
+        with open(path, "w", encoding="utf-8", newline="") as f:
+            w = csv.writer(f, delimiter="\t", lineterminator="\n")
+            w.writerow(head)
+            w.writerows(r for r in rows if r[0] not in bad)
+        skip = path.with_name(path.stem + "-skipped.tsv")
+        with open(skip, encoding="utf-8", newline="") as f:
+            r = csv.reader(f, delimiter="\t")
+            shead, srows = next(r), list(r)
+        srows += [row[:6] + [row[6], "the Wikidata item and the Geni profile disagree"]
+                  for row in rows if row[0] in bad]
+        srows.sort(key=lambda r: r[0])
+        with open(skip, "w", encoding="utf-8", newline="") as f:
+            w = csv.writer(f, delimiter="\t", lineterminator="\n")
+            w.writerow(shead)
+            w.writerows(srows)
+    print(f"cross-check: {len(set(wd) & set(ge)):,} paired on both sides, {len(bad)} disagree and are skipped")
 
 
 def main_wikidata(name, year, parents) -> None:
