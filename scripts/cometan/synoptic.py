@@ -483,6 +483,8 @@ FS_READ = {
     "@I392222107856@": "G7V5-BKF",  # John Cayton Hardacre 1788-Sep 1857 = FS John Hardacre 1788-1857 (family of Margaret Moorby MJ4D-JL2, read 2026-12-17)
     "@I392222107857@": "MJWX-7FY",  # Thomas Hardacre 1789 Long Preston (family of Margaret Moorby MJ4D-JL2, read 2026-12-17)
     "@I392220490331@": "L6LK-ZLS",  # William Hardacre 1797-Jul 1871 Newsholme (family of Margaret Moorby MJ4D-JL2, read 2026-12-17)
+    "@I392222107851@": "MJWN-RCM",  # Jane Hardacre 1786 Long Preston = FS Jane Hardacre 1786 (family of Margaret Moorby MJ4D-JL2, read 2026-12-17)
+    "@I392222107849@": "MJWD-VZX",  # Margaret Hardacre 1794 Long Preston = FS Margaret Hardacre 1794 (family of Margaret Moorby MJ4D-JL2, read 2026-12-17)
     "@I392220551110@": "L6LK-8T1",  # James Hey 1760-16 May 1836 Rochdale = FS James Hey b. 19 Feb 1765 Haworth-16 May 1836 Milnrow (exact death, same parents and wife) (family of James Hey L6LK-8T1, read 2026-12-17)
     "@I392220551114@": "L6LK-DQG",  # Alice Turner 20 Sep 1762-Jul 1841 Colne = FS Alice Turner 1766, m. James 1788 Colne (family of James Hey L6LK-8T1, read 2026-12-17)
     "@I392220564707@": "LKPQ-DKC",  # John Hey 1736-27 Feb 1816 = FS John Hey 1736-1816 (family of James Hey L6LK-8T1, read 2026-12-17)
