@@ -615507,6 +615507,82 @@
      "type": "statement"
     }
    ],
+   "P26": [
+    {
+     "id": "Q142647004$6A39F919-6E4C-48EB-AFF0-6D5CAF782D5A",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142647003",
+        "numeric-id": 142647003
+       }
+      },
+      "hash": "9f0354897b7530f719b5a19759ad12cf48656a7f",
+      "property": "P26",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "8aa294da284d0d90943b59baf64cba5b6869ade1",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000148776564740"
+          },
+          "hash": "825703c2b99d4ed17ac784064bc5b8fed1b45487",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ],
+        "P2889": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "G3ZW-M58"
+          },
+          "hash": "bd5a806bbcc3ee0d18859ba94e21ea7a17d1ad37",
+          "property": "P2889",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600",
+        "P2889"
+       ]
+      },
+      {
+       "hash": "4289da6014a110cae80d1c91dc59f091bee164b2",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000148776564710"
+          },
+          "hash": "74bd1fdb77ceb72138a10badb4a25389eecd00b1",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
    "P2600": [
     {
      "id": "Q142647004$4EDE9036-2CE5-44BE-954E-BAD91C42E9BE",
@@ -615800,8 +615876,8 @@
     "value": "伊丽莎白·霍尔登"
    }
   },
-  "lastrevid": 2583861749,
-  "modified": "2026-12-17T03:45:48Z",
+  "lastrevid": 2584210548,
+  "modified": "2026-12-17T20:41:44Z",
   "ns": 0,
   "pageid": 136280986,
   "sitelinks": {},
@@ -618260,8 +618336,8 @@
     "value": "載灃"
    }
   },
-  "lastrevid": 2575320043,
-  "modified": "2026-11-27T00:21:36Z",
+  "lastrevid": 2584526649,
+  "modified": "2026-12-18T15:14:57Z",
   "ns": 0,
   "pageid": 145982,
   "sitelinks": {
@@ -618313,6 +618389,11 @@
    "idwiki": {
     "badges": [],
     "site": "idwiki",
+    "title": "Zaifeng"
+   },
+   "itwiki": {
+    "badges": [],
+    "site": "itwiki",
     "title": "Zaifeng"
    },
    "jawiki": {
@@ -954611,6 +954692,84 @@
       }
      ],
      "type": "statement"
+    },
+    {
+     "id": "Q5756044$3DA5083B-2071-48CA-844B-EC1D27742F85",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q10710237",
+        "numeric-id": 10710237
+       }
+      },
+      "hash": "9584f459223679a95e2c2d51c7084308a357fc0e",
+      "property": "P20",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "43714e6ee192bd3e99e1ed7b91e38259c1732b06",
+       "snaks": {
+        "P248": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q379406",
+            "numeric-id": 379406
+           }
+          },
+          "hash": "80035aecf152addff2b5f7a4157e50c0ee7bc029",
+          "property": "P248",
+          "snaktype": "value"
+         }
+        ],
+        "P3217": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "13012"
+          },
+          "hash": "a0fe7b9a02fbe69a8e07c30134ad39d45c4a8689",
+          "property": "P3217",
+          "snaktype": "value"
+         }
+        ],
+        "P813": [
+         {
+          "datatype": "time",
+          "datavalue": {
+           "type": "time",
+           "value": {
+            "after": 0,
+            "before": 0,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+            "precision": 11,
+            "time": "+2026-12-18T00:00:00Z",
+            "timezone": 0
+           }
+          },
+          "hash": "1a7fe0bd7891c2f4bcaa8f9c6e93594d76ca78cc",
+          "property": "P813",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P248",
+        "P3217",
+        "P813"
+       ]
+      }
+     ],
+     "type": "statement"
     }
    ],
    "P21": [
@@ -955780,8 +955939,8 @@
     "value": "Carl Fredrik Georgii"
    }
   },
-  "lastrevid": 2564359567,
-  "modified": "2026-11-03T14:45:29Z",
+  "lastrevid": 2584388622,
+  "modified": "2026-12-18T06:53:29Z",
   "ns": 0,
   "pageid": 5525072,
   "sitelinks": {
@@ -1075937,7 +1076096,7 @@
    },
    "hi": {
     "language": "hi",
-    "value": "गेज़ा द्वितीय, हंगरी का"
+    "value": "गेज़ा द्वितीय"
    },
    "hr": {
     "language": "hr",
@@ -1076064,8 +1076223,8 @@
     "value": "蓋薩二世"
    }
   },
-  "lastrevid": 2569101400,
-  "modified": "2026-11-14T08:16:44Z",
+  "lastrevid": 2584744484,
+  "modified": "2026-12-19T09:15:02Z",
   "ns": 0,
   "pageid": 89170,
   "sitelinks": {

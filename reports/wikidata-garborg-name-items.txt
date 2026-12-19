@@ -75,38 +75,8 @@ LAST	P1705	mul:"Sarginson"
 LAST	P282	wd:Q8229
 #   Q142494427 Margaret Sarginson McKerney: P5056 patronym or matronym = the item just created, qualified P144 based on Q142494414 Hugh McKerney
 wd:Q142494427	P5056	LAST	P144	wd:Q142494414	S2600	"6000000148776619412"
-#   Q142536958 William Sarginson: P5056 patronym or matronym = the item just created
-wd:Q142536958	P5056	LAST	S2600	"6000000148794521909"
-
-# Hodgkinson -- patronymic, 1 bearer(s) in the batches
-# create a new item
-CREATE
-#   the item just created: set the en label to "Hodgkinson"
-LAST	Len	"Hodgkinson"
-#   set the mul label to "Hodgkinson"
-LAST	Lmul	"Hodgkinson"
-#   set the ja label to "ホドグキンソン"
-LAST	Lja	"ホドグキンソン"
-#   set the zh label to "霍德格金松"
-LAST	Lzh	"霍德格金松"
-#   set the ko label to "호득킨손"
-LAST	Lko	"호득킨손"
-#   set the en description to "patronymic"
-LAST	Den	"patronymic"
-#   P31 instance of = Q110874 patronymic
-LAST	P31	wd:Q110874
-#   P31 instance of = Q130444148
-LAST	P31	wd:Q130444148
-#   P31 instance of = Q10673705
-LAST	P31	wd:Q10673705
-#   P31 instance of = Q141584760
-LAST	P31	wd:Q141584760
-#   P1705 native label = mul:"Hodgkinson"
-LAST	P1705	mul:"Hodgkinson"
-#   P282 writing system = Q8229 Latin script
-LAST	P282	wd:Q8229
-#   Q142618999 John Hodgkinson Lund: P5056 patronym or matronym = the item just created, qualified P144 based on Q142606902 John Lund
-wd:Q142618999	P5056	LAST	P144	wd:Q142606902	S2600	"6000000148776618942"
+#   Q142536958 William Sarginson: P5056 patronym or matronym = the item just created, qualified P144 based on Q142619168 Timothy Sargantson
+wd:Q142536958	P5056	LAST	P144	wd:Q142619168	S2600	"6000000148794521909"
 
 # Osliff -- family, 2 bearer(s) in the batches
 # create a new item
@@ -376,10 +346,40 @@ LAST	P1705	mul:"Hardrada"
 #   P282 writing system = Q8229 Latin script
 LAST	P282	wd:Q8229
 
+# Hodgkinson -- patronymic, 1 bearer(s) in the batches
+# create a new item
+CREATE
+#   set the en label to "Hodgkinson"
+LAST	Len	"Hodgkinson"
+#   set the mul label to "Hodgkinson"
+LAST	Lmul	"Hodgkinson"
+#   set the ja label to "ホドグキンソン"
+LAST	Lja	"ホドグキンソン"
+#   set the zh label to "霍德格金松"
+LAST	Lzh	"霍德格金松"
+#   set the ko label to "호득킨손"
+LAST	Lko	"호득킨손"
+#   set the en description to "patronymic"
+LAST	Den	"patronymic"
+#   P31 instance of = Q110874 patronymic
+LAST	P31	wd:Q110874
+#   P31 instance of = Q130444148
+LAST	P31	wd:Q130444148
+#   P31 instance of = Q10673705
+LAST	P31	wd:Q10673705
+#   P31 instance of = Q141584760
+LAST	P31	wd:Q141584760
+#   P1705 native label = mul:"Hodgkinson"
+LAST	P1705	mul:"Hodgkinson"
+#   P282 writing system = Q8229 Latin script
+LAST	P282	wd:Q8229
+#   Q142618999 John Hodgkinson Lund: P5056 patronym or matronym = the item just created, qualified P144 based on Q142606902 John Lund
+wd:Q142618999	P5056	LAST	P144	wd:Q142606902	S2600	"6000000148776618942"
+
 # Humberge -- given, 1 bearer(s) in the batches
 # create a new item
 CREATE
-#   set the en label to "Humberge"
+#   the item just created: set the en label to "Humberge"
 LAST	Len	"Humberge"
 #   set the mul label to "Humberge"
 LAST	Lmul	"Humberge"
@@ -742,6 +742,28 @@ LAST	P1705	mul:"de Gévaudan-Brioude"
 #   P282 writing system = Q8229 Latin script
 LAST	P282	wd:Q8229
 
+# de Mons -- family, 1 bearer(s) in the batches
+# create a new item
+CREATE
+#   set the en label to "de Mons"
+LAST	Len	"de Mons"
+#   set the mul label to "de Mons"
+LAST	Lmul	"de Mons"
+#   set the ja label to "デ・モンス"
+LAST	Lja	"デ・モンス"
+#   set the zh label to "德·蒙斯"
+LAST	Lzh	"德·蒙斯"
+#   set the ko label to "데 몬스"
+LAST	Lko	"데 몬스"
+#   set the en description to "family name"
+LAST	Den	"family name"
+#   P31 instance of = Q101352
+LAST	P31	wd:Q101352
+#   P1705 native label = mul:"de Mons"
+LAST	P1705	mul:"de Mons"
+#   P282 writing system = Q8229 Latin script
+LAST	P282	wd:Q8229
+
 # de Mousson -- family, 1 bearer(s) in the batches
 # create a new item
 CREATE
@@ -918,30 +940,9 @@ LAST	P1705	mul:"d’Amiens"
 #   P282 writing system = Q8229 Latin script
 LAST	P282	wd:Q8229
 
-# inconnues -- given, 1 bearer(s) in the batches
-# create a new item
-CREATE
-#   set the en label to "inconnues"
-LAST	Len	"inconnues"
-#   set the mul label to "inconnues"
-LAST	Lmul	"inconnues"
-#   set the ja label to "インコンヌエス"
-LAST	Lja	"インコンヌエス"
-#   set the zh label to "因科努埃斯"
-LAST	Lzh	"因科努埃斯"
-#   set the ko label to "인콘눼스"
-LAST	Lko	"인콘눼스"
-#   set the en description to "given name"
-LAST	Den	"given name"
-#   P31 instance of = Q202444 given name
-LAST	P31	wd:Q202444
-#   P1705 native label = mul:"inconnues"
-LAST	P1705	mul:"inconnues"
-#   P282 writing system = Q8229 Latin script
-LAST	P282	wd:Q8229
-
-# 4 more name items are needed and wait for a later
+# 5 more name items are needed and wait for a later
 # run -- 40 a day is the cap, not a limit of the data:
+#   inconnues (given), 1 bearer(s)
 #   ingen Gilledoman (family), 1 bearer(s)
 #   maîtresses (given), 1 bearer(s)
 #   van Antoing (family), 1 bearer(s)

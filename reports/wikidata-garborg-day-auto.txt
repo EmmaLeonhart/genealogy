@@ -138,13 +138,13 @@ LAST	P1705	mul:"Sarginson"
 #   P282 writing system = Q8229 Latin script
 LAST	P282	wd:Q8229
 #   Q142494427 Margaret Sarginson McKerney: P5056 patronym or matronym = the item just created, qualified P144 based on Q142494414 Hugh McKerney
-#   Q142536958 William Sarginson: P5056 patronym or matronym = the item just created
+#   Q142536958 William Sarginson: P5056 patronym or matronym = the item just created, qualified P144 based on Q142619168 Timothy Sargantson
 
 # Hodgkinson -- patronymic, 1 bearer(s) in the batches
 # create a new item
 wd:Q142494427	P5056	LAST	P144	wd:Q142494414	S2600	"6000000148776619412"
 CREATE
-#   the item just created: set the en label to "Hodgkinson"
+#   set the en label to "Hodgkinson"
 LAST	Len	"Hodgkinson"
 #   set the mul label to "Hodgkinson"
 LAST	Lmul	"Hodgkinson"
@@ -319,66 +319,46 @@ LAST	P1705	mul:"DeGournay"
 #   P282 writing system = Q8229 Latin script
 LAST	P282	wd:Q8229
 
-# ▶ THE OTHER INDIVIDUALS, ONE AT A TIME: 0 people, each followed by up to 88 edits on items that already exist (25 relationship statements, 12 pairs sent both ways together; 75 properties)
-#   Q142647023 Richard Turner: P26 spouse = Q142647024 Jane Fowler
-wd:Q142647023	P26	wd:Q142647024	S2600	"6000000027147876499"
-#   Q142647024 Jane Fowler: P26 spouse = Q142647023 Richard Turner
-wd:Q142647024	P26	wd:Q142647023	S2600	"6000000027148136826"
-#   Q142392393 William F McKerney: P3373 sibling = Q142646999 Thomas McKEARNEY
-wd:Q142392393	P3373	wd:Q142646999	S2600	"6000000148776564243"
-#   Q142647004 Elizabeth Holden: P26 spouse = Q142647003 Edward Farnworth
-wd:Q142647004	P26	wd:Q142647003	S2600	"6000000148776564710"
-#   Q142647003 Edward Farnworth: P26 spouse = Q142647004 Elizabeth Holden
-wd:Q142647003	P26	wd:Q142647004	S2600	"6000000148776564740"
-#   Q142494414 Hugh McKerney: P40 child = Q142646999 Thomas McKEARNEY
-wd:Q142494414	P40	wd:Q142646999	S2600	"6000000148776619339"
-#   Q142646999 Thomas McKEARNEY: P22 father = Q142494414 Hugh McKerney
-wd:Q142646999	P22	wd:Q142494414	S2600	"6000000148776619403"
-#   Q142647007 Elizabeth Mackral: P26 spouse = Q142647005 William Lee
-wd:Q142647007	P26	wd:Q142647005	S2600	"6000000148776919822"
-#   Q142647005 William Lee: P26 spouse = Q142647007 Elizabeth Mackral
-wd:Q142647005	P26	wd:Q142647007	S2600	"6000000148776919848"
-#   Q142647018 Sarah Sally Prince: P26 spouse = Q142647017 WILLIAM BALDWIN
-wd:Q142647018	P26	wd:Q142647017	S2600	"6000000148793290020"
-#   Q142647017 WILLIAM BALDWIN: P26 spouse = Q142647018 Sarah Sally Prince
-wd:Q142647017	P26	wd:Q142647018	S2600	"6000000148793290044"
-#   Q142647022 Ann Marsden: P26 spouse = Q142647021 John Walmsley
-wd:Q142647022	P26	wd:Q142647021	S2600	"6000000148793290219"
-#   Q142647021 John Walmsley: P26 spouse = Q142647022 Ann Marsden
-wd:Q142647021	P26	wd:Q142647022	S2600	"6000000148793290228"
-#   Q142647039 MARGARET Turner: P26 spouse = Q142647038 RICHARD Hardacre
-wd:Q142647039	P26	wd:Q142647038	S2600	"6000000148793732259"
-#   Q142647038 RICHARD Hardacre: P26 spouse = Q142647039 MARGARET Turner
-wd:Q142647038	P26	wd:Q142647039	S2600	"6000000148793732281"
-#   Q142647012 Edward Sergeant: P26 spouse = Q142647015 Mary Smith
-wd:Q142647012	P26	wd:Q142647015	S2600	"6000000148794346026"
-#   Q142647015 Mary Smith: P26 spouse = Q142647012 Edward Sergeant
-wd:Q142647015	P26	wd:Q142647012	S2600	"6000000148794346035"
-#   Q142365699 Elizabeth Airey: P40 child = Q142646997 Henry Cowperthwaite
-wd:Q142365699	P40	wd:Q142646997	S2600	"6000000148794522113"
-#   Q142646997 Henry Cowperthwaite: P25 mother = Q142365699 Elizabeth Airey
-wd:Q142646997	P25	wd:Q142365699	S2600	"6000000148794522282"
-#   P40 child = Q142646995 Elizabeth Cowperthwaite
-wd:Q142365699	P40	wd:Q142646995	S2600	"6000000148794522113"
-#   Q142646995 Elizabeth Cowperthwaite: P25 mother = Q142365699 Elizabeth Airey
-wd:Q142646995	P25	wd:Q142365699	S2600	"6000000148794522291"
-#   P40 child = Q142646994 Thomas Airey Cowperthwaite
-wd:Q142365699	P40	wd:Q142646994	S2600	"6000000148794522113"
-#   Q142646994 Thomas Airey Cowperthwaite: P25 mother = Q142365699 Elizabeth Airey
-wd:Q142646994	P25	wd:Q142365699	S2600	"6000000148794522299"
-#   P40 child = Q142646993 Margaret Cowperthwaite
-wd:Q142365699	P40	wd:Q142646993	S2600	"6000000148794522113"
-#   Q142646993 Margaret Cowperthwaite: P25 mother = Q142365699 Elizabeth Airey
-wd:Q142646993	P25	wd:Q142365699	S2600	"6000000148794522308"
+# ▶ THE OTHER INDIVIDUALS, ONE AT A TIME: 0 people, each followed by up to 86 edits on items that already exist (0 relationship statements, 0 pairs sent both ways together; 86 properties)
+#   Q142713447 Mary MCKEARNEY: add a mul alias "Mary MCKEARNEY"
+wd:Q142713447	Amul	"Mary MCKEARNEY"
+#   Q142647018: set the en label to 'Sarah Sally Prince'
+wd:Q142647018	Len	"Sarah Sally Prince"
+#   Q142647018: keep the outgoing label as an alias before it is replaced
+wd:Q142647018	Amul	"Sarah Sally  Prince"
+#   Q142647018: set the mul label to 'Sarah Sally Prince'
+wd:Q142647018	Lmul	"Sarah Sally Prince"
+#   Q142647018 Sarah Sally Prince: add a mul alias "Sarah Sally Prince"
+wd:Q142647018	Amul	"Sarah Sally Prince"
+#   Q142643010: set the en label to 'Richard Hardacre Sr.'
+wd:Q142643010	Len	"Richard Hardacre Sr."
+#   Q142643010: keep the outgoing label as an alias before it is replaced
+wd:Q142643010	Amul	"Richard Hardacre"
+#   Q142643010: set the mul label to 'Richard Hardacre I'
+wd:Q142643010	Lmul	"Richard Hardacre I"
+#   Q142643010 Richard Hardacre Sr.: add a mul alias "Richard Hardacre Sr"
+wd:Q142643010	Amul	"Richard Hardacre Sr"
+#   Q142643010: set the ja label
+wd:Q142643010	Lja	"リチャード・ハルダクレ1世"
+#   Q142643010: set the zh label
+wd:Q142643010	Lzh	"理查德·哈尔达克雷一世"
+#   Q142643010: set the ko label
+wd:Q142643010	Lko	"리차르드 하르다크레 1세"
+#   add a mul alias "Robert Moone"
+wd:Q142613082	Amul	"Robert Moone"
 #   Q142393249 Thomas Prescott: P735 given name = Q16428906
 wd:Q142393249	P735	wd:Q16428906
 #   Q142402014 Beatrice Kerfoot: P735 given name = Q734292 Beatrice
 wd:Q142402014	P735	wd:Q734292
-#   P735 given name = Q1249148 Richard
+#   Q142613082 Robert Moone: P735 given name = Q4927937 Robert
+wd:Q142613082	P735	wd:Q4927937
+#   Q142642998 Henry Moone: P735 given name = Q1158477
+wd:Q142642998	P735	wd:Q1158477
+#   Q142647023 Richard Turner: P735 given name = Q1249148 Richard
 wd:Q142647023	P735	wd:Q1249148
 #   P734 family name = Q12804512 Turner
 wd:Q142647023	P734	wd:Q12804512
-#   P735 given name = Q1682564 Jane
+#   Q142647024 Jane Fowler: P735 given name = Q1682564 Jane
 wd:Q142647024	P735	wd:Q1682564
 #   P734 family name = Q1440104 Fowler
 wd:Q142647024	P734	wd:Q1440104
@@ -436,7 +416,7 @@ wd:Q142594111	P734	wd:Q15080511
 wd:Q142536964	P735	wd:Q4963612	P1545	"1"
 #   P735 given name = Q1682564 Jane, qualified P1545 series ordinal 2, P3831 object of statement has role Q245025 middle name
 wd:Q142536964	P735	wd:Q1682564	P1545	"2"	P3831	wd:Q245025
-#   P735 given name = Q12344159 William, qualified P1545 series ordinal 1
+#   Q142392393 William F McKerney: P735 given name = Q12344159 William, qualified P1545 series ordinal 1
 wd:Q142392393	P735	wd:Q12344159	P1545	"1"
 #   P735 given name = Q19803502 F., qualified P1545 series ordinal 2, P3831 object of statement has role Q245025 middle name
 wd:Q142392393	P735	wd:Q19803502	P1545	"2"	P3831	wd:Q245025
@@ -466,9 +446,7 @@ wd:Q142338032	P735	wd:Q42771
 wd:Q142642931	P735	wd:Q385468	P1545	"1"
 #   P735 given name = Q650689 Alice, qualified P1545 series ordinal 2, P3831 object of statement has role Q245025 middle name
 wd:Q142642931	P735	wd:Q650689	P1545	"2"	P3831	wd:Q245025
-#   Q142392421 Joseph Turner: P3448 stepparent = Q142647024 Jane Fowler
-wd:Q142392421	P3448	wd:Q142647024	S2600	"6000000148776564589"
-#   P735 given name = Q471788
+#   Q142392421 Joseph Turner: P735 given name = Q471788
 wd:Q142392421	P735	wd:Q471788
 #   P734 family name = Q12804512 Turner
 wd:Q142392421	P734	wd:Q12804512
@@ -476,9 +454,9 @@ wd:Q142392421	P734	wd:Q12804512
 wd:Q142536972	P735	wd:Q629347
 #   Q142386021 Annie Cottam: P735 given name = Q566893 Annie
 wd:Q142386021	P735	wd:Q566893
-#   P735 given name = Q385468 Elizabeth
+#   Q142647004 Elizabeth Holden: P735 given name = Q385468 Elizabeth
 wd:Q142647004	P735	wd:Q385468
-#   P735 given name = Q278835 Edward
+#   Q142647003 Edward Farnworth: P735 given name = Q278835 Edward
 wd:Q142647003	P735	wd:Q278835
 #   Q142385000 Ellen Tootell: P735 given name = Q2235472 Ellen
 wd:Q142385000	P735	wd:Q2235472
@@ -514,9 +492,3 @@ wd:Q142386040	P735	wd:Q558067
 wd:Q142392000	P735	wd:Q4925477
 #   Q142402047 Agnes Prescott: P735 given name = Q394431 Agnes
 wd:Q142402047	P735	wd:Q394431
-#   Q142642933 Isabella Lee: P735 given name = Q16290308 Isabella
-wd:Q142642933	P735	wd:Q16290308
-#   P734 family name = Q12794688 Lee
-wd:Q142642933	P734	wd:Q12794688
-#   Q142613036 John Lancaster: P735 given name = Q4925477 John
-wd:Q142613036	P735	wd:Q4925477

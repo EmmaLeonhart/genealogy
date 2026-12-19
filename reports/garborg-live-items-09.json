@@ -618273,6 +618273,47 @@
       }
      ],
      "type": "statement"
+    },
+    {
+     "id": "Q142392393$E6CA255B-92DD-4C80-A617-8E6EC1F96D28",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142646999",
+        "numeric-id": 142646999
+       }
+      },
+      "hash": "f919ef67c157bbb6dc459c5b052a848ad91cdcf6",
+      "property": "P3373",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "1ce08621c6aa8c093d930c207614b2287cb19ef4",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000148776564243"
+          },
+          "hash": "058ad51816b415418ce5ebad893992ebcc8fa15b",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600"
+       ]
+      }
+     ],
+     "type": "statement"
     }
    ],
    "P40": [
@@ -618624,8 +618665,8 @@
     "value": "威廉·姆凯尔内伊"
    }
   },
-  "lastrevid": 2583263592,
-  "modified": "2026-12-16T01:57:14Z",
+  "lastrevid": 2584210493,
+  "modified": "2026-12-17T20:41:37Z",
   "ns": 0,
   "pageid": 136026773,
   "sitelinks": {},
@@ -623757,6 +623798,82 @@
      "type": "statement"
     }
    ],
+   "P26": [
+    {
+     "id": "Q142647017$224BCE65-B6E6-470C-A9A9-137CDB8F2263",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142647018",
+        "numeric-id": 142647018
+       }
+      },
+      "hash": "7083aeed919530fe8a95ff04be217a13c7f3716c",
+      "property": "P26",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "3e314934dba3425877eb2f3a6677ab1d816d2f0a",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000148793290044"
+          },
+          "hash": "a26ac9feed73f9a47f5459c806199f8d7d4da80f",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ],
+        "P2889": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "K88S-82Q"
+          },
+          "hash": "37be43495e2655ca0a752d746e4604899814787b",
+          "property": "P2889",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600",
+        "P2889"
+       ]
+      },
+      {
+       "hash": "a9e64820ab2051e3f19da3a53d9888ece72a3c28",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000148793290044"
+          },
+          "hash": "a26ac9feed73f9a47f5459c806199f8d7d4da80f",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
    "P2600": [
     {
      "id": "Q142647017$627B6AA1-5EA8-44C7-8A05-DB273E01182D",
@@ -624050,8 +624167,8 @@
     "value": "维利阿姆·巴尔德文"
    }
   },
-  "lastrevid": 2583861885,
-  "modified": "2026-12-17T03:46:06Z",
+  "lastrevid": 2584210909,
+  "modified": "2026-12-17T20:42:34Z",
   "ns": 0,
   "pageid": 136280998,
   "sitelinks": {},
@@ -707480,6 +707597,12 @@
      "value": "Ana de Rusia"
     }
    ],
+   "eu": [
+    {
+     "language": "eu",
+     "value": "Anna Yaroslavna"
+    }
+   ],
    "fr": [
     {
      "language": "fr",
@@ -711338,6 +711461,10 @@
     "language": "es",
     "value": "reina de Francia, regente de su hijo Felipe, rey de Francia"
    },
+   "eu": {
+    "language": "eu",
+    "value": "Frantziako erregina ezkontide errusiarra, erregeordea"
+   },
    "fi": {
     "language": "fi",
     "value": "Kiovan Venäjän prinsessa"
@@ -711650,8 +711777,8 @@
     "value": "安娜·雅羅斯拉夫娜"
    }
   },
-  "lastrevid": 2581702735,
-  "modified": "2026-12-12T19:14:16Z",
+  "lastrevid": 2584743669,
+  "modified": "2026-12-19T09:10:54Z",
   "ns": 0,
   "pageid": 224079,
   "sitelinks": {
@@ -747206,54 +747333,6 @@
    ],
    "P569": [
     {
-     "id": "Q272233$1D8768F5-001B-43DB-BB65-06D85A2F0352",
-     "mainsnak": {
-      "datatype": "time",
-      "datavalue": {
-       "type": "time",
-       "value": {
-        "after": 0,
-        "before": 0,
-        "calendarmodel": "http://www.wikidata.org/entity/Q1985786",
-        "precision": 9,
-        "time": "+0837-00-00T00:00:00Z",
-        "timezone": 0
-       }
-      },
-      "hash": "5b64e95dc1d11603d4298657922607fb2a1f5699",
-      "property": "P569",
-      "snaktype": "value"
-     },
-     "rank": "normal",
-     "references": [
-      {
-       "hash": "d5847b9b6032aa8b13dae3c2dfd9ed5d114d21b3",
-       "snaks": {
-        "P143": [
-         {
-          "datatype": "wikibase-item",
-          "datavalue": {
-           "type": "wikibase-entityid",
-           "value": {
-            "entity-type": "item",
-            "id": "Q11920",
-            "numeric-id": 11920
-           }
-          },
-          "hash": "5a343e7e758a4282a01316d3e959b6e653b767fc",
-          "property": "P143",
-          "snaktype": "value"
-         }
-        ]
-       },
-       "snaks-order": [
-        "P143"
-       ]
-      }
-     ],
-     "type": "statement"
-    },
-    {
      "id": "Q272233$1f6656ba-4b69-f055-65e6-2bf17b9bb4cb",
      "mainsnak": {
       "datatype": "time",
@@ -747272,6 +747351,27 @@
       "property": "P569",
       "snaktype": "value"
      },
+     "qualifiers": {
+      "P1480": [
+       {
+        "datatype": "wikibase-item",
+        "datavalue": {
+         "type": "wikibase-entityid",
+         "value": {
+          "entity-type": "item",
+          "id": "Q5727902",
+          "numeric-id": 5727902
+         }
+        },
+        "hash": "cb40f2027a88b8d23735681aaccba1069a574f54",
+        "property": "P1480",
+        "snaktype": "value"
+       }
+      ]
+     },
+     "qualifiers-order": [
+      "P1480"
+     ],
      "rank": "normal",
      "references": [
       {
@@ -747289,6 +747389,30 @@
            }
           },
           "hash": "b444eb02e3c9e850b533255b67b5f60c2293b496",
+          "property": "P143",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P143"
+       ]
+      },
+      {
+       "hash": "d5847b9b6032aa8b13dae3c2dfd9ed5d114d21b3",
+       "snaks": {
+        "P143": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q11920",
+            "numeric-id": 11920
+           }
+          },
+          "hash": "5a343e7e758a4282a01316d3e959b6e653b767fc",
           "property": "P143",
           "snaktype": "value"
          }
@@ -748002,8 +748126,8 @@
     "value": "埃塞尔雷德"
    }
   },
-  "lastrevid": 2581334519,
-  "modified": "2026-12-12T02:08:21Z",
+  "lastrevid": 2584626345,
+  "modified": "2026-12-18T21:19:31Z",
   "ns": 0,
   "pageid": 263438,
   "sitelinks": {
@@ -760781,8 +760905,8 @@
     "value": "埃里克·哈康鬆"
    }
   },
-  "lastrevid": 2569086106,
-  "modified": "2026-11-14T07:20:49Z",
+  "lastrevid": 2584306328,
+  "modified": "2026-12-18T01:18:46Z",
   "ns": 0,
   "pageid": 32354,
   "sitelinks": {
@@ -760862,6 +760986,11 @@
     "badges": [],
     "site": "hewiki",
     "title": "אריק הוקונסון"
+   },
+   "idwiki": {
+    "badges": [],
+    "site": "idwiki",
+    "title": "Eirik Håkonsson"
    },
    "iswiki": {
     "badges": [],
@@ -767764,6 +767893,84 @@
       }
      ],
      "type": "statement"
+    },
+    {
+     "id": "Q3054681$5A9BCCC3-E5AE-4835-B4FB-B7742D92B4CA",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q10539290",
+        "numeric-id": 10539290
+       }
+      },
+      "hash": "9e003c1c74bf6e9ac00b8528a590677afafaae7e",
+      "property": "P19",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "0912ebd216dc173c59056ae945a76c12b6bb4454",
+       "snaks": {
+        "P248": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q379406",
+            "numeric-id": 379406
+           }
+          },
+          "hash": "80035aecf152addff2b5f7a4157e50c0ee7bc029",
+          "property": "P248",
+          "snaktype": "value"
+         }
+        ],
+        "P3217": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "12488"
+          },
+          "hash": "7fe50dfebe1f491fafa2268bb011e797ba20b4de",
+          "property": "P3217",
+          "snaktype": "value"
+         }
+        ],
+        "P813": [
+         {
+          "datatype": "time",
+          "datavalue": {
+           "type": "time",
+           "value": {
+            "after": 0,
+            "before": 0,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+            "precision": 11,
+            "time": "+2026-12-18T00:00:00Z",
+            "timezone": 0
+           }
+          },
+          "hash": "1a7fe0bd7891c2f4bcaa8f9c6e93594d76ca78cc",
+          "property": "P813",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P248",
+        "P3217",
+        "P813"
+       ]
+      }
+     ],
+     "type": "statement"
     }
    ],
    "P20": [
@@ -774330,8 +774537,8 @@
     "value": "Henning Hamilton"
    }
   },
-  "lastrevid": 2574977509,
-  "modified": "2026-11-26T00:37:15Z",
+  "lastrevid": 2584354107,
+  "modified": "2026-12-18T04:37:36Z",
   "ns": 0,
   "pageid": 2919873,
   "sitelinks": {
@@ -798360,7 +798567,7 @@
    },
    "eu": {
     "language": "eu",
-    "value": "politikari portugesra"
+    "value": "politikari portugaldarra"
    },
    "fi": {
     "language": "fi",
@@ -798598,8 +798805,8 @@
     "value": "勃艮第的亨利"
    }
   },
-  "lastrevid": 2580900185,
-  "modified": "2026-12-11T06:58:55Z",
+  "lastrevid": 2584260890,
+  "modified": "2026-12-17T22:59:27Z",
   "ns": 0,
   "pageid": 307055,
   "sitelinks": {
@@ -1105224,6 +1105431,87 @@
      "type": "statement"
     }
    ],
+   "P1038": [
+    {
+     "id": "Q96655913$8a514f74-4d6b-c7cc-d7bf-37f496f996c3",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q18011854",
+        "numeric-id": 18011854
+       }
+      },
+      "hash": "20a88c447303f3520991b52b6392d2a00c4973fa",
+      "property": "P1038",
+      "snaktype": "value"
+     },
+     "qualifiers": {
+      "P1039": [
+       {
+        "datatype": "wikibase-item",
+        "datavalue": {
+         "type": "wikibase-entityid",
+         "value": {
+          "entity-type": "item",
+          "id": "Q12158205",
+          "numeric-id": 12158205
+         }
+        },
+        "hash": "00c127410162743417d28e722e9b185c7c650c1b",
+        "property": "P1039",
+        "snaktype": "value"
+       }
+      ]
+     },
+     "qualifiers-order": [
+      "P1039"
+     ],
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "6afad9f8a7a98281291c0d434d84884c1040e695",
+       "snaks": {
+        "P248": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q125547603",
+            "numeric-id": 125547603
+           }
+          },
+          "hash": "768ae4b104e2257b0fe77491d7f08b6b71dbcd1a",
+          "property": "P248",
+          "snaktype": "value"
+         }
+        ],
+        "P304": [
+         {
+          "datatype": "string",
+          "datavalue": {
+           "type": "string",
+           "value": "104"
+          },
+          "hash": "b2ac9dd344b2d9ae611496ffb0e3b70a56c322e4",
+          "property": "P304",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P248",
+        "P304"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
    "P1343": [
     {
      "id": "Q96655913$C51332D1-19C9-4199-BE94-15713D8F4B7E",
@@ -1106646,8 +1106934,8 @@
     "value": "Michał Eustachy Stankiewicz"
    }
   },
-  "lastrevid": 2556317792,
-  "modified": "2026-10-12T18:59:01Z",
+  "lastrevid": 2584164792,
+  "modified": "2026-12-17T18:28:57Z",
   "ns": 0,
   "pageid": 95225114,
   "sitelinks": {},
