@@ -567,6 +567,18 @@ FS_READ = {
     "@I392217239197@": "LYH3-GTT",  # John Burgess abt 1884 = FS John Burgess 1883, same parents (family of Peter Burgess LVHG-L1D, read 2026-12-18)
     "@I392217239199@": "LYH3-G6J",  # William Burgess abt 1889 = FS William Burgess 1889, same parents (family of Peter Burgess LVHG-L1D, read 2026-12-18)
     "@I392165028314@": "K285-GPM",  # James T Taylor Jul 1852-Oct 1911 Oldham = FS James Taylor K285-GPM, the one husband of Ann Leach 9749-V1Y (marriage 1 Jan 1872 Oldham; FS gives him no dates and no children) (family of Ann Leach 9749-V1Y, read 2026-12-18)
+    # The twelve children of James T Taylor K285-GPM and Ann Leach 9749-V1Y are not missing from FamilySearch: that
+    # couple is duplicated there. K285-GPM + Ann Leach carry the 1 Jan 1872 Oldham marriage and no children at all,
+    # while James Taylor PS7L-NYW + Ann Wood Mather MQD5-9J5 carry no marriage and nine children, seven of whom match
+    # ours by name and year in the same town. Joined to that side (read 2026-12-19). The mothers disagree, Leach
+    # against Wood Mather, and that is the open question; the children's identity does not depend on it.
+    "@I392220645669@": "MBH5-3HG",  # Alice Taylor abt 1875 = FS Alice Taylor 1875
+    "@I392220646411@": "PS7L-CRD",  # Maria Taylor 1879 = FS Maria Taylor 1879
+    "@I392220646412@": "967S-Y51",  # William Taylor 1881 = FS William Taylor 1880
+    "@I392220645672@": "PS7L-Q8W",  # Nancy Taylor 29 Mar 1882-26 Aug 1940 = FS Nancy Taylor 1883; FamilySearch's own duplicate search proposed this record when the creation form was filled in
+    "@I392220646364@": "PS7L-NBK",  # Samuel Taylor abt 1885 = FS Samuel Taylor 1885
+    "@I392220645670@": "PS7L-VJH",  # Eliza Taylor 1887 = FS Eliza Taylor 1887-1938
+    "@I392220646365@": "PS7L-ND5",  # Ella Taylor abt 1890 = FS Ella Taylor 1890
     "@I392220491257@": "MQQR-MWR",  # Alice Knight d. 7 Jan 1756 = FS Mrs. Alice Knight 1683-1737, wife of William Knight K4LL-M8J with the same two sons John K483-7QW and William PJ1G-ZFD (death year differs; spouse and both children match) (family of William Knight K4LL-M8J, read 2026-12-18)
     "@I392220546356@": "LXQT-DN1",  # Esther Taylor 1716-1760 Crowshaw Bent Saddleworth = FS Esther Taylor 1714-1757, the one Esther among the six children of John Taylor GLJZ-C7M and Esther Lawton LXQT-DBK (family of John Taylor GLJZ-C7M, read 2026-12-18)
     "@I392220566327@": "KNSH-QF8",  # Samuel *1 Bradley Sr 29 Apr 1751-22 Dec 1794 = FS Samuel Bradley 1751-1794, same parents (years exact) (family of Joseph Bradley Sr K64B-TBF, read 2026-12-18)
