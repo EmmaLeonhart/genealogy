@@ -32,5 +32,6 @@ Birth years of the people each half-hour window added (by FamilySearch ID).
 | 12-18 16:26 | 11 | 4 | -980 | -1140--590 | -1140 |
 | 12-18 16:56 | 18 | 1 | -1829 | -1829--1829 | -1829 |
 | 12-18 17:25 | 52 | 35 | 212 | 149-324 | 110 |
+| 12-18 17:55 | 440 | 146 | -109 | -1880-998 | -2839 |
 
 First snapshot (12-17 23:10): 252 dated people, median birth -3602, middle 80% -3960--2327.
