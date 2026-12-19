@@ -558,6 +558,7 @@ FS_READ = {
     "@I392217250415@": "967S-Z55",  # Benjamin Wimpenny abt 1833 Oldham = FS Ben Whimpenny 1833 (family of Ben Wimpenny MSGK-HTV, read 2026-12-17)
     "@I392217250416@": "GF55-4S8",  # John Wimpenny abt 1835 Oldham = FS John Wimpenny 1835 (family of Ben Wimpenny MSGK-HTV, read 2026-12-17)
     "@I392217244823@": "MSPN-CF9",  # Nanny Wimpenny 7 Jan 1822-Jul 1901 Oldham = FS Nanny Wimpenny b. 7 Jan 1822 (exact), chr Greenacres, Oldham; FS gives her no husband, so James Taylor stays unjoined (family of Ben Wimpenny MSGK-HTV, read 2026-12-17)
+    "@I392220730551@": "K2PM-BGJ",  # Gilbert Wimpenny 1786-1844 = FS Gilbert Wimpenny K2PM-BGJ, chr 25 Dec 1786 Holmfirth, father John Wimpenny K2PM-BGL, mother unnamed K2PM-BG5 (= Hannah Wortley by the NN rule). Not under the John Wimpenny MT9V-1V5 we are joined to: FamilySearch holds several thin Wimpenny records, and it flags its own duplicate Gilbert MT9D-1C5 (read 2026-12-19)
     "@I392217250417@": "G323-H1Q",  # Wrigley Wimpenny abt 1844 Oldham = FS Wrigley Wimpenny 1843, son of Ben MSGK-HTV (family of Wrigley Wimpenny G323-H1Q, read 2026-12-17)
     "@I392221987691@": "967M-TRS",  # Ellen Jane Wimpenny abt 1848 Manchester = FS Ellen Jane Wimpenny 1847-1928, wife of Wrigley (family of Wrigley Wimpenny G323-H1Q, read 2026-12-17)
     "@I392221987693@": "G32S-Y6V",  # Louisa Wimpenny 27 Feb 1891 = FS Louisa Wimpenny 1891 (family of Wrigley Wimpenny G323-H1Q, read 2026-12-17)
