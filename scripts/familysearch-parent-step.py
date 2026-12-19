@@ -14,7 +14,8 @@ The same on the Geni side: C's Geni id (through q_C's P2600, or an earlier round
 tree, out/merged.ged; the Geni child's one father (or mother) there is F's Geni profile.
 
 A proposal is kept only when every matched child of F points at the same item/profile, it carries
-no other FamilySearch id, it is not claimed by two FamilySearch people, birth years are within 30,
+no other FamilySearch id, it is not claimed by two FamilySearch people (in the down step both are
+kept, marked "FamilySearch duplicate": same parent and same given name), birth years are within 30,
 the Wikidata and Geni sides agree where both exist (the item carries the proposed Geni id), and the
 names at least vaguely match (Emma, 2026-12-18: "They need to have names that at least vaguely match
 each other"); an unnamed side passes ("an nn on one with a name on another is not two different
@@ -277,12 +278,29 @@ def given_match(a: str, others: list[str]) -> bool:
     return False
 
 
+def same_names(a: str, b: str) -> bool:
+    """For two FamilySearch records taken as one person's duplicates: the given name matches, and when both
+    have more than one name word, each side's second word is found among the other's words (2026-12-18: first name alone let Mael
+    Sechnaill go onto his father Mael Ruanaid, Carl Gustaf onto Carl August)."""
+    if not given_match(a, [b]):
+        return False
+    wa, wb = name_words(a), name_words(b)
+
+    def found(x, ws):
+        return any(SequenceMatcher(None, x, y).ratio() >= 0.8 for y in ws)
+    if len(wa) < 2 or len(wb) < 2:          # a bare given name ("Enos") against a fuller one
+        return True
+    return found(wa[1], wb) and found(wb[1], wa)
+
+
 def pick_child(c, cand_names, name):
-    """The one candidate child whose given name vaguely matches FamilySearch child c, or None."""
+    """The one candidate child whose names match FamilySearch child c (same_names against one of its
+    labels: the given name, and the second name word when both have one), or None. 2026-12-18: the
+    given name alone took Carl Gustaf von Engestrom to his brother Carl August."""
     if unnamed(name.get(c, "")):
         return None
     hits = [x for x, ns in cand_names.items() if not all(unnamed(n) for n in ns)
-            and given_match(name.get(c, ""), ns)]
+            and any(same_names(name.get(c, ""), n) for n in ns if not unnamed(n))]
     return hits[0] if len(hits) == 1 else None
 
 
@@ -441,8 +459,28 @@ def main() -> None:
         cg, _ = geni_child_round(name, fs_children, fs_geni, geni_fs, done_g | set(pg))
         up_w, up_g = set(pw), set(pg)
         pw.update(cw); pg.update(cg)
-        dec_w = {p: decide(v, extra_w) for p, v in pw.items()}
-        dec_g = {p: decide(v, extra_g) for p, v in pg.items()}
+        # In the down step an item (profile) that already carries another FamilySearch id, or that two
+        # FamilySearch children take, is FamilySearch's own duplicate record of the person (same parent,
+        # same given name): kept and marked, so the descent can go on below it (2026-12-18: the Adam
+        # export's Seth, Abel and Azura were refused this way, and nothing below them was reached).
+        # A duplicate is believed only on our own FamilySearch data: the record already on the item is in
+        # it and has the same names (same_names) (2026-12-18: without this, Arpad, son of Geza II, went onto his
+        # sister Elena's item through a Hungarian label written family name first).
+        def dup_ok(p, others):
+            return bool(others) and all(o in name and same_names(name.get(p, ""), name[o]) for o in others)
+
+        dup_w, dup_g = set(), set()
+        for props, up, held, dup in ((pw, up_w, q_to_fs, dup_w), (pg, up_g, geni_fs, dup_g)):
+            for p in props:
+                if p in up:
+                    continue
+                x = decide(props[p], lambda x: "")[0]
+                if x and held.get(x) and dup_ok(p, held[x]):
+                    dup.add(p)
+        dec_w = {p: decide(v, extra_w if p in up_w else (lambda x, p=p: "" if p in dup_w else extra_w(x)))
+                 for p, v in pw.items()}
+        dec_g = {p: decide(v, extra_g if p in up_g else (lambda x, p=p: "" if p in dup_g else extra_g(x)))
+                 for p, v in pg.items()}
         # A down step that found no single child is not a decision: the person stays open for the up
         # step in a later round, and is not written to the skipped file (it would repeat every round).
         for dec, up in ((dec_w, up_w), (dec_g, up_g)):
@@ -453,7 +491,7 @@ def main() -> None:
         labels = wd_labels({x for x, _, why in dec_w.values() if x and not why})
         g_name, g_year = geni_names_years({x for x, _, why in dec_g.values() if x and not why})
 
-        def finish(dec, props, side):
+        def finish(dec, props, side, up):
             kept, skipped, claimed = {}, [], collections.Counter()
             for p, (x, cands, why) in dec.items():
                 base = [rnd, p, name.get(p, ""), year.get(p, ""), props[p][0][2],
@@ -471,17 +509,26 @@ def main() -> None:
                     skipped.append(base + [";".join(sorted(c for c in cands if c)), why])
                     continue
                 claimed[x] += 1
+                if p not in up and (p in (dup_w if side == "wd" else dup_g)):
+                    v = "match, FamilySearch duplicate"
                 if side == "wd":
                     kept[p] = base + [x, wd_year.get(x, ""), (labels.get(x) or [""])[0], v]
                 else:
                     kept[p] = base + [x, g_name.get(x, ""), g_year.get(x, ""), v]
+            by_item = collections.defaultdict(list)
+            for p, r in kept.items():
+                by_item[r[6]].append(p)
             for p in [p for p, r in kept.items() if claimed[r[6]] > 1]:
+                sibs = [o for o in by_item[kept[p][6]] if o != p]
+                if p not in up and all(o not in up for o in sibs) and dup_ok(p, sibs):
+                    kept[p][-1] = "match, FamilySearch duplicate"   # same parent, same given name
+                    continue
                 r = kept.pop(p)
                 skipped.append(r[:6] + [r[6], "two FamilySearch people proposed for one " + ("item" if side == "wd" else "Geni profile")])
             return kept, skipped
 
-        kw, sw = finish(dec_w, pw, "wd")
-        kg, sg = finish(dec_g, pg, "geni")
+        kw, sw = finish(dec_w, pw, "wd", up_w)
+        kg, sg = finish(dec_g, pg, "geni", up_g)
         bad = {p for p in set(kw) & set(kg) if geni_of_q.get(kw[p][6]) and kg[p][6] not in geni_of_q[kw[p][6]]}
         for p in bad:
             for kept, skipped in ((kw, sw), (kg, sg)):
