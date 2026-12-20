@@ -646284,6 +646284,61 @@
       "snaktype": "value"
      },
      "rank": "normal",
+     "references": [
+      {
+       "hash": "40e6a5ffd67a7fa4689facc9456ae3781208072f",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000148793732281"
+          },
+          "hash": "a3c7a5a54b985dbd58ba37e1e8adb41c7273158c",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ],
+        "P2889": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "GFVD-Y93"
+          },
+          "hash": "088e6a264b84540678a3601a0a718fb6e00fa502",
+          "property": "P2889",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600",
+        "P2889"
+       ]
+      },
+      {
+       "hash": "8ca62ef2e467a619122069c789415043e4ec5bf8",
+       "snaks": {
+        "P2889": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "M41Z-Z3D"
+          },
+          "hash": "fb634c55e679df1a2b3b50e651182865692afcd1",
+          "property": "P2889",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2889"
+       ]
+      }
+     ],
      "type": "statement"
     }
    ],
@@ -646305,6 +646360,61 @@
       "snaktype": "value"
      },
      "rank": "normal",
+     "references": [
+      {
+       "hash": "40e6a5ffd67a7fa4689facc9456ae3781208072f",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000148793732281"
+          },
+          "hash": "a3c7a5a54b985dbd58ba37e1e8adb41c7273158c",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ],
+        "P2889": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "GFVD-Y93"
+          },
+          "hash": "088e6a264b84540678a3601a0a718fb6e00fa502",
+          "property": "P2889",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600",
+        "P2889"
+       ]
+      },
+      {
+       "hash": "fc690f581132347ba4c15eb3437c555befe57b8a",
+       "snaks": {
+        "P2889": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "GK1B-1R1"
+          },
+          "hash": "1086bfb34d030709786c333c15eb433f6b79a0e4",
+          "property": "P2889",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2889"
+       ]
+      }
+     ],
      "type": "statement"
     }
    ],
@@ -646527,6 +646637,47 @@
       }
      ],
      "type": "statement"
+    },
+    {
+     "id": "Q142647038$7860AAC9-9BEB-44D0-B4A2-AD689666483E",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142844501",
+        "numeric-id": 142844501
+       }
+      },
+      "hash": "0deb5dcec28079d016f7472b8eaed00e34f0fd24",
+      "property": "P40",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "b9611e4e7b3baa2a89a1ff4388829fc29a3c2066",
+       "snaks": {
+        "P2889": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "GFV6-9JB"
+          },
+          "hash": "d6d6530a447bf00f587a3f0afb4ae5444a629f44",
+          "property": "P2889",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2889"
+       ]
+      }
+     ],
+     "type": "statement"
     }
    ],
    "P569": [
@@ -646677,8 +646828,8 @@
     "value": "理查德·哈尔达克雷"
    }
   },
-  "lastrevid": 2584211117,
-  "modified": "2026-12-17T20:43:04Z",
+  "lastrevid": 2585135031,
+  "modified": "2026-12-20T16:11:08Z",
   "ns": 0,
   "pageid": 136281019,
   "sitelinks": {},
@@ -701237,6 +701388,23 @@
      "type": "statement"
     }
    ],
+   "P15014": [
+    {
+     "id": "Q17790$0D1347B7-BC49-4D2C-9F03-6B8B4E99BBAD",
+     "mainsnak": {
+      "datatype": "external-id",
+      "datavalue": {
+       "type": "string",
+       "value": "爱新觉罗·玄烨/916080"
+      },
+      "hash": "0f27d5106796fb2b6e3bc883de9bd532865f0d46",
+      "property": "P15014",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "type": "statement"
+    }
+   ],
    "P1559": [
     {
      "id": "Q17790$4be38cf9-41c2-dfb0-2025-e082166b5656",
@@ -708446,8 +708614,8 @@
     "value": "康熙帝"
    }
   },
-  "lastrevid": 2576170998,
-  "modified": "2026-11-29T20:44:12Z",
+  "lastrevid": 2584874527,
+  "modified": "2026-12-19T20:43:40Z",
   "ns": 0,
   "pageid": 20636,
   "sitelinks": {
@@ -883700,8 +883868,8 @@
     "value": "羅曼努斯一世"
    }
   },
-  "lastrevid": 2576203119,
-  "modified": "2026-11-29T23:31:25Z",
+  "lastrevid": 2585103462,
+  "modified": "2026-12-20T13:34:38Z",
   "ns": 0,
   "pageid": 43923,
   "sitelinks": {
@@ -883739,6 +883907,11 @@
     "badges": [],
     "site": "bgwiki",
     "title": "Роман I Лакапин"
+   },
+   "bnwiki": {
+    "badges": [],
+    "site": "bnwiki",
+    "title": "প্রথম রোমানোস লেকাপেনোস"
    },
    "cawiki": {
     "badges": [],

@@ -624647,8 +624647,8 @@
   },
   "id": "Q141679526",
   "labels": {
-   "en": {
-    "language": "en",
+   "de": {
+    "language": "de",
     "value": "Hodo II. von Niederlausitz"
    },
    "ja": {
@@ -624659,17 +624659,13 @@
     "language": "ko",
     "value": "호도 이이 본 니에데라우시츠"
    },
-   "mul": {
-    "language": "mul",
-    "value": "Hodo II. von Niederlausitz"
-   },
    "zh": {
     "language": "zh",
     "value": "霍多·伊伊·翁·尼埃德尔拉乌西特兹"
    }
   },
-  "lastrevid": 2555292383,
-  "modified": "2026-10-09T10:06:21Z",
+  "lastrevid": 2584944857,
+  "modified": "2026-12-20T01:50:13Z",
   "ns": 0,
   "pageid": 135253666,
   "sitelinks": {},
@@ -680146,6 +680142,87 @@
       }
      ],
      "type": "statement"
+    },
+    {
+     "id": "Q2066214$BA4296AB-4740-4D1A-923E-26973C4259C0",
+     "mainsnak": {
+      "datatype": "time",
+      "datavalue": {
+       "type": "time",
+       "value": {
+        "after": 0,
+        "before": 0,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985786",
+        "precision": 9,
+        "time": "+1534-00-00T00:00:00Z",
+        "timezone": 0
+       }
+      },
+      "hash": "3bb0fa2bb9dcb2a1a17a54f56df9ba5821d536fd",
+      "property": "P569",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "687c169d28ff503366492b3e5f150f8684d65c79",
+       "snaks": {
+        "P227": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "1158641974"
+          },
+          "hash": "9449a1bafe4ec32ee7e6d7a4176cd06199706849",
+          "property": "P227",
+          "snaktype": "value"
+         }
+        ],
+        "P248": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q36578",
+            "numeric-id": 36578
+           }
+          },
+          "hash": "019a50b7de741e0068bde41c9d9955b22a5de47b",
+          "property": "P248",
+          "snaktype": "value"
+         }
+        ],
+        "P813": [
+         {
+          "datatype": "time",
+          "datavalue": {
+           "type": "time",
+           "value": {
+            "after": 0,
+            "before": 0,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+            "precision": 11,
+            "time": "+2026-12-20T00:00:00Z",
+            "timezone": 0
+           }
+          },
+          "hash": "76a3c04f18c76c7a794da0b6b69e9ba0d4492451",
+          "property": "P813",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P248",
+        "P227",
+        "P813"
+       ]
+      }
+     ],
+     "type": "statement"
     }
    ],
    "P570": [
@@ -680192,6 +680269,87 @@
        },
        "snaks-order": [
         "P143"
+       ]
+      }
+     ],
+     "type": "statement"
+    },
+    {
+     "id": "Q2066214$49E9B6C2-B482-4B16-A6B8-282E86FF27FA",
+     "mainsnak": {
+      "datatype": "time",
+      "datavalue": {
+       "type": "time",
+       "value": {
+        "after": 0,
+        "before": 0,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+        "precision": 9,
+        "time": "+1623-00-00T00:00:00Z",
+        "timezone": 0
+       }
+      },
+      "hash": "e8533ac720886e355e4490b42853d8a4b4b1d3df",
+      "property": "P570",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "687c169d28ff503366492b3e5f150f8684d65c79",
+       "snaks": {
+        "P227": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "1158641974"
+          },
+          "hash": "9449a1bafe4ec32ee7e6d7a4176cd06199706849",
+          "property": "P227",
+          "snaktype": "value"
+         }
+        ],
+        "P248": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q36578",
+            "numeric-id": 36578
+           }
+          },
+          "hash": "019a50b7de741e0068bde41c9d9955b22a5de47b",
+          "property": "P248",
+          "snaktype": "value"
+         }
+        ],
+        "P813": [
+         {
+          "datatype": "time",
+          "datavalue": {
+           "type": "time",
+           "value": {
+            "after": 0,
+            "before": 0,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+            "precision": 11,
+            "time": "+2026-12-20T00:00:00Z",
+            "timezone": 0
+           }
+          },
+          "hash": "76a3c04f18c76c7a794da0b6b69e9ba0d4492451",
+          "property": "P813",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P248",
+        "P227",
+        "P813"
        ]
       }
      ],
@@ -680472,8 +680630,8 @@
     "value": "Peder Munk"
    }
   },
-  "lastrevid": 2544262570,
-  "modified": "2026-09-12T00:07:00Z",
+  "lastrevid": 2585082588,
+  "modified": "2026-12-20T12:22:59Z",
   "ns": 0,
   "pageid": 1993482,
   "sitelinks": {
@@ -718503,6 +718661,10 @@
     "language": "he",
     "value": "בלאנש מנאמור"
    },
+   "hu": {
+    "language": "hu",
+    "value": "Namuri Blanka"
+   },
    "hy": {
     "language": "hy",
     "value": "Բլանկա Նամյուրացի"
@@ -718584,8 +718746,8 @@
     "value": "那慕爾的布蘭卡"
    }
   },
-  "lastrevid": 2574974412,
-  "modified": "2026-11-26T00:17:49Z",
+  "lastrevid": 2584817616,
+  "modified": "2026-12-19T17:15:34Z",
   "ns": 0,
   "pageid": 235830,
   "sitelinks": {

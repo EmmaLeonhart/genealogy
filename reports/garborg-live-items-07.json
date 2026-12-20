@@ -638052,6 +638052,49 @@
      "type": "statement"
     }
    ],
+   "P22": [
+    {
+     "id": "Q142713447$E4958042-C8BB-4F98-BCA2-FEF120762498",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142619011",
+        "numeric-id": 142619011
+       }
+      },
+      "hash": "82c7863be518de31f939e606bc7b656da4355b5a",
+      "property": "P22",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "a9a80bdc6184f50942a5c7a6d95322ba87e62b13",
+       "snaks": {
+        "P2889": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "GJB3-M6Q"
+          },
+          "hash": "9bf63a618e9667a2933f43623c9206a8aae3308e",
+          "property": "P2889",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2889"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
    "P25": [
     {
      "id": "Q142713447$5A89B0C0-DFA9-49AD-B2C4-41907C0C751C",
@@ -638101,6 +638144,26 @@
        },
        "snaks-order": [
         "P2600",
+        "P2889"
+       ]
+      },
+      {
+       "hash": "7adcec756a719ed2af731cca4e517ca84c9cf644",
+       "snaks": {
+        "P2889": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "GRJ8-4Z9"
+          },
+          "hash": "740e3eaf16bb98bea9ea9913bf365c45d03b651f",
+          "property": "P2889",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
         "P2889"
        ]
       }
@@ -638345,8 +638408,8 @@
     "value": "玛丽·姆凯尔内伊"
    }
   },
-  "lastrevid": 2584206644,
-  "modified": "2026-12-17T20:32:23Z",
+  "lastrevid": 2584863992,
+  "modified": "2026-12-19T20:15:53Z",
   "ns": 0,
   "pageid": 136348247,
   "sitelinks": {},
@@ -662830,6 +662893,23 @@
      ],
      "type": "statement"
     }
+   ],
+   "P94": [
+    {
+     "id": "Q16650519$947CEB68-98A8-4C02-A8F7-30A7D39D8B79",
+     "mainsnak": {
+      "datatype": "commonsMedia",
+      "datavalue": {
+       "type": "string",
+       "value": "234. Törnsköld.png"
+      },
+      "hash": "ffef3d6bb38a0c5c4be1ff99923b546b21766f75",
+      "property": "P94",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "type": "statement"
+    }
    ]
   },
   "descriptions": {
@@ -662865,8 +662945,8 @@
     "value": "Peder Törnsköld"
    }
   },
-  "lastrevid": 2554452470,
-  "modified": "2026-10-07T09:01:40Z",
+  "lastrevid": 2585137156,
+  "modified": "2026-12-20T16:24:36Z",
   "ns": 0,
   "pageid": 18257562,
   "sitelinks": {

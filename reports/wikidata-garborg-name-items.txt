@@ -170,10 +170,34 @@ LAST	P1705	mul:"Ardolf"
 #   P282 writing system = Q8229 Latin script
 LAST	P282	wd:Q8229
 
+# Baybut -- family, 1 bearer(s) in the batches
+# create a new item
+CREATE
+#   set the en label to "Baybut"
+LAST	Len	"Baybut"
+#   set the mul label to "Baybut"
+LAST	Lmul	"Baybut"
+#   set the ja label to "バイブト"
+LAST	Lja	"バイブト"
+#   set the zh label to "巴伊布特"
+LAST	Lzh	"巴伊布特"
+#   set the ko label to "바이부트"
+LAST	Lko	"바이부트"
+#   set the en description to "family name"
+LAST	Den	"family name"
+#   P31 instance of = Q101352
+LAST	P31	wd:Q101352
+#   P1705 native label = mul:"Baybut"
+LAST	P1705	mul:"Baybut"
+#   P282 writing system = Q8229 Latin script
+LAST	P282	wd:Q8229
+#   Q142843989 Alice Baybut: P734 family name = the item just created
+wd:Q142843989	P734	LAST	S2600	"6000000148794345972"
+
 # Bethoc -- given, 1 bearer(s) in the batches
 # create a new item
 CREATE
-#   set the en label to "Bethoc"
+#   the item just created: set the en label to "Bethoc"
 LAST	Len	"Bethoc"
 #   set the mul label to "Bethoc"
 LAST	Lmul	"Bethoc"
@@ -739,28 +763,6 @@ LAST	Den	"family name"
 LAST	P31	wd:Q101352
 #   P1705 native label = mul:"de Gévaudan-Brioude"
 LAST	P1705	mul:"de Gévaudan-Brioude"
-#   P282 writing system = Q8229 Latin script
-LAST	P282	wd:Q8229
-
-# de Mons -- family, 1 bearer(s) in the batches
-# create a new item
-CREATE
-#   set the en label to "de Mons"
-LAST	Len	"de Mons"
-#   set the mul label to "de Mons"
-LAST	Lmul	"de Mons"
-#   set the ja label to "デ・モンス"
-LAST	Lja	"デ・モンス"
-#   set the zh label to "德·蒙斯"
-LAST	Lzh	"德·蒙斯"
-#   set the ko label to "데 몬스"
-LAST	Lko	"데 몬스"
-#   set the en description to "family name"
-LAST	Den	"family name"
-#   P31 instance of = Q101352
-LAST	P31	wd:Q101352
-#   P1705 native label = mul:"de Mons"
-LAST	P1705	mul:"de Mons"
 #   P282 writing system = Q8229 Latin script
 LAST	P282	wd:Q8229
 
