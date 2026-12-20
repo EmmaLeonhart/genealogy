@@ -81,3 +81,30 @@ title-casing intact.
 | B, mul empty, Latin available | 4 | promoted, 1 of them to NN |
 | C, mul shouting | 1 | title-cased, plus 10 more found by the sweep |
 | additions and the correct undo | 130 | nothing |
+
+## "Subject named as": checked in the diffs, not the comments
+
+Emma thought he might have corrected a `P1810` "subject named as" value for capitalization,
+and said twice that it would be the funniest thing about this. 87 of his 137 edits hide their
+content behind a bulk QuickStatements summary, so the edit comments cannot answer it.
+
+**136 actual diffs were fetched and read, covering all 110 of our items. None of them touches
+P1810.** He has not corrected a "subject named as" on anything of ours.
+
+The one caveat is hers: "unless he edited Jenny, which you are not allowed to check." That item
+was not looked at and is not in any count here.
+
+## How much of his work actually interfered
+
+Emma's own reckoning, and the diffs agree with it: "there's like 7 edits that he did that
+actually interfered with me. Which isn't that, which is a tiny amount of his edits."
+
+    1 undo of our edit                           Q141679715
+    1 removed en and mul, kept the German        Q141679526
+    1 removed mul, left en NN                    Q141679540
+    1 removed mul, left en a relationship phrase Q141679715
+    2 removed a kanji mul, left nothing Latin    Q141636849, Q141640658
+    1 removed mul, left the German               Q724807
+
+Seven, out of 137 edits on our items and 3,000 edits overall. The eighth label edit,
+Q142619213, improved the en label rather than interfering, and only left mul untouched.
