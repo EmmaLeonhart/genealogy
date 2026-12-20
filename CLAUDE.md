@@ -936,6 +936,22 @@ noticed by Emma rather than by me: *"hold the fuck on, have you been requesting 
   into Korean"*. `is_latin()` in `build-mul-labels.py` drops a non-Latin `mul` (ported 2026-10-15
   from the unmerged branch `misc/file-size-guard`; it never reached `main`). It stops new ones only:
   labels already live on Wikidata are not repaired by it.
+- **⛔ A WRONG `mul` IS REPLACED WITH THE RIGHT NAME. IT IS NEVER BLANKED. Ruled 2026-12-20 (Emma):**
+  *"The issue is that you blanked a ton of labels instead of applying the right label"*, and *"these
+  people need you know their actual fucking mul labels in latin and not mass removal"*. `Lmul ""` is
+  not a repair and is never emitted by anything: a batch line that blanks a label is a defect, in any
+  generator, at any scale. A `mul` in the wrong script is fixed by writing the person's real name in
+  Latin — romanised from the kanji, read off a source, or worked out by hand. Where no Latin reading
+  can be had, the existing label **stays exactly as it is** and the person is reported so the name can
+  be supplied; an item with a kanji `mul` is better off than an item with none. The cost of the two
+  mistakes is not symmetrical: a wrong label is corrected later, a blanked one destroys the only name
+  many of these people have. `scripts/build-label-repairs.py` held this defect until 2026-12-20.
+- **⛔ AND A LABEL PASS IS NOT A MASS EDIT. Ruled 2026-12-20 (Emma):** *"a mass label edit pipeline
+  that gave like thousands of edits for no reason"*. Before any label batch is run, count the edits it
+  would make and read a sample of them: an edit that replaces a value with the same value, or writes
+  one language's string into another language's slot, carries no information and does not go out.
+  `research/data/wikidata-do-not-edit.tsv` in the inochi-no-michikyo repo lists items no batch may
+  touch before the date beside them; drop every listed item and say which were dropped.
 - **A title inside a label takes the NATIVE form in CJK**, never a transliteration. An unknown
   place or title is DROPPED, never transliterated.
 - **Transliterate the English reading.** Faithfulness to the source language destroys more than it

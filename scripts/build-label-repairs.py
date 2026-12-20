@@ -205,7 +205,8 @@ def main():
     counts = {k: 0 for k in ("promote", "replace", "clear", "shout", "relational",
                              "nonname_translit", "rel_contradiction")}
     skipped = {"sinosphere_kept": 0, "translit_intentional": 0, "mixed_cyrillic": 0,
-               "no_route": 0}
+               "no_route": 0, "no_latin_route": 0}
+    held = []
     lines = []
     seen = set()
 
@@ -245,8 +246,12 @@ def main():
                     emit(qid, "Lmul", latin)
                     counts["replace"] += 1
                 else:
-                    emit(qid, "Lmul", "")
-                    counts["clear"] += 1
+                    # NEVER blank a mul label. Emma, 2026-12-20: "these people need you know
+                    # their actual fucking mul labels in latin and not mass removal". A mul we
+                    # cannot route to Latin is left exactly as it is and reported, so the real
+                    # name can be written in by hand. An empty string is not a repair.
+                    skipped["no_latin_route"] += 1
+                    held.append((qid, mul))
             elif REL.search(mul):
                 m = LEAD_NAME.match(mul)
                 emit(qid, "Lmul", m.group("name").strip() if m else "NN")
@@ -287,6 +292,14 @@ def main():
     for k, v in skipped.items():
         print(f"  {k}  {v}")
     print(f"total lines: {len(lines)}")
+
+    if held:
+        # The ones that used to be blanked. They keep their label; they are reported so the
+        # real Latin name can be written in by hand.
+        hp = OUT.parent / "label-repairs-need-latin.tsv"
+        hp.write_text("qid\tcurrent_mul\n" + "".join(f"{q}\t{m}\n" for q, m in held),
+                      encoding="utf-8", newline="\n")
+        print(f"{len(held)} kept as they are, needing a Latin name by hand -> {hp}")
 
     if "--write" in sys.argv:
         OUT.write_text("\n".join(lines) + "\n", encoding="utf-8", newline="\n")
