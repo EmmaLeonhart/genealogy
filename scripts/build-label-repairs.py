@@ -119,6 +119,17 @@ SPELLED_OUT = re.compile(
     "|维费|法特尔|马泽尔|哈兹班德")
 # "NN" spelled out character by character, the error the NN interview names: ン, 恩, 느.
 NN_SPELLED = re.compile(r"[ンヌ]|恩|느|엔엔|エヌ・?エヌ")
+# The relationship word itself, per language, for checking that the four languages agree.
+# Emma, 2026-10-03: CI "keeps those phrases consistent across the four languages for every item
+# whose mul is NN-shaped". Emma, 2026-12-19: "relational labels are like mostly accurate. Many
+# of them are not, and that is an issue." 848 of 947 agree; these catch the 27 that contradict.
+REL_KIND = re.compile(r"\b(wife|husband|daughter|son|mother|father|child|sister|brother"
+                      r"|spouse) of\b", re.I)
+REL_TERM = {"wife": ("妻", "妻", "아내"), "husband": ("夫", "夫", "남편"),
+            "daughter": ("娘", "女", "딸"), "son": ("息子", "子", "아들"),
+            "mother": ("母", "母", "어머니"), "father": ("父", "父", "아버지"),
+            "child": ("子", "子", "자녀"), "sister": ("姉", "姐", "누이"),
+            "brother": ("兄", "兄", "형제"), "spouse": ("配偶", "配偶", "배우자")}
 
 PREFER = ("en", "en-us", "nl", "de", "fr", "sv", "es", "da", "no", "fi", "pl", "it", "pt", "la")
 CJK_SLOTS = ("ja", "zh", "ko")
@@ -136,6 +147,26 @@ def latin_name(labels):
         if v and not NON.search(v) and not REL.search(v) and not TITLE_IN.search(v):
             return v
     return None
+
+
+def contradicts(en, slot, cjk):
+    """Does this CJK label assert a different relationship than the English one?
+
+    The relational pass picks a relative to describe the person by, and on 27 items it picked a
+    different one per language: Q141318608 is "mother of Knut Olson Garborg" in en and "daughter
+    of Ola Nilsson Garborg" in all three CJK slots. Both may be true of her; the rule is that
+    the four languages agree. Only a CJK label that carries a relationship word of its own is
+    judged, so a plain transliterated name is never caught by this.
+    """
+    m = REL_KIND.search(en or "")
+    if not m:
+        return False
+    want = REL_TERM[m.group(1).lower()][{"ja": 0, "zh": 1, "ko": 2}[slot]]
+    if want in cjk:
+        return False
+    # Only call it a contradiction when the label does say some relationship, in this language.
+    others = {t[{"ja": 0, "zh": 1, "ko": 2}[slot]] for t in REL_TERM.values()}
+    return any(o in cjk for o in others)
 
 
 def titlecase(s):
@@ -172,7 +203,7 @@ def transliterates(cjk, latin):
 
 def main():
     counts = {k: 0 for k in ("promote", "replace", "clear", "shout", "relational",
-                             "nonname_translit")}
+                             "nonname_translit", "rel_contradiction")}
     skipped = {"sinosphere_kept": 0, "translit_intentional": 0, "mixed_cyrillic": 0,
                "no_route": 0}
     lines = []
@@ -233,7 +264,14 @@ def main():
                 v = val(L, slot)
                 if not v:
                     continue
-                if HAN.search(v):
+                # The contradiction check comes before the Sinosphere skip. A Japanese
+                # relational label is katakana for the relative's name plus a kanji
+                # relationship word -- オーラ・ニルソン・ガルボルグの娘 -- so HAN matches it and
+                # the skip was swallowing every ja contradiction before it could be seen.
+                if contradicts(val(L, "en"), slot, v):
+                    emit(qid, f"L{slot}", "")
+                    counts["rel_contradiction"] += 1
+                elif HAN.search(v):
                     skipped["sinosphere_kept"] += 1
                 elif SPELLED_OUT.search(v) or NN_SPELLED.fullmatch(v.strip()):
                     emit(qid, f"L{slot}", "")
