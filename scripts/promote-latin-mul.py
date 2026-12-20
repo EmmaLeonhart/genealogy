@@ -8,10 +8,14 @@ mul is the person's name in Latin script, and an item that has a perfectly good 
 en or another Latin-script language while mul sits empty is carrying that name in one language
 instead of all of them. Of the 111 items in our area he touched, 64 had no mul at all.
 
-A Sinosphere person is skipped entirely. A ja label in kanji marks that universe and the rule is
-no label edit in any language, which includes adding a mul: a romanization promoted there would
-be the same error as writing katakana over kanji, flipping the classification. 1,052 of the
-first pass were exactly that, Chinese and Japanese people about to receive a pinyin mul.
+A Sinosphere person is NOT skipped. An earlier version of this script skipped 910 of them by
+reading the kanji signal as covering mul, and Emma corrected it (2026-12-19): the two worlds are
+about ja, zh, ko and the internal pan-CJK label, which is applied literally to Japanese and
+Chinese and transliterated into Korean. The problem the rule was written for is the opposite
+direction, "the multi-language label derived from English in Latin characters was being
+katakanized or transliterated into Chinese". mul itself is Latin for everybody: "Kanji in
+multi-language labels is strictly wrong, and every multi-language label that exists in kanji
+needs to go into Latin."
 
 Never overwrites: an existing mul belongs to whoever wrote it, by the rule that Wikidata's label
 beats ours. Never promotes a relationship phrase, which is not a name. Never promotes a
@@ -45,8 +49,6 @@ def main():
             L = it.get("labels", {}) or {}
             m = L.get("mul"); mv = m.get("value") if isinstance(m, dict) else m
             if mv: already += 1; continue
-            j = L.get("ja"); jv = j.get("value") if isinstance(j, dict) else j
-            if jv and HAN.search(jv): sino += 1; continue
             cand = None
             for lg in PREFER:
                 x = L.get(lg); xv = x.get("value") if isinstance(x, dict) else x
