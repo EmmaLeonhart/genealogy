@@ -26,6 +26,20 @@ def read(p):
 
 fix, fix_done = still_to_do(read(FIX))
 FIX.write_text("".join(wd(l) + "\n" for l in fix), encoding="utf-8", newline="\n")
+
+# ⛔ THE LABEL REPAIRS ARE GENERATED, NOT PASTED (Emma, 2026-12-19): "I want it to be a thing where the pipeline both
+# produces specific fixes on these items to fix all their issues, and the pipeline generally fixes these issues as a
+# rule, and you kind of didn't really do that." Before this, label defects were corrected by appending lines to
+# wikidata-corrections.txt by hand, which repairs the instances somebody happened to look at and leaves the rest.
+# scripts/build-label-repairs.py is the rule: it reads the live snapshot and emits a repair for every instance of
+# every class it knows (empty mul, non-Latin mul, shouting mul, relational mul, transliterated NN in ja/zh/ko).
+# It runs in pipeline.yml just before this step. The repairs sit with the corrections, above the day batch, and
+# still_to_do drops any that Wikidata already holds.
+REPAIRS = ROOT / "reports" / "wikidata-label-repairs.txt"
+repairs, repairs_done = still_to_do(read(REPAIRS))
+print(f"label repairs: {len(repairs)} lines ({repairs_done} already done)")
+fix = fix + repairs
+
 day, day_done = still_to_do(read(DAY))
 
 

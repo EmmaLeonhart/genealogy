@@ -718,6 +718,18 @@ jobs:
         continue-on-error: true
         run: python scripts/name_kind_fixes.py
 
+      # Emma, 2026-12-19 (via inochi-no-michikyo), after a session had been pasting label corrections into the
+      # corrections file by hand: "I want it to be a thing where the pipeline both produces specific fixes on these
+      # items to fix all their issues, and the pipeline generally fixes these issues as a rule, and you kind of
+      # didn't really do that." This is the rule. It reads the live snapshot and emits a repair for every instance
+      # of every label-defect class it knows, so a new one is fixed by the next batch without anyone finding it.
+      # Class 5, removing a kana or hangul spelling of a Latin name, is HELD: 40,581 lines is the whole CJK layer
+      # of the universe rather than a defect tail, and it needs her word before --with-translit goes on here.
+      # Read-only; on any error it writes nothing and the composer simply finds no repairs file.
+      - name: Label repairs
+        continue-on-error: true
+        run: python scripts/build-label-repairs.py --write
+
       - name: Compose the one published batch
         run: python scripts/compose-published-batch.py
 
