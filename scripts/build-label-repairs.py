@@ -37,18 +37,21 @@ Each is a rule already written in this repo; the script is only the enforcement.
    "A NAME FIELD THAT NAMES A RELATIVE IS NOT A NAME." Q141679715 was labelled with her
    husband's given names, which is the edit of ours he undid, correctly.
 
-5. **ja, zh or ko is a transliteration of the Latin name** -> remove it.
-   This is the original two-worlds failure, in the direction the rule was actually written
-   for: "the multi-language label derived from English in Latin characters was being
-   katakanized or transliterated into Chinese ... that was the problem" (Emma, 2026-12-19).
-   Q141679526, an eleventh-century German margrave, carried ホド・イイ・ヴォン・ニエデルラウシトズ.
-   Transliteration has been phased out in favour of composing from name items (2026-09-27);
-   what it already wrote is still live.
+5. **ja, zh or ko transliterates something that is not a name** -> remove it.
+   Only when the thing transliterated is NN or a relationship word. Q141679540 carried ン, 恩
+   and 느, which is "NN" spelled out, and the NN interview names this exact error and gives
+   this exact example: "Japanese, Chinese and Korean labels of NN people are the relationship
+   phrase, never a transliteration of NN (ン・…)" (Emma, 2026-10-03). Q141679715 carried
+   ヴィフェ, 维费 and 위페, which is the English word **"wife"** spelled out, on a woman whose en
+   label is "wife of Naftali Hersch Treves". Those slots take the relationship phrase in the
+   language, which the relational pass writes; they never take a phonetic spelling of the
+   English word.
 
-6. **ja, zh or ko is a transliteration of NN** -> remove it.
-   The NN interview names this exact error and gives this exact example: "Japanese, Chinese
-   and Korean labels of NN people are the relationship phrase, never a transliteration of NN
-   (ン・…)" (Emma, 2026-10-03). Q141679540 carried ン, 恩 and 느.
+   **The ordinary case is not a defect and is not touched.** A kana or hangul spelling of a
+   real European name is deliberate: all three readings are produced for everyone, and
+   transliteration still fills a slot the name items cannot compose. An earlier version of
+   this script counted 40,581 of them and proposed removing the lot. Emma, 2026-12-19: "This
+   is intentional lol."
 
 ## What it will not touch
 
@@ -58,19 +61,21 @@ Each is a rule already written in this repo; the script is only the enforcement.
   campaign; label agreement resolves them.
 - **Anything already live.** compose-published-batch.py runs every line through still_to_do.
 
-## Class 5 is held back, and the reason is its size
+## Removed: the sweep of all transliterated CJK labels
 
-Classes 1-4 and 6 are a defect tail: 4,365 lines over 26,688 items. Class 5 is 40,581, which
-is not a tail, it is the whole CJK layer of the universe — almost every European in it carries
-a kana or hangul spelling of their Latin name, because the transliteration pass ran over all of
-them before it was switched off. Emitting that as an ordinary repair would be the pipeline
-deciding on its own to strip the CJK labels off the entire tree, and Emma has just said this
-session goes after large numbers when a handful is what matters. So it needs her word, and it
-is off unless --with-translit is passed. The count is printed either way.
+A first version of this script treated every kana or hangul spelling of a Latin name as a
+defect, counted 40,581 of them, and proposed removing all of them behind a flag. Both halves of
+that were wrong. Emma, 2026-12-19: "This is intentional lol." The transliterated CJK labels on
+Europeans are the deliberate output of this repo's own rule that all three readings are
+produced for everyone; they are not the two-worlds failure. The failure is a kanji label in
+mul, which is class 2, and a phonetic spelling of a non-name, which is class 5 as it now
+stands.
 
-    PYTHONPATH= python scripts/build-label-repairs.py                  # counts only
-    PYTHONPATH= python scripts/build-label-repairs.py --write          # classes 1-4 and 6
-    PYTHONPATH= python scripts/build-label-repairs.py --write --with-translit
+That version also told her the decision needed her word while framing it so there was only one
+answer. Her reply to that framing: "What the hell is this."
+
+    PYTHONPATH= python scripts/build-label-repairs.py            # counts only
+    PYTHONPATH= python scripts/build-label-repairs.py --write    # write the repairs file
 """
 import glob
 import json
@@ -97,6 +102,24 @@ TITLE_IN = re.compile(r"\b(Lord|Lady|Sir|King|Queen|Earl|Duke|Duchess|Count|Coun
                       r"|Markgraf|Prince|Princess|Bishop|Abbot) of\b", re.I)
 NN_SHAPED = re.compile(r"^(NN\d*|N\.N\.|NN)(\s+(NN\d*|N\.N\.|NN))*$", re.I)
 PARTICLES = {"af", "av", "von", "van", "de", "der", "den", "di", "du", "la", "le", "of", "til", "på"}
+# The English relationship words spelled out phonetically, which is the whole of the defect.
+# Emma, 2026-12-19: "the only issue ... is if the relational names of NN items are
+# transliterations of wife husband daughter son father mother etc". A real relational label
+# uses the language's own word -- の妻, 之妻, 아내, 딸 -- and those are correct and stay. These
+# are the sound of the English word written in kana or hangul, which is not a word in either
+# language: ヴィフェ for "wife", ファテル for "father", 维费, 위페.
+SPELLED_OUT = re.compile(
+    # The daughter forms are deliberately absent. Katakana ドーター and hangul 도터 also spell
+    # the Scandinavian patronymic "-sdotter", so they match Mariet Danielsdotter, whose label is
+    # correct. A false positive here deletes a good label, so the word is left out until a real
+    # instance turns up.
+    "ワイフ|ヴィフェ|ウィフェ|ハズバンド|ハスバンド"
+    "|マザー|ファーザー|ファザー|ファテル|チャイルド|スパウス"
+    "|와이프|위페|허즈번드|마더|파더|파테르|차일드"
+    "|维费|法特尔|马泽尔|哈兹班德")
+# "NN" spelled out character by character, the error the NN interview names: ン, 恩, 느.
+NN_SPELLED = re.compile(r"[ンヌ]|恩|느|엔엔|エヌ・?エヌ")
+
 PREFER = ("en", "en-us", "nl", "de", "fr", "sv", "es", "da", "no", "fi", "pl", "it", "pt", "la")
 CJK_SLOTS = ("ja", "zh", "ko")
 
@@ -149,8 +172,9 @@ def transliterates(cjk, latin):
 
 def main():
     counts = {k: 0 for k in ("promote", "replace", "clear", "shout", "relational",
-                             "translit", "nn_translit")}
-    skipped = {"sinosphere_mul_kept": 0, "mixed_cyrillic": 0, "no_route": 0}
+                             "nonname_translit")}
+    skipped = {"sinosphere_kept": 0, "translit_intentional": 0, "mixed_cyrillic": 0,
+               "no_route": 0}
     lines = []
     seen = set()
 
@@ -201,24 +225,21 @@ def main():
                 counts["shout"] += 1
 
             # --- the CJK slots ------------------------------------------------
-            # Only ever a removal, and only of a phonetic spelling of a Latin name. A Han
-            # label is the Sinosphere signal and is never touched.
-            name_for_translit = latin or (mul if mul and not NON.search(mul) else None)
+            # Only ever a removal, and only where the thing spelled out phonetically is not a
+            # name: NN, or a relationship word. A kana or hangul spelling of a real European
+            # name is deliberate and is left alone (Emma, 2026-12-19: "This is intentional
+            # lol"). A Han label is the Sinosphere signal and is never touched at all.
             for slot in CJK_SLOTS:
                 v = val(L, slot)
                 if not v:
                     continue
                 if HAN.search(v):
-                    skipped["sinosphere_mul_kept"] += 1
-                    continue
-                if NN_SHAPED.match(name_for_translit or "") or (name_for_translit
-                                                                and name_for_translit.upper() == "NN"):
+                    skipped["sinosphere_kept"] += 1
+                elif SPELLED_OUT.search(v) or NN_SPELLED.fullmatch(v.strip()):
                     emit(qid, f"L{slot}", "")
-                    counts["nn_translit"] += 1
-                elif transliterates(v, name_for_translit):
-                    counts["translit"] += 1
-                    if "--with-translit" in sys.argv:
-                        emit(qid, f"L{slot}", "")
+                    counts["nonname_translit"] += 1
+                else:
+                    skipped["translit_intentional"] += 1
 
     width = max(len(k) for k in counts)
     print("repairs by class:")
@@ -227,8 +248,6 @@ def main():
     print("left alone:")
     for k, v in skipped.items():
         print(f"  {k}  {v}")
-    if "--with-translit" not in sys.argv:
-        print(f"  (class 5, translit, is HELD: {counts['translit']} lines, needs her word)")
     print(f"total lines: {len(lines)}")
 
     if "--write" in sys.argv:
