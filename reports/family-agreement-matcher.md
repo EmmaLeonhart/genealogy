@@ -440,3 +440,15 @@ equally, which is why the family is refused — and the refusal is what surfaced
 wants the shared id and label and then a merge, which reaches Wikidata and waits on her, like the Werner pair.
 
 **Running total judged by hand: 69 identities, 11 refused, none sent.**
+
+### The wider fetch, measured
+
+4,334 items re-read in 17 languages (Wikidata throttled 6 chunks again; the pattern is a budget per window, so the
+rest will come on a later pass). What it bought, on the worksheet where it matters:
+
+    candidate lines on the page            246
+    still printing with no name at all       1
+
+One. Before this, a candidate labelled only in German, Dutch, French, Swedish or Spanish read as nameless and was
+refused on sight — and Dutch alone covers 3,526 of the labels fetched, more than German and Swedish together. The
+worksheet is down to **57 families**.
