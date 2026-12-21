@@ -1,0 +1,52 @@
+# Matching FamilySearch to Wikidata on family agreement: the measurements
+
+Her method, 2026-12-09: *"first a ground-truth set ... measure any matcher on it, precision first, and read its
+failures by hand before it is used ... match only on family agreement (the same parents, or a spouse and children
+already identified), never on position."* Measured 2026-12-21 03:3x BCDT on two GEDCOMs, her own ancestors
+(`rootsmagic-PFR5-LDS-2026-09-30.ged`, 53,985 people) and the Adam descendants export (12,368).
+
+Every row is scored for free: where the proposed person's FamilySearch id is already stated on some Wikidata item,
+the answer is known, so no judgement enters the score.
+
+## Three versions, and what each measurement bought
+
+| version | proposals | scorable | precision | new identities |
+|---|---:|---:|---:|---:|
+| both parents identified, exactly one item with that pair | 289 | 120 | **48.3%** | 169 |
+| and the person is the sole child on both sides | 20 | 19 | **94.7%** | 1 |
+| and the candidate states no other FamilySearch id | 20 | 18 | **100.0%** | 2 |
+
+**This is why she asked for the measurement before the code was used.** The first version proposed 169 new identities
+at a precision of 48.3% — a coin flip — and had it been run, about 85 false identities would have been written onto
+real items, which CLAUDE.md ranks worse than a duplicate.
+
+### The sibling bug, which is what the 48.3% was
+
+"Exactly one Wikidata item has this parent pair" does not mean the item is this person. It usually means **only one of
+the siblings is on Wikidata**, and the matcher then hands that one item to every child of the pair. One parent pair
+proposed the same QID for **15** different FamilySearch people. Gunder Gunderson `GWC8-G5V` and Clarence Gunderson
+`GWC8-N15` were both proposed `wd:Q141224807`; neither of them is it (`wd:Q141443347` and `wd:Q141314157`).
+
+The fix is not to pick among the siblings, which would be position. It is to propose only where there is no sibling
+ambiguity on either side.
+
+### The last failure, read by hand as her method requires
+
+At 94.7% one proposal was wrong: Jakob Knutsen Koll `L4J2-99S` was proposed `wd:Q141205930`. That item does have the
+right parents — and already carries FamilySearch id `27DS-T27`, while `L4J2-99S` sits on `wd:Q141515236`, an item with
+no parents recorded. So either FamilySearch holds two records for one person (it holds duplicates of its own, per
+CLAUDE.md) or these are two children. Either way the proposal was not available to make, and the guard that follows
+from it — never propose an item already stating a different FamilySearch id — is not position-based and costs nothing.
+
+## What this is worth, stated plainly
+
+**Two new identities.** The strict matcher is right every time it speaks and it almost never speaks, because it needs
+both parents identified AND no siblings on either side, and few people satisfy that. It is not a solution to the
+23,746 FamilySearch items with no Geni id; it is a floor: a small set of identities that can be trusted without
+review.
+
+Widening it means admitting sibling sets, which requires telling siblings apart by something other than position —
+name and dates, under her namosphere and pre-1900 rules. That is the next measurement, and it needs its own precision
+number before use.
+
+Nothing here has gone to Wikidata. Nothing does without her explicit go-ahead.

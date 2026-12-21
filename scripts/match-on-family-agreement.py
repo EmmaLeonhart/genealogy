@@ -1,0 +1,157 @@
+#!/usr/bin/env python3
+"""Propose FamilySearch-to-Wikidata identities from family agreement, and score the proposals.
+
+Her method, 2026-12-09, after the positional walk failed: *"first a ground-truth set (items that
+already carry both P2600 and P2889); measure any matcher on it, precision first, and read its
+failures by hand before it is used ... match only on family agreement (the same parents, or a
+spouse and children already identified), never on position."*
+
+So this matcher proposes an identity for a FamilySearch person ONLY when both of their parents are
+already identified with Wikidata items, and exactly one Wikidata item has that pair as its P22 and
+P25. One candidate or none: an ambiguous pair proposes nothing.
+
+    python scripts/match-on-family-agreement.py GEDCOM [GEDCOM ...]
+
+Scores itself on the ground truth, which costs nothing extra: where the proposed person's own
+FamilySearch id is already stated on some Wikidata item, the answer is known, so the proposal is
+right or wrong with no judgement involved. Precision is printed first because that is the number
+she asked for, and because a wrong identity writes false family links onto a real item, which
+CLAUDE.md ranks worse than a duplicate.
+
+Writes `reports/family-agreement-proposals.tsv` (every proposal, scored where scorable) and
+`reports/family-agreement-failures.tsv` (the wrong ones, for reading by hand, which is the step
+her method requires before any of this is used).
+
+Reads only. Nothing goes to Wikidata without her explicit go-ahead.
+"""
+
+from __future__ import annotations
+
+import collections
+import io
+import os
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "scripts" / "rootsmagic-monitor"))
+from gedcom_diff import parse  # noqa: E402
+
+#: With --all-siblings the sole-child gate is lifted, which is how the 48.3% was measured.
+STRICT_OFF = False
+
+
+def main() -> int:
+    sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding="utf-8")
+    args = sys.argv[1:]
+    global STRICT_OFF
+    STRICT_OFF = "--all-siblings" in args
+    geds = [a for a in args if not a.startswith("--")]
+    if not geds:
+        print(__doc__)
+        return 1
+
+    # fs id -> QID, from the roster tree.yml refreshes.
+    fs_to_qid: dict[str, str] = {}
+    qid_to_fs: dict[str, str] = {}
+    for line in open(ROOT / "out/wikidata/p2889-all.tsv", encoding="utf-8"):
+        p = line.rstrip("\n").split("\t")
+        if len(p) >= 2 and p[0].startswith("wd:Q"):
+            fs_to_qid.setdefault(p[1], p[0])
+            qid_to_fs.setdefault(p[0], p[1])
+
+    # (father, mother) -> the items having exactly that pair.
+    by_parents: dict[tuple[str, str], list[str]] = collections.defaultdict(list)
+    with open(ROOT / "out/wikidata/relations.tsv", encoding="utf-8") as f:
+        next(f)
+        for line in f:
+            c = line.rstrip("\n").split("\t")
+            if len(c) < 3 or not c[0].startswith("wd:Q"):
+                continue
+            # A cell may hold several values; a person with two fathers is a disputed parentage
+            # (CLAUDE.md, 2026-10-04) and every combination it states is a legitimate key.
+            for fa in [x for x in c[1].split("|") if x]:
+                for mo in [x for x in c[2].split("|") if x]:
+                    by_parents[(fa, mo)].append(c[0])
+
+    proposals = []
+    for ged in geds:
+        people, fams = parse(ged)
+        byx = {p["x"]: p for p in people.values()}
+        parents: dict[str, tuple[str | None, str | None]] = {}
+        for fam in fams:
+            for ch in fam.get("CHIL", []):
+                parents[ch] = (fam.get("HUSB"), fam.get("WIFE"))
+        # ⛔ THE SIBLING BUG, measured 2026-12-21: "exactly one Wikidata item with this parent
+        # pair" means only one of the siblings is on Wikidata, and the matcher then hands that one
+        # item to every sibling. One pair proposed the same QID for 15 different people, and
+        # precision over the ground truth was 48.3%. So the person must be the sole child on BOTH
+        # sides, which is family agreement with no position in it (her rule, 2026-12-09).
+        sibs = collections.Counter()
+        for fam in fams:
+            kids = [c for c in fam.get("CHIL", []) if c in byx]
+            for ch in kids:
+                sibs[ch] = len(kids)
+
+        for x, p in byx.items():
+            if not STRICT_OFF and sibs.get(x, 0) != 1:
+                continue
+            fa_x, mo_x = parents.get(x, (None, None))
+            if not fa_x or not mo_x or fa_x not in byx or mo_x not in byx:
+                continue
+            fa_q = fs_to_qid.get(byx[fa_x]["fs"] or "")
+            mo_q = fs_to_qid.get(byx[mo_x]["fs"] or "")
+            if not fa_q or not mo_q:
+                continue
+            cands = by_parents.get((fa_q, mo_q), [])
+            # ⛔ An item that already states a DIFFERENT FamilySearch id is not this person.
+            # Measured 2026-12-21: the sole failure at 94.7% was wd:Q141205930, which has the right
+            # parents and already carries 27DS-T27, while the person's own id L4J2-99S sits on
+            # wd:Q141515236. Either two items for one person (FamilySearch holds duplicates of its
+            # own, CLAUDE.md) or two children. Either way it is not a proposal to make.
+            cands = [c for c in cands
+                     if qid_to_fs.get(c) in (None, p["fs"])]
+            if len(cands) != 1:
+                continue            # none, or ambiguous: propose nothing
+            proposals.append({
+                "fs": p["fs"], "name": p["name"], "proposed": cands[0],
+                "father": fa_q, "mother": mo_q,
+                "known": fs_to_qid.get(p["fs"] or ""), "ged": os.path.basename(ged)})
+
+    scorable = [r for r in proposals if r["known"]]
+    right = [r for r in scorable if r["known"] == r["proposed"]]
+    wrong = [r for r in scorable if r["known"] != r["proposed"]]
+
+    print("# Matching on family agreement\n")
+    print(f"- Proposals: **{len(proposals):,}**")
+    if scorable:
+        print(f"- Scorable against the ground truth: **{len(scorable):,}**")
+        print(f"- **Precision: {100 * len(right) / len(scorable):.1f}%** "
+              f"({len(right):,} right, {len(wrong):,} wrong)")
+    else:
+        print("- Scorable against the ground truth: **0** — precision cannot be stated, so none "
+              "of this may be used yet.")
+    print(f"- New identities proposed (no id on Wikidata yet): "
+          f"**{len(proposals) - len(scorable):,}**")
+
+    with open(ROOT / "reports/family-agreement-proposals.tsv", "w",
+              encoding="utf-8", newline="\n") as f:
+        f.write("fs_id\tproposed_qid\tknown_qid\tverdict\tfather_qid\tmother_qid\tname\tgedcom\n")
+        for r in proposals:
+            v = "" if not r["known"] else ("right" if r["known"] == r["proposed"] else "WRONG")
+            f.write(f"{r['fs']}\t{r['proposed']}\t{r['known'] or ''}\t{v}\t{r['father']}"
+                    f"\t{r['mother']}\t{r['name']}\t{r['ged']}\n")
+    with open(ROOT / "reports/family-agreement-failures.tsv", "w",
+              encoding="utf-8", newline="\n") as f:
+        f.write("fs_id\tproposed_qid\tknown_qid\tfather_qid\tmother_qid\tname\tgedcom\n")
+        for r in wrong:
+            f.write(f"{r['fs']}\t{r['proposed']}\t{r['known']}\t{r['father']}\t{r['mother']}"
+                    f"\t{r['name']}\t{r['ged']}\n")
+    print("\nWrote reports/family-agreement-proposals.tsv and "
+          "reports/family-agreement-failures.tsv.")
+    print("\nHer method requires the failures be read by hand before any of this is used.")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
