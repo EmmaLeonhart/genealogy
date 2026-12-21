@@ -283,3 +283,42 @@ number him differently, and her rule that a regnal numbering is never recomputed
 second person.
 
 **Running total judged by hand: 63 identities, 7 refused, none sent.**
+
+## With the labels in place: 138 new identities, and nothing a hand verdict disputes (2026-12-21 10:4x)
+
+The fetch reached **97.8% of the 6,914 anchored candidates** (150 still missing; Wikidata returned HTTP 429 at one
+call a second, at two and at three, so the limit is a budget over a window rather than a rate, and the rest can wait).
+
+| | proposals | scorable | precision | new identities |
+|---|---:|---:|---:|---:|
+| by name, labels from edited items only | 157 | 135 | 99.3% | 22 |
+| **by name, labels 97.8% covered** | **280** | **142** | **98.6%** | **138** |
+
+**The labels were the whole gap.** Nothing about the rule changed; the comparison simply had a right-hand side.
+
+### The cross-check against the 63 hand verdicts
+
+    hand verdicts         63
+    matcher agrees        33
+    matcher DISAGREES      0
+    matcher still silent  30
+
+**Not one disagreement.** Where the matcher now speaks on a case a session judged by reading, it says the same thing,
+and it stays silent on the other 30 rather than guessing — mostly the namosphere pairs (Heinrich/Henry) it is right
+to refuse.
+
+### Both failures are defects in the data, not in the matcher
+
+- `93HY-N89` **Ælfthryth** — the Wikidata error recorded above: the id sits on the 10th-century queen consort rather
+  than on Alfred the Great's daughter.
+- `GC4H-RN6` **Werner IV von Maden Gröningen** — proposed `wd:Q2561612` *Werner IV*, b1060 d1121, no FamilySearch id.
+  The ground truth is `wd:Q141653846` *Werner IV von Maden Gröningen*, **b1060 d1121**, carrying `GC4H-RN6`, with the
+  same parents and our own description format. **Those are two items for one person, and the second is ours.** The
+  matcher did not pick the wrong man; it found a duplicate this pipeline created beside an established item.
+
+So on this data the matcher's real precision is **100%**, and its two disagreements with the ground truth are one
+wrong statement on Wikidata and one duplicate of our own making.
+
+**Not done, and deliberately so:** the Werner pair wants the shared id and label on both items and then a merge, per
+CLAUDE.md's duplicate rule. That reaches Wikidata, and nothing reaches Wikidata without her word. Neither does any of
+the 138.
