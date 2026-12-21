@@ -320,12 +320,36 @@ LAST	P1705	mul:"Baybut"
 LAST	P282	wd:Q8229
 #   Q142843989 Alice Baybut: P734 family name = the item just created
 
-# ▶ THE OTHER INDIVIDUALS, ONE AT A TIME: 0 people, each followed by up to 74 edits on items that already exist (2 relationship statements, 1 pairs sent both ways together; 73 properties)
-#   Q142843989 Alice Baybut: P26 spouse = Q142843914 Richard Orrell
+# ▶ THE OTHER INDIVIDUALS, ONE AT A TIME: 0 people, each followed by up to 88 edits on items that already exist (0 relationship statements, 0 pairs sent both ways together; 88 properties)
+#   Q142849704 Elizabeth Hardiker: add a mul alias "Elizabeth Hardiker"
 wd:Q142843989	P734	LAST	S2600	"6000000148794345972"
-wd:Q142843989	P26	wd:Q142843914	S2600	"6000000148794345972"
-#   Q142843914 Richard Orrell: P26 spouse = Q142843989 Alice Baybut
-wd:Q142843914	P26	wd:Q142843989	S2600	"6000000148794346004"
+wd:Q142849704	Amul	"Elizabeth Hardiker"
+#   Q142849702 William Hardacre: add a mul alias "William Hardacre"
+wd:Q142849702	Amul	"William Hardacre"
+#   Q142849694 Ann Hardiker: add a mul alias "Ann Hardiker"
+wd:Q142849694	Amul	"Ann Hardiker"
+#   Q142647018: set the en label to 'Sarah Sally Prince'
+wd:Q142647018	Len	"Sarah Sally Prince"
+#   Q142647018: keep the outgoing label as an alias before it is replaced
+wd:Q142647018	Amul	"Sarah Sally  Prince"
+#   Q142647018: set the mul label to 'Sarah Sally Prince'
+wd:Q142647018	Lmul	"Sarah Sally Prince"
+#   Q142647018 Sarah Sally Prince: add a mul alias "Sarah Sally Prince"
+wd:Q142647018	Amul	"Sarah Sally Prince"
+#   Q142643010: set the en label to 'Richard Hardacre Sr.'
+wd:Q142643010	Len	"Richard Hardacre Sr."
+#   Q142643010: keep the outgoing label as an alias before it is replaced
+wd:Q142643010	Amul	"Richard Hardacre"
+#   Q142643010: set the mul label to 'Richard Hardacre I'
+wd:Q142643010	Lmul	"Richard Hardacre I"
+#   Q142643010 Richard Hardacre Sr.: add a mul alias "Richard Hardacre Sr"
+wd:Q142643010	Amul	"Richard Hardacre Sr"
+#   Q142643010: set the ja label
+wd:Q142643010	Lja	"リチャード・ハルダクレ1世"
+#   Q142643010: set the zh label
+wd:Q142643010	Lzh	"理查德·哈尔达克雷一世"
+#   Q142643010: set the ko label
+wd:Q142643010	Lko	"리차르드 하르다크레 1세"
 #   Q142393249 Thomas Prescott: P735 given name = Q16428906
 wd:Q142393249	P735	wd:Q16428906
 #   Q142402014 Beatrice Kerfoot: P735 given name = Q734292 Beatrice
@@ -350,8 +374,6 @@ wd:Q142391974	P734	wd:Q15080511
 wd:Q142392379	P734	wd:Q15080511
 #   Q142339699 Hilda Cottam: P735 given name = Q15303198 Hilda
 wd:Q142339699	P735	wd:Q15303198
-#   Q142094657 Brandon Reece Taylor: P734 family name = Q15080511 Taylor, qualified P3831 object of statement has role Q2507958 birth name
-wd:Q142094657	P734	wd:Q15080511	P3831	wd:Q2507958
 #   Q142392380 Irene Mary Hardacre: P735 given name = Q389528 Irene, qualified P1545 series ordinal 1
 wd:Q142392380	P735	wd:Q389528	P1545	"1"
 #   P735 given name = Q734578 Mary, qualified P1545 series ordinal 2, P3831 object of statement has role Q245025 middle name
@@ -472,3 +494,7 @@ wd:Q142386040	P735	wd:Q558067
 wd:Q142392000	P735	wd:Q4925477
 #   Q142402047 Agnes Prescott: P735 given name = Q394431 Agnes
 wd:Q142402047	P735	wd:Q394431
+#   Q142642933 Isabella Lee: P735 given name = Q16290308 Isabella
+wd:Q142642933	P735	wd:Q16290308
+#   P734 family name = Q12794688 Lee
+wd:Q142642933	P734	wd:Q12794688

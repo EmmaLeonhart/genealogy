@@ -7279,7 +7279,7 @@
    },
    "mul": {
     "language": "mul",
-    "value": "孝康章皇后"
+    "value": "Xiaokangzhang"
    },
    "nb": {
     "language": "nb",
@@ -7330,8 +7330,8 @@
     "value": "孝康章皇后"
    }
   },
-  "lastrevid": 2566982225,
-  "modified": "2026-11-09T07:28:34Z",
+  "lastrevid": 2585283843,
+  "modified": "2026-12-21T12:35:23Z",
   "ns": 0,
   "pageid": 985682,
   "sitelinks": {
@@ -13127,7 +13127,7 @@
    },
    "mul": {
     "language": "mul",
-    "value": "孝淑睿皇后"
+    "value": "Xiaoshurui"
    },
    "nl": {
     "language": "nl",
@@ -13198,8 +13198,8 @@
     "value": "孝淑睿皇后"
    }
   },
-  "lastrevid": 2562692310,
-  "modified": "2026-10-30T19:42:49Z",
+  "lastrevid": 2585283829,
+  "modified": "2026-12-21T12:35:13Z",
   "ns": 0,
   "pageid": 993548,
   "sitelinks": {
@@ -15422,21 +15422,6 @@
    ],
    "P2600": [
     {
-     "id": "Q104637503$3A171E4A-7FB1-4723-AA16-B00EB095DA9C",
-     "mainsnak": {
-      "datatype": "external-id",
-      "datavalue": {
-       "type": "string",
-       "value": "6000000006101348460"
-      },
-      "hash": "1d19df0fc87921d778c6f3e6c7d911ae75a96cfd",
-      "property": "P2600",
-      "snaktype": "value"
-     },
-     "rank": "normal",
-     "type": "statement"
-    },
-    {
      "id": "Q104637503$647840F1-9067-4556-8C1D-17B7FD95A3DF",
      "mainsnak": {
       "datatype": "external-id",
@@ -15593,8 +15578,8 @@
     "value": "Aemilius Agrippa"
    }
   },
-  "lastrevid": 2546580447,
-  "modified": "2026-09-16T08:37:10Z",
+  "lastrevid": 2585225213,
+  "modified": "2026-12-21T05:26:46Z",
   "ns": 0,
   "pageid": 100083217,
   "sitelinks": {},
@@ -44843,6 +44828,145 @@
      "type": "statement"
     }
    ],
+   "P6379": [
+    {
+     "id": "Q115100639$BB08F92E-BD5E-4DBC-8E09-9E1E99569968",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q1820897",
+        "numeric-id": 1820897
+       }
+      },
+      "hash": "bae1a38b988f0f31170970ee3f71d399a59dc0b4",
+      "property": "P6379",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "c74b4b22d084b6758958bb7ad482ae6f4f8cf274",
+       "snaks": {
+        "P1476": [
+         {
+          "datatype": "monolingualtext",
+          "datavalue": {
+           "type": "monolingualtext",
+           "value": {
+            "language": "nl",
+            "text": "The Persian lustre vase in the Imperial Hermitage at St. Petersburg and some fragments of lustre vases found nea"
+           }
+          },
+          "hash": "7ecb729cee03a2fff9ef30c00170b9d7c82cab1d",
+          "property": "P1476",
+          "snaktype": "value"
+         }
+        ],
+        "P1810": [
+         {
+          "datatype": "string",
+          "datavalue": {
+           "type": "string",
+           "value": "Martin, F. R."
+          },
+          "hash": "a20dbcb46961f50956e113284deda4e15d060207",
+          "property": "P1810",
+          "snaktype": "value"
+         }
+        ],
+        "P217": [
+         {
+          "datatype": "string",
+          "datavalue": {
+           "type": "string",
+           "value": "WH6057"
+          },
+          "hash": "0df4d9527c8bab34e4160d2f76d1175ef2334fe7",
+          "property": "P217",
+          "snaktype": "value"
+         }
+        ],
+        "P248": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q131746942",
+            "numeric-id": 131746942
+           }
+          },
+          "hash": "9b9a7c5bdd7dc34e1423833409f4647084d0fae2",
+          "property": "P248",
+          "snaktype": "value"
+         }
+        ],
+        "P3865": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q571",
+            "numeric-id": 571
+           }
+          },
+          "hash": "d9d56f12485e62b9e21cc343f11b143c277213dd",
+          "property": "P3865",
+          "snaktype": "value"
+         }
+        ],
+        "P813": [
+         {
+          "datatype": "time",
+          "datavalue": {
+           "type": "time",
+           "value": {
+            "after": 0,
+            "before": 0,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+            "precision": 11,
+            "time": "+2026-12-21T00:00:00Z",
+            "timezone": 0
+           }
+          },
+          "hash": "e9519a3710af3e1dbe365fdd128b0de81eabf1ff",
+          "property": "P813",
+          "snaktype": "value"
+         }
+        ],
+        "P854": [
+         {
+          "datatype": "url",
+          "datavalue": {
+           "type": "string",
+           "value": "http://hdl.handle.net/11259/collection.94700"
+          },
+          "hash": "f833ace865febaa77ded2e81e4548cfe6115fbc3",
+          "property": "P854",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P248",
+        "P854",
+        "P1476",
+        "P3865",
+        "P217",
+        "P1810",
+        "P813"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
    "P648": [
     {
      "id": "Q115100639$F7CE1328-F358-4B5C-A352-DB9E88A9047F",
@@ -45501,8 +45625,8 @@
     "value": "弗雷德里克·罗伯特·马丁"
    }
   },
-  "lastrevid": 2574471458,
-  "modified": "2026-11-24T14:21:59Z",
+  "lastrevid": 2585219071,
+  "modified": "2026-12-21T03:39:16Z",
   "ns": 0,
   "pageid": 109744997,
   "sitelinks": {
@@ -50189,6 +50313,651 @@
   "pageid": 110860536,
   "sitelinks": {},
   "title": "Q116150015",
+  "type": "item"
+ },
+ "Q116177407": {
+  "aliases": {},
+  "claims": {
+   "P1819": [
+    {
+     "id": "Q116177407$09231D0D-0E15-46AF-B6BF-BAB6A83202B0",
+     "mainsnak": {
+      "datatype": "external-id",
+      "datavalue": {
+       "type": "string",
+       "value": "I00573415"
+      },
+      "hash": "20a1d12c7799ac42e0fdd2148d240382c9b94860",
+      "property": "P1819",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "type": "statement"
+    }
+   ],
+   "P21": [
+    {
+     "id": "Q116177407$AFA4E2E3-E9A8-4E5A-88CB-3B3C3B423696",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q6581072",
+        "numeric-id": 6581072
+       }
+      },
+      "hash": "5760796ff6ebc63aae12cdcbf509b07ebf0bd201",
+      "property": "P21",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "type": "statement"
+    }
+   ],
+   "P22": [
+    {
+     "id": "Q116177407$53a32032-3a43-4dfb-9242-2edf61fec858",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q116177408",
+        "numeric-id": 116177408
+       }
+      },
+      "hash": "dc9ac00ba2c12303f78392834d02d6de5eab110d",
+      "property": "P22",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "56296c22fda8ff0509f71ed7cc067bcbe11856ac",
+       "snaks": {
+        "P248": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q19847326",
+            "numeric-id": 19847326
+           }
+          },
+          "hash": "18a7eccf050ab7390888344c498336e62366cbdb",
+          "property": "P248",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P248"
+       ]
+      }
+     ],
+     "type": "statement"
+    },
+    {
+     "id": "Q116177407$F86D880D-DD1B-4EDF-9F3B-63D50CFB2152",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q141628365",
+        "numeric-id": 141628365
+       }
+      },
+      "hash": "0b552aff95d1d8df8a6cc471878827e689d0080e",
+      "property": "P22",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "type": "statement"
+    }
+   ],
+   "P25": [
+    {
+     "id": "Q116177407$5b19c7bc-c210-489d-8a39-a2813f293096",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q116177409",
+        "numeric-id": 116177409
+       }
+      },
+      "hash": "33ddf03b33142ca95b8bae4f06f3fa40f9906a53",
+      "property": "P25",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "56296c22fda8ff0509f71ed7cc067bcbe11856ac",
+       "snaks": {
+        "P248": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q19847326",
+            "numeric-id": 19847326
+           }
+          },
+          "hash": "18a7eccf050ab7390888344c498336e62366cbdb",
+          "property": "P248",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P248"
+       ]
+      }
+     ],
+     "type": "statement"
+    },
+    {
+     "id": "Q116177407$18FA5734-89AF-4440-A6F5-EB76816148F0",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q141632472",
+        "numeric-id": 141632472
+       }
+      },
+      "hash": "faa2c1a5b42b5dc612ae4f0bca644d545b72aa77",
+      "property": "P25",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "18708b78ac561a2359b348bd241de0e55acbd611",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000003949863649"
+          },
+          "hash": "7758ddfa06b04d5c7179003c79b14b661017707e",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
+   "P26": [
+    {
+     "id": "Q116177407$397AE4DA-7720-4C51-9411-7E3EB594B1BA",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q116177405",
+        "numeric-id": 116177405
+       }
+      },
+      "hash": "162103f6253b8dd3c765a8e16afe5b0586d1eb93",
+      "property": "P26",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "a3ef3daed780d79a979175d79b86641c9b2bff1f",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000000700886383"
+          },
+          "hash": "3115a7e99e41562e569b87ae6853165142ec8300",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
+   "P2600": [
+    {
+     "id": "Q116177407$EE6B88B4-6F28-4066-8DC6-68A3536534F3",
+     "mainsnak": {
+      "datatype": "external-id",
+      "datavalue": {
+       "type": "string",
+       "value": "6000000000700886383"
+      },
+      "hash": "3115a7e99e41562e569b87ae6853165142ec8300",
+      "property": "P2600",
+      "snaktype": "value"
+     },
+     "qualifiers": {
+      "P1810": [
+       {
+        "datatype": "string",
+        "datavalue": {
+         "type": "string",
+         "value": "Agnes de Say"
+        },
+        "hash": "978f38b6dcc67bcc02f7682cbd470ea158a82390",
+        "property": "P1810",
+        "snaktype": "value"
+       }
+      ]
+     },
+     "qualifiers-order": [
+      "P1810"
+     ],
+     "rank": "normal",
+     "type": "statement"
+    }
+   ],
+   "P2949": [
+    {
+     "id": "Q116177407$26D518AC-9E8D-414B-990E-87C257224224",
+     "mainsnak": {
+      "datatype": "external-id",
+      "datavalue": {
+       "type": "string",
+       "value": "Saye-37"
+      },
+      "hash": "8cdd5095c5c02196883e1bf26842016789182986",
+      "property": "P2949",
+      "snaktype": "value"
+     },
+     "qualifiers": {
+      "P1810": [
+       {
+        "datatype": "string",
+        "datavalue": {
+         "type": "string",
+         "value": "Agnes du Hommet (Saye) aka de Say (est. 1112 - aft. 1160)"
+        },
+        "hash": "98b5fdf63c2d2939da46b41cebe3f08f1d2c37d2",
+        "property": "P1810",
+        "snaktype": "value"
+       }
+      ]
+     },
+     "qualifiers-order": [
+      "P1810"
+     ],
+     "rank": "normal",
+     "type": "statement"
+    }
+   ],
+   "P31": [
+    {
+     "id": "Q116177407$6BBA24F5-790F-4768-ABD8-83A9A197DD28",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q5",
+        "numeric-id": 5
+       }
+      },
+      "hash": "ad7d38a03cdd40cdc373de0dc4e7b7fcbccb31d9",
+      "property": "P31",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "type": "statement"
+    }
+   ],
+   "P40": [
+    {
+     "id": "Q116177407$71d544aa-0717-4d0e-a44b-645d8878164d",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q75565590",
+        "numeric-id": 75565590
+       }
+      },
+      "hash": "b75ce0414c3702627bb3b885cbcfc6f9adb57065",
+      "property": "P40",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "56296c22fda8ff0509f71ed7cc067bcbe11856ac",
+       "snaks": {
+        "P248": [
+         {
+          "datatype": "wikibase-item",
+          "datavalue": {
+           "type": "wikibase-entityid",
+           "value": {
+            "entity-type": "item",
+            "id": "Q19847326",
+            "numeric-id": 19847326
+           }
+          },
+          "hash": "18a7eccf050ab7390888344c498336e62366cbdb",
+          "property": "P248",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P248"
+       ]
+      }
+     ],
+     "type": "statement"
+    },
+    {
+     "id": "Q116177407$61A6449F-BD12-40DB-BB3F-E349C824412D",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q76078646",
+        "numeric-id": 76078646
+       }
+      },
+      "hash": "7707e7d0b88032c512db0240681f0c9ee960a052",
+      "property": "P40",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "a3ef3daed780d79a979175d79b86641c9b2bff1f",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000000700886383"
+          },
+          "hash": "3115a7e99e41562e569b87ae6853165142ec8300",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600"
+       ]
+      }
+     ],
+     "type": "statement"
+    },
+    {
+     "id": "Q116177407$24E77C26-5841-4635-A249-13180BF77EEC",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q75565587",
+        "numeric-id": 75565587
+       }
+      },
+      "hash": "5bb93db7e6cc3d02733a47649e45d8aefe3ef29a",
+      "property": "P40",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "a3ef3daed780d79a979175d79b86641c9b2bff1f",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000000700886383"
+          },
+          "hash": "3115a7e99e41562e569b87ae6853165142ec8300",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
+   "P569": [
+    {
+     "id": "Q116177407$5B85C36A-48B2-4B70-867F-3847B730624C",
+     "mainsnak": {
+      "datatype": "time",
+      "datavalue": {
+       "type": "time",
+       "value": {
+        "after": 0,
+        "before": 0,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+        "precision": 9,
+        "time": "+1105-00-00T00:00:00Z",
+        "timezone": 0
+       }
+      },
+      "hash": "f0b26bffa44ad0fa9df8a472ddba41c0f871ada9",
+      "property": "P569",
+      "snaktype": "value"
+     },
+     "qualifiers": {
+      "P1480": [
+       {
+        "datatype": "wikibase-item",
+        "datavalue": {
+         "type": "wikibase-entityid",
+         "value": {
+          "entity-type": "item",
+          "id": "Q5727902",
+          "numeric-id": 5727902
+         }
+        },
+        "hash": "cb40f2027a88b8d23735681aaccba1069a574f54",
+        "property": "P1480",
+        "snaktype": "value"
+       }
+      ]
+     },
+     "qualifiers-order": [
+      "P1480"
+     ],
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "a3ef3daed780d79a979175d79b86641c9b2bff1f",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000000700886383"
+          },
+          "hash": "3115a7e99e41562e569b87ae6853165142ec8300",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
+   "P570": [
+    {
+     "id": "Q116177407$43F1D976-395D-42FB-AFF2-D175F97C9F25",
+     "mainsnak": {
+      "datatype": "time",
+      "datavalue": {
+       "type": "time",
+       "value": {
+        "after": 0,
+        "before": 0,
+        "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+        "precision": 9,
+        "time": "+1160-00-00T00:00:00Z",
+        "timezone": 0
+       }
+      },
+      "hash": "d44061ade9361dc12e52211edacd736b13ff04ee",
+      "property": "P570",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "a3ef3daed780d79a979175d79b86641c9b2bff1f",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000000700886383"
+          },
+          "hash": "3115a7e99e41562e569b87ae6853165142ec8300",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
+   "P735": [
+    {
+     "id": "Q116177407$FEC8F16D-96A3-4226-8AE4-9E103919A75E",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q394431",
+        "numeric-id": 394431
+       }
+      },
+      "hash": "a7b6300ff2ebd159867154cfe62243444999bd5d",
+      "property": "P735",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "type": "statement"
+    }
+   ],
+   "P7929": [
+    {
+     "id": "Q116177407$4C6F9EBD-97BB-4447-8A43-7644B9FD6D12",
+     "mainsnak": {
+      "datatype": "external-id",
+      "datavalue": {
+       "type": "string",
+       "value": "p=agnes;n=de say"
+      },
+      "hash": "91e3ba16ecb4c5a2ce33c8f44c09f18cf4fca44c",
+      "property": "P7929",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "type": "statement"
+    }
+   ]
+  },
+  "descriptions": {
+   "en": {
+    "language": "en",
+    "value": "circa 1105 - 1160 Le Hommet, St Lo, Normandy, France"
+   }
+  },
+  "id": "Q116177407",
+  "labels": {
+   "en": {
+    "language": "en",
+    "value": "Agnes de Say"
+   },
+   "ja": {
+    "language": "ja",
+    "value": "アグネス・デ・セイ"
+   },
+   "ko": {
+    "language": "ko",
+    "value": "악네스 데 사이"
+   },
+   "mul": {
+    "language": "mul",
+    "value": "Agnes de Say"
+   },
+   "zh": {
+    "language": "zh",
+    "value": "阿格尼丝·德·萨伊"
+   }
+  },
+  "lastrevid": 2585343715,
+  "modified": "2026-12-21T17:50:04Z",
+  "ns": 0,
+  "pageid": 110887069,
+  "sitelinks": {},
+  "title": "Q116177407",
   "type": "item"
  },
  "Q116208319": {
@@ -149213,6 +149982,40 @@
      "type": "statement"
     }
    ],
+   "P2949": [
+    {
+     "id": "Q141314031$B7FCBA40-2EFF-41E0-B895-9FA45D2CF575",
+     "mainsnak": {
+      "datatype": "external-id",
+      "datavalue": {
+       "type": "string",
+       "value": "Linnerius-1"
+      },
+      "hash": "83901178fbb47bef3303d642feb5ffd6468a720d",
+      "property": "P2949",
+      "snaktype": "value"
+     },
+     "qualifiers": {
+      "P1810": [
+       {
+        "datatype": "string",
+        "datavalue": {
+         "type": "string",
+         "value": "Jonas Petri Linnerius (est. 1588 - 12 Jan 1641)"
+        },
+        "hash": "1d5d2b002e8c8f246a35b1988b943e40934e83bf",
+        "property": "P1810",
+        "snaktype": "value"
+       }
+      ]
+     },
+     "qualifiers-order": [
+      "P1810"
+     ],
+     "rank": "normal",
+     "type": "statement"
+    }
+   ],
    "P31": [
     {
      "id": "Q141314031$563B5965-1A7E-4AB6-B4B1-5EBBF8EB7A96",
@@ -149637,8 +150440,8 @@
     "value": "乔纳斯·佩尔松"
    }
   },
-  "lastrevid": 2553097785,
-  "modified": "2026-10-04T16:05:55Z",
+  "lastrevid": 2585287776,
+  "modified": "2026-12-21T13:12:36Z",
   "ns": 0,
   "pageid": 134846224,
   "sitelinks": {},
@@ -309552,6 +310355,45 @@
         "P248",
         "P304"
        ]
+      },
+      {
+       "hash": "90e0016ae695ef2c9098e777d1d335e0e640ced5",
+       "snaks": {
+        "P1476": [
+         {
+          "datatype": "monolingualtext",
+          "datavalue": {
+           "type": "monolingualtext",
+           "value": {
+            "language": "sv",
+            "text": "Vartofta härads dombok 18 maj 1632"
+           }
+          },
+          "hash": "39ad527b4fa7e5aff23a9d3bc321bb28ef0f03a8",
+          "property": "P1476",
+          "snaktype": "value"
+         }
+        ],
+        "P1683": [
+         {
+          "datatype": "monolingualtext",
+          "datavalue": {
+           "type": "monolingualtext",
+           "value": {
+            "language": "sv",
+            "text": "Arvidus Petri Bechius dotter i Gudhem"
+           }
+          },
+          "hash": "e67d44c51ef3956d2255322e02b538cc72a6a9b1",
+          "property": "P1683",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P1476",
+        "P1683"
+       ]
       }
      ],
      "type": "statement"
@@ -309979,8 +310821,8 @@
     "value": "阿尔维杜斯·佩特里·贝基乌斯"
    }
   },
-  "lastrevid": 2582506036,
-  "modified": "2026-12-14T15:01:40Z",
+  "lastrevid": 2585369836,
+  "modified": "2026-12-21T19:11:37Z",
   "ns": 0,
   "pageid": 135097936,
   "sitelinks": {},
@@ -537910,15 +538752,15 @@
   "labels": {
    "en": {
     "language": "en",
-    "value": "Thietmar IV von der Niederlausitz"
+    "value": "Thietmar IV of Lower Lusatia"
    },
    "ja": {
     "language": "ja",
-    "value": "ティエトマル・ヴォン・デル・ニエデルラウシトズ"
+    "value": "下ルサティアのティートマール4世"
    },
    "ko": {
     "language": "ko",
-    "value": "티에트마르 본 데르 니에데라우시츠"
+    "value": "하부 루사티아의 티트마르 4세"
    },
    "mul": {
     "language": "mul",
@@ -537926,11 +538768,11 @@
    },
    "zh": {
     "language": "zh",
-    "value": "蒂埃特马尔·翁·德尔·尼埃德尔拉乌西特兹"
+    "value": "下卢萨蒂亚的蒂特马尔四世"
    }
   },
-  "lastrevid": 2555292409,
-  "modified": "2026-10-09T10:06:23Z",
+  "lastrevid": 2585219094,
+  "modified": "2026-12-21T03:39:57Z",
   "ns": 0,
   "pageid": 135199174,
   "sitelinks": {},
@@ -586772,15 +587614,15 @@
    },
    "mul": {
     "language": "mul",
-    "value": "孝長 藤原"
+    "value": "Fujiwara"
    },
    "zh": {
     "language": "zh",
     "value": "藤原孝長"
    }
   },
-  "lastrevid": 2556382162,
-  "modified": "2026-10-12T23:32:50Z",
+  "lastrevid": 2585272620,
+  "modified": "2026-12-21T11:45:00Z",
   "ns": 0,
   "pageid": 135211629,
   "sitelinks": {},
@@ -591138,21 +591980,25 @@
   },
   "id": "Q141636831",
   "labels": {
+   "en": {
+    "language": "en",
+    "value": "wife of Tōin Saneyo"
+   },
    "ja": {
     "language": "ja",
     "value": "実世室 徳大寺"
    },
    "mul": {
     "language": "mul",
-    "value": "実世室 徳大寺"
+    "value": "NN"
    },
    "zh": {
     "language": "zh",
     "value": "実世室 徳大寺"
    }
   },
-  "lastrevid": 2554768444,
-  "modified": "2026-10-07T23:47:59Z",
+  "lastrevid": 2585284549,
+  "modified": "2026-12-21T12:42:05Z",
   "ns": 0,
   "pageid": 135213105,
   "sitelinks": {},
@@ -592143,21 +592989,29 @@
   },
   "id": "Q141636975",
   "labels": {
+   "en": {
+    "language": "en",
+    "value": "Yehe Nara Ergani"
+   },
    "ja": {
     "language": "ja",
-    "value": "爾噶尼 葉赫納喇"
+    "value": "葉赫納喇爾噶尼"
+   },
+   "ko": {
+    "language": "ko",
+    "value": "엽혁납라이갈니"
    },
    "mul": {
     "language": "mul",
-    "value": "爾噶尼 葉赫納喇"
+    "value": "Yehe Nara Ergani"
    },
    "zh": {
     "language": "zh",
-    "value": "爾噶尼 葉赫納喇"
+    "value": "葉赫納喇爾噶尼"
    }
   },
-  "lastrevid": 2553124618,
-  "modified": "2026-10-04T17:26:45Z",
+  "lastrevid": 2585222458,
+  "modified": "2026-12-21T04:32:32Z",
   "ns": 0,
   "pageid": 135213247,
   "sitelinks": {},
@@ -596254,21 +597108,29 @@
   },
   "id": "Q141640607",
   "labels": {
+   "en": {
+    "language": "en",
+    "value": "Fujiwara no Tokiakira"
+   },
    "ja": {
     "language": "ja",
-    "value": "時明 藤原"
+    "value": "藤原時明"
+   },
+   "ko": {
+    "language": "ko",
+    "value": "등원시명"
    },
    "mul": {
     "language": "mul",
-    "value": "時明 藤原"
+    "value": "Fujiwara no Tokiakira"
    },
    "zh": {
     "language": "zh",
-    "value": "時明 藤原"
+    "value": "藤原時明"
    }
   },
-  "lastrevid": 2556382173,
-  "modified": "2026-10-12T23:32:54Z",
+  "lastrevid": 2585245588,
+  "modified": "2026-12-21T08:14:29Z",
   "ns": 0,
   "pageid": 135216765,
   "sitelinks": {},
@@ -603728,6 +604590,40 @@
      "type": "statement"
     }
    ],
+   "P2949": [
+    {
+     "id": "Q141653951$56121033-28F9-4DA1-83BE-BF0A4D1DEE57",
+     "mainsnak": {
+      "datatype": "external-id",
+      "datavalue": {
+       "type": "string",
+       "value": "Lilliegren-2"
+      },
+      "hash": "c98c9550e82fd2af0102abd7fc0c80db7227a28b",
+      "property": "P2949",
+      "snaktype": "value"
+     },
+     "qualifiers": {
+      "P1810": [
+       {
+        "datatype": "string",
+        "datavalue": {
+         "type": "string",
+         "value": "Helena Eleonora Lilliegren (16 Apr 1711 - 8 Sep 1775)"
+        },
+        "hash": "eea120dca48d16f7de0d10a729404fd1c2ee04c1",
+        "property": "P1810",
+        "snaktype": "value"
+       }
+      ]
+     },
+     "qualifiers-order": [
+      "P1810"
+     ],
+     "rank": "normal",
+     "type": "statement"
+    }
+   ],
    "P31": [
     {
      "id": "Q141653951$FE528FB0-F748-44E2-A353-FE1FCC3BB76E",
@@ -604149,8 +605045,8 @@
     "value": "海伦娜·埃莱奥诺拉·西蒙斯多特·利利埃格伦"
    }
   },
-  "lastrevid": 2554204701,
-  "modified": "2026-10-06T23:10:18Z",
+  "lastrevid": 2585287801,
+  "modified": "2026-12-21T13:12:46Z",
   "ns": 0,
   "pageid": 135229315,
   "sitelinks": {},
@@ -647317,6 +648213,70 @@
  "Q142386063": {
   "aliases": {},
   "claims": {
+   "P1038": [
+    {
+     "id": "Q142386063$f266c3a4-4d9d-7f11-adec-60713c0896ea",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142392385",
+        "numeric-id": 142392385
+       }
+      },
+      "hash": "2823ffd63ae1bcfc08cb45332b7a747e2b60d168",
+      "property": "P1038",
+      "snaktype": "value"
+     },
+     "qualifiers": {
+      "P1039": [
+       {
+        "datatype": "wikibase-item",
+        "datavalue": {
+         "type": "wikibase-entityid",
+         "value": {
+          "entity-type": "item",
+          "id": "Q3103421",
+          "numeric-id": 3103421
+         }
+        },
+        "hash": "d82e1de58af18a4e95c492eded03ba3816c509cd",
+        "property": "P1039",
+        "snaktype": "value"
+       }
+      ]
+     },
+     "qualifiers-order": [
+      "P1039"
+     ],
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "6973838b6345d2ca626b6919e6f7c68299b94589",
+       "snaks": {
+        "P2600": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "6000000124985059833"
+          },
+          "hash": "3031eebbf731ba3d1c8733af0d66387cf4f3584c",
+          "property": "P2600",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2600"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
    "P21": [
     {
      "id": "Q142386063$632C0C31-60E8-48C1-AF0E-2A90B38C802E",
@@ -647688,47 +648648,6 @@
       }
      ],
      "type": "statement"
-    },
-    {
-     "id": "Q142386063$103D58DC-7124-40CF-BC00-94037DE3641E",
-     "mainsnak": {
-      "datatype": "wikibase-item",
-      "datavalue": {
-       "type": "wikibase-entityid",
-       "value": {
-        "entity-type": "item",
-        "id": "Q142392382",
-        "numeric-id": 142392382
-       }
-      },
-      "hash": "1649bfc98f874a655746d35a94ac183df58f8726",
-      "property": "P26",
-      "snaktype": "value"
-     },
-     "rank": "normal",
-     "references": [
-      {
-       "hash": "6973838b6345d2ca626b6919e6f7c68299b94589",
-       "snaks": {
-        "P2600": [
-         {
-          "datatype": "external-id",
-          "datavalue": {
-           "type": "string",
-           "value": "6000000124985059833"
-          },
-          "hash": "3031eebbf731ba3d1c8733af0d66387cf4f3584c",
-          "property": "P2600",
-          "snaktype": "value"
-         }
-        ]
-       },
-       "snaks-order": [
-        "P2600"
-       ]
-      }
-     ],
-     "type": "statement"
     }
    ],
    "P2600": [
@@ -647878,132 +648797,9 @@
       }
      ],
      "type": "statement"
-    },
-    {
-     "id": "Q142386063$A0BD1B7F-C65F-4A10-810B-1A7BC7CA2262",
-     "mainsnak": {
-      "datatype": "wikibase-item",
-      "datavalue": {
-       "type": "wikibase-entityid",
-       "value": {
-        "entity-type": "item",
-        "id": "Q142392387",
-        "numeric-id": 142392387
-       }
-      },
-      "hash": "38472f4c96e92227d73142e487537ffe726b68fe",
-      "property": "P3373",
-      "snaktype": "value"
-     },
-     "rank": "normal",
-     "references": [
-      {
-       "hash": "6973838b6345d2ca626b6919e6f7c68299b94589",
-       "snaks": {
-        "P2600": [
-         {
-          "datatype": "external-id",
-          "datavalue": {
-           "type": "string",
-           "value": "6000000124985059833"
-          },
-          "hash": "3031eebbf731ba3d1c8733af0d66387cf4f3584c",
-          "property": "P2600",
-          "snaktype": "value"
-         }
-        ]
-       },
-       "snaks-order": [
-        "P2600"
-       ]
-      }
-     ],
-     "type": "statement"
     }
    ],
    "P40": [
-    {
-     "id": "Q142386063$73D087C7-5A0B-40BF-AC40-2C7632B6EEFA",
-     "mainsnak": {
-      "datatype": "wikibase-item",
-      "datavalue": {
-       "type": "wikibase-entityid",
-       "value": {
-        "entity-type": "item",
-        "id": "Q142094657",
-        "numeric-id": 142094657
-       }
-      },
-      "hash": "857673719e85d45bff11e73b7ccd902368cc7335",
-      "property": "P40",
-      "snaktype": "value"
-     },
-     "rank": "normal",
-     "references": [
-      {
-       "hash": "f36e5dd4ca6a20eeac4ea10e5f2b3c6d41f64ffc",
-       "snaks": {
-        "P2600": [
-         {
-          "datatype": "external-id",
-          "datavalue": {
-           "type": "string",
-           "value": "6000000124984115974"
-          },
-          "hash": "770881b4204485f8044add6ceb099ea06d5df105",
-          "property": "P2600",
-          "snaktype": "value"
-         }
-        ]
-       },
-       "snaks-order": [
-        "P2600"
-       ]
-      }
-     ],
-     "type": "statement"
-    },
-    {
-     "id": "Q142386063$CFB3C93F-809C-4A44-A303-7A5DD43ED68A",
-     "mainsnak": {
-      "datatype": "wikibase-item",
-      "datavalue": {
-       "type": "wikibase-entityid",
-       "value": {
-        "entity-type": "item",
-        "id": "Q142392381",
-        "numeric-id": 142392381
-       }
-      },
-      "hash": "65ac66d5c4b6a4680302b7b8a18d78091643046b",
-      "property": "P40",
-      "snaktype": "value"
-     },
-     "rank": "normal",
-     "references": [
-      {
-       "hash": "c06b69526ac4f14cd86c5483840efc07c694835b",
-       "snaks": {
-        "P2600": [
-         {
-          "datatype": "external-id",
-          "datavalue": {
-           "type": "string",
-           "value": "6000000135523424997"
-          },
-          "hash": "407d0f69109f5e0c439adb03b118721d49baefba",
-          "property": "P2600",
-          "snaktype": "value"
-         }
-        ]
-       },
-       "snaks-order": [
-        "P2600"
-       ]
-      }
-     ],
-     "type": "statement"
-    },
     {
      "id": "Q142386063$10F171D4-0FC7-4F82-9912-3E30EF1D4C29",
      "mainsnak": {
@@ -648084,7 +648880,7 @@
      "rank": "normal",
      "references": [
       {
-       "hash": "6973838b6345d2ca626b6919e6f7c68299b94589",
+       "hash": "b1c7400505b57ba1f96fd197ff78c183a272d060",
        "snaks": {
         "P2600": [
          {
@@ -648097,10 +648893,23 @@
           "property": "P2600",
           "snaktype": "value"
          }
+        ],
+        "P2889": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "PJ9Y-PMZ"
+          },
+          "hash": "6a8711198473383cbb3e83a41d371810286723c8",
+          "property": "P2889",
+          "snaktype": "value"
+         }
         ]
        },
        "snaks-order": [
-        "P2600"
+        "P2600",
+        "P2889"
        ]
       }
      ],
@@ -648155,26 +648964,6 @@
        "snaks-order": [
         "P2600",
         "P2889"
-       ]
-      },
-      {
-       "hash": "6973838b6345d2ca626b6919e6f7c68299b94589",
-       "snaks": {
-        "P2600": [
-         {
-          "datatype": "external-id",
-          "datavalue": {
-           "type": "string",
-           "value": "6000000124985059833"
-          },
-          "hash": "3031eebbf731ba3d1c8733af0d66387cf4f3584c",
-          "property": "P2600",
-          "snaktype": "value"
-         }
-        ]
-       },
-       "snaks-order": [
-        "P2600"
        ]
       }
      ],
@@ -648326,8 +649115,8 @@
     "value": "珍妮特·路易丝·科温塞尔"
    }
   },
-  "lastrevid": 2583260752,
-  "modified": "2026-12-16T01:53:31Z",
+  "lastrevid": 2585268257,
+  "modified": "2026-12-21T11:25:48Z",
   "ns": 0,
   "pageid": 136020389,
   "sitelinks": {},
@@ -648376,6 +649165,28 @@
       "P1039"
      ],
      "rank": "normal",
+     "references": [
+      {
+       "hash": "b8e79305ef190cdd2415a30ac381873a52febfb9",
+       "snaks": {
+        "P2889": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "PJGK-3P9"
+          },
+          "hash": "b929ba68edc56afdeca6951558daedca28788bfa",
+          "property": "P2889",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2889"
+       ]
+      }
+     ],
      "type": "statement"
     },
     {
@@ -648546,9 +649357,9 @@
       "datatype": "external-id",
       "datavalue": {
        "type": "string",
-       "value": "PJGK-CWD"
+       "value": "PJGK-3P9"
       },
-      "hash": "e6f95c1d21ef9a2d7fbea52798ea990c06c61345",
+      "hash": "b929ba68edc56afdeca6951558daedca28788bfa",
       "property": "P2889",
       "snaktype": "value"
      },
@@ -648696,8 +649507,8 @@
     "value": "朱利安·道格拉斯·科温塞尔"
    }
   },
-  "lastrevid": 2581751659,
-  "modified": "2026-12-12T21:59:11Z",
+  "lastrevid": 2585223606,
+  "modified": "2026-12-21T04:51:37Z",
   "ns": 0,
   "pageid": 136026762,
   "sitelinks": {},
@@ -652304,6 +653115,131 @@
      "type": "statement"
     }
    ],
+   "P3373": [
+    {
+     "id": "Q142594111$1982BC31-FC69-40CC-9D8F-14BF022A082B",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142714009",
+        "numeric-id": 142714009
+       }
+      },
+      "hash": "b44ef28e23cddd90c9b9a97c01c00993c6775b81",
+      "property": "P3373",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "4052f16916a60f1ca27e83417968e865e6947610",
+       "snaks": {
+        "P2889": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "GVTH-W61"
+          },
+          "hash": "e01ae114c1507263aeefa7c8bcc74354c6173f35",
+          "property": "P2889",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2889"
+       ]
+      }
+     ],
+     "type": "statement"
+    },
+    {
+     "id": "Q142594111$8DD78051-457C-4B3D-9D14-B15E7DE6BB46",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142714038",
+        "numeric-id": 142714038
+       }
+      },
+      "hash": "0b247b124b434c8979b7d59f74b80aea3a9ee6ba",
+      "property": "P3373",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "c50db6d6c5d651dbcdd76c4b0180088b42db65e3",
+       "snaks": {
+        "P2889": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "L5Y7-YQB"
+          },
+          "hash": "a44e1c43f41be510bc34dd0b38e930c7bc35cafd",
+          "property": "P2889",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2889"
+       ]
+      }
+     ],
+     "type": "statement"
+    },
+    {
+     "id": "Q142594111$91CCD7EC-1488-4085-AE7B-54416AB91A4A",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142714064",
+        "numeric-id": 142714064
+       }
+      },
+      "hash": "641d278ab2beb14995b85e8efff92dd382642852",
+      "property": "P3373",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "10a602a495a508fdfe2eda3f05e6457ab72edcee",
+       "snaks": {
+        "P2889": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "G8LZ-LK1"
+          },
+          "hash": "d7dee8d9139a6679e8a36be200f5be48cf74c6b5",
+          "property": "P2889",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2889"
+       ]
+      }
+     ],
+     "type": "statement"
+    }
+   ],
    "P40": [
     {
      "id": "Q142594111$D99716ED-0EF3-4DFD-BEEC-F5F57E8A4BC3",
@@ -652711,8 +653647,8 @@
     "value": "弗雷德里克·泰勒"
    }
   },
-  "lastrevid": 2583428099,
-  "modified": "2026-12-16T08:59:26Z",
+  "lastrevid": 2585234720,
+  "modified": "2026-12-21T06:47:45Z",
   "ns": 0,
   "pageid": 136228134,
   "sitelinks": {},
@@ -654075,6 +655011,47 @@
       }
      ],
      "type": "statement"
+    },
+    {
+     "id": "Q142647039$8FEB6053-BB87-4CF9-B6D8-EBC4557826C4",
+     "mainsnak": {
+      "datatype": "wikibase-item",
+      "datavalue": {
+       "type": "wikibase-entityid",
+       "value": {
+        "entity-type": "item",
+        "id": "Q142844501",
+        "numeric-id": 142844501
+       }
+      },
+      "hash": "0deb5dcec28079d016f7472b8eaed00e34f0fd24",
+      "property": "P40",
+      "snaktype": "value"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "hash": "b9611e4e7b3baa2a89a1ff4388829fc29a3c2066",
+       "snaks": {
+        "P2889": [
+         {
+          "datatype": "external-id",
+          "datavalue": {
+           "type": "string",
+           "value": "GFV6-9JB"
+          },
+          "hash": "d6d6530a447bf00f587a3f0afb4ae5444a629f44",
+          "property": "P2889",
+          "snaktype": "value"
+         }
+        ]
+       },
+       "snaks-order": [
+        "P2889"
+       ]
+      }
+     ],
+     "type": "statement"
     }
    ],
    "P569": [
@@ -654225,8 +655202,8 @@
     "value": "玛格丽特·特纳"
    }
   },
-  "lastrevid": 2584875271,
-  "modified": "2026-12-19T20:45:38Z",
+  "lastrevid": 2585234921,
+  "modified": "2026-12-21T06:48:00Z",
   "ns": 0,
   "pageid": 136281020,
   "sitelinks": {},
@@ -737604,6 +738581,10 @@
     "language": "it",
     "value": "Giovanni Ducas (figlio di Michele II)"
    },
+   "mul": {
+    "language": "mul",
+    "value": "John Doukas"
+   },
    "nl": {
     "language": "nl",
     "value": "John Doukas"
@@ -737633,8 +738614,8 @@
     "value": "约翰·杜卡斯"
    }
   },
-  "lastrevid": 2581038517,
-  "modified": "2026-12-11T14:32:03Z",
+  "lastrevid": 2585156008,
+  "modified": "2026-12-20T18:27:27Z",
   "ns": 0,
   "pageid": 23102121,
   "sitelinks": {
@@ -738433,6 +739414,10 @@
     "language": "it",
     "value": "Jacques d'Armagnac"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Jacques d'Armagnac"
+   },
    "nl": {
     "language": "nl",
     "value": "Jacques d'Armagnac"
@@ -738454,8 +739439,8 @@
     "value": "Жак д'Арманьяк"
    }
   },
-  "lastrevid": 2557681718,
-  "modified": "2026-10-16T14:49:32Z",
+  "lastrevid": 2585156857,
+  "modified": "2026-12-20T18:36:07Z",
   "ns": 0,
   "pageid": 23141175,
   "sitelinks": {},
@@ -741925,6 +742910,10 @@
     "language": "la",
     "value": "Ericus I Sanguinea Securis"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Erik Haraldsson"
+   },
    "nb": {
     "language": "nb",
     "value": "Eirik Blodøks"
@@ -742022,8 +743011,8 @@
     "value": "血斧王埃里克"
    }
   },
-  "lastrevid": 2581205155,
-  "modified": "2026-12-11T21:51:27Z",
+  "lastrevid": 2585158120,
+  "modified": "2026-12-20T18:48:17Z",
   "ns": 0,
   "pageid": 209217,
   "sitelinks": {
@@ -744600,6 +745589,10 @@
     "language": "ja",
     "value": "ベルンハルト1世 (ザクセン公)"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Bernard I"
+   },
    "nb": {
     "language": "nb",
     "value": "Bernhard I av Sachsen"
@@ -744645,8 +745638,8 @@
     "value": "伯恩哈德一世"
    }
   },
-  "lastrevid": 2564028862,
-  "modified": "2026-11-02T20:38:26Z",
+  "lastrevid": 2585158657,
+  "modified": "2026-12-20T18:52:05Z",
   "ns": 0,
   "pageid": 215586,
   "sitelinks": {
@@ -747038,6 +748031,14 @@
     "language": "ja",
     "value": "エッツォ"
    },
+   "ko": {
+    "language": "ko",
+    "value": "에조"
+   },
+   "mul": {
+    "language": "mul",
+    "value": "Ezzo"
+   },
    "nb": {
     "language": "nb",
     "value": "Ezzo"
@@ -747087,8 +748088,8 @@
     "value": "埃佐"
    }
   },
-  "lastrevid": 2583513981,
-  "modified": "2026-12-16T12:23:55Z",
+  "lastrevid": 2585159849,
+  "modified": "2026-12-20T19:04:16Z",
   "ns": 0,
   "pageid": 217468,
   "sitelinks": {
@@ -748487,6 +749488,10 @@
     "language": "is",
     "value": "Carl Adam Wachtmeister"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Carl Adam Wachtmeister"
+   },
    "nb": {
     "language": "nb",
     "value": "Carl Adam Wachtmeister"
@@ -748536,8 +749541,8 @@
     "value": "Carl Adam Wachtmeister"
    }
   },
-  "lastrevid": 2573887668,
-  "modified": "2026-11-23T00:07:18Z",
+  "lastrevid": 2585160742,
+  "modified": "2026-12-20T19:13:04Z",
   "ns": 0,
   "pageid": 24322385,
   "sitelinks": {
@@ -755096,6 +756101,10 @@
     "language": "la",
     "value": "Adela Campaniensis"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Adèle Champagne"
+   },
    "nb": {
     "language": "nb",
     "value": "Adele av Champagne"
@@ -755165,8 +756174,8 @@
     "value": "香檳的阿黛勒"
    }
   },
-  "lastrevid": 2561077092,
-  "modified": "2026-10-26T13:26:45Z",
+  "lastrevid": 2585162059,
+  "modified": "2026-12-20T19:25:38Z",
   "ns": 0,
   "pageid": 223466,
   "sitelinks": {
@@ -756080,6 +757089,10 @@
     "language": "fr",
     "value": "N.N. Sigtryggsdotter"
    },
+   "mul": {
+    "language": "mul",
+    "value": "N.N. Sigtryggsdotter"
+   },
    "nds": {
     "language": "nds",
     "value": "N.N. Sigtryggsdotter"
@@ -756093,8 +757106,8 @@
     "value": "N.N. Sigtryggsdotter"
    }
   },
-  "lastrevid": 2553088017,
-  "modified": "2026-10-04T15:34:10Z",
+  "lastrevid": 2585161818,
+  "modified": "2026-12-20T19:23:06Z",
   "ns": 0,
   "pageid": 25047229,
   "sitelinks": {},
@@ -758416,6 +759429,10 @@
     "language": "mk",
     "value": "Софи Ериксдатер"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Sophia of Denmark"
+   },
    "nb": {
     "language": "nb",
     "value": "Sofia Eriksdatter"
@@ -758449,8 +759466,8 @@
     "value": "Софія Данська"
    }
   },
-  "lastrevid": 2576395546,
-  "modified": "2026-11-30T17:50:15Z",
+  "lastrevid": 2585162602,
+  "modified": "2026-12-20T19:32:06Z",
   "ns": 0,
   "pageid": 2242420,
   "sitelinks": {
@@ -762587,6 +763604,10 @@
     "language": "mk",
     "value": "Евдокија Макремболитиса"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Eudokia Makrembolitissa"
+   },
    "nl": {
     "language": "nl",
     "value": "Eudokia Makrembolitissa"
@@ -762660,8 +763681,8 @@
     "value": "尤多西亞·馬克林伯利提薩"
    }
   },
-  "lastrevid": 2582277077,
-  "modified": "2026-12-14T04:26:15Z",
+  "lastrevid": 2585163942,
+  "modified": "2026-12-20T19:44:15Z",
   "ns": 0,
   "pageid": 226030,
   "sitelinks": {
@@ -766188,6 +767209,10 @@
     "language": "mk",
     "value": "Инјејерд Олофсдотер од Шведска"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Ingegerd Olofsdotter of Sweden"
+   },
    "nb": {
     "language": "nb",
     "value": "Ingegjerd Olofsdatter"
@@ -766253,8 +767278,8 @@
     "value": "因吉戈爾德"
    }
   },
-  "lastrevid": 2578839754,
-  "modified": "2026-12-07T11:13:11Z",
+  "lastrevid": 2585167466,
+  "modified": "2026-12-20T20:03:53Z",
   "ns": 0,
   "pageid": 2253126,
   "sitelinks": {
@@ -775665,6 +776690,10 @@
     "language": "ka",
     "value": "ფილიპა ლანკასტერი"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Philippa of Lancaster"
+   },
    "mwl": {
     "language": "mwl",
     "value": "Felipa de Lhencaster"
@@ -775750,8 +776779,8 @@
     "value": "菲利帕"
    }
   },
-  "lastrevid": 2584615915,
-  "modified": "2026-12-18T20:32:57Z",
+  "lastrevid": 2585170325,
+  "modified": "2026-12-20T20:16:03Z",
   "ns": 0,
   "pageid": 230349,
   "sitelinks": {
@@ -777515,6 +778544,10 @@
     "language": "ga",
     "value": "Rudolf Cronstedt"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Rudolf Cronstedt"
+   },
    "nl": {
     "language": "nl",
     "value": "Rudolf Cronstedt"
@@ -777544,8 +778577,8 @@
     "value": "Rudolf Cronstedt"
    }
   },
-  "lastrevid": 2560114604,
-  "modified": "2026-10-23T20:53:27Z",
+  "lastrevid": 2585172165,
+  "modified": "2026-12-20T20:27:26Z",
   "ns": 0,
   "pageid": 26041804,
   "sitelinks": {
@@ -778234,6 +779267,10 @@
     "language": "en",
     "value": "Catherine of Brzeg"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Catherine of Brzeg"
+   },
    "nl": {
     "language": "nl",
     "value": "Catherine of Brzeg"
@@ -778243,8 +779280,8 @@
     "value": "Katarzyna"
    }
   },
-  "lastrevid": 2543616667,
-  "modified": "2026-09-11T00:14:38Z",
+  "lastrevid": 2585174145,
+  "modified": "2026-12-20T20:40:01Z",
   "ns": 0,
   "pageid": 26278969,
   "sitelinks": {
@@ -778905,6 +779942,10 @@
     "language": "it",
     "value": "Torvald Toresson"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Torvald Toresson"
+   },
    "nb": {
     "language": "nb",
     "value": "Torvald Toresson"
@@ -778934,8 +779975,8 @@
     "value": "Torvald Toresson"
    }
   },
-  "lastrevid": 2576395518,
-  "modified": "2026-11-30T17:50:04Z",
+  "lastrevid": 2585176336,
+  "modified": "2026-12-20T20:52:46Z",
   "ns": 0,
   "pageid": 2361778,
   "sitelinks": {
@@ -780221,6 +781262,10 @@
     "language": "ja",
     "value": "エルマンガルド・ド・メーヌ"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Ermengarde van Maine"
+   },
    "nl": {
     "language": "nl",
     "value": "Ermengarde van Maine"
@@ -780262,8 +781307,8 @@
     "value": "埃芒加德，緬因女伯爵"
    }
   },
-  "lastrevid": 2551979249,
-  "modified": "2026-10-02T01:13:54Z",
+  "lastrevid": 2585179990,
+  "modified": "2026-12-20T21:17:39Z",
   "ns": 0,
   "pageid": 2419168,
   "sitelinks": {
@@ -785800,6 +786845,10 @@
     "language": "ja",
     "value": "ギヨーム1世 (ウー伯)"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Willem I van Eu"
+   },
    "nl": {
     "language": "nl",
     "value": "Willem I van Eu"
@@ -785821,8 +786870,8 @@
     "value": "Guillaume d'Eu"
    }
   },
-  "lastrevid": 2554103220,
-  "modified": "2026-10-06T19:09:49Z",
+  "lastrevid": 2585181456,
+  "modified": "2026-12-20T21:30:35Z",
   "ns": 0,
   "pageid": 2483141,
   "sitelinks": {
@@ -787968,6 +789017,10 @@
     "language": "lv",
     "value": "Rogvolods Vseslavičs"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Rogvolod Vseslavich"
+   },
    "nl": {
     "language": "nl",
     "value": "Rogvolod Vseslavich"
@@ -787985,8 +789038,8 @@
     "value": "Рогволод Всеславич"
    }
   },
-  "lastrevid": 2567716271,
-  "modified": "2026-11-10T22:03:59Z",
+  "lastrevid": 2585182666,
+  "modified": "2026-12-20T21:41:53Z",
   "ns": 0,
   "pageid": 2503180,
   "sitelinks": {
@@ -793259,6 +794312,10 @@
     "language": "ko",
     "value": "하랄 4세"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Harald IV of Norway"
+   },
    "nb": {
     "language": "nb",
     "value": "Harald Gille"
@@ -793316,8 +794373,8 @@
     "value": "哈拉爾四世"
    }
   },
-  "lastrevid": 2573918996,
-  "modified": "2026-11-23T03:36:28Z",
+  "lastrevid": 2585184130,
+  "modified": "2026-12-20T21:53:06Z",
   "ns": 0,
   "pageid": 252749,
   "sitelinks": {
@@ -796717,6 +797774,10 @@
     "language": "ja",
     "value": "フセスラフ・イジャスラヴィチ"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Vseslav Izyaslavich"
+   },
    "nl": {
     "language": "nl",
     "value": "Vseslav Izyaslavich"
@@ -796738,8 +797799,8 @@
     "value": "Всеслав Ізяславич"
    }
   },
-  "lastrevid": 2552096274,
-  "modified": "2026-10-02T09:05:47Z",
+  "lastrevid": 2585185402,
+  "modified": "2026-12-20T22:02:05Z",
   "ns": 0,
   "pageid": 2531944,
   "sitelinks": {
@@ -798332,6 +799393,10 @@
     "language": "ja",
     "value": "エルマンガルド・ダンジュー"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Ermengarde van Anjou"
+   },
    "nb": {
     "language": "nb",
     "value": "Ermengarde av Anjou"
@@ -798357,8 +799422,8 @@
     "value": "埃芒加德 (安茹)，勃艮第公爵夫人"
    }
   },
-  "lastrevid": 2554128014,
-  "modified": "2026-10-06T20:10:17Z",
+  "lastrevid": 2585186651,
+  "modified": "2026-12-20T22:12:06Z",
   "ns": 0,
   "pageid": 255351,
   "sitelinks": {
@@ -801192,6 +802257,10 @@
     "language": "ko",
     "value": "올라프 1세"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Olaf I of Denmark"
+   },
    "nb": {
     "language": "nb",
     "value": "Olav Hunger"
@@ -801261,8 +802330,8 @@
     "value": "奥拉夫一世"
    }
   },
-  "lastrevid": 2565439764,
-  "modified": "2026-11-06T15:10:51Z",
+  "lastrevid": 2585186872,
+  "modified": "2026-12-20T22:13:14Z",
   "ns": 0,
   "pageid": 258243,
   "sitelinks": {
@@ -805525,6 +806594,10 @@
     "language": "lmo",
     "value": "Bertrada de Laon"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Bertrada of Laon"
+   },
    "nb": {
     "language": "nb",
     "value": "Bertrada av Laon"
@@ -805590,8 +806663,8 @@
     "value": "貝特拉達"
    }
   },
-  "lastrevid": 2572190772,
-  "modified": "2026-11-19T18:21:24Z",
+  "lastrevid": 2585186937,
+  "modified": "2026-12-20T22:13:15Z",
   "ns": 0,
   "pageid": 258469,
   "sitelinks": {
@@ -813813,6 +814886,10 @@
     "language": "ka",
     "value": "მატილდა ჰოლშტაინელი"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Matilda of Holstein"
+   },
    "nb": {
     "language": "nb",
     "value": "Mechtild av Holstein"
@@ -813850,8 +814927,8 @@
     "value": "เม็ชทิลท์แห่งฮ็อลชไตน์"
    }
   },
-  "lastrevid": 2575001571,
-  "modified": "2026-11-26T02:37:41Z",
+  "lastrevid": 2585186994,
+  "modified": "2026-12-20T22:13:16Z",
   "ns": 0,
   "pageid": 277935,
   "sitelinks": {
@@ -820283,6 +821360,10 @@
     "language": "lt",
     "value": "Ferdinandas I"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Ferdinand I of León and Castile"
+   },
    "nan": {
     "language": "nan",
     "value": "Fernando 1-sè"
@@ -820380,8 +821461,8 @@
     "value": "斐迪南一世"
    }
   },
-  "lastrevid": 2579584697,
-  "modified": "2026-12-08T23:21:28Z",
+  "lastrevid": 2585187053,
+  "modified": "2026-12-20T22:13:18Z",
   "ns": 0,
   "pageid": 286434,
   "sitelinks": {
@@ -829758,6 +830839,10 @@
     "language": "ja",
     "value": "近衛家久"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Konoe Iehisa"
+   },
    "nl": {
     "language": "nl",
     "value": "Konoe Iehisa"
@@ -829779,8 +830864,8 @@
     "value": "近衛家久"
    }
   },
-  "lastrevid": 2553865257,
-  "modified": "2026-10-06T10:19:01Z",
+  "lastrevid": 2585187112,
+  "modified": "2026-12-20T22:13:19Z",
   "ns": 0,
   "pageid": 2937185,
   "sitelinks": {
@@ -833918,6 +835003,10 @@
     "language": "ms",
     "value": "Maharaja Ninkō"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Ninkō"
+   },
    "nan": {
     "language": "nan",
     "value": "Ninkô Thian-hông"
@@ -834027,8 +835116,8 @@
     "value": "仁孝天皇"
    }
   },
-  "lastrevid": 2577971540,
-  "modified": "2026-12-05T02:30:36Z",
+  "lastrevid": 2585191251,
+  "modified": "2026-12-20T22:31:08Z",
   "ns": 0,
   "pageid": 300454,
   "sitelinks": {
@@ -839833,6 +840922,10 @@
     "language": "lt",
     "value": "Alfonsas VII"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Alfonso VII of Castile"
+   },
    "nan": {
     "language": "nan",
     "value": "Alfonso 7-sè"
@@ -839930,8 +841023,8 @@
     "value": "阿方索七世"
    }
   },
-  "lastrevid": 2574935986,
-  "modified": "2026-11-25T21:03:11Z",
+  "lastrevid": 2585187275,
+  "modified": "2026-12-20T22:13:22Z",
   "ns": 0,
   "pageid": 300834,
   "sitelinks": {
@@ -843179,6 +844272,10 @@
     "language": "ms",
     "value": "Maharaja Go-Momozono"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Go-Momozono"
+   },
    "nan": {
     "language": "nan",
     "value": "Go-Momozono Thian-hông"
@@ -843276,8 +844373,8 @@
     "value": "後桃園天皇"
    }
   },
-  "lastrevid": 2577972855,
-  "modified": "2026-12-05T02:34:12Z",
+  "lastrevid": 2585187386,
+  "modified": "2026-12-20T22:13:24Z",
   "ns": 0,
   "pageid": 301970,
   "sitelinks": {
@@ -846010,6 +847107,10 @@
     "language": "lv",
     "value": "Kārlis VII"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Karl Sverkersson"
+   },
    "nb": {
     "language": "nb",
     "value": "Karl Sverkersson"
@@ -846079,8 +847180,8 @@
     "value": "卡爾七世"
    }
   },
-  "lastrevid": 2571828486,
-  "modified": "2026-11-19T04:31:45Z",
+  "lastrevid": 2585187485,
+  "modified": "2026-12-20T22:13:26Z",
   "ns": 0,
   "pageid": 302866,
   "sitelinks": {
@@ -856323,6 +857424,10 @@
     "language": "fr",
     "value": "Valéran Ier de Nassau"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Walram I of Nassau"
+   },
    "nl": {
     "language": "nl",
     "value": "Walram I van Nassau"
@@ -856340,8 +857445,8 @@
     "value": "Walram I, Coont o Nassau"
    }
   },
-  "lastrevid": 2553089386,
-  "modified": "2026-10-04T15:36:56Z",
+  "lastrevid": 2585187532,
+  "modified": "2026-12-20T22:13:26Z",
   "ns": 0,
   "pageid": 304504,
   "sitelinks": {
@@ -857630,6 +858735,10 @@
     "language": "lt",
     "value": "Hakonas Grjotgardsonas"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Håkon Grjotgardsson"
+   },
    "nb": {
     "language": "nb",
     "value": "Håkon Grjotgardsson Ladejarl"
@@ -857683,8 +858792,8 @@
     "value": "哈康·格里约特加尔松"
    }
   },
-  "lastrevid": 2569111756,
-  "modified": "2026-11-14T08:52:06Z",
+  "lastrevid": 2585187599,
+  "modified": "2026-12-20T22:13:28Z",
   "ns": 0,
   "pageid": 34643,
   "sitelinks": {
@@ -861924,6 +863033,10 @@
     "language": "ja",
     "value": "ハインリヒ2世 (ナッサウ伯)"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Henry II of Nassau"
+   },
    "nl": {
     "language": "nl",
     "value": "Hendrik II van Nassau"
@@ -861953,8 +863066,8 @@
     "value": "海因裏希二世"
    }
   },
-  "lastrevid": 2585088611,
-  "modified": "2026-12-20T12:46:46Z",
+  "lastrevid": 2585187702,
+  "modified": "2026-12-20T22:13:30Z",
   "ns": 0,
   "pageid": 304654,
   "sitelinks": {
@@ -865085,6 +866198,10 @@
     "language": "ja",
     "value": "ルイス"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Louis of Valois"
+   },
    "nl": {
     "language": "nl",
     "value": "Lodewijk van Valois"
@@ -865106,8 +866223,8 @@
     "value": "讓"
    }
   },
-  "lastrevid": 2553080125,
-  "modified": "2026-10-04T15:17:56Z",
+  "lastrevid": 2585187804,
+  "modified": "2026-12-20T22:13:31Z",
   "ns": 0,
   "pageid": 3114005,
   "sitelinks": {
@@ -865813,6 +866930,10 @@
     "language": "id",
     "value": "Wedem Arad"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Wedem Arad"
+   },
    "nan": {
     "language": "nan",
     "value": "Wedem Arad"
@@ -865850,8 +866971,8 @@
     "value": "韋德姆·阿拉德"
    }
   },
-  "lastrevid": 2582581761,
-  "modified": "2026-12-14T18:49:22Z",
+  "lastrevid": 2585187846,
+  "modified": "2026-12-20T22:13:32Z",
   "ns": 0,
   "pageid": 315335,
   "sitelinks": {
@@ -869539,6 +870660,10 @@
     "language": "mk",
     "value": "Ришар I"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Richard I of Normandy"
+   },
    "nb": {
     "language": "nb",
     "value": "Rikard I av Normandie"
@@ -869624,8 +870749,8 @@
     "value": "理查一世，諾曼底公爵"
    }
   },
-  "lastrevid": 2553930395,
-  "modified": "2026-10-06T12:54:02Z",
+  "lastrevid": 2585187904,
+  "modified": "2026-12-20T22:13:33Z",
   "ns": 0,
   "pageid": 319506,
   "sitelinks": {
@@ -874113,6 +875238,10 @@
     "language": "ms",
     "value": "Sunjong dari Korea"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Sunjong of the Korean Empire"
+   },
    "my": {
     "language": "my",
     "value": "ဆုန်းဂျွံ"
@@ -874210,8 +875339,8 @@
     "value": "朝鮮純宗"
    }
   },
-  "lastrevid": 2550553239,
-  "modified": "2026-09-28T16:29:25Z",
+  "lastrevid": 2585187952,
+  "modified": "2026-12-20T22:13:35Z",
   "ns": 0,
   "pageid": 320213,
   "sitelinks": {
@@ -879435,6 +880564,10 @@
     "language": "ms",
     "value": "Maharaja Daoguang"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Dàoguāng"
+   },
    "nan": {
     "language": "nan",
     "value": "Tō-kong Hông-tè"
@@ -879560,8 +880693,8 @@
     "value": "道光帝"
    }
   },
-  "lastrevid": 2568285481,
-  "modified": "2026-11-12T12:49:42Z",
+  "lastrevid": 2585191211,
+  "modified": "2026-12-20T22:30:58Z",
   "ns": 0,
   "pageid": 320444,
   "sitelinks": {
@@ -893993,6 +895126,10 @@
     "language": "mk",
     "value": "Такшон"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Taksony of Hungary"
+   },
    "nl": {
     "language": "nl",
     "value": "Taksony"
@@ -894054,8 +895191,8 @@
     "value": "匈牙利的塔克斯尼"
    }
   },
-  "lastrevid": 2553826414,
-  "modified": "2026-10-06T08:26:01Z",
+  "lastrevid": 2585188096,
+  "modified": "2026-12-20T22:13:38Z",
   "ns": 0,
   "pageid": 332771,
   "sitelinks": {
@@ -896376,6 +897513,10 @@
     "language": "ja",
     "value": "アデル・ド・フランドル"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Adela of Flanders"
+   },
    "nb": {
     "language": "nb",
     "value": "Adele av Flandern"
@@ -896441,8 +897582,8 @@
     "value": "佛蘭德的阿黛勒"
    }
   },
-  "lastrevid": 2583750362,
-  "modified": "2026-12-16T22:52:50Z",
+  "lastrevid": 2585188125,
+  "modified": "2026-12-20T22:13:39Z",
   "ns": 0,
   "pageid": 337751,
   "sitelinks": {
@@ -897348,6 +898489,10 @@
     "language": "mk",
     "value": "Мојсеј (комитопул)"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Moses"
+   },
    "nl": {
     "language": "nl",
     "value": "Moses"
@@ -897393,8 +898538,8 @@
     "value": "保加利亞的摩西"
    }
   },
-  "lastrevid": 2544765289,
-  "modified": "2026-09-12T22:50:24Z",
+  "lastrevid": 2585188155,
+  "modified": "2026-12-20T22:13:41Z",
   "ns": 0,
   "pageid": 3450903,
   "sitelinks": {
@@ -900152,6 +901297,10 @@
     "language": "ko",
     "value": "닐스 (덴마크)"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Niels"
+   },
    "nb": {
     "language": "nb",
     "value": "Nils av Danmark"
@@ -900221,8 +901370,8 @@
     "value": "尼尔斯"
    }
   },
-  "lastrevid": 2558182269,
-  "modified": "2026-10-18T00:46:02Z",
+  "lastrevid": 2585188185,
+  "modified": "2026-12-20T22:13:42Z",
   "ns": 0,
   "pageid": 347393,
   "sitelinks": {
@@ -903203,6 +904352,10 @@
     "language": "ko",
     "value": "에리크 10세"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Eric X of Sweden"
+   },
    "nb": {
     "language": "nb",
     "value": "Erik Knutsson"
@@ -903264,8 +904417,8 @@
     "value": "埃里克·克努特松"
    }
   },
-  "lastrevid": 2557870995,
-  "modified": "2026-10-17T05:09:33Z",
+  "lastrevid": 2585188220,
+  "modified": "2026-12-20T22:13:43Z",
   "ns": 0,
   "pageid": 347695,
   "sitelinks": {
@@ -906240,6 +907393,10 @@
     "language": "mt",
     "value": "Federico Gonzaga"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Federico Gonzaga"
+   },
    "nb": {
     "language": "nb",
     "value": "Federico Gonzaga"
@@ -906321,8 +907478,8 @@
     "value": "Federico Gonzaga"
    }
   },
-  "lastrevid": 2544765348,
-  "modified": "2026-09-12T22:50:31Z",
+  "lastrevid": 2585188239,
+  "modified": "2026-12-20T22:13:45Z",
   "ns": 0,
   "pageid": 3567078,
   "sitelinks": {
@@ -907648,6 +908805,10 @@
     "language": "it",
     "value": "Giovanni Tommaso Moncada"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Giovanni Tommaso Moncada"
+   },
    "nb": {
     "language": "nb",
     "value": "Giovanni Tommaso Moncada"
@@ -907665,8 +908826,8 @@
     "value": "Giovanni Tommaso Moncada"
    }
   },
-  "lastrevid": 2583580635,
-  "modified": "2026-12-16T15:35:14Z",
+  "lastrevid": 2585188256,
+  "modified": "2026-12-20T22:13:45Z",
   "ns": 0,
   "pageid": 3593020,
   "sitelinks": {
@@ -908251,6 +909412,10 @@
     "language": "mr",
     "value": "जियोव्हानी दे मेदिची"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Giovanni de' Medici"
+   },
    "nl": {
     "language": "nl",
     "value": "Giovanni de' Medici"
@@ -908268,8 +909433,8 @@
     "value": "Giovanni de' Medici"
    }
   },
-  "lastrevid": 2544765364,
-  "modified": "2026-09-12T22:50:36Z",
+  "lastrevid": 2585188281,
+  "modified": "2026-12-20T22:13:47Z",
   "ns": 0,
   "pageid": 3593260,
   "sitelinks": {
@@ -910394,6 +911559,10 @@
     "language": "ja",
     "value": "ボードゥアン1世"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Baldwin I, Margrave of Flanders"
+   },
    "nb": {
     "language": "nb",
     "value": "Balduin I av Flandern"
@@ -910455,8 +911624,8 @@
     "value": "「鐵臂」鮑德溫"
    }
   },
-  "lastrevid": 2553933534,
-  "modified": "2026-10-06T13:04:58Z",
+  "lastrevid": 2585188303,
+  "modified": "2026-12-20T22:13:48Z",
   "ns": 0,
   "pageid": 360028,
   "sitelinks": {
@@ -912903,6 +914072,10 @@
     "language": "mr",
     "value": "गो-त्सुचिमिकादो"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Go-Tsuchimikado"
+   },
    "nan": {
     "language": "nan",
     "value": "Go-Tutimikado Thian-hông"
@@ -912992,8 +914165,8 @@
     "value": "後土御門天皇"
    }
   },
-  "lastrevid": 2571377870,
-  "modified": "2026-11-18T09:14:19Z",
+  "lastrevid": 2585188337,
+  "modified": "2026-12-20T22:13:50Z",
   "ns": 0,
   "pageid": 362229,
   "sitelinks": {
@@ -916759,6 +917932,10 @@
     "language": "ja",
     "value": "アンドレイ・フセヴォロドヴィチ"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Andrei Vsevolodovich"
+   },
    "ru": {
     "language": "ru",
     "value": "Андрей Всеволодович"
@@ -916784,8 +917961,8 @@
     "value": "安德烈二世·弗謝沃洛多維奇"
    }
   },
-  "lastrevid": 2542575516,
-  "modified": "2026-09-09T06:27:52Z",
+  "lastrevid": 2585188363,
+  "modified": "2026-12-20T22:13:51Z",
   "ns": 0,
   "pageid": 3874584,
   "sitelinks": {
@@ -919299,6 +920476,10 @@
     "language": "mk",
     "value": "Константин VIII"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Konstantinos VIII"
+   },
    "nb": {
     "language": "nb",
     "value": "Konstantin VIII"
@@ -919376,8 +920557,8 @@
     "value": "君士坦丁八世"
    }
   },
-  "lastrevid": 2572771855,
-  "modified": "2026-11-20T18:13:17Z",
+  "lastrevid": 2585188386,
+  "modified": "2026-12-20T22:13:53Z",
   "ns": 0,
   "pageid": 43937,
   "sitelinks": {
@@ -923369,6 +924550,10 @@
     "language": "lzh",
     "value": "崔璵"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Cui Yu"
+   },
    "nl": {
     "language": "nl",
     "value": "Cui Yu"
@@ -923386,8 +924571,8 @@
     "value": "崔璵"
    }
   },
-  "lastrevid": 2552882425,
-  "modified": "2026-10-04T03:54:41Z",
+  "lastrevid": 2585188416,
+  "modified": "2026-12-20T22:13:54Z",
   "ns": 0,
   "pageid": 46589942,
   "sitelinks": {
@@ -923951,6 +925136,10 @@
     "language": "lzh",
     "value": "李亶"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Li Dan"
+   },
    "nl": {
     "language": "nl",
     "value": "Li Dan"
@@ -923968,8 +925157,8 @@
     "value": "李亶"
    }
   },
-  "lastrevid": 2552889264,
-  "modified": "2026-10-04T04:15:23Z",
+  "lastrevid": 2585188431,
+  "modified": "2026-12-20T22:13:55Z",
   "ns": 0,
   "pageid": 46590736,
   "sitelinks": {},
@@ -924369,6 +925558,10 @@
     "language": "lzh",
     "value": "崔雍"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Cui Yong"
+   },
    "nl": {
     "language": "nl",
     "value": "Cui Yong"
@@ -924386,8 +925579,8 @@
     "value": "崔雍"
    }
   },
-  "lastrevid": 2552961371,
-  "modified": "2026-10-04T08:06:47Z",
+  "lastrevid": 2585188449,
+  "modified": "2026-12-20T22:13:57Z",
   "ns": 0,
   "pageid": 46612521,
   "sitelinks": {},
@@ -924814,6 +926007,10 @@
     "language": "lzh",
     "value": "劉循"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Liu Xun"
+   },
    "nl": {
     "language": "nl",
     "value": "Liu Xun"
@@ -924831,8 +926028,8 @@
     "value": "劉循"
    }
   },
-  "lastrevid": 2553912572,
-  "modified": "2026-10-06T12:05:23Z",
+  "lastrevid": 2585188464,
+  "modified": "2026-12-20T22:13:57Z",
   "ns": 0,
   "pageid": 46615870,
   "sitelinks": {},
@@ -925259,6 +926456,10 @@
     "language": "lzh",
     "value": "劉玄象"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Liu Xuanxiang"
+   },
    "nl": {
     "language": "nl",
     "value": "Liu Xuanxiang"
@@ -925276,8 +926477,8 @@
     "value": "劉玄象"
    }
   },
-  "lastrevid": 2553912596,
-  "modified": "2026-10-06T12:05:28Z",
+  "lastrevid": 2585188484,
+  "modified": "2026-12-20T22:13:59Z",
   "ns": 0,
   "pageid": 46615934,
   "sitelinks": {},
@@ -925614,6 +926815,10 @@
     "language": "lzh",
     "value": "蕭益"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Xiao Yi"
+   },
    "nl": {
     "language": "nl",
     "value": "Xiao Yi"
@@ -925631,8 +926836,8 @@
     "value": "蕭益"
    }
   },
-  "lastrevid": 2552875682,
-  "modified": "2026-10-04T03:33:34Z",
+  "lastrevid": 2585188506,
+  "modified": "2026-12-20T22:14:00Z",
   "ns": 0,
   "pageid": 46618374,
   "sitelinks": {},
@@ -925979,9 +927184,21 @@
     "language": "en",
     "value": "Li Jie"
    },
+   "ja": {
+    "language": "ja",
+    "value": "李皆"
+   },
+   "ko": {
+    "language": "ko",
+    "value": "이개"
+   },
    "lzh": {
     "language": "lzh",
     "value": "李皆"
+   },
+   "mul": {
+    "language": "mul",
+    "value": "Li Jie"
    },
    "nl": {
     "language": "nl",
@@ -926000,8 +927217,8 @@
     "value": "李皆"
    }
   },
-  "lastrevid": 2552964762,
-  "modified": "2026-10-04T08:21:25Z",
+  "lastrevid": 2585190800,
+  "modified": "2026-12-20T22:27:39Z",
   "ns": 0,
   "pageid": 46627313,
   "sitelinks": {},
@@ -927170,6 +928387,10 @@
     "language": "lzh",
     "value": "李遂"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Li Sui"
+   },
    "nl": {
     "language": "nl",
     "value": "Li Sui"
@@ -927187,8 +928408,8 @@
     "value": "李遂"
    }
   },
-  "lastrevid": 2552873892,
-  "modified": "2026-10-04T03:29:12Z",
+  "lastrevid": 2585188548,
+  "modified": "2026-12-20T22:14:02Z",
   "ns": 0,
   "pageid": 46642308,
   "sitelinks": {},
@@ -928047,6 +929268,10 @@
     "language": "lzh",
     "value": "李昇"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Li Sheng"
+   },
    "nl": {
     "language": "nl",
     "value": "Li Sheng"
@@ -928064,8 +929289,8 @@
     "value": "李昇"
    }
   },
-  "lastrevid": 2552963068,
-  "modified": "2026-10-04T08:14:34Z",
+  "lastrevid": 2585189157,
+  "modified": "2026-12-20T22:17:54Z",
   "ns": 0,
   "pageid": 46651493,
   "sitelinks": {},
@@ -928589,6 +929814,10 @@
     "language": "lzh",
     "value": "崔杲之"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Cui Gaozhi"
+   },
    "nl": {
     "language": "nl",
     "value": "Cui Gaozhi"
@@ -928606,8 +929835,8 @@
     "value": "崔杲之"
    }
   },
-  "lastrevid": 2552883151,
-  "modified": "2026-10-04T03:56:43Z",
+  "lastrevid": 2585191233,
+  "modified": "2026-12-20T22:31:05Z",
   "ns": 0,
   "pageid": 46652879,
   "sitelinks": {},
@@ -929008,6 +930237,10 @@
     "language": "lzh",
     "value": "崔勃"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Cui Bo"
+   },
    "nl": {
     "language": "nl",
     "value": "Cui Bo"
@@ -929025,8 +930258,8 @@
     "value": "崔勃"
    }
   },
-  "lastrevid": 2552951792,
-  "modified": "2026-10-04T07:25:00Z",
+  "lastrevid": 2585192969,
+  "modified": "2026-12-20T22:44:42Z",
   "ns": 0,
   "pageid": 46663239,
   "sitelinks": {},
@@ -929427,6 +930660,10 @@
     "language": "lzh",
     "value": "崔顗"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Cui Yi"
+   },
    "nl": {
     "language": "nl",
     "value": "Cui Yi"
@@ -929444,8 +930681,8 @@
     "value": "崔顗"
    }
   },
-  "lastrevid": 2552953105,
-  "modified": "2026-10-04T07:27:50Z",
+  "lastrevid": 2585194601,
+  "modified": "2026-12-20T22:57:07Z",
   "ns": 0,
   "pageid": 46663494,
   "sitelinks": {},
@@ -929453,7 +930690,14 @@
   "type": "item"
  },
  "Q45495375": {
-  "aliases": {},
+  "aliases": {
+   "mul": [
+    {
+     "language": "mul",
+     "value": "Cui ?"
+    }
+   ]
+  },
   "claims": {
    "P21": [
     {
@@ -929836,19 +931080,31 @@
   "labels": {
    "ast": {
     "language": "ast",
-    "value": "Cui ?"
+    "value": "Cuī Biàn"
    },
    "en": {
     "language": "en",
-    "value": "Cui ?"
+    "value": "Cuī Biàn"
+   },
+   "ja": {
+    "language": "ja",
+    "value": "崔䪻"
+   },
+   "ko": {
+    "language": "ko",
+    "value": "최변"
    },
    "lzh": {
     "language": "lzh",
     "value": "崔䪻"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Cuī Biàn"
+   },
    "nl": {
     "language": "nl",
-    "value": "Cui ?"
+    "value": "Cuī Biàn"
    },
    "zh": {
     "language": "zh",
@@ -929863,8 +931119,8 @@
     "value": "崔䪻"
    }
   },
-  "lastrevid": 2552952799,
-  "modified": "2026-10-04T07:27:14Z",
+  "lastrevid": 2585208634,
+  "modified": "2026-12-21T00:54:40Z",
   "ns": 0,
   "pageid": 46663558,
   "sitelinks": {},
@@ -930880,6 +932136,10 @@
     "language": "lzh",
     "value": "韋慶本"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Wei Qingben"
+   },
    "nl": {
     "language": "nl",
     "value": "Wei Qingben"
@@ -930897,8 +932157,8 @@
     "value": "韋慶本"
    }
   },
-  "lastrevid": 2552880411,
-  "modified": "2026-10-04T03:49:18Z",
+  "lastrevid": 2585197872,
+  "modified": "2026-12-20T23:22:07Z",
   "ns": 0,
   "pageid": 46671592,
   "sitelinks": {},
@@ -931031,6 +932291,10 @@
     {
      "language": "ko",
      "value": "악셀 폰 페르센"
+    },
+    {
+     "language": "ko",
+     "value": "악셀 폰 페르센 2세"
     }
    ],
    "mul": [
@@ -933641,49 +934905,6 @@
       "snaktype": "value"
      },
      "rank": "normal",
-     "type": "statement"
-    }
-   ],
-   "P26": [
-    {
-     "id": "Q455071$2F16078D-466F-4173-B024-EE90BB7F8F7D",
-     "mainsnak": {
-      "datatype": "wikibase-item",
-      "datavalue": {
-       "type": "wikibase-entityid",
-       "value": {
-        "entity-type": "item",
-        "id": "Q47365",
-        "numeric-id": 47365
-       }
-      },
-      "hash": "66bc25a53e142478913d0bb4fa48d5b2fec8d528",
-      "property": "P26",
-      "snaktype": "value"
-     },
-     "rank": "normal",
-     "references": [
-      {
-       "hash": "a2cf5bfb0d6166b16b9b6d56f8a87f1a00016e89",
-       "snaks": {
-        "P2600": [
-         {
-          "datatype": "external-id",
-          "datavalue": {
-           "type": "string",
-           "value": "6000000001515418125"
-          },
-          "hash": "31d3bdf6e776f3f64f23c7d5f91558d10604c734",
-          "property": "P2600",
-          "snaktype": "value"
-         }
-        ]
-       },
-       "snaks-order": [
-        "P2600"
-       ]
-      }
-     ],
      "type": "statement"
     }
    ],
@@ -937360,6 +938581,10 @@
     "language": "ko",
     "value": "한스 악셀 폰 페르센"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Axel von Fersen the Younger"
+   },
    "nb": {
     "language": "nb",
     "value": "Axel von Fersen d.y."
@@ -937429,8 +938654,8 @@
     "value": "汉斯·阿克塞尔·冯·费尔森"
    }
   },
-  "lastrevid": 2577218240,
-  "modified": "2026-12-03T06:52:53Z",
+  "lastrevid": 2585198969,
+  "modified": "2026-12-20T23:32:08Z",
   "ns": 0,
   "pageid": 429322,
   "sitelinks": {
@@ -938071,6 +939296,10 @@
     "language": "lzh",
     "value": "杜志遠"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Du Zhiyuan"
+   },
    "nl": {
     "language": "nl",
     "value": "Du Zhiyuan"
@@ -938088,8 +939317,8 @@
     "value": "杜志遠"
    }
   },
-  "lastrevid": 2552950177,
-  "modified": "2026-10-04T07:21:23Z",
+  "lastrevid": 2585199885,
+  "modified": "2026-12-20T23:42:14Z",
   "ns": 0,
   "pageid": 46703695,
   "sitelinks": {},
@@ -938490,6 +939719,10 @@
     "language": "lzh",
     "value": "李騫"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Li Jian"
+   },
    "nl": {
     "language": "nl",
     "value": "Li Jian"
@@ -938507,8 +939740,8 @@
     "value": "李騫"
    }
   },
-  "lastrevid": 2552965146,
-  "modified": "2026-10-04T08:22:12Z",
+  "lastrevid": 2585199919,
+  "modified": "2026-12-20T23:42:15Z",
   "ns": 0,
   "pageid": 46715560,
   "sitelinks": {},
@@ -939162,6 +940395,10 @@
     "language": "lzh",
     "value": "愛新覺羅允禵"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Aixinjueluo Yunzhi"
+   },
    "nl": {
     "language": "nl",
     "value": "Aixinjueluo Yunzhi"
@@ -939179,8 +940416,8 @@
     "value": "愛新覺羅允禵"
    }
   },
-  "lastrevid": 2553046727,
-  "modified": "2026-10-04T13:31:49Z",
+  "lastrevid": 2585199965,
+  "modified": "2026-12-20T23:42:17Z",
   "ns": 0,
   "pageid": 46730538,
   "sitelinks": {},
@@ -939632,6 +940869,10 @@
     "language": "lzh",
     "value": "元延壽"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Yuan Yanshou"
+   },
    "nl": {
     "language": "nl",
     "value": "Yuan Yanshou"
@@ -939649,8 +940890,8 @@
     "value": "元延壽"
    }
   },
-  "lastrevid": 2552962714,
-  "modified": "2026-10-04T08:12:50Z",
+  "lastrevid": 2585200013,
+  "modified": "2026-12-20T23:42:18Z",
   "ns": 0,
   "pageid": 46740577,
   "sitelinks": {},
@@ -940299,6 +941540,10 @@
     "language": "lzh",
     "value": "殷令名"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Yin Lingming"
+   },
    "nl": {
     "language": "nl",
     "value": "Yin Lingming"
@@ -940320,8 +941565,8 @@
     "value": "殷令名"
    }
   },
-  "lastrevid": 2552949508,
-  "modified": "2026-10-04T07:19:57Z",
+  "lastrevid": 2585200059,
+  "modified": "2026-12-20T23:42:19Z",
   "ns": 0,
   "pageid": 46743716,
   "sitelinks": {},
@@ -940769,6 +942014,10 @@
     "language": "lzh",
     "value": "韋釴"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Wei Yi"
+   },
    "nl": {
     "language": "nl",
     "value": "Wei Yi"
@@ -940786,8 +942035,8 @@
     "value": "韋釴"
    }
   },
-  "lastrevid": 2552950907,
-  "modified": "2026-10-04T07:22:58Z",
+  "lastrevid": 2585200116,
+  "modified": "2026-12-20T23:42:20Z",
   "ns": 0,
   "pageid": 46777048,
   "sitelinks": {},
@@ -941175,6 +942424,10 @@
     "language": "lzh",
     "value": "薛彥偉"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Xue Yanwei"
+   },
    "nl": {
     "language": "nl",
     "value": "Xue Yanwei"
@@ -941192,8 +942445,8 @@
     "value": "薛彥偉"
    }
   },
-  "lastrevid": 2552877661,
-  "modified": "2026-10-04T03:42:04Z",
+  "lastrevid": 2585200201,
+  "modified": "2026-12-20T23:42:22Z",
   "ns": 0,
   "pageid": 46793041,
   "sitelinks": {},
@@ -941690,6 +942943,10 @@
     "language": "lzh",
     "value": "劉易從"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Liu Yicong"
+   },
    "nl": {
     "language": "nl",
     "value": "Liu Yicong"
@@ -941707,8 +942964,8 @@
     "value": "劉易從"
    }
   },
-  "lastrevid": 2552955795,
-  "modified": "2026-10-04T07:41:14Z",
+  "lastrevid": 2585200251,
+  "modified": "2026-12-20T23:42:23Z",
   "ns": 0,
   "pageid": 46839711,
   "sitelinks": {
@@ -944569,6 +945826,10 @@
     "language": "mk",
     "value": "Еуфемија од Шведска"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Euphemia of Sweden"
+   },
    "nb": {
     "language": "nb",
     "value": "Eufemia Eriksdotter"
@@ -944618,8 +945879,8 @@
     "value": "歐菲米亞·埃里克斯多塔"
    }
   },
-  "lastrevid": 2553762000,
-  "modified": "2026-10-06T04:26:27Z",
+  "lastrevid": 2585200300,
+  "modified": "2026-12-20T23:42:24Z",
   "ns": 0,
   "pageid": 437364,
   "sitelinks": {
@@ -945624,6 +946885,10 @@
     "language": "ja",
     "value": "リュシエンヌ・ド・ロシュフォール"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Lucienne of Rochefort"
+   },
    "nb": {
     "language": "nb",
     "value": "Lucienne av Rochefort"
@@ -945645,8 +946910,8 @@
     "value": "呂西安娜·德·羅什福爾"
    }
   },
-  "lastrevid": 2553994632,
-  "modified": "2026-10-06T15:31:59Z",
+  "lastrevid": 2585200387,
+  "modified": "2026-12-20T23:42:26Z",
   "ns": 0,
   "pageid": 440942,
   "sitelinks": {
@@ -947266,6 +948531,10 @@
     "language": "ja",
     "value": "オットー2世 (ハプスブルク伯)"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Otto II van Habsburg"
+   },
    "nb": {
     "language": "nb",
     "value": "Otto II av Habsburg"
@@ -947291,8 +948560,8 @@
     "value": "奧托二世"
    }
   },
-  "lastrevid": 2572757271,
-  "modified": "2026-11-20T17:32:58Z",
+  "lastrevid": 2585200430,
+  "modified": "2026-12-20T23:42:26Z",
   "ns": 0,
   "pageid": 441430,
   "sitelinks": {
@@ -949533,6 +950802,10 @@
     "language": "la",
     "value": "Rogerius Borsa"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Roger Borsa"
+   },
    "nb": {
     "language": "nb",
     "value": "Roger Borsa"
@@ -949578,8 +950851,8 @@
     "value": "羅傑·波薩"
    }
   },
-  "lastrevid": 2553997077,
-  "modified": "2026-10-06T15:38:31Z",
+  "lastrevid": 2585200485,
+  "modified": "2026-12-20T23:42:28Z",
   "ns": 0,
   "pageid": 442034,
   "sitelinks": {
@@ -950050,10 +951323,14 @@
    "fr": {
     "language": "fr",
     "value": "Isabelle de Joigny"
+   },
+   "mul": {
+    "language": "mul",
+    "value": "Isabelle de Joigny"
    }
   },
-  "lastrevid": 2555118113,
-  "modified": "2026-10-08T20:11:44Z",
+  "lastrevid": 2585200528,
+  "modified": "2026-12-20T23:42:28Z",
   "ns": 0,
   "pageid": 49779150,
   "sitelinks": {
@@ -950518,6 +951795,10 @@
     "language": "ga",
     "value": "Katarina Birgersdotter"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Katarina Birgersdotter"
+   },
    "nb": {
     "language": "nb",
     "value": "Katarina Birgersdotter"
@@ -950535,8 +951816,8 @@
     "value": "Katarina Birgersdotter"
    }
   },
-  "lastrevid": 2552102490,
-  "modified": "2026-10-02T09:34:27Z",
+  "lastrevid": 2585200581,
+  "modified": "2026-12-20T23:42:29Z",
   "ns": 0,
   "pageid": 4738962,
   "sitelinks": {
@@ -951060,6 +952341,10 @@
     "language": "fr",
     "value": "Kristina Nilsdotter"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Kristina Nilsdotter"
+   },
    "nl": {
     "language": "nl",
     "value": "Kristina Nilsdotter"
@@ -951069,8 +952354,8 @@
     "value": "Kristina Nilsdotter (Blake)"
    }
   },
-  "lastrevid": 2552111028,
-  "modified": "2026-10-02T10:06:23Z",
+  "lastrevid": 2585200631,
+  "modified": "2026-12-20T23:42:30Z",
   "ns": 0,
   "pageid": 4740587,
   "sitelinks": {
@@ -955255,6 +956540,10 @@
     "language": "it",
     "value": "Regina Sofia Bobeck"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Regina Kylberg-Bobeck"
+   },
    "nb": {
     "language": "nb",
     "value": "Regina Kylberg-Bobeck"
@@ -955288,8 +956577,8 @@
     "value": "Regina Kylberg-Bobeck"
    }
   },
-  "lastrevid": 2581045964,
-  "modified": "2026-12-11T14:54:58Z",
+  "lastrevid": 2585200687,
+  "modified": "2026-12-20T23:42:32Z",
   "ns": 0,
   "pageid": 4740909,
   "sitelinks": {
@@ -959907,6 +961196,10 @@
     "language": "fr",
     "value": "Henri II de Niemodlin"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Henry II of Niemodlin"
+   },
    "nl": {
     "language": "nl",
     "value": "Hendrik van Falkenburg"
@@ -959928,8 +961221,8 @@
     "value": "亨里克二世"
    }
   },
-  "lastrevid": 2545161251,
-  "modified": "2026-09-13T18:23:18Z",
+  "lastrevid": 2585200758,
+  "modified": "2026-12-20T23:42:33Z",
   "ns": 0,
   "pageid": 482581,
   "sitelinks": {
@@ -960437,6 +961730,10 @@
     "language": "he",
     "value": "דומיקו דה בורחה"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Domingo de Borja"
+   },
    "nl": {
     "language": "nl",
     "value": "Domingo de Borja"
@@ -960454,8 +961751,8 @@
     "value": "Domingo de Borja"
    }
   },
-  "lastrevid": 2542569393,
-  "modified": "2026-09-09T06:02:52Z",
+  "lastrevid": 2585200809,
+  "modified": "2026-12-20T23:42:35Z",
   "ns": 0,
   "pageid": 5059261,
   "sitelinks": {
@@ -963687,6 +964984,10 @@
     "language": "mt",
     "value": "Casimir I r-Restawratur"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Casimir I the Restorer"
+   },
    "nb": {
     "language": "nb",
     "value": "Kasimir I av Polen"
@@ -963748,8 +965049,8 @@
     "value": "卡齊米日一世"
    }
   },
-  "lastrevid": 2579604759,
-  "modified": "2026-12-08T23:56:12Z",
+  "lastrevid": 2585200844,
+  "modified": "2026-12-20T23:42:35Z",
   "ns": 0,
   "pageid": 55917,
   "sitelinks": {
@@ -965677,6 +966978,10 @@
     "language": "ga",
     "value": "Simon Jacob Wennerstedt"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Simon Jacob Wennerstedt"
+   },
    "nl": {
     "language": "nl",
     "value": "Simon Jacob Wennerstedt"
@@ -965694,8 +966999,8 @@
     "value": "Simon Jacob Wennerstedt"
    }
   },
-  "lastrevid": 2552399389,
-  "modified": "2026-10-03T02:49:00Z",
+  "lastrevid": 2585200890,
+  "modified": "2026-12-20T23:42:36Z",
   "ns": 0,
   "pageid": 54309852,
   "sitelinks": {
@@ -974845,6 +976150,10 @@
     "language": "ko",
     "value": "쿤트 구스타프 마우리츠 아름펠트"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Gustaf Mauritz Armfelt"
+   },
    "nb": {
     "language": "nb",
     "value": "Gustaf Mauritz Armfelt"
@@ -974898,8 +976207,8 @@
     "value": "科温特·古斯塔夫·马乌里特兹·阿尔姆费尔特"
    }
   },
-  "lastrevid": 2579510188,
-  "modified": "2026-12-08T20:28:32Z",
+  "lastrevid": 2585200923,
+  "modified": "2026-12-20T23:42:37Z",
   "ns": 0,
   "pageid": 512362,
   "sitelinks": {
@@ -976277,6 +977586,10 @@
     "language": "ka",
     "value": "ტაკელოტ I"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Takelot I"
+   },
    "mwl": {
     "language": "mwl",
     "value": "Takelot I"
@@ -976342,8 +977655,8 @@
     "value": "Takelot 1k"
    }
   },
-  "lastrevid": 2580903907,
-  "modified": "2026-12-11T07:13:15Z",
+  "lastrevid": 2585200954,
+  "modified": "2026-12-20T23:42:38Z",
   "ns": 0,
   "pageid": 516929,
   "sitelinks": {
@@ -980880,6 +982193,10 @@
     "language": "ko",
     "value": "칼 주류스 베른하르드 본 보흐렌"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Carl Julius Bernhard von Bohlen"
+   },
    "nl": {
     "language": "nl",
     "value": "Carl Julius Bernhard von Bohlen"
@@ -980889,8 +982206,8 @@
     "value": "Carl Julius Bernhard von Bohlen"
    }
   },
-  "lastrevid": 2571561577,
-  "modified": "2026-11-18T16:51:42Z",
+  "lastrevid": 2585200993,
+  "modified": "2026-12-20T23:42:40Z",
   "ns": 0,
   "pageid": 5341437,
   "sitelinks": {
@@ -988226,6 +989543,10 @@
     "language": "it",
     "value": "Curt von Stedingk"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Curt von Stedingk"
+   },
    "nb": {
     "language": "nb",
     "value": "Kurt von Stedingk"
@@ -988279,8 +989600,8 @@
     "value": "库尔特·冯·斯特丁克"
    }
   },
-  "lastrevid": 2574816156,
-  "modified": "2026-11-25T12:31:14Z",
+  "lastrevid": 2585201043,
+  "modified": "2026-12-20T23:42:42Z",
   "ns": 0,
   "pageid": 526830,
   "sitelinks": {
@@ -997073,6 +998394,10 @@
     "language": "ga",
     "value": "Fredrik von Ehrenheim"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Fredrik von Ehrenheim"
+   },
    "nl": {
     "language": "nl",
     "value": "Fredrik von Ehrenheim"
@@ -997102,8 +998427,8 @@
     "value": "Fredrik von Ehrenheim"
    }
   },
-  "lastrevid": 2568916388,
-  "modified": "2026-11-13T23:11:33Z",
+  "lastrevid": 2585201090,
+  "modified": "2026-12-20T23:42:44Z",
   "ns": 0,
   "pageid": 5389331,
   "sitelinks": {
@@ -999529,6 +1000854,10 @@
     "language": "fr",
     "value": "Casten von Otter"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Casten von Otter"
+   },
    "nl": {
     "language": "nl",
     "value": "Casten von Otter"
@@ -999546,8 +1000875,8 @@
     "value": "Casten von Otter"
    }
   },
-  "lastrevid": 2552399567,
-  "modified": "2026-10-03T02:49:35Z",
+  "lastrevid": 2585201121,
+  "modified": "2026-12-20T23:42:45Z",
   "ns": 0,
   "pageid": 56238507,
   "sitelinks": {
@@ -1000998,6 +1002327,10 @@
     "language": "ja",
     "value": "ヤン・ソビェスラフ"
    },
+   "mul": {
+    "language": "mul",
+    "value": "John Soběslav of Luxembourg-Moravia"
+   },
    "nb": {
     "language": "nb",
     "value": "Jan Soběslav Lucemburský"
@@ -1001035,8 +1002368,8 @@
     "value": "約翰·索比斯勞斯"
    }
   },
-  "lastrevid": 2569846894,
-  "modified": "2026-11-15T15:39:40Z",
+  "lastrevid": 2585201139,
+  "modified": "2026-12-20T23:42:47Z",
   "ns": 0,
   "pageid": 533035,
   "sitelinks": {
@@ -1002565,6 +1003898,10 @@
     "language": "it",
     "value": "Sveno Benedicti Elfdalius"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Sveno Benedicti Elfdalius"
+   },
    "nl": {
     "language": "nl",
     "value": "Sveno Benedicti Elfdalius"
@@ -1002574,8 +1003911,8 @@
     "value": "Sveno Elfdalius"
    }
   },
-  "lastrevid": 2574775500,
-  "modified": "2026-11-25T09:33:44Z",
+  "lastrevid": 2585201158,
+  "modified": "2026-12-20T23:42:48Z",
   "ns": 0,
   "pageid": 5472681,
   "sitelinks": {
@@ -1005545,6 +1006882,10 @@
     "language": "la",
     "value": "Petrus Elvius"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Petrus Elvius"
+   },
    "nb": {
     "language": "nb",
     "value": "Petrus Elvius"
@@ -1005582,8 +1006923,8 @@
     "value": "Petrus Elvius"
    }
   },
-  "lastrevid": 2579794031,
-  "modified": "2026-12-09T06:21:44Z",
+  "lastrevid": 2585201178,
+  "modified": "2026-12-20T23:42:49Z",
   "ns": 0,
   "pageid": 5475043,
   "sitelinks": {
@@ -1006158,6 +1007499,10 @@
     "language": "fr",
     "value": "Erling Alvsson"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Erling Alvsson"
+   },
    "nb": {
     "language": "nb",
     "value": "Erling Alvsson"
@@ -1006175,8 +1007520,8 @@
     "value": "Erling Alvsson"
    }
   },
-  "lastrevid": 2557872676,
-  "modified": "2026-10-17T05:14:05Z",
+  "lastrevid": 2585201210,
+  "modified": "2026-12-20T23:42:50Z",
   "ns": 0,
   "pageid": 5483147,
   "sitelinks": {
@@ -1017421,6 +1018766,10 @@
     "language": "it",
     "value": "Gustaf Adolph Haeffner"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Gustaf Adolph Haeffner"
+   },
    "sl": {
     "language": "sl",
     "value": "Gustaf Adolph Haeffner"
@@ -1017434,8 +1018783,8 @@
     "value": "Gustaf Adolph Haeffner"
    }
   },
-  "lastrevid": 2524817014,
-  "modified": "2026-07-30T13:13:27Z",
+  "lastrevid": 2585201232,
+  "modified": "2026-12-20T23:42:52Z",
   "ns": 0,
   "pageid": 5552226,
   "sitelinks": {
@@ -1020012,6 +1021361,10 @@
     "language": "it",
     "value": "Fredric Ulric Hamilton"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Fredric Ulric Hamilton"
+   },
    "nl": {
     "language": "nl",
     "value": "Fredric Ulric Hamilton"
@@ -1020045,8 +1021398,8 @@
     "value": "Fredric Ulric Hamilton"
    }
   },
-  "lastrevid": 2554973624,
-  "modified": "2026-10-08T09:44:42Z",
+  "lastrevid": 2585201252,
+  "modified": "2026-12-20T23:42:53Z",
   "ns": 0,
   "pageid": 5556415,
   "sitelinks": {
@@ -1020388,6 +1021741,10 @@
     "language": "fr",
     "value": "Maria Garcia de Sousa"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Maria Garcia de Sousa"
+   },
    "nl": {
     "language": "nl",
     "value": "Maria Garcia de Sousa"
@@ -1020401,8 +1021758,8 @@
     "value": "Maria Garcia de Sousa"
    }
   },
-  "lastrevid": 2542577119,
-  "modified": "2026-09-09T06:32:19Z",
+  "lastrevid": 2585201271,
+  "modified": "2026-12-20T23:42:54Z",
   "ns": 0,
   "pageid": 57898180,
   "sitelinks": {},
@@ -1022993,6 +1024350,10 @@
     "language": "it",
     "value": "Johan Hermansson"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Johan Hermansson"
+   },
    "nb": {
     "language": "nb",
     "value": "Johan Hermansson"
@@ -1023030,8 +1024391,8 @@
     "value": "Johan Hermansson"
    }
   },
-  "lastrevid": 2579816378,
-  "modified": "2026-12-09T06:58:18Z",
+  "lastrevid": 2585201295,
+  "modified": "2026-12-20T23:42:56Z",
   "ns": 0,
   "pageid": 5572125,
   "sitelinks": {
@@ -1030901,6 +1032262,10 @@
     "language": "it",
     "value": "Abraham Hülphers"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Abraham Hülphers"
+   },
    "nds": {
     "language": "nds",
     "value": "Abraham Hülphers"
@@ -1030942,8 +1032307,8 @@
     "value": "Abraham Hülphers"
    }
   },
-  "lastrevid": 2564360040,
-  "modified": "2026-11-03T14:47:02Z",
+  "lastrevid": 2585201306,
+  "modified": "2026-12-20T23:42:57Z",
   "ns": 0,
   "pageid": 5587742,
   "sitelinks": {
@@ -1032994,6 +1034359,10 @@
     "language": "it",
     "value": "Albrecht Ihre"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Albrecht Ihre"
+   },
    "nl": {
     "language": "nl",
     "value": "Albrecht Ihre"
@@ -1033003,8 +1034372,8 @@
     "value": "Albrecht Ihre"
    }
   },
-  "lastrevid": 2553790143,
-  "modified": "2026-10-06T06:16:05Z",
+  "lastrevid": 2585201329,
+  "modified": "2026-12-20T23:42:59Z",
   "ns": 0,
   "pageid": 5591364,
   "sitelinks": {
@@ -1034518,6 +1035887,10 @@
     "language": "ko",
     "value": "에른스트 이바르 인수란데르"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Ivar Insulander"
+   },
    "nl": {
     "language": "nl",
     "value": "Ivar Insulander"
@@ -1034535,8 +1035908,8 @@
     "value": "恩斯特·伊瓦尔·因苏兰德尔"
    }
   },
-  "lastrevid": 2584332391,
-  "modified": "2026-12-18T03:04:05Z",
+  "lastrevid": 2585201339,
+  "modified": "2026-12-20T23:43:00Z",
   "ns": 0,
   "pageid": 5592697,
   "sitelinks": {
@@ -1043072,6 +1044445,10 @@
     "language": "ms",
     "value": "Paus Leo IX"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Leo IX"
+   },
    "mzn": {
     "language": "mzn",
     "value": "لئون نهم"
@@ -1043201,8 +1044578,8 @@
     "value": "良九世"
    }
   },
-  "lastrevid": 2581633444,
-  "modified": "2026-12-12T15:55:57Z",
+  "lastrevid": 2585201357,
+  "modified": "2026-12-20T23:43:01Z",
   "ns": 0,
   "pageid": 61377,
   "sitelinks": {
@@ -1045701,6 +1047078,10 @@
     "language": "ga",
     "value": "Carl Henrik Gyllenhaal"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Carl Henrik Gyllenhaal"
+   },
    "pap": {
     "language": "pap",
     "value": "Carl Henrik Gyllenhaal"
@@ -1045730,8 +1047111,8 @@
     "value": "Carl Henrik Gyllenhaal"
    }
   },
-  "lastrevid": 2579806874,
-  "modified": "2026-12-09T06:41:17Z",
+  "lastrevid": 2585201382,
+  "modified": "2026-12-20T23:43:02Z",
   "ns": 0,
   "pageid": 5636759,
   "sitelinks": {
@@ -1046368,6 +1047749,10 @@
     "language": "en",
     "value": "Johan David Silfverstolpe"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Johan David Silfverstolpe"
+   },
    "nl": {
     "language": "nl",
     "value": "Johan David Silfverstolpe"
@@ -1046385,8 +1047770,8 @@
     "value": "Johan David Silfverstolpe"
    }
   },
-  "lastrevid": 2552399685,
-  "modified": "2026-10-03T02:50:11Z",
+  "lastrevid": 2585201743,
+  "modified": "2026-12-20T23:46:08Z",
   "ns": 0,
   "pageid": 58749137,
   "sitelinks": {
@@ -1046784,6 +1048169,10 @@
     "language": "ja",
     "value": "ヨハン・カスパルソン・ポッペルマン"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Johan Casparsson Poppelman"
+   },
    "nl": {
     "language": "nl",
     "value": "Johan Casparsson Poppelman"
@@ -1046797,8 +1048186,8 @@
     "value": "Johan Casparsson Poppelman"
    }
   },
-  "lastrevid": 2543635447,
-  "modified": "2026-09-11T00:47:45Z",
+  "lastrevid": 2585204084,
+  "modified": "2026-12-21T00:09:02Z",
   "ns": 0,
   "pageid": 5653094,
   "sitelinks": {
@@ -1050286,6 +1051675,10 @@
     "language": "it",
     "value": "Rudolf Klinckowström"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Rudolf Klinckowström"
+   },
    "nl": {
     "language": "nl",
     "value": "Rudolf Klinckowström"
@@ -1050311,8 +1051704,8 @@
     "value": "Rudolf Klinckowström"
    }
   },
-  "lastrevid": 2583842588,
-  "modified": "2026-12-17T02:44:47Z",
+  "lastrevid": 2585204534,
+  "modified": "2026-12-21T00:13:04Z",
   "ns": 0,
   "pageid": 5685093,
   "sitelinks": {
@@ -1051558,6 +1052951,10 @@
     "language": "es",
     "value": "Magnus Gudmarsson"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Magnus Gudmarsson"
+   },
    "nl": {
     "language": "nl",
     "value": "Magnus Gudmarsson"
@@ -1051567,8 +1052964,8 @@
     "value": "Magnus Gudmarsson"
    }
   },
-  "lastrevid": 2551980479,
-  "modified": "2026-10-02T01:18:18Z",
+  "lastrevid": 2585205937,
+  "modified": "2026-12-21T00:26:05Z",
   "ns": 0,
   "pageid": 5748165,
   "sitelinks": {
@@ -1052347,6 +1053744,10 @@
     "language": "hu",
     "value": "Hildebold oldenburg–altbruchhauseni gróf"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Hildebold von Oldenburg-Altbruchhausen"
+   },
    "nl": {
     "language": "nl",
     "value": "Hildebold van Oldenburg-Altbruchhausen"
@@ -1052356,8 +1053757,8 @@
     "value": "Гильдебальд Ольденбург-Альтбрухгаузенский"
    }
   },
-  "lastrevid": 2553762660,
-  "modified": "2026-10-06T04:28:55Z",
+  "lastrevid": 2585207451,
+  "modified": "2026-12-21T00:40:44Z",
   "ns": 0,
   "pageid": 59699492,
   "sitelinks": {
@@ -1059876,6 +1061277,10 @@
     "language": "ga",
     "value": "Jakob Otterström"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Jakob Otterström"
+   },
    "nl": {
     "language": "nl",
     "value": "Jakob Otterström"
@@ -1059897,8 +1061302,8 @@
     "value": "Jakob Otterström"
    }
   },
-  "lastrevid": 2545620853,
-  "modified": "2026-09-14T13:35:33Z",
+  "lastrevid": 2585208677,
+  "modified": "2026-12-21T00:55:11Z",
   "ns": 0,
   "pageid": 5814065,
   "sitelinks": {
@@ -1060933,6 +1062338,10 @@
     "language": "he",
     "value": "אדלה"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Adela des Francs"
+   },
    "nb": {
     "language": "nb",
     "value": "Adèle de France"
@@ -1060954,8 +1062363,8 @@
     "value": "Адель Французская"
    }
   },
-  "lastrevid": 2581216024,
-  "modified": "2026-12-11T22:15:02Z",
+  "lastrevid": 2585210507,
+  "modified": "2026-12-21T01:22:27Z",
   "ns": 0,
   "pageid": 5836889,
   "sitelinks": {
@@ -1063151,6 +1064560,10 @@
     "language": "it",
     "value": "Jakob Meschulam Ornstein"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Jakob Meschulam Ornstein"
+   },
    "nl": {
     "language": "nl",
     "value": "Jakob Meschulam Ornstein"
@@ -1063172,8 +1064585,8 @@
     "value": "Jakob Meschulam Ornstein"
    }
   },
-  "lastrevid": 2577951895,
-  "modified": "2026-12-05T01:14:21Z",
+  "lastrevid": 2585209830,
+  "modified": "2026-12-21T01:15:46Z",
   "ns": 0,
   "pageid": 60674705,
   "sitelinks": {
@@ -1068996,6 +1070409,10 @@
     "language": "ga",
     "value": "Gustaf Ryding"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Gustaf Ryding"
+   },
    "nl": {
     "language": "nl",
     "value": "Gustaf Ryding"
@@ -1069025,8 +1070442,8 @@
     "value": "Gustaf Ryding"
    }
   },
-  "lastrevid": 2544120589,
-  "modified": "2026-09-11T18:09:01Z",
+  "lastrevid": 2585210361,
+  "modified": "2026-12-21T01:21:05Z",
   "ns": 0,
   "pageid": 5874950,
   "sitelinks": {
@@ -1071551,6 +1072968,10 @@
     "language": "it",
     "value": "Sigurd Sleva"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Sigurd Sleva"
+   },
    "nb": {
     "language": "nb",
     "value": "Sigurd Sleva"
@@ -1071568,8 +1072989,8 @@
     "value": "Сігурд Слева"
    }
   },
-  "lastrevid": 2578050237,
-  "modified": "2026-12-05T07:13:49Z",
+  "lastrevid": 2585211779,
+  "modified": "2026-12-21T01:36:30Z",
   "ns": 0,
   "pageid": 5920923,
   "sitelinks": {
@@ -1072452,6 +1073873,10 @@
     "language": "it",
     "value": "Tore Tordsson"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Tore Tordsson"
+   },
    "nb": {
     "language": "nb",
     "value": "Tore på Steig"
@@ -1072465,8 +1073890,8 @@
     "value": "Tore på Steig"
    }
   },
-  "lastrevid": 2577811778,
-  "modified": "2026-12-04T18:00:11Z",
+  "lastrevid": 2585213163,
+  "modified": "2026-12-21T01:52:04Z",
   "ns": 0,
   "pageid": 5943627,
   "sitelinks": {
@@ -1072704,21 +1074129,6 @@
    ],
    "P2600": [
     {
-     "id": "Q61865807$22F7EBD9-A3D9-4717-9410-246FB08F42FB",
-     "mainsnak": {
-      "datatype": "external-id",
-      "datavalue": {
-       "type": "string",
-       "value": "6000000004545929704"
-      },
-      "hash": "4f53cc5467d4b773ec8ae67937784bb42d50f07f",
-      "property": "P2600",
-      "snaktype": "value"
-     },
-     "rank": "normal",
-     "type": "statement"
-    },
-    {
      "id": "Q61865807$2FEF7945-6917-4F14-B666-3D1AE1380970",
      "mainsnak": {
       "datatype": "external-id",
@@ -1072752,21 +1074162,6 @@
     }
    ],
    "P2889": [
-    {
-     "id": "Q61865807$46B374DF-48E6-4BC1-989A-9F8C01FE8D7A",
-     "mainsnak": {
-      "datatype": "external-id",
-      "datavalue": {
-       "type": "string",
-       "value": "GKM5-3DD"
-      },
-      "hash": "19c840288d7d410154ee532531f076cf25d557a1",
-      "property": "P2889",
-      "snaktype": "value"
-     },
-     "rank": "normal",
-     "type": "statement"
-    },
     {
      "id": "Q61865807$6208C805-8D21-4C66-9C7E-3AAAB36E538E",
      "mainsnak": {
@@ -1073307,8 +1074702,8 @@
     "value": "维利比尔格·翁·阿卡尔姆"
    }
   },
-  "lastrevid": 2558547339,
-  "modified": "2026-10-18T22:47:16Z",
+  "lastrevid": 2585223994,
+  "modified": "2026-12-21T05:00:40Z",
   "ns": 0,
   "pageid": 61700006,
   "sitelinks": {},
@@ -1073932,6 +1075327,10 @@
     "language": "fr",
     "value": "Béatrice"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Béatrice"
+   },
    "nl": {
     "language": "nl",
     "value": "Béatrice"
@@ -1073941,8 +1075340,8 @@
     "value": "Матильда де Монтгомери"
    }
   },
-  "lastrevid": 2551982123,
-  "modified": "2026-10-02T01:23:01Z",
+  "lastrevid": 2585214001,
+  "modified": "2026-12-21T02:02:06Z",
   "ns": 0,
   "pageid": 61716554,
   "sitelinks": {},
@@ -1076419,6 +1077818,10 @@
     "language": "es",
     "value": "Sten Bengtsson"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Sten Bengtsson (Bielke)"
+   },
    "nl": {
     "language": "nl",
     "value": "Sten Bengtsson"
@@ -1076428,8 +1077831,8 @@
     "value": "Sten Bengtsson"
    }
   },
-  "lastrevid": 2580507302,
-  "modified": "2026-12-10T12:31:22Z",
+  "lastrevid": 2585215252,
+  "modified": "2026-12-21T02:17:05Z",
   "ns": 0,
   "pageid": 5985744,
   "sitelinks": {
@@ -1080769,6 +1082172,10 @@
     "language": "it",
     "value": "John Forbes"
    },
+   "mul": {
+    "language": "mul",
+    "value": "John Forbes"
+   },
    "nl": {
     "language": "nl",
     "value": "John Forbes"
@@ -1080778,8 +1082185,8 @@
     "value": "John Forbes"
    }
   },
-  "lastrevid": 2544887520,
-  "modified": "2026-09-13T05:51:12Z",
+  "lastrevid": 2585216153,
+  "modified": "2026-12-21T02:38:28Z",
   "ns": 0,
   "pageid": 6034654,
   "sitelinks": {
@@ -1085091,13 +1086498,17 @@
     "language": "gl",
     "value": "García Aznárez de Aragón"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Garcia Aznárez of Aragon"
+   },
    "nl": {
     "language": "nl",
     "value": "García Aznárez"
    }
   },
-  "lastrevid": 2544887528,
-  "modified": "2026-09-13T05:51:13Z",
+  "lastrevid": 2585216792,
+  "modified": "2026-12-21T02:54:24Z",
   "ns": 0,
   "pageid": 62369485,
   "sitelinks": {},
@@ -1086134,6 +1087545,10 @@
     "language": "ja",
     "value": "シグル・ヨンソン"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Sigurd Jonsson"
+   },
    "nb": {
     "language": "nb",
     "value": "Sigurd Jonsson"
@@ -1086163,8 +1087578,8 @@
     "value": "Sigurd Jonsson"
    }
   },
-  "lastrevid": 2552394303,
-  "modified": "2026-10-03T02:31:50Z",
+  "lastrevid": 2585217947,
+  "modified": "2026-12-21T03:18:36Z",
   "ns": 0,
   "pageid": 6134919,
   "sitelinks": {
@@ -1086854,6 +1088269,10 @@
     "language": "en",
     "value": "Gustaf Adolf Horn af Åminne"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Gustaf Adolf Horn af Åminne"
+   },
    "nl": {
     "language": "nl",
     "value": "Gustaf Adolf Horn af Åminne"
@@ -1086863,8 +1088282,8 @@
     "value": "Gustaf Adolf Horn af Åminne"
    }
   },
-  "lastrevid": 2554971948,
-  "modified": "2026-10-08T09:39:21Z",
+  "lastrevid": 2585218777,
+  "modified": "2026-12-21T03:34:21Z",
   "ns": 0,
   "pageid": 64464064,
   "sitelinks": {},
@@ -1087642,6 +1089061,10 @@
     "language": "it",
     "value": "Abrahamus Johannis Fougt"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Abrahamus Johannis Fougt"
+   },
    "nl": {
     "language": "nl",
     "value": "Abrahamus Johannis Fougt"
@@ -1087659,8 +1089082,8 @@
     "value": "Abrahamus Fougt"
    }
   },
-  "lastrevid": 2541893775,
-  "modified": "2026-09-07T20:51:13Z",
+  "lastrevid": 2585219484,
+  "modified": "2026-12-21T03:50:32Z",
   "ns": 0,
   "pageid": 64482479,
   "sitelinks": {
@@ -1088129,6 +1089552,10 @@
     "language": "es",
     "value": "Hugo Sofokles Gumaelius"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Hugo Sofokles Gumaelius"
+   },
    "nl": {
     "language": "nl",
     "value": "Hugo Sofokles Gumaelius"
@@ -1088146,8 +1089573,8 @@
     "value": "Hugo Sofokles Gumaelius"
    }
   },
-  "lastrevid": 2552400435,
-  "modified": "2026-10-03T02:53:02Z",
+  "lastrevid": 2585220156,
+  "modified": "2026-12-21T04:06:08Z",
   "ns": 0,
   "pageid": 64738353,
   "sitelinks": {},
@@ -1088778,6 +1090205,10 @@
     "language": "en",
     "value": "Gaucher II de Châtillon-Porcéan, Comte de Porcein"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Gaucher II de Châtillon-Porcéan"
+   },
    "nl": {
     "language": "nl",
     "value": "Gaucher II de Châtillon-Porcéan, Comte de Porcein"
@@ -1088787,8 +1090218,8 @@
     "value": "Гоше VI де Шатильон"
    }
   },
-  "lastrevid": 2542578628,
-  "modified": "2026-09-09T06:38:07Z",
+  "lastrevid": 2585282415,
+  "modified": "2026-12-21T12:26:40Z",
   "ns": 0,
   "pageid": 64769649,
   "sitelinks": {
@@ -1090077,13 +1091508,17 @@
     "language": "en",
     "value": "William, Count of Montfort-Bregenz"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Wilhelm III"
+   },
    "nl": {
     "language": "nl",
     "value": "Wilhelm III, Graf von Montfort-Bregenz"
    }
   },
-  "lastrevid": 2544887553,
-  "modified": "2026-09-13T05:51:16Z",
+  "lastrevid": 2585282432,
+  "modified": "2026-12-21T12:26:41Z",
   "ns": 0,
   "pageid": 65814664,
   "sitelinks": {
@@ -1092224,6 +1093659,10 @@
     "language": "ja",
     "value": "シモン2世 (ロレーヌ公)"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Simon II"
+   },
    "nl": {
     "language": "nl",
     "value": "Simon II van Lotharingen"
@@ -1092265,8 +1093704,8 @@
     "value": "西蒙二世（上洛林）"
    }
   },
-  "lastrevid": 2564027563,
-  "modified": "2026-11-02T20:34:18Z",
+  "lastrevid": 2585282448,
+  "modified": "2026-12-21T12:26:42Z",
   "ns": 0,
   "pageid": 624119,
   "sitelinks": {
@@ -1099440,6 +1100879,10 @@
     "language": "mk",
     "value": "Лудвиг I (гроф од Виртемберг)"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Ludwig I"
+   },
    "nb": {
     "language": "nb",
     "value": "Ludvig I av Württemberg"
@@ -1099477,8 +1100920,8 @@
     "value": "Людвіг I"
    }
   },
-  "lastrevid": 2569049435,
-  "modified": "2026-11-14T05:25:25Z",
+  "lastrevid": 2585282463,
+  "modified": "2026-12-21T12:26:43Z",
   "ns": 0,
   "pageid": 72044,
   "sitelinks": {
@@ -1102418,6 +1103861,10 @@
     "language": "mk",
     "value": "Еберхард II (гроф од Виртемберг)"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Eberhard II"
+   },
    "nb": {
     "language": "nb",
     "value": "Eberhard II av Württemberg"
@@ -1102451,8 +1103898,8 @@
     "value": "埃伯哈德二世"
    }
   },
-  "lastrevid": 2575037977,
-  "modified": "2026-11-26T05:22:21Z",
+  "lastrevid": 2585282478,
+  "modified": "2026-12-21T12:26:44Z",
   "ns": 0,
   "pageid": 72076,
   "sitelinks": {
@@ -1103096,6 +1104543,10 @@
     "language": "ga",
     "value": "Maol Dúin mac Maoil Fhithrigh"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Máel Dúin mac Máele Fithrich"
+   },
    "ru": {
     "language": "ru",
     "value": "Маэл Дуйн мак Маэл Фитрих"
@@ -1103105,8 +1104556,8 @@
     "value": "Маел Дуйн мак Маеле Фітріх"
    }
   },
-  "lastrevid": 2551980674,
-  "modified": "2026-10-02T01:18:55Z",
+  "lastrevid": 2585220925,
+  "modified": "2026-12-21T04:27:09Z",
   "ns": 0,
   "pageid": 6814904,
   "sitelinks": {
@@ -1105158,6 +1106609,10 @@
     "language": "it",
     "value": "Albéron Ier de Louvain"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Albero I"
+   },
    "nl": {
     "language": "nl",
     "value": "Alberon I van Leuven"
@@ -1105179,8 +1106634,8 @@
     "value": "阿貝隆一世"
    }
   },
-  "lastrevid": 2552155340,
-  "modified": "2026-10-02T12:32:22Z",
+  "lastrevid": 2585282489,
+  "modified": "2026-12-21T12:26:45Z",
   "ns": 0,
   "pageid": 666098,
   "sitelinks": {
@@ -1116162,8 +1117617,8 @@
     "value": "秃头查理"
    }
   },
-  "lastrevid": 2584311894,
-  "modified": "2026-12-18T01:39:01Z",
+  "lastrevid": 2585262489,
+  "modified": "2026-12-21T10:44:16Z",
   "ns": 0,
   "pageid": 73940,
   "sitelinks": {
@@ -1122477,6 +1123932,10 @@
     "language": "it",
     "value": "Johan Ihre"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Johan Ihre"
+   },
    "nb": {
     "language": "nb",
     "value": "Johan Ihre"
@@ -1122530,8 +1123989,8 @@
     "value": "Johan Ihre"
    }
   },
-  "lastrevid": 2582814388,
-  "modified": "2026-12-15T04:32:35Z",
+  "lastrevid": 2585221134,
+  "modified": "2026-12-21T04:27:14Z",
   "ns": 0,
   "pageid": 676942,
   "sitelinks": {
@@ -1123733,6 +1125192,10 @@
     "language": "la",
     "value": "Garsendam Cenomannensem"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Gersende"
+   },
    "nb": {
     "language": "nb",
     "value": "Gersende av Maine"
@@ -1123770,8 +1125233,8 @@
     "value": "Gersende av Maine"
    }
   },
-  "lastrevid": 2579900837,
-  "modified": "2026-12-09T09:54:05Z",
+  "lastrevid": 2585282499,
+  "modified": "2026-12-21T12:26:46Z",
   "ns": 0,
   "pageid": 7274156,
   "sitelinks": {
@@ -1125980,6 +1127443,10 @@
     "language": "ja",
     "value": "エイヴィンド・フィンソン"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Eyvindr skáldaspillir"
+   },
    "nb": {
     "language": "nb",
     "value": "Øyvind Skaldespiller"
@@ -1126025,8 +1127492,8 @@
     "value": "Ейвінн Фіннсон Губитель Скальдів"
    }
   },
-  "lastrevid": 2558291027,
-  "modified": "2026-10-18T06:47:54Z",
+  "lastrevid": 2585221224,
+  "modified": "2026-12-21T04:27:16Z",
   "ns": 0,
   "pageid": 697336,
   "sitelinks": {
@@ -1126494,6 +1127961,10 @@
     "language": "en",
     "value": "Stefan Fiszel Powidzki"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Stefan Fiszel Powidzki"
+   },
    "nl": {
     "language": "nl",
     "value": "Stefan Fiszel Powidzki"
@@ -1126503,8 +1127974,8 @@
     "value": "Stefan Fiszel Powidzki"
    }
   },
-  "lastrevid": 2554807111,
-  "modified": "2026-10-08T01:49:36Z",
+  "lastrevid": 2585221297,
+  "modified": "2026-12-21T04:27:18Z",
   "ns": 0,
   "pageid": 73832193,
   "sitelinks": {
@@ -1127169,13 +1128640,17 @@
     "language": "en",
     "value": "Joan Comyn"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Joan Comyn"
+   },
    "nl": {
     "language": "nl",
     "value": "Joan Comyn"
    }
   },
-  "lastrevid": 2559543830,
-  "modified": "2026-10-21T17:26:15Z",
+  "lastrevid": 2585221352,
+  "modified": "2026-12-21T04:27:19Z",
   "ns": 0,
   "pageid": 74734069,
   "sitelinks": {},
@@ -1128565,13 +1130040,17 @@
     "language": "en",
     "value": "Giles Ogilvy"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Giles Ogilvy"
+   },
    "nl": {
     "language": "nl",
     "value": "Giles Ogilvy"
    }
   },
-  "lastrevid": 2581351135,
-  "modified": "2026-12-12T02:42:17Z",
+  "lastrevid": 2585221425,
+  "modified": "2026-12-21T04:27:21Z",
   "ns": 0,
   "pageid": 74749035,
   "sitelinks": {},
@@ -1129011,13 +1130490,17 @@
     "language": "en",
     "value": "James Stewart"
    },
+   "mul": {
+    "language": "mul",
+    "value": "James Stewart"
+   },
    "nl": {
     "language": "nl",
     "value": "James Stewart"
    }
   },
-  "lastrevid": 2545196350,
-  "modified": "2026-09-13T19:38:45Z",
+  "lastrevid": 2585221463,
+  "modified": "2026-12-21T04:27:22Z",
   "ns": 0,
   "pageid": 74759751,
   "sitelinks": {},
@@ -1129471,6 +1130954,10 @@
     "language": "ko",
     "value": "콘라드 사우엔부륵 그라프"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Konrad von Schauenberg"
+   },
    "nl": {
     "language": "nl",
     "value": "Konrad von Schauenberg"
@@ -1129480,8 +1130967,8 @@
     "value": "科拉德·翁·沙乌恩贝尔格"
    }
   },
-  "lastrevid": 2552923137,
-  "modified": "2026-10-04T05:48:17Z",
+  "lastrevid": 2585221534,
+  "modified": "2026-12-21T04:27:24Z",
   "ns": 0,
   "pageid": 74781472,
   "sitelinks": {},
@@ -1130218,21 +1131705,6 @@
     }
    ],
    "P2600": [
-    {
-     "id": "Q75290495$1F28F1EA-A3B3-4CE8-8538-23434E228F1E",
-     "mainsnak": {
-      "datatype": "external-id",
-      "datavalue": {
-       "type": "string",
-       "value": "6000000001500884093"
-      },
-      "hash": "89487445bda4012944ea89ff011d9ae223a2f505",
-      "property": "P2600",
-      "snaktype": "value"
-     },
-     "rank": "normal",
-     "type": "statement"
-    },
     {
      "id": "Q75290495$CE08CEA1-79A3-42A7-9A34-08EDEC7BE6D8",
      "mainsnak": {
@@ -1131166,8 +1132638,8 @@
     "value": "伊丽莎白·德·卡隆"
    }
   },
-  "lastrevid": 2581871801,
-  "modified": "2026-12-13T05:06:22Z",
+  "lastrevid": 2585224600,
+  "modified": "2026-12-21T05:18:14Z",
   "ns": 0,
   "pageid": 74781838,
   "sitelinks": {
@@ -1131813,6 +1133285,10 @@
     "language": "fr",
     "value": "Marc de Rye"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Marcus von Ryes"
+   },
    "nl": {
     "language": "nl",
     "value": "Marcus von Ryes"
@@ -1131822,8 +1133298,8 @@
     "value": "Марк де Ри Варамбон"
    }
   },
-  "lastrevid": 2577318497,
-  "modified": "2026-12-03T12:49:41Z",
+  "lastrevid": 2585221563,
+  "modified": "2026-12-21T04:27:25Z",
   "ns": 0,
   "pageid": 74782477,
   "sitelinks": {
@@ -1132902,6 +1134378,10 @@
     "language": "fr",
     "value": "Eleanor FitzAlan"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Lady Eleanor FitzAlan"
+   },
    "nl": {
     "language": "nl",
     "value": "Lady Eleanor FitzAlan"
@@ -1132915,8 +1134395,8 @@
     "value": "Leonor Fitzalan"
    }
   },
-  "lastrevid": 2581334381,
-  "modified": "2026-12-12T02:08:07Z",
+  "lastrevid": 2585221596,
+  "modified": "2026-12-21T04:27:26Z",
   "ns": 0,
   "pageid": 74878053,
   "sitelinks": {},
@@ -1134412,21 +1135892,6 @@
    ],
    "P2600": [
     {
-     "id": "Q75405855$e03abc9e-411a-d420-ac84-8e0cf4fe9a5b",
-     "mainsnak": {
-      "datatype": "external-id",
-      "datavalue": {
-       "type": "string",
-       "value": "6000000000748079340"
-      },
-      "hash": "25d9a77aa048bb63ac1cc87f3b8e85584d40e69b",
-      "property": "P2600",
-      "snaktype": "value"
-     },
-     "rank": "normal",
-     "type": "statement"
-    },
-    {
      "id": "Q75405855$A24E969C-8A1B-4C66-B5EE-2F5CF3CA673F",
      "mainsnak": {
       "datatype": "external-id",
@@ -1134880,8 +1136345,8 @@
     "value": "罗伯特·戈登"
    }
   },
-  "lastrevid": 2560201648,
-  "modified": "2026-10-24T04:35:04Z",
+  "lastrevid": 2585224603,
+  "modified": "2026-12-21T05:18:19Z",
   "ns": 0,
   "pageid": 74897027,
   "sitelinks": {},
@@ -1135570,6 +1137035,10 @@
     "language": "fi",
     "value": "Erik Wijk"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Erik Wijk"
+   },
    "nl": {
     "language": "nl",
     "value": "Erik Wijk"
@@ -1135579,8 +1137048,8 @@
     "value": "Erik Wijk"
    }
   },
-  "lastrevid": 2582904804,
-  "modified": "2026-12-15T08:43:13Z",
+  "lastrevid": 2585221632,
+  "modified": "2026-12-21T04:27:27Z",
   "ns": 0,
   "pageid": 74936852,
   "sitelinks": {},
@@ -1135980,13 +1137449,17 @@
     "language": "en",
     "value": "Richard de Breuse"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Richard de Breuse"
+   },
    "nl": {
     "language": "nl",
     "value": "Richard de Breuse"
    }
   },
-  "lastrevid": 2542579094,
-  "modified": "2026-09-09T06:39:47Z",
+  "lastrevid": 2585221663,
+  "modified": "2026-12-21T04:27:28Z",
   "ns": 0,
   "pageid": 74944995,
   "sitelinks": {},
@@ -1136639,13 +1138112,17 @@
     "language": "en",
     "value": "Alexander Atchesonne"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Alexander Atchesonne"
+   },
    "nl": {
     "language": "nl",
     "value": "Alexander Atchesonne"
    }
   },
-  "lastrevid": 2543635089,
-  "modified": "2026-09-11T00:47:13Z",
+  "lastrevid": 2585221690,
+  "modified": "2026-12-21T04:27:28Z",
   "ns": 0,
   "pageid": 75067307,
   "sitelinks": {},
@@ -1138031,6 +1139508,10 @@
     "language": "it",
     "value": "Elisabeth of Pomerania"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Elźbieta Prinzessin von Pommern-Wolgast"
+   },
    "nl": {
     "language": "nl",
     "value": "Elibieta Prinzessin von Pommern-Wolgast"
@@ -1138048,8 +1139529,8 @@
     "value": "Елізабета Поморська-Вольґаст"
    }
   },
-  "lastrevid": 2581056699,
-  "modified": "2026-12-11T15:31:05Z",
+  "lastrevid": 2585221724,
+  "modified": "2026-12-21T04:27:30Z",
   "ns": 0,
   "pageid": 75342531,
   "sitelinks": {
@@ -1138068,6 +1139549,10 @@
     {
      "language": "en",
      "value": "Seisyll ab Ednowain ab Eunydd ap Brochwel, lord of Merionydd"
+    },
+    {
+     "language": "en",
+     "value": "Seisyll (?)"
     }
    ]
   },
@@ -1138578,15 +1140063,19 @@
    },
    "en": {
     "language": "en",
-    "value": "Seisyll (?)"
+    "value": "Seisyll ab Ednowain ab Eunydd ap Brochel"
+   },
+   "mul": {
+    "language": "mul",
+    "value": "Seisyll ab Ednowain ab Eunydd ap Brochel"
    },
    "nl": {
     "language": "nl",
     "value": "Seisyll"
    }
   },
-  "lastrevid": 2552395705,
-  "modified": "2026-10-03T02:35:31Z",
+  "lastrevid": 2585238767,
+  "modified": "2026-12-21T07:30:07Z",
   "ns": 0,
   "pageid": 75406597,
   "sitelinks": {},
@@ -1139106,13 +1140595,17 @@
     "language": "en",
     "value": "John Arnot"
    },
+   "mul": {
+    "language": "mul",
+    "value": "John Arnot"
+   },
    "nl": {
     "language": "nl",
     "value": "John Arnot"
    }
   },
-  "lastrevid": 2545534294,
-  "modified": "2026-09-14T10:01:46Z",
+  "lastrevid": 2585164896,
+  "modified": "2026-12-20T19:52:08Z",
   "ns": 0,
   "pageid": 75503371,
   "sitelinks": {},
@@ -1139704,6 +1141197,10 @@
     "language": "hu",
     "value": "William FitzGeoffrey de Mandeville, 3rd Earl of Essex"
    },
+   "mul": {
+    "language": "mul",
+    "value": "William FitzGeoffrey de Mandeville"
+   },
    "ru": {
     "language": "ru",
     "value": "Уильям Фиц-Джефри де Мандевиль"
@@ -1139713,8 +1141210,8 @@
     "value": "William FitzGeoffrey de Mandeville"
    }
   },
-  "lastrevid": 2576426021,
-  "modified": "2026-11-30T19:53:01Z",
+  "lastrevid": 2585167538,
+  "modified": "2026-12-20T20:04:04Z",
   "ns": 0,
   "pageid": 7526613,
   "sitelinks": {
@@ -1140267,13 +1141764,17 @@
     "language": "en",
     "value": "Sir William Douglas of Whittinghame"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Sir William Douglas of Whittinghame"
+   },
    "nl": {
     "language": "nl",
     "value": "Sir William Douglas of Whittinghame"
    }
   },
-  "lastrevid": 2542579301,
-  "modified": "2026-09-09T06:40:25Z",
+  "lastrevid": 2585170347,
+  "modified": "2026-12-20T20:16:05Z",
   "ns": 0,
   "pageid": 75598800,
   "sitelinks": {},
@@ -1140631,13 +1142132,17 @@
     "language": "en",
     "value": "Cynwig ap Iorwerth Fychan"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Cynwig ap Iorwerth Fychan"
+   },
    "nl": {
     "language": "nl",
     "value": "Cynwig ap Iorwerth Fychan"
    }
   },
-  "lastrevid": 2553762454,
-  "modified": "2026-10-06T04:28:09Z",
+  "lastrevid": 2585172182,
+  "modified": "2026-12-20T20:27:28Z",
   "ns": 0,
   "pageid": 75693773,
   "sitelinks": {},
@@ -1141544,13 +1143049,17 @@
     "language": "en",
     "value": "Gerard I van Limburg-Arlon Edelherr von Wassenberg"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Gerard I van Limburg-Arlon Edelherr von Wassenberg"
+   },
    "nl": {
     "language": "nl",
     "value": "Gerard I van Limburg-Arlon Edelherr von Wassenberg"
    }
   },
-  "lastrevid": 2581057167,
-  "modified": "2026-12-11T15:32:31Z",
+  "lastrevid": 2585174155,
+  "modified": "2026-12-20T20:40:02Z",
   "ns": 0,
   "pageid": 75696835,
   "sitelinks": {},
@@ -1142831,13 +1144340,17 @@
     "language": "en",
     "value": "Johan van Langerak"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Johan van Langerak"
+   },
    "nl": {
     "language": "nl",
     "value": "Johan van Langerak"
    }
   },
-  "lastrevid": 2542579423,
-  "modified": "2026-09-09T06:40:40Z",
+  "lastrevid": 2585176343,
+  "modified": "2026-12-20T20:52:48Z",
   "ns": 0,
   "pageid": 75752055,
   "sitelinks": {},
@@ -1145815,6 +1147328,10 @@
     "language": "is",
     "value": "Þórólfur Skallagrímsson"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Thorolf Skallagrimsson"
+   },
    "nb": {
     "language": "nb",
     "value": "Þórólfur Skallagrímsson"
@@ -1145836,8 +1147353,8 @@
     "value": "Þórólfur Skallagrímsson"
    }
   },
-  "lastrevid": 2553279550,
-  "modified": "2026-10-05T03:14:59Z",
+  "lastrevid": 2585179975,
+  "modified": "2026-12-20T21:17:36Z",
   "ns": 0,
   "pageid": 7727804,
   "sitelinks": {
@@ -1146067,6 +1147584,10 @@
     "language": "en",
     "value": "Wodeng"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Wodeng"
+   },
    "uk": {
     "language": "uk",
     "value": "Воден"
@@ -1146092,8 +1147613,8 @@
     "value": "握登"
    }
   },
-  "lastrevid": 2550072783,
-  "modified": "2026-09-27T15:22:35Z",
+  "lastrevid": 2585181442,
+  "modified": "2026-12-20T21:30:32Z",
   "ns": 0,
   "pageid": 7815766,
   "sitelinks": {
@@ -1147035,6 +1148556,10 @@
     "language": "en",
     "value": "Claes Henrik Fries"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Claes Henrik Fries"
+   },
    "nl": {
     "language": "nl",
     "value": "Claes Henrik Fries"
@@ -1147052,8 +1148577,8 @@
     "value": "Claes Henrik Fries"
    }
   },
-  "lastrevid": 2541905025,
-  "modified": "2026-09-07T21:15:13Z",
+  "lastrevid": 2585182649,
+  "modified": "2026-12-20T21:41:50Z",
   "ns": 0,
   "pageid": 80726835,
   "sitelinks": {
@@ -1147840,6 +1149365,10 @@
     "language": "ko",
     "value": "베른하르드 1세"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Bernard I of Werl"
+   },
    "nl": {
     "language": "nl",
     "value": "Bernard I van Werl"
@@ -1147857,8 +1149386,8 @@
     "value": "伯恩哈德一世"
    }
   },
-  "lastrevid": 2552356546,
-  "modified": "2026-10-02T23:56:19Z",
+  "lastrevid": 2585184109,
+  "modified": "2026-12-20T21:53:03Z",
   "ns": 0,
   "pageid": 778116,
   "sitelinks": {
@@ -1150601,6 +1152130,10 @@
     "language": "mk",
     "value": "Геза I"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Géza I of Hungary"
+   },
    "nb": {
     "language": "nb",
     "value": "Géza I"
@@ -1150682,8 +1152215,8 @@
     "value": "蓋薩一世"
    }
   },
-  "lastrevid": 2584744995,
-  "modified": "2026-12-19T09:17:23Z",
+  "lastrevid": 2585185419,
+  "modified": "2026-12-20T22:02:08Z",
   "ns": 0,
   "pageid": 85107,
   "sitelinks": {
@@ -1151857,6 +1153390,10 @@
     "language": "es",
     "value": "Anna Brandell"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Anna Brandell"
+   },
    "nl": {
     "language": "nl",
     "value": "Anna Brandell"
@@ -1151874,8 +1153411,8 @@
     "value": "Anna Brandell"
    }
   },
-  "lastrevid": 2516966621,
-  "modified": "2026-07-13T07:53:24Z",
+  "lastrevid": 2585186636,
+  "modified": "2026-12-20T22:12:04Z",
   "ns": 0,
   "pageid": 84325495,
   "sitelinks": {
@@ -1154554,6 +1156091,10 @@
     "language": "lv",
     "value": "Magnuss Henriksons"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Magnus Henriksson"
+   },
    "nan": {
     "language": "nan",
     "value": "Magnus Henriksson"
@@ -1154615,8 +1156156,8 @@
     "value": "馬格努斯·亨里克松"
    }
   },
-  "lastrevid": 2575005686,
-  "modified": "2026-11-26T02:58:08Z",
+  "lastrevid": 2585186809,
+  "modified": "2026-12-20T22:13:12Z",
   "ns": 0,
   "pageid": 807904,
   "sitelinks": {
@@ -1155153,10 +1156694,14 @@
    "fr": {
     "language": "fr",
     "value": "Pons II de Traînel"
+   },
+   "mul": {
+    "language": "mul",
+    "value": "Pons II de Traînel"
    }
   },
-  "lastrevid": 2552945892,
-  "modified": "2026-10-04T07:06:24Z",
+  "lastrevid": 2585186837,
+  "modified": "2026-12-20T22:13:13Z",
   "ns": 0,
   "pageid": 85125906,
   "sitelinks": {
@@ -1156539,6 +1158084,10 @@
     "language": "ko",
     "value": "차으르 베이"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Chaghri Beg"
+   },
    "nl": {
     "language": "nl",
     "value": "Chaghri Beg"
@@ -1156592,8 +1158141,8 @@
     "value": "恰格勒·贝格"
    }
   },
-  "lastrevid": 2581059556,
-  "modified": "2026-12-11T15:38:23Z",
+  "lastrevid": 2585186886,
+  "modified": "2026-12-20T22:13:15Z",
   "ns": 0,
   "pageid": 821512,
   "sitelinks": {
@@ -1158916,6 +1160465,10 @@
     "language": "it",
     "value": "Albert II. von Sachsen-Wittenberg"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Albert II of Saxe-Wittenberg"
+   },
    "nb": {
     "language": "nb",
     "value": "Albert II. von Sachsen-Wittenberg"
@@ -1158961,8 +1160514,8 @@
     "value": "阿爾貝特二世"
    }
   },
-  "lastrevid": 2582395890,
-  "modified": "2026-12-14T09:57:45Z",
+  "lastrevid": 2585186934,
+  "modified": "2026-12-20T22:13:15Z",
   "ns": 0,
   "pageid": 90408,
   "sitelinks": {
@@ -1160746,13 +1162299,17 @@
     "language": "it",
     "value": "Gissur Teitsson"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Gissur Teitsson"
+   },
    "ru": {
     "language": "ru",
     "value": "Гицур Белый"
    }
   },
-  "lastrevid": 2553757157,
-  "modified": "2026-10-06T04:11:09Z",
+  "lastrevid": 2585186995,
+  "modified": "2026-12-20T22:13:16Z",
   "ns": 0,
   "pageid": 9021354,
   "sitelinks": {
@@ -1161813,6 +1163370,10 @@
     "language": "ka",
     "value": "ტენტიპეტი"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Duatentopet"
+   },
    "nl": {
     "language": "nl",
     "value": "Duatentopet"
@@ -1161854,8 +1163415,8 @@
     "value": "Duatentopet"
    }
   },
-  "lastrevid": 2575598487,
-  "modified": "2026-11-27T22:18:11Z",
+  "lastrevid": 2585187046,
+  "modified": "2026-12-20T22:13:17Z",
   "ns": 0,
   "pageid": 861112,
   "sitelinks": {
@@ -1165654,6 +1167215,10 @@
     "language": "it",
     "value": "Johan Jacob Döbelius"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Johan Jacob Döbelius"
+   },
    "nb": {
     "language": "nb",
     "value": "Johan Jacob Döbelius"
@@ -1165719,8 +1167284,8 @@
     "value": "Johan Jacob Döbelius"
    }
   },
-  "lastrevid": 2582186956,
-  "modified": "2026-12-13T23:10:09Z",
+  "lastrevid": 2585187108,
+  "modified": "2026-12-20T22:13:19Z",
   "ns": 0,
   "pageid": 93377,
   "sitelinks": {
@@ -1169846,6 +1171411,10 @@
     "language": "id",
     "value": "Gyda Svendsdatter"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Gyda Svendsdatter"
+   },
    "nb": {
     "language": "nb",
     "value": "Gyda Sveinsdatter"
@@ -1169875,8 +1171444,8 @@
     "value": "Gyda Svensdotter"
    }
   },
-  "lastrevid": 2583904617,
-  "modified": "2026-12-17T06:03:55Z",
+  "lastrevid": 2585187154,
+  "modified": "2026-12-20T22:13:19Z",
   "ns": 0,
   "pageid": 9384381,
   "sitelinks": {
@@ -1170590,6 +1172159,10 @@
     "language": "en",
     "value": "Friedrich Frommhold von Knorring"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Friedrich Frommhold von Knorring"
+   },
    "nl": {
     "language": "nl",
     "value": "Friedrich Frommhold von Knorring"
@@ -1170599,8 +1172172,8 @@
     "value": "Фридрих Фромгольд фон Кнорринг"
    }
   },
-  "lastrevid": 2542551175,
-  "modified": "2026-09-09T04:23:14Z",
+  "lastrevid": 2585187213,
+  "modified": "2026-12-20T22:13:20Z",
   "ns": 0,
   "pageid": 93871312,
   "sitelinks": {},
@@ -1171746,6 +1173319,10 @@
     "language": "mk",
     "value": "Кристина Хвиде"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Christina Hvide"
+   },
    "nb": {
     "language": "nb",
     "value": "Christine Stigsdatter"
@@ -1171775,8 +1173352,8 @@
     "value": "Крістіна Гвіде"
    }
   },
-  "lastrevid": 2575005890,
-  "modified": "2026-11-26T02:58:57Z",
+  "lastrevid": 2585187268,
+  "modified": "2026-12-20T22:13:22Z",
   "ns": 0,
   "pageid": 902068,
   "sitelinks": {
@@ -1177097,13 +1178674,17 @@
     "language": "fr",
     "value": "Alazie de Châteauneuf"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Alazie de Châteauneuf"
+   },
    "nl": {
     "language": "nl",
     "value": "Alazie de Châteauneuf"
    }
   },
-  "lastrevid": 2543629695,
-  "modified": "2026-09-11T00:37:45Z",
+  "lastrevid": 2585187325,
+  "modified": "2026-12-20T22:13:23Z",
   "ns": 0,
   "pageid": 96163172,
   "sitelinks": {},
@@ -1178200,6 +1179781,10 @@
     "language": "es",
     "value": "Gustaf Jakob Tersmeden"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Gustaf Jakob Tersmeden"
+   },
    "sl": {
     "language": "sl",
     "value": "Gustaf Jakob Tersmeden"
@@ -1178217,8 +1179802,8 @@
     "value": "G. Tersmeden"
    }
   },
-  "lastrevid": 2552402755,
-  "modified": "2026-10-03T03:02:36Z",
+  "lastrevid": 2585187368,
+  "modified": "2026-12-20T22:13:23Z",
   "ns": 0,
   "pageid": 96425801,
   "sitelinks": {
@@ -1179237,6 +1180822,10 @@
     "language": "ga",
     "value": "Maria Christoffersdotter Stenquist"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Maria Christoffersdotter Stenquist"
+   },
    "nl": {
     "language": "nl",
     "value": "Maria Christoffersdotter Stenquist"
@@ -1179258,8 +1180847,8 @@
     "value": "Maria Christoffersdotter Stenquist"
    }
   },
-  "lastrevid": 2571121623,
-  "modified": "2026-11-17T22:55:50Z",
+  "lastrevid": 2585187429,
+  "modified": "2026-12-20T22:13:25Z",
   "ns": 0,
   "pageid": 96749215,
   "sitelinks": {},
@@ -1182015,6 +1183604,10 @@
     "language": "en",
     "value": "Anna Kristina av Bro"
    },
+   "mul": {
+    "language": "mul",
+    "value": "Anna Kristina av Bro"
+   },
    "nl": {
     "language": "nl",
     "value": "Anna Kristina av Bro"
@@ -1182024,8 +1183617,8 @@
     "value": "Anna Christina Natt och Dag"
    }
   },
-  "lastrevid": 2552403266,
-  "modified": "2026-10-03T03:04:09Z",
+  "lastrevid": 2585187489,
+  "modified": "2026-12-20T22:13:26Z",
   "ns": 0,
   "pageid": 97284298,
   "sitelinks": {},
