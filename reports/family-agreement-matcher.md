@@ -181,3 +181,35 @@ being the Ælfthryth error on Wikidata.
 because the shape it refuses was found by hand in the worksheet rather than by the matcher. It is checked against
 that case directly: `GS6Z-RB1` Judith is `F` in the GEDCOM, `wd:Q76300031` Eberhard III is `M` on Wikidata, and the
 pair is refused. It cannot help with Aud against Jorunn, who are both women.
+
+## The 19 single-candidate sibling sets, judged (2026-12-21 08:2x)
+
+The shape that caused the original bug: a sibling set where exactly **one** item exists on Wikidata, so a matcher
+with no name test hands it to every sibling. Two or three unidentified children, one candidate. **17 same, 2 refused.**
+
+The seventeen were settled by one of three things, never by position: an exact name against one sibling and not the
+others (Katarina Bengtsdotter, Gebhard I von Sulzbach, Edith de Warenne, Gisela von Braunschweig); one name in two
+languages (Thorir/Þórir, Maria/Maria, Berthe/Bertha, Святослав/Sviatoslav, Nikolas/Nils, Alice/Adelise); or a byname
+or office carried on both sides (Simon **Skalp** against Simon **Sheath** Huk — the same word; Mathilde **Äbtissin von
+Quedlinburg** against **Matilda, Abbess of Quedlinburg**).
+
+**One was settled by the patronymic against the parents.** `wd:Q4959912` Kristina Karlsdotter had two candidates born
+1432 in the set: Kristina Karlsdotter Bonde and Kristina Eriksson Gyllenstierna. The second is **Eriksson**, which
+contradicts Karl Knutsson as her father, so the record is mis-filed and the identity goes to the first.
+
+### The two refusals
+
+- `wd:Q110302814` **Gyrid Bårdsdatter** — the set holds *two* records of that exact name with those parents, b1420 and
+  b1440. Either two sisters named alike or one of FamilySearch's own duplicates. Nothing here says which carries the
+  item, so neither gets it.
+- `wd:Q56682571` **Judith de Cambrai** — a daughter, and both unidentified children are sons (Arnould and Jean). She
+  is a sister who is not in the GEDCOM at all. The same shape as the Judith von Friaul case, and the reason the sex
+  guard exists.
+
+### Two of these confirm the earlier bug from the other side
+
+`wd:Q130320401` belongs to **Björg Eyvindursdóttir** and `wd:Q135528860` to **Helga yngri Sturludóttir**. The first
+`--by-name` run had handed the first to Helgi Eyvindarson *and* Thurid, and the second to Sighvatur *and* Thórður
+Sturluson — four wrong proposals over two items, and in each case the real owner was a sister nobody had looked at.
+
+**Running total judged by hand: 29 identities (12 + 17), 4 refused, none sent.**
