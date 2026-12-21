@@ -50,3 +50,59 @@ name and dates, under her namosphere and pre-1900 rules. That is the next measur
 number before use.
 
 Nothing here has gone to Wikidata. Nothing does without her explicit go-ahead.
+
+---
+
+## The second measurement: sibling sets resolved by name (2026-12-21 07:0x)
+
+The widening the section above named. A sibling set is admitted, and the siblings are told apart by **name**, which
+is not a position, so it stays inside her 2026-12-09 rule. The strictest form was measured first so that anything
+looser has a number to beat: the person's **first given name must match the candidate's first given name exactly**
+(casefolded) and be **unique on both sides** — one sibling in the GEDCOM family carries it, one candidate item
+carries it. Two brothers both called Johan produce nothing.
+
+| version | proposals | scorable | precision | new identities |
+|---|---:|---:|---:|---:|
+| strict: sole child on both sides | 20 | 18 | 100.0% | 2 |
+| `--by-name`, first attempt | 318 | 171 | 92.4% | 147 |
+| `--by-name` + both guards | **157** | **135** | **99.3%** | **22** |
+
+### The 13 failures of the first attempt, read by hand
+
+Three items were each proposed for **two different people**: `wd:Q135528860` for both Sighvatur and Thórður
+Sturluson, `wd:Q2656291` for two, `wd:Q130320401` for two. This is the original sibling bug in new clothes. The name
+test only ran when there was more than one candidate, so a sibling set with exactly **one** item on Wikidata skipped
+the test entirely and handed that item to every sibling. The fix is that the test runs whenever the person has
+siblings, however many candidates there are.
+
+A second guard follows from the same reading and is cheap: **two proposals naming the same QID cannot both be
+right**, and nothing here says which one is, so both are dropped.
+
+Together these took precision from 92.4% to 99.3% and cut the proposals from 318 to 157. The new identities fall
+from 147 to 22, and that is the honest number: most of the 147 were the bug.
+
+### ⛔ The one remaining failure is not a failure. Wikidata is wrong.
+
+`93HY-N89` **Ælfthryth of Wessex**, daughter of Alfred the Great (`wd:Q83476`) and Ealhswith (`wd:Q242670`).
+
+- The matcher proposed `wd:Q1470395`, *Ælfthryth, Countess of Flanders*, 877–929 — who **is** Alfred the Great's
+  daughter.
+- The ground truth says `wd:Q2746341`, *Ælfthryth, 10th century queen consort of England* — a different woman, born
+  around 945, wife of Edgar the Peaceful, roughly a century later.
+
+`wd:Q2746341` carries `P2889=93HY-N89` today, and that statement is wrong: the FamilySearch id for Alfred's daughter
+sits on the wrong Ælfthryth. `wd:Q1470395` carries no `P2889` at all.
+
+So the matcher's precision on this set is arguably **100%**, and the one disagreement is a defect it found in the
+data it was being scored against. **Not fixed here**: correcting it means removing a `P2889` from a live item, and
+CLAUDE.md § *BE CAUTIOUS ABOUT REMOVING IDS* plus her standing rule that nothing reaches Wikidata without her
+go-ahead both apply.
+
+### What this is worth
+
+**22 new identities at 99.3%**, against 2 at 100% before. Still a floor rather than a solution to the 23,746: the
+test needs both parents identified and an unambiguous first name. The next widening is her namosphere rule —
+Johan/Hans/Johannes are one name before 1900 — which exact matching misses by design. That is the third
+measurement and it needs its own number.
+
+Nothing has gone to Wikidata.

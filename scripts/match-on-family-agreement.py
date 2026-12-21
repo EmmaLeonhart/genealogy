@@ -39,13 +39,39 @@ from gedcom_diff import parse  # noqa: E402
 
 #: With --all-siblings the sole-child gate is lifted, which is how the 48.3% was measured.
 STRICT_OFF = False
+#: With --by-name the sole-child gate is lifted too, but a sibling set is resolved by NAME instead
+#: of by position. Emma, 2026-12-09, is the rule this follows: match only on family agreement,
+#: never on position. A name is not a position, so telling two siblings apart by their names stays
+#: inside that rule where "the second child on each side" never would.
+#:
+#: The test is deliberately the strictest one first, so it has a precision number before anything
+#: looser is tried: the person's first given name must match the candidate's first given name
+#: exactly (casefolded), AND be unique on both sides -- exactly one sibling in the GEDCOM family
+#: carries it, and exactly one candidate item carries it. Where two brothers are both Johan,
+#: nothing is proposed.
+#:
+#: Her namosphere rule (CLAUDE.md, 2026-10-04) says Johan/Hans/Johannes are ONE name before 1900,
+#: so exact matching will miss real pairs. That is the point of measuring exact first: the variant
+#: table is the next widening, and it gets its own number rather than being folded in here.
+BY_NAME = False
+
+
+def given_name(text):
+    """The first given name, casefolded. GEDCOM writes `Given /Surname/`; a label writes it plain."""
+    if not text:
+        return ""
+    head = text.split("/")[0]
+    parts = [w for w in head.replace(",", " ").split() if w]
+    return parts[0].casefold() if parts else ""
 
 
 def main() -> int:
     sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding="utf-8")
     args = sys.argv[1:]
     global STRICT_OFF
-    STRICT_OFF = "--all-siblings" in args
+    global BY_NAME
+    STRICT_OFF = "--all-siblings" in args or "--by-name" in args
+    BY_NAME = "--by-name" in args
     geds = [a for a in args if not a.startswith("--")]
     if not geds:
         print(__doc__)
@@ -59,6 +85,15 @@ def main() -> int:
         if len(p) >= 2 and p[0].startswith("wd:Q"):
             fs_to_qid.setdefault(p[1], p[0])
             qid_to_fs.setdefault(p[0], p[1])
+
+    # The label of each item, for --by-name. mul first, then en: mul is the Latin universal label.
+    label: dict[str, str] = {}
+    if BY_NAME:
+        for line in open(ROOT / "reports/garborg-live-labels.tsv", encoding="utf-8"):
+            c = line.rstrip("\n").split("\t")
+            if len(c) >= 3 and c[0].startswith("wd:Q"):
+                if c[1] == "mul" or (c[1] == "en" and c[0] not in label):
+                    label[c[0]] = c[2]
 
     # (father, mother) -> the items having exactly that pair.
     by_parents: dict[tuple[str, str], list[str]] = collections.defaultdict(list)
@@ -87,6 +122,9 @@ def main() -> int:
         # item to every sibling. One pair proposed the same QID for 15 different people, and
         # precision over the ground truth was 48.3%. So the person must be the sole child on BOTH
         # sides, which is family agreement with no position in it (her rule, 2026-12-09).
+        parents_children: dict[tuple, list] = {}
+        for fam in fams:
+            parents_children[(fam.get("HUSB"), fam.get("WIFE"))] = fam.get("CHIL", [])
         sibs = collections.Counter()
         for fam in fams:
             kids = [c for c in fam.get("CHIL", []) if c in byx]
@@ -111,12 +149,39 @@ def main() -> int:
             # own, CLAUDE.md) or two children. Either way it is not a proposal to make.
             cands = [c for c in cands
                      if qid_to_fs.get(c) in (None, p["fs"])]
+            # ⛔ THE SIBLING BUG, SECOND FORM, measured 2026-12-21. The name test below used to run
+            # only when there was more than one candidate, so a sibling set with exactly ONE item
+            # on Wikidata skipped it and handed that item to every sibling -- the original bug in
+            # new clothes. wd:Q135528860 went to both Sighvatur and Thórður Sturluson, wd:Q2656291
+            # to two people, wd:Q130320401 to two. So the test runs whenever the person HAS
+            # siblings, however many candidates there are.
+            if BY_NAME and (len(cands) > 1 or sibs.get(x, 0) > 1):
+                # Resolve the sibling set by name, unique on BOTH sides or not at all.
+                mine = given_name(p["name"])
+                if not mine:
+                    continue
+                kin = [c for c in (parents_children.get((fa_x, mo_x)) or []) if c in byx]
+                if sum(1 for k in kin if given_name(byx[k]["name"]) == mine) != 1:
+                    continue        # a brother of the same name: nothing to propose
+                named = [c for c in cands if given_name(label.get(c, "")) == mine]
+                if len(named) != 1:
+                    continue        # no candidate with that name, or two of them
+                cands = named
             if len(cands) != 1:
                 continue            # none, or ambiguous: propose nothing
             proposals.append({
                 "fs": p["fs"], "name": p["name"], "proposed": cands[0],
                 "father": fa_q, "mother": mo_q,
                 "known": fs_to_qid.get(p["fs"] or ""), "ged": os.path.basename(ged)})
+
+    # ⛔ ONE ITEM IS ONE PERSON. Whatever reasoning produced them, two proposals naming the same
+    # QID cannot both be right, and there is nothing here to say which one is. Both are dropped.
+    claimed = collections.Counter(r["proposed"] for r in proposals)
+    contested = {q for q, n in claimed.items() if n > 1}
+    if contested:
+        print(f"<!-- dropped {sum(claimed[q] for q in contested)} proposals over "
+              f"{len(contested)} items claimed by more than one person -->")
+    proposals = [r for r in proposals if r["proposed"] not in contested]
 
     scorable = [r for r in proposals if r["known"]]
     right = [r for r in scorable if r["known"] == r["proposed"]]
