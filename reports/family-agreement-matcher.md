@@ -414,3 +414,29 @@ notable, and nothing positional can know which:
 1. the matcher proposed one item for every sibling (15 at once, precision 48.3%);
 2. the name test ran only when there were two or more candidates, so a set with one item skipped it;
 3. the worksheet kept offering an item a verdict had already assigned.
+
+## The smallest multi-candidate families (2026-12-21 12:3x) — and a limit I put in myself
+
+Eight families, one or two children against two or three candidates. **6 identities, 4 refused.** Paired: Filipus
+Arnesson against Filip Arnesson (his brothers Nikolas and Inge being the other two candidates), Foulques IV and
+Geoffroy III of Anjou against Fulk IV and Geoffrey III, Gottfried von Jülich against Godfrey, Count Palatine of
+Lotharingia, and Uda von Metz against Oda of Metz.
+
+### ⛔ One refusal was my own fault, not the data's
+
+`wd:Q21106446` printed on the worksheet as `?`, with no name to judge against, so the family was refused. The item is
+**Mechthild von Kiew**, d1109, with the same father and mother as the GEDCOM's *Mechtild Iaropolkovna*. It showed as
+blank because `fetch-candidate-labels.py` asked for **`mul|en` only**, and this item is labelled in German.
+
+That is a limit I built in a few hours ago and then judged against as though it were the data. It will be hiding other
+cases: any item labelled only in German, French or a Nordic language reads here as nameless, and a nameless candidate
+is refused. The verdict is corrected to `same`.
+
+### A duplicate pair found by refusing
+
+`wd:Q76065625` *Mathilde de Bourgogne* (b963) and `wd:Q139566430` *Mathilde von Burgund* (circa 967) carry **the same
+father `wd:Q506442` and the same mother `wd:Q3053247`**. One person, two items. The GEDCOM's Mathilde matches both
+equally, which is why the family is refused — and the refusal is what surfaced the duplicate. Per CLAUDE.md the pair
+wants the shared id and label and then a merge, which reaches Wikidata and waits on her, like the Werner pair.
+
+**Running total judged by hand: 69 identities, 11 refused, none sent.**
