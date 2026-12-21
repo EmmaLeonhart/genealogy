@@ -52,12 +52,23 @@ possibly worth just not doing much with them anymore." The model of what she wan
 medieval European nobility, Japanese court and daimyo families, the Goths and the Manchu clans. Bure and the
 Scandinavian entry points are left alone; Geni work stays secondary.
 
-**The long-term objectives (Emma, 2026-10-19), with the project otherwise "mostly complete":** get completely linked
-in (1) all the Samaritan high priests, (2) all the pharaohs, (3) all the ancient Chinese, (4) all the Tanba people and
-the Japanese lines generally, as far as they exist. These are the eccentric clusters (`reports/eccentric-clusters.md`)
-and entry-point groups (`reports/entry-point-groups.tsv`). **Not the Zerbib/Guedj cluster** (private modern
-profiles: "just like a no"); the Eritrean Akeletzion cluster is "a maybe", and Emma is "tempted to say" both "should
-be given up on" (same day).
+**⛔ THE FOUR OBJECTIVES ARE SPENT. Emma, 2026-12-21:** *"The ancient Chinese and the Japanese stuff is pretty much
+here. And like most of that stuff is basically complete. Like the genealogy project is for the most part basically
+complete."* So this file does not describe a campaign with four targets any more, and no session quotes those targets
+back to her as live work. *"the Claude.md shouldn't necessarily treat itself as being that much like it anymore"*
+(same day). The pharaohs are arriving on their own through the Adam descendants export, which is where the ancient
+layer now comes from.
+
+**What is actually left of them, in her order:** the Tanba people onto FamilySearch and then every one of them an
+entry point, and after that the Samaritan high priests the same way. Both are already on Geni (her dictation's
+"Jenny"). Both sit at the end of `queue.md` in the inochi-no-michikyo repo with her words. The Tanba carry no
+structural importance — *"The Tamba are not an ultra important thing in reality"*, and the oddness was only that she
+held a particular piece of information about them — and she expects their records may be lost: *"I think they're all
+recorded, but I think they may have ended up being lost."*
+
+The clusters and groups those objectives came from are still the reference: `reports/eccentric-clusters.md` and
+`reports/entry-point-groups.tsv`. **Not the Zerbib/Guedj cluster** (private modern profiles: "just like a no"); the
+Eritrean Akeletzion cluster is "a maybe", and Emma is "tempted to say" both "should be given up on" (2026-10-19).
 
 ## What is left
 
