@@ -1,21 +1,8 @@
 # Sibling sets the exact-name test refuses
 
-25 families. Each is judged by a session reading the evidence, one at a time, under her namosphere and pre-1900 rules — never by a script.
+19 families. Each is judged by a session reading the evidence, one at a time, under her namosphere and pre-1900 rules — never by a script.
 
-## 1. wd:Q333359 Richard I of Normandy × wd:Q270777 Gunnora
-
-Unidentified children in the GEDCOM:
-
-- `LRWM-NZ8` **fils de Normandie**
-
-Wikidata items with those parents and no FamilySearch id:
-
-- `wd:Q13563381` **Fressenda of Hauteville**
-- `wd:Q13589690` **Miruel of Hauteville**
-
-**Verdict:** _(unjudged)_
-
-## 2. wd:Q506442 Conrad I of Burgundy × wd:Q3053247 Matilde de França
+## 1. wd:Q506442 Conrad I of Burgundy × wd:Q3053247 Matilde de França
 
 Unidentified children in the GEDCOM:
 
@@ -28,163 +15,35 @@ Wikidata items with those parents and no FamilySearch id:
 
 **Verdict:** _(unjudged)_
 
-## 3. wd:Q71231 Charles the Bald × wd:Q205359 Ermentrude of Orléans
-
-Unidentified children in the GEDCOM:
-
-- `GX7W-WQR` **Godehilde de France** — b. 864
-
-Wikidata items with those parents and no FamilySearch id:
-
-- `wd:Q24198424` **Hildegard**
-- `wd:Q24198455` **Rotrude**
-
-**Verdict:** _(unjudged)_
-
-## 4. wd:Q83476 Alfred the Great × wd:Q242670 Ealhswith
-
-Unidentified children in the GEDCOM:
-
-- `PF21-ZKW` **Aethelgifu** — b. ABT 875
-- `PZX6-N9Y` **Princess Egwine** — b. 877
-- `PFB9-QJS` **Ethelwerd Prince Of England** — b. ABT 879
-- `P4RG-FTT` **Eadgifu Edgiva** — b. 2 OCT 892
-- `PZ64-2SB` **Aethelhelm  Ealdorman of Wilshire**
-
-Wikidata items with those parents and no FamilySearch id:
-
-- `wd:Q20056428` **Æthelgifu**
-- `wd:Q4418392` **Æthelweard**
-
-**Verdict:** _(unjudged)_
-
-## 5. wd:Q112624734 Hildouin de Nanteuil × wd:Q112624821 Emmeline de Chartres
-
-Unidentified children in the GEDCOM:
-
-- `LHPZ-VGH` **Adéle de Breteuil** — b. 992
-- `GJ1J-B41` **Evrard I de Bréteuïl, Comte Bréteuïl et Vicomte de Chartres** — b. 998
-- `GMXX-DHZ` **Havoise de Breteuil** — b. 1002
-- `G194-C2Z` **Valéran de Breteuil** — b. ABT 1012
-- `G73W-G7V` **Hugues de Breteuil** — b. ABT 1016
-
-Wikidata items with those parents and no FamilySearch id:
-
-- `wd:Q111453001` **Adèle de Nanteuil**
-- `wd:Q27922158` **Everard I of Breteuil**
-- `wd:Q5933233` **Hugh of Langres**
-
-**Verdict:** _(unjudged)_
-
-## 6. wd:Q152256 Conrad II × wd:Q62033 Gisela von Schwaben
-
-Unidentified children in the GEDCOM:
-
-- `LHG4-N8V` **Heinrich III.  Kaiser des Heiligen Römischen Reiches, King of Italy and Burgundy et Duc d' Swabia et Bavaria.** — b. 28 OCT 1017
-- `PSG1-XMJ` **Emelia von Schwaben** — b. ABT 1015
-- `GT3W-VKD` **Beatrix von Schwaben** — b. ABT 1020
-- `P3XW-MP8` **Mathilde von Franken** — b. 1027
-- `P6G8-7FX` **Beatrix** — b. ABT 1030
-
-Wikidata items with those parents and no FamilySearch id:
-
-- `wd:Q153023` **Henry III**
-- `wd:Q542672` **Matilda of Franconia**
-- `wd:Q76067591` **Beatrix Salian**
-
-**Verdict:** _(unjudged)_
-
-## 7. wd:Q188943 Yaroslav the Wise × wd:Q2332287 Ingegerd Olofsdotter of Sweden
+## 2. wd:Q188943 Yaroslav the Wise × wd:Q2332287 Ingegerd Olofsdotter of Sweden
 
 Unidentified children in the GEDCOM:
 
 - `G4PH-JHN` **Ilya Iaroslavich** — b. ABT 1018
 - `LY6V-8G3` **Agatha Iaroslavna** — b. 3 AUG 1018
 - `PXXK-RTS` **Anne O Iaroslavna** — b. 1024
-- `P3B7-DLM` **Svyatoslav Iaroslavich** — b. 1027
-- `LYNR-DH4` **Всеволод I Ярославич  Київський і правитель Київської Русі** — b. ABT 1030
 
 Wikidata items with those parents and no FamilySearch id:
 
-- `wd:Q469731` **Sviatoslav II of Kiev**
-- `wd:Q318434` **Vsevolod I of Kiev**
 - `wd:Q4130535` **Vyacheslav Yaroslavich**
 
 **Verdict:** _(unjudged)_
 
-## 8. wd:Q30301558 Henry I, Count of Berg × wd:Q61314170 Adelaide of Mochental
+## 3. wd:Q382119 Theobald V of Blois × wd:Q235637 Alice of France
 
 Unidentified children in the GEDCOM:
 
-- `G5PT-2PJ` **Richinza von Berg-Schelklingen Ceská Knežna** — b. ABT 1092
-- `GL8L-347` **Heinrich von Berg** — b. ABT 1093
-- `GL8L-8DD` **Sophie von Berg- Schelklingen** — b. 1099
-- `P4SB-1GP` **Bertha von Berg** — b. 1100
-- `G6BF-X57` **Rapoto von Berg-Schelklingen** — b. 1103
-
-Wikidata items with those parents and no FamilySearch id:
-
-- `wd:Q768913` **Sophia of Berg**
-- `wd:Q2613844` **Richeza of Berg**
-- `wd:Q118977667` **Henry II of Berg-Schelklingen**
-
-**Verdict:** _(unjudged)_
-
-## 9. wd:Q3480327 Sighvatr Sturluson × wd:Q1593081 Halldóra Tumadóttir
-
-Unidentified children in the GEDCOM:
-
-- `MQW5-158` **Steinvor Sighvatsdóttir** — b. ABT 1200
-- `M7L3-8WW` **Valgerdur Sighvatsdottir** — b. ABT 1192
-- `LHC7-2C7` **Kolbeinn Sighvatsson** — b. ABT 1201
-- `LHC7-2CZ` **Markus Sighvatsson** — b. ABT 1203
-- `P41H-ZY7` **Þórður Sighvatsson “krókur“** — b. ABT 1220
-- `P41C-73K` **Tumi Sighvatsson “yngri“** — b. 1222
-
-Wikidata items with those parents and no FamilySearch id:
-
-- `wd:Q1593065` **Steinvör Sighvatsdóttir**
-- `wd:Q650940` **Tumi Sighvatsson yngri**
-
-**Verdict:** _(unjudged)_
-
-## 10. wd:Q382119 Theobald V of Blois × wd:Q235637 Alice of France
-
-Unidentified children in the GEDCOM:
-
-- `L6W5-HXD` **Marguerite de Blois** — b. 1170
 - `GVN9-QQL` **Philippe de Blois** — b. ABT 1168
 - `GVNM-CB3` **Adélaïde de Blois** — b. 1172
-- `94F6-F8D` **Élisabeth de Blois comtesse de Chartres** — b. 1180
 
 Wikidata items with those parents and no FamilySearch id:
 
-- `wd:Q288946` **Margaret of Blois**
-- `wd:Q20801714` **Isabelle of Blois**
 - `wd:Q75384394` **Marie de Blois**
 - `wd:Q75384390` **daughter de Blois**
 
 **Verdict:** _(unjudged)_
 
-## 11. wd:Q58394 Hugh II, Count of Ponthieu × wd:Q75301090 Berthe, Dame d'Aumale
-
-Unidentified children in the GEDCOM:
-
-- `GJ15-2NP` **Enguerrand II de Ponthieu comte de Montreuil** — b. ABT 1030
-- `GVKZ-6YX` **fille de Ponthieu** — b. ABT 1025
-- `L51W-BBH` **Enguerrand de Valoignes Count of Ponthieu** — b. ABT 1025
-- `PM4V-J93` **de Ponthieu Robert** — b. ABT 1040
-- `LK9R-5F8` **Anna de Ponthieu** — b. 8 MAR 1034
-
-Wikidata items with those parents and no FamilySearch id:
-
-- `wd:Q115633982` **Adele de Ponthieu**
-- `wd:Q60932` **Enguerrand II, Count of Ponthieu**
-- `wd:Q75464185` **unknown de Ponthieu**
-
-**Verdict:** _(unjudged)_
-
-## 12. wd:Q715062 Herman II, Duke of Swabia × wd:Q3448444 Gerberga of Burgundy
+## 4. wd:Q715062 Herman II, Duke of Swabia × wd:Q3448444 Gerberga of Burgundy
 
 Unidentified children in the GEDCOM:
 
@@ -202,7 +61,7 @@ Wikidata items with those parents and no FamilySearch id:
 
 **Verdict:** _(unjudged)_
 
-## 13. wd:Q333346 Robert I, Count of Flanders × wd:Q1884931 Gertrude of Saxony
+## 5. wd:Q333346 Robert I, Count of Flanders × wd:Q1884931 Gertrude of Saxony
 
 Unidentified children in the GEDCOM:
 
@@ -221,7 +80,7 @@ Wikidata items with those parents and no FamilySearch id:
 
 **Verdict:** _(unjudged)_
 
-## 14. wd:Q37594 William the Conqueror × wd:Q391944 Matilda of Flanders
+## 6. wd:Q37594 William the Conqueror × wd:Q391944 Matilda of Flanders
 
 Unidentified children in the GEDCOM:
 
@@ -240,7 +99,7 @@ Wikidata items with those parents and no FamilySearch id:
 
 **Verdict:** _(unjudged)_
 
-## 15. wd:Q44191858 Eberhard II of Hengebach × wd:Q70901295 Jutta of Jülich
+## 7. wd:Q44191858 Eberhard II of Hengebach × wd:Q70901295 Jutta of Jülich
 
 Unidentified children in the GEDCOM:
 
@@ -259,7 +118,7 @@ Wikidata items with those parents and no FamilySearch id:
 
 **Verdict:** _(unjudged)_
 
-## 16. wd:Q5900594 Karl Ingeborgasson (Lejonbalk) × wd:Q61982215 Ulfhild Sigtryggsdotter
+## 8. wd:Q5900594 Karl Ingeborgasson (Lejonbalk) × wd:Q61982215 Ulfhild Sigtryggsdotter
 
 Unidentified children in the GEDCOM:
 
@@ -278,7 +137,7 @@ Wikidata items with those parents and no FamilySearch id:
 
 **Verdict:** _(unjudged)_
 
-## 17. wd:Q724235 Robert, Count of Mortain × wd:Q56037077 Matilda de Montgomery
+## 9. wd:Q724235 Robert, Count of Mortain × wd:Q56037077 Matilda de Montgomery
 
 Unidentified children in the GEDCOM:
 
@@ -297,7 +156,7 @@ Wikidata items with those parents and no FamilySearch id:
 
 **Verdict:** _(unjudged)_
 
-## 18. wd:Q281245 Frederick I, Duke of Swabia × wd:Q242187 Agnes of Waiblingen
+## 10. wd:Q281245 Frederick I, Duke of Swabia × wd:Q242187 Agnes of Waiblingen
 
 Unidentified children in the GEDCOM:
 
@@ -317,7 +176,7 @@ Wikidata items with those parents and no FamilySearch id:
 
 **Verdict:** _(unjudged)_
 
-## 19. wd:Q3044 Charlemagne × wd:Q234410 Hildegard
+## 11. wd:Q3044 Charlemagne × wd:Q234410 Hildegard
 
 Unidentified children in the GEDCOM:
 
@@ -337,7 +196,7 @@ Wikidata items with those parents and no FamilySearch id:
 
 **Verdict:** _(unjudged)_
 
-## 20. wd:Q1241350 Robert II, Count of Dreux × wd:Q57398928 Yolande de Coucy
+## 12. wd:Q1241350 Robert II, Count of Dreux × wd:Q57398928 Yolande de Coucy
 
 Unidentified children in the GEDCOM:
 
@@ -358,7 +217,7 @@ Wikidata items with those parents and no FamilySearch id:
 
 **Verdict:** _(unjudged)_
 
-## 21. wd:Q53441 Bolesław III Wrymouth × wd:Q68567 Salomea of Berg
+## 13. wd:Q53441 Bolesław III Wrymouth × wd:Q68567 Salomea of Berg
 
 Unidentified children in the GEDCOM:
 
@@ -380,7 +239,7 @@ Wikidata items with those parents and no FamilySearch id:
 
 **Verdict:** _(unjudged)_
 
-## 22. wd:Q14974 Vladimir I Sviatoslavich × wd:Q2298294 Rogneda
+## 14. wd:Q14974 Vladimir I Sviatoslavich × wd:Q2298294 Rogneda
 
 Unidentified children in the GEDCOM:
 
@@ -403,7 +262,7 @@ Wikidata items with those parents and no FamilySearch id:
 
 **Verdict:** _(unjudged)_
 
-## 23. wd:Q469856 Siegfried of Luxembourg × wd:Q3622064 Hedwig of Nordgau
+## 15. wd:Q469856 Siegfried of Luxembourg × wd:Q3622064 Hedwig
 
 Unidentified children in the GEDCOM:
 
@@ -426,7 +285,7 @@ Wikidata items with those parents and no FamilySearch id:
 
 **Verdict:** _(unjudged)_
 
-## 24. wd:Q919247 Eberhard × wd:Q284400 Gisela
+## 16. wd:Q919247 Eberhard × wd:Q284400 Gisela
 
 Unidentified children in the GEDCOM:
 
@@ -449,7 +308,7 @@ Wikidata items with those parents and no FamilySearch id:
 
 **Verdict:** _(unjudged)_
 
-## 25. wd:Q316006 Stephen × wd:Q237886 Adela of Normandy
+## 17. wd:Q316006 Stephen × wd:Q237886 Adela of Normandy
 
 Unidentified children in the GEDCOM:
 
@@ -470,6 +329,58 @@ Wikidata items with those parents and no FamilySearch id:
 - `wd:Q2554504` **Eleanor of Champagne**
 - `wd:Q75384634` **Odo de Blois**
 - `wd:Q75384642` **Alice de Blois**
+
+**Verdict:** _(unjudged)_
+
+## 18. wd:Q70899 Adam × wd:Q830183 Eve
+
+Unidentified children in the GEDCOM:
+
+- `LXL3-GVM` **Azûrâ Bint-Adam** — b. 10 JAN 3870 B.C.
+- `275Q-6GT` **Iqlimah Bint-Adam** — b. 2 JAN 3998 B.C.
+- `L6G6-PQZ` **Cain Qabil Ben-Adam** — b. 1 JAN 3998 B.C.
+- `L7L1-HWZ` **Abel Ben-Adam** — b. 5 MAY 3994 B.C.
+- `LDRL-MSC` **'Âwân Bint-Adam** — b. 13 JAN 3986 B.C.
+- `LJN2-9DY` **Timnor ben Adam** — b. 17 MAY 3982 B.C.
+- `LJN2-SK6` **Ammah bint Adam** — b. 22 SEP 3978 B.C.
+- `G3JR-3JX` **Balbira Jumella Bint-Adam** — b. 20 APR 3890 B.C.
+- `LXWM-KR9` **Seth ben Adam** — b. 3 OCT 3873 B.C.
+
+Wikidata items with those parents and no FamilySearch id:
+
+- `wd:Q205365` **Cain**
+- `wd:Q9641412` **Azura**
+- `wd:Q313421` **Abel**
+- `wd:Q5681043` **Aclima**
+- `wd:Q9639242` **Awan**
+- `wd:Q134373856` **Cain's wife**
+
+**Verdict:** _(unjudged)_
+
+## 19. wd:Q70899 Adam × wd:Q830183 Eve
+
+Unidentified children in the GEDCOM:
+
+- `275Q-6GT` **Iqlimah bint-Adam** — b. 2 JAN 3998 B.C.
+- `L6G6-PQZ` **Cain Qabil ben Adam** — b. 1 JAN 3998 B.C.
+- `LDYB-V8Y` **Abel Habil ben Adam** — b. 5 MAY 3994 B.C.
+- `LDRL-MSC` **'Âwân Bint-Adam** — b. 13 JAN 3986 B.C.
+- `LJN2-9DY` **Timnor ben Adam** — b. 17 MAY 3982 B.C.
+- `LJN2-SK6` **Ammah bint Adam** — b. 22 SEP 3978 B.C.
+- `G3JR-3JX` **Balbira Jumella bint-Adam** — b. 20 APR 3890 B.C.
+- `LXWM-KR9` **Seth ben Adam 2nd Patriarch** — b. 5 SEP 3873 B.C.
+- `LXL3-GVM` **Azûrâ bint Adam** — b. 10 JAN 3870 B.C.
+- `L618-3ZX` **Azûrâ bint Adam** — b. 3765 B.C.
+- `LY8L-9XC` **가인의 아내**
+
+Wikidata items with those parents and no FamilySearch id:
+
+- `wd:Q205365` **Cain**
+- `wd:Q9641412` **Azura**
+- `wd:Q313421` **Abel**
+- `wd:Q5681043` **Aclima**
+- `wd:Q9639242` **Awan**
+- `wd:Q134373856` **Cain's wife**
 
 **Verdict:** _(unjudged)_
 

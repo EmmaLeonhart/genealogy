@@ -595,3 +595,34 @@ children of Conrad II are recorded as Beatrix and only one item is offered, the 
 against three children none of whom is Adele. And `wd:Q75464185` *unknown de Ponthieu* against `GVKZ-6YX` *fille de
 Ponthieu*: **both sides are nameless, and a nameless record cannot be matched to a nameless item** — the mirror of
 the Ålov case, where nameless siblings posed no competition to a named one.
+
+## Eleven more (2026-12-21 15:4x): 14 identities, 7 refused — **153 judged by hand, 37 refused**
+
+**William the Conqueror's daughters came out four at once** — Cécile against Cecilia, Adélaïde against Adeliza,
+Mathilde against Matilda of Normandy, Agathe against Agatha of Normandy — with Constance left over, already identified
+elsewhere. Robert I of Flanders gave three: Baudouin against Baldwin van Vlaanderen, Ogive against Otgiva, and
+Philippe against *Filips van Lo*, Loo being the lordship he held.
+
+### ⛔ The Werl and Swabia children are mixed together in one GEDCOM family
+
+`wd:Q715062` **Herman II, Duke of Swabia** is given six children in the record, and **three of them are von Werl** —
+Rudolf, Hermann II and Bernhard — beside three von Schwaben. `CLAUDE.md` already names this exact confusion as the
+reason an id came off an item: *"an id comes off an item only when the record is clearly another person (Herman II of
+Swabia against Hermann von Arnsberg-Werl)"*. The two Swabian children matched cleanly (Mathilde, Hermann III); the
+Werl three are left alone, and the ordinal is what keeps them apart, since **Hermann II von Werl and Hermann III von
+Schwaben sit in the same sibling list**.
+
+### Two more duplicate records, both FamilySearch's own this time
+
+- `wd:Q333306` **Robert II** — *two* children of Robert I of Flanders are recorded as Robert II, both **b1065**
+  (`9QS2-17L` *le Hiérosolymitain*, `P6KT-XJH` *Ollec*). One person recorded twice.
+- `wd:Q63436701` **Agnes de Mortain** — two children of Robert of Mortain are named Agnes, b1054 and b1056
+  (`PFHC-CK2` *de Conteville*, `M8X3-52W` *de Mortain*). Probably the same.
+
+These are not the Wikidata defects under NE-16: they are duplicates inside the FamilySearch export, which
+`CLAUDE.md` already records as a known kind (*"FamilySearch holds duplicates of its own"*). They need no decision
+from her, only a refusal, which is what they got.
+
+`LT11-D99` **Katarina Karlsdotter Lejonbalk** against `wd:Q101247231` *Karin Karlsdotter* is the Karin rule used the
+way round that confirms rather than separates: Karin **is** Katarina, so this pairs, while Karin against **Kerstin**
+would not.
