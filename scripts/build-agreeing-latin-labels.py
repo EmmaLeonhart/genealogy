@@ -103,6 +103,86 @@ def is_latin(text):
     return all("LATIN" in unicodedata.name(c, "") for c in letters)
 
 
+#: ⛔ **TWO LANGUAGES THAT ARE ONE VOICE ARE ONE VOTE.** Emma, 2026-12-21, on the live batch:
+#: *"the problem is that the agreeing Latin labels are Afrikaans and Dutch"*, and
+#: *"I don't know why the Queen of Sheba is having the Afrikaans label made as its dominant one.
+#: That is kinda insane."*
+#:
+#: `agreement()` counted one vote per language code, on the reasoning at the top of this file that
+#: several languages saying the same thing is several independent editors agreeing. Afrikaans and
+#: Dutch are not independent: the same string is written in both, so any European noble carrying an
+#: `nl` and an `af` label outvoted their lone English label two to one. `wd:Q159888` Queen of Sheba
+#: went out as `Koningin van Sheba`; `wd:Q2506063` Ermengarde, Countess of Maine as
+#: `Ermengarde van Maine`; and about two dozen more in one 500-row window of the 8,312-line batch.
+#:
+#: So a vote is cast by a CLUSTER of mutually intelligible varieties, not by a language code, and
+#: the two-vote minimum means two clusters. A code not listed here is its own cluster, which keeps
+#: English, French, Spanish and the rest exactly as they were.
+LANGUAGE_CLUSTERS = {
+    # Dutch and its close relatives -- the cluster that caused this
+    "nl": "nl", "af": "nl", "li": "nl", "zea": "nl", "vls": "nl", "fy": "nl", "nds-nl": "nl",
+    "nl-informal": "nl",
+    # German and its varieties
+    "de": "de", "de-at": "de", "de-ch": "de", "de-formal": "de", "nds": "de", "bar": "de",
+    "gsw": "de", "lb": "de", "pfl": "de", "ksh": "de", "sli": "de", "stq": "de",
+    # Continental Scandinavian
+    "da": "scn-nordic", "no": "scn-nordic", "nb": "scn-nordic", "nn": "scn-nordic",
+    "sv": "scn-nordic",
+    # Czech and Slovak
+    "cs": "cs", "sk": "cs",
+    # Serbo-Croatian in Latin script
+    "hr": "sh", "bs": "sh", "sh": "sh", "sr-el": "sh",
+    # Iberian clusters
+    "es": "es", "an": "es", "ext": "es", "ast": "es",
+    "pt": "pt", "pt-br": "pt", "gl": "pt",
+    "ca": "ca", "oc": "ca",
+    # Italian and its close varieties
+    "it": "it", "nap": "it", "scn": "it", "lij": "it", "vec": "it", "lmo": "it",
+}
+
+
+#: ⛔ **A TITLE IS NOT A NAME, AND A COMMA IS HOW IT GETS IN.** Emma, 2026-12-21: *"these titles
+#: and stuff always get into the multi-language label and they shouldn't"*. Wikidata disambiguates
+#: people by gluing a description to the name after a comma -- `Leopold V, Duke of Austria`,
+#: `Boleslaus I, Duke of Bohemia`, `Edwin, Sohn Edwards des Älteren`, `Sir Thomas Cave, 1st Bt.`,
+#: `Margareta Ulfsdotter, heiress of (Logolmen)` -- and every one of those went into the 8,312-line
+#: batch as a `mul` label. CLAUDE.md § *A TITLE IS NOT A NAME* and § *A DESCRIPTION MARKER COMES OUT
+#: OF THE LABEL* already say this; nothing enforced it here.
+#:
+#: So a candidate carrying a comma is not eligible, and the label is taken from a language that
+#: writes the name without one. The exception is a generational suffix, which IS part of the name:
+#: `Jr.`, `Sr.`, `the younger`, `d.y.`, and a bare roman numeral.
+#:
+#: This disqualifies a candidate; it never trims one. Cutting `, Duke of Austria` off would invent a
+#: string no editor wrote, and § *A WRONG `mul` IS REPLACED WITH THE RIGHT NAME* wants a real name,
+#: not a derived one. Where every candidate carries a comma, nothing is proposed and the person is
+#: left for a name to be supplied by hand.
+SUFFIX_AFTER_COMMA = re.compile(
+    r"^(?:jr|sr|jun|sen)\.?$"
+    r"|^(?:the\s+)?(?:younger|elder)$"
+    r"|^d\.?\s*[yä]\.?$"                      # Swedish d.y. / d.ä.
+    r"|^[IVXLCDM]+$",
+    re.I,
+)
+
+
+def carries_a_title(text):
+    """True when `text` is a name with a description glued on after a comma.
+
+    Everything after the FIRST comma is tested: `Sir John Ogilvy of Inverquharity, 1st Bt.` is
+    disqualified by `1st Bt.` even though `of Inverquharity` reads like a name.
+    """
+    if "," not in text:
+        return False
+    tail = text.split(",", 1)[1].strip().rstrip(".")
+    return not SUFFIX_AFTER_COMMA.match(tail)
+
+
+def cluster_of(lang):
+    """The voting cluster a language code belongs to; an unlisted code votes for itself."""
+    return LANGUAGE_CLUSTERS.get(lang, lang)
+
+
 def agreement(labels):
     """`(value, languages, distinct)` for one item's labels, or `None` if there is no `mul` room.
 
@@ -111,7 +191,7 @@ def agreement(labels):
     """
     if ((labels.get("mul") or {}).get("value") or "").strip():
         return None
-    folded = collections.Counter()
+    clusters = collections.defaultdict(set)
     display = {}
     for lang, entry in labels.items():
         if lang == "mul":
@@ -119,13 +199,17 @@ def agreement(labels):
         text = " ".join(((entry or {}).get("value") or "").split())
         if not text or not is_latin(text) or MARKER.match(text):
             continue
+        if carries_a_title(text):
+            continue
         key = text.casefold()
-        folded[key] += 1
+        clusters[key].add(cluster_of(lang))
         display.setdefault(key, text)
-    if not folded:
+    if not clusters:
         return None
-    best, count = folded.most_common(1)[0]
-    return display[best], count, len(folded)
+    # Most clusters wins; the casefolded string breaks a tie, so the same input always gives the
+    # same output (CLAUDE.md § SORTING MUST BE DETERMINISTIC).
+    best = min(clusters, key=lambda k: (-len(clusters[k]), k))
+    return display[best], len(clusters[best]), len(clusters)
 
 
 def main() -> int:
