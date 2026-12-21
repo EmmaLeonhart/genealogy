@@ -58,6 +58,16 @@ complete."* So this file does not describe a campaign with four targets any more
 back to her as live work. *"the Claude.md shouldn't necessarily treat itself as being that much like it anymore"*
 (same day).
 
+**⛔ A ROOT IS A REACHABILITY CLAIM, AND ADAM'S CONE IS ONE TRADITION, NOT ANTIQUITY. Ruled 2026-12-21 (Emma):**
+*"Fornjot is not connected to Atom, so it would not likely be something like the entity resolution."* An export
+reaches one cone and nobody else, however long it runs. Adam's descendant cone is **the people FamilySearch threaded
+into the Biblical, Egyptian and Near Eastern descent** — not the ancient world at large. Fornjot `wd:Q389673`, the
+person with the most descendants found on Geni and an entry point with his whole family since 2026-10-02, has **no
+line of his in the Adam export at all**, and never will: the Norse legendary tradition was never attached to Adam. He
+belongs to the ancestor cone of any modern Scandinavian root instead. **Never report a person as "not reached yet"
+without checking whether they are in the cone.** The agenda, with the cones, the measurements and the known data
+defects: [`docs/export-roots-agenda.md`](docs/export-roots-agenda.md).
+
 **And the pharaohs are had too.** Emma, 2026-12-21: *"the pharaohs are also something that's we already have. We don't
 necessarily have all of them on family search"*, and the whole of what is left here *"is a bit more limited than you
 might have been thinking it was."* So the Egyptian Old Kingdom people arriving through the Adam descendants export are
