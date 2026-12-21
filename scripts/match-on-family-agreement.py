@@ -56,6 +56,24 @@ STRICT_OFF = False
 BY_NAME = False
 
 
+def byname_disagrees(ged_name, wd_label):
+    """True when both sides carry a byname past the given name and they share none.
+
+    ⛔ INFORMATIONAL ONLY. THIS NEVER REFUSES A PROPOSAL. A byname that disagrees is not evidence
+    of a different person: Montdidier, Ramerupt and Roucy are one comital family, and two of the
+    twelve sampled new identities on 2026-12-21 paired correctly across exactly that difference.
+    Her namosphere rule is explicit that fuzzy text comparison calls one person two when nothing in
+    the name disagrees, and refusing on a byname would be that mistake in code. The matcher tests
+    only the first given name, so a byname difference is invisible to it; this column makes it
+    visible to whoever reads the row, and changes nothing.
+    """
+    def tail(text):
+        parts = [w.strip(",.'\"") for w in text.replace("/", " ").split()]
+        return {w.casefold() for w in parts[1:] if len(w) > 2}
+    a, b = tail(ged_name or ""), tail(wd_label or "")
+    return bool(a) and bool(b) and not (a & b)
+
+
 def gedcom_sex(path):
     """xref -> M/F, read straight from the file: gedcom_diff.parse drops SEX.
 
@@ -221,7 +239,9 @@ def main() -> int:
             proposals.append({
                 "fs": p["fs"], "name": p["name"], "proposed": cands[0],
                 "father": fa_q, "mother": mo_q,
-                "known": fs_to_qid.get(p["fs"] or ""), "ged": os.path.basename(ged)})
+                "known": fs_to_qid.get(p["fs"] or ""), "ged": os.path.basename(ged),
+                "byname": "byname-differs" if byname_disagrees(p["name"],
+                                                               label.get(cands[0], "")) else ""})
 
     # ⛔ ONE ITEM IS ONE PERSON. Whatever reasoning produced them, two proposals naming the same
     # QID cannot both be right, and there is nothing here to say which one is. Both are dropped.
@@ -247,14 +267,19 @@ def main() -> int:
               "of this may be used yet.")
     print(f"- New identities proposed (no id on Wikidata yet): "
           f"**{len(proposals) - len(scorable):,}**")
+    flagged = [r for r in proposals if r.get("byname")]
+    if flagged:
+        print(f"- Carrying a byname that disagrees, to be READ and not trusted: "
+              f"**{len(flagged):,}** ({100 * len(flagged) / len(proposals):.0f}%)")
 
     with open(ROOT / "reports/family-agreement-proposals.tsv", "w",
               encoding="utf-8", newline="\n") as f:
-        f.write("fs_id\tproposed_qid\tknown_qid\tverdict\tfather_qid\tmother_qid\tname\tgedcom\n")
+        f.write("fs_id\tproposed_qid\tknown_qid\tverdict\tread_this\tfather_qid\tmother_qid"
+                "\tname\tgedcom\n")
         for r in proposals:
             v = "" if not r["known"] else ("right" if r["known"] == r["proposed"] else "WRONG")
-            f.write(f"{r['fs']}\t{r['proposed']}\t{r['known'] or ''}\t{v}\t{r['father']}"
-                    f"\t{r['mother']}\t{r['name']}\t{r['ged']}\n")
+            f.write(f"{r['fs']}\t{r['proposed']}\t{r['known'] or ''}\t{v}\t{r.get('byname', '')}"
+                    f"\t{r['father']}\t{r['mother']}\t{r['name']}\t{r['ged']}\n")
     with open(ROOT / "reports/family-agreement-failures.tsv", "w",
               encoding="utf-8", newline="\n") as f:
         f.write("fs_id\tproposed_qid\tknown_qid\tfather_qid\tmother_qid\tname\tgedcom\n")

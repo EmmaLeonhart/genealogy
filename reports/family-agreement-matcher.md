@@ -355,3 +355,24 @@ sides, so under her rule that a surname does not define a kinship these stand. B
 rather than leaving for someone to find.
 
 **Nothing sent.** 138 proposals, 63 hand verdicts, one Wikidata error and one duplicate of our own, all waiting on her.
+
+## The byname flag, measured — and it predicts nothing (2026-12-21 11:0x)
+
+The previous section called a disagreeing byname "the one thing to watch". It is now a column,
+`read_this`, on every row of `reports/family-agreement-proposals.tsv`, and **95 of the 280 proposals (34%) carry
+one**. The column refuses nothing: a byname that disagrees is not evidence of a different person, and coding a
+refusal on it would be precisely the fuzzy-text mistake her namosphere rule names.
+
+**Split by the flag, on the 142 scorable proposals:**
+
+| | scorable | precision | wrong | new identities |
+|---|---:|---:|---:|---:|
+| byname agrees | 88 | 98.9% | 1 | 97 |
+| byname differs | 54 | 98.1% | 1 | 41 |
+
+**So the flag carries almost no signal**, and the single wrong row that carries it is `93HY-N89` Ælfthryth — the
+Wikidata error, not a matcher error. Set that aside and both groups are clean. Calling it "the one thing to watch"
+overstated it; what it is, is a thing a reader can see, which the matcher's first-given-name test cannot.
+
+It stays in the output for that reason, and because a third of the rows carrying one is worth knowing before anybody
+reads the file expecting the names to line up.
