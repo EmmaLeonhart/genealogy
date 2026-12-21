@@ -663,3 +663,40 @@ form of the `?` case, unlike `wd:Q21106446`, where I refused a family against a 
 Ogive and Ingeltrude belong to no unidentified child. And **two items are offered for one Heilwig von Friaul** —
 `wd:Q75449720` *Hatwige* and `wd:Q28778035` *Heilwise* — which may themselves be duplicates; by the Mathilde rule,
 removing one would not make the other correct.
+
+## The worksheet is exhausted (2026-12-21 16:4x): **184 identities, 45 refused, 1 family left**
+
+The last two families were **Adam and Eve's children**, the root of the whole export, and they arrive twice because
+each GEDCOM renders the set with its own xrefs. Four pair:
+
+- `L6G6-PQZ` **Cain Qabil ben Adam** against `wd:Q205365` *Cain* — Qabil is Cain in Arabic.
+- `275Q-6GT` **Iqlimah bint-Adam** against `wd:Q5681043` *Aclima* — Aclima is the Latinised Iqlima.
+- `LDRL-MSC` **'Âwân Bint-Adam** against `wd:Q9639242` *Awan*.
+- `LY8L-9XC` **가인의 아내** against `wd:Q134373856` ***Cain's wife*** — the Korean reads *Cain's wife* exactly. Both
+  sides are the same traditional placeholder person rather than a name, which is why nothing about the strings would
+  pair them.
+
+**Two refused for the reason the matcher's own global guard exists.** `wd:Q313421` *Abel* is claimed by **two
+FamilySearch records** — `L7L1-HWZ` *Abel Ben-Adam* in one export and `LDYB-V8Y` *Abel Habil ben Adam* in the other —
+and `wd:Q9641412` *Azura* likewise by `LXL3-GVM` and `L618-3ZX`. One item cannot be two people, and choosing between
+two records of equal standing is a coin flip, so both are refused.
+
+Three children — **Timnor**, **Ammah** and **Balbira Jumella** — have no candidate at all: apocryphal children of
+Adam with no Wikidata item.
+
+### Where this leaves the item
+
+| | |
+|---|---:|
+| judged by hand, with a reason each | **184** |
+| refused by hand, with a reason each | **45** |
+| matcher proposals (98.6% on the scorable) | **280** |
+| of those, new identities | **138** |
+| families still open | **1** |
+| **sent to Wikidata** | **0** |
+
+The one family left is the **Mathilde of Burgundy duplicate**, and it stays open on purpose: it cannot be judged
+until the two items are merged, and that is hers to decide. Everything else this instrument could reach has been
+read. **NE-16** is now the whole of what is outstanding — the 138 proposals, and the four Wikidata-side defects
+(Ælfthryth's id on the wrong queen, the Werner duplicate this pipeline created, the Mathilde duplicate, and the two
+Hauteville women standing as Richard I of Normandy's daughters).
