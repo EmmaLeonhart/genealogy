@@ -115,13 +115,22 @@ def main() -> int:
             wd_sex[c[0]] = c[1][:1].upper()
 
     # The label of each item, for --by-name. mul first, then en: mul is the Latin universal label.
+    # ⛔ BOTH FILES, OR THE TEST IS BLIND. garborg-live-labels.tsv holds only the 26,689 items this
+    # account has edited, so for every other candidate the right-hand side of the name comparison
+    # was an empty string and the test declined without saying so. candidate-labels.tsv is the rest,
+    # fetched by scripts/fetch-candidate-labels.py. Measured 2026-12-21: of 14 two-candidate
+    # families judged by hand, 12 were invisible for this reason alone.
     label: dict[str, str] = {}
     if BY_NAME:
-        for line in open(ROOT / "reports/garborg-live-labels.tsv", encoding="utf-8"):
-            c = line.rstrip("\n").split("\t")
-            if len(c) >= 3 and c[0].startswith("wd:Q"):
-                if c[1] == "mul" or (c[1] == "en" and c[0] not in label):
-                    label[c[0]] = c[2]
+        for name in ("reports/garborg-live-labels.tsv", "reports/candidate-labels.tsv"):
+            path = ROOT / name
+            if not path.exists():
+                continue
+            for line in open(path, encoding="utf-8"):
+                c = line.rstrip("\n").split("\t")
+                if len(c) >= 3 and c[0].startswith("wd:Q") and c[2]:
+                    if c[1] == "mul" or (c[1] == "en" and c[0] not in label):
+                        label[c[0]] = c[2]
 
     # (father, mother) -> the items having exactly that pair.
     by_parents: dict[tuple[str, str], list[str]] = collections.defaultdict(list)
