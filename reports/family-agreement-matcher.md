@@ -503,3 +503,32 @@ the same parents and Adela and Aélis can be one name, so the exact spelling is 
   is Nicolaus, so Clausdatter fits both. The same shape as the Gyrid pair, and probably one person recorded twice.
 - `wd:Q4958315` and the other Svantepolksdotter items — neither unidentified child (Lucia, Knut) carries any of the
   three candidate names.
+
+## Twelve more (2026-12-21 13:5x): 17 identities, 2 refused — **105 judged by hand, 19 refused**
+
+### Two that the first given name alone could never settle
+
+- **`PCR9-WZP` Philippe de France — and Louis VI had two sons named Philip, both of them candidates.**
+  `wd:Q470636` *Philip of France* is the co-king; `wd:Q2051323` *Philip of France, Archdeacon of Paris* is his
+  brother. The GEDCOM record says **roi des Francs**, which picks the co-king. Nothing about the name does: this is
+  the case her rule is aimed at, where two siblings really do carry one name and only a title separates them.
+- **`LD9Y-CW9` Adèle de Normandie, duchesse d'Aquitaine against `wd:Q440574` Gerloc — one person under two names.**
+  Rollo's daughter Gerloc took the name Adèle when she married William III of Aquitaine, and the duchy is written on
+  the GEDCOM record. A name test of any strictness refuses this pair; what settles it is knowing that she changed her
+  name. (Her own rule puts the birth name on the label and the married name in the aliases, which is the same fact
+  from the other side.)
+
+### The rest
+
+Lothaire **le Boiteux** against Lothar **the Lame** is one byname in two languages. Hedwige against Havide are both
+Hadewidis. Mathieu Ier against Matthias I carries the ordinal and the duchy. Eudes-**Henri** de Bourgogne against
+**Henry I**, Duke of Burgundy, with his brother Otto standing beside him as the other Burgundian candidate. Ilona /
+Helena / Jelena Árpádházi against Helen of Hungary. Then the plain pairs: Agathe/Agatha, Euphémia/Euphemia,
+Béatrice/Beatrice, Margareta/Margarete, Karl/Carl, Philippe/Philip, Rotrud/Rotrude, Berthe/Bertha, Gisèle/Gisela —
+three of those last from Lothair I's daughters in one family.
+
+### The refusals
+
+`wd:Q5770661` **Gregorius Dagsson** is a son and all three unidentified children of Dag Eilivsson are daughters — the
+sex guard's shape again, caught by reading. The two remaining Svantepolksdotter items carry names (Ingrid, Ingegerd)
+that neither unidentified child has.
