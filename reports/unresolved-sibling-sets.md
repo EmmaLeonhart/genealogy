@@ -1,300 +1,21 @@
 # Sibling sets the exact-name test refuses
 
-95 families. Each is judged by a session reading the evidence, one at a time, under her namosphere and pre-1900 rules — never by a script.
+62 families. Each is judged by a session reading the evidence, one at a time, under her namosphere and pre-1900 rules — never by a script.
 
-## 1. wd:Q1367604 Rǫgnvaldr Eysteinsson × wd:Q2722233 Hildr Hrólfsdóttir
-
-Unidentified children in the GEDCOM:
-
-- `PF5N-4N4` **Rollo Count of Rouen** — b. 860
-
-Wikidata items with those parents and no FamilySearch id:
-
-- `wd:Q720262` **Þórir þegjandi Rǫgnvaldsson**
-
-**Verdict:** _(unjudged)_
-
-## 2. wd:Q203647 Harald III of Norway × wd:Q2284422 Elisiv of Kiev
+## 1. wd:Q375309 Inge the Elder × wd:Q3112191 Helena
 
 Unidentified children in the GEDCOM:
 
-- `G4SQ-YDS` **Asta Haraldsdotter** — b. ABT 1045
+- `GB83-5BQ` **Sigrid Björnsdr Ulfhild Ingesdotter** — b. ABT 1102
+- `GB8Q-BYQ` **Ingrid Ingesdotter** — b. ABT 1104
 
 Wikidata items with those parents and no FamilySearch id:
 
-- `wd:Q3432384` **Maria Haraldsdotter**
+- `wd:Q4958322` **Catherine Ingesdotter of Sweden**
 
 **Verdict:** _(unjudged)_
 
-## 3. wd:Q2366364 Sune Folkesson × wd:Q2709490 Princess Helena Sverkersdotter of Sweden
-
-Unidentified children in the GEDCOM:
-
-- `9ZCD-HTF` **Sunesdotter** — b. 1225
-
-Wikidata items with those parents and no FamilySearch id:
-
-- `wd:Q2721477` **Katarina Sunesdotter**
-
-**Verdict:** _(unjudged)_
-
-## 4. wd:Q26970861 Halkel Huk × wd:Q75291987 Sigrid Asulfsdatter
-
-Unidentified children in the GEDCOM:
-
-- `GLDW-QL4` **Jon Hallkjellsen Smor** — b. 1135
-
-Wikidata items with those parents and no FamilySearch id:
-
-- `wd:Q28717952` **Simon Skalp**
-
-**Verdict:** _(unjudged)_
-
-## 5. wd:Q476670 Lambert II, Count of Louvain × wd:Q2341156 Oda of Verdun
-
-Unidentified children in the GEDCOM:
-
-- `G52F-3ZR` **Reinier van Leuven** — b. ABT 1022
-
-Wikidata items with those parents and no FamilySearch id:
-
-- `wd:Q52504190` **Adela of Louvain**
-
-**Verdict:** _(unjudged)_
-
-## 6. wd:Q5569990 Bengt Magnusson × wd:Q4978551 Sigrid
-
-Unidentified children in the GEDCOM:
-
-- `GBWC-7NQ` **Ramborg Bengtsdotter** — b. 1278
-
-Wikidata items with those parents and no FamilySearch id:
-
-- `wd:Q96240853` **Katarina Bengtsdotter**
-
-**Verdict:** _(unjudged)_
-
-## 7. wd:Q64318 Herman IV, Duke of Swabia × wd:Q275998 Adelaide of Susa
-
-Unidentified children in the GEDCOM:
-
-- `GZRS-MDS` **Hermann I. von Kastl** — b. ABT 1026
-
-Wikidata items with those parents and no FamilySearch id:
-
-- `wd:Q96074866` **Gebhard I von Sulzbach**
-
-**Verdict:** _(unjudged)_
-
-## 8. wd:Q103781665 Gunnar Thoraldsonn i Bjorgvin × wd:Q103781680 Gyrid Eiriksdottir Galte, heiress of Straum
-
-Unidentified children in the GEDCOM:
-
-- `GF1J-8RP` **Toralde Gunnarsson Kane** — b. 1370
-- `GY35-R5T` **Gaute Gunnarsson Kane** — b. 1373
-
-Wikidata items with those parents and no FamilySearch id:
-
-- `wd:Q103781649` **knight Nikolas Gunnarsonn 'Kane'**
-
-**Verdict:** _(unjudged)_
-
-## 9. wd:Q1687299 William de Warenne, 1st Earl of Surrey × wd:Q5618674 Gundred
-
-Unidentified children in the GEDCOM:
-
-- `G52F-MJG` **Gundred de Warenne** — b. 13 FEB 1085
-- `L41W-ZCJ` **Rainald de Warenne** — b. ABT 1086
-
-Wikidata items with those parents and no FamilySearch id:
-
-- `wd:Q61963092` **Edith de Warenne**
-
-**Verdict:** _(unjudged)_
-
-## 10. wd:Q203501 Igor of Kiev × wd:Q193198 Olga of Kiev
-
-Unidentified children in the GEDCOM:
-
-- `GNZ4-SNC` **Vladislav Igorevich  of Kyiv** — b. 920
-- `GNZ4-J56` **Gleb Igorevich  of Kyiv** — b. 946
-
-Wikidata items with those parents and no FamilySearch id:
-
-- `wd:Q1058572` **Sviatoslav I of Kiev**
-
-**Verdict:** _(unjudged)_
-
-## 11. wd:Q203792 Robert Guiscard × wd:Q174452 Alberada of Buonalbergo
-
-Unidentified children in the GEDCOM:
-
-- `GX6H-RKQ` **Mabille de Hauteville** — b. 1059
-
-Wikidata items with those parents and no FamilySearch id:
-
-- `wd:Q220806` **Bohemond I of Antioch**
-- `wd:Q1581384` **Emma of Hauteville**
-
-**Verdict:** _(unjudged)_
-
-## 12. wd:Q2991706 Gleb Vseslavitj × wd:Q12078166 Anastasia Yaropolkovna of Minsk
-
-Unidentified children in the GEDCOM:
-
-- `GZT2-JKL` **Iziaslav Glebovich** — b. BEF 1119
-
-Wikidata items with those parents and no FamilySearch id:
-
-- `wd:Q17045022` **Vsevolod Glebovitsch, Prince of Strezev**
-- `wd:Q2472196` **Rostislav Glebovich**
-
-**Verdict:** _(unjudged)_
-
-## 13. wd:Q310433 Karl Knutsson × wd:Q75393639 Birgitta Turesdotter (Bielke)
-
-Unidentified children in the GEDCOM:
-
-- `PCR4-QWN` **Kristina Eriksson Gyllenstierna** — b. 1432
-- `GTZX-BQY` **Ture Karlsson Bonde** — b. 1443
-
-Wikidata items with those parents and no FamilySearch id:
-
-- `wd:Q4959912` **Kristina Karlsdotter**
-
-**Verdict:** _(unjudged)_
-
-## 14. wd:Q382339 William V, Duke of Aquitaine × wd:Q1185368 Agnes of Burgundy, Duchess of Aquitaine
-
-Unidentified children in the GEDCOM:
-
-- `G5MM-WLH` **Béatrice de Poitiers** — b. 1020
-
-Wikidata items with those parents and no FamilySearch id:
-
-- `wd:Q385211` **William VII, Duke of Aquitaine**
-- `wd:Q462896` **Guy-Geoffroy d'Aquitaine**
-
-**Verdict:** _(unjudged)_
-
-## 15. wd:Q435137 Bernard II × wd:Q4847195 Eilika of Schweinfurt
-
-Unidentified children in the GEDCOM:
-
-- `LBWR-LCB` **Hedwig Billung von Sachsen** — b. 1041
-
-Wikidata items with those parents and no FamilySearch id:
-
-- `wd:Q545657` **Ordulf**
-- `wd:Q19960317` **Hermann**
-
-**Verdict:** _(unjudged)_
-
-## 16. wd:Q437435 Rudolph I of Burgundy × wd:Q2527781 Guilla of Provence
-
-Unidentified children in the GEDCOM:
-
-- `G5JB-JKJ` **Louis de Bourgogne** — b. ABT 910
-
-Wikidata items with those parents and no FamilySearch id:
-
-- `wd:Q442257` **Rudolph II of Burgundy**
-- `wd:Q109544928` **Waldrada of Burgundy**
-
-**Verdict:** _(unjudged)_
-
-## 17. wd:Q43915 Otto I the Great × wd:Q76802 Adelaide of Italy
-
-Unidentified children in the GEDCOM:
-
-- `G2VP-4X4` **Heinrich von Sachsen** — b. BET 952 AND 953
-- `GSXP-LM6` **Bruno von Sachsen** — b. ABT 953
-
-Wikidata items with those parents and no FamilySearch id:
-
-- `wd:Q273319` **Matilda, Abbess of Quedlinburg**
-
-**Verdict:** _(unjudged)_
-
-## 18. wd:Q476342 Brun I, Count of Brunswick × wd:Q62033 Gisela von Schwaben
-
-Unidentified children in the GEDCOM:
-
-- `GC4C-QMW` **Gräfin von Braunschweig** — b. ABT 1011
-- `G1H2-WBC` **Tochter von Braunschweig** — b. 1007
-
-Wikidata items with those parents and no FamilySearch id:
-
-- `wd:Q96245340` **Gisela of Brunswick**
-
-**Verdict:** _(unjudged)_
-
-## 19. wd:Q5853737 ? × wd:Q130320417 Rafertach ingen Cearbhaill
-
-Unidentified children in the GEDCOM:
-
-- `G6T8-CR1` **Snæbjörn Eyvindursson** — b. 845
-- `LDLH-3S1` **Oleg Eyvindursson** — b. AFT 847
-
-Wikidata items with those parents and no FamilySearch id:
-
-- `wd:Q130320401` **Bjørg Eyvindardottir**
-
-**Verdict:** _(unjudged)_
-
-## 20. wd:Q60094 Henry IV × wd:Q237709 Bertha of Savoy
-
-Unidentified children in the GEDCOM:
-
-- `PXHZ-VX4` **Adelheid** — b. ABT 1070
-
-Wikidata items with those parents and no FamilySearch id:
-
-- `wd:Q151707` **Henry V**
-- `wd:Q455181` **Conrad II of Italy**
-
-**Verdict:** _(unjudged)_
-
-## 21. wd:Q705998 Boso, Margrave of Tuscany × wd:Q15730031 Willa of Burgundy
-
-Unidentified children in the GEDCOM:
-
-- `P42N-2RB` **Rotbald Ier de Provence** — b. 907
-- `GYNZ-GFF` **Richilde d'Arles second wife of charles** — b. ABT 917
-
-Wikidata items with those parents and no FamilySearch id:
-
-- `wd:Q7337853` **Bertha, Countess of Arles**
-
-**Verdict:** _(unjudged)_
-
-## 22. wd:Q9080161 Sturla Þórðarson (elder) × wd:Q133796430 Guðný Böðvarsdóttir
-
-Unidentified children in the GEDCOM:
-
-- `KCSG-SW7` **Gudusonar Sturlason** — b. ABT 1148
-- `LH84-2G1` **Vigdís Sturludóttir** — b. ABT 1180
-
-Wikidata items with those parents and no FamilySearch id:
-
-- `wd:Q135528860` **Helga Sturludóttir**
-
-**Verdict:** _(unjudged)_
-
-## 23. wd:Q940404 ? × wd:Q530370 Judith of Lens
-
-Unidentified children in the GEDCOM:
-
-- `LY2R-ZK5` **Eadulph Cudel Northumbria** — b. 1070
-- `P4RG-4NB` **Uchtred Fitzwaltheof** — b. 1074
-
-Wikidata items with those parents and no FamilySearch id:
-
-- `wd:Q61911687` **Alice of Northumberland**
-
-**Verdict:** _(unjudged)_
-
-## 24. wd:Q101248138 Arne på Ståreim × wd:Q438469 Ingrid Ragnvaldsdotter
+## 2. wd:Q101248138 Arne på Ståreim × wd:Q438469 Ingrid Ragnvaldsdotter
 
 Unidentified children in the GEDCOM:
 
@@ -308,7 +29,7 @@ Wikidata items with those parents and no FamilySearch id:
 
 **Verdict:** _(unjudged)_
 
-## 25. wd:Q116005489 Guillaume I, Châtelain de Saint Omer × wd:Q116005490 Aganitrude van Brugge
+## 3. wd:Q116005489 Guillaume I, Châtelain de Saint Omer × wd:Q116005490 Aganitrude van Brugge
 
 Unidentified children in the GEDCOM:
 
@@ -322,7 +43,7 @@ Wikidata items with those parents and no FamilySearch id:
 
 **Verdict:** _(unjudged)_
 
-## 26. wd:Q1343016 Yaropolk Izyaslavich × wd:Q18244659 Kunigunde of Meissen
+## 4. wd:Q1343016 Yaropolk Izyaslavich × wd:Q18244659 Kunigunde of Meissen
 
 Unidentified children in the GEDCOM:
 
@@ -336,49 +57,7 @@ Wikidata items with those parents and no FamilySearch id:
 
 **Verdict:** _(unjudged)_
 
-## 27. wd:Q141205930 Olav Knutson Randa Håland × wd:Q141216400 Margreta Lauritsdatter Øvre Bjørheim
-
-Unidentified children in the GEDCOM:
-
-- `LZYC-MBX` **Guri Olavsd Håland** — b. ABT 1568
-- `GBB2-VGN` **Ei Olavsd Håland d.e** — b. 1575
-- `LZ8Z-N2S` **Ei Olavsd Håland d.y**
-
-Wikidata items with those parents and no FamilySearch id:
-
-- `wd:Q141216396` **Lisbet Olavsdatter Håland**
-
-**Verdict:** _(unjudged)_
-
-## 28. wd:Q2448909 Gudrød the Hunter × wd:Q122890477 Alfhild
-
-Unidentified children in the GEDCOM:
-
-- `PWPQ-SR5` **Godefrid von Haithabu** — b. ABT 785
-- `PWPS-B4M` **Ragnar von Haithabu** — b. ABT 790
-- `PWP3-8XD` **Rolf von Haithabu** — b. ABT 790
-
-Wikidata items with those parents and no FamilySearch id:
-
-- `wd:Q2560871` **Olaf Geirstad-Alf**
-
-**Verdict:** _(unjudged)_
-
-## 29. wd:Q375309 Inge the Elder × wd:Q3112191 Helena
-
-Unidentified children in the GEDCOM:
-
-- `GB83-5BQ` **Sigrid Björnsdr Ulfhild Ingesdotter** — b. ABT 1102
-- `GB8Q-BYQ` **Ingrid Ingesdotter** — b. ABT 1104
-
-Wikidata items with those parents and no FamilySearch id:
-
-- `wd:Q6061198` **Ragvald Ingesson**
-- `wd:Q4958322` **Catherine Ingesdotter of Sweden**
-
-**Verdict:** _(unjudged)_
-
-## 30. wd:Q506442 Conrad I of Burgundy × wd:Q3053247 Matilde de França
+## 5. wd:Q506442 Conrad I of Burgundy × wd:Q3053247 Matilde de França
 
 Unidentified children in the GEDCOM:
 
@@ -392,21 +71,7 @@ Wikidata items with those parents and no FamilySearch id:
 
 **Verdict:** _(unjudged)_
 
-## 31. wd:Q5730329 Filip (Aspenäsätten) × wd:Q62007901 Cecilia Knutsdotter (Bjälboätten)
-
-Unidentified children in the GEDCOM:
-
-- `MDQ9-YDF` **Ingegärd Filipsdotter** — b. 1214
-- `G9R6-3HW` **Filipsdotter** — b. ABT 1220
-- `93TZ-FSP` **Katarina Filipsdotter**
-
-Wikidata items with those parents and no FamilySearch id:
-
-- `wd:Q5576547` **Birger Filipsson**
-
-**Verdict:** _(unjudged)_
-
-## 32. wd:Q58907 Philip I of France × wd:Q242601 ?
+## 6. wd:Q58907 Philip I of France × wd:Q242601 ?
 
 Unidentified children in the GEDCOM:
 
@@ -420,36 +85,7 @@ Wikidata items with those parents and no FamilySearch id:
 
 **Verdict:** _(unjudged)_
 
-## 33. wd:Q941303 Eustace I, Count of Boulogne × wd:Q1885815 Matilda of Louvain
-
-Unidentified children in the GEDCOM:
-
-- `PMRV-22X` **Judith de Boulogne** — b. 1020
-- `LYYX-5XJ` **Ida de Boulogne** — b. 1022
-- `GST2-CHH` **Geoffroy de Boulogne** — b. 1030
-
-Wikidata items with those parents and no FamilySearch id:
-
-- `wd:Q3057472` **Gerberga of Boulogne**
-
-**Verdict:** _(unjudged)_
-
-## 34. wd:Q130781139 Milon V de Tonnerre × wd:Q75402863 Azeka de Bar
-
-Unidentified children in the GEDCOM:
-
-- `G57N-KHQ` **Renaud de Tonnerre** — b. 1012
-- `G47S-S8W` **Gui de Tonnerre** — b. BET 1025 AND 1030
-- `G3MP-61R` **Warner de Tonnerre** — b. ABT 1032
-- `GZ3P-P12` **Geoffrey de Tonnerre** — b. ABT 1035
-
-Wikidata items with those parents and no FamilySearch id:
-
-- `wd:Q60832086` **Hugues-Renaud de Bar**
-
-**Verdict:** _(unjudged)_
-
-## 35. wd:Q1310403 Geoffrey II, Count of Gâtinais × wd:Q263343 Ermengarde of Anjou, Duchess of Burgundy
+## 7. wd:Q1310403 Geoffrey II, Count of Gâtinais × wd:Q263343 Ermengarde of Anjou, Duchess of Burgundy
 
 Unidentified children in the GEDCOM:
 
@@ -464,7 +100,7 @@ Wikidata items with those parents and no FamilySearch id:
 
 **Verdict:** _(unjudged)_
 
-## 36. wd:Q1928688 Gerard of Metz × wd:Q7163638 Oda of Saxony
+## 8. wd:Q1928688 Gerard of Metz × wd:Q7163638 Oda of Saxony
 
 Unidentified children in the GEDCOM:
 
@@ -479,22 +115,7 @@ Wikidata items with those parents and no FamilySearch id:
 
 **Verdict:** _(unjudged)_
 
-## 37. wd:Q31704 Hákon Sigurðsson × wd:Q19392764 Tora Skagesdatter
-
-Unidentified children in the GEDCOM:
-
-- `GXGH-SBZ` **Arnljot Hakonsson** — b. ABT 968
-- `LRFW-FFD` **Heming Hakonsson Grant** — b. 968
-- `GZLH-QXW` **Ramveig Håkonsdatter** — b. ABT 977
-- `GRHX-DLV` **Sigurd Hákonsson**
-
-Wikidata items with those parents and no FamilySearch id:
-
-- `wd:Q121643089` **Ingebjörg Håkonsdatter**
-
-**Verdict:** _(unjudged)_
-
-## 38. wd:Q43974 Louis the Pious × wd:Q231827 Ermengarda de Hesbaye
+## 9. wd:Q43974 Louis the Pious × wd:Q231827 Ermengarda de Hesbaye
 
 Unidentified children in the GEDCOM:
 
@@ -509,7 +130,7 @@ Wikidata items with those parents and no FamilySearch id:
 
 **Verdict:** _(unjudged)_
 
-## 39. wd:Q469603 Charles, Duke of Lower Lorraine × wd:Q76021047 Adelaide of Troyes
+## 10. wd:Q469603 Charles, Duke of Lower Lorraine × wd:Q76021047 Adelaide of Troyes
 
 Unidentified children in the GEDCOM:
 
@@ -524,22 +145,7 @@ Wikidata items with those parents and no FamilySearch id:
 
 **Verdict:** _(unjudged)_
 
-## 40. wd:Q5576561 Birger Persson × wd:Q18326118 Ingeborg Bengtsdotter
-
-Unidentified children in the GEDCOM:
-
-- `GBZ3-4W3` **Per Birgersson "Finsta"** — b. ABT 1291
-- `G96M-P8K` **Bengt Birgersson** — b. ABT 1305
-- `LK54-V53` **Margaretha Birgersdotter, Finsta** — b. 1307
-- `GBZ3-133` **Ingrid Birgersdotter Finsta** — b. 1309
-
-Wikidata items with those parents and no FamilySearch id:
-
-- `wd:Q5824847` **Israel Birgersson**
-
-**Verdict:** _(unjudged)_
-
-## 41. wd:Q5775141 Gudmar Magnusson × wd:Q101247393 Margareta Ulfsdotter, heiress of (Logolmen)
+## 11. wd:Q5775141 Gudmar Magnusson × wd:Q101247393 Margareta Ulfsdotter, heiress of (Logolmen)
 
 Unidentified children in the GEDCOM:
 
@@ -554,7 +160,7 @@ Wikidata items with those parents and no FamilySearch id:
 
 **Verdict:** _(unjudged)_
 
-## 42. wd:Q68508 ? × wd:Q230507 ?
+## 12. wd:Q68508 ? × wd:Q230507 ?
 
 Unidentified children in the GEDCOM:
 
@@ -569,22 +175,7 @@ Wikidata items with those parents and no FamilySearch id:
 
 **Verdict:** _(unjudged)_
 
-## 43. wd:Q9053166 Orm Eilivsonn, Jarl av Oplandene × wd:Q98697974 Sigrid Finnsdottir av Austraat og Halland
-
-Unidentified children in the GEDCOM:
-
-- `GT6D-6Z5` **Agmund Ormsson** — b. ABT 1035
-- `GNCQ-3W8` **Gaut Ormsson Ormesen** — b. BEF 1090
-- `GSWL-ZL3` **Gamel Ormssen**
-- `GNCQ-X9R` **Eiliv Ormsson Bratsberg** — b. ABT 1042
-
-Wikidata items with those parents and no FamilySearch id:
-
-- `wd:Q127427240` **Ragna Ormsdatter**
-
-**Verdict:** _(unjudged)_
-
-## 44. wd:Q12306503 Nicolaus Ottesen [Limbek] × wd:Q101248388 Ide
+## 13. wd:Q12306503 Nicolaus Ottesen [Limbek] × wd:Q101248388 Ide
 
 Unidentified children in the GEDCOM:
 
@@ -600,7 +191,7 @@ Wikidata items with those parents and no FamilySearch id:
 
 **Verdict:** _(unjudged)_
 
-## 45. wd:Q16187968 Dag Eilivsson × wd:Q26327689 Ragnhild Skoftesdotter
+## 14. wd:Q16187968 Dag Eilivsson × wd:Q26327689 Ragnhild Skoftesdotter
 
 Unidentified children in the GEDCOM:
 
@@ -616,7 +207,7 @@ Wikidata items with those parents and no FamilySearch id:
 
 **Verdict:** _(unjudged)_
 
-## 46. wd:Q273773 Rollo × wd:Q463626 Poppa of Bayeux
+## 15. wd:Q273773 Rollo × wd:Q463626 Poppa of Bayeux
 
 Unidentified children in the GEDCOM:
 
@@ -632,7 +223,7 @@ Wikidata items with those parents and no FamilySearch id:
 
 **Verdict:** _(unjudged)_
 
-## 47. wd:Q312613 Richard II × wd:Q2733546 Judith of Brittany
+## 16. wd:Q312613 Richard II × wd:Q2733546 Judith of Brittany
 
 Unidentified children in the GEDCOM:
 
@@ -648,7 +239,7 @@ Wikidata items with those parents and no FamilySearch id:
 
 **Verdict:** _(unjudged)_
 
-## 48. wd:Q317933 Hugh the Great × wd:Q43961 Hedwig of Saxony
+## 17. wd:Q317933 Hugh the Great × wd:Q43961 Hedwig of Saxony
 
 Unidentified children in the GEDCOM:
 
@@ -664,7 +255,7 @@ Wikidata items with those parents and no FamilySearch id:
 
 **Verdict:** _(unjudged)_
 
-## 49. wd:Q365072 Sverker II of Sweden × wd:Q2183430 Bengta Ebbesdotter Ebbesdatter Hvide
+## 18. wd:Q365072 Sverker II of Sweden × wd:Q2183430 Bengta Ebbesdotter Ebbesdatter Hvide
 
 Unidentified children in the GEDCOM:
 
@@ -680,23 +271,7 @@ Wikidata items with those parents and no FamilySearch id:
 
 **Verdict:** _(unjudged)_
 
-## 50. wd:Q565737 Bernhard, Count of Anhalt × wd:Q63389795 Judith of Greater Poland
-
-Unidentified children in the GEDCOM:
-
-- `PZSV-LWD` **Adelheid von Sachsen** — b. ABT 1170
-- `LQ55-NJ2` **Hedwig von Sachsen** — b. ABT 1172
-- `GDC3-QQT` **Heinrich I von Sachsen** — b. ABT 1176
-- `KZQ7-8PV` **Johann von Sachsen** — b. ABT 1178
-- `LQ55-NJH` **Magnus von Sachsen** — b. 1185
-
-Wikidata items with those parents and no FamilySearch id:
-
-- `wd:Q2302674` **Sophia von Sachsen**
-
-**Verdict:** _(unjudged)_
-
-## 51. wd:Q6197518 Svantepolk Knutsson × wd:Q4981287 Benedicta of Bjelbo
+## 19. wd:Q6197518 Svantepolk Knutsson × wd:Q4981287 Benedicta of Bjelbo
 
 Unidentified children in the GEDCOM:
 
@@ -712,7 +287,7 @@ Wikidata items with those parents and no FamilySearch id:
 
 **Verdict:** _(unjudged)_
 
-## 52. wd:Q81212 Pepin the Short × wd:Q266751 Bertrada of Laon
+## 20. wd:Q81212 Pepin the Short × wd:Q266751 Bertrada of Laon
 
 Unidentified children in the GEDCOM:
 
@@ -728,7 +303,7 @@ Wikidata items with those parents and no FamilySearch id:
 
 **Verdict:** _(unjudged)_
 
-## 53. wd:Q165883 Louis VI of France × wd:Q230561 Adelaide of Maurienne
+## 21. wd:Q165883 Louis VI of France × wd:Q230561 Adelaide of Maurienne
 
 Unidentified children in the GEDCOM:
 
@@ -745,7 +320,7 @@ Wikidata items with those parents and no FamilySearch id:
 
 **Verdict:** _(unjudged)_
 
-## 54. wd:Q311351 Béla I of Hungary × wd:Q447333 Richeza of Poland, Queen of Hungary
+## 22. wd:Q311351 Béla I of Hungary × wd:Q447333 Richeza of Poland, Queen of Hungary
 
 Unidentified children in the GEDCOM:
 
@@ -762,7 +337,7 @@ Wikidata items with those parents and no FamilySearch id:
 
 **Verdict:** _(unjudged)_
 
-## 55. wd:Q513843 Herbert II of Vermandois × wd:Q6051215 Adela of France
+## 23. wd:Q513843 Herbert II of Vermandois × wd:Q6051215 Adela of France
 
 Unidentified children in the GEDCOM:
 
@@ -779,7 +354,7 @@ Wikidata items with those parents and no FamilySearch id:
 
 **Verdict:** _(unjudged)_
 
-## 56. wd:Q5569998 Bengt Turesson × wd:Q18326113 Ingeborg Magnusdotter
+## 24. wd:Q5569998 Bengt Turesson × wd:Q18326113 Ingeborg Magnusdotter
 
 Unidentified children in the GEDCOM:
 
@@ -796,7 +371,7 @@ Wikidata items with those parents and no FamilySearch id:
 
 **Verdict:** _(unjudged)_
 
-## 57. wd:Q82686 ? × wd:Q267849 ?
+## 25. wd:Q82686 ? × wd:Q267849 ?
 
 Unidentified children in the GEDCOM:
 
@@ -813,7 +388,7 @@ Wikidata items with those parents and no FamilySearch id:
 
 **Verdict:** _(unjudged)_
 
-## 58. wd:Q930741 Albert III of Namur × wd:Q3147770 Ida of Saxony
+## 26. wd:Q930741 Albert III of Namur × wd:Q3147770 Ida of Saxony
 
 Unidentified children in the GEDCOM:
 
@@ -830,7 +405,7 @@ Wikidata items with those parents and no FamilySearch id:
 
 **Verdict:** _(unjudged)_
 
-## 59. wd:Q112624734 Hildouin de Nanteuil × wd:Q112624821 Emmeline de Chartres
+## 27. wd:Q112624734 Hildouin de Nanteuil × wd:Q112624821 Emmeline de Chartres
 
 Unidentified children in the GEDCOM:
 
@@ -848,7 +423,7 @@ Wikidata items with those parents and no FamilySearch id:
 
 **Verdict:** _(unjudged)_
 
-## 60. wd:Q152256 Conrad II × wd:Q62033 Gisela von Schwaben
+## 28. wd:Q152256 Conrad II × wd:Q62033 Gisela von Schwaben
 
 Unidentified children in the GEDCOM:
 
@@ -866,7 +441,7 @@ Wikidata items with those parents and no FamilySearch id:
 
 **Verdict:** _(unjudged)_
 
-## 61. wd:Q188943 Yaroslav the Wise × wd:Q2332287 Ingegerd Olofsdotter of Sweden
+## 29. wd:Q188943 Yaroslav the Wise × wd:Q2332287 Ingegerd Olofsdotter of Sweden
 
 Unidentified children in the GEDCOM:
 
@@ -884,7 +459,7 @@ Wikidata items with those parents and no FamilySearch id:
 
 **Verdict:** _(unjudged)_
 
-## 62. wd:Q224958 Thierry of Lorraine, Count of Flanders × wd:Q466230 Sibylla of Anjou
+## 30. wd:Q224958 Thierry of Lorraine, Count of Flanders × wd:Q466230 Sibylla of Anjou
 
 Unidentified children in the GEDCOM:
 
@@ -902,7 +477,7 @@ Wikidata items with those parents and no FamilySearch id:
 
 **Verdict:** _(unjudged)_
 
-## 63. wd:Q314521 Berengar II of Italy × wd:Q2054995 Willa de Toscane
+## 31. wd:Q314521 Berengar II of Italy × wd:Q2054995 Willa de Toscane
 
 Unidentified children in the GEDCOM:
 
@@ -920,7 +495,7 @@ Wikidata items with those parents and no FamilySearch id:
 
 **Verdict:** _(unjudged)_
 
-## 64. wd:Q31706 Einar Thambarskelfir × wd:Q4806856 Bergljot Haakonsdatter
+## 32. wd:Q31706 Einar Thambarskelfir × wd:Q4806856 Bergljot Haakonsdatter
 
 Unidentified children in the GEDCOM:
 
@@ -938,7 +513,7 @@ Wikidata items with those parents and no FamilySearch id:
 
 **Verdict:** _(unjudged)_
 
-## 65. wd:Q359588 Eric V of Denmark × wd:Q262204 Agnes of Brandenburg
+## 33. wd:Q359588 Eric V of Denmark × wd:Q262204 Agnes of Brandenburg
 
 Unidentified children in the GEDCOM:
 
@@ -956,7 +531,7 @@ Wikidata items with those parents and no FamilySearch id:
 
 **Verdict:** _(unjudged)_
 
-## 66. wd:Q451790 Eustace II, Count of Boulogne × wd:Q2072769 Ida of Lorraine
+## 34. wd:Q451790 Eustace II, Count of Boulogne × wd:Q2072769 Ida of Lorraine
 
 Unidentified children in the GEDCOM:
 
@@ -974,7 +549,7 @@ Wikidata items with those parents and no FamilySearch id:
 
 **Verdict:** _(unjudged)_
 
-## 67. wd:Q461045 Henry the Courageous × wd:Q3455783 Matilda of Flanders
+## 35. wd:Q461045 Henry the Courageous × wd:Q3455783 Matilda of Flanders
 
 Unidentified children in the GEDCOM:
 
@@ -992,7 +567,7 @@ Wikidata items with those parents and no FamilySearch id:
 
 **Verdict:** _(unjudged)_
 
-## 68. wd:Q719846 Henry of Scotland × wd:Q2536999 Ada de Warenne
+## 36. wd:Q719846 Henry of Scotland × wd:Q2536999 Ada de Warenne
 
 Unidentified children in the GEDCOM:
 
@@ -1010,7 +585,7 @@ Wikidata items with those parents and no FamilySearch id:
 
 **Verdict:** _(unjudged)_
 
-## 69. wd:Q83476 Alfred the Great × wd:Q242670 Ealhswith
+## 37. wd:Q83476 Alfred the Great × wd:Q242670 Ealhswith
 
 Unidentified children in the GEDCOM:
 
@@ -1028,7 +603,7 @@ Wikidata items with those parents and no FamilySearch id:
 
 **Verdict:** _(unjudged)_
 
-## 70. wd:Q150735 Lothair I × wd:Q235653 Ermengarde of Tours
+## 38. wd:Q150735 Lothair I × wd:Q235653 Ermengarde of Tours
 
 Unidentified children in the GEDCOM:
 
@@ -1047,7 +622,7 @@ Wikidata items with those parents and no FamilySearch id:
 
 **Verdict:** _(unjudged)_
 
-## 71. wd:Q252024 Simon I, Duke of Lorraine × wd:Q4681825 Adelaide of Leuven
+## 39. wd:Q252024 Simon I, Duke of Lorraine × wd:Q4681825 Adelaide of Leuven
 
 Unidentified children in the GEDCOM:
 
@@ -1066,7 +641,7 @@ Wikidata items with those parents and no FamilySearch id:
 
 **Verdict:** _(unjudged)_
 
-## 72. wd:Q30301558 Henry I, Count of Berg × wd:Q61314170 Adelaide of Mochental
+## 40. wd:Q30301558 Henry I, Count of Berg × wd:Q61314170 Adelaide of Mochental
 
 Unidentified children in the GEDCOM:
 
@@ -1085,7 +660,7 @@ Wikidata items with those parents and no FamilySearch id:
 
 **Verdict:** _(unjudged)_
 
-## 73. wd:Q333359 Richard I of Normandy × wd:Q270777 Gunnora
+## 41. wd:Q333359 Richard I of Normandy × wd:Q270777 Gunnora
 
 Unidentified children in the GEDCOM:
 
@@ -1104,7 +679,7 @@ Wikidata items with those parents and no FamilySearch id:
 
 **Verdict:** _(unjudged)_
 
-## 74. wd:Q3480327 Sighvatr Sturluson × wd:Q1593081 Halldóra Tumadóttir
+## 42. wd:Q3480327 Sighvatr Sturluson × wd:Q1593081 Halldóra Tumadóttir
 
 Unidentified children in the GEDCOM:
 
@@ -1123,7 +698,7 @@ Wikidata items with those parents and no FamilySearch id:
 
 **Verdict:** _(unjudged)_
 
-## 75. wd:Q377480 Robert I, Count of Dreux × wd:Q2827019 Agnès de Baudement
+## 43. wd:Q377480 Robert I, Count of Dreux × wd:Q2827019 Agnès de Baudement
 
 Unidentified children in the GEDCOM:
 
@@ -1142,7 +717,7 @@ Wikidata items with those parents and no FamilySearch id:
 
 **Verdict:** _(unjudged)_
 
-## 76. wd:Q382119 Theobald V of Blois × wd:Q235637 Alice of France
+## 44. wd:Q382119 Theobald V of Blois × wd:Q235637 Alice of France
 
 Unidentified children in the GEDCOM:
 
@@ -1161,7 +736,7 @@ Wikidata items with those parents and no FamilySearch id:
 
 **Verdict:** _(unjudged)_
 
-## 77. wd:Q58394 Hugh II, Count of Ponthieu × wd:Q75301090 Berthe, Dame d'Aumale
+## 45. wd:Q58394 Hugh II, Count of Ponthieu × wd:Q75301090 Berthe, Dame d'Aumale
 
 Unidentified children in the GEDCOM:
 
@@ -1180,7 +755,7 @@ Wikidata items with those parents and no FamilySearch id:
 
 **Verdict:** _(unjudged)_
 
-## 78. wd:Q715062 Herman II, Duke of Swabia × wd:Q3448444 Gerberga of Burgundy
+## 46. wd:Q715062 Herman II, Duke of Swabia × wd:Q3448444 Gerberga of Burgundy
 
 Unidentified children in the GEDCOM:
 
@@ -1199,7 +774,7 @@ Wikidata items with those parents and no FamilySearch id:
 
 **Verdict:** _(unjudged)_
 
-## 79. wd:Q333346 Robert I, Count of Flanders × wd:Q1884931 Gertrude of Saxony
+## 47. wd:Q333346 Robert I, Count of Flanders × wd:Q1884931 Gertrude of Saxony
 
 Unidentified children in the GEDCOM:
 
@@ -1219,7 +794,7 @@ Wikidata items with those parents and no FamilySearch id:
 
 **Verdict:** _(unjudged)_
 
-## 80. wd:Q3429244 Erik Krummedige × wd:Q96240793 Beate von Thienen
+## 48. wd:Q3429244 Erik Krummedige × wd:Q96240793 Beate von Thienen
 
 Unidentified children in the GEDCOM:
 
@@ -1239,7 +814,7 @@ Wikidata items with those parents and no FamilySearch id:
 
 **Verdict:** _(unjudged)_
 
-## 81. wd:Q44191858 Eberhard II of Hengebach × wd:Q70901295 Jutta of Jülich
+## 49. wd:Q44191858 Eberhard II of Hengebach × wd:Q70901295 Jutta of Jülich
 
 Unidentified children in the GEDCOM:
 
@@ -1259,7 +834,7 @@ Wikidata items with those parents and no FamilySearch id:
 
 **Verdict:** _(unjudged)_
 
-## 82. wd:Q5900594 Karl Ingeborgasson (Lejonbalk) × wd:Q61982215 Ulfhild Sigtryggsdotter
+## 50. wd:Q5900594 Karl Ingeborgasson (Lejonbalk) × wd:Q61982215 Ulfhild Sigtryggsdotter
 
 Unidentified children in the GEDCOM:
 
@@ -1279,7 +854,7 @@ Wikidata items with those parents and no FamilySearch id:
 
 **Verdict:** _(unjudged)_
 
-## 83. wd:Q71231 Charles the Bald × wd:Q205359 Ermentrude of Orléans
+## 51. wd:Q71231 Charles the Bald × wd:Q205359 Ermentrude of Orléans
 
 Unidentified children in the GEDCOM:
 
@@ -1299,28 +874,7 @@ Wikidata items with those parents and no FamilySearch id:
 
 **Verdict:** _(unjudged)_
 
-## 84. wd:Q12337724 Sune Ebbesen × wd:Q101247295 Cecilie
-
-Unidentified children in the GEDCOM:
-
-- `L4MY-MLY` **Erland Galen** — b. 1158
-- `GTH8-Q6J` **Cæcilia Ebbesen Hvide Galen** — b. BEF 1144
-- `GTJB-HPJ` **Tornbern Galen Hvide** — b. 1155
-- `GWSC-RP8` **Johannes Sunesen to Alsted** — b. ABT 1161
-- `LB8Z-8VR` **Peder Sunesen Hvide** — b. 1161
-- `GTCW-3CG` **Johannes Sunesen Hvide, Ärkebiskop av Lund** — b. 1161
-- `GT4F-TG3` **Jens Sunesen Hvide** — b. 1165
-- `LB8Z-62X` **Laurens Sunesen Hvide** — b. ABT 1165
-- `LB8Z-DVZ` **Andreas Sunesen Hvide** — b. 1167
-- `2Z3Z-WVH` **Jakob Sunesen Hvide** — b. 1170
-
-Wikidata items with those parents and no FamilySearch id:
-
-- `wd:Q103783520` **Margrethe Sunesdatter af Knardrup, Lady of Hoejelse**
-
-**Verdict:** _(unjudged)_
-
-## 85. wd:Q3135626 Hilduino IV de Montdidier × wd:Q18606694 ?
+## 52. wd:Q3135626 Hilduino IV de Montdidier × wd:Q18606694 ?
 
 Unidentified children in the GEDCOM:
 
@@ -1341,7 +895,7 @@ Wikidata items with those parents and no FamilySearch id:
 
 **Verdict:** _(unjudged)_
 
-## 86. wd:Q724235 Robert, Count of Mortain × wd:Q56037077 Matilda de Montgomery
+## 53. wd:Q724235 Robert, Count of Mortain × wd:Q56037077 Matilda de Montgomery
 
 Unidentified children in the GEDCOM:
 
@@ -1362,7 +916,7 @@ Wikidata items with those parents and no FamilySearch id:
 
 **Verdict:** _(unjudged)_
 
-## 87. wd:Q281245 Frederick I, Duke of Swabia × wd:Q242187 Agnes of Waiblingen
+## 54. wd:Q281245 Frederick I, Duke of Swabia × wd:Q242187 Agnes of Waiblingen
 
 Unidentified children in the GEDCOM:
 
@@ -1384,7 +938,7 @@ Wikidata items with those parents and no FamilySearch id:
 
 **Verdict:** _(unjudged)_
 
-## 88. wd:Q3044 Charlemagne × wd:Q234410 Hildegard
+## 55. wd:Q3044 Charlemagne × wd:Q234410 Hildegard
 
 Unidentified children in the GEDCOM:
 
@@ -1406,7 +960,7 @@ Wikidata items with those parents and no FamilySearch id:
 
 **Verdict:** _(unjudged)_
 
-## 89. wd:Q37594 William the Conqueror × wd:Q391944 Matilda of Flanders
+## 56. wd:Q37594 William the Conqueror × wd:Q391944 Matilda of Flanders
 
 Unidentified children in the GEDCOM:
 
@@ -1428,7 +982,7 @@ Wikidata items with those parents and no FamilySearch id:
 
 **Verdict:** _(unjudged)_
 
-## 90. wd:Q14974 Vladimir I Sviatoslavich × wd:Q2298294 Rogneda
+## 57. wd:Q14974 Vladimir I Sviatoslavich × wd:Q2298294 Rogneda
 
 Unidentified children in the GEDCOM:
 
@@ -1452,7 +1006,7 @@ Wikidata items with those parents and no FamilySearch id:
 
 **Verdict:** _(unjudged)_
 
-## 91. wd:Q1241350 Robert II, Count of Dreux × wd:Q57398928 Yolande de Coucy
+## 58. wd:Q1241350 Robert II, Count of Dreux × wd:Q57398928 Yolande de Coucy
 
 Unidentified children in the GEDCOM:
 
@@ -1477,7 +1031,7 @@ Wikidata items with those parents and no FamilySearch id:
 
 **Verdict:** _(unjudged)_
 
-## 92. wd:Q53441 Bolesław III Wrymouth × wd:Q68567 Salomea of Berg
+## 59. wd:Q53441 Bolesław III Wrymouth × wd:Q68567 Salomea of Berg
 
 Unidentified children in the GEDCOM:
 
@@ -1502,7 +1056,7 @@ Wikidata items with those parents and no FamilySearch id:
 
 **Verdict:** _(unjudged)_
 
-## 93. wd:Q919247 Eberhard × wd:Q284400 Gisela
+## 60. wd:Q919247 Eberhard × wd:Q284400 Gisela
 
 Unidentified children in the GEDCOM:
 
@@ -1527,7 +1081,7 @@ Wikidata items with those parents and no FamilySearch id:
 
 **Verdict:** _(unjudged)_
 
-## 94. wd:Q469856 Siegfried of Luxembourg × wd:Q3622064 Hedwig of Nordgau
+## 61. wd:Q469856 Siegfried of Luxembourg × wd:Q3622064 Hedwig of Nordgau
 
 Unidentified children in the GEDCOM:
 
@@ -1553,7 +1107,7 @@ Wikidata items with those parents and no FamilySearch id:
 
 **Verdict:** _(unjudged)_
 
-## 95. wd:Q316006 Stephen × wd:Q237886 Adela of Normandy
+## 62. wd:Q316006 Stephen × wd:Q237886 Adela of Normandy
 
 Unidentified children in the GEDCOM:
 

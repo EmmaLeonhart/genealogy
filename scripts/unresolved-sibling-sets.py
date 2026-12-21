@@ -65,7 +65,7 @@ def main() -> int:
     # ⛔ A CASE THE MATCHER NOW SETTLES IS NOT AN UNRESOLVED CASE. With the labels in place it
     # proposes 280, many of them families this worksheet was still listing, and a worksheet that
     # asks a session to re-judge what the script already answers wastes the reading.
-    settled_fs, refused_items = set(), set()
+    settled_fs, refused_items = set(), set()   # refused_items: refused OR spent
     # A verdict a session already recorded is settled too, however it was reached. Every
     # reports/sibling-verdicts-*.tsv counts, including the REFUSED rows: a case refused by hand on
     # stated grounds is not waiting to be judged again, it has been judged and the answer was no.
@@ -76,7 +76,15 @@ def main() -> int:
                 c = line.rstrip("\n").split("\t")
                 if len(c) >= 3 and c[0] not in ("", "(none)"):
                     settled_fs.update(c[0].split("+"))
-                if len(c) >= 3 and c[2] == "REFUSED":
+                # ⛔ AN ITEM A VERDICT ALREADY GAVE TO SOMEONE IS NOT A FREE CANDIDATE EITHER.
+                # Measured 2026-12-21: 17 families came back on the list offering an item that a
+                # hand verdict had already assigned to one of their OTHER children -- wd:Q720262
+                # offered beside Rollo when it belongs to his brother Thorir, wd:Q135528860 beside
+                # Vigdís when it belongs to Helga. All 17 of 17 checked were that. One item is one
+                # person, so a verdict spends it; excluding only the refused ones left every
+                # assigned item on offer to the next sibling along, which is the original bug in a
+                # third guise.
+                if len(c) >= 3 and c[2] in ("REFUSED", "same"):
                     refused_items.add(c[1])
     proposals = ROOT / "reports/family-agreement-proposals.tsv"
     if proposals.exists():

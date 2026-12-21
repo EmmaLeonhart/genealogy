@@ -392,3 +392,25 @@ It reads both label files too, so candidates no longer print as `?`.
 
 **95 families are genuinely open.** The largest shapes left are two children against one candidate (10 families) and
 one child against one candidate (7), then the multi-candidate sets.
+
+## ⛔ The original bug in a third guise: a spent item was still being offered (2026-12-21 11:5x)
+
+Seventeen families came back onto the worksheet, and **all seventeen offered an item that a hand verdict had already
+assigned to one of their other children.** `wd:Q720262` was offered beside Rollo when it belongs to his brother
+Thorir; `wd:Q135528860` beside Vigdís when it belongs to Helga; `wd:Q273319` beside Heinrich and Bruno when it belongs
+to their sister Mathilde. Checked: **17 of 17.**
+
+The cause is the same mistake as the first two times, in new clothes. The worksheet excluded items a verdict had
+**refused**, but not items a verdict had **spent**. One item is one person, so assigning it to a sibling takes it off
+the table for every other sibling — and leaving it on offer is exactly how the matcher first came to hand one item to
+fifteen people.
+
+Fixed by treating a `same` verdict as spending its item. The worksheet falls from **95 families to 62**, and every
+single-candidate shape is gone: what is left is entirely multi-candidate.
+
+**Three forms of one bug, for the record.** The item in a sibling set belongs to whichever sibling happens to be
+notable, and nothing positional can know which:
+
+1. the matcher proposed one item for every sibling (15 at once, precision 48.3%);
+2. the name test ran only when there were two or more candidates, so a set with one item skipped it;
+3. the worksheet kept offering an item a verdict had already assigned.
