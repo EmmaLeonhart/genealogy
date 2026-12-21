@@ -21,9 +21,18 @@ ROOT = Path(__file__).resolve().parents[1]
 API = "https://www.wikidata.org/w/api.php"
 UA = "inochi-no-michikyo/1.0 (genealogy candidate labels; one call a second)"
 OUT = ROOT / "reports/candidate-labels.tsv"
+#: ⛔ NOT mul|en ALONE. Measured 2026-12-21: asking for mul and en only made every item labelled in
+#: another language read as NAMELESS on the worksheet, and a nameless candidate gets refused.
+#: wd:Q21106446 was refused that way and is Mechthild von Kiew, labelled in German, with exactly the
+#: parents the GEDCOM states. These are the languages the European records in this tree are written
+#: in; they are for READING a candidate, never for writing a label anywhere.
+LANGS = "mul|en|de|fr|sv|no|nb|da|is|nl|it|es|pl|cs|ru|uk|la"
 
 
 def main() -> int:
+    global OUT
+    if "--out" in sys.argv:
+        OUT = ROOT / sys.argv[sys.argv.index("--out") + 1]
     ids = [q.strip() for q in open(ROOT.parent / "scratch/need-labels.txt",
                                    encoding="utf-8") if q.strip()]
     if "--limit" in sys.argv:
@@ -46,7 +55,7 @@ def main() -> int:
         chunk = todo[i:i + 50]
         url = API + "?" + urllib.parse.urlencode({
             "action": "wbgetentities", "ids": "|".join(q[3:] for q in chunk),
-            "props": "labels", "languages": "mul|en", "format": "json", "formatversion": "2"})
+            "props": "labels", "languages": LANGS, "format": "json", "formatversion": "2"})
         try:
             with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": UA}),
                                         timeout=60) as r:

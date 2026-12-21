@@ -51,16 +51,28 @@ def main() -> int:
 
     # Both label files, the same as the matcher: garborg-live-labels.tsv is only what this account
     # has edited, and without candidate-labels.tsv most candidates printed here as "?".
-    label = {}
-    for name in ("reports/garborg-live-labels.tsv", "reports/candidate-labels.tsv"):
+    # ⛔ THE WORKSHEET FALLS BACK TO ANY LANGUAGE; THE MATCHER MUST NOT. A candidate printed with no
+    # name gets refused by whoever reads the page -- wd:Q21106446 was refused that way on
+    # 2026-12-21 and is Mechthild von Kiew, labelled in German, with exactly the stated parents. So
+    # here the order is mul, then en, then whatever language the item does have: a reader can judge
+    # Mechthild against Mechtild, and judging that is hers. The matcher keeps to mul and en on
+    # purpose, because matching a name ACROSS languages is the namosphere judgment her rules place
+    # with the session and never in code.
+    label, fallback = {}, {}
+    for name in ("reports/garborg-live-labels.tsv", "reports/candidate-labels.tsv",
+                 "reports/candidate-labels-more.tsv"):
         path = ROOT / name
         if not path.exists():
             continue
         for line in open(path, encoding="utf-8"):
             c = line.rstrip("\n").split("\t")
-            if len(c) >= 3 and c[0].startswith("wd:Q") and c[2] and (
-                    c[1] == "mul" or (c[1] == "en" and c[0] not in label)):
-                label[c[0]] = c[2]
+            if len(c) >= 3 and c[0].startswith("wd:Q") and c[2]:
+                if c[1] == "mul" or (c[1] == "en" and c[0] not in label):
+                    label[c[0]] = c[2]
+                elif c[1] != "-":
+                    fallback.setdefault(c[0], f"{c[2]} [{c[1]}]")
+    for q, v in fallback.items():
+        label.setdefault(q, v)
 
     # ⛔ A CASE THE MATCHER NOW SETTLES IS NOT AN UNRESOLVED CASE. With the labels in place it
     # proposes 280, many of them families this worksheet was still listing, and a worksheet that
