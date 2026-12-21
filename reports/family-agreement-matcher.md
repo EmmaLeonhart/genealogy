@@ -452,3 +452,24 @@ rest will come on a later pass). What it bought, on the worksheet where it matte
 One. Before this, a candidate labelled only in German, Dutch, French, Swedish or Spanish read as nameless and was
 refused on sight — and Dutch alone covers 3,526 of the labels fetched, more than German and Swedish together. The
 worksheet is down to **57 families**.
+
+## Two bookkeeping faults in my own records (2026-12-21 13:0x)
+
+Seven more families judged: **3 identities** (Rotrud against Rotrude, Otton against Otto II of Lower Lorraine,
+Æthelred against Ethelred of Scotland) and **4 refused**. The worksheet is at **50 families**. But judging them turned
+up two faults in how the verdicts are kept, and the second would have produced a false match on the next pass.
+
+**1. A matcher proposal did not spend its item either.** `wd:Q6219132` Ulf Gudmarsson was still being offered to three
+other children of Gudmar Magnusson although the matcher had already proposed it for `LZ6T-9S4` — the spent-item bug
+again, now in the proposals rather than the hand verdicts. A proposal now spends its item too, and the worksheet falls
+from 57 families to 50.
+
+**2. ⛔ A refusal must not launder a duplicate into a confident match.** `wd:Q76065625` and `wd:Q139566430` are two
+items for one Mathilde of Burgundy, and the family was refused *because* of that. But recording the refusal against
+`wd:Q76065625` alone takes that item out of the candidate list, leaving `wd:Q139566430` as the only Mathilde — and the
+next pass would pair it with the GEDCOM's Mathilde with no ambiguity left to see. That is exactly the sex-guard lesson
+in another costume: **removing a candidate never makes the remaining one correct.** The family is refused again, and
+it stays refused until the duplicate is merged, which waits on her.
+
+The second fault is the more dangerous kind, because the record would have looked cleaner each pass while getting
+further from the truth.

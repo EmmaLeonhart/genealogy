@@ -106,6 +106,13 @@ def main() -> int:
                 c = line.rstrip("\n").split("\t")
                 if c and c[0]:
                     settled_fs.add(c[0])
+                    # ⛔ A PROPOSAL SPENDS ITS ITEM TOO. Measured 2026-12-21: wd:Q6219132 Ulf
+                    # Gudmarsson was still offered to three other children of Gudmar Magnusson
+                    # although the matcher had already proposed it for LZ6T-9S4. Excluding only the
+                    # person left the item free, which is the same spent-item bug the hand verdicts
+                    # already had.
+                    if len(c) > 1 and c[1].startswith("wd:Q"):
+                        refused_items.add(c[1])
 
     by_parents = collections.defaultdict(list)
     with open(ROOT / "out/wikidata/relations.tsv", encoding="utf-8") as f:
