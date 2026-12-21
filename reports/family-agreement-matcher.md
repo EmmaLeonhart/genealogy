@@ -532,3 +532,31 @@ three of those last from Lothair I's daughters in one family.
 `wd:Q5770661` **Gregorius Dagsson** is a son and all three unidentified children of Dag Eilivsson are daughters — the
 sex guard's shape again, caught by reading. The two remaining Svantepolksdotter items carry names (Ingrid, Ingegerd)
 that neither unidentified child has.
+
+## Twelve more (2026-12-21 14:2x): 17 identities, 4 refused — **122 judged by hand, 23 refused**
+
+Three families closed completely, each of them a set where every child and every candidate paired:
+
+- **Eustace II of Boulogne's sons** — Baudouin I *Roi de Jérusalem* against Baldwin I of Jerusalem, Godefroy de
+  Bouillon against Godfrey of Bouillon, Eustache III against Eustace III, Count of Boulogne.
+- **Henry the Courageous of Brabant's children** — Hendrik II against Henry II, Godfried against *Godfrey, Lord of
+  Gaesbeek* (the byname is the lordship he held), Mechteld against Matilda of Brabant.
+- **The Árpád children** — Erzsébet against Elizabeth, Zsófia against Sophia, László II against Ladislaus II of
+  Hungary. Hungarian to Latin, three for three.
+
+Two more turned on an office written into the item's name rather than the person's: `G5QS-333` **Pierre de Flandre,
+évêque de Cambrai** against `wd:Q534143` *Peter of Flanders*, who was bishop-elect of Cambrai; and `GN2M-FV4`
+**Godfried van Brabant** against *Godfrey, Lorde de Gaesbeek*.
+
+`GY31-WS1` **Álufr Ålov Einarsdotter Lade** against `wd:Q12341816` *Ålov Einarsdatter* is worth noting for the
+opposite reason: five of Einar Thambarskelfir's other children are recorded with **no given name at all**
+(`Einarsdotter`, `Einarsdotter Melhus`), so there is nothing for them to compete with. A nameless sibling does not
+make a named one ambiguous.
+
+### The four refusals
+
+All four are the plain case — the item's name belongs to no unidentified child in the set: Hugues de France against
+*Philip, Archdeacon of Paris*; Hugh Capet against *Otto, Duke of Burgundy*; the three de Dreux sons against *Anne de
+Dreux*; Godehilde de France against *Judith of Flanders*, *Hildegard* and *Rotrude*.
+
+**34 families open.**
