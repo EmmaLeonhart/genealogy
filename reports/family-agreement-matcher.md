@@ -246,3 +246,40 @@ has no way of knowing which.
 - `wd:Q2905211` **Björn Haraldsen Ironside** — ten unidentified children and not one named Björn.
 
 **Running total judged by hand: 39 identities, 7 refused, none sent.**
+
+## The two-candidate families, judged — and why the matcher cannot see them (2026-12-21 09:3x)
+
+14 families with two candidate items each. **24 identities**, every candidate paired except four whose person is not
+among the unidentified children. No family refused.
+
+They pair cleanly because both sides carry the same distinctive name with an ordinal or an office attached: William
+de Warenne III against *3rd Earl of Surrey*, Guillaume VII and VIII against *William VII* and *William VIII, Duke of
+Aquitaine*, Boemondo I d'Altavilla against *Bohemond I of Antioch*, Paul and Erlend Thorfinnsson both *Earl of
+Orkney*.
+
+**⛔ But only 2 of the 14 were proposals the matcher had already made, and the reason it misses the other 12 is not a
+logic error — it is blind.** Its name test compares against `reports/garborg-live-labels.tsv`, which holds labels only
+for items **this account has edited**. Checked directly:
+
+    wd:Q168669   42 rows   -> proposed
+    wd:Q7288325   6 rows   -> proposed
+    wd:Q716129    0 rows   -> no label to compare, silently refused
+    wd:Q4446110   0 rows
+    wd:Q16726134  0 rows
+    wd:Q545657    0 rows
+
+So for most of Wikidata the by-name test has nothing on the right-hand side and declines every time. That is the
+larger of the two causes behind the 77 multi-candidate families still unjudged, and it is a data gap, not a rule.
+
+**The second cause is the namosphere, and there the matcher is right to refuse.** `wd:Q151707` has 68 label rows, so
+the test did run — and `Heinrich V.` against `Henry V` is not an exact match, so it declined, exactly as it should.
+Heinrich and Henry being one name is hers to apply, not the script's. The same shape settled Hendrik/Henry,
+Mathilde/Matilda, Élie/Elias, Cicilia/Cecily, Erland/Erlend, Boemondo/Bohemond, Ragnvald/Ragvald, Rodolphe/Rudolph,
+Guillaume/William and Konrad/Conrad in this batch alone.
+
+**One ordinal conflict, settled by her monarch rule.** `LYK6-CZZ` is *Konrad III. König von Italien* and the item is
+*Conrad II of Italy* — the same son of Henry IV, born 1074, king of Italy. The ordinals differ because two traditions
+number him differently, and her rule that a regnal numbering is never recomputed across cultures says that is not a
+second person.
+
+**Running total judged by hand: 63 identities, 7 refused, none sent.**
