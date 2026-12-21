@@ -49,12 +49,43 @@ def main() -> int:
             fs_to_qid.setdefault(p[1], p[0])
             qid_to_fs.setdefault(p[0], p[1])
 
+    # Both label files, the same as the matcher: garborg-live-labels.tsv is only what this account
+    # has edited, and without candidate-labels.tsv most candidates printed here as "?".
     label = {}
-    for line in open(ROOT / "reports/garborg-live-labels.tsv", encoding="utf-8"):
-        c = line.rstrip("\n").split("\t")
-        if len(c) >= 3 and c[0].startswith("wd:Q") and (c[1] == "mul" or
-                                                        (c[1] == "en" and c[0] not in label)):
-            label[c[0]] = c[2]
+    for name in ("reports/garborg-live-labels.tsv", "reports/candidate-labels.tsv"):
+        path = ROOT / name
+        if not path.exists():
+            continue
+        for line in open(path, encoding="utf-8"):
+            c = line.rstrip("\n").split("\t")
+            if len(c) >= 3 and c[0].startswith("wd:Q") and c[2] and (
+                    c[1] == "mul" or (c[1] == "en" and c[0] not in label)):
+                label[c[0]] = c[2]
+
+    # ⛔ A CASE THE MATCHER NOW SETTLES IS NOT AN UNRESOLVED CASE. With the labels in place it
+    # proposes 280, many of them families this worksheet was still listing, and a worksheet that
+    # asks a session to re-judge what the script already answers wastes the reading.
+    settled_fs, refused_items = set(), set()
+    # A verdict a session already recorded is settled too, however it was reached. Every
+    # reports/sibling-verdicts-*.tsv counts, including the REFUSED rows: a case refused by hand on
+    # stated grounds is not waiting to be judged again, it has been judged and the answer was no.
+    for vf in sorted(ROOT.glob("reports/sibling-verdicts-*.tsv")):
+        with open(vf, encoding="utf-8") as f:
+            next(f, None)
+            for line in f:
+                c = line.rstrip("\n").split("\t")
+                if len(c) >= 3 and c[0] not in ("", "(none)"):
+                    settled_fs.update(c[0].split("+"))
+                if len(c) >= 3 and c[2] == "REFUSED":
+                    refused_items.add(c[1])
+    proposals = ROOT / "reports/family-agreement-proposals.tsv"
+    if proposals.exists():
+        with open(proposals, encoding="utf-8") as f:
+            next(f, None)
+            for line in f:
+                c = line.rstrip("\n").split("\t")
+                if c and c[0]:
+                    settled_fs.add(c[0])
 
     by_parents = collections.defaultdict(list)
     with open(ROOT / "out/wikidata/relations.tsv", encoding="utf-8") as f:
@@ -81,9 +112,11 @@ def main() -> int:
             if not fa_q or not mo_q:
                 continue
             cands = [c for c in by_parents.get((fa_q, mo_q), []) if qid_to_fs.get(c) is None]
+            cands = [c for c in cands if c not in refused_items]
             if not cands:
                 continue
-            unknown = [k for k in kids if not fs_to_qid.get(byx[k]["fs"] or "")]
+            unknown = [k for k in kids if not fs_to_qid.get(byx[k]["fs"] or "")
+                       and (byx[k]["fs"] or "") not in settled_fs]
             if not unknown:
                 continue
             # Only the cases the exact test could not settle: no unique exact name pairing.

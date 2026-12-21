@@ -376,3 +376,19 @@ overstated it; what it is, is a thing a reader can see, which the matcher's firs
 
 It stays in the output for that reason, and because a third of the rows carrying one is worth knowing before anybody
 reads the file expecting the names to line up.
+
+## The worksheet, kept honest (2026-12-21 11:2x)
+
+`unresolved-sibling-sets.py` was still listing families that are no longer open, so it now excludes two things and
+the list fell from **123 families to 95**:
+
+- cases the matcher settles now that it has labels (its 280 proposals), because asking a session to re-judge what the
+  script already answers wastes the reading;
+- cases a session has already judged, from any `reports/sibling-verdicts-*.tsv` — **including the refused ones**. A
+  case refused by hand on stated grounds has been judged and the answer was no; it is not waiting for an answer. The
+  items refused that way are also dropped from other families' candidate lists.
+
+It reads both label files too, so candidates no longer print as `?`.
+
+**95 families are genuinely open.** The largest shapes left are two children against one candidate (10 families) and
+one child against one candidate (7), then the multi-candidate sets.
