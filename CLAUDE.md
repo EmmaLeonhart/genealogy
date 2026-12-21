@@ -602,6 +602,22 @@ noticed by Emma rather than by me: *"hold the fuck on, have you been requesting 
 - **NO REPLY MEANS CONTENT.** Silence is never a block. Show the records and keep going.
 - **TESTS RUN IN CI/CD OR NOT AT ALL.** Never a local `pytest`, not even backgrounded. Test-suite
   health is *which sha CI last went green on* and nothing else. → [ci](docs/rules/ci-and-pipeline.md)
+- **⛔ NO MASS LABEL EDITS. EVER. Ruled 2026-12-21 (Emma), after she stopped a running batch at 502 of 8,312:**
+  *"We do not do mass label edits anymore. Just simple as that. This was an overreaction to one guy fixing a label,
+  and then us deciding that we needed to fix all our bad labels, and then accidentally ending up causing more trouble
+  than it was worth."* A pass that derives label edits from the whole ledger is banned, whatever it is called and
+  however good its filters are. `build-label-repairs.py` is off `pipeline.yml` and out of
+  `compose-published-batch.py`; the script stays on disk and nothing calls it. **Do not build another one.**
+  **The sequence that caused it**, so it is not repeated: one editor corrected one `mul` label; that was read as
+  evidence our labels were broken; `068c453f64a` (2026-12-19) moved label repairs from hand-pasted to
+  pipeline-generated, which removed the only thing bounding them -- her reading each one; the next runs produced 4,365
+  repair lines and 4,973 agreement lines against a ledger that had grown from 2,758 items to 26,568, and nothing in
+  the composition knew it was looking at a label batch. 372 went live before she stopped it. 346 were fine; the audit
+  of the rest is `reports/mul-label-audit-2026-12-21.tsv`.
+  **A single label is still fixed when it is wrong** -- that is an error report, § *AN ERROR REPORT IS A STANDING KIND
+  OF QUEUE ITEM*, and the 28 corrections of 2026-12-21 are the shape. What is banned is the sweep.
+  **And a `mul` label is a NAME, not a phrase** (Emma, same day): *"anything that has the word of in it is something
+  that is a wrong multi-language label. The correct ones are ones that are essentially like names."*
 - **NO edit summaries, categorically.** Never a `summary=` on an API call, never one in a batch.
 - **⛔ DESCRIPTIONS ARE WRITTEN NOW, AND THE REASON IS THE DEDUPLICATION. Ruled 2026-09-19**,
   reversing the categorical ban of 2026-08-30: *"($DATE_OF_BIRTH - $DATE_OF_DEATH) should be the

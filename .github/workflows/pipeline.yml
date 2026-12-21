@@ -726,9 +726,13 @@ jobs:
       # Class 5, removing a kana or hangul spelling of a Latin name, is HELD: 40,581 lines is the whole CJK layer
       # of the universe rather than a defect tail, and it needs her word before --with-translit goes on here.
       # Read-only; on any error it writes nothing and the composer simply finds no repairs file.
-      - name: Label repairs
-        continue-on-error: true
-        run: python scripts/build-label-repairs.py --write
+      # ⛔ NO MASS LABEL EDITS. Emma, 2026-12-21, after stopping the running batch at 502 of 8,312:
+      # "We do not do mass label edits anymore. Just simple as that. This was an overreaction to one
+      # guy fixing a label, and then us deciding that we needed to fix all our bad labels, and then
+      # accidentally ending up causing more trouble than it was worth."
+      # The step that ran `scripts/build-label-repairs.py --write` is REMOVED. The script stays on
+      # disk; nothing calls it. Do not restore this step, and do not add another pass that derives
+      # label edits from the whole ledger -- that is what this rule is about, not this one script.
 
       # The two Cometan id files were produced, committed and read by nothing until 2026-12-21 (Emma, 2026-12-19:
       # "make sure that you've built stuff to actually integrate all these like new IDs into the pipeline, because

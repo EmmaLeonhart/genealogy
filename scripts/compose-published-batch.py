@@ -35,10 +35,10 @@ FIX.write_text("".join(wd(l) + "\n" for l in fix), encoding="utf-8", newline="\n
 # every class it knows (empty mul, non-Latin mul, shouting mul, relational mul, transliterated NN in ja/zh/ko).
 # It runs in pipeline.yml just before this step. The repairs sit with the corrections, above the day batch, and
 # still_to_do drops any that Wikidata already holds.
-REPAIRS = ROOT / "reports" / "wikidata-label-repairs.txt"
-repairs, repairs_done = still_to_do(read(REPAIRS))
-print(f"label repairs: {len(repairs)} lines ({repairs_done} already done)")
-fix = fix + repairs
+# ⛔ AND THEY DO NOT GO IN THE BATCH. Emma, 2026-12-21: "We do not do mass label edits anymore."
+# The 2026-12-19 note above is why this was built; her decision two days later is why it is gone.
+# reports/wikidata-label-repairs.txt is no longer read, and pipeline.yml no longer writes it.
+repairs = []
 
 # ⛔ THE COMETAN ID FILES ARE READ, NOT JUST WRITTEN (Emma, 2026-12-19): "make sure that you've built stuff to
 # actually integrate all these like new IDs into the pipeline, because I'm not sure." She was right: two files were
