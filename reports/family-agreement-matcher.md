@@ -213,3 +213,36 @@ contradicts Karl Knutsson as her father, so the record is mis-filed and the iden
 Sturluson — four wrong proposals over two items, and in each case the real owner was a sister nobody had looked at.
 
 **Running total judged by hand: 29 identities (12 + 17), 4 refused, none sent.**
+
+## The last 13 single-candidate sets, judged (2026-12-21 09:0x)
+
+Four to eleven unidentified children, one candidate. **10 same, 3 refused.**
+
+### ⛔ The pattern across every batch: a wrong proposal was almost always a SISTER's item
+
+Four of these thirteen items are ones the first `--by-name` run had already proposed wrongly, and in each the real
+owner turns out to be a sibling of the person it was offered to:
+
+| item | was proposed for | actually belongs to |
+|---|---|---|
+| `wd:Q141216396` | Lars Olavsen Håland | **Lisbet** Olavsdatter Håland |
+| `wd:Q5576547` | Johann Filipsson Sparre | **Birger** Filipsson |
+| `wd:Q121643089` | Eirik Håkonsson | **Ingebjörg** Håkonsdatter |
+| `wd:Q75386319` | Æthelwulf of Wessex | a daughter, **Eadgyth** |
+
+Three of the four are a sister standing in for a brother. Together with `wd:Q130320401` (Björg, offered to Helgi and
+Thurid) and `wd:Q135528860` (Helga, offered to Sighvatur and Thórður), that is **six items and nine wrong proposals
+with the same cause**: the one item in a sibling set belongs to whichever sibling happens to be notable, and position
+has no way of knowing which.
+
+### The three refusals
+
+- `wd:Q101248199` **NN Alvsdottir** — an unnamed daughter against three named ones (Ragnhild, Gudrun, Kristine). Her
+  rule that an unnamed record and a named one are one person is about the same slot in two trees, not about choosing
+  among three sisters. Nothing here chooses.
+- `wd:Q75386319` **Eadgyth** — the set holds both *Eadgyth of Wessex* and *Editha, Abbess of Polesworth*, and
+  **Eadgyth and Editha are one name** under the namosphere rule, so the exact string match is not evidence. The item
+  carries no date to separate them. Refused for the very reason her rule exists.
+- `wd:Q2905211` **Björn Haraldsen Ironside** — ten unidentified children and not one named Björn.
+
+**Running total judged by hand: 39 identities, 7 refused, none sent.**
