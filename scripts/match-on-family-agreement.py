@@ -56,6 +56,27 @@ STRICT_OFF = False
 BY_NAME = False
 
 
+def gedcom_sex(path):
+    """xref -> M/F, read straight from the file: gedcom_diff.parse drops SEX.
+
+    ⛔ WHY THIS GUARD IS NOT A NAME RULE. Her namosphere and pre-1900 rules are for the session's
+    own judgment and never code, so the matcher may not loosen its name test. Sex is not a judgment
+    about names: it is a fact each side states about the person. On 2026-12-21 the hand reading of
+    the worksheet found GS6Z-RB1 Judith von Friaul proposed against wd:Q76300031 Eberhard III von
+    Nellenburg -- a woman against a man, her own brother -- and that is the shape this refuses.
+    """
+    sexes, cur = {}, None
+    with open(path, encoding="utf-8", errors="replace") as f:
+        for line in f:
+            if line.startswith("0 @") and " INDI" in line:
+                cur = line.split("@")[1]
+            elif cur and line.startswith("1 SEX "):
+                sexes[cur] = line[6:].strip()[:1].upper()
+            elif line.startswith("0 "):
+                cur = None
+    return sexes
+
+
 def given_name(text):
     """The first given name, casefolded. GEDCOM writes `Given /Surname/`; a label writes it plain."""
     if not text:
@@ -86,6 +107,13 @@ def main() -> int:
             fs_to_qid.setdefault(p[1], p[0])
             qid_to_fs.setdefault(p[0], p[1])
 
+    # qid -> M/F. Read always: the guard costs one pass and refuses a whole class of wrong pair.
+    wd_sex = {}
+    for line in open(ROOT / "out/wikidata/sex.tsv", encoding="utf-8"):
+        c = line.rstrip("\n").split("\t")
+        if len(c) >= 2 and c[0].startswith("wd:Q"):
+            wd_sex[c[0]] = c[1][:1].upper()
+
     # The label of each item, for --by-name. mul first, then en: mul is the Latin universal label.
     label: dict[str, str] = {}
     if BY_NAME:
@@ -113,6 +141,7 @@ def main() -> int:
     for ged in geds:
         people, fams = parse(ged)
         byx = {p["x"]: p for p in people.values()}
+        ged_sex = gedcom_sex(ged)
         parents: dict[str, tuple[str | None, str | None]] = {}
         for fam in fams:
             for ch in fam.get("CHIL", []):
@@ -169,6 +198,17 @@ def main() -> int:
                 cands = named
             if len(cands) != 1:
                 continue            # none, or ambiguous: propose nothing
+            # ⛔ A woman is not a man -- AND THIS RUNS ONLY ON THE SOLE SURVIVOR, NEVER AS A FILTER
+            # THAT NARROWS THE CANDIDATE SET. Measured 2026-12-21: filtering candidates by sex
+            # before the ambiguity test RAISED the proposal count (20 -> 22 strict, 157 -> 159 by
+            # name) and LOWERED precision (100% -> 95.0%, 99.3% -> 98.5%), because dropping one of
+            # two candidates turns a case the matcher was right to refuse into a confident wrong
+            # proposal: KCJY-3GW Sun Sik Sverkersson got wd:Q5884422 that way, truth wd:Q3736064.
+            # Removing a candidate never makes the remaining one correct -- the right item may
+            # simply not be on Wikidata. So sex can refuse a proposal and can never create one.
+            mine_sex = ged_sex.get(x)
+            if mine_sex in ("M", "F") and wd_sex.get(cands[0]) not in (None, mine_sex):
+                continue
             proposals.append({
                 "fs": p["fs"], "name": p["name"], "proposed": cands[0],
                 "father": fa_q, "mother": mo_q,

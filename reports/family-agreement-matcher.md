@@ -151,3 +151,33 @@ disagreement would have refused the Judith case outright. That is a fact about t
 names, so it belongs in the script. Not added yet.
 
 **12 identities judged sound, none sent.** Nothing reaches Wikidata without her word.
+
+---
+
+## The sex guard, and the mistake it took to get it right (2026-12-21 08:0x)
+
+The guard the last section named: `out/wikidata/sex.tsv` against the GEDCOM's own `SEX`. Not a name rule — a fact
+each side states about the person — so it belongs in the script where the namosphere rule does not.
+
+**The first version made things worse, and the direction is the lesson.**
+
+| | proposals | precision |
+|---|---:|---:|
+| strict, before | 20 | 100.0% |
+| strict, sex as a filter | **22** | **95.0%** |
+| by name, before | 157 | 99.3% |
+| by name, sex as a filter | **159** | **98.5%** |
+
+A test that only *removes* candidates had *added* proposals. The mechanism: the matcher refuses when the candidate
+set is not exactly one, so dropping one of two candidates turns a case it was right to refuse into a confident wrong
+proposal. `KCJY-3GW` Sun Sik Sverkersson was handed `wd:Q5884422` that way; the truth is `wd:Q3736064`.
+
+**Removing a candidate never makes the remaining one correct.** The right item may simply not be on Wikidata. So the
+guard runs on the sole survivor, after the ambiguity test, and can refuse a proposal but never create one. With that,
+both modes return to their earlier numbers exactly: **strict 20 at 100.0%, by name 157 at 99.3%**, the one failure
+being the Ælfthryth error on Wikidata.
+
+**What it is worth, stated without inflation: nothing yet, on this data.** It removes no proposal and adds none,
+because the shape it refuses was found by hand in the worksheet rather than by the matcher. It is checked against
+that case directly: `GS6Z-RB1` Judith is `F` in the GEDCOM, `wd:Q76300031` Eberhard III is `M` on Wikidata, and the
+pair is refused. It cannot help with Aud against Jorunn, who are both women.
