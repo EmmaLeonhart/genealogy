@@ -33,6 +33,11 @@ def main() -> int:
         done = {l.split("\t", 1)[0] for l in open(OUT, encoding="utf-8")}
     todo = [q for q in ids if q not in done]
     print(f"{len(ids):,} candidates, {len(done):,} already fetched, {len(todo):,} to go")
+    # ⛔ ONE CALL A SECOND WAS TOO FAST. The first run (2026-12-21 10:0x) took HTTP 429 on 14 printed
+    # chunks and came back with 3,600 of 6,482 items, so the throttling reached further than the
+    # printed lines. A probe of one missing item (wd:Q111678431, Benjamin Grymes) returned its
+    # labels immediately, which rules out the items themselves. Default is 2 seconds now.
+    delay = float(sys.argv[sys.argv.index("--delay") + 1]) if "--delay" in sys.argv else 2.0
     f = open(OUT, "a", encoding="utf-8", newline="\n")
     if not done:
         f.write("qid\tlang\tvalue\n")
@@ -60,7 +65,7 @@ def main() -> int:
         f.flush()
         if i % 500 == 0:
             print(f"  {i + len(chunk):,}/{len(todo):,}, {got:,} labels", flush=True)
-        time.sleep(1)
+        time.sleep(delay)
     f.close()
     print(f"wrote {got:,} label rows to {OUT.relative_to(ROOT)}")
     return 0
