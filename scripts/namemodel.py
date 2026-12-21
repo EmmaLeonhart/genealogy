@@ -4073,3 +4073,48 @@ def compose_label(parts, lang, label_of, whole):
     if latin.casefold().split() != whole.casefold().split():
         return None
     return LABEL_JOIN.get(lang, " ").join(got)
+
+
+#: ⛔ **A SCHOLARLY TRANSLITERATION IS LATIN.** Reported by Emma, 2026-12-21: `Q4730963 Lmul "Aisha"`
+#: "goes in every quickstatements run", and the live label it proposes to overwrite is `ʿĀʾiša`. Also
+#: the item she opened that whole session with, `wd:Q141455100`
+#: (*"This guy currently has the correct mul label lol. idk why he was fixed"*), whose label is
+#: `Yosef ben Shlomo ibn ʿAwkal, Nasi, al-Romi`.
+#:
+#: The cause: `ʿ` U+02BF and `ʾ` U+02BE are MODIFIER LETTER LEFT/RIGHT HALF RING, category `Lm`, so
+#: `isalpha()` is true and `unicodedata.name()` starts with "MODIFIER", not "LATIN". Every
+#: `is_latin()` in this repo therefore called those labels non-Latin, the repair pass treated them as
+#: a wrong script, and the batch proposed replacing a correct romanisation with a crude one every
+#: single run -- which also meant `still_to_do` never saw the row go live, so it never retired
+#: (§ AN APPLICATION IS APPLIED UNTIL IT IS LIVE).
+#:
+#: These characters carry the ʿayn and hamza of Arabic, Hebrew and Berber romanisation, the ʻokina of
+#: Polynesian, and stress marks. They belong to no script. A modifier letter that DOES name a script
+#: (MODIFIER LETTER SMALL GREEK ..., and the Cyrillic and Armenian ones) still disqualifies.
+_SCRIPTS_IN_MODIFIER_NAMES = ("GREEK", "CYRILLIC", "HEBREW", "ARABIC", "ARMENIAN", "HAN",
+                              "HIRAGANA", "KATAKANA", "HANGUL", "GEORGIAN", "DEVANAGARI")
+
+
+def script_neutral_letter(ch):
+    """True when `ch` is alphabetic but belongs to no script, so it cannot disqualify a label.
+
+    The spacing modifier letters, U+02B0 to U+02FF, except the handful that name a script of their
+    own. `ʾ ʿ ʻ ʼ ʽ ˈ ˌ` are the ones that actually turn up in transliterated names.
+    """
+    import unicodedata
+    if not ("\u02b0" <= ch <= "\u02ff"):
+        return False
+    name = unicodedata.name(ch, "")
+    return not any(s in name for s in _SCRIPTS_IN_MODIFIER_NAMES)
+
+
+def latin_letters_only(text):
+    """True when every script-bearing letter in `text` is Latin. Empty of letters: False.
+
+    The one definition the whole repo should use. Diacritics survive NFD as combining marks, which
+    are not `isalpha()`; script-neutral modifier letters are skipped by `script_neutral_letter`.
+    """
+    import unicodedata
+    letters = [c for c in unicodedata.normalize("NFD", text)
+               if c.isalpha() and not script_neutral_letter(c)]
+    return bool(letters) and all(unicodedata.name(c, "").startswith("LATIN") for c in letters)
