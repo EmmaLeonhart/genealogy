@@ -322,3 +322,36 @@ wrong statement on Wikidata and one duplicate of our own making.
 **Not done, and deliberately so:** the Werner pair wants the shared id and label on both items and then a merge, per
 CLAUDE.md's duplicate rule. That reaches Wikidata, and nothing reaches Wikidata without her word. Neither does any of
 the 138.
+
+## The 138 new identities are a different population, so they were sampled by hand (2026-12-21 10:4x)
+
+98.6% was measured on the 142 proposals that could be scored — people whose item **already carries** a FamilySearch
+id. The 138 new identities are items with **no** `P2889` at all, which is a different population, and a precision
+measured on one does not transfer to the other. So twelve were read by hand, taken deterministically (sorted by
+FamilySearch id, every 11th).
+
+**Twelve of twelve sound.** Three had already been judged in the worksheet (`GXDP-6TB` Katarina Sunesdotter,
+`K8KP-Z6V` William de Warenne III, `MRNT-X8W` Hermann von Sachsen) and the matcher agrees with all three. The other
+nine:
+
+| FamilySearch | proposed | why it holds |
+|---|---|---|
+| `28YJ-Z4N` Robert de Normandie, comte d'Évreux et archevêque de Rouen | `wd:Q36242` Robert le Danois | the item is Archbishop of Rouen from 989; he held Évreux with it |
+| `9MN9-YL4` Constance de France | `wd:Q1186147` Constance of France, Countess of Toulouse | same name, b1128 |
+| `G6GM-G8D` Ada de Montdidier | `wd:Q58673507` Ada of Roucy | same name; **byname differs**, see below |
+| `GGSY-5X6` Leszek Bolesławowic Piast | `wd:Q11754917` Leszek Bolesławowic | exact, b1115 |
+| `GKJF-MJ9` Yolande de Dreux | `wd:Q96245024` Yolande de Dreux | exact |
+| `GRX1-4JQ` Ermentrude de Ramerupt | `wd:Q58672942` Ermentrude de Roucy | same name; **byname differs** |
+| `L7NY-XGP` Sturla Sighvatsson | `wd:Q2427752` Sturla Sighvatsson | exact, b1199 d1238, Icelandic chieftain |
+| `LH13-G82` Gisela, Äbtissin des Klosters Chelles | `wd:Q1010767` Gisela, Abbess of Chelles | exact name **and office**, b757 |
+| `LZ6T-9S4` Ulf Gudmarsson Ulfåsaätten | `wd:Q6219132` Ulf Gudmarsson | exact, b1295 d1344 |
+
+### The one thing to watch: a byname that disagrees
+
+Two of the twelve pair a given name across different bynames — **Montdidier against Roucy**, **Ramerupt against
+Roucy**. Both resolve: Roucy, Ramerupt and Montdidier are one comital family, and the parents already agree on both
+sides, so under her rule that a surname does not define a kinship these stand. But the matcher tests only the
+**first given name**, so a byname disagreement is invisible to it, and two of twelve carrying one is worth stating
+rather than leaving for someone to find.
+
+**Nothing sent.** 138 proposals, 63 hand verdicts, one Wikidata error and one duplicate of our own, all waiting on her.
