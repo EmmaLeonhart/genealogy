@@ -56,8 +56,13 @@ Scandinavian entry points are left alone; Geni work stays secondary.
 here. And like most of that stuff is basically complete. Like the genealogy project is for the most part basically
 complete."* So this file does not describe a campaign with four targets any more, and no session quotes those targets
 back to her as live work. *"the Claude.md shouldn't necessarily treat itself as being that much like it anymore"*
-(same day). The pharaohs are arriving on their own through the Adam descendants export, which is where the ancient
-layer now comes from.
+(same day).
+
+**And the pharaohs are had too.** Emma, 2026-12-21: *"the pharaohs are also something that's we already have. We don't
+necessarily have all of them on family search"*, and the whole of what is left here *"is a bit more limited than you
+might have been thinking it was."* So the Egyptian Old Kingdom people arriving through the Adam descendants export are
+not the objective being met; they are mostly people we hold already, reaching FamilySearch. A session reporting on
+that export should not present them as a campaign target delivered.
 
 **What is actually left of them, in her order:** the Tanba people onto FamilySearch and then every one of them an
 entry point, and after that the Samaritan high priests the same way. Both are already on Geni (her dictation's
