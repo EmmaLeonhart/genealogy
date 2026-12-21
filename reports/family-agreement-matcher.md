@@ -626,3 +626,40 @@ from her, only a refusal, which is what they got.
 `LT11-D99` **Katarina Karlsdotter Lejonbalk** against `wd:Q101247231` *Karin Karlsdotter* is the Karin rule used the
 way round that confirms rather than separates: Karin **is** Katarina, so this pairs, while Karin against **Kerstin**
 would not.
+
+## Eight more (2026-12-21 16:1x): 27 identities, 6 refused — **180 judged by hand, 43 refused**
+
+The worksheet is down to **10 families**, and this batch closed three of them whole:
+
+- **Charlemagne's five children by Hildegard**, one to one: Karl der Jüngere / Charles the Younger, Adelheid /
+  Adelaide, Pippin König von Italien / Pepin of Italy, Lothar / Lothair, Gisele / Gisela.
+- **Stephen of Blois's seven**: Thibaut IV le Grand, Guillaume le Simple / William of Sully, Henri évêque de
+  Winchester / Henry of Blois, Éléonore / Eleanor of Champagne, Eudes / Odo, Alix / Alice, Adélaïde / Adela.
+- **Bolesław III Wrymouth's five named children by Salomea**: Ryksa / Richeza Queen of Sweden, Agnieszka / Agnes,
+  Dobronega / Dobroniega, Heinrich I von Sandomir / Henry of Sandomierz, Gertruda / Gertruda.
+
+### Two people numbered twice, each by a different territory
+
+`9HY3-PQ8` **Heinrich I. von Luxemburg** is `wd:Q328391` **Henry V, Duke of Bavaria**, and `LZNZ-B7Q` **Thibaut IV
+le Grand de Blois** is `wd:Q361369` **Theobald II of Champagne**. In both cases one man carries two ordinals because
+he held two territories, which is exactly what her rule protects: *"the numbering is never recomputed across
+cultures"*. A matcher comparing the ordinal would call each of these two different people. What identifies them is
+that one Heinrich stands among these children against one Henry among the candidates, and the same for Thibaut.
+
+The Blois family also needed the Aélis care again: **Alix** and **Adélaïde** are both Adelaide-family names and both
+are daughters of Stephen, with **Alice** and **Adela** both offered. Each pairs with its own exact form.
+
+### ⛔ A worksheet fault: the same item listed twice as two candidates
+
+`wd:Q76299725` **Judith von Friaul** appears **twice in one candidate list**, because an item reached through two
+parent-pair paths is counted once per path. It cost nothing here — Judith matched either way — but a list that offers
+one item as two candidates can make a family look ambiguous when it is not. Noted rather than patched, because the
+worksheet has 10 families left and a fix now changes a file this session is about to stop using.
+
+### The refusals
+
+`wd:Q75532192` carries **no label in any of the 17 languages fetched**, so there is nothing to compare — the honest
+form of the `?` case, unlike `wd:Q21106446`, where I refused a family against a limit I had built myself. Mstislava,
+Ogive and Ingeltrude belong to no unidentified child. And **two items are offered for one Heilwig von Friaul** —
+`wd:Q75449720` *Hatwige* and `wd:Q28778035` *Heilwise* — which may themselves be duplicates; by the Mathilde rule,
+removing one would not make the other correct.
