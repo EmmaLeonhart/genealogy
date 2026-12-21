@@ -560,3 +560,38 @@ All four are the plain case — the item's name belongs to no unidentified child
 Dreux*; Godehilde de France against *Judith of Flanders*, *Hildegard* and *Rotrude*.
 
 **34 families open.**
+
+## Twelve more (2026-12-21 15:1x): 17 identities, 7 items refused — **139 judged by hand, 30 refused**
+
+### ⛔ A fourth data defect, and this one is Wikidata's own
+
+**`wd:Q13563381` Fressenda of Hauteville and `wd:Q13589690` Miruel of Hauteville are recorded as children of
+`wd:Q333359` Richard I of Normandy and `wd:Q270777` Gunnor.** Fressenda of Hauteville was **Tancred de Hauteville's
+wife**, the mother of the Norman conquerors of Sicily — not Richard I's daughter. The Hauteville family married into
+Normandy; being attached to it as children of its duke is a different claim and a wrong one. Both items are refused
+here, but the refusal does not fix them: they are still on Wikidata asserting a parentage. This goes beside the
+Ælfthryth error, the Werner duplicate and the Mathilde duplicate under **NE-16**, which holds everything until she
+rules.
+
+### The identities
+
+Three complete families again: **Hildouin de Nanteuil's children** (Evrard I of Breteuil, Adèle — the item carries the
+paternal style *de Nanteuil* where the GEDCOM has *de Breteuil* — and Hugues, who as *Hugh of Langres* is named for
+the see he held), **Henry I of Berg's children** (Sophie, Richinza, and Heinrich who as the son of Henry I is
+*Henry II of Berg-Schelklingen*), and two each from Conrad II, Yaroslav, Sighvatr Sturluson, Theobald V and Alfred the
+Great.
+
+Two more cross a script rather than a language: `LYNR-DH4` **Всеволод I Ярославич Київський** against `wd:Q318434`
+*Vsevolod I of Kiev*, with the ordinal and the city carried through the Cyrillic, and `94F6-F8D` **Élisabeth de
+Blois** against *Isabelle of Blois*, Isabelle being a form of Elizabeth in this period.
+
+`GJ15-2NP` is the Philippe case again in another family: **two children of Hugh II are named Enguerrand**, and the
+ordinal **II** with the county of Ponthieu picks this one, the other being *Enguerrand de Valoignes*.
+
+### The seven refusals
+
+Two Hauteville items (above). Hildegard and Rotrude against Godehilde. `wd:Q76067591` **Beatrix Salian** — *two*
+children of Conrad II are recorded as Beatrix and only one item is offered, the Limbek shape. Adele de Ponthieu
+against three children none of whom is Adele. And `wd:Q75464185` *unknown de Ponthieu* against `GVKZ-6YX` *fille de
+Ponthieu*: **both sides are nameless, and a nameless record cannot be matched to a nameless item** — the mirror of
+the Ålov case, where nameless siblings posed no competition to a named one.
