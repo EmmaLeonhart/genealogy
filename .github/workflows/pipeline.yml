@@ -730,6 +730,13 @@ jobs:
         continue-on-error: true
         run: python scripts/build-label-repairs.py --write
 
+      # The two Cometan id files were produced, committed and read by nothing until 2026-12-21 (Emma, 2026-12-19:
+      # "make sure that you've built stuff to actually integrate all these like new IDs into the pipeline, because
+      # I'm not sure"). Read-only, same as the repairs: on any error the composer finds no file and carries on.
+      - name: Cometan id statements
+        continue-on-error: true
+        run: python scripts/build-cometan-id-statements.py
+
       - name: Compose the one published batch
         run: python scripts/compose-published-batch.py
 

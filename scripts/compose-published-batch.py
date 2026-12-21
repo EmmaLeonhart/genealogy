@@ -40,6 +40,18 @@ repairs, repairs_done = still_to_do(read(REPAIRS))
 print(f"label repairs: {len(repairs)} lines ({repairs_done} already done)")
 fix = fix + repairs
 
+# ⛔ THE COMETAN ID FILES ARE READ, NOT JUST WRITTEN (Emma, 2026-12-19): "make sure that you've built stuff to
+# actually integrate all these like new IDs into the pipeline, because I'm not sure." She was right: two files were
+# produced by a session, committed, and read by nothing -- the FamilySearch ids joined for Cometan's relatives
+# (reports/cometan-wikidata-familysearch.csv) and the statements that exist on one item but not its partner
+# (reports/one-way-relations-cometan-creations-2026-12-18.tsv). scripts/build-cometan-id-statements.py turns them
+# into lines and runs in pipeline.yml beside the label repairs; a reciprocal that would need the subject's sex to
+# pick P22 or P25 is held there rather than guessed.
+COMETAN = ROOT / "reports" / "wikidata-cometan-id-statements.txt"
+cometan, cometan_done = still_to_do(read(COMETAN))
+print(f"cometan id statements: {len(cometan)} lines ({cometan_done} already done)")
+fix = fix + cometan
+
 day, day_done = still_to_do(read(DAY))
 
 
