@@ -106,3 +106,48 @@ Johan/Hans/Johannes are one name before 1900 — which exact matching misses by 
 measurement and it needs its own number.
 
 Nothing has gone to Wikidata.
+
+---
+
+## The third step: judged by hand, not by a wider script (2026-12-21 07:3x)
+
+**A correction to what the section above said.** It named "encode her namosphere rule" as the next measurement. That
+was wrong, and CLAUDE.md rules it out twice in the same words:
+
+> ⛔ EUROPE IS ONE NAMOSPHERE … **A written principle for the session's own judgment, never code.**
+> ⛔ PRE-1900 EUROPEANS: THE NAME OUTWEIGHS THE YEAR … **never a script rule.**
+
+with her reason (2026-10-04): *"once it becomes code, it suddenly gets applied in areas that it wasn't designed
+for."* Her ranking of who should decide an identity, from the same day, is the other half of it: the automatic walk
+is "by far the worst", a deck is second worst, and **the session reading the evidence itself is best**.
+
+So the namosphere widening is not a matcher at all. `scripts/unresolved-sibling-sets.py` writes the refused cases out
+with the evidence attached — the GEDCOM sibling set, the candidate items, their labels and dates — and a session
+judges them one at a time. **123 families** are waiting in `reports/unresolved-sibling-sets.md`.
+
+### The 14 one-child-one-candidate cases, judged
+
+The purest namosphere shape: one unidentified child, one candidate item, names that did not match exactly.
+Verdicts and reasons in `reports/sibling-verdicts-2026-12-21.tsv`. **12 same, 2 different.**
+
+The 12 are what her rule predicts. Régnier/Reginar, Einar/Einarr, Berta/Bertha, Ketil/Ketel, Eudes/Odo,
+Ernst/Ernest — one name each, in two languages, and every one confirmed by the parents, the title and a birth year
+within a few years. Exact matching would have missed all twelve.
+
+**And the two failures are the reason this is not a script.** Both have the shape that looks safest — one child, one
+candidate — and in both the candidate is *a different sibling*:
+
+- `GS6Z-RB1` **Judith von Friaul** against `wd:Q76300031` **Eberhard III von Nellenburg**. A woman and a man. The
+  item is her brother.
+- `P3BM-4NJ` **Aud Deep Minded Ketilsdatter** against `wd:Q16729386` **Jorunn Ketilsdatter**. Aud and Jorunn are two
+  different names and two known daughters of Ketill Flatnose. Auðr is `wd:Q611633` — which the earlier
+  `--by-name` failure list had already shown, from the other direction.
+
+A looser name rule would have accepted both, because once "the names need not match exactly" is code, nothing is
+left to stop it. What stops it is reading the case.
+
+**One guard does follow and is not a name rule at all**: `out/wikidata/sex.tsv` is already in the repo, and a sex
+disagreement would have refused the Judith case outright. That is a fact about the person, not a judgment about
+names, so it belongs in the script. Not added yet.
+
+**12 identities judged sound, none sent.** Nothing reaches Wikidata without her word.
