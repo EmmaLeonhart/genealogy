@@ -473,3 +473,33 @@ it stays refused until the duplicate is merged, which waits on her.
 
 The second fault is the more dangerous kind, because the record would have looked cleaner each pass while getting
 further from the truth.
+
+## Twelve more families (2026-12-21 13:2x): 16 identities, 2 refused
+
+Running total in `reports/sibling-verdicts-2026-12-21.tsv`: **88 identities, 16 refused.**
+
+Most pair on a name in two languages with an ordinal, a title or a patronymic to confirm it — Pippin/Pepin,
+Adelais/Adelheid, Hugues/Hugh, Adèle/Adele, Märta/Martha, Adélaïs/Adelaide, Maud/Matilda. Three were settled by
+something attached to the name rather than the name itself:
+
+- `9Z8D-GVX` **Guillaume de Normandie** against `wd:Q75384609` **William de Féchamp** — Richard II's son William was
+  abbot of Fécamp, so the item's byname is his office, not a different family.
+- `9H1V-K3K` **Frédéric de Namur** against `wd:Q2746695` **Frederick of Liege** — the same shape: Albert III's son
+  Frederick was bishop of Liège.
+- `GNCQ-998` **Orm Vatn-Orm Dagson** against `wd:Q25433328` **Vatnorm Dagsson** — the byname written as one word.
+
+**And one crosses a language boundary her namosphere rule covers but the matcher never could.** `GZXZ-9HC` **Sigrid
+Bengtsdotter Bielke** against `wd:Q101248409` *lady Siri Pentintytär of Krakerum*: **Siri** is a form of Sigrid and
+**Pentintytär is Bengtsdotter in Finnish**, Pentti being Bengt. One of each on both sides. Her Karin-against-Kerstin
+example does the other half of the work here, because the remaining sister is **Karin**, which is Katarina and so a
+different name, not a second candidate for Sigrid.
+
+`9Z8H-QFQ` **Aélis de Montdidier** against *Aelis of Roucy* needed the opposite care: **Adela** is a separate child of
+the same parents and Adela and Aélis can be one name, so the exact spelling is what says which child is which.
+
+### The two refusals
+
+- `wd:Q110549666` **Katharine Clausdatter [Limbaek]** — *two* children of Claus Limbek are named Catharine, and Claus
+  is Nicolaus, so Clausdatter fits both. The same shape as the Gyrid pair, and probably one person recorded twice.
+- `wd:Q4958315` and the other Svantepolksdotter items — neither unidentified child (Lucia, Knut) carries any of the
+  three candidate names.
