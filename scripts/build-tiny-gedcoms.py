@@ -564,6 +564,25 @@ def saved_page_gedcom(subject, names, edges):
                   "one tiny GEDCOM per saved Geni profile page")
 
 
+def page_of(name, ids):
+    """The page a chain was scraped from: the Geni id in its file name, else its last person.
+
+    A chain ends at the person whose page it was on: true of 32,666 of the 32,714 files that
+    name one person (2026-12-22). `page-A-B` is the path page between two people.
+    """
+    two = re.match(r"page-(\d+)-(\d+)", name)
+    if two:
+        return "Geni relationship path geni:%s to geni:%s" % two.groups()
+    one = re.match(r"(?:harvested-path-geni|saved)-(\d+)", name)
+    return "Geni profile geni:%s" % (one.group(1) if one else ids[-1])
+
+
+def cite(text, name):
+    """Every person cites the page (Emma, 2026-12-22)."""
+    source = page_of(name, re.findall(r"^0 @I(\d+)@ INDI", text, re.M))
+    return re.sub(r"^(1 RFN geni:\d+)(\r?\n)", r"\g<1>\g<2>1 SOUR %s\g<2>" % source, text, flags=re.M)
+
+
 def main():
     PROFILE_OUT.mkdir(parents=True, exist_ok=True)
     PATH_OUT.mkdir(parents=True, exist_ok=True)
@@ -614,7 +633,7 @@ def main():
         text = path_gedcom("saved-%s" % p.stem, rows,
                            "one tiny GEDCOM per relationship path, read off a saved profile page")
         if text:
-            out_path.write_text(text, encoding="utf-8")
+            out_path.write_text(cite(text, out_path.stem), encoding="utf-8")
             n_page_paths += 1
 
     # Both directories: `paths/` is Emma's, from 2026-08-05; `harvested-paths/` is where
@@ -634,7 +653,7 @@ def main():
                 rows = rows[:ids.index(target.group(1)) + 1]
         text = path_gedcom(p.stem, rows)
         if text:
-            (PATH_OUT / ("%s.ged" % p.stem)).write_text(text, encoding="utf-8")
+            (PATH_OUT / ("%s.ged" % p.stem)).write_text(cite(text, p.stem), encoding="utf-8")
             n_path += 1
 
     print("profiles: %d from extension scrapes, %d from saved pages (%d unparseable) in %s"
