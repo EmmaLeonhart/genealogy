@@ -35,7 +35,46 @@ def read(p):
         if p.exists() else []
 
 
-fix, fix_done = still_to_do(read(FIX))
+# ⛔ TEN LABEL EDITS A RUN, AT THE TOP (Emma, 2026-12-22: "the label edits are best to be something that ... Only 10 of
+# them are done a run"; "at the beginning of the pipeline is good enough"). The sweep she banned on 2026-12-21 was
+# switched off, but 3,621 of its lines stayed in wikidata-corrections.txt and went into every batch. Labels on existing
+# items now go out ten at a time; the rest wait in the corrections file, unchecked, so the run does not look them all up.
+LABEL_CAP = 10
+
+
+def is_label(line):
+    f = line.split("\t")
+    return len(f) > 2 and f[0] != "LAST" and re.fullmatch(r"L[a-z][a-z-]*", f[1]) is not None
+
+
+def is_name(line):
+    """A mul label is a NAME, not a phrase (Emma, 2026-12-21: "anything that has the word of in it is something that is a
+    wrong multi-language label"). Lines with "of", a relation ("X's daughter") or no name (NN) never go out."""
+    f = line.split("\t")
+    return f[1] != "Lmul" or not re.search(r"\bof\b|['’]s?\s+(?:\w+\s+)?(?:daughter|son|wife|widow|mother|father|sister|brother|child)\b"
+                                           r"|\b(?:daughter|son|wife|widow|mother|father|sister|brother)\b|\bNN\b"
+                                           # "of" in another language: after a regnal number, or with a title in that language
+                                           r"|\b[IVX]+\.?,?\s+(?:van|von|de|du|di|da|af|av|z|ze)\b"
+                                           r"|\b(?:koning|koningin|keizer|keizerin|hertog|hertogin|graaf|gravin|prins|prinses|könig|königin|"
+                                           r"sohn|tochter|zoon|dochter|fils|fille|hijo|hija|figlio|figlia|filho|filha|filius|filia|kaiser|kaiserin|herzog|herzogin|graf|gräfin|roi|reine|rey|reina|duc|duchesse|comte|comtesse)\b", f[2], re.I)
+
+
+def first_labels(lines, cap=LABEL_CAP, step=50):
+    """The first `cap` label lines still to do, the lines not used this run, and how many were found done."""
+    todo, done, k = [], 0, 0
+    while k < len(lines) and len(todo) < cap:
+        t, d = still_to_do(lines[k:k + step])
+        todo, done, k = todo + t, done + d, k + step
+    return todo[:cap], todo[cap:] + lines[k:], done
+
+
+_fix = read(FIX)
+fix, fix_done = still_to_do([l for l in _fix if not is_label(l)])
+_labels = [l for l in _fix if is_label(l)]
+fix_labels, labels_waiting, _d = first_labels([l for l in _labels if is_name(l)])
+fix_done += _d
+labels_held = [l for l in _labels if not is_name(l)]
+print(f"label edits: {len(fix_labels)} in this batch, {len(labels_waiting)} waiting, {len(labels_held)} held (not a name)")
 _two = read(IDENT)
 # An item matched from both parents keeps that id alone: a second profile from the weaker run is not added to it
 # (wd:Q546611 Charles the Child is LDVY-CC2 from both parents; the one-parent run also gave him
@@ -44,7 +83,7 @@ _two = read(IDENT)
 _have = {l.split("\t")[0] for l in _two}
 ident, ident_done = still_to_do(_two + [l for l in read(IDENT_ONE) if l.split("\t")[0] not in _have])
 print(f"FamilySearch identifications: {len(ident)} to do, {ident_done} already on Wikidata (dropped)")
-FIX.write_text("".join(wd(l) + "\n" for l in fix), encoding="utf-8", newline="\n")
+FIX.write_text("".join(wd(l) + "\n" for l in fix + fix_labels + labels_waiting + labels_held), encoding="utf-8", newline="\n")
 
 # ⛔ THE LABEL REPAIRS ARE GENERATED, NOT PASTED (Emma, 2026-12-19): "I want it to be a thing where the pipeline both
 # produces specific fixes on these items to fix all their issues, and the pipeline generally fixes these issues as a
@@ -69,7 +108,7 @@ repairs = []
 COMETAN = ROOT / "reports" / "wikidata-cometan-id-statements.txt"
 cometan, cometan_done = still_to_do(read(COMETAN))
 print(f"cometan id statements: {len(cometan)} lines ({cometan_done} already done)")
-fix = fix + cometan
+fix = fix_labels + fix + cometan
 
 day, day_done = still_to_do(read(DAY))
 
