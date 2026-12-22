@@ -119,7 +119,10 @@ EXCLUDED_DIR = EXPORTS_DIR / "excluded"
 #: **And `exports/familysearch/`**, `render-familysearch-gedcom.py`'s renders of FamilySearch
 #: downloads: corpus for the merge, and not a Geni export. CI run `35985128623` read the 16,427-
 #: person PFR5-LDS render against `GENI_EXPORT_CAP`.
-DERIVED_DIRS = (EXPORTS_DIR / "sweep-parsed", EXPORTS_DIR / "familysearch")
+#:
+#: **And `exports/geni-paths/`** (2026-11-14), `build-path-gedcom.py`'s one file of every harvested
+#: Geni path: 194,715 people, corpus for the merge, and not a Geni export.
+DERIVED_DIRS = (EXPORTS_DIR / "sweep-parsed", EXPORTS_DIR / "familysearch", EXPORTS_DIR / "geni-paths")
 DERIVED_DIR = EXPORTS_DIR / "0-scraped"
 
 

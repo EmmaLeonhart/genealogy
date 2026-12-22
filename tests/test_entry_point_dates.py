@@ -16,6 +16,7 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
 
 import ledgers  # noqa: E402
+import pytest  # noqa: E402
 
 START = datetime.date(2026, 9, 1)
 
@@ -31,7 +32,17 @@ def test_every_group_starts_on_or_before_september_first():
     assert all(datetime.date.fromisoformat(d) <= START for d in dates.values()), dates
 
 
-def test_the_gate_opens_on_the_date_and_not_before():
+def test_the_moon_mode_serves_its_own_list_and_nothing_else():
+    """Emma, 2026-11-28: while `ONLY_ENTRY_POINTS` is set, its people are the only entry points."""
+    if not ledgers.ONLY_ENTRY_POINTS:
+        pytest.skip("the full mode is on")
+    pairs = ledgers.entry_points(START)
+    assert pairs
+    assert set(pairs) == set(ledgers._read(ledgers.ONLY_ENTRY_POINTS, blank_geni=True))
+
+
+def test_the_gate_opens_on_the_date_and_not_before(monkeypatch):
+    monkeypatch.setattr(ledgers, "ONLY_ENTRY_POINTS", None)  # the full mode; the Moon-only mode empties this on purpose
     before = set(ledgers.entry_points(START - datetime.timedelta(days=1)))
     on = set(ledgers.entry_points(START))
     jan1 = set(ledgers.jan1_pairs())

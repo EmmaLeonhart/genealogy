@@ -25,7 +25,7 @@ def wd(line):
 def bare(line):
     return "\t".join(f.replace("wd:", "", 1) if _WD_FIELD.fullmatch(f) else f for f in line.split("\t"))
 
-UA = {"User-Agent": "genealogy-cometan-daily/1.0 (github.com/EmmaLeonhart/genealogy; read-only lookups)"}
+UA = {"User-Agent": "genealogy-cometan-daily/1.0 (read-only lookups)"}
 API = "https://www.wikidata.org/w/api.php"
 
 

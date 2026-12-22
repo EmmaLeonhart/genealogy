@@ -30,6 +30,7 @@ from __future__ import annotations
 import csv
 import json
 import re
+import sys
 from pathlib import Path
 
 import pytest
@@ -37,6 +38,9 @@ import pytest
 ROOT = Path(__file__).resolve().parent.parent
 R = ROOT / "reports"
 OUT = ROOT / "out"
+
+sys.path.insert(0, str(ROOT / "scripts"))
+import ledgers  # noqa: E402
 
 csv.field_size_limit(1 << 30)
 
@@ -130,6 +134,26 @@ def test_the_izumo_chart_roster_joins_to_the_chart_edges():
         f"edges carry `#NN` inline.")
 
 
+#: While the Moon people are the only entry points, `tree.yml` builds the tree from their files alone
+#: (`GENIMERGE_CORPUS_ONLY`, 2026-11-30), so the whole ledger cannot be in it.
+MOON_ONLY = bool(ledgers.ONLY_ENTRY_POINTS)
+full_tree = pytest.mark.skipif(MOON_ONLY, reason="the tree is built from the Moon files alone")
+
+
+@pytest.mark.skipif(not MOON_ONLY, reason="the full tree is on")
+def test_the_moon_tree_holds_its_own_people():
+    """The narrowed tree's own floor: Cometan's Geni export and the chain's apex must be in it."""
+    ids = set()
+    for path in (ROOT / "exports" / "cometan").glob("*.ged"):
+        ids |= set(re.findall(r"^0 @I(\d+)@ INDI", path.read_text(encoding="utf-8-sig"), re.M))
+    if not ids:
+        pytest.skip("exports/cometan is not checked out")
+    people = {r["geni_id"] for r in _rows(R / "derived-labels.csv")}
+    assert len(ids & people) > 0.95 * len(ids), f"only {len(ids & people)} of {len(ids)} are in the tree"
+    assert ledgers.CHAIN_APEX_GENI in people
+
+
+@full_tree
 def test_the_garborg_ledger_joins_to_the_derived_tree():
     """Every ledger Geni id from HER CONTRIBUTIONS should be a person we hold.
 
@@ -156,6 +180,7 @@ def test_the_garborg_ledger_joins_to_the_derived_tree():
         f"builder resolves names through that file; a broken join makes everyone unnamed.")
 
 
+@full_tree
 def test_the_spine_paths_resolve_to_people_we_hold():
     """The three lines are the programme's spine; every step must be a real profile."""
     ids = []

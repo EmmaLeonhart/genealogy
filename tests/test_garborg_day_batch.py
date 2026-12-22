@@ -483,6 +483,16 @@ def _immediate_entry_point_qids():
     return out
 
 
+def _account_edited_qids():
+    """Items the account has itself edited (`reports/account-edited-links.tsv`): they exist, and by the
+    2026-10-02 ruling they are in the universe with or without a `P2600`, so the ledger alone misses them."""
+    path = REPO / "reports" / "account-edited-links.tsv"
+    if not path.exists():
+        return set()
+    with path.open(encoding="utf-8") as fh:
+        return {ln.split("\t")[0].removeprefix("wd:") for ln in fh if ln.startswith(("Q", "wd:Q"))}
+
+
 def test_every_explicit_subject_already_exists():
     """A statement on `Q…` edits an existing item; on `LAST` it edits the new one.
 
@@ -495,7 +505,8 @@ def test_every_explicit_subject_already_exists():
     """
     known = (known_qids() | SPINE_BLOCK_QIDS | _cjk_block_qids()
              | _emma_confirmed_qids() | _manual_identification_qids()
-             | _name_item_qids() | _immediate_entry_point_qids() | _creation_relatives())
+             | _name_item_qids() | _immediate_entry_point_qids() | _creation_relatives()
+             | _account_edited_qids())
     unknown = sorted({m.group(1) for ln in lines()
                       if (m := QID_SUBJECT.match(ln)) and m.group(1) not in known})
     assert not unknown, f"editing items not in the ledger: {unknown[:5]}"
@@ -1161,7 +1172,7 @@ def test_every_link_to_an_existing_item_is_emitted_in_BOTH_directions():
         f"`Q… P… LAST` is what makes the batch two-way: {missing[:6]}")
 
 
-def test_the_contiguous_group_matches_what_is_known_to_be_outside_it():
+def test_the_contiguous_group_matches_what_is_known_to_be_outside_it(monkeypatch):
     """A hand-supplied list from 2026-08-28, used as the fixture.
 
     It names the edited humans that are **not** in the contiguous group. The
@@ -1181,6 +1192,7 @@ def test_the_contiguous_group_matches_what_is_known_to_be_outside_it():
     mod = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(mod)
 
+    monkeypatch.setattr(mod.ledgers, "ONLY_ENTRY_POINTS", None)  # the full mode; Moon mode has no Arne or Bureus
     have = mod.ledger()
     group = mod.wikidata_subgraph(universe=set(have.values()))
 
@@ -1249,6 +1261,7 @@ def test_an_edited_item_and_one_hop_from_it_are_in_the_universe(tmp_path, monkey
         "qid\tp22\tp25\tp40\tp26\tp3373\tp2600\nQ4\tQ3\t\t\t\t\t\n", encoding="utf-8")
     monkeypatch.setattr(mod, "ROOT", tmp_path)
     monkeypatch.setattr(mod, "ACCOUNT_EDITED_LINKS", links)
+    monkeypatch.setattr(mod.ledgers, "ONLY_ENTRY_POINTS", None)  # the full mode
     group = mod.wikidata_subgraph(roots=("Q1",), universe=set())
     assert {"Q1", "Q2", "Q3"} <= group
     assert "Q4" not in group

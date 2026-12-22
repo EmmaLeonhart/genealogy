@@ -222,6 +222,8 @@ def test_a_super_entry_point_is_created_even_with_no_relationship(tmp_path, monk
     tsv.write_text("key\tlabel\tnote\nFSL7J5NNV\tCendfindan mac Maith\t\n"
                    "4820870572080061061\tGwrddwfin ap Cwrrig\t\n", encoding="utf-8")
     monkeypatch.setattr(qs_v1, "SUPER_ENTRY_POINTS", tsv)
+    import ledgers
+    monkeypatch.setattr(ledgers, "ONLY_ENTRY_POINTS", None)  # the full mode; the Moon-only mode empties this on purpose
     lines = ["CREATE", 'LAST\tLmul\t"Cendfindan mac Maith"', "LAST\tP31\tQ5",
              'LAST\tP2889\t"L7J5-NNV"', "",
              "CREATE", 'LAST\tLmul\t"Gwrddwfin ap Cwrrig"', "LAST\tP31\tQ5",
