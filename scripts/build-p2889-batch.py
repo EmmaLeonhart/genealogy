@@ -1,0 +1,97 @@
+#!/usr/bin/env python3
+"""Turn the family-agreement proposals into QuickStatements, each one CITING its inference.
+
+⛔ WHY THE CITATION (Emma, 2026-12-21): "Maybe you could somehow give a citation to the thing,
+saying which individuals the inference was based off of. That actually might be a relatively useful
+thing to add to the IDs. In addition to the subject named as ... a lot of names on Wikidata do
+this, where they give a citation to some kind of inference for how they know what the last name
+is."
+
+So every statement carries:
+  P1810  subject named as   -- the name the record itself uses
+  S3452  inferred from      -- THE PARENT ITEMS the identity was inferred from, which is the whole
+                               evidence: both parents identified (or one), and the given name
+                               unique among the siblings on both sides.
+
+P3452 is Wikidata's own reference property for exactly this: "used in references when information
+was not stated directly about the subject, but can be inferred". P887 "based on heuristic" is left
+OFF on purpose -- the closest existing heuristic items are "inferred from person's given name"
+(Q69652498) and "inferred from family name" (Q105846476), and neither describes agreement of
+parentage. Inventing a value would misdescribe the method; a proper heuristic item can be created
+later if she wants one.
+
+⛔ THIS WRITES A FILE AND SENDS NOTHING. Every edit goes through QuickStatements in her browser
+(CLAUDE.md), and nothing here is run without her word.
+"""
+import csv
+import pathlib
+import sys
+
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / "scripts"))
+
+PROTECTED = {"Q140568870", "Q141224814", "Q141223923", "Q141318957"}
+
+#: ⛔ A SPECIFIC CASE, HELD BY NAME, NOT A RULE. Read 2026-12-21: KZCR-M22 "Erik Turesson Bielke"
+#: proposes wd:Q132083397 "Erik Stensson (Bielke)". Given name and family agree and the patronymic
+#: does not -- Ture against Sten is two different fathers -- so under her namosphere rule, where the
+#: patronymic is part of the name, this one is not settled and does not go out with the rest.
+HELD_BY_HAND = {("KZCR-M22", "Q132083397"): "patronymic disagrees: Turesson against Stensson"}
+
+
+def blocked_items() -> dict[str, str]:
+    """research/data/wikidata-do-not-edit.tsv: items no batch may touch before their date."""
+    out: dict[str, str] = {}
+    path = ROOT.parent / "research/data/wikidata-do-not-edit.tsv"
+    if not path.exists():
+        return out
+    for line in open(path, encoding="utf-8"):
+        if line.startswith("#") or not line.strip():
+            continue
+        c = line.rstrip("\n").split("\t")
+        if c and c[0]:
+            out[c[0].replace("wd:", "")] = c[1] if len(c) > 1 else "?"
+    return out
+
+
+def main() -> int:
+    src = sys.argv[1] if len(sys.argv) > 1 else "reports/family-agreement-proposals.tsv"
+    out_path = ROOT / (sys.argv[2] if len(sys.argv) > 2 else "reports/p2889-identifications.qs")
+    rows = list(csv.DictReader(open(ROOT / src, encoding="utf-8"), delimiter="\t"))
+    new = [r for r in rows if not r["known_qid"]]
+    blocked, dropped, lines = blocked_items(), [], []
+    for r in new:
+        q = r["proposed_qid"].replace("wd:", "")
+        if q in PROTECTED:
+            dropped.append((q, "the owner's or her family's item"))
+            continue
+        if q in blocked:
+            dropped.append((q, f"on the do-not-edit list until {blocked[q]}"))
+            continue
+        if (r["fs_id"], q) in HELD_BY_HAND:
+            dropped.append((q, HELD_BY_HAND[(r["fs_id"], q)]))
+            continue
+        name = (r["name"] or "").strip().replace('"', "'")
+        parts = [q, "P2889", f'"{r["fs_id"]}"']
+        if name:
+            parts += ["P1810", f'"{name}"']
+        for parent in (r["father_qid"], r["mother_qid"]):
+            if parent and parent.startswith("wd:Q"):
+                parts += ["S3452", parent.replace("wd:", "")]
+        lines.append("\t".join(parts))
+    with open(out_path, "w", encoding="utf-8", newline="\n") as f:
+        f.write("\n".join(lines) + "\n")
+    print(f"{len(new)} new identities in {src}")
+    print(f"{len(lines)} statements written to {out_path.relative_to(ROOT)}")
+    if dropped:
+        print(f"DROPPED {len(dropped)}:")
+        for q, why in dropped:
+            print(f"  wd:{q} -- {why}")
+    else:
+        print("dropped 0: none protected, none on the do-not-edit list")
+    print("\nNothing is sent. Every edit goes through QuickStatements in her browser, on her word.")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
