@@ -3,16 +3,10 @@
 -wd:Q141624431	P735	wd:Q5585201
 wd:Q141624431	Len	"Halfdan Sigurdsson"
 wd:Q141624431	Lmul	"Halfdan Sigurdsson"
-wd:Q141624431	Lja	"ハルフダン・シグルドソン"
-wd:Q141624431	Lzh	"哈尔夫丹·西古尔德松"
-wd:Q141624431	Lko	"할프단 시구르드손"
 wd:Q141624431	Den	""
 MERGE	wd:Q141624431	wd:Q75291813
 wd:Q141621951	Len	"Sigurd Syr"
 wd:Q141621951	Lmul	"Sigurd Syr"
-wd:Q141621951	Lja	"シーグル・シュル"
-wd:Q141621951	Lzh	"靈厄里克王西格德·希爾"
-wd:Q141621951	Lko	"시구르드 시르"
 wd:Q141621951	Den	""
 MERGE	wd:Q141621951	wd:Q3108524
 -wd:Q141621835	P569	+1000-00-00T00:00:00Z/9
@@ -20,26 +14,17 @@ MERGE	wd:Q141621951	wd:Q3108524
 -wd:Q141621835	P735	wd:Q4347255
 wd:Q141621835	Len	"Åsta Gudbrandsdatter"
 wd:Q141621835	Lmul	"Åsta Gudbrandsdatter"
-wd:Q141621835	Lja	"オースタ・グドブランズドーテル"
-wd:Q141621835	Lzh	"阿斯塔·古德布蘭德斯多塔"
-wd:Q141621835	Lko	""
 wd:Q141621835	Den	""
 MERGE	wd:Q141621835	wd:Q2543933
 -wd:Q141614169	P569	+1047-00-00T00:00:00Z/9
 -wd:Q141614169	P570	+1093-00-00T00:00:00Z/9
 wd:Q141614169	Len	"Harald III of Norway"
 wd:Q141614169	Lmul	"Harald III of Norway"
-wd:Q141614169	Lja	"ハーラル3世"
-wd:Q141614169	Lzh	"哈拉尔三世"
-wd:Q141614169	Lko	"하랄 3세"
 wd:Q141614169	Den	""
 MERGE	wd:Q141614169	wd:Q203647
 -wd:Q141614404	P734	novalue
 wd:Q141614404	Len	"Tora Torbergsdatter"
 wd:Q141614404	Lmul	"Tora Torbergsdatter"
-wd:Q141614404	Lja	"トーラ・トールベルグスダッテル"
-wd:Q141614404	Lzh	"托拉·托爾格斯多特"
-wd:Q141614404	Lko	"토라 토르베륵스다테르"
 wd:Q141614404	Den	""
 MERGE	wd:Q141614404	wd:Q3356544
 -wd:Q141611109	P569	+1066-00-00T00:00:00Z/9
@@ -47,9 +32,6 @@ MERGE	wd:Q141614404	wd:Q3356544
 -wd:Q141611109	P734	wd:Q30347058
 wd:Q141611109	Len	"Olaf III of Norway"
 wd:Q141611109	Lmul	"Olaf III of Norway"
-wd:Q141611109	Lja	"オーラヴ3世"
-wd:Q141611109	Lzh	"奧拉夫"
-wd:Q141611109	Lko	"올라프 3세"
 wd:Q141611109	Den	""
 MERGE	wd:Q141611109	wd:Q316042
 -wd:Q141610246	P569	+1103-00-00T00:00:00Z/9
@@ -58,8 +40,5 @@ MERGE	wd:Q141611109	wd:Q316042
 -wd:Q141610246	P735	wd:Q141671851
 wd:Q141610246	Len	"Harald IV of Norway"
 wd:Q141610246	Lmul	"Harald IV of Norway"
-wd:Q141610246	Lja	"ハーラル4世"
-wd:Q141610246	Lzh	"哈拉爾四世"
-wd:Q141610246	Lko	"하랄 4세"
 wd:Q141610246	Den	""
 MERGE	wd:Q141610246	wd:Q260543
