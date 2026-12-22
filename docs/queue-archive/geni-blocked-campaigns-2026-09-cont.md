@@ -186,7 +186,7 @@ batch rather than interrupting it, and Ingemund overrides both.
 `docs/monte-carlo-procedure.md` unchanged: frame, denylist, 40 candidates, every reading at or
 above 4,000 exported off a created ancestor, the root stops on a round that returns none.
 
-⛔ **AND THE FRAME IS BUILT FRESH, NOT READ OFF DISK.** `reports/descent-from-6000000035218690155.csv`
+⛔ **AND THE FRAME IS BUILT FRESH, NOT READ OFF DISK.** `reports/descent/descent-from-6000000035218690155.csv`
 is a DIFFERENT person. Abul Hamza's roster was six days stale on 2026-09-18 and hid 71
 generations -- round 3 read zero against a top of 618, and the same sweep on the rebuilt frame
 returned a 15,000 cap hit. A stale frame reports a root as finished when it is not.

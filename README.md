@@ -67,7 +67,7 @@ and it tells you precisely which people stand between you and them.
 | `paths/`, `harvested-paths/`, `geni-paths/`, `geni-families/` | relationship chains and families as tables, which `build-tiny-gedcoms.py` turns into tiny GEDCOMs |
 | `wikidata/` | downloaded Wikidata items |
 | `out/` | generated data the pipeline reads |
-| `reports/` | generated reports |
+| `reports/` | generated reports; `descent/` the descent tables, `finished/` records of finished one-off work that nothing reads |
 | `docs/` | rules, algorithms, handoffs, decisions from chats |
 
 **Separate projects kept here:** `order.life/` and `rootsmagic-import/` (submodules), `wikidata_to_gedcom/`,

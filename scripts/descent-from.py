@@ -89,7 +89,7 @@ def descent(children_of, root_id):
 
 def report(names, children_of, root_id):
     gen = descent(children_of, root_id)
-    out = ROOT / "reports" / ("descent-from-%s.csv" % root_id)
+    out = ROOT / "reports" / "descent" / ("descent-from-%s.csv" % root_id)
     rows = sorted(((g, k) for k, g in gen.items() if k != root_id))
     with out.open("w", encoding="utf-8", newline="") as fh:
         w = csv.writer(fh)

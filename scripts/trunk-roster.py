@@ -87,9 +87,9 @@ def survey(path):
 
 
 def build(geni_id):
-    src = REPORTS / ("descent-from-%s.csv" % geni_id)
+    src = REPORTS / "descent" / ("descent-from-%s.csv" % geni_id)
     stats = survey(src)
-    out = REPORTS / ("descent-from-%s-trunk.csv" % geni_id)
+    out = REPORTS / "descent" / ("descent-from-%s-trunk.csv" % geni_id)
     rows = [r for r in rows_of(src) if r[1] <= stats["cut"]]
     with io.open(out, "w", encoding="utf-8", newline="") as fh:
         writer = csv.writer(fh)
@@ -110,7 +110,7 @@ def main() -> int:
 
     print("%-22s %8s %5s %8s %8s %7s  %s"
           % ("root", "descent", "gens", "peak gen", "cut at", "trunk", "verdict"))
-    for path in sorted(REPORTS.glob("descent-from-*.csv")):
+    for path in sorted((REPORTS / "descent").glob("descent-from-*.csv")):
         if "-trunk" in path.name or "-gen" in path.name:
             continue
         geni_id = path.stem.replace("descent-from-", "")
