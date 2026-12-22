@@ -762,3 +762,37 @@ six. `curl` cannot do it: the redirect is client-side, so the shell returns 200 
 resolves it.
 
 **188 identities judged by hand, 43 refused.**
+
+## The reverse check finds merges the forward one misses (2026-12-21 17:3x)
+
+Her second instruction: *"check the wrong one to see if it redirects to the right one. But then, in the event it
+doesn't, check the so-called right one to see if it redirects to the wrong one as well, to be sure. Because, yeah,
+like, I think this is an extremely common behavior here."*
+
+**It happened on the first sample.** `P7L2-QLK` **Avidia** serves its own page, so by the forward check alone the pair
+would have been called two people — but **`PHRF-1FW` redirects to it**. The merge pointed the other way. That one case
+would have been missed by checking only the id I had called wrong.
+
+### The population, enumerated
+
+`scripts/duplicate-sibling-ids.py` scans both exports for **siblings who share a given name under the same parents**,
+which is the signature of an unmerged FamilySearch duplicate: **1,408 groups, 1,196 of them exactly two ids**
+(`reports/duplicate-sibling-ids.md`). Results so far, both directions, in `reports/duplicate-sibling-checks.tsv`:
+
+| | |
+|---|---:|
+| pairs checked | **12** |
+| merged (one redirects) | **5** |
+| two live records | **7** |
+
+Of the five merges, **four were found on the first id and one only on the second**, which is the ratio her
+instruction is aimed at.
+
+**And a live pair is often genuinely two people with one name.** `PHM4-FR6` *Colman Mór mac Diarmait* and
+`PZDK-BXT` *Colman II Becc* are both real sons of Diarmait mac Cerbaill; `GQBB-P29` *Cypros II bat Herod* and
+`P7KC-1Z8` *Princess Cypros of the Nabateans* are two women of the Herodian family. So the scan is a list of
+candidates to check, never a list of duplicates — which is why the script decides nothing and only prints the pairs
+in the order a browser should load them.
+
+**At roughly eight seconds a page, 1,196 pairs in both directions is about five hours of browser work.** That is a
+queue item, not a tick.

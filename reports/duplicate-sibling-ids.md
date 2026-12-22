@@ -1,0 +1,4631 @@
+# 1408 sibling groups share a given name under the same parents
+
+Each is a candidate FamilySearch duplicate. Load the FIRST id on
+https://ancestors.familysearch.org/en/<id>/ in a real browser: if it redirects, they are
+one merged person. If it does not, load the other one the same way before concluding.
+
+- **shadeed** — 'Eesa Malouf × 'Eesa Malouf
+  - `LWRR-D76` Shadeed Malouf
+  - `MC35-DG3` Shadeed Malouf
+- **kahlan** — 'abd Shams ibn Yashjub de Saba × ማክዳ ንግሥተ ሳእ
+  - `9CHR-KLF` Kahlan Ibn Saba
+  - `P6PJ-V64` Kahlan ibn Saba
+- **shulgi** — 'Ûr-Nammu ibn Kesed King of the Neo-Sumerian Empire × Watartum bint Utu-Hengal
+  - `GKXD-BQN` Shulgi
+  - `KGMN-KLV` Shulgi D'UR-DE LAGASH Of Sumer And Akkad
+- **toke** — ? × Gyda Haraldsdatter Hvide
+  - `LJPQ-XCP` Toke Ebbesen Hvide
+  - `P8LR-VKW` Toke Ebbesen Hvide Saltensee
+- **lodin** — ? × Astrid Trygvesdatter
+  - `G1MS-N9P` Lodin Erlingsson
+  - `LCCR-2JX` Lodin Erlingsson
+- **hrafn** — ? × Jófríður Gunnarsdóttir
+  - `L6R5-H3C` Hrafn Þorsteinsson
+  - `PFQ5-VWC` Hrafn Þorsteinsson "The Poet"
+- **halli** — ? × Jófríður Gunnarsdóttir
+  - `MTNL-ZJ4` Halli Þorsteinsson
+  - `PFQ5-26Q` Halli Þorsteinsson
+- **helga** — ? × Jófríður Gunnarsdóttir
+  - `LCPC-YC1` Helga "fagra" Þorsteinsdóttir
+  - `PFQR-MK9` Helga Þorsteinsdóttir "Fagra" The fair
+- **kollsveinn** — ? × Jófríður Gunnarsdóttir
+  - `MTNL-ZJY` Kollsveinn Þorsteinsson
+  - `PFQ5-YZ3` Kollsveinn Þorsteinsson
+- **skuli** — ? × Jófríður Gunnarsdóttir
+  - `MTNL-ZVR` Skuli Þorsteinsson
+  - `PFQ5-TH3` Skuli Þorsteinsson
+- **þorgeir** — ? × Jófríður Gunnarsdóttir
+  - `LHTJ-V5P` Þorgeir Þorsteinsson
+  - `PFQ5-26G` Þorgeir Þorsteinsson
+- **þóra** — ? × Jófríður Gunnarsdóttir
+  - `LHTJ-29B` Þóra Þorsteinsdóttir
+  - `PFQ5-539` Þóra Þorsteinsdóttir
+- **hilduin** — ? × Adélaïde
+  - `G292-YK4` Hilduin I de Villemaur
+  - `G2QT-KDF` Hilduin II de Marolles
+- **withur** — ? × Alianor verch Budic
+  - `GPLR-VT8` WITHUR Ywain Acqs
+  - `P47B-BRB` Withur de Leon d'Acqs II
+- **cynfarch** — ? × Essylt ferch Culwynedd
+  - `LH7S-L16` Cynfarch Oer ap Meirchion
+  - `P3TY-YMT` Cynfarch Oer ap Meirchion Gul, King of North Rheged
+  - `PSX6-TLX` Cynfarch ap Meirchion Oer
+- **joseph** — ? × Eucharia bat Akara
+  - `GTK1-VR8` Joseph
+  - `KJ5F-HG3` Joseph ben Heli of Nazareth
+  - `M15K-71M` Joseph the Carpenter of Nazareth
+- **ha-abraham** — ? × Ben Ephraim HA-ABRAHAM
+  - `GW1F-7TL` HA-ABRAHAM
+  - `GW1F-7ZF` HA-ABRAHAM
+  - `GW1F-NL9` HA-ABRAHAM
+  - `GW1F-WD8` HA-ABRAHAM
+- **kaemqed** — ? × Nefertnesu A
+  - `GXNM-C6L` Kaemqed
+  - `PHMY-YH5` Kaemqed
+- **julia** — ? × Julia Maesa
+  - `PJFT-65N` Julia Mamaea
+  - `PJFY-QQV` Julia Soaemias
+- **arnesdatter** — ARNE Mattisen Amundsli Golberg × Sigri Halvorsdatter Golberg
+  - `9N4X-XC7` Arnesdatter
+  - `MWF2-B3S` Arnesdatter
+- **gozelon** — AUDON I Til-Chatel × Jaquette DE SOMBERNON
+  - `G3SH-GSJ` Gozelon DE SOMBERNON
+  - `PCRK-NRC` Gozelon de Sombernon
+- **inger** — Aadne Olsen Lima Kyllingstad × Dorthe Sophie Nilsdr
+  - `GPHY-7F3` Inger Lerma Kyllingstad
+  - `GWC8-DNB` Inger Serine Aanesdatter
+- **nadab** — Aaron ben Amram zera Levi 1st High Priest of the Israelites × Elisheba bint Aminadab
+  - `LYSH-CVD` Nadab
+  - `P4DH-CKM` Nadab ben Aaron
+- **ithamar** — Aaron ben Amram zera Levi 1st High Priest of the Israelites × Elisheba bint Aminadab
+  - `L2P9-234` Ithamar
+  - `P4D8-S33` Ithamar ben Aaron
+- **abihu** — Aaron ben Amram zera Levi 1st High Priest of the Israelites × Elisheba bint Aminadab
+  - `LBJH-RDB` Abihu
+  - `P4DH-3M3` Abihu ben Aaron
+- **aivu** — Abba Ben Aha de Kafri × ?
+  - `GK8P-3LD` Aivu bar Abba bar Aha Karsela of Kafri
+  - `PJRW-J1T` Aivu bar Abba bar Aha Karsela of Kafri
+- **aivu** — Abba Karsala bar Acha of Kafri × unnamed
+  - `GG8R-TYW` Aivu 'Akkub Ya'akkub bar Abba
+  - `GK8P-3LD` Aivu bar Abba bar Aha Karsela of Kafri
+  - `PJRW-J1T` Aivu bar Abba bar Aha Karsela of Kafri
+- **joktan** — Abir ibn Shalikh × Azurad bint Namrūd
+  - `L2YZ-QKG` Joktan ben Eber
+  - `L66D-FYD` Joktan ben Eber
+- **nils** — Abram Persson × Brita Olofsdotter
+  - `GLNF-Z3Z` Nils Abramsson
+  - `MDSK-H1N` Nils Abramsson
+- **ben** — Absalom ben David × Abihail bat Eliab
+  - `GVC3-3YV` ben Absalom
+  - `GVCS-X1S` ben Absalom
+  - `L11F-5HL` ben Absalom
+- **azûrâ** — Adam ben Elohim × Eve bat Elohim
+  - `L618-3ZX` Azûrâ bint Adam
+  - `LXL3-GVM` Azûrâ bint Adam
+- **adolf** — Adolf von Berg × Adelheid von Lauffen
+  - `G41J-RHZ` Adolf II von Berg
+  - `GHB3-P43` Adolf III von Berg
+- **eochaid** — Aed Find of Dal Riata × Dal Riata
+  - `LVDD-GWG` Eochaid
+  - `PFGT-1WF` Eochaid mac Áeda Find  The White
+- **baasha** — Ahijah al-Yasjar × Esposa Issachar
+  - `L1JM-7BS` Baasha
+  - `P4KK-S89` Baasha ben Ahijah 3rd King of Northern Israel
+- **eogan** — Ailill Oiloll Anglonnach Maciar O'Haongus × ?
+  - `PN93-F61` Eogan Eoghan Macailella O'Haongus King Of Dal Riata
+  - `PW9P-J22` Eogan MacAilella
+- **agilmund** — Aio Agio Ajonis Agilulf d'Alemanie × Nu Iunii Neratii de Roma
+  - `GB5P-F8X` Agilmund Gundiger de Lombardie
+  - `P78N-KXP` Agilmund Lamicho King of the Lombards
+- **anastasia** — Akakios  "the Bearkeeper" × Theodora Balbilla de Damas
+  - `MCFV-RSM` Anastasia
+  - `P4P6-X8B` Anastasia, Princess Of The Byzantine Empire
+- **erik** — Ake Axelsson Tott × Märta Bengtsdotter  Vinstorp ätten
+  - `G5G1-57L` Erik Aagesen Thott til Bavelse
+  - `G6SG-XFH` Erik Åkesson Tott af Skedebo
+- **al** — Al Ghoth × ?
+  - `P6PJ-JBJ` Al Ozod ibn Al Ghoth
+  - `P6PN-Z13` Al Qadar ibn Ghoth
+- **rutger** — Albert van Cuijk × Hadewych van Merheim
+  - `GR2L-DJT` Rutger Albert Hendrik Herman I. van Cuijk
+  - `P9TF-Y3S` Rutger I van Cuijck
+- **henrik** — Albrecht IV von Eberstein × ?
+  - `GM7B-R99` Henrik Albertsen von Everstein
+  - `LTZF-4S3` Henrik Albrechtsen Eberstein
+- **ingrid** — Alf Paalsen × Gyda Guttormsdatter
+  - `GVFW-Q2D` Ingrid Alfsdatter
+  - `K2MG-LX7` Ingrid Alvsdatter
+- **laidolfo** — Alfano de Tabellaria × Porpora de Amalfi
+  - `GR3W-B5N` Laidolfo Di Tabellaria
+  - `PZ33-W5H` Laidolfo de Tabellaria y Amalfi
+- **marie** — Allard de Ville × ?
+  - `9364-M5T` Marie de Ville
+  - `GDGV-KDK` Marie de Ville de la Ferté-en-Ponthieu
+- **rasmus** — Alv Dagfinnson Risa × Marit
+  - `KNC1-H1Z` Rasmus Alfssen
+  - `KZYL-W5H` Rasmus Alvesen
+- **aed** — Amalgaid mac Muireadach × wife Amalgaid mac Muiredach
+  - `K12X-W5Z` Aed Guaire mac Amalgada
+  - `LH6X-CYF` Aed Menn mac Amalgaid
+- **conall** — Amalgaid mac Muireadach × wife Amalgaid mac Muiredach
+  - `K12X-W5Q` Conall Cron mac Amalgaid
+  - `K12X-W5W` Conall Find mac Amalgaid
+- **ahitub** — Amariah II ibn Ǎzaryāh II 22nd High Priest × Amariah
+  - `93TM-45R` Ahitub II ben Amariah
+  - `9CWX-7H4` Ahitub II ben Amariah II
+  - `K42T-GGY` Ahitub ®2
+- **afaf** — Amazayadad × ?
+  - `LJN2-SJM` Afaf
+  - `LNJW-CPF` Afaf
+- **nehasset** — Amen I ben Neber 28th Monarch Of Ethiopia × ?
+  - `G11P-5FP` Nehasset Nais BEN AMEN 29th Monarch Of Ethiopia
+  - `PZNR-J3W` Nehasset Nais bint Amen 29th Monarch of Ethiopia
+- **dwfyn** — Amgolydd ab Anwerydd × Amgolydd ab Anwerytt
+  - `9CWB-LFN` Dwfyn ab Amgolydd
+  - `PHXR-WGH` Dwfyn ap Amgolydd
+- **elisama** — Ammihud ben Laadan ha-Ephraim × Ammihud
+  - `LYF5-V5Z` Elisama
+  - `LYFR-ZL2` Elisama
+- **al-nu'man** — Amr II ibn AL-HARITH II × 'Amr II ibn AL-HARITH II
+  - `G3CT-X5J` al-Nu'man I ibn al-Harith II
+  - `GXP8-X88` al-Nu'man III ibn 'Amr ibn Al Mundhir I
+- **fraguza** — Anastob ben Iraj × Guza of Aryan
+  - `GW4J-Q4B` Fraguza
+  - `LTXQ-RLJ` Fraguza OF IRAN
+- **hadad** — Ancestor of the Idumeans. × ?
+  - `9H1Y-HF1` Hadad ben Bedad , 4th King of Edom
+  - `GBW7-D7X` Hadad of Pau
+- **marita** — Anders Andersson Auglend × Gunnhild Torsteinsdotter Kjosavik
+  - `2WCM-GQR` Marita Andersdatter
+  - `P9HK-2Y8` Marita Andersdatter
+- **jonas** — Anders Holgersson Panna × Anna Pehrsdotter
+  - `GRYJ-NWZ` Jonas Andersson Rännare Blylod
+  - `LR8D-WHT` Jonas Jon Olofsson
+- **anna** — Anders Jakobsson Bure × Malin Andersdotter
+  - `L7JW-SFR` Anna Andersdotter
+  - `P3ZB-X5T` Anna Andersdotter Bure
+  - `PSL1-1FF` Anna Bure Andersdatter
+- **brita** — Anders Jakobsson Bure × Malin Andersdotter
+  - `PCQX-P8J` Brita Andersdotter Bure
+  - `PCQX-ZHL` Brita Andersdotter Bure
+- **peder** — Anders Jakobsson Bure × Malin Andersdotter
+  - `PCQX-C42` Peder "Per" Andersson Bure
+  - `PCQX-PZB` Peder Andersson
+- **karin** — Anders Jakobsson Bure × Malin Andersdotter
+  - `MF5J-2KS` Karin Andersdotter
+  - `PCQX-6MF` Karin Andersdotter Bure
+- **andersson** — Anders Jakobsson Bure × Malin Andersdotter
+  - `PC7T-3LF` Andersson
+  - `PCQX-VF3` Andersson
+- **johanne** — Anders Nielsen Panter × Ide Lydersdatter Holck
+  - `GLLV-13W` Johanne Andersdatter Panter
+  - `LKGZ-XWW` Johanne Andersdatter Panter
+- **nils** — Anders Olofsson × Anna Andersdotter
+  - `GPQD-CFT` Nils Andersson
+  - `GXL6-NVM` Nils Andersson Bure
+  - `L2DS-9Q1` Nils Andersson Bure
+- **anders** — Anders Olofsson × Anna Andersdotter
+  - `KLL8-WNM` Anders Andersson Bure
+  - `PCQX-XGT` Anders Jacobsson
+  - `PCQX-YWG` Anders Jacobsson
+- **karin** — Anders Olofsson × Anna Andersdotter
+  - `GLDZ-MC4` Karin Andersdotter
+  - `GTTD-8TM` Karin Andersdotter-Olsson Silbo
+  - `GXL6-VPM` Karin Andreasdotter Bure
+  - `GXLW-PTP` Karin Andreasdotter Burea
+- **carin** — Anders Olofsson × Anna Andersdotter
+  - `PC7T-ST6` Carin Andersdotter
+  - `PCQX-698` Carin Andersdotter Burea
+- **elisabeth** — Anders Olofsson × Anna Andersdotter
+  - `L4TM-DXX` Elisabeth Andersdotter Burea
+  - `PCQX-VMM` Elisabeth Andreasdotter
+- **annika** — Anders Olofsson × Anna Andersdotter
+  - `PC7T-PG9` Annika
+  - `PCQX-TG9` Annika
+- **christin** — Anders Olofsson × Anna Andersdotter
+  - `PC7T-L3C` Christin
+  - `PCQX-LRS` Christin
+- **anders** — Anders Olofsson Bure × Malin Bur Marit Olofsdotter
+  - `9J7C-1S6` Anders Andersson Burman Bure
+  - `L83L-D49` Anders Andersson Burman Bure
+- **nanny** — Anders Petter Nilsson × Anna Matilda Johansdotter
+  - `279S-KZT` Nanny Maria Johansdotter
+  - `PN33-X4R` Nanny Maria Nilisen
+- **guri** — Anders Salmundsson Sømme × Ingeborg Olsd Kolnes d.y
+  - `KL6L-BFY` Guri Andersdatter Kolnes
+  - `LCX2-BCP` Guri Andersdatter Nor-Kolnes
+- **kirsten** — Anders Skelesen Skeel × Anne Nielsdatter
+  - `GGV9-R4S` Kirsten Andersdatter Jensen Skeel
+  - `LRP6-3S8` Kirsten Andersdatter Skeel
+- **peder** — Anders Stigsen Hvide × Margrethe Nielsdatter Lændi Kaas-Sparre
+  - `G7W1-MXT` Peder Andersen Hvide
+  - `LH2D-99D` Peder Andersen Hvide
+- **niels** — Anders Stigsen Hvide × Margrethe Nielsdatter Lændi Kaas-Sparre
+  - `LH2D-9D8` Niels Andersen
+  - `LTGG-4D7` Niels Andersen Hvide
+- **hjertrud** — Andres Plytt Stovreim Pederson × Ingeborg Jonsdatter Kvaal Ætten
+  - `9HFS-MTR` Hjertrud Andresdatter Fet
+  - `KVK1-RXT` Hjertrud Fet Andresdotter
+- **asle** — Andres Plytt Stovreim Pederson × Ingeborg Jonsdatter Kvaal Ætten
+  - `9HFS-MY9` Asle Andresson Fet
+  - `9KM9-3SJ` Asle Fet Andresson
+- **laurits** — Anfinn Lauritsen Skas × Karen Lauritsd Sveinsvoll
+  - `G3CT-KSN` Laurits Anfinnsen Skas d.e
+  - `LC3B-MVF` Laurits Anfinnsen Skas d.y
+- **rufius** — Anicius Probus Faustus × Cynegia
+  - `LBJC-75Q` Rufius Magnus Faustus Avienus
+  - `P7HN-BW1` Rufius Magnus Faustus Avienus Basilius
+- **jean** — Anseau IV de Garlande de La Houssaye × Alix de Rumigny
+  - `9C7F-YK8` Jean I de Possesse Tournan
+  - `GW3D-4XD` Jean de Garlande
+- **pétronille** — Anséric de Chacenay Seigneur de Chacenay × Humbeline de Chatillon de Montreal de Chatillon
+  - `G4FD-1Y2` Pétronille Élisabeth de Chacenay
+  - `PCCM-R78` Pétronille Élisabeth de Chacenay, comtesse de Bar-sur-Seine en Champagne
+- **ratherius** — Anthenor IV of Sicambria of West Franks × Sarah-Damaris  of The West Franks
+  - `9CW6-6S1` Ratherius Magnus  Of The Salian Franks
+  - `L2M3-XQ5` Ratherius Of The Sicambri
+  - `LJ8Q-1CS` Ratherius Of the Sicambri
+- **hutterus** — Anthyrius II of the Herulii × Marina of Jutland
+  - `GZ7T-BTH` Hutterus  King Of Hernuli
+  - `L5D4-6CB` Hutterus of the Herulii
+- **herod** — Antipater the Idumaean × Cypros  of Idumea the Edomite
+  - `L63V-BCM` Herod ben Antipater
+  - `LZBC-8QG` Herod,  o Grande de Judéia o Grande de Judéia
+- **herod** — Antipater the Idumaean × Cypros  of Idumea the Edomite
+  - `L63V-BCM` Herod ben Antipater
+  - `LNJ6-FP6` Herod,  o Grande de Judéia o Grande de Judéia
+  - `LZBC-8QG` Herod,  o Grande de Judéia o Grande de Judéia
+- **salome** — Antipater the Idumaean × Cypros  of Idumea the Edomite
+  - `LKZF-MT8` Salome I Ruler
+  - `PND5-TV6` Salome I bat Antipater I
+- **appius** — Appius Claudius Crassus Regillensis Sabinus  Cônsul Romano × ?
+  - `GL9V-1D4` Appius Claudius Crassus
+  - `GW59-B5Q` Appius Claudius Crassus CLAUDIUS de ROME
+  - `PCQJ-F3X` Appius Claudius Crassus Sabinus II Regillensis
+- **claudia** — Appius Claudius Pulcher I × Antistia
+  - `GHRQ-C99` Claudia  Fulvii
+  - `L5CB-6PZ` Claudia Minor
+  - `PQ4B-P46` Claudia Tertia
+- **appius** — Appius I Claudius Crassus Regillensis  De Roma × ?
+  - `GL9K-8KW` Appius Claudius Crassinus Regillensis  De Roma
+  - `PMNL-HS9` Appius Claudius Crassus II Regillensis DE ROME-?
+- **unknown** — Aram ben Kemuel × Unknown Wife
+  - `P44F-1PP` Unknown Daughter
+  - `P44F-1WG` Unknown Daughter
+  - `P44F-2NW` Unknown Daughter
+  - `P44F-54N` Unknown Son
+  - `P44F-5PR` Unknown Son
+  - `P44F-BLC` Unknown Son
+  - `P44F-GWK` Unknown Son
+  - `P44F-JGF` Unknown Son
+  - `P44F-KD4` Unknown Son
+  - `P44F-NVR` Unknown Son
+  - `P44F-RDD` Unknown Son
+  - `P44F-TX6` Unknown Son
+  - `P44N-S93` Unknown Son
+  - `P44N-SNY` Unknown Son
+  - `P44N-WR2` Unknown Son
+- **archelaus** — Archelaus I ben Archealus High Priest of Comana × Berenice lV Cleopatra Epiphaneia
+  - `9CXH-Q7H` Archelaus II ben Archelaus High Priest of Comana
+  - `LLM5-GY2` Archelaus III Sisines, King of Cappadocia
+- **åshild** — Are Asbjørnsen × Helga Vellesdatter
+  - `G6GX-TWD` Åshild Aadtzel Aresdatter Eik
+  - `LQR2-DJ3` Åshild or Aadtzel Aresdatter Eik
+- **cypros** — Aretas III ben Aretas II × Eupatra bat Obodas
+  - `L7B5-SFK` Cypros  of Idumea the Edomite
+  - `P3TL-4S8` Cypros I de Nabatea
+- **malichus** — Aretas IV Philopatris , King of the Nabataeans × Huldo bat Obodas III, Queen of the Nabataeans
+  - `GHTC-C7H` Malichus II ben Aretas IV King of Nabataea
+  - `GHTC-X77` Malichus III ibn Aretas IV , King of the Nabataeans
+- **hartwig** — Aribo I.  Graf im Chiemgau Pfalzgraf von Bayern × Adela von Bayern
+  - `GJBS-S26` Hartwig II van Botenstein
+  - `PF8Z-Q13` Hartwig II.  Pfalzgraf von Bayern
+- **herod** — Aristobulus IV ben Herod × Berenice bat Costobarus by Salome of Judea
+  - `L68R-KNK` Herod Agrippa I KIng of Judea
+  - `LVSB-96S` Herod Agrippa I Marcus Julius ben Aristobulus Rey de Palstina y Judea
+- **gunnar** — Arnbjørn Jonsson Urnes × Ingeborg Sirene Torsteinsdatter
+  - `GG75-NZM` Gunnar Arnbjørnsson Bolt
+  - `GHJN-Y2M` Gunnar Jonsson Saltkarl På Holter
+- **sigurd** — Arnbjørn Ogmundsen × Magnhild Kjetilsdatter
+  - `GSVR-49Q` Sigurd Arnbjornsson
+  - `L1RV-5KC` Sigurd Måge
+- **borgvar** — Arndor Bremsnes × ?
+  - `MR8J-PHX` Borgvar Arndorsdatter
+  - `MYBV-MCG` Borgvar Arndorson
+- **adnesen** — Arne Bjørnsen × Torbjørg Torusdatter
+  - `LHQF-YF7` Adnesen
+  - `LHQF-YX7` Adnesen
+  - `LHQF-YXL` Adnesen
+- **guri** — Arne Halvorsen Golberg × Birgit Tomasdatter Nivstad Golberg
+  - `GZX4-NS5` Guri Arnesdatter Golberg
+  - `MCRK-64X` Guri Arnesdatter Golberg Haukstad
+- **magnhild** — Arne Jonsen Korsbrekke × Solveig GAMLESDATTER
+  - `LK1Y-4Q6` Magnhild Arnesdatter
+  - `LZL7-N39` Magnhild Arnesdatter Korsbrekke
+- **elin** — Arnes × ?
+  - `L5L1-8XN` Elin Arnesdatter Overaa
+  - `LHR8-PS3` Elin Arnesdtr
+- **arnold** — Arnold I  Graaf van Loon × Agnes von Mainz-Rieneck
+  - `LYS8-S4W` Arnold V van Loon
+  - `PMRK-798` Arnold van Loon II
+- **thierry** — Arnold I van Aspremont × Adéle d'Arlon
+  - `G79D-Q19` Thierry d'Aspremont
+  - `KZ42-WQT` Thierry d'Aspremont
+- **arnout** — Arnold van Aarschot-Antwerpen × Beatrice van Loon
+  - `GG51-R57` Arnout I. von Aarschot
+  - `P8G9-PCB` Arnout van Aarschot I
+- **arnould** — Arnoul De Walhain de Quievrain × Marie De Warfusée de Dammartin
+  - `G5KJ-K87` Arnould QUIEVRAIN (DE)
+  - `GRN2-1MG` Arnould de Quievrain
+- **louise** — Arnoul I de Gand Comte de Guînes × Mathilde de Saint Omer
+  - `G1NZ-7R6` Louise de GUINES
+  - `LRCY-QQ2` Louise de Guines
+- **þuríður** — Arnór Þórison × Arnor Thorisson
+  - `L5XB-31G` Þuríður Arnórsdóttir
+  - `M9T2-TLY` Þuríður Arnórsdóttir
+- **shelah** — Arphaxad ben Shem, King Of Arrapachtis × Rasu'eya bint Elam
+  - `94TV-D2W` Shelah Ben Arphaxad
+  - `LHH8-XDN` Shelah ben Arpachshad
+  - `PFKF-K79` Shelah ben Arphaxed
+- **arria** — Arrius Antonius Calpurnius Piso × Plotia Isaurica Plotius
+  - `L8WB-WM3` Arria Fadilla Major
+  - `LLMR-7SR` Arria Fadilla Minor
+- **pompeia** — Arrius Antonius Calpurnius Piso × Boionia Procilla Servilia
+  - `LV9G-2NQ` Pompeia Plotina Claudia Pheobe Piso
+  - `LVWT-Q6X` Pompeia Plotina Piso
+- **barsine** — Artabazos ben Pharnabazus II de Frigia Hellespontina × Apama  of Rhodes
+  - `9WCX-NZ8` Barsine  of Macedon
+  - `G2NJ-J1D` Barsine Stateria Achaemen II
+- **barsine** — Artabazos ben Pharnabazus II de Frigia Hellespontina × Apama  of Rhodes
+  - `9WCX-NZ8` Barsine  of Macedon
+  - `G2NJ-J1D` Barsine Stateria Achaemen II
+  - `PJ93-KVK` Barsine of Macedon
+- **yovhannes** — Artawanus d'Arshakuni or Atromidazes d'Arménie Arsacide × Sousana Mamikonian
+  - `GW65-1FC` Yovhannes de Karenitide
+  - `L2T6-NM9` Yovhannes of Karentide
+- **mew** — Artghal of Mumhan × Figusia Uldah of Munster
+  - `GGX1-1NY` Mew  of Mumhan
+  - `GXRF-VSF` Mew of Munster
+- **pharnabazus** — Artoces I ben Artaxias, 6th King of Iberia × Bebrotuni Iberia
+  - `KD1R-FVF` Pharnabazus II 'Bartom' 7th King of Iberia
+  - `LVSV-SNV` Pharnabazus II Iberia King Of
+- **cartismandua** — Arvirargus ap Cunobelin of Britain × Queen Genuissa Venessa Venus Julia Claudia of Siluria, Wales
+  - `L636-MC2` Cartismandua de Brigantes
+  - `LVQY-Z71` Cartismandua verch Arvirargus
+- **marius** — Arvirargus ap Cunobelin of Britain × Queen Genuissa Venessa Venus Julia Claudia of Siluria, Wales
+  - `L6PB-9BN` Marius King Marius of the Britons
+  - `L6XZ-D85` Marius ap Arviragus Gweyrydd of Siluria
+  - `LVQT-J4P` Marius ap Arviragus of Camulod
+- **atun** — Arwium ben Mashda 12th King of Kish × Arwium OF KISH
+  - `939C-G14` Atun, King of Kish The Shepherd
+  - `93KL-BYF` Atun, King of Kish The Shepherd
+- **halfdan** — Asa Akonsdottir Av NOREG-NORDIK × Harald Hildetand Roriksson
+  - `G2XB-TG8` Halfdan Haraldsson
+  - `GPS2-TXR` Halfdan Haraldsson
+- **gudlaugur** — Asbjørn Bjørnsson × Þorgerður
+  - `2RBY-D6Y` Gudlaugur Asbjarnarson
+  - `MV2H-WP3` Gudlaugur Asbjarnarson
+- **thorgils** — Asbjørn Bjørnsson × Þorgerður
+  - `2RBY-D6B` Thorgils Asbjarnarson
+  - `MV2H-WPK` Thorgils Asbjornsson
+- **asbjørnsdatter** — Asbjørn Helgesen × Åse  of Björdal
+  - `G333-WMT` Asbjørnsdatter
+  - `L6PH-7WM` Asbjørnsdatter Eik
+- **kari** — Asbjørn Rasmussen Ims × Eli Salvesdatter Frøyland
+  - `GFHZ-W16` Kari Asbjørnsdatter Asbjørnsdatter Ims
+  - `GN7K-JQW` Kari Asbjørnsdatter Ims
+  - `GN7K-PYS` Kari Asbjørnsdatter Ims
+  - `L4B9-W7W` Kari Asbjørnsdatter Ims
+- **fanuel** — Asbjørn Rasmussen Ims × Eli Salvesdatter Frøyland
+  - `GN7K-PY9` Fanuel Asbjørnsen Ims
+  - `LZYC-977` Fanuel Asbjørnsen Ims
+- **israel** — Asbjørn Rasmussen Ims × Eli Salvesdatter Frøyland
+  - `GN7K-565` Israel Asbjørnsen Ims
+  - `LZYC-9QB` Israel Asbjørnsen Lerang
+- **athildis** — Ascylius De Bretagne Of The Salien Franks × Athildis II Franks
+  - `LJDP-1BS` Athildis  of Rugij of Saxony
+  - `MJK7-RDB` Athildis of the Rugij Queen of the Sicambrian Franks
+- **ascyla** — Ascyllius de Francs King of the Salian Franks × Asilia Hastila de Lombardía
+  - `LZVX-839` Ascyla  of the Sicambrian Franks
+  - `PXXC-QSF` Ascyla de Toxandrie
+- **geir** — Asgeir Ulfsson × Thorgerdur Ketilbjarnardottir
+  - `LHC7-R1K` Geir "the Priest" Eilifsson
+  - `LHCX-LH9` Geir ASGEIRSSON
+- **thorgeir** — Asgeir Ulfsson × Thorgerdur Ketilbjarnardottir
+  - `L4DF-TQF` Thorgeir Asgeirsson
+  - `LHC8-BQJ` Thorgeir Asgeirsson
+- **beriah** — Asher ben Jacob × Hadurah bat Abimael
+  - `L2B7-LGP` Beriah
+  - `P42F-KWM` Beriah ben Asher
+- **jimnah** — Asher ben Jacob × Hadurah bat Abimael
+  - `LDRT-KBT` Jimnah
+  - `P42F-N1N` Jimnah ben Asher
+- **serah** — Asher ben Jacob × Hadurah bat Abimael
+  - `P42Y-DZ9` Serah
+  - `PZZK-GD6` Serah
+- **bagrat** — Ashot I “the Great” Bagrationi × Bagratid
+  - `GZNX-KSQ` Bagrat I
+  - `LZZN-64Y` Bagrat II Bagratuni of Taron
+- **adad** — Ashur Dan D'Assyrie × ?
+  - `P458-RGW` Adad Nirâri D'Assyrie
+  - `P45K-2GT` Adad Nirâri D'Assyrie
+- **enlil-nasir** — Ashur-Rabi I, King of Assyria × ?
+  - `LK57-9X1` Enlil-Nasir II King of Assur
+  - `LRBG-1ZT` Enlil-nasir II
+- **asinia** — Asinius Lepidus van Rome × Orfita Cornelia
+  - `LV3Y-L1V` Asinia Lutina Nicimancha de Roma
+  - `PXXD-DKN` Asinia Praetexata Asinius
+- **øystein** — Askild Hompland × ?
+  - `LTCB-N9K` Øystein Askildsen Fintland
+  - `PMGH-VFP` Øystein Åskildson Hompland
+- **brynhild** — Aslak Ragnvaldsson Smør Breidaholt-skien × Magnhild Hallkjellsdotter Krokedans
+  - `9HFS-4ST` Brynhild Aslaksdatter
+  - `GY35-RP7` Brynhild Aslaksdatter Seim
+- **aslaksdatter** — Aslak Torbjørnsen × Aslaug Osmundsdatter
+  - `KJ4S-K2B` Aslaksdatter
+  - `MH8D-DTF` Aslaksdatter Tveit
+  - `MH8D-DY3` Aslaksdatter Tveit
+  - `MH8D-DYK` Aslaksdatter Tveit
+- **jerimoth** — Asriel al-Naftaai × ?
+  - `L2WB-XCY` Jerimoth
+  - `P4CB-ZTR` Jerimoth ben Azriel
+- **addagoppe** — Assurbanipal II and IV Kandalu  of Assyria × Ashursharrat Of Assyria queen of Assyria
+  - `9HB1-2FF` Addagoppe  of Harran
+  - `PSPG-KGW` Addagoppe Of Harran priestiss of Sin of Harran
+- **þórlaug** — Atli 'rammi' Eilífsson × Herdís Þórðardóttir
+  - `LCFQ-PLZ` Þórlaug Atladóttir
+  - `MBNC-JY9` Þórlaug Atladóttir
+- **eilif** — Audun Ketilsson × Unkown
+  - `KC2R-CWT` Eilif Audumsson
+  - `L4J9-SW8` Eilif Audunsdottir
+- **jean** — Augustin Constant × Elisabetta Pellissari
+  - `GQKX-Y8C` Jean Constant
+  - `K486-TQT` Jean Constant
+  - `KZ9Q-4QQ` Jean Constant de Flon
+- **augustin** — Augustin Constant × Elisabetta Pellissari
+  - `K86V-HX9` Augustin Constant
+  - `KHDH-GCB` Augustin Constant
+- **paul** — Augustin Constant × Elisabetta Pellissari
+  - `K8WG-H9S` Paul Constant
+  - `KZ1X-MJ8` Paul Constant
+- **julia** — Aulus Julius Claudius Charax Caius × Julia Cillicia
+  - `LVD5-CNP` Julia Quatratilla de Rome
+  - `LVZ5-V2W` Julia daughter of Aulus Julius Claudius by Julia
+- **julia** — Avitus Alexianus  of Syria × Julia
+  - `G255-X3T` Julia Avita Mamaea of Emesa
+  - `G7LF-L34` Julia Maesa Avita Mamaea
+- **rufius** — Avitus Marinianus × Anastasia  of Constantinople
+  - `GYGY-V64` Rufius Praetextatus Postumianus
+  - `PM85-5XN` Rufius Viventus Gallus de Rome
+- **asad** — Ayidh Allah ibn Sa`d al-'Ashirah × ?
+  - `PCL8-N9M` Asad ibn Ayidh Allah
+  - `PSS9-MTS` Asad ibn Ayidh Allah
+- **umm** — Az-Zubayr ibn 'Abdal-Muttalib × Atika bint Abi Wahb of the Makhzum clan
+  - `LY1M-LFY` Umm Al Zubayr
+  - `LY1M-V5B` Umm al-Hakam bint al-Zubayr
+- **uriah** — Azariah Ben Zekhariah Ha-Kohen × ?
+  - `G3KN-MPD` Uriah Ben Azariah
+  - `PQKG-4T8` Uriah Ben Azariah
+- **siquem** — Azriel al-Menashe × ?
+  - `GKGB-6YT` Siquem ben Asriel
+  - `GKGB-QLG` Siquem ben Asriel
+  - `GKGB-WYM` Siquem ben Asriel
+  - `GKGY-1ZF` Siquem ben Asriel
+  - `GKGY-1ZN` Siquem ben Asriel
+  - `GKGY-Y7B` Siquem ben Asriel
+  - `LRQJ-9PG` Siquem ben Asriel
+- **beerah** — Baal ibn Resaia al-Rubeel × ?
+  - `L2H5-71L` Beerah ibn Baal
+  - `PX7D-HKN` Beerah ibn Baal al-Rubeel
+- **tornik** — Bagrat II Bagratuni of Taron × Rhpisme
+  - `GZNX-JFT` Tornik Bagratide
+  - `K1TZ-FFY` Tornik Bagratuni Principe de Taron
+- **hydarnes** — Bagābigna Megabignas Orontid  van Hycarnia × Orontid van Hycarnia
+  - `GYZY-W8Z` Hydarnes I 'the Old' , of Armenia
+  - `L5YX-3PZ` Hydarnes I Of Armenia
+- **llyr** — Baran Caswallon ap Ceri of Siluria × Queen Baran Coswallan of Siluria
+  - `9CDM-SY3` Llyr Ledaiath King Lear
+  - `LZBC-67H` Llyr Lleddiarth ap Baran of Britain
+  - `MNKM-G5S` Llyr Llediaitha de Catuvellauni
+- **jean** — Barthélemi du Drac × Jeanne Odde
+  - `LZ8H-1BH` Jean du Drac
+  - `PQTG-1WB` Jean du Drac
+- **decius** — Basilius Venantius iunior , Roman Consul 508 × ?
+  - `97S5-B9K` Decius I , Roman Consul 529
+  - `LXSW-5DM` Decius Paulinus , Roman Consul 534
+- **ida** — Baudouin II de Hainaut × Ida van Leuven
+  - `GPYJ-H1Y` Ida de Hainaut
+  - `PXHQ-PQP` Ida van VLAANDEREN
+- **adeline** — Baudouin de Guines × Christine De Marcq
+  - `G15G-3LP` Adeline Adelvie de Guînes
+  - `GR7Z-BYP` Adeline DE GUINES
+- **nabopolassar** — Bel-Ibni De Babylone × ?
+  - `P45J-9K4` Nabopolassar De Babylone
+  - `P4P5-75W` Nabopolassar De Babylone
+- **abihud** — Belah ben Benjamin × Belah Ben Benjamin
+  - `9CHT-3MM` Abihud ben Belah
+  - `LRQD-Z6D` Abihud ben Belah
+- **llweriadd** — Beli 'Mawr' ap Mynogan of Pennines × Anna Ferch Mathonwy Cousin Virgin Mary
+  - `9CXH-WNC` Llweriadd Penarddun ferch Beli Queen of Siluria
+  - `LD3M-645` Llweriadd Penardim Of Camulod ferch Beli Mawr, Queen of Siluria
+- **llud** — Beli Mawr ap Digueillus, King of the Britons × Anna Don Mathonwy
+  - `L2PW-JZ7` Llud Ap Beli Mawr "the Great"
+  - `LVSG-NHW` Llud Llaw Erient "Silver Handed" ap Beli
+- **lludd** — Beli Mawr ap Digueillus, King of the Britons × Anna Don Mathonwy
+  - `L2X4-9QR` Lludd Llaw Ereint Ap Beli of Britons
+  - `LZBX-Q8Z` Lludd ap Beli Mawr
+- **henrik** — Benedict III von Ahlefeldt × Ide Hartvigsdatter Krummedige
+  - `K85N-Y6F` Henrik Johansen von Ahlefeldt
+  - `LZZB-NG6` Henrik Von Ahlefeldt
+- **matts** — Bengt Nilsson × Hanna Matsdotter
+  - `PHHY-99Q` Matts Bengtsson
+  - `PMFY-GJ8` Matts Mattsson Bengtson
+- **ture** — Bengt Turesson Bielke af Åkerö × Ingeborg Magnusdotter  Ulvåsaätten
+  - `GT4J-ZD8` Ture Bengtsson Bielke af Åkerö
+  - `LX7S-BF3` Ture Bengtsson Bielke af Åkerö se Bilaga
+- **rapha** — Benjamin ben Jacob × ?
+  - `9CHT-ST6` Rapha
+  - `9CM7-RK8` Rapha
+  - `9HFF-5JH` Rapha
+  - `9Q7H-VK3` Rapha
+- **nohah** — Benjamin ben Jacob × ?
+  - `9CHT-STC` Nohah
+  - `9CM7-RKC` Nohah
+  - `9HFF-5N2` Nohah
+  - `9Q7H-VVK` Nohah
+  - `GSKX-MV2` Nohah fourth born
+- **erik** — Bent Jonsen Bille af Solbjerg × Inger Torbernsdatter Galen
+  - `M72J-7XF` Erik Bentsen Bille til Solbjerg
+  - `MKZZ-STR` Erik Bentsson Bille
+- **peder** — Bent Jonsen Bille af Solbjerg × Inger Torbernsdatter Galen
+  - `KH8X-437` Peder Bentsen Lykke
+  - `M6DG-31H` Peder Lykke Bentsson Bille
+  - `M72J-7FS` Peder Lykke Bille
+- **taetwa** — Beowulf D`Asgard × Sra De Beowulf D`Asgard
+  - `LLQR-JP8` Taetwa
+  - `PFKF-7G7` Taetwa d'Asgaard
+- **heber** — Beriah ben Asher × Beriah
+  - `PNP7-399` Heber Beriah
+  - `PNP7-5NH` Heber Beriah
+- **malchiel** — Beriah ben Asher × Beriah
+  - `PNP7-KNP` Malchiel, son of Beriah,
+  - `PNPQ-VRT` Malchiel, son of Beriah,
+- **bernard** — Bernard DE SENLIS I × Hildebrande DE VERMANDOIS
+  - `LTT6-YJQ` Bernard DE VERMANDOIS DE SENLIS Ii De La Marche
+  - `PNS8-VFP` Bernard de Vermandois de Senlis II de la Marche
+- **ida** — Bernard De Werl II × Ida Sophie von Arnsberg
+  - `PD13-W7K` Ida von Hövel-Werl
+  - `PWLX-PF8` Ida von Werl-Hövel
+- **bérenger** — Bernard I d' Melgueil et Substantion × Guislaine Sénégonde d' Aquitaine
+  - `9HMZ-GB9` Bérenger I d' Melgueil
+  - `LV96-SS3` Bérenger de Melgueil I
+- **clemencia** — Bernard Roger de Foix, de Couserans et Bigorre × Gersende de Bigorre
+  - `998F-RBL` Clemencia Foix
+  - `PN99-53L` Clemencia de Foix Bigorre
+- **andre** — Bernard de Montbard I × Humberge de Roucy
+  - `GTDH-9T3` Andre de Montbard
+  - `GZ61-K8H` Andre de Montbard
+- **mathilde** — Bernard the Dane Seigneur de Harcourt, Regent of Normandy de Harcourt × Sprote de Bourgogne Jurane d'Aldorf
+  - `G25B-Z6T` Mathilde de Harcourt
+  - `PH82-CQB` Mathilde de Pont-Audemer
+  - `PSGD-8BQ` Mathilde de Pont-Audemer
+- **hermann** — Bernardus von Virneburg × Jutta von Froburg
+  - `94T6-KC3` Hermann I de Virnebourg Comte
+  - `L6H4-HN7` Hermann I von Virneburg
+- **hilga** — Berthaire II of Thüringia × Ménia Clothilde de Burgondie Hrudi
+  - `PFX1-3SF` Hilga Hrudi
+  - `PM78-4C4` Hilga van Thüringen*
+- **berthold** — Berthold II. von Andechs Graf von Dießen × Sophie von Weimar, Markgräfin von Istrien u. Krain
+  - `GDC2-M96` Berthold III. von Andechs Markgraf von Istrien-Krain
+  - `GL28-L6H` Berthold Von Andechs
+- **tochter** — Berthold II. von Dießen, Pfalzgraf von Bayern × Hidda von Hohenwarth
+  - `G5FF-J1X` Tochter I von Dießen
+  - `PXH1-R3M` Tochter II von Dießen
+- **adelheid** — Bertolf von Vianden × Mathilde van Parroy
+  - `GNJB-GT4` Adelheid Aleydis von Vianden
+  - `GW3B-NBY` Adelheid von Vianden
+- **oda** — Billung Thuringia Stubenkorn von Saxony × Aeda Alatta Baroness Of The Franks Von Saxony
+  - `G5HV-P7Q` Oda Billung Countess Thuringia von Saxony
+  - `P616-DRC` Oda III Billung Von Thuringia
+- **ingeborg** — Birger Magnusson × Ingeborg Eriksdottir Of Sweden
+  - `PMM1-489` Ingeborg Birgersdotter
+  - `PX71-RS6` Ingeborg Birgersdotter
+- **valdemar** — Birger Magnusson × Ingeborg Eriksdottir Of Sweden
+  - `MSB2-TVX` Valdemar Birgersson
+  - `PX7B-K1V` Valdemar Birgersson
+- **guðrún** — Bjarni Bjarnason × Halla Jörundardóttir
+  - `GNWC-T4B` Guðrún Bjarnadóttir
+  - `LY78-DMR` Guðrún Bjarnadóttir
+- **tjodolv** — Bjermod  of Ågedal × Torunn  of Lister og Mandal
+  - `GPH7-CWG` Tjodolv Bjermodsen
+  - `GPJF-XFQ` Tjodolv Bjermodsen Agedal
+- **trond** — Bjermod  of Ågedal × Torunn  of Lister og Mandal
+  - `GPH7-FQQ` Trond Bjermodsen Ytre- Ågedal
+  - `LC7P-Y6F` Trond Bjermodsen Ågedal
+- **bjørnsdatter** — Bjørn Askildsen Liland × Bjorn Askildsen
+  - `K2MC-W3X` Bjørnsdatter Liland
+  - `K2MC-W47` Bjørnsdatter Liland
+  - `K2MC-W83` Bjørnsdatter Liland
+- **liland** — Bjørn Askildsen Liland × Bjorn Askildsen
+  - `G3S6-5MP` Liland
+  - `G3S6-G65` Liland
+  - `G3S6-LMZ` Liland
+- **bjørn** — Bjørn Bjørnsen Løland I × Sissela Jonsdatter Løland
+  - `9W9L-GWL` Bjørn Bjørnsen Løland
+  - `9W9L-RB4` Bjørn Bjørnson Løland
+- **ole** — Bjørn Olssen Birkeland × Marit Gregoriusdatter Hegelstad
+  - `K45G-S56` Ole Bjørnsen Birkeland
+  - `KFRR-N4N` Ole Bjørnsen Birkeland
+- **gregus** — Bjørn Olssen Birkeland × Marit Gregoriusdatter Hegelstad
+  - `K8H2-FRR` Gregus Bjørnsen Birkeland
+  - `MJJV-Z3J` Gregus Bjørnsen Birkeland
+- **martyr** — Blaise De Pellissari × Pellissari
+  - `M6QJ-V74` Martyr Pellissari
+  - `M7Q5-2K9` Martyr de Pellissari
+- **knut** — Bo Bosson Natt och Dag till Ringhult × Carin Petersdotter Fargalt
+  - `9C4Z-RXH` Knut Bosson Natt och Dag
+  - `LZ64-1D4` Knut Bosson Natt och Dag
+- **nils** — Bo Bosson Natt och Dag till Ringhult × Carin Petersdotter Fargalt
+  - `LZ64-P4F` Nils Bosson Natt och Dag
+  - `MNQ7-8CT` Nils Bosson Natt och Dag
+- **hananeel** — Boethus ben Hananeel × Boethus En Blanco
+  - `GSSS-175` Hananeel Bar Boethus
+  - `P9B1-QSM` Hananeel ben Boethus
+- **gilbert** — Boudewijn I van Gent, heer van Aalst × Oda van Vlaanderen
+  - `GBRR-J32` Gilbert Van Gent
+  - `P6RG-NJY` Gilbert van Affligem
+- **caractacus** — Bran Fendigaid "The Blessed" ap Llyr Lleddiarth of Catuvellauni × Anna I Enygeus bat Joseph of Arimathea
+  - `94RN-QPV` Caractacus Gweridd ap King of the Catuvellauni
+  - `L56B-VPD` Caractacus ap Bran King Of The Catuvellani
+  - `LZBX-3XW` Caractacus or Caradoc ap Bran of Siluria
+- **caradoc** — Bran Fendigaid "The Blessed" ap Llyr Lleddiarth of Catuvellauni × Anna I Enygeus bat Joseph of Arimathea
+  - `997Q-DB8` Caradoc TUATHA DÉ DANANN
+  - `9S16-P13` Caradoc ap Brân , King of Siluria
+  - `LDJ6-ZGS` Caradoc ap Brân, King of Siluria
+- **prasutagus** — Bran Fendigaid "The Blessed" ap Llyr Lleddiarth of Catuvellauni × Anna I Enygeus bat Joseph of Arimathea
+  - `L6QB-XRQ` PRASUTAGUS ICENI
+  - `LD87-GTN` Prasutagus King of Icinians
+  - `LL45-941` Prasutagus of Britain's Icenians
+- **caractacus** — Bran Fendigaid "The Blessed" ap Llyr Lleddiarth of Catuvellauni × Anna I Enygeus bat Joseph of Arimathea
+  - `94RN-QPV` Caractacus Gweridd ap King of the Catuvellauni
+  - `L56B-VPD` Caractacus or Caradoc ap Bran of Siluria
+- **okänd** — Brud Bänason × Okänd
+  - `GKLB-G6T` Okänd Brudsdotter
+  - `KZFY-KS8` Okänd Brudsdotter
+- **eindride** — Brynjulf Bårdsson-Eid × Sigrid Petersdatter på Sauda
+  - `GJL7-D8Z` Eindride Brynjulfson Eid
+  - `LRR3-9YG` Eindride Brynjulfssen-Eid
+- **brynjulfsdatter** — Brynjulf Sveinsson Aga × Sigrid Martiensdatter
+  - `9WL6-HZ6` Brynjulfsdatter
+  - `MTG9-5VV` Brynjulfsdatter
+- **arnolfo** — Buongiovanni Arnolfini × Buongiovanni Arnolfini
+  - `GMVM-GC7` Arnolfo Arnolfini
+  - `GMVM-K2L` Arnolfo Arnolfini
+- **thalaba** — Buthra ibn Sulaym bayt-Qedar × Hind bint Mazin
+  - `G5WZ-NDZ` Thalaba Ibn Buhtha
+  - `PCL8-RR9` Thalaba Ibn Buthra D'ARABIE-D'ARABIE
+- **serker** — Bård Bartholomeus Serkerson Talgje × Ingebjørg Skålaneset Follo
+  - `GTSS-ZH8` Serker BAARDSSEN Marte-Skanevik
+  - `LBNS-Y4N` Serker Bårdsson Germin Matre
+- **karlshoved** — Bård Karlhovdesen × Magnhild Arnvidsdatter
+  - `LBNS-2L7` Karlshoved BAARDSEN [1]
+  - `P974-DM9` Karlshoved Bårdson
+- **svein** — Bård Karlhovdesen × Magnhild Arnvidsdatter
+  - `99RP-LXQ` Svein Baardsson
+  - `P974-GDF` Svein Bårdson
+- **gyrid** — Bård Sigurdsen Torsnes × Gyrid Torbergsdatter Brandvik
+  - `LB9X-YTG` Gyrid Bardsdtr Galte
+  - `LCQ6-F9H` Gyrid Bårdsdatter Torsnes
+- **brand** — Bældæg, king in Westphalia × Bældæg
+  - `PC5N-16W` Brand
+  - `PXP3-DPV` Brand of Bældæg
+- **maelgwn** — Cadwallon ab Einion × Meddyf ferch Maeldaf
+  - `LYSJ-8JQ` Maelgwn Gwynedd
+  - `PFXX-NKJ` Maelgwn ap Cadwallon
+- **caecina** — Caecina Decius Basilius, Roman Consul 463 × ?
+  - `GNHL-6V8` Caecina Decius Maximus Basilius di Anicii
+  - `LV7W-79N` Caecina Mavortius Basilius Decius, Roman Consul 486
+- **hartvig** — Cai I. Gotschalk von Rantzau × Christine
+  - `KH8S-3N6` Hartvig Rantzau
+  - `M14B-KR8` Hartvig Rantzau
+- **lyder** — Cai I. Gotschalk von Rantzau × Christine
+  - `KH8Y-W4N` Lyder Rantzau
+  - `M14B-KRL` Lyder Rantzau
+- **mahalaleel** — Cainan ben Enos × Mrs. Cainan
+  - `LDLP-STN` Mahalaleel  Ben Cainan
+  - `LDLR-Z6R` Mahalaleel ben Cainan 5th Patriarch
+- **adah** — Cainan ben Enos 4th Patriarch × Mualeleth bat Enos
+  - `GC3H-BXY` Adah Bat Cainan
+  - `LZNB-BNL` Adah bat Cainan
+- **fiacha** — Cairbre Liffeachaire mac Cormac × Aine Nicfinn O'Nuadu ingen Fionn
+  - `LDBN-N96` Fiacha Scabtheine mac Cairbre
+  - `LDVY-MZM` Fiacha Srabhteine mac Caribre
+- **gaius** — Caius Julius Nichomachus Quadrtus BASSUS I De Bithynia Quod Pontus × C Caius Julius Nichomachus Quadrtus Bassus I De Bithynia Quod Pontus
+  - `LKTB-MCM` Gaius Julius Quadratus Bassus
+  - `LVT8-XF2` Gaius Julius Quadratus Bassus
+- **llywarch** — Calchwynydd ap Enir × Wynyn Wen
+  - `9CJW-BG6` Llywarch Ap Calchynydd
+  - `GPRY-Z7V` Llywarch ap Calchwynyd
+- **jesher** — Caleb ben Hezron × Azubah bat Jeriot
+  - `9CHT-Q8W` Jesher
+  - `L5Y7-JTN` Jesher ben Caleb
+- **shobab** — Caleb ben Hezron × Azubah bat Jeriot
+  - `9CHT-Q8H` Shobab
+  - `L5Y7-K6J` Shobab ben Caleb
+- **ardon** — Caleb ben Hezron × Azubah bat Jeriot
+  - `9CHT-Q8D` Ardon
+  - `L5Y7-JMM` Ardon ben Caleb
+- **jutta** — Canute V Magnussen of Denmark × Helena Sverkersdotter
+  - `9CCM-9S1` Jutta Brigitte Knudsdatter
+  - `GNH7-RT4` Jutta Knutsdottir Of Denmark
+- **st** — Caradog ap Brân of Siluria × Genvissa Cartismanda Brigantes Queen Of Britain Silures Tribe
+  - `L2RX-MBQ` St Cyllin Marius ap Caradog
+  - `LVZD-4WH` St. Coellyn des Britons de Silurie
+- **cyllin** — Caradog vel Caractacus Gweridd ap Bran of Siluria × Genuissa of Siluria
+  - `94RN-QPN` Cyllin
+  - `9CQH-FGM` Cyllin I ap Caradoc of Ewyas
+  - `9Q68-193` Cyllin Marius Ap Caradog
+  - `9QS2-PJH` Cyllin Marius King of Britons
+  - `LDRK-YPH` Cyllin Marius Vel Meurig ap Caradog
+  - `LV6B-VN9` Cyllin Mawr "St. Marius" ap Caratacus
+  - `LVQT-ZWR` Cyllin ap Caratacus
+- **daire** — Carbry Fionn mac Conaire × Aine mac Finn
+  - `G54S-6X4` Daire Airdrigh na hEireann
+  - `GGC5-CWQ` Daire Dornmhair
+  - `LL4C-NFC` Daire dorn Mor Macconaire Ui Eremoin
+- **philistim** — Casluhim ben Mizraim × Elissa De'Javan
+  - `LJGJ-J2W` Philistim
+  - `PZNP-D5G` Philistim BEN CASLUHIM
+- **caeionius** — Cassius Hadrianus Rome × Larcia Calida de Rome
+  - `P94J-2LB` Caeionius L'Etrusque
+  - `PCJY-FHC` Caeionius Primus Hadrianus Rome
+- **eithne** — Cathaír Már Mac Fiedhlimidh Fiorurghlas × Feargusa of Mumhan
+  - `9VRZ-FGX` Eithne Ollamda "the Learned"
+  - `GYRM-ML8` Eithne Tháebfhota Ingen Cathair Már
+- **gwyddno** — Cawrdaf ap Garmonion of Annandale × Sarsden verch Cynwyd
+  - `G6JM-R4B` Gwyddno Garanhir "Crane Legs" ap Cawrdraf
+  - `GLFW-H2Y` Gwyddno Garuntur Ap Cawrdar Of Strathclyde
+  - `PF4X-GQR` Gwyddno verch Cawrdar
+- **wigerius** — Charles de Courcy of France × Muriella Archarda of Bar-sur-Aude
+  - `GJKY-13P` Wigerius de Courcy II
+  - `PDRL-Q3B` Wigerius the Teuton
+- **amédée** — Charles-Constantin de Vienne × Teutberga de Troyes
+  - `GRW9-YRP` Amédée Bertold of Vienna of Provence
+  - `GTWH-GDG` Amédée de Savoie de Provence
+- **nathan** — Chileab 'Daniel' ben David × Maacah
+  - `GDDQ-DBG` Nathan BEN DANIEL
+  - `PZXQ-SDK` Nathan Ben Daniel
+- **elidad** — Chislon  al-Binyāmīn × ?
+  - `GM6V-DQ8` Elidad
+  - `P4VK-7QK` Elidad ben Chislon al-Binyāmīn
+- **astradus** — Christen Arnestsøn Skram Spliid Fasti × Dorthe Nielsdatter Juul
+  - `L1TC-KVR` Astradus Christensen Fasti Splid
+  - `L6NV-CNJ` Astradus Kristiernsen Fasti
+- **peder** — Christen Tørgersen Trane × ?
+  - `L69C-NRT` Peder Christensen Thrane
+  - `LH1B-TM4` Peder Christensson Thrane
+- **frellav** — Christian Frellesen × Ermegaard Eggertsdatter Altena Norby
+  - `9STH-HHM` Frellav Christiernsen Frille
+  - `K4NS-9Y7` Frellav Frille
+  - `KC2M-6MH` Frellav Frille
+- **claus** — Christian Frellesen × Ermegaard Eggertsdatter Altena Norby
+  - `K8XR-V4K` Claus Frille
+  - `KZ5Y-TJR` Claus Frille
+- **christina** — Christian Frellesen × Ermegaard Eggertsdatter Altena Norby
+  - `K826-TY1` Christina Christiansdatter Frille
+  - `PZBZ-1NR` Christina Christiansdatter Frille
+- **lambert** — Chrodbert II, Chancellor of the Frankish Kingdom × Théodrada De Wormsgau
+  - `PQJN-MMN` Lambert II van Haspengouw
+  - `PX3F-KH8` Lambert of Hesbaye, nobleman in Neustria
+- **didaine** — Ciaron Britto Romain × Nethane Todros des Pictes
+  - `LR16-QZM` Didaine Britto  of the Pictish Britons
+  - `PXCT-PZX` Didaine de Roma
+- **flavius** — Claudius II, Marcus Aurelius Flavius Claudius Gothicus  Emperor × Claudia Crispina Julia of Illyria
+  - `P6MB-663` Flavius Galerius Valerius LICIANIANUS
+  - `PWKN-B44` Flavius Valerius Constantinus I of Rome
+- **catharine** — Claus von Ahlefeldt × Evave
+  - `GL5W-KR4` Catharine Ahlefeldt
+  - `LH9S-552` Catharine von Ahlefeldt
+- **godske** — Claus von Ahlefeldt til Søgård × Anna von Pogwisch
+  - `GLGJ-DF1` Godske von Ahlefeldt
+  - `MQ4B-TL2` Godske von Ahlefeldt
+- **walter** — Clodius III of Sicambria of West Franks of Westphalia × Caesonia Julianus of Rome
+  - `9CNW-9N7` Walter Gautier Franks
+  - `LKFG-XH9` Walter or Walterus
+  - `LZP5-3MR` Walter,  King of the East Franks
+- **marcomir** — Clodius IV of Cologne of Therouanne × Blesinde von Alamannien
+  - `L5CB-MPS` Marcomir I de Cologne Roi et Duc des Salian Francs Rhénans
+  - `LJMM-8SD` Marcomir II  of Cologne
+  - `LVDX-YXL` Marcomir VI Duke Of The East Franks France
+- **lleiffer** — Coel I ap Marius de Camu-Lot de Silurie × Ystradwl Verch Cadfan of Siluria Gadeon of Cumbria the fair
+  - `LDH8-ZW1` Lleiffer Mawr ap Coel I King of The Britons
+  - `LZBC-D1X` Lleiffer Mawr ou Lucious " O Grande" ou de Camulod Lúcio de Colchester
+- **ceneu** — Coel ap Tegfan × Ystradwal verch Cadfan o Dumnonia
+  - `LVNX-KW4` Ceneu ap Coel
+  - `PFBW-HB3` Ceneu ap Coel Godebog
+- **rónán** — Colmán Már mac Coirpre King of Kingdom of Leinster - Uí Dúnlainge × Fedelm Ingen Aengus , of Laigin
+  - `9CZR-PMK` Rónán Rigflaith Maccolmáin O'cheinnselaig 16th king of Uí Cheinnselaig
+  - `GP16-45K` Rónán mac Colmáin O'Chennselaig, King of Leinster
+  - `LHVB-WM1` Rónán mac Colmáin, Dúnlainge
+- **cas** — Conall Each-luath Mac Conall Echluath Conall of The Swift Steeds × Coirpth Ingen Eochaidh
+  - `G3V1-WBT` Cas Mac Connal king of Thomond
+  - `GHPM-478` Cas Ó Thoirdelbaig
+- **enna** — Conall Each-luath Mac Conall Echluath Conall of The Swift Steeds × Coirpth Ingen Eochaidh
+  - `G8Q5-7RX` Enna Airctheach mac Connall
+  - `GJ1X-VZF` Enna Teith
+- **cadfan** — Conan Meriadog ap Gereint of Brittany × Ursula verch Dynod of Dumnonia
+  - `LDBW-RGJ` Cadfan Ap Conan Meriadog
+  - `PFD3-HVV` Cadfan Gadeon ap Conan van Domnonee
+- **com** — Coriántum ibn Emer 6th King of Yaridites × Second Wife
+  - `LBTN-9CW` Com
+  - `PD1X-GS3` Com ibn Coriántum 7th King of Yaridites
+- **cairbre** — Cormac Ulfada mac Art × Eithne Ollandainga Thaebfota Ingen Dunlaing
+  - `L6H4-856` Cairbre Liffeachaire mac Cormac
+  - `LH7S-G34` Cairbre Liffechar macCormac High King Of Ireland
+- **many** — Corom ibn Lawi × ?
+  - `P9VC-SJ1` Many Daughters
+  - `P9VZ-9Q4` Many Sons
+- **erbin** — Coroticus Ceretic Guletic de STRATHCLYDE King de Strathclyde ECOSSE × Coroticus de STRATHCLYDE
+  - `P9NM-CNQ` Erbin Erp Seirb Ap Ceretic Brenin Alt Clut De Los Scotos
+  - `PHXB-DJX` Erbin de STRATHCLYDE
+- **berenice** — Costobarus  the Nabatean × Salome I bat Antipater I
+  - `LZBC-DPV` Berenice III de Judea
+  - `LZBC-ZKV` Berenice bat Costobarus by Salome of Judea
+- **saturnus** — Cretus ben Ciprius × ?
+  - `9CX4-QMZ` Saturnus
+  - `PFVW-4F7` Saturnus
+- **aodh** — Crimthann Mor mac Fidaig High King of Ireland × Crimthann Mor mac Fidaig High King of Ireland
+  - `9CX4-K9B` Aodh Dubh
+  - `GWCZ-Q28` Aodh Mumhan Prince Of Mumhan
+- **gerthide** — Cronan mac Tigernaich Petty King of Ciannachta, Ireland × Cronan mac Tigernaich  Petty King of Ciannachta, Ireland
+  - `GLZM-8BS` Gerthide Mac Cronan
+  - `P6B7-NP5` Gerthide mac Cronain Petty King of Ciannachta Breg, Ireland
+- **ysfael** — Cunedda ap Edern × Gwawl ferch Coel
+  - `PS86-9BN` Ysfael Gwron Ap Cunedda
+  - `PZL5-3M3` Ysfael Gwron or King Gwron ap Cunedda
+- **ystradwl** — Cyllin I ap Caradoc of Ewyas × Cartismandua verch Arvirargus
+  - `L8WB-9PP` Ystradwl Verch Cadfan of Siluria Gadeon of Cumbria the fair
+  - `LDRJ-DCT` Ystradwl verch cadfan st cyllis
+- **arvirargus** — Cymbeline ap Tenuantius × Anna Genvissa Cartismuanda  of Wales
+  - `941L-RL9` Arvirargus
+  - `9WFQ-Y8D` Arvirargus Gweirdd AP CUNOBELIN, ROI DE CATUVELLAUNI
+  - `LL4L-YDQ` Arvirargus ap Cunobelin of Britain
+- **arviragus** — Cymbeline ap Tenuantius × Anna Genvissa Cartismuanda  of Wales
+  - `9397-DDB` ARVIRAGUS GWEIRYDD
+  - `9QS2-53G` Arviragus
+  - `9SNJ-VV6` Arviragus  King of Britain
+  - `L6BQ-8S2` Arviragus De Bretagne
+  - `L6QB-FQT` Arviragus Gweirydd ap Kimbelinus
+  - `L6XZ-DLR` Arviragus Gweyrydd  of Siluria, King of Britain
+  - `L8R2-31K` Arviragus Gweyrydd ap Cunobelin
+  - `LJ97-4YJ` Arviragus king of siluria king of brita
+- **gweirdd** — Cymbeline ap Tenuantius × Anna Genvissa Cartismuanda  of Wales
+  - `9S1X-73N` Gweirdd Arviagus
+  - `L6MR-663` Gweirdd Arviragus
+  - `L6TN-Z4S` Gweirdd Arviragus of Siluria
+- **arvirargus** — Cymbeline ap Tenuantius × Anna Genvissa Cartismuanda  of Wales
+  - `941L-RL9` Arvirargus
+  - `9WFQ-Y8D` Arvirargus ap Cunobelin of Britain
+- **cynwyd** — Cynwyd × ?
+  - `G682-QSQ` Cynwyd
+  - `GNTY-SQB` Cynwyd of Wales
+- **mary** — Cyrus of Magdala × Eucharia 'Cleopatra' bint Menahem
+  - `939C-5N6` Mary Magdalene bat Cyrus of Bethany
+  - `9H1R-7L1` Mary Magdalene of Magdala
+  - `9HR5-JGD` Mary bint Cyrus of Bethany
+- **mourad** — Daher Malouf × Daher Malouf
+  - `K6MW-8FR` Mourad Malouf
+  - `M9LL-DJ3` Mourad Malouf
+- **barsine** — Darius III Codomannus,  King of Kings of the Achaemenid Empire × Statira II
+  - `G5HJ-KJY` Barsine Stateria II Achaemen
+  - `GX1P-CVM` Barsine Statirium
+- **junia** — Decimus Junius Silanus × Servilia Prima Caeponis de Rome
+  - `GZKN-55N` Junia Prima Silanus
+  - `LBSF-263` Junia Secunda Silanus
+  - `LBSF-6H6` Junia Tertia Silanus
+- **johann** — Detlieff Godofridus von Bülow × Martha Grip
+  - `G4ZN-CW9` Johann von Bülow
+  - `GHMZ-PTR` Johann von Bülow Herr auf Gadebusch
+- **فالج** — Dhakwan ibn Thalaba × ?
+  - `P9HR-GL6` فالج بن ذكوان
+  - `PSS9-XKY` فالج بن ذكوان
+- **colman** — Diarmaid × Eithne  of The Conmaicne
+  - `PHM4-FR6` Colman II Becc
+  - `PZDK-BXT` Colman Mór MAC DIARMAIT Of Meath
+- **dietrich** — Dietrich VI. 'Nust' von Kleve × Hedwig von Meißen
+  - `G9ZL-2K4` Dietrich Luf I. von Kleve
+  - `L5F3-88F` Dietrich VII. von Kleve
+- **beli** — Digueillus ap Capoir × Gwenllian Verch Rhyfede
+  - `9HY3-PXX` Beli Mawr ap Digueillus
+  - `LZBC-67G` Beli Mawr ap Digueillus, King of the Britons
+- **beli** — Digueillus ap Capoir × Gwenllian Verch Rhyfede
+  - `9HY3-PXX` Beli Mawr ap Digueillus
+  - `9Z8F-QDG` Beli Mawr ap Digueillus, King of the Britons
+  - `LZBC-67G` Beli the Great
+- **sophia** — Dirk van Rhenen × Giselle Aleida van Bierbeek
+  - `GPM9-94N` Sophia van Rhenen
+  - `P83W-5R9` Sophia van Rhenen
+- **aran** — Disan or Dishan × Unknown
+  - `G3PS-KYR` Aran
+  - `GFF6-F7X` Aran
+  - `P42S-7D9` Aran
+- **uz** — Disan or Dishan × Unknown
+  - `9QQF-PK8` Uz
+  - `P42S-SSL` Uz
+- **eochaid** — Domangart II Mac Domnall King of Dál Riata × Entifidischa Des Pictes
+  - `P436-SY1` Eochaid MACDOMANGAIRT  of DAL RIATA
+  - `PQ25-3PN` Eochaid Mac Echdach
+- **malin** — Dominus Andreas Dominus  Kyrkoherde × Golugh Andersdotter Forsia
+  - `L7JW-SD4` Malin Andersdotter
+  - `P6KV-4DR` Malin Andersdotter
+  - `PCQD-2QG` Malin Magdalena Andersdotter
+- **ethach** — Domnall Brecc of Dál Riata × ?
+  - `G137-1GB` Ethach mac Domnall
+  - `PM58-QS9` Ethach mac Domnall
+- **bjorn** — Dufgús Þorleifsson × Halla Bjarnadóttir
+  - `K8K2-PPF` Bjorn Dufgusson
+  - `KCH6-BWT` Bjorn Dufgusson
+- **nikostrate** — Díoklês Meliteus  II × Hediste Abron de MELITENE
+  - `G6TS-KT2` Nikostrate Melitea
+  - `GBC4-WTT` Nikostrate Melitea
+- **eithne** — Dúnlaing Of Leinster × Olc Aiche
+  - `LH7S-G3J` Eithne Ollandainga Thaebfota Ingen Dunlaing
+  - `LJL7-NRD` Eithne Ollandainga Thaebfota ingen Dunlaing
+- **iver** — Ebbe Andersen Lange × V. Nielsdatter Pussel Frost
+  - `GLFP-G82` Iver Ebbesen Lange
+  - `KC6S-HG2` Iver Ebbesen Lange, Tre Roser
+- **joktan** — Eber × Azura bint Cainan II
+  - `L2YZ-QKG` Joktan Ben Cainan
+  - `L61Z-GMK` Joktan ben Eber
+  - `L66D-FYD` Joktan ben Eber
+- **peleg** — Eber Ben-Shelah II × Azura bint Cainan II
+  - `L6XR-2Y1` Peleg Ben  Eber of Babylon
+  - `LH6W-CL2` Peleg ben Eber
+  - `LJJS-NBW` Peleg ben Eber
+- **peleg** — Eber Shem × Azurad Nimrod
+  - `LJJS-NBW` Peleg Eber
+  - `PJZM-KY7` Peleg ben Eber
+- **hermann** — Eberhard I von Hengebach × Jutta von Jülich
+  - `GJBG-KYQ` Hermann Von Heimbach VI
+  - `P65T-57T` Hermann von Hegenbach
+- **ebles** — Ebles Guy DE GRANCEY DE SAULX × Eve de Châtillon-sur-Seine
+  - `G247-FS1` Ebles I Wilenicus de Grancey-de Chatillon Sur Seine
+  - `P67L-MPC` Ebles Willenicius de Grancey
+- **guy** — Ebles Guy DE GRANCEY DE SAULX × Eve de Châtillon-sur-Seine
+  - `G247-8HR` Guy DE SAULX DE GRANCEY-DE CHATILLON SUR SEINE I
+  - `P6C9-FC9` Guy de Saulx
+- **athelstan** — Ecgberht of Wessex × Raedburh  , Queen Consort of Wessex
+  - `9CWS-M3X` Athelstan  Prince
+  - `PXX2-YXB` Athelstan Sub-King Of Kent
+- **ida** — Eckbert von Sachsen × Ida die Heilige Von Herzfeld von Sachsen
+  - `GZ3T-R4Y` Ida die Jüngere von Sachsen
+  - `PZMN-P4T` Ida von Sachsen
+- **reine** — Egeno IV von Urach × Agnes von Zähringen
+  - `PCT4-JXY` Reine von Urach
+  - `PCTX-GZK` Reine von Urach
+- **egnatius** — Egnatius Lullianus de Rome × Flavia  de Rome
+  - `G72X-SSP` Egnatius Lollianus de Rome
+  - `PCL9-XJW` Egnatius Lucillus EGNATIUS
+- **naaman** — Ehud ibn Guera al-Binyāmīn × ?
+  - `9Q7H-VLS` Naaman ben Ehud
+  - `GH5V-NX4` Naaman ibn Ehud al-Binyāmīn
+- **eilev** — Eilev Tolleivsgard × Hælgæ Halvorsdatter
+  - `9WXC-DWT` Eilev Eilevsen
+  - `L66J-SPJ` Eilev Eilevsen
+- **torkel** — Einar Ellingson Vestly × Merete Rasmusdatter
+  - `2NSP-LNL` Torkel Einarsen
+  - `KCB4-2NX` Torkel Einarsen
+  - `MGG1-XP5` Torkel Einarson
+- **hans** — Einar Ellingson Vestly × Merete Rasmusdatter
+  - `2NSP-LJ2` Hans Einarsen
+  - `KHDQ-VKG` Hans Einarsen
+  - `MGG1-XRC` Hans Einarson
+- **laurits** — Einar Ellingson Vestly × Merete Rasmusdatter
+  - `2NSG-4NN` Laurits Einarsen
+  - `MGG1-XTX` Laurits Einarsen
+  - `MRP7-3SY` Laurits Einarson
+- **rasmus** — Einar Ellingson Vestly × Merete Rasmusdatter
+  - `2NSG-453` Rasmus Einarsen
+  - `KH78-PJC` Rasmus Einarsen
+  - `MGG1-XBM` Rasmus Einarsen
+  - `MRP7-33H` Rasmus Einarson
+- **siri** — Einar Ellingson Vestly × Merete Rasmusdatter
+  - `2NSG-1QC` Siri Einarsdatter
+  - `KZ8Z-W8K` Siri Einarsen
+- **einar** — Einar Ellingson Vestly × Merete Rasmusdatter
+  - `KL6Z-8VP` Einar Einarsen
+  - `MZWN-N6P` Einar Einarson
+- **elling** — Einar Ellingson Vestly × Merete Rasmusdatter
+  - `K86T-1NB` Elling Einarsen
+  - `MZWN-N6V` Elling Einarson
+- **ivar** — Einar Ellingson Vestly × Merete Rasmusdatter
+  - `K88W-9P7` Ivar Einarsen
+  - `MZWN-N61` Ivar Einarson
+- **ogmund** — Einar Ogmundsson på Manvik × Einar Ogmundsson
+  - `G3BS-7QL` Ogmund Einarson
+  - `GH6V-KWV` Ogmund Einarsson
+- **helga** — Einar Þveræingur Eyjólfsson × Guðrún Klyppsdóttir
+  - `G22X-7C9` Helga Einarsdóttir
+  - `GYQG-FCH` Helga Einarsdóttir
+- **guri** — Eirik Olavsen × Kari Knudsdatter
+  - `2Z3W-6LQ` Guri Eiriksdatter d.y.
+  - `K16S-SBK` Guri Eriksdatter d.e.
+- **audun** — Eivind Ogmundsen × Brynhild Hallvardsdatter
+  - `G39W-LCD` Audun Eivindson Bo
+  - `L4S2-QJC` Audun Eivindson Strand
+- **matias** — Eivind Rasmussen Kolnes × Bereta Matiasdatter Sande
+  - `9SZ4-9T1` Matias Eivindsen
+  - `KZYV-XDJ` Matias Eivindsen
+- **kenaz** — Elah ben Caleb × ?
+  - `GN57-H9R` Kenaz
+  - `P4V5-FVF` Kenaz ben Elah
+- **abihail** — Eliab ben Jesse × Sempronianaeris Pustilius
+  - `LKYP-F8Q` Abihail Bat Eliab
+  - `PZX3-VLG` Abihail bat Eliab
+- **nun** — Elisama × ?
+  - `LYF5-246` Nun
+  - `LYFR-Z78` Nun
+- **eleazar** — Eliud ben Achim × Awad de Yerushalayim
+  - `L6FC-3QN` Eleazar High Priest of Israel BIBLE
+  - `LLCF-Q57` Eleazar ben Eliud Of Judea
+- **zuph** — Elkanah Ben Mahath × Elkanah
+  - `L24B-442` Zuph ben Elkanah
+  - `LKY5-BPV` Zuph or Zophai ben Elkanah
+- **son** — Elkanah ben Jeroham × Hannah of the Ephraimites, Prophetess of Israel
+  - `L12Z-25D` Son ben Hannah
+  - `L12Z-PMJ` Son ben Hannah by Elkanah
+  - `P6ZD-DJJ` son ben Hannah by Elkanah
+- **daughter** — Elkanah ben Jeroham × Hannah of the Ephraimites, Prophetess of Israel
+  - `L12Z-BM3` Daughter bat Hannah
+  - `L12Z-RGD` daughter bat Hannah
+- **orm** — Elling Ommundsen Vestly × Gitlaug Rasmusd Nærland
+  - `LZXY-9Q2` Orm Ellingsen
+  - `MFFN-D3V` Orm Ellingsen
+- **aasa** — Elling Reiarson Kyllingstad × Gyrid Reiersdatter Kydland
+  - `K2S7-H7Y` Aasa Ellingsen
+  - `K2S7-HCH` Aasa Ellingsen
+- **inger** — Elling Reiarson Kyllingstad × Gyrid Reiersdatter Kydland
+  - `K2SW-ZWQ` Inger Ellingsdatter Kyllingstad
+  - `MFF2-SZ3` Inger Ellingsdatter Kyllingstad
+- **ingeborg** — Elof Magnusson (Vingad Pil) × Kristina Sigurdsdatter
+  - `GB4G-T4H` Ingeborg Elofsdotter
+  - `LTTH-3DK` Ingeborg Elofsdotter Vingad pil
+- **bengt** — Elof Magnusson (Vingad Pil) × Kristina Sigurdsdatter
+  - `GNZ9-L68` Bengt Elofsson  vingad Pil
+  - `LYGX-1MF` Bengt Elofsson Folkunge of Sweden, Vingad Pil
+- **filip** — Elof Magnusson (Vingad Pil) × Kristina Sigurdsdatter
+  - `GNZ9-J3P` Filip Elofsson
+  - `PMM1-DHG` Filip Elofsson "vingad pil"
+- **adah** — Elon ben Zebulun × Anah Ra'La al-Sayyida
+  - `L63D-B2W` Adah  The Hittite
+  - `PX5D-PCP` Adah bat Elon the Hittite
+- **heinrich** — Embrico von Dietz von Sayn × Demundis von Laurenburg
+  - `L2Z8-4S9` Heinrich III. von Dietz
+  - `PW93-J3L` Heinrich von Sayn II
+- **hese** — Emeke von Rathlau Futterkamp × Mette Clausdatter Manderup
+  - `KZ6D-3CJ` Hese Rathlou
+  - `KZH1-Y8S` Hese Rathlou
+- **many** — Emer ibn Omer 5th King of Yaridites × ?
+  - `P9VC-M1P` Many Daughters
+  - `P9VH-RXX` Many Sons
+- **karen** — Endre Toreson Osaland × Berete Olsdatter Kjosavik
+  - `KLGW-TNZ` Karen Endresdotter
+  - `KLGW-TTD` Karen Endresdotter Kjosavik
+- **methuselah** — Enoch ben Jared × Edni bint Daniel
+  - `PJCB-HRX` Methuselah Mahnuk
+  - `PJZK-24B` Methuselah ben Enoch 8th Patriarch
+- **cainan** — Enos ben Seth × Noam bint Seth
+  - `94R3-R6J` Cainan ben Enos
+  - `LZ37-31D` Cainan ben Enos 4th Patriarch
+- **erc** — Eochaid Muinremuir × Erca Nic Loarn
+  - `P75V-M7L` Erc Derg mac Briúin
+  - `PH5Z-KC1` Erc mac Echdach
+- **erc** — Eochaid Muinremur of Dalraida Ireland × Erca ingen Loarn
+  - `G1YM-7S1` Erc Of Dal Riada
+  - `GL3C-84F` Erc mac Eochaid of Dalriada
+- **niall** — Eochaid mac Muiredach × Cairearn ferch Sachell Balb Chasdub
+  - `9C3P-8B2` Niall "of the Nine Hostages" Noígiallach  King of Ireland
+  - `MC2L-WY5` Niall of the Nine Hostages King of Tara
+- **nn** — Ephraim × ?
+  - `P4N5-4G9` NN
+  - `P4NR-48R` NN
+- **galbert** — Erembald III DE BRUGES × Doda van Brugge van Lederzeele
+  - `GJYZ-MRB` Galbert Jacobus Hacket de Burges
+  - `PM8F-ZD8` Galbert van Brugge
+- **barnum** — Eric Duke of Halland Knudsen × Elisabeth Hertuginde af Halland
+  - `GWHC-D9W` Barnum Eriksen
+  - `PZ4N-H5S` Barnum Eriksen Skarsholm
+- **bjorn** — Eric Edmundsson × Astrid Ring
+  - `PHG3-Q1P` Bjorn Eriksson III
+  - `PN3S-BWH` Bjorn III Eriksson
+- **anders** — Erich Ersson × Karin Ersdotter
+  - `GG7C-N6Y` Anders Ersson
+  - `GZZH-LKQ` Anders Ersson
+- **lars** — Erich Ersson × Karin Ersdotter
+  - `L2LZ-3TV` Lars Ericsson
+  - `L2LZ-SGY` Lars Ericsson
+- **björn** — Erik Björnsson Of Uppsala And Sweden × Aså Helgisdottír Af Svíþjóð
+  - `P7SZ-HJM` Björn Eriksson
+  - `PW43-X2Q` Björn Eriksson Of Uppsala And Sweden
+- **mette** — Erik Brune til Vinstrup, Langtind og Elkjær × Susanne Valdemar Albertsen Eberstein Valdemarsdatter Eberstein af Vraagaard
+  - `G111-WKQ` Mette Eriksdatter Banner
+  - `L5GJ-J9M` Mette Eriksdatter Banner
+  - `PMMM-1RX` Mette Eriksdatter Brune
+- **jens** — Erik Brune til Vinstrup, Langtind og Elkjær × Susanne Valdemar Albertsen Eberstein Valdemarsdatter Eberstein af Vraagaard
+  - `9QX4-LRF` Jens Eriksen Banner
+  - `G111-WK9` Jens Eriksen Banner
+  - `PMM9-D4T` Jens Eriksen Banner til Langtind og Asdal
+- **ingeborg** — Erik Brune til Vinstrup, Langtind og Elkjær × Susanne Valdemar Albertsen Eberstein Valdemarsdatter Eberstein af Vraagaard
+  - `KNZL-51Z` Ingeborg Baner
+  - `L7GD-6Q2` Ingeborg ERIKSEN
+- **kirsten** — Erik Eriksen Oftedal × Ragnhild Torkelsdatter
+  - `K4BD-GCZ` Kirsten Eriksdatter
+  - `KHFF-SQ2` Kirsten Eriksdatter
+- **jutta** — Erik IV 'Plovpenning' Valdemarsen × Judith von Sachsen-Askanien Queen Consort of Danmark
+  - `PCB4-185` Jutta Eriksdotter of Denmark
+  - `PMM1-G5V` Jutta Eriksdotter of Denmark
+- **katarina** — Erik IX Jedvardsson Of Sweden × Kristina Björnsdotter of Sweden
+  - `G14S-J4B` Katarina Eriksdotter
+  - `PX71-KHY` Katarina Eriksdotter Den Heliga "the Holy"
+- **eriksdatter** — Erik Knudsen Torland × Lisabet Olsdotter
+  - `L24H-QXG` Eriksdatter
+  - `L44W-WLZ` Eriksdatter Torland
+- **niels** — Erik Nielsen Høeg Banner til Sønder Elkær × Erik Nielsen Hoeg Banner
+  - `L2GQ-VK5` Niels Eriksen RØD Banner Til Jerstrup
+  - `L7GD-6QT` Niels Rød ERIKSEN
+- **poul** — Erik Nielsen Høeg Banner til Sønder Elkær × Erik Nielsen Hoeg Banner
+  - `L7GD-6QY` Poul ERIKSEN
+  - `M2YD-HF2` Poul Eriksen Hoeg Banner
+- **birgit** — Erik Olsen × Arnesdatter
+  - `G2VK-BXB` Birgit Eriksdatter
+  - `K235-CWR` Birgit Eriksdatter
+- **karen** — Erik Ormsen × ?
+  - `LK9V-LC4` Karen Eriksdatter
+  - `P9MQ-LZX` Karen Orm
+- **lars** — Erik Ormson Bjorland Nærland × Ingeborg Tjerandsd Kleppe
+  - `LCMF-746` Lars Eriksen Orre Nærland
+  - `LDSY-7X6` Lars Erikson Vig
+- **hartvig** — Erik Segebodsen Krummedige till Rundtoft × Beata Johansdatter von Thienen
+  - `GTZ2-WG7` Hartvig Erikssen Krummedige
+  - `K8RX-V62` Hartvig Eriksson Krummedige
+- **tore** — Erik Sigmundsen Berge × Gjøa Paullsdatter Idsal
+  - `GFK2-DHG` Tore Eriksen Idsal
+  - `LRY6-PS8` Tore Eriksen Idsal
+- **sigrid** — Erling Vidkunsson Bjarkøy × Elin Toresdatter
+  - `GY3R-KQC` Sigrid Erlingsdatter
+  - `KCSV-P51` Sigrid Erlingsdotter Bjarkøy
+- **bjarne** — Erling Vidkunsson Bjarkøy × Elin Toresdatter
+  - `GY3R-3GY` Bjarne Erlingsen
+  - `LH5K-R3K` Bjarne Erlingsson Bjarkøy
+- **gyrid** — Erling Vidkunsson Bjarkøy × Elin Toresdatter
+  - `GY35-ZVT` Gyrid Erlingdotter Bjarkøy født Vidkunssøn
+  - `LCGS-ZFX` Gyrid Erlingsdatter
+- **holmfrid** — Erling Åmundsson Hildugard × Margreta Erlingsdatter Bjarkøy
+  - `LK1Y-WWM` Holmfrid Erlingsdatter
+  - `LZCR-WQS` Holmfrid Erlingsdatter Aga
+- **helenburg** — Ernst I von Gleichen-Tonna × Anna Schoenborn
+  - `GTHY-XS1` Helenburg Of Tonna Countess
+  - `MQ3W-6H2` Helenburg von Gleichen
+- **idumea** — Esau ben Isaac × Adah bat Elon the Hittite
+  - `LJBX-BRL` Idumea Ibn Esau
+  - `LV8F-27R` Idumea ben Esau
+- **ingeborg** — Esbern 'Snare (Resolute)' Assersen Hvide × ?
+  - `2CY7-XCK` Ingeborg Esbernsdatter Hvide
+  - `G4FC-QGY` Ingeborg Esbernsdatter Hvide
+- **anders** — Esge Ebbesen Frost Lange × Cecilie Nielsdatter Pussel
+  - `PW2V-VR1` Anders Esgesen Frost Lange Bild
+  - `PWKS-B4F` Anders Frost-Lange
+- **gancienne** — Euddiggen de Coriosolites × Fausta Verch godefroy de menapie
+  - `G76V-2VT` Gancienne de Coriosolites
+  - `PSKB-FY5` Gancienne de Coriosolites
+- **gladys** — Eugein ap Marius of Siluria × Eurgen ap Marius Meurig
+  - `9C46-3RB` Gladys 'the Elder' verch Cyllin-Meurig
+  - `L261-QHC` Gladys The Elder ferch Eurgen
+- **gwladys** — Eugein ap Marius of Siluria × Eurgen ap Marius Meurig
+  - `LNDH-44T` Gwladys the elder verch Eurgen
+  - `LZBC-D1D` Gwladys vel Gladys „the Elder“ Ferch Eurgen
+- **eutropia** — Eutropius Markus Crispina × Flavia Claudia Crispina
+  - `L2LY-8SV` Eutropia Augusta  de Roma
+  - `L5VM-5BG` Eutropia Augusta de Siria o de Roma
+  - `L5VM-YQK` Eutropia Galeria Valeria Eutropia DE SIRIA
+  - `LRVL-NDT` Eutropia Galeria Valeria Eutropia DE SIRIA
+- **guðmundur** — Eyjólfur Halti Guðmundsson × Yngvildur or Ingvildur Síðu-Hallsdóttir
+  - `L5FW-D49` Guðmundur "Agli" Eyjólfsson
+  - `LHP7-SD5` Guðmundur Eyjólfsson
+- **ida** — Ezzo,  Pfalzgraf von Lothringen × Mathilde von Sachsen
+  - `M338-P2X` Ida De Lorraine
+  - `PF63-1BK` Ida van Lotharingen
+  - `PFTC-2JM` Ida,  Äbtissin von St. Maria im Kapitol in Köln
+- **adelheid** — Ezzo,  Pfalzgraf von Lothringen × Mathilde von Sachsen
+  - `P73G-S1T` Adelheid van Lotharingen
+  - `PF6Q-H1G` Adelheid,  Äbtissin von Nivelles
+- **mathilde** — Ezzo,  Pfalzgraf von Lothringen × Mathilde von Sachsen
+  - `KN8W-2SG` Mathilde van Lotharingen
+  - `PF6Q-KJJ` Mathilde,  Äbtissin von Vilich und Dietkirchen
+- **djodhayma** — Fahm ibn Ghoumm al-Hirah × Fahm
+  - `9C66-5ND` Djodhayma
+  - `M1HV-SFP` Djodhayma
+- **d'oisy** — Fastre I d'Oisy × Ida d’Avesnes
+  - `GJRD-41G` d'Oisy
+  - `K1TD-ZVZ` d'Oisy
+- **fer** — Fer Almach mac Laebchor Ui Eremoin × Mrs. Fer Almach mac Laebchor Ui Eremoin
+  - `9CW5-YR3` Fer Anarath Mac Fer Ui Eremoin
+  - `G22M-P6W` Fer Anarath Mac Fer Ui Eremoin
+  - `GFFH-HPP` Fer Anarath mac Fer Ui Eremoin
+  - `LYJW-2M3` Fer Anarath of Ireland
+- **mael** — Feradach Culaub mac Amalgaid Ó Cuin × ?
+  - `G3Q7-LC6` Mael Odar 'Caech' mac Feradaig King of Airthir
+  - `G498-D4Q` Mael Odar Caech MacFERADAIG FERADAC
+- **ferchar** — Feradaich Mac Fergus × Feradach Finn
+  - `G8FJ-91R` Ferchar Fota D'Argy
+  - `GNF3-T5N` Ferchar Fota Foda
+- **selbach** — Ferchar Fota D'Argy × Ferchar Fota D'Argy ll
+  - `G4RV-2MH` Selbach mac Ferchair de Loarn
+  - `PQTG-LY9` Selbach of Argyll
+- **connor** — Fergal mac Máel Dúin × Aithiochta O'Connor
+  - `L553-5QV` Connor Mac Fergal
+  - `L58T-2TY` Connor MacFergal of Limavady
+- **cynwal** — Ffrwdwr ap Gwrfawr of Dumnonia × Frwdwr Ap Gwrfawr
+  - `GHXN-DSC` Cynwal
+  - `PW3H-3KN` Cynwal ap Frwdwr of Dumnonia
+- **dotter** — Filip Filipsson × Ingeborg Karlsdotter
+  - `KJPZ-LC6` Dotter Filipsdotter
+  - `KNJG-R3G` Dotter Filipsdotter
+- **karl** — Filip Ulfsson Ulv × Karlsdotter
+  - `GTD4-6QC` Karl Filipsson Tillbakaseende Ulv
+  - `LJT9-QXM` Karl Filipsson Ulf
+- **cruitlinde** — Finn Fiach of Dalriada × Finn Fiach of Dalriada
+  - `LH8L-CFT` Cruitlinde MacFinn
+  - `P75V-NW8` Cruitlinde mac Finn
+- **aine** — Fionn Finn MaCumhail of Scotland × Sadhbh mac Bodb
+  - `L2YB-FDC` Aine Nicfinn O'Nuadu ingen Fionn
+  - `P9PR-PJL` Aine nic Fionn
+- **flavius** — Flavius Dalmatius × Flavia Neratia GALLA
+  - `P69B-599` Flavius Hannibalianus
+  - `PQK9-92Y` Flavius Julius Dalmatius
+- **flavius** — Flavius Felix Constantius × Padusia Flavius Julius Agricola of Rome
+  - `LTH9-1JK` Flavius Felix Constantius
+  - `PDB5-3B8` Flavius Magnus Sénateur de Narbonne
+- **flavius** — Flavius I Afranius Syagrius × Egidius Syagrius
+  - `K8WS-W5C` Flavius II Afranius Aegidius Syagrious
+  - `P6FX-6G3` Flavius III Afranius Syagrius de Lyon
+- **varronianus** — Flavius Jovianus × Charito
+  - `PFPQ-KNN` Varronianus
+  - `PXCG-GKP` Varronianus Jovianus
+- **flavia** — Flavius Liberalis De Rome × Cornlia Cinna de Rome
+  - `LD53-LX8` Flavia Domitilia
+  - `LK5Q-HXF` Flavia Domitilia Vaspasianus
+  - `LKZX-RC7` Flavia Domitilla Major Liberalis
+- **flavia** — Flavius Magnus Maximus × Elen Luyddog
+  - `GLNH-3XQ` Flavia Clementia Magnus
+  - `GTQ1-9RL` Flavia Severa Maximus
+- **marcus** — Flavius Numerius GREECE × Claudia Apellina
+  - `L2GY-B9F` Marcus Aurelius Flavius Valerius Claudius Augustus Gothicus di Roma
+  - `LZBC-ZFY` Marcus Aurelius Valerius Di Roma
+- **flavius** — Flavius Paulus Hypatius × Flavia Sabinia de Rome
+  - `G7N5-T17` Flavius Anicius Probus Iunior
+  - `LYWG-J3C` Flavius Sabinianus
+- **kolbeinn** — Flosi VALLA-BRANDSSON × Guðrún ÞORSDÓTTIR
+  - `L646-1QY` Kolbeinn Flosason
+  - `PSR8-ZQW` Kolbeinn Flosasson
+- **nicoline** — Folkard d'Anderlecht II × Régelinde ou Reinhilde de BRUXELLES
+  - `GRC9-1X9` Nicoline d'Anderlecht
+  - `P3J2-26M` Nicoline van der Aa
+- **ledbert** — Folkard d'Anderlecht II × Régelinde ou Reinhilde de BRUXELLES
+  - `P3J2-2Y7` Ledbert
+  - `P7KG-CWP` Ledbert d'Anderlecht
+- **siger** — Folkard d'Anderlecht II × Régelinde ou Reinhilde de BRUXELLES
+  - `L1JN-RF6` Siger I d'Anderlecht
+  - `P3JK-GGW` Siger II van Anderlecht
+- **bengta** — Folke Birgersson × Ulfhild Sunesdotter
+  - `G1X5-FKP` Bengta Benedikta Folkesdotter
+  - `GPFL-1MM` Bengta Folkesdotter
+- **knut** — Folke den Digre Ingevaldsson Bjälboätten och Folkungaätten × Ingegerd Knudsdatter  af Danmark
+  - `G3WH-Z4Z` Knut Folkesson
+  - `GPMF-84P` Knut de Flanders
+- **hugues** — Foulques de Bourbon-Lancy × Giselberthe de Ternant
+  - `GR5N-ZJT` Hugues
+  - `P33B-XFM` Hugues de Bourbon-Lancy
+- **jean** — François Thiery × Françoise Bricot
+  - `94TT-97M` Jean Thiery Héritier Athanase Tipaldi
+  - `9HXM-TT1` Jean Thiery \"Héritier Athanase Tipaldi\"
+  - `LYZL-TKN` Jean Thiéry
+- **zacharie** — François Thiery × Françoise Bricot
+  - `9HXM-Y94` Zacharie Thiery
+  - `LYZL-51F` Zacharie Thiéry
+- **nicolas** — François Thiery × Françoise Bricot
+  - `9HXM-TTK` Nicolas Thiery
+  - `LYZG-S6H` Nicolas Thiéry
+- **bertha** — Friedrich III. von Goseck Graf zu Putelendorf × Adelheid von Stade
+  - `GJ1B-CQH` Bertha von Gleissberg
+  - `GTJ8-ZV2` Bertha von Gleißberg
+- **friedrich** — Friedrich III. von Vianden × Mathilde von der Neuerburg
+  - `LZXX-J25` Friedrich I. von der Neuerburg
+  - `PFF8-WS6` Friedrich van Vianden*
+- **heinrich** — Friedrich III. von Vianden × Mathilde von der Neuerburg
+  - `GNJY-F6S` Heinrich I. von Vianden
+  - `PFF8-PNG` Heinrich van Vianden*
+- **halfdan** — Frodi "the Peaceful" Fridleifsson × Hildis  of Vandals
+  - `GJRN-4DC` Halfdan Frodasson
+  - `KC33-58G` Halfdan of Lethra, King of Denmark
+- **titus** — Fulvius I de Rome de Leptis Magna × ine Aure
+  - `LDY1-VTF` Titus Aurelius Fulvus The Elder
+  - `LLMR-77L` Titus Aurelius Fulvus the Elder
+  - `LVLW-N3G` Titus Fulvus Antoninus Aurelius di Roma the elder
+- **ziphion** — Gad ben Jacob × ?
+  - `9CZK-ZL7` Ziphion
+  - `P4CW-H8C` Ziphion ben Gad
+- **gaius** — Gaius Asinius Nicomachus × Julia Quatratilla de Rome
+  - `L69G-P2B` Gaius Asinius Protimus Quadratus De'Asinius
+  - `LVP9-XMS` Gaius Julianus Asinius Quadratus of Belgium De'Asinius
+- **asinia** — Gaius Asinius Nicomachus × Julia Quatratilla de Rome
+  - `94BJ-GRG` Asinia Claudia Quadratilla De'Asinius
+  - `L299-NKH` Asinia Domitilla Nicomacha De'Asinius
+  - `L6CP-79P` Asinia Juliana "A Velha“ Nicomachus de Roma De'Asinius
+  - `LVDP-9B9` Asinia Valeria Proxima De'Asinius
+- **gaius** — Gaius Asinius Pollio × Quinctia Quinctius
+  - `LK2N-43M` Gaius Asinius Gallus
+  - `LVDH-BYV` Gaius Asinius Gallus Saloninus
+- **asinia** — Gaius Asinius Quadratus Protimus De'Asinius × Caesonia Juliana de Rome
+  - `9MPK-5K3` Asinia Aurelia Quadrantilla de Rome De'Asinius
+  - `L299-JK8` Asinia Claudia Quadrata de Rome De'Asinius
+  - `L299-NJH` Asinia III Juliana Nichomacha de Rome De'Asinius
+  - `PF41-4JZ` Asinia Marcella Juliana de Rome De'Asinius
+  - `PXLZ-FLQ` Asinia Valeria Caesonia de Rome De'Asinius
+- **avidia** — Gaius Avidius II Nigrinus × Ignota Plautia Aeliana
+  - `P7L2-QLK` Avidia
+  - `PHRF-1FW` Avidia Plautia
+- **lucius** — Gaius Caecilius Metellus Caprarius × Gaius Caecilius Metellus Caprarius
+  - `G56Y-LYN` Lucius Caecilius Metellus Denter
+  - `G571-KSW` Lucius Caecilius Metellus Denter I  Consul
+- **arrius** — Gaius Calpurnius Piso × Mariamne Caecina Arria Sabinus
+  - `LDB4-YGT` Arrius Antoninus Calpurnius Piso
+  - `LJ1J-F57` Arrius Antoninus Piso
+  - `LJK3-PZL` Arrius Antonius Calpernius Piso
+  - `LK73-52V` Arrius Antonius Calpurnius Piso
+- **lucius** — Gaius Cassius Longinus × Junia Lepida
+  - `GM6W-513` Lucius Cassius Longinus II DE ROME-DE ROME
+  - `PMLX-VT8` Lucius Junius Silanus Torquatus II
+- **asinia** — Gaius Julianus Asinius Quadratus of Belgium De'Asinius × Julia Quadratilla de Rome
+  - `PFT1-G99` Asinia II Juliana "A Velha“ Nicomachus De'Asinius
+  - `PFT1-NNS` Asinia Marciana De'Asinius
+- **gaius** — Gaius Julius Longinus Sohaemus bassianus × ?
+  - `PDWT-5MW` Gaius Julius Avitus
+  - `PJFH-CY3` gaius julius bassianus ii
+- **gaius** — Gaius Julius Quadratus Bassus × Gaia Asinis Frugilla Asinis
+  - `LJJM-SZ4` Gaius Asinius Gallus
+  - `PMV6-3G6` Gaius Asinius Nicomachus
+- **octavia** — Gaius Octavius Thurinius Romae × Atia Balba Caesonia Secunda
+  - `LDS3-975` Octavia Major "the Elder"
+  - `LHQ5-CW2` Octavia Thurina Minor 'the Younger'
+- **rubellia** — Gaius Rubellius Blandus × Julia Livia
+  - `L6CP-WZ7` Rubellia Bassa
+  - `LXQ4-3HL` Rubellia Bassa de Roma
+  - `PCTK-DN7` Rubellia Blandi Bassa
+  - `PFFY-B49` Rubellia LAENUS
+- **rubellius** — Gaius Rubellius Blandus × Julia Livia
+  - `LXQN-KN9` Rubellius Blandus
+  - `PZSJ-FFW` Rubellius Drusus
+  - `PZSJ-GKW` Rubellius Plautus
+  - `PZSJ-J3H` Rubellius Plautus
+- **gaius** — Gaius Rufius Festus Laelius Firmus × Lusia Marcella von Byzanz
+  - `GV3H-9LG` Gaius Rufius Marcellinus
+  - `PMFY-PZ8` Gaius Rufius Proculus de Rome
+- **sempronia** — Gaius Sempronius Gracchus Roman Senator × Licinia Crassi  Minor
+  - `GLMN-VLP` Sempronia Tuditani
+  - `L6QD-CMH` Sempronia Tuditania
+- **vettius** — Gaius Vettius Cossinius Rufinus Roman senator × Petronia Probiana
+  - `GNHG-NKG` Vettius Justius di Roma
+  - `PXRQ-18T` Vettius Rufinus
+- **hugues** — Galeran III de Meulan Comte de Meulan × Oda de Conteville
+  - `GS73-B91` Hugues De Meulan II
+  - `PM84-1ZJ` Hugues de Meulan
+- **gaius** — Gallus Salustus de Rome × Ummida Quadratta de Rome
+  - `GYPN-VNP` Gaius Ummidius Durmius Quadratus
+  - `GZTW-FQ6` Gaius Ummidius Quadratus Salustus de Rome
+- **alfhild** — Gandolf Alfgeirsson King of Norway × Brynhild dite L'Amazone DE RINGERIKE
+  - `9MCJ-NZ1` Alfhild Gandolfsdatter
+  - `PFH8-JVW` Alfhild Ingebjorg Gandolfsdottir
+- **gauthier** — Gaspar de Nedonchel × Jéhanne de Wavrin
+  - `GR6V-D4S` Gauthier de Nedonchel
+  - `GRFW-WXT` Gauthier de Nédonchel
+- **marie** — Gaucher III de Châtillon × Élisabeth de Campdavaine
+  - `GGQR-CC3` Marie Nicole de Châtillon
+  - `PWGM-JBR` Marie de Châtillon
+- **marie** — Gaucher de Châtillon × Alemande Flotte and Marie de Vianden , Dame de Rumpst
+  - `GBFV-K8F` Marie Jeanne de Chatillon
+  - `LZ2H-9CF` Marie de Châtillon
+- **jean** — Gaucher de Châtillon × Alemande Flotte and Marie de Vianden , Dame de Rumpst
+  - `9CH4-WV1` Jean II de Chatillon
+  - `KZLT-9DZ` Jean II de Chatillon- Porcean
+- **gaucher** — Gaucher de Châtillon × Alemande Flotte and Marie de Vianden , Dame de Rumpst
+  - `9CH4-WVT` Gaucher de Chatillon Porcean VII
+  - `GTFL-QFG` Gaucher de Châtillon Sur Marne
+- **hélissent** — Gaucher de Montmirail × Élisabeth de Châtillon
+  - `P4GP-K72` Hélissent de Montmirail
+  - `PS4P-MC8` Hélissent de Montmirail
+- **guri** — Gaute Olsen × Jørand Torgeirsdatter
+  - `2W7J-PTP` Guri Gautesdatter d.y.
+  - `PXJZ-LNK` Guri d.e. Gautesdatter
+- **philippe** — Gauthier de Villebéon I, Seigneur de La Chappelle × Aveline de Château-Landon
+  - `GX1H-ZVC` Philippe Ier De Nemours
+  - `K8BF-2CK` Philippe de Nemours Seigneur de Guerchville
+- **guillaume** — Gauthier de Villebéon I, Seigneur de La Chappelle × Aveline de Château-Landon
+  - `GZC9-Q5N` Guillaume I de Villebéon
+  - `GZC9-QHR` Guillaume II de Villebéon Bishop of Meaux
+- **udo** — Gebhard I. im Lahngau × ?
+  - `LR8G-BSN` Udo  Graf im Lahngau
+  - `PFJP-4TM` Udo der Franke
+- **gobert** — Geoffroy III d'Aspremont × Isabelle Dame de Quievrain et d’Amblise
+  - `9CHH-LRS` Gobert d'Aspremont IX
+  - `GR3C-FYP` Gobert d'Aspremont VII
+  - `P9TX-64G` Gobert d'Aspremont Viii ( Fils De Geoffoi Iii )
+- **ehud** — Gera ben Benjamin × ?
+  - `L5V7-RKK` Ehud
+  - `P4VN-KYP` Ehud ibn Guera al-Binyāmīn
+- **shimei** — Gera ben Ishui × ?
+  - `K2JL-K7Y` Shimei ben Gera
+  - `L271-ZKG` Shimei ben Gera ha-Benjamin
+- **adelheid** — Gerard IV Berthout van Mechelen van Grimbergen × Agnès van Beveren
+  - `G1NK-XDH` Adelheid Berthout
+  - `GKBG-Q4Q` Adelheid Gerardsdr van Grimbergen Berthout van Grimbergen
+- **dietrich** — Gerhard III von Blankenheim × Jutta von Hengebach
+  - `K4BK-4MK` Dietrich von Blankenheim
+  - `P4R5-16V` Dietrich von Blankenheim
+- **heinrich** — Gerlach II. von Isenburg-Kobern × Jutta von Are-Hochstaden
+  - `9C7F-1Q3` Heinrich II von Isenburg-Kobern
+  - `G5FF-V44` Heinrich von Kovern
+- **hildegard** — Gerold I.  Graf im Kraichgau und im Anglachgau × Imma von Alemannien
+  - `L4BH-JYR` Hildegard de SWABIA
+  - `PNSH-WD8` Hildegard,  Königin der Franken
+- **gilbert** — Gilbert I de Malesmains × Jeanne de Combray
+  - `G31V-V9B` Gilbert II de Malesmains
+  - `KJWC-7PW` Gilbert III de MALEMAINS
+- **ur-nungal** — Gilgamesh  5th King of Uruk × Nintuda Bat Dumuzid of Uruk
+  - `G2TH-R7W` Ur-Nungal Ben Gilgamesh of Uruk
+  - `L5YX-ZNR` Ur-Nungal ben Gilgamesh 6th King of Uruk
+- **anna** — Gilius de Flon d.y. × Anna Frumerie
+  - `L2DB-K2V` Anna Catharina de Flon
+  - `L2DB-K3S` Anna de Flon
+- **daniel** — Gilius de Flon d.y. × Anna Frumerie
+  - `L2DB-K42` Daniel de Flon
+  - `L2DB-KW1` Daniel de Flon
+- **tochter** — Giselbert von Luxemburg, Graf von Salm × Gräfin im Zülpichgau
+  - `LZ5L-XS4` Tochter von Luxemburg
+  - `PFLF-QZB` Tochter von Luxemburg
+- **guri** — Gitle Torresson KLEPPE × Marit Sjursd. ØKSNEVAD
+  - `KJHF-T3D` Guri Gitlesdatter Øksnevad d.e
+  - `LWX3-9DD` Guri Gitlesdatter Øksnevad d.y
+- **dyfwn** — Glwwys Cemyw ap Solor of Glywysing × Gwawl or Guaul ap Ceredig
+  - `GXGT-MG4` Dyfwn Ferch Glywys
+  - `M8DJ-S7T` Dyfwn ferch Glywys Cernyw
+- **pawl** — Glwwys Cemyw ap Solor of Glywysing × Gwawl or Guaul ap Ceredig
+  - `937C-35Y` Pawl Penychen King Penychen
+  - `9H1B-9PY` Pawl Penychen ap Glywys
+- **edelig** — Glwwys Cemyw ap Solor of Glywysing × Gwawl or Guaul ap Ceredig
+  - `937C-C7H` Edelig
+  - `9H1B-9R9` Edelig Seru  King Edlogan
+  - `MJ19-YWY` Edelig ap Glywys
+- **merchwyn** — Glwwys Cemyw ap Solor of Glywysing × Gwawl or Guaul ap Ceredig
+  - `937C-XLR` Merchwyn " the Mad" Vesanus  King Gorfynydd
+  - `9H1B-9TD` Merchwyn ap Glywys
+- **domitia** — Gnaeus Domitius Corbulo × Cassia Longina
+  - `LV9G-PJ6` Domitia Longina
+  - `LVWR-JH6` Domitia Longina of Rome
+  - `LVWT-249` Domitia Longina van Rome
+  - `PF6B-K84` Domitia Lucilla Longina
+- **pomponia** — Godefroi de Champagne × Pomponia de Bourges
+  - `PFLV-3J8` Pomponia de Champagne
+  - `PSNT-69P` Pomponia de Champagné
+- **adèle** — Godefroi van Gueldre × Adèle DE CLÈVES-DE ZUTPHEN
+  - `GHNZ-LXN` Adèle Almania van Gueldre
+  - `PMRK-JN3` Adèle de Gueldre
+- **riphath** — Gomer ben Japheth × Goyony Shem
+  - `PJF4-ML1` Riphath
+  - `PNVM-94N` Riphath Gomer
+- **togarmah** — Gomer ben Japheth × Goyony Shem
+  - `PJF4-HY5` Togarmah
+  - `PNVM-STD` Togarmah Gomer
+- **claudia** — Gordien Von Rom × Claudia Tisamesis Claudius Von Rom
+  - `P7SY-8LM` Claudia Attica
+  - `PMGJ-XTV` Claudia de Rome
+- **gossuin** — Gossuin I de Mons × Ermengardis
+  - `GN8T-XXP` Gossuin II de Mons
+  - `PFTS-821` gossuin II de Mons
+- **heinrich** — Gottfried Heinrichsson V von Bülow × Margarete von Strahlendorf
+  - `G15L-2H5` Heinrich Henneke XII von Bülow
+  - `GZNL-9YD` Heinrich Kolvenacke Von Bülow
+  - `LTQ6-453` Heinrich von Bülow
+- **von** — Gottfried I. von Ziegenhain × Kitorf von Reichenbach
+  - `K4NS-FVC` von Ziegenhain
+  - `KDMT-C61` von Ziegenhain
+- **gottfried** — Gottfried von Staufen × Agnes von Staufen
+  - `GNYB-CBW` Gottfried von Staufen
+  - `GRDH-8VV` Gottfried von Staufen
+- **godescalc** — Gottschalk Ier de Morialme × Alpaïs de Morialmés de Rumigny-Florennes
+  - `G8W1-Q7X` Godescalc De Morialme II
+  - `PSC5-7R5` Godescalc o Gottschalk II de Morialmés
+- **knut** — Gregers Birgersson  Bjälboätten oä Folkunge × Ingeborg Folkesdotter Lama
+  - `KNH6-TCD` Knut Gregersson
+  - `PCCJ-QXH` Knut Gregersson
+- **marete** — Gregorius Mortenssøn Gjedrem × Kari Ånensdatter Hegelstad
+  - `GPSH-5GP` Marete Gregoriusdatter Geitreim
+  - `LT9Z-3V1` Marete Gregoriusdatter Hegelstad
+- **ravn** — Gudbrand Bergtorson × Gudbrand Bergtorson
+  - `KFD7-R6P` Ravn Gudbrandson
+  - `MR8J-JXG` Ravn Gudbrandson
+- **bergtor** — Gudbrand Bergtorson × Gudbrand Bergtorson
+  - `KFD7-R65` Bergtor Gudbrandson
+  - `MR8J-JF9` Bergtor Gudbranson
+- **elisabeth** — Gudmund Lagesson Litle × Ingeborg Esbernsdatter Hvide
+  - `LD5D-YMZ` Elisabeth Pedersdatter Strangesen
+  - `PSNG-RL2` Elisabeth Pedersdatter Ulfeldt
+- **eudes** — Guermond DE PICQUIGNY Comte de Picquigny × Adele d'Ailly
+  - `G86F-CNR` Eudes II de Picquigny
+  - `GFP5-WST` Eudes Sosa de Picquigny
+- **ansculf** — Guermond DE PICQUIGNY Comte de Picquigny × Adele d'Ailly
+  - `9H86-GCY` Ansculf de Picquigny
+  - `GTNG-YL2` Ansculf de Piquigny
+- **alix** — Gui de Chappes × Pétronille de Bar-sur-Seine
+  - `G5DK-47W` Alix De Chappes
+  - `GH9N-4KS` Alix de Chappes
+- **guillaume** — Guillaume IV 'Fièrebrace or Fier-à-Bras'  duc d'Aquitaine et Comte de Poitou × Emma de Blois
+  - `GH7W-RCP` Guillaume  , V "le Grand", Duc d'Aquitaine et Comte de Poitiers
+  - `LH7S-18K` Guillaume d’Aquitaine , I le Chauve
+- **michael** — Guillaume Pierre Thierry × Jeanne Coquine
+  - `MK4L-QGK` Michael Thierry
+  - `MK4L-QKT` Michael Thierry
+- **jean** — Guillaume de Châtillon-en-Bazois × Elisabeth De CORBIGNY
+  - `G5K2-DVP` Jean Ier De CHATILLON-EN-BAZOIS
+  - `GL46-K79` Jean Ier de Châtillon-en-Bazois
+- **fraslin** — Guillaume de Malesmains × Jeanne de Combray
+  - `GFKZ-84L` Fraslin I de Malesmains
+  - `PM3Z-8VD` Fraslin Ier Frédéric de MALESMAINS
+- **sven** — Gunleiv Jonsen Maudal × Nina Sveinsdatter
+  - `G9LJ-6RV` Sven Gunleivsen
+  - `KZ6W-FV8` Sven Gunleivsen Maudal
+- **tørres** — Gunnar Gunnarsen Gøysa VI × Tørresdatter
+  - `G4M7-2PM` Tørres Gunnarsen Gøysa
+  - `G98X-DYD` Tørres Gunnarsen Gøysa
+- **gunnar** — Gunnar Gunnarsen Isse II × ?
+  - `KVL6-LXM` Gunnar Gunnarsen
+  - `MFDQ-W2X` Gunnar Gunnarsen Gøysa III
+- **toralde** — Gunnar Hjarandsen Hvite × Borghild Einridesdatter Eid
+  - `L61M-5YY` Toralde Gunnarsson
+  - `P4QF-BJG` Toralde Gunnarsson Hvite
+- **eindride** — Gunnar Hjarandsen Hvite × Borghild Einridesdatter Eid
+  - `G5CT-SRM` Eindride Gunnarsson Hvit
+  - `LRR3-Z5S` Eindride Gunnarsson Kvit Hvit
+- **astrid** — Gunnar Olsen Nordland × Tora Bjornsdatter Tveiten
+  - `KVG3-GGN` Astrid Gundersdatter Nordland
+  - `P3K9-58J` Astrid Gunnarsen
+- **thorald** — Gunnar Taraldsen Kane × Margarete Petersdatter Norheim
+  - `G9DF-1KV` Thorald Gunnarsen Kane
+  - `K2MN-SR3` Thorald Gunnarsson
+- **gustaf** — Gustaf Alfred Carlsson × Maja Gretha Pehrsdotter
+  - `GSRP-5CK` Gustaf Emil Frisk
+  - `K2PZ-L52` Gustaf Emile Carlsson
+- **anna** — Gustav Andersson × Hedda Gustava Gustafsdotter
+  - `GJ1S-X9Y` Anna Lovisa Gusatfsdotter
+  - `K2PZ-L5G` Anna Lovisa Gustafsdotter
+- **bengt** — Gustav Petersson Lejon × Hafrid Sigtryggsdotter Boberg
+  - `GTY2-183` Bengt Hafridsson Leijon
+  - `GYQX-8KQ` Bengt Hafridsson ätt
+- **sigrid** — Guttorm Ivarson Norheim Bolt × Gunhild Arnesdatter Bolt
+  - `L4BQ-2MW` Sigrid Guttormsdatter
+  - `L8TV-PY4` Sigrid Guttormsdatter Norheim
+  - `PW36-B69` Sigrid Guttormsdotter Tosnes
+- **simone** — Guy de Chastellux × Laure de Bazoches
+  - `KLLW-4Y1` Simone DeChastellux
+  - `L5P2-9JR` Simone de Chastellus
+- **tudwal** — Gwrfawr Morfawr ap Gadeon × Ivondia Ivor
+  - `GLDN-GJ4` Tudwal ap Gwrfawr or Morfawr
+  - `P78P-GRF` Tudwal ap Morfawr
+- **cadeyrn** — Gwrtheryn ap Rydeyrn × Gwrtheryn ap Rydeyrn
+  - `G27P-XRX` Cadeyrn ap Gwrtheyrn
+  - `PZRV-BGQ` Cadeyrn ap Gwrtheyrn
+- **gwraldeg** — Gwrthryw ap Marchudd × Queen Gwrthryw AP Marchudd
+  - `KLFZ-L61` Gwraldeg  de Garthmadrun
+  - `PX5T-LLC` Gwraldeg Ap Garthmadrun
+- **blanche** — Gérard de Bournonville × Elemburge d’Esclis dame de Seclin
+  - `GDBL-R24` Blanche De Bournonville
+  - `KLXB-KKN` Blanche de Tingry
+- **arnoul** — Gérard de Bournonville × Elemburge d’Esclis dame de Seclin
+  - `GL7J-XRT` Arnoul de Bournonville
+  - `PSS2-TWY` Arnoul de Bournonville
+- **enguerrand** — Gérard de Bournonville × Elemburge d’Esclis dame de Seclin
+  - `GL7J-86V` Enguerrand de Bournonville
+  - `GL7J-XR5` Enguerrand de Bournonville
+- **blanche** — Gérard de Fouvent II × Gertrude de Lavoncourt
+  - `94BJ-N3J` Blanche Bertrada De Fouvent
+  - `P743-Q62` Blanche de Fouvent
+- **dalila** — HAMMOUDA BEN AHMED × MABROUKA HADOUCHI
+  - `L14J-2XP` DALILA GABTENI
+  - `L14V-6LG` DALILA GABTENI
+- **habib** — HAMMOUDA BEN AHMED × MABROUKA HADOUCHI
+  - `L14V-SVP` HABIB BEN AHMED
+  - `L14V-X7H` HABIB BEN AHMED
+- **per** — Haavel Ivarsen × Åse Olsdatter Nedrejorde
+  - `KH4F-V9D` Per Haavelsen
+  - `M3JP-1GF` Per Havardson
+- **torstein** — Haavel Ivarsen × Åse Olsdatter Nedrejorde
+  - `KH7B-4KX` Torstein Haavelsen
+  - `M3JP-1P9` Torstein Havardson
+- **hrothgar** — Halfdan Frodasson × Sigris Aunsdotter
+  - `KN3F-J15` Hrothgar Halfdansson II of Denmark
+  - `M1JK-JJ4` Hrothgar Halfdansson Scylding King of Roskilde, Denmark
+- **harald** — Halfdan Gudrodsson Black Agdir × Ragnhild Sigurdsdatter
+  - `P616-2T8` Harald I Halfdansson
+  - `P61X-6ZX` Harald I Halfdansson Fairhair Vestfold
+  - `P61X-L4M` Harald I Halvdanssoen Norwary
+- **jon** — Hallkjell Jonsen Huk × Sigrid Åsulvsdatter
+  - `GLDW-QL4` Jon Halkjellson Huk
+  - `GY3G-QBS` Jon Hallkjellsen Smor
+- **karin** — Halvar Mattsson Rogenaes × Kerstin Anna Olofsdotter
+  - `PC7R-BWP` Karin Halvarsdotter
+  - `PSJY-8Z4` Karin Halvarsdotter
+- **siri** — Halvard Mauritsen Austrumdal × Joren Tollefsdatter Lunde
+  - `2MGY-SLQ` Siri Hadvarsdatter Austrumdal
+  - `MCDD-HLM` Siri Halvorsdatter Austrumdal
+- **helge** — Halvard Taraldsen Risa × Joren Helgesdatter Risa
+  - `KHDD-NRG` Helge Halvardsen
+  - `MFJ6-V1K` Helge Halvardsen
+- **simon** — Halvard Taraldsen Risa × Joren Helgesdatter Risa
+  - `MFJN-2KJ` Simon Halvardsen
+  - `MPRK-XBR` Simon Halvardson
+- **hans** — Halvard Taraldsen Risa × Joren Helgesdatter Risa
+  - `KHYJ-GBN` Hans Halvardsen
+  - `MFJJ-WT4` Hans Halvardsen
+  - `MPRK-X1F` Hans Halvardson
+- **guri** — Halvard Taraldsen Risa × Joren Helgesdatter Risa
+  - `KHN8-19L` Guri Halvardsdatter
+  - `MFJF-QKP` Guri Halvardsen
+- **sigurd** — Halvard Toraldsen × Margaretha Selvik
+  - `GX9Y-4WG` Sigurd Halvardsen
+  - `LHV2-RXL` Sigurd Halvardsson
+- **arne** — Halvor Arneson Golberg × Guri Steinarsdatter Kjednbal
+  - `G4HK-QBX` Arne Halvorsen
+  - `L4QV-RP1` Arne Halvorsen Golberg
+  - `PCYV-3GG` Arne Havlorsen
+- **birgit** — Halvor Olavsen × Margit Aslesdatter
+  - `LY6B-962` Birgit Halvorsdatter d.e.
+  - `LZF2-QQR` Birgit Halvorsdatter d.y.
+- **anne** — Halvor Olavsen × Margit Aslesdatter
+  - `L1VQ-22N` Anne Halvorsdatter d.e.
+  - `LHGB-Z3B` Anne Halvorsdatter d.y.
+- **haimon** — Hamon de Château-du-Loir III, Seigneur de Château-du-Loir × Hildegarde de Creil Lady of Bellême
+  - `G41C-WNG` Haimon Seigneur du Château du Loir IV
+  - `PMCD-S4J` Haimon de Dinan
+- **camydus** — Hananeel Ben Hananiah HA-KOHEN × Dama Ananias
+  - `P3S3-3TZ` Camydus
+  - `P3S3-7FL` Camydus ben Hanameel
+  - `P3S3-CZX` Camydus ben Hanameel
+  - `P3S3-HGB` Camydus ben Hanameel
+  - `P3S3-RK7` Camydus ben Hanameel
+  - `P4D2-MH5` Camydus ben Hanameel
+- **nicola** — Hanna Malouf × Hanna Malouf
+  - `GSWH-GRQ` Nicola Malouf
+  - `MQ5S-BG8` Nicola Malouf
+- **hansdatter** — Hans Martinsen Aga × Gudrun Ormsdatter Lydvo
+  - `GCS6-VVT` Hansdatter
+  - `L4KK-SLF` Hansdatter Aga
+  - `PHH3-35P` Hansdatter Aga
+- **henning** — Hans von Pogwisch til Farve × Agathe von Rantzau
+  - `GNHN-YCK` Henning Pogwisch
+  - `K6S9-QX9` Henning von Pogwisch
+- **otto** — Hans von Pogwisch til Farve × Agathe von Rantzau
+  - `9ZZC-KLL` Otto von Pogwisch
+  - `MHGV-WZ7` Otto von Pogwisch
+- **olof** — Harald Soop × ?
+  - `KNMT-DPM` Olof Haraldsson Soop
+  - `LK54-6Y3` Olof Haraldsson Soop
+- **miss** — Haran ben Terah × Emtelai Of Agade
+  - `9CXW-TH7` Miss Adinah
+  - `LFJ9-J88` Miss Adinah
+- **conrad** — Hartwich Wulff-Pogwish × Sophie Von Moisling
+  - `9ZZC-2YP` Conrad Wulf
+  - `L1X4-DN4` Conrad Wulff
+- **hattush** — Hashubah ben Meshullam × Hashubah
+  - `G7S9-BHG` Hattush
+  - `PJ38-F93` Hattush ben Hashubah
+- **manavaz** — Hayk Nahapet Ben Togarmah × . D'ISIN D'OUROUK-DE KISH
+  - `GLRQ-LN9` Manavaz ben Hayk
+  - `PSF6-TFW` Manavaz hijo de Hayk
+- **heinrich** — Heinrich Henneke XII von Bülow × Margrethe von Rantzau
+  - `GTHP-D8Y` Heinrich von BULOW
+  - `L8VD-VS6` Heinrich von Bulow
+  - `MVXS-5Z3` Heinrich von Bülow
+- **katharina** — Heinrich Henneke XII von Bülow × Margrethe von Rantzau
+  - `GT4F-QBL` Katharina Heinrichsdatter von Bülow
+  - `L8YT-GXH` Katharina von Bülow
+- **henneke** — Heinrich Henneke XII von Bülow × Margrethe von Rantzau
+  - `G3QW-QXY` Henneke XVI von Bülow, auf Prensberg
+  - `GT4F-3T4` Henneke von Bülow
+- **hans** — Heinrich Henneke XII von Bülow × Margrethe von Rantzau
+  - `GTH7-PPG` Hans Hartwig von Bülow
+  - `LHR1-1F7` Hans von Bülow
+- **conrad** — Heinrich Stromer von Reichenbach × Anna von Dornberg
+  - `GKXH-NB9` Conrad Stromer von Reichenbach II.
+  - `K8LF-QMY` Conrad von Waldstromer I
+- **margaretha** — Heinrich von Reichenbach II × Margaretha Geusmid
+  - `KZ3J-97F` Margaretha Stromer von Reichenbach
+  - `L87K-HJX` Margaretha Stromer von Reichenbach
+- **peter** — Heinrich von Reichenbach II × Margaretha Geusmid
+  - `GJPK-S4L` Peter Stromer
+  - `GZKF-BZH` Peter Stromer von Reichenbach I
+- **conrad** — Heinrich von Reichenbach II × Margaretha Geusmid
+  - `L87K-C7P` Conrad Stromer von Reichenbach
+  - `L87K-H34` Conrad Stromer von Reichenbach
+- **gerhauss** — Heinrich von Reichenbach II × Margaretha Geusmid
+  - `GZKP-VVW` Gerhauss Stromer von Reichenbach
+  - `L87K-4RF` Gerhauß Stromer von Reichenbach
+- **ragnhild** — Helge Guttormsen × Ingrid Monsdatter
+  - `LVZL-NCH` Ragnhild Helgesdatter
+  - `PWVL-ZLS` Ragnhild Helgesdatter
+- **joseph** — Heli ben Matthat × Eucharia bat Akara
+  - `GTK1-VR8` Joseph
+  - `KJ5F-HG3` Joseph Ben Hali
+  - `LKP2-29X` Joseph ben Heli of Nazareth
+  - `M15K-71M` Joseph the Carpenter of Nazareth
+- **joseph** — Heli ben Matthat × Eucharia bat Akara
+  - `GTK1-VR8` Joseph
+  - `LKP2-29X` Joseph ben Jacob of Nazareth
+- **hendrik** — Hendrik van Bierbeek × Ermentrude de Vierville
+  - `GBNS-3Q1` Hendrik II. van Bierbeek
+  - `PWS5-ZW1` Hendrik van Brunesheim, heer van Breda
+- **catharine** — Henneke Nicolausen Limbek × Ida Wulf von Pogwisch
+  - `GTHP-PY9` Catharine Clausdatter von Ahlefeldt
+  - `KHVT-652` Catharine Limbek
+- **rikemor** — Henning Tidicke Stimmerbo Tidickesson × Cecilia Andersdotter Bruse
+  - `GGX2-5R4` Rikemor Henningsdotter
+  - `PQY6-TDW` Rikemor Henningsdotter
+- **agnes** — Henry de Beaumont Seigneur de NewBurgh, 1st Earl of Warwick × Marguerite de Perche
+  - `L1Z8-388` Agnes de Beaumont
+  - `PF25-W6G` Agnes de Beaumont
+- **henry** — Henry de Beaumont Seigneur de NewBurgh, 1st Earl of Warwick × Marguerite de Perche
+  - `9C6S-MBM` Henry de Neubourg
+  - `PFKH-L5G` Henry de Newburgh
+- **geoffrey** — Henry de Beaumont Seigneur de NewBurgh, 1st Earl of Warwick × Marguerite de Perche
+  - `G1MB-YBV` Geoffrey de Beaumont
+  - `PFKC-669` Geoffrey de Neubourg
+- **rotrou** — Henry de Beaumont Seigneur de NewBurgh, 1st Earl of Warwick × Marguerite de Perche
+  - `GM4J-3BT` Rotrou de Beaumont archevêque de Rouen
+  - `MFTD-VNW` Rotrou or Rothrud
+- **gróa** — Herfinnur Þorgilsson × Halla Hedinsdotter
+  - `GY3G-5YB` Gróa Herfinnsdóttir
+  - `PCPX-2SG` Gróa Herfinnsdóttir
+- **hendrik** — Herman II van Cuijk × Ida von Batenburg
+  - `GL19-BKD` Hendrik II van Cuijck
+  - `P83W-BM7` Hendrik II van Cuijk
+  - `PZH2-YCN` Hendrik Ii Hermansz. van Cuijk, van Malsen
+- **hermann** — Hermann Herzog von Schwaben × Gerberge de Bourgogne Ducissa et Comitissa consortis
+  - `GHX8-LSG` Hermann II. von Werl
+  - `GJD4-KVX` Hermann III von Schwaben
+- **aristobulus** — Herod ben Antipater × Mariamne I bat Alexander
+  - `L2ZC-3D6` Aristobulus  de Judea
+  - `L66C-8T9` Aristobulus  de Judea
+  - `LNJ6-KX7` Aristobulus I ben Herod
+  - `LNJ6-R3T` Aristobulus IV  de Judéia
+  - `LZBC-DPJ` Aristobulus IV ben Herod
+  - `LZBC-ZKJ` Aristobulus de Judéia
+- **cypros** — Herod ben Antipater × Mariamne I bat Alexander
+  - `GQBB-P29` Cypros II bat Herod
+  - `P7KC-1Z8` Cypros of the Nabateans
+- **antonius** — Hilarius Afranius Hannibalianus de Roma de Galatie × Eutropia Augusta de Galatie de Roma
+  - `GVPN-DD8` Antonius Afranius MARCELLINUS
+  - `PSWF-CYS` Antonius Marcellinus de Rome
+- **theodora** — Hilarius Afranius Hannibalianus de Roma de Galatie × Eutropia Augusta de Galatie de Roma
+  - `LRX8-FCD` Theodora da Ásia Di Roma
+  - `PSWN-ZJW` Theodora de Rome
+- **gerbert** — Hilduin II van Ponthieu van Montreuil × ?
+  - `PFDS-ZNS` Gerbert Ou Gerbin DE DOMART
+  - `PQK5-7VG` Gerbert van Domart-Ponthieu
+- **azariah** — Hilkiah ben Shallum × Jasha bint Yoshua
+  - `93TM-4K1` Azariah IV
+  - `93TM-4LH` Azariah IV ben Hilkiah
+- **azariah** — Hilkiah the Levite Ben Shallum 29th High Priest × ?
+  - `93TM-4K1` Azariah IV ben Hilkiah
+  - `P6TW-GHX` Azariah V the Levite Ben Helcias 30th High Priest
+- **tewdwr** — Hoel Mawr ap Budic II de Bretagne × Alma Pompea verch Riatham
+  - `GVBC-2ZN` Tewdwr ap Hoel
+  - `LRC6-1WS` Tewdwr ap Hoël
+- **st** — Hoel Mawr ap Budic II de Bretagne × Alma Pompea verch Riatham
+  - `PN95-BZR` St. Arthfael . ap Hoel
+  - `PN95-FRD` St. Derval Gadarn "The Mighty" ap Hoel
+  - `PN95-N6F` St. Dwyaraw Fychan ap Hoel
+  - `PN95-NZW` St. Llynor . ap Hoel
+- **vilgerd** — Horda Kåre Aslaksson Herse av Hordaland, Norge × Torleifsdatter
+  - `G1M3-FSD` Vilgerd Horda-Kåresdotter
+  - `GFHN-KPS` Vilgerd Kåresdotter
+- **ketil** — Horda Kåre Aslaksson Herse av Hordaland, Norge × Torleifsdatter
+  - `G1M3-778` Ketil Horda-Kåresson
+  - `GFC3-8Z4` Ketil Kåresson
+- **shapur** — Hormizd II  8th King of Kings Of The Sasanian Empire × Ifra-Hormazd DE SEISTAN (KABOUL)
+  - `G1RH-FQ8` Shapur II The Great
+  - `KLVF-CVD` Shapur Sakanshah
+- **rollo** — Hrolf "le Viking" Thurstan De Bricquebec × Hroif Thurstan de Bricquibec
+  - `L2V2-KC2` Rollo Brico de Perci Governor Of South Normandy
+  - `PZPF-M4W` Rollo Rolloson
+- **guillaume** — Hrolf "le Viking" Thurstan De Bricquebec × Hroif Thurstan de Bricquibec
+  - `G7QJ-SMY` Guillaume Leblanc Thurstan du Bec
+  - `PH7Z-XRJ` Guillaume Turstain Le Blanc de Bec
+  - `PWWV-1M5` Guillaume Turstain du Bec Seigneur du Bec
+- **mar** — Hrútur Herjólfsson × Hallveig Þógrímsson
+  - `K2HM-GMZ` Mar Hrutsson
+  - `MLRB-QVS` Mar Hrutsson
+- **walter** — Hughes De Pierrefitte de Reynel × Gertrude Oriouz
+  - `GW81-GS5` Walter Reynell
+  - `P4ZC-YMG` Walter Reynell
+- **marie** — Hugo D'AUXY × Maria D'AVESNES
+  - `G3BT-C45` Marie Elisabeth d'Auxy de Flavy
+  - `PM8F-6FR` Marie d'Auxy
+- **gerhard** — Hugo von Nordgau VI, Graf im Nordgau × Heilwig von Dagsburg - Egisheim
+  - `GJND-GTY` Gerhard III van Egisheim*
+  - `PFD3-TC1` Gerhard von Egisheim I
+- **hugo** — Hugo von Nordgau VI, Graf im Nordgau × Heilwig von Dagsburg - Egisheim
+  - `P61D-KW8` Hugo VII V Dagsburg
+  - `P7QW-8PF` Hugo VON DAGSBURG VII
+- **gertrud** — Hugo von Nordgau VI, Graf im Nordgau × Heilwig von Dagsburg - Egisheim
+  - `L8MB-CBH` Gertrud Countess Nordgau
+  - `P616-QJM` Gertrud von Egisheim
+- **simon** — Hugues II d'Oisy × Ade de Rumigny
+  - `G77W-8ZR` Simon de Cambrai D'oisy
+  - `P6KQ-QR8` Simon de Cambrai D'oisy
+- **enguerrand** — Hugues II de Ponthieu × Berthe d'Aumale
+  - `GJ15-2NP` Enguerrand II de Ponthieu comte de Montreuil
+  - `L51W-BBH` Enguerrand de Valoignes Count of Ponthieu
+- **gosselin** — Hugues de Bassigny II × Gertrude de Lassois
+  - `G3QJ-C31` Gosselin III DE BASSIGNY DE LASSOIS
+  - `L6Y4-PLS` Gosselin de Bassingy II
+- **robert** — Hugues de Roucy I Cholet × Richilde de Souabe Von HOHENSTAUFEN
+  - `GFWG-K29` Robert De MONTDIDIER
+  - `GTMK-BV8` Robert Guiscard de Roucy
+- **nathan** — Huna Li Ben Nathan haDavid × bat Abba Arikha ha David
+  - `GYRQ-62D` Nathan David I
+  - `PQVW-Y85` Nathan l ben Huna hadavid
+- **melus** — Huz ben Nahor × Huz
+  - `9QQF-LDF` Melus
+  - `L27V-N4P` Melus ben Uz
+- **árpádházi** — I. Magnus Géza Árpád-házi Magyarország királya × Sophia van Loon
+  - `P8MW-V4S` Árpádházi
+  - `PF9Y-C39` Árpádházi
+- **aethelric** — IDA of BERNICIA × BEARNACH  of BERNICIA
+  - `9HPW-6P6` AEthelric of Bernicia Idason, King of Bernicia
+  - `PHFF-LCK` Aethelric Of Bernicia
+- **mwanana** — ILUNGA KABALE × ?
+  - `GZPZ-H7K` MWANANA LUKELENGE
+  - `GZPZ-K24` MWANANA MUKAYA
+  - `GZPZ-K2J` MWANANA NKEBA
+- **muhammad** — Ibrahim Riza Javhoriy ibn Musa al-Kazim × ?
+  - `P61M-BNS` Muhammad
+  - `P62N-5F6` Muhammad al-Akhir
+- **musa** — Ibrahim Riza Javhoriy ibn Musa al-Kazim × ?
+  - `P619-94Z` Musa
+  - `PX74-8WP` Musa al-Thani
+  - `PXMG-JPR` Musa al-Thani
+- **anders** — Ingebret Byrkja × ....datter
+  - `LCMP-SVT` Anders Ingebretsen
+  - `M949-K1X` Anders Ingebretsen Byrkja
+- **ingebretson** — Ingebret Persen Persen Underberge × Marita Torsteinsdatter
+  - `KL8C-2PR` Ingebretson U- Berge
+  - `KL8C-2VG` Ingebretson U- Berge
+- **ingebrets** — Ingebret Persen Persen Underberge × Marita Torsteinsdatter
+  - `KL8C-2RB` Ingebrets.... Berge
+  - `KL8C-2YM` Ingebrets.... Berge
+- **asi** — Ingjald Hroaldsson × Ingjald Hroaldsson
+  - `L718-HT5` Asi Ingjaldsson
+  - `MHGQ-1GP` Asi Ingjaldsson "Hersir"
+- **nebajoth** — Ishmael ben Abraham by Hagar × Aisha
+  - `PJLC-WL8` Nebajoth
+  - `PJZV-BCM` Nebajoth Ishmael
+- **hept** — Ishtar ibn Ha'am × Nubia bint Ha’am
+  - `LK5Q-YW9` Hept Ishtar
+  - `LL9C-YG9` Hept bint Ishtar
+- **missing** — Isma'il ibn Ibrāhīm 8th Prophet of Islam × Ri'lah bint Mudad ibn 'Amr al-Jurhumi
+  - `LDMX-D4W` Missing link to Ismāʿīl
+  - `LKYP-66Y` missing link to the Nabataeans
+- **tola** — Issachar ben Jacob × Hezaqua
+  - `LJYV-M7Z` Tola
+  - `P4KV-NZG` Tola ben Issachar
+- **baudouin** — Ithier de Vitry × Béatrice de Namur
+  - `GBJ5-42C` Baudouin de Rethel
+  - `L41J-L3B` Baudouin de Rethel
+- **anna** — Ivar Dall × Herborg Torbjørnsdatter til Valen
+  - `LZVT-YJ6` Anna Ivarsdatter Dall
+  - `P6K6-F2X` Anna Ivarsdatter Dall Til Valen Andersen Semelinge
+- **guttorm** — Ivar Guttormsson Norheim × Gyda Guttormsdotter Tofte
+  - `G2M8-GWX` Guttorm Ivarsen Norheim
+  - `GX8T-8LF` Guttorm Ivarson Norheim Bolt
+- **tolleiv** — Ivar Svensen Maudal × Guri Tolleivsdatter Espeland
+  - `MF8F-6R9` Tolleiv Ivarsen
+  - `MF8F-6YL` Tolleiv Ivarsen
+- **helga** — Ivar Svensen Maudal × Guri Tolleivsdatter Espeland
+  - `MFLF-GZR` Helga Ivarsen
+  - `MFZ3-V6F` Helga Iversdatter
+- **orm** — Ivar Vikingson Skjelde × Ingegerd Ormsdatter
+  - `G2RD-LSS` Orm Ivarsen Sandven
+  - `PF8Q-B6N` Orm Ivarson Lydvo
+- **joarib** — Jachin ben Sarias ha-Kohen × Desconhecida
+  - `G2RC-DF4` Joarib HaCohen (Levi Tribe)
+  - `LR8S-WY5` Joarib ben Jachin ha-Kohen
+- **judah** — Jacob × Leah bat Laban
+  - `94RX-2BV` Judah
+  - `9CF4-4QQ` Judah  ben Jacob
+  - `LCDQ-BBM` Judah Ben Jacob
+- **levi** — Jacob × Leah bat Laban
+  - `9HY3-343` Levi
+  - `9HY3-97F` Levi "Confirmer of their friendship" Ben Israel
+  - `9HY3-DQH` Levi Ben Jacob
+  - `9HYS-XJF` Levi bin Yaacov
+- **issachar** — Jacob 'Israel' ben Isaac × Leah bat Laban
+  - `93BT-QL4` Issachar ben Jacob
+  - `9QJG-HZX` Issachar ben Jacob
+- **judah** — Jacob 'Israel' ben Isaac × Leah bat Laban
+  - `94RX-2BV` Judah  ben Jacob
+  - `9CF4-4QQ` Judah Ben Jacob
+- **levi** — Jacob 'Israel' ben Isaac × Leah bat Laban
+  - `9CNZ-43P` Levi "Confirmer of their friendship" Ben Israel
+  - `9HY3-343` Levi Ben Jacob
+  - `9HY3-97F` Levi Ben Jacob
+  - `9HYS-XJF` Levi bin Yaacov
+- **zebulon** — Jacob 'Israel' ben Isaac × Leah bat Laban
+  - `9HY3-JDM` Zebulon ben Jacob
+  - `LF75-B1R` Zebulon bin Yaacov
+- **anders** — Jacob Andersson Bure × Kälug Olofsdotter Grubbe
+  - `KLLN-NSD` Anders Jakobsson Bure
+  - `P6KV-Z26` Anders Jakobsson Bure
+  - `PHZQ-MZ8` Anders Jakobsson Jakobsson Bure
+- **karin** — Jacob Andersson Bure × Kälug Olofsdotter Grubbe
+  - `G2RG-QPT` Karin Jacobsdotter
+  - `GG8G-7GP` Karin Jacobsdotter Bure
+  - `PH6L-23N` Karin Jakobsdotter
+- **maria** — Jacob Andersson Bure × Kälug Olofsdotter Grubbe
+  - `L272-GKH` Maria Jacobsdotter
+  - `LZZ2-FHP` Maria Jacobsdotter Bure
+- **elin** — Jacob Andersson Bure × Kälug Olofsdotter Grubbe
+  - `GFL2-MBZ` Elin Jakobsdotter Bure
+  - `LYCP-7WY` Elin Jakobsdotter Bure
+- **joseph** — Jacob Panthera ben Matthan × Cleopatra of Jerusalem
+  - `9CXZ-37B` Joseph ben Jacob
+  - `LKP2-29X` Joseph ben Jacob of Nazareth
+- **jacob** — Jacob van Mierlaer IV × Beatrix van Beeck
+  - `LYVK-7F2` Jacob V Av Mierlaer
+  - `P48T-75K` Jacob van Mierlaer V
+- **elisabeth** — Jacob van Mirlaer II. × Alveradis van Cuijk
+  - `LCR4-Q22` Elisabeth Jacobs van Mirlaer
+  - `P632-4RJ` Elisabeth Jacobsdr van Mierlaer
+- **unknown** — Jair × ?
+  - `P4NR-2B7` Unknown Son
+  - `P4NR-4P7` Unknown Son
+  - `P4NR-6WM` Unknown Son
+  - `P4NR-8JV` Unknown Son
+  - `P4NR-J95` Unknown Son
+  - `P4NR-Q1R` Unknown Son
+  - `P4NR-QBC` Unknown Son
+  - `P4NR-RC2` Unknown Son
+  - `P4NR-RYD` Unknown Son
+  - `P4NR-VGY` Unknown Son
+  - `P4NR-Z6K` Unknown Son
+  - `P4NR-Z6Z` Unknown Son
+  - `P4NT-614` Unknown Son
+  - `P4NT-66G` Unknown Son
+  - `P4NT-7P9` Unknown Son
+  - `P4NT-CM1` Unknown Son
+  - `P4NT-JCH` Unknown Son
+  - `P4NT-JH3` Unknown Son
+  - `P4NT-JR3` Unknown Son
+  - `P4NT-JR8` Unknown Son
+  - `P4NT-KFF` Unknown Son
+  - `P4NT-N7C` Unknown Son
+  - `P4NT-N7T` Unknown Son
+  - `P4NT-N7X` Unknown Son
+  - `P4NT-S1Y` Unknown Son
+  - `P4NT-VBN` Unknown Son
+  - `P4NT-VYC` Unknown Son
+  - `P4NT-WCY` Unknown Son
+  - `P4NT-WH1` Unknown Son
+  - `P4NT-WR7` Unknown Son
+- **ove** — Jakob Olufsen Lunge × Maren Myndel
+  - `G4WT-KRX` Ove Jacobsen Lunge Ridder og Rigsraad
+  - `K2TB-V6D` Ove Jacobsen Lunge til Nielstrup
+- **regitze** — Jakob Olufsen Lunge × Maren Myndel
+  - `L7GD-DC8` Regitze Jacobsdatter Lunge
+  - `LCT2-8MN` Regitze Jacobsen Lunge
+- **anders** — Jakob Olufsen Lunge × Maren Myndel
+  - `G3XF-PBL` Anders Jacobsen Lunge
+  - `GM9H-CN4` Anders Jacobsen Lunge til Skafterup
+- **oluf** — Jakob Olufsen Lunge × Maren Myndel
+  - `GW33-P78` Oluf JACOBSEN LUNGE
+  - `K2TJ-BVW` Oluf Jacobsen Lunge til Skjoldnæs
+  - `L7GD-DCD` Oluf Lunge
+  - `L7GD-DZW` Oluf Olufsen LUNGE
+- **mechteld** — Jan I van Cuijk × Jutta von Nassau
+  - `L6H7-CT8` Mechteld van Cuijck
+  - `LHBY-7DZ` Mechteld van Cuijk
+- **javan** — Japheth ben Noah 11th Patriarch × Adataneses bint Eliakim ibn Mutwashlack
+  - `LJYV-JZN` Javan Ben Japheth
+  - `PVMM-NQS` Javan ben Japheth
+- **elisha** — Javan ben Japheth × Bathsheba Shem
+  - `LJYV-JGP` Elisha Japheth
+  - `PJ8Z-GKH` Elisha ben Javan
+- **zaynab** — Javan ben Japheth × Bathsheba Shem
+  - `PF26-FL7` Zaynab Bint-Javan
+  - `PJ88-QRN` Zaynab Japheth
+- **tarshish** — Javan ben Japheth × Bathsheba Shem
+  - `GLV2-CQX` Tarshish Japheth
+  - `PJCB-T35` Tarshish ben Javan
+- **althaea** — Javan ben Japheth × Bathsheba Shem
+  - `PF26-F7H` Althaea Bint-Javan
+  - `PJ88-5W2` Althaea Japheth
+- **abilene** — Javan ben Japheth × Bathsheba Shem
+  - `PF2D-18C` Abilene Bint-Javan
+  - `PJ8Z-YVB` Abilene Japheth
+- **zenna** — Javan ben Japheth × Bathsheba Shem
+  - `PF26-4MP` Zenna Bint-Javan
+  - `PJ88-GJR` Zenna Japheth
+- **daphne** — Javan ben Japheth × Bathsheba Shem
+  - `PF26-69B` Daphne Bint-Javan
+  - `PJ88-PBN` Daphne Japheth
+- **jobatha** — Javan ben Japheth × Bathsheba Shem
+  - `PF26-MN3` Jobatha Bint-Javan
+  - `PJ88-WWJ` Jobatha Japheth
+- **kreta** — Javan ben Japheth × Bathsheba Shem
+  - `LT2D-9TF` Kreta De'Javan
+  - `PJD9-1T1` Kreta Javan
+- **dama** — Javan ben Japheth × Neginothi bint Arfakhsad
+  - `P311-68F` Dama ben Japheth
+  - `P311-MGT` Dama ben Japheth
+  - `P311-ZJM` Dama ben Japheth
+  - `P31B-V48` Dama ben Japheth
+- **dodanim** — Javan ben Japheth × Neginothi bint Arfakhsad
+  - `93N1-VBM` Dodanim
+  - `GHJV-W2D` Dodanim ben Javan
+- **walan** — Jawsham ibn Julhumah al-Jurhum × سلمى بنت الحارث بن مالك بن غنم اللخمية
+  - `GMN9-D5N` Walan IBN JAWSHAM Al Jurhum-Lakhmi
+  - `PXVP-2P7` Walan ibn Jawsham
+- **eudes** — Jean Eudes I de Châtillon-en-Bazois Seigneur de Châtillon-en-Bazois, de Vaux, de Rouy × Alix d'Amboise, Dame de Jaligny
+  - `GT8D-CF8` Eudes II de Chatillon-en-Bazois Señor de Chatillon en Bazois, de Glaine, de La Roche Millay,
+  - `LKKB-XP8` Eudes de Chatillon-en-Bazois II
+- **hugues** — Jean Eudes I de Châtillon-en-Bazois Seigneur de Châtillon-en-Bazois, de Vaux, de Rouy × Alix d'Amboise, Dame de Jaligny
+  - `GL6R-DG4` Hugues de Châtillon en Bazois
+  - `P6CV-1VH` Hugues de Châtillon-en-Bazois et de Jaligny I
+  - `PMRK-4Y6` Hugues un De Chatillon en Bazois
+- **marie** — Jean de Bordeaux de Auxerre de Montreal De Chastelus × Jacquette de Chastellux-Bourdeaux d'Autun
+  - `GRRP-25M` Marie de Beauvoir
+  - `L7GJ-Q15` Marie de Beauvoir de Casteloup
+- **huon** — Jehan Ier d'Ailly × Alix de Fontaine
+  - `G6RN-4Y7` Huon d'Ailly seigneur d’Ailly-Le-Haut-Clocher
+  - `PFZN-KC7` Huon van Ailly
+- **zimri** — Jehoadah ben Ahaz × MRS JEHOADAH BEN AHAZ
+  - `9H1R-T2S` Zimri
+  - `P468-PKX` Zimri ben Jehoadah
+- **jehosheba** — Jehoram ben Jehoshephat × Athaliah bat Omri
+  - `KFTT-T4C` Jehosheba  Hija de Joram no necesariamente de Atalía
+  - `PJNP-163` Jehosheba bat Jehoram
+- **jehoahaz** — Jehu ben Jehoshaphat × Jecoliah
+  - `LYS7-RCQ` Jehoahaz BEN JEHU, 11th King Of Israel
+  - `PNBP-DS7` Jehoahaz ben Jehu, 11th King of Israel
+- **christine** — Jens Gunnisen × Margrete Stigsdotter Galen
+  - `PH2V-ZDG` Christine Cecilie Saltensee Jensdatter
+  - `PQBV-Q6Q` Christine Jensdatter
+- **bent** — Jens Hemmingson Neeb × Jens Hemmingson Neeb
+  - `GD6Y-GMG` Bent Jensen Neb
+  - `KH6F-BT4` Bent Jensen Neeb
+- **inger** — Jens Jensen Kaas × Maren marine Jensdatter Løveblak
+  - `KC4L-FCG` Inger Jensdatter Kaas
+  - `KCDH-QLD` Inger Kaas
+  - `KZBM-HHN` Inger Kaas
+- **kirsten** — Jens Jørgensen × Kirsten Christensdatter Trane
+  - `LHJW-JT2` Kirsten Jensdatter
+  - `LM9N-3Y5` Kirsten Jensdatter Trane
+- **palle** — Jens Pallesen Juel × Karen Christiernsdatter Fasti
+  - `K4KX-3FF` Palle Ivarsen Juel
+  - `LRBD-6H9` Palle Jensen Juel
+- **marie** — Jens Pedersen Schjelderup × Susanne Leonardsdatter Mietens
+  - `GH3H-9NY` Marie Jensdatter Schielderup
+  - `KV2D-SLF` Marie Jensdtr. Schielderup
+- **jensdatter** — Jens Taralsen Lyse × Anna Eilevsdatter Lyse
+  - `G7FS-318` Jensdatter Lyse
+  - `KVGS-C8H` Jensdatter Lyse
+- **mahalath** — Jerimoth ben David × Abihail bat Eliab
+  - `L1BT-9BY` Mahalath
+  - `LYS7-G9H` Mahalath bat Jerimoth first wife of Rehoboam
+- **elkanah** — Jeroham ben Elihu × Jeroham
+  - `L7LP-6FS` Elkanah Ben Jeroham
+  - `PNLB-8ZK` Elkanah ben Jeroham
+- **axiomar** — Jeshua I Ben Joram 16th Co-High Priest × ?
+  - `LBP3-1ZQ` Axiomar Ben Jeshua 17th Co-High Priest
+  - `PJZQ-QFJ` Axiomar ben Jeschua
+- **ola** — Jesper Njellson Madland × Sikveland
+  - `GJL4-JV4` Ola Jespersen Sikveland d.e
+  - `KJPW-83J` Ola Jespersen Sikveland d.y
+- **berit** — Jesper Olsen Edland × Gyrid Knudsdatter Assheim
+  - `K2MB-GBP` Berit d. e. Jespersdotter Skorve
+  - `LWVQ-WFP` Berit d. y. Jespersdatter Skorve
+- **mary** — Joachim ben Matthat ha-David × Anne bat Yehoshua
+  - `9CX7-MX9` Mary
+  - `GT2M-31P` Mary bat Joachim
+  - `KJ5F-HG9` Mary bat St. Joachim 'of Clopas'
+  - `M15K-7BN` Mary of Nazareth
+- **mary** — Joachim ben Matthat ha-David × Anne bat Yehoshua
+  - `9CX7-MX9` Mary
+  - `GT2M-31P` Mary bat St. Joachim 'of Clopas'
+  - `KJ5F-HG9` Mary of Nazareth
+- **mette** — Joachim van Hardenberg × Margaretha Bertelsdatter Tinhuus Skinkel
+  - `G6HJ-SC8` Mette Joachimsdatter Hardenberg
+  - `G6HN-BFN` Mette Joachimsdatter Hardenberg
+- **johan** — Johan Arnoud I van Heusden × Aleidis von Arenberg-Morenhoven
+  - `PWS6-W3W` Johan III Van Drongelen Van Heusden
+  - `PWSX-CM5` Johan vanHeusden
+- **jon** — Johan Olofsson Utter × Margaretha Matsdotter
+  - `L6RL-QQ9` Jon Johansson
+  - `LRXQ-359` Jon Johansson Utter
+- **söderberg** — Johan Söderberg × Anna Johansdotter
+  - `G2TF-173` Söderberg
+  - `G2TF-2FC` Söderberg
+- **sophie** — Johan vanHeusden × Aleid Egidius van Alphen Cattendijke
+  - `MFXN-1VL` Sophie van Heusden
+  - `PWDW-SKT` Sophie van Heusden
+- **jan** — Johan vanHeusden × Aleid Egidius van Alphen Cattendijke
+  - `GJGT-B5H` Jan IV van Heusden
+  - `PWD4-79G` Jan van Heusden
+- **mattathias** — Johanan ben Simeon Hasmonean × Yohannan
+  - `GZMT-C65` Mattathias Maccabeus de Judéia
+  - `LZBC-DLG` Mattathias ben Johanan
+  - `LZBC-Z2H` Mattathias ben Johanan
+- **knut** — Johann Filipsson Sparre av Aspenäsätten × Ingeborg Svantepolksdotter
+  - `L8Y6-3PF` Knut Johnsson Bla
+  - `PS9Z-NDS` Knut Jonsson Aspenäsätten
+- **heinrich** — Johann I. von Sponheim × Adelheid von der Mark
+  - `9C7F-BXT` Heinrich I von Sponheim-Starkenburg
+  - `PFXS-D5S` Heinrich II von Sponheim
+- **johann** — Johann II von Saffenberg × Gertrud von Brunshorn
+  - `GHY2-L24` Johann III von Saffenberg
+  - `GX92-ZTN` Johann III. von Saffenberg, Graf von Neuenahr
+- **jutta** — Johann II von Saffenberg × Gertrud von Brunshorn
+  - `GB63-M9P` Jutta von Saffenberg
+  - `GX92-J8L` Jutta von Saffenberg
+- **gertrud** — Johann II von Saffenberg × Gertrud von Brunshorn
+  - `GCWR-SRZ` Gertrud SAFFENBERG
+  - `GX92-KFR` Gertrud von Saffenberg
+- **johannes** — Johannes Gundesen Grubbe × Margrethe Pedersdatter Eberstein
+  - `LH75-VJM` Johannes Grubbe
+  - `MNP1-1ZJ` Johannes Pedersen Grubbe
+- **timann** — Johannes Knudsen Håde × Giertrud Amundsdatter Brattrud
+  - `9J2P-RLV` Timann Johannesson Brattrud
+  - `KF95-VW9` Timann Johannesson Brattrud
+- **knut** — Johannes Knudsen Håde × Giertrud Amundsdatter Brattrud
+  - `9J2P-R2Y` Knut Johannesson Brattrud
+  - `9J2P-RL9` Knut Johannesson Brattrud
+- **inger** — Johannes Svaleson Gjedrem × Ingebor Siversdatter Fra Holmen
+  - `KZP1-3J2` Inger Johannesdatter Fra Gjedrem og Røysland
+  - `L83T-PTN` Inger Johannesdtr
+- **johannesdatter** — Johannes Torsen × Sigrid Høle
+  - `MPJB-P4N` Johannesdatter Finnøy
+  - `MPJB-P4T` Johannesdatter Finnøy
+- **tore** — Johannes Torsen Svihus × Torborg Rasmusdatter Gjesdal
+  - `LHKH-4V3` Tore Johannessen Svihus
+  - `MSJF-CCX` Tore Johannessen Svihus
+- **karen** — Johannes von Thienen × Anna von Lembeck
+  - `GTH4-K2R` Karen Johansdatter von Thienen
+  - `LTG7-VFR` Karen von Thienen
+- **augusta** — Johannus de Bours × Alix de Saint Pol de boulogne
+  - `G15L-V7Z` Augusta DE BOURS
+  - `L2TT-Z55` Augusta de Bours
+- **abimael** — Joktan Eber × ?
+  - `PJL4-K8C` Abimael
+  - `PJZ9-C3Q` Abimael Eber
+- **almodad** — Joktan Eber × ?
+  - `PJLH-4RT` Almodad
+  - `PJZ9-Z22` Almodad
+- **hadoram** — Joktan Eber × ?
+  - `PJL4-G3J` Hadoram
+  - `PJZ9-M4R` Hadoram
+- **havilah** — Joktan Eber × ?
+  - `PJL4-RTN` Havilah
+  - `PJZM-RDL` Havilah
+- **hazarmaveth** — Joktan Eber × ?
+  - `PJL4-1QK` Hazarmaveth
+  - `PJZ9-7W7` Hazarmaveth
+- **jerah** — Joktan Eber × ?
+  - `PJL4-VGP` Jerah
+  - `PJZ9-FM7` Jerah
+  - `PJZM-1W7` Jerah
+- **jobab** — Joktan Eber × ?
+  - `PJL4-2BV` Jobab
+  - `PJZM-VHL` Jobab
+- **obal** — Joktan Eber × ?
+  - `PJLH-ZKK` Obal
+  - `PJZ9-M5L` Obal - Ebal
+- **ophir** — Joktan Eber × ?
+  - `PJL4-5PD` Ophir
+  - `PJZ9-CVR` Ophir
+- **sheba** — Joktan Eber × ?
+  - `PJLH-DCK` Sheba
+  - `PJZ9-FML` Sheba
+- **sheleph** — Joktan Eber × ?
+  - `PJLH-QN5` Sheleph
+  - `PJZ9-SXD` Sheleph
+- **uzal** — Joktan Eber × ?
+  - `PJL4-FNW` Uzal
+  - `PJZM-5RR` Uzal
+- **abimael** — Joktan ben Eber × Yusha
+  - `G1XJ-7XW` Abimael ben Eber
+  - `GLQN-PBM` Abimael ben Joktan
+- **rasmus** — Jon Jonson Gimre × Berit Rasmusdatter Utsola
+  - `KJ5Z-CJH` Rasmus Jonson Gimra
+  - `KJ5Z-CNG` Rasmus Jonson Gimra
+  - `KJ5Z-CT8` Rasmus Jonson Gimra
+- **mårten** — Jon Mårtensson × Sara Nilsdotter
+  - `LC7C-SS5` Mårten Jonsson Furman
+  - `LTRX-5MZ` Mårten Jonsson Furman
+- **olof** — Jon Olofsson Bure × Lucia Andersdotter Bure
+  - `GHFV-6GB` Olof 'Gamle Olof' Jonsson Bure
+  - `GQLG-435` Olof Jonsson
+  - `LZPL-NGQ` Olof Jonsson
+- **cecilia** — Jon Olofsson Bure × Lucia Andersdotter Bure
+  - `G5MG-CYX` Cecilia Jonsdotter
+  - `GHFV-XTC` Cecilia Jonsdotter Bure
+- **karin** — Jon Olofsson Bure × Lucia Andersdotter Bure
+  - `GHFV-2R8` Karin Jonsdotter
+  - `GM2B-C7G` Karin Jonsdotter
+- **erlend** — Jon Ulvson × ?
+  - `LC5N-ZL9` Erlend Jonson
+  - `MR8J-G5Z` Erlend Jonson
+- **eric** — Jonas Jonsson × Anna Ersson
+  - `KC6M-268` Eric Jonsson
+  - `M7CR-Q2S` Eric Jonsson
+- **anders** — Jonas Jonsson × Anna Ersson
+  - `K694-VJC` Anders Jonsson
+  - `KDBN-62W` Anders Jonsson
+- **janna** — Joseph ben Mattathias ben Amos × Asboada bint Simon II
+  - `G6F6-ZC7` Janna ben Joseph
+  - `LZBX-QHN` Janna son of Joseph
+- **johanna** — Joseph ben Mattathias ben Amos × Asboada bint Simon II
+  - `GZ84-M88` Johanna Joseph
+  - `LZVD-N1T` Johanna bat Joseph
+- **anna** — Joseph ben Matthat of Arimathea × Anna bint Simon
+  - `L5DM-76N` Anna Genvissa Cartismuanda  of Wales
+  - `LZBZ-SW8` Anna I Enygeus bat Joseph of Arimathea
+- **anna** — Joseph of Arimathea × Anna Rachel bint Simon Eleazor ben Eliud ha David
+  - `LVS9-FNZ` Anna I Enygeus bat Joseph of Arimathea
+  - `LZBZ-SW8` Anna I Enygeus of Arimathea
+- **gauda** — Jugurtha,  7th King of Numidia × unnamed bat Bocchus I of Mauretania
+  - `G55Z-JCQ` Gauda
+  - `GFL3-P52` Gauda ben Mastanabal 8th King of Numidia
+- **julia** — Julio juliano × Julio Juliano
+  - `PSLW-7W7` Julia
+  - `PXXJ-792` Julia Juliano
+- **julia** — Julius Bassianus × ?
+  - `PJFT-P4V` Julia Domna
+  - `PJFY-CVT` Julia Maesa
+- **gaius** — Julius Caesar Governor of Asia III × Aurelia Cotta de Rome
+  - `L6BJ-ZDN` Gaius Julius Caesar
+  - `LV76-JS2` Gaius Julius Caesar IV
+- **flavius** — Julius Constantius × Galla Neuratius
+  - `9CXH-36X` Flavius Claudius Constantius Gallus
+  - `LYW6-457` Flavius Claudius Julianus
+- **peder** — Juris Stigsen Hvide × Margaretha Vognsdatter
+  - `G63G-ZD1` Peder Hvide Jurissen Jørgensen
+  - `GH14-KFP` Peder Jurissen
+  - `GW33-PWZ` Peder Jurissen Hvide
+  - `K2T8-7CR` Peder Jurissen Jorgensen Skovgaard
+- **jens** — Juris Stigsen Hvide × Margaretha Vognsdatter
+  - `GH14-JYG` Jens Hvide Jurissen
+  - `GSXQ-PZF` Jens Jurissen
+  - `GW3Q-3X8` Jens Jurissen Hvide
+  - `K2T8-7RL` Jens Jurissen Hvide
+- **niels** — Juris Stigsen Hvide × Margrethe Vognsdatter Galen
+  - `G5Z2-MF4` Niels Jurisen Stigsen
+  - `K2T8-Q1B` Niels Jurissen Hvide Galen
+- **jacob** — Jöns Andersson × Maria Nilsdotter
+  - `GM71-7JB` Jacob Jönsson
+  - `GM71-QG1` Jacob Jönsson
+- **inger** — Jørund Olavson × Jorund Olavsen
+  - `G4FD-D7P` Inger D. Y. Jørundsdtr Kvaale
+  - `KNJD-7J7` Inger d e Jørundsdtr Kvaale
+- **ilunga** — KILUPILE KANYAMAZOA × ?
+  - `GZPZ-JHZ` ILUNGA KIBINDA
+  - `GZTD-ZPV` ILUNGA WA LUHELU
+- **kai** — Kai Kavad b' Auzobo × Frana bat Notarga
+  - `L2HJ-H6L` Kai Apiveh b' Kavad
+  - `L2HJ-HGG` Kai Kavus ben Apiveh, Shah of Persia
+- **karlsdotter** — Karl Ingeborgasson Lejonbalk × Ulfhild Sigtryggsdotter Boberg
+  - `GTYG-KJF` Karlsdotter Leijonbalk
+  - `GTZG-FZM` Karlsdotter Lejonbalk
+- **kristina** — Karl VIII Knutsson av Sverige and Karl I av Norge Bonde × Birgitta Turesdotter Bielke
+  - `LRLM-1ZK` Kristina Eriksson Gyllenstierna
+  - `PCR4-QWN` Kristina Karlsdotter Bonde
+- **karlsdatter** — Karl i Konghelle × ?
+  - `P31J-5KS` Karlsdatter Konghelle
+  - `P31J-PX6` Karlsdatter Konghelle
+- **herdis** — Ketill Þorsteinsson × Álfheiður Þorleifsdóttir
+  - `GTGL-5JY` Herdis Ketilsdatter
+  - `L6WB-Q2B` Herdis Ketilsdottir
+- **kettilsdotter** — Kettil Ragvaldsson Puke × Ingrid Brudsdotter
+  - `KVGN-F7J` Kettilsdotter Puke
+  - `KVGN-FW6` Kettilsdotter Puke
+- **hemetre** — Khafre × Persenet
+  - `G792-T7H` Hemetre A
+  - `PH99-8HY` Hemetre bint Khafre
+- **yosef** — Khamma ben Nachum II, 5th Exilarch Huna I × Hobah Bat Rab
+  - `G17X-JNQ` Yosef bar Khamma
+  - `LY7S-TLZ` Yosef bar Khamma
+- **domnall** — King Eochaid Buide Eugene MacAedain I, King of Dal Riata, King of the Picts × Igneach mac Aedan
+  - `9CN3-CKZ` Domnall Brecc
+  - `P7BP-Z1D` Domnall Brecc mac Eochu Buide
+  - `P7DN-S7M` Domnall Brecc the Speckled of Argyll, King of Scotts
+  - `PFGB-LQ7` Domnall Donald the Freckled Brecc Welsh Dyfnwal Frych
+  - `PHV3-FBK` Domnall IV Brecc Mac Eochaidh King Of Dál Riata
+- **hervor** — King Helge Hjorvardsson Av Tune × Svava Eylimisdotter
+  - `GNR4-JC8` Hervor Helgesdatter Petty Queen of Uppsala, Sweden
+  - `PDRF-D15` Hervor Helgesdatter of Uppsala
+- **i** — Kiriath Jearim ibn Hur × ?
+  - `LKYD-25C` i Misraei
+  - `LKYD-2BF` i Putei
+  - `LKYD-2LT` i Sumatei
+- **ommund** — Kleng Helgesen Løland × datter
+  - `LWVM-HJG` Ommund Klengsen Løland
+  - `P78G-7JS` Ommund Klengson Bjerga
+- **rangdi** — Knud Endresen × Beret Steinarsdatter
+  - `2WXT-THV` Rangdi Knudsdatter
+  - `M5C9-PPV` Rangdi Knudsdr
+- **endre** — Knud Endresen × Beret Steinarsdatter
+  - `K8LT-RB2` Endre
+  - `MNC3-W8W` Endre Knudson
+- **birgit** — Knud Knudsen × Engebretsdatter
+  - `L11Y-PH6` Birgit Knudsdatter
+  - `L2HJ-Q61` Birgit Knudsdatter
+- **ole** — Knud Olsen × Kari Halvorsdatter
+  - `94Q2-7KP` Ole Knudsen
+  - `9S6Q-MD4` Ole Knudsen
+  - `KNX7-BYH` Ole Knudsen
+- **guri** — Knud Olsen × Kari Halvorsdatter
+  - `275V-75T` Guri Knudsdtr.
+  - `KN6R-D49` Guri Knudsdtr.
+- **halvor** — Knud Olsen × Kari Halvorsdatter
+  - `KH6P-3SN` Halvor Knudsen
+  - `KZWF-BKL` Halvor Knudsen
+- **knud** — Knud Olsen Storla × Giertrud Engebretsdatter
+  - `GBKH-GCH` Knud Knudsen
+  - `LV7F-R77` Knud Knudsen
+- **knutsen** — Knut Alvsen Helmikstøl II × Siri Tronsdatter Sønnmork
+  - `G4NH-DD4` Knutsen Helmikstøl
+  - `G4NH-N7T` Knutsen Helmikstøl
+  - `G4NH-Z58` Knutsen Helmikstøl
+- **cecilia** — Knut Birgersson × Sigrid Knutsdotter
+  - `GPJX-38T` Cecilia Knutsdatter
+  - `M3HT-YRK` Cecilia Knutsdotter
+- **bengt** — Knut Gregersson × Knut Gregersson
+  - `KCGZ-B1Q` Bengt Knutsson
+  - `LDP7-3S1` Bengt Knutsson
+- **filip** — Knut Jonsson Aspenäsätten × Katarina Bengtsdotter Folkungaätten
+  - `GPNZ-62J` Filip Knutsson
+  - `LTGG-SBH` Filip Knutsson  Aspenäsätten
+- **magnus** — Knut Jonsson Aspenäsätten × Katarina Bengtsdotter Folkungaätten
+  - `GBZ1-HXH` Magnus Knutsson  Aspenäsätten
+  - `KLLG-SKB` Magnus Knutsson Blå av Aspenäs
+- **ingeborg** — Knut Jonsson Aspenäsätten × Katarina Bengtsdotter Folkungaätten
+  - `LTGG-31F` Ingeborg Knutsdotter Aspenäsätten
+  - `PXM7-FR8` Ingeborg Knutsdotter Blå av Aspnäs
+- **lars** — Knut Knutsson Rikkinen × Kirstin Nilsdotter
+  - `GMXB-4SS` Lars Knutsson Rikkinen Nybyggare
+  - `P4J4-JHY` Lars Larsson
+- **ingeborg** — Knut Osmundsen Kommedal (born Molaug) × Ragnhild Olsdatter Bradland
+  - `GCJC-CC5` Ingeborg Knudsen
+  - `L2ZK-1R7` Ingeborg Knutsdatter Molaug
+- **osmund** — Knut Osmundsen Kommedal (born Molaug) × Ragnhild Olsdatter Bradland
+  - `L2Z2-M6T` Osmund Knutson Molaug
+  - `L2Z2-SZ6` Osmund Knutson Molaug
+- **ulf** — Knut Ulfsson Soop × Brita Pedersdotter Ulv
+  - `9KDY-MSP` Ulf Knutsson Soop
+  - `MWH7-VTJ` Ulf Knutsson Soop
+- **beatrix** — Konrad II. 'der Ältere',  Kaiser des Hl. Römischen Reichs Deutscher König × Gisela von Schwaben
+  - `GT3W-VKD` Beatrix
+  - `P6G8-7FX` Beatrix von Schwaben
+- **agatha** — Konstantinos VII Porfyrogennitos Vyzantinos Autokratoras × Helen Lekapene
+  - `G5PB-SHC` Agatha  of Byzantium
+  - `L1DV-8G2` Agatha Of Byzantine Empire
+- **theophano** — Konstantinos VII Porfyrogennitos Vyzantinos Autokratoras × Helen Lekapene
+  - `GPXR-27M` Theophano
+  - `PHS6-938` Theophano
+- **eli** — Kristen Jensson N. Espedal × Eli Guttormsdatter N. Espedal
+  - `27Y8-882` Eli Christensdatter
+  - `MFX4-1XG` Eli Cristensdatter
+- **likvid** — Kristiern Nilsson Vasa Scherembeke från Öland × Margareta Likvidsdotter
+  - `GTHW-95C` Likvid Kristiernsson
+  - `LRYQ-JWH` Likvid Kristiernsson
+- **vima** — Kujula Kadphises  I of The Kushans × Hellena of Bactrian Princess or Heiress
+  - `9CXH-LRM` Vima "Heraios" Kadphises
+  - `PMDZ-HTB` Vima Kadphises  II of The Kushans
+- **joar** — Kung Knut Eriksson × Cecilia Johansdotter
+  - `GPNZ-KRY` Joar Knutsson Bonde
+  - `PMM1-HSZ` Joar Sweden Eriksson
+- **amihud** — Laadan ben Tahan × Laadan
+  - `LB1M-S18` Amihud
+  - `LBB1-RN9` Amihud
+  - `LDT1-T7D` Amihud
+- **leah** — Laban ben Bethuel × Adinah bint Haran
+  - `L1SX-CR8` Leah bat Laban
+  - `LZGK-NJ9` Leah bat Laban
+- **adalbert** — Lambert I de Grandison × Lysiane de Montricher
+  - `GR39-7PJ` Adalbert II Lambert II
+  - `GRKV-1RR` Adalbert III de Grandson
+  - `MCV2-5PG` Adalbert of Grandson II
+- **lancelin** — Lancelin II de Ham × Colthilde de ROYE
+  - `G1JG-51V` Lancelin III de Ham
+  - `LJTG-WMZ` Lancelin Ier de Ham
+- **landry** — Landry de Maers × Hildesinde de Monceaux de Maers,
+  - `P659-V1M` Landry II de Beaugency
+  - `PW7C-J12` Landry de MONSEAU de MAERS
+- **barbro** — Lars Hansson × Kirstin Nilsdotter Arfvidsson By
+  - `GMNS-3NS` Barbro Larsdotter
+  - `PMNL-JXD` Barbro Larsdotter Finne
+- **elin** — Lars Hansson × Kirstin Nilsdotter Arfvidsson By
+  - `G8CX-XSL` Elin Larsdotter
+  - `L72F-CWP` Elin Larsdotter
+- **brita** — Lars Hansson × Kirstin Nilsdotter Arfvidsson By
+  - `LJKL-R9J` Brita Larsdotter
+  - `M55R-G8Z` Brita Larsdotter
+- **birgit** — Lars Hermundsen × Gunvor Knudsdatter
+  - `L2H4-Q74` Birgit Larsdatter
+  - `LTVF-8WD` Birgit Larsdtr
+  - `LTVF-C38` Birgit Larsdtr
+- **nils** — Lars Knutsson Rikkinen Nybyggare × Barbro Larsdotter Finne
+  - `G92H-D4S` Nils Larsson Rikkinen
+  - `PM6R-NLZ` Nils Larsson Rikkinen Finne
+- **malena** — Lars Larsen Torland × Ingrid Rasmusd Fuglestad
+  - `9QBL-WLN` Malena Lauritsd. TÅRLAND
+  - `LZJS-9KW` Malena Lauritsdatter
+- **guri** — Lars Ljødelson Hegelstad × Guri Svendsdatter Hegelstad
+  - `LHFM-17C` Guri Larsdatter
+  - `LVY6-M6N` Guri Larsdotter
+- **berge** — Lars Nilsen Raunes × Anna Osmundsdatter Stokka
+  - `MFK7-SFJ` Berge Larsen
+  - `MFK7-SN5` Berge Larsen Raunes
+- **helga** — Lars Nilsen Raunes × Anna Osmundsdatter Stokka
+  - `GXF1-5D8` Helga Larsdatter Raunes
+  - `MFKM-LSR` Helga Larsen
+- **malene** — Lars Nilsen Raunes × Anna Osmundsdatter Stokka
+  - `MF2S-BFL` Malene Larsdatter Raunes
+  - `MF2S-BJQ` Malene Larsen
+- **laurits** — Lars Njellson Madland × Malena Ljødesd Håland d.e
+  - `9H12-Q5R` Laurits Larsson
+  - `LWYJ-FLT` Laurits Larsson Helland
+- **eli** — Lars Njellson Madland × Malena Ljødesd Håland d.e
+  - `9H12-QRN` Eli Larsdatter
+  - `KP96-P6D` Eli Larsdatter Helland
+- **olav** — Lars Olavsen Håland × Ingeborg Jonesdatter Tøtland
+  - `GRXP-JYM` Olav Larsen Håland
+  - `LZJW-8L1` Olav Lauritsen Håland
+- **marta** — Lars Salamonsen Øksnevad × Joren Olsd. Mauland
+  - `9KGM-VCP` Marta Larsd Øksnevad d.e
+  - `LBJJ-2GX` Marta Larsd Øksnevad d.y
+- **tosten** — Lars Syversen × Margit Pedersdatter
+  - `K8RN-YTW` Tosten Larsen d.e.
+  - `L7LG-DLR` Tosten Larsen d.y.
+- **herborg** — Lars Torkellsen × Berit Tollaksdatter
+  - `2778-7F4` Herborg Lauritsdatter
+  - `K4KG-1R6` Herborg Lauritsdatter
+  - `MNFQ-8CQ` Herborg Lauritsdatter
+- **n** — Laurits Ellingsen Vestly × Maren Eriksd Torland
+  - `97ZL-16B` N. N. Larsdatter
+  - `97ZL-188` N. N. Larsson
+- **lars** — Laurits Knutsen Hogganvik × Borgilla Torgilsdatter Galtung
+  - `LZYC-9FF` Lars Lauritssen Hogganvik
+  - `MBRT-X55` Lars Oppsal
+- **zamur** — Leel des Huns × Leel des Huns
+  - `9CXC-SCV` Zamur Des Huns
+  - `P4R8-BRF` Zamur des Huns
+- **torbjørg** — Lendmann Åsulv Guttormsson × Ragnhild Skoftesdatter
+  - `G7CQ-PDG` Torbjørg Gyda Aasulvsdatter Tofte
+  - `L25F-SNJ` Torbjørg Lendmannsdottir Of Rein
+- **kohath** — Levi "Confirmer of their friendship" Ben Israel × Mechalia bat Aram
+  - `L5KH-J36` Kohath ben Levi
+  - `L5KH-VWC` Kohath ben Levi
+- **kohath** — Levi Ben Jacob × Mechalia bat Aram
+  - `L5KH-FXZ` Kohath ben Levi
+  - `L5KH-J36` Kohath ben Levi
+  - `L5KH-VWC` Kohath ben Levi
+- **merari** — Levi Ben Jacob × Mechalia bat Aram
+  - `9HG1-CPR` Merari
+  - `P48Q-HMM` Merari ben Levi
+- **matthat** — Levi ben Melchi × Levi
+  - `L286-ZKL` Matthat  ben Levi
+  - `LD84-7MG` Matthat ben Levi
+- **gladys** — Lleiffer Mawr ap Coel I King of The Britons × Gladys The Elder ferch Eurgen
+  - `L6MR-6SZ` Gladys The Younger verch Lleuver Mawr
+  - `LX3H-G2V` Gladys ferch Llewfer the Younger
+- **bran** — Llyr Lleddiarth ap Baran of Britain × Llweriadd Penarddun ferch Beli Queen of Siluria
+  - `LLM5-M1N` Bran Fendigaid "The Blessed" ap Llyr Lleddiarth of Catuvellauni
+  - `M1H3-BJ8` Bran Fendigaid ap Llyr Leddiarth
+- **bran** — Llyr Lleddiarth ap Llud of Britain × Pernardim verch Beli of Ireland
+  - `M1H3-BJ8` Bran  "The Blessed" of the Britons
+  - `MNKM-GP2` Bran Fendigaid "The Blessed" ap Llyr Lleddiarth of Catuvellauni
+- **isabelle** — Louis De chiny IV, Comte de Chiny × Mathilde d'Avesnes
+  - `GL5F-TKG` Isabelle De Chiny
+  - `P4NX-RCK` Isabelle de Hacquegnies de Chiny
+- **lucius** — Lucius Aelius Lamia Plautius Aelianus × Domitia Lucilla Longina
+  - `G543-T9J` Lucius Fulcus Rusticus Aemilianus de Rome
+  - `G54Q-F4J` Lucius Fulvius Rusticus Vettius Secundus DE ROME-DE ROME
+  - `G54Q-GDL` Lucius Fundanius Lamia Aelianus de Rome
+  - `G54Q-N8W` Lucius Plautius Lamia Salvanus de Rome
+- **marcus** — Lucius Aemilius Mamercinus Privernas DE ROME × ?
+  - `PFKH-W1F` Marcus Aemilius Paullus of Rome
+  - `PMZW-WQL` Marcus Aemilius Paulus of Rome
+- **aemilia** — Lucius Aemilius Paulus × Vipsania Iulia Minor Agrippina
+  - `9HPR-CN4` Aemilia Lepida
+  - `LXQZ-G9W` Aemilia Lepida Minor de Roma
+- **domitia** — Lucius Domitius Ahenobarbus van Rome × Antonia Major Augusta
+  - `G55G-K7Z` Domitia Lepida Major
+  - `GMFH-2NV` Domitia Lepida Minor van Rome
+- **gnaeus** — Lucius Domitius Ahenobarbus van Rome × Antonia Major Augusta
+  - `9Z8F-9QJ` Gnaeus Domitius Ahenobarbus
+  - `LKHY-7C4` Gnaeus Domitius Ahenobarbus
+- **lucius** — Lucius Galba Emperor Rome Salvius × Julia Calva Calvina Milonia Caecena Alba Terentia Triaria
+  - `LK53-MD9` Lucius Aelius Lamia Plautius Aelianus
+  - `LVSV-G5M` Lucius Aelius Lamia Plautius Aelianus
+  - `LVWR-LFY` Lucius Aelius Lamia Plautius Aelianus
+- **lucius** — Lucius Julius Caesar  II × Poppilia Pompeius Magnus
+  - `27DM-XPJ` Lucius Julius  IV
+  - `KJJQ-18N` Lucius Julius Caesar III
+  - `L6FW-PQ4` Lucius Julius Caesar IV
+  - `LHRM-6Z2` Lucius Julius Caesar Roman
+- **julia** — Lucius Julius Caesar III × Fulvia Crossutia
+  - `LJYJ-BH4` Julia Antonia Caesaria
+  - `LNDP-FQX` Julia Antonia Caesaris
+- **lucius** — Lucius Junius Aurelius Neratius Gallus Fulvius Macer of Rome × Fulvia Macer Gaius
+  - `9HYM-DN3` Lucius Aurelius Naratius Gallus Junii Neratii
+  - `LYWV-8BG` Lucius Turranius
+- **licinia** — Lucius Licunius Crassus "The Orator" × Mucia Major Scaevola
+  - `GZR2-JL7` Licinia Crassa Secunda
+  - `LVDZ-CKB` Licinia Tertia
+- **munatia** — Lucius Munatius PLANCUS × Aemilla Paulla
+  - `LVDJ-NCG` Munatia Plancina Paulinus
+  - `PXX6-ZZL` Munatia Plancina de Rome
+- **lucius** — Lucius Munatius Plancus × ?
+  - `G73S-7BF` Lucius Munatius Plancus
+  - `PMC6-VJN` Lucius Munatius Plancus De Rome
+- **nonius** — Lucius Nonius Asprenas × Calpurnia Pisonis
+  - `G3BX-XB4` Nonius Asprenas Calpurnius Torquatus
+  - `G79N-FSD` Nonius Asprenas Calpurnius Torquatus De ROME
+- **lucius** — Lucius Valerius Claudius Acilius Maximus × Claudia Acilia Priscilliana
+  - `GWQG-FY1` Lucius Valerius Acilius Maximus
+  - `PSX1-M1Z` Lucius Valerius Maximus Basilius
+  - `PSXB-T9Z` Lucius Valerius Poplicola Balbinus Maximus
+- **lucius** — Lucius Vitellius The Elder × Valeria Sextilla Messalina
+  - `9C3G-JBR` Lucius Salvius Galbius Galba
+  - `LL7L-HWB` Lucius Vitellius The Younger
+- **ludwig** — Ludwig II. von Arnstein × Udelhild van Odenkirchen
+  - `LBZP-29Y` Ludwig II of Arnstein
+  - `PFK9-492` Ludwig III von Arnstein
+- **lydéric** — Lydéric III de Harlebeque × Lydéric III de Harlebeque
+  - `P4LH-YZV` Lydéric De Flandres van Steenland
+  - `P74S-7L8` Lydéric IV de Harlebeque
+- **léon** — Léon I de Leeuw et d'Aa et de Coeckelberghe et de Pollaer × Eva de Wolvertem
+  - `GKMM-SSL` Léon II D'AA DIT de BRUXELLES OU POLLAER
+  - `P3JN-Y9C` Léon II de Leeuw et d'Aa et de Coeckelberghe et de Pollaer
+- **lucius** — MARCUS AEMELIUS LEPIDUS LEPIDE DE ROME × Appuleia di Roma
+  - `GJC1-XG9` Lucius Aemilius Lepidus Paullus di Roma
+  - `P9YB-XPG` Lucius Aemilius Lepidus Paulluss
+- **marcus** — MARCUS COCEIUS II NERVA DE ROME × SERGIA PLAUTILLA LEANAS DE ROME
+  - `P7HS-BX3` MARCUS COCEIUS III NERVA DE ROME
+  - `PCRJ-9KQ` MARCUS COCEIUS III NERVA DE ROME
+- **ngoie** — MWANZA NGOIE KABULWE NSHIMBA × MWANZA NGOLE
+  - `GSKJ-VCX` NGOIE LUKESE
+  - `LX7P-B1K` Ngoie Sope
+- **ngoie** — MWANZA NGOIE KABULWE NSHIMBA × MWANZA NGOLE
+  - `G2XP-GP9` NGOIE LUKESE
+  - `LX7P-B1K` NGOIE SOPE
+- **ben** — Machir ben Manasseh × Machir Ben Manasseh HA-ABRAH
+  - `GW16-5DG` Ben Machir HA-ABRAHAM
+  - `GW1X-WCJ` Ben Machir HA-ABRAHAM
+- **gilead** — Machir ben Manasseh × Maachah bat Benjamin
+  - `LK9P-BY6` Gilead
+  - `P46L-D69` Gilead ben Machir
+- **mu'ak** — Madai ben Japheth of Medes × Madai of Medes
+  - `27TW-DQY` Mu'ak
+  - `LRXW-6F3` Mu'ak
+  - `LRXW-6FQ` Mu'ak
+  - `LRXW-6FS` Mu'ak
+  - `LRXW-8RD` Mu'ak
+  - `LRXW-8Z4` Mu'ak
+  - `LRXW-CGH` Mu'ak
+  - `LRXW-CW9` Mu'ak
+  - `LRXW-F7H` Mu'ak
+  - `LRXW-FL6` Mu'ak
+  - `LRXW-FL8` Mu'ak
+  - `LRXW-FLZ` Mu'ak
+  - `LRXW-JC1` Mu'ak
+  - `LRXW-JR5` Mu'ak
+  - `LRXW-N4K` Mu'ak
+  - `LRXW-NPC` Mu'ak
+  - `LRXW-NPH` Mu'ak
+  - `LRXW-XS2` Mu'ak
+  - `LRXW-XSG` Mu'ak
+  - `LRXW-XSL` Mu'ak Bint-Madai
+  - `LRXW-XSP` Mu'ak bint Madai
+- **ephah** — Madyan ibn Ibrahim the Zoroastrian × Rutba bint Lūṭ
+  - `LDWG-Q4N` Ephah
+  - `PNV7-FJH` Ephah ben Midian
+- **eldaah** — Madyan ibn Ibrahim the Zoroastrian × Rutba bint Lūṭ
+  - `9CMZ-NCP` Eldaah
+  - `PNVQ-KCS` Eldaah ben Midian
+- **epher** — Madyan ibn Ibrahim the Zoroastrian × Rutba bint Lūṭ
+  - `LCVR-Z27` Epher
+  - `PNV7-MQC` Epher ben Midian
+- **hanoch** — Madyan ibn Ibrahim the Zoroastrian × Rutba bint Lūṭ
+  - `KL1Z-KC8` Hanoch
+  - `PNVQ-BFF` Hanoch ibn Madyan the Zoroastrian
+- **marcus** — Maecius Marullus de Rome × Appia Annia Claudia Herodes
+  - `LV6X-NZS` Marcus Annius Severus
+  - `LVQG-CNF` Marcus Annius Severus Orestilla de Rome
+- **eoghan** — Magha Neid mac Dearg II King of Munster × sioda ingen eardaidhe
+  - `G65L-NDW` Eoghan Mor mac Magha Neid of Munster
+  - `GZPM-FWH` Eoghan Owen Mor macModhna
+  - `LNR8-ZVW` eoghan owen nuadat
+- **kristina** — Magnus Bengtsson × Ingrid Ylva Sunesdotter
+  - `GT4F-TZ5` Kristina Magnusdotter
+  - `PMM1-WRG` Kristina Magnusdotter
+- **johan** — Magnus Gregersson Folkunga × Ingegärd Filipsdotter
+  - `G8FG-LK9` Johan Magnuson or Lama
+  - `M6CJ-RT7` Johan Magnusson Bjälboätten oä gren
+- **knut** — Magnus Gregersson Folkunga × Ingegärd Filipsdotter
+  - `GNCQ-ZD2` Knut Magnusson
+  - `KNH8-T2Y` Knut Magnusson född Folkungaättens oäkta gren
+- **johan** — Magnus Marinasson × ?
+  - `LVZC-YLQ` Johan Magnuson
+  - `M6K4-PNC` Johan Magnuson
+  - `MRVJ-F16` Johan Magnusson
+- **finvid** — Magnus Marinasson × ?
+  - `K8FD-V46` Finvid Magnuson
+  - `LZFG-FQK` Finvid Magnusson
+- **sigurd** — Magnus Olavsson III, Kong av Norge × Tora Saksesdatter
+  - `GS2N-V3L` Sigurd Magnusson of Norway
+  - `L5JQ-P4G` Sigurd Slembe Magnusson
+- **manius** — Manius Acilius Glabrio II × Ummidia Commificia Faustina Antonia
+  - `G547-GCV` Manius Acilius Faustinus de Rome
+  - `PFX9-4RY` Manius Acilius Faustinus van Rome
+- **beli** — Manogan Capoir Digueillus ap Eneid of the Druids × Anna of Arimathea
+  - `KNSN-393` Beli 'Mawr' ap Mynogan of Pennines
+  - `LDVS-Y5N` Beli Mawr ap Manogan ap Eneid
+- **arschakouni** — Manuel Arsacid Arschakouni × Manuel Arschakouni Arsacid
+  - `GHYY-QF1` Arschakouni
+  - `GV8M-K2D` Arschakouni von Byzanz
+- **antonia** — Marc Marcus Antonius III × Octavia Thurina Minor 'the Younger'
+  - `9Z8F-9Q2` Antonia Major Augusta
+  - `L2RF-5FG` Antonia Minor De Roma
+- **clodomir** — Marcomir IV of Sicambria of Franks × Athilda of Britain
+  - `9QHP-GRX` Clodomir  IV of the Eastern Franks
+  - `L65M-H2T` Clodomir IV Magnus of the Salian Franks
+- **carausius** — Marcus "Carausius" Aurelius Valerius × Oriuna  of Gaul
+  - `G5H9-DH4` Carausius II de Ménapie
+  - `LK57-CJB` Carausius of the Sachsen Shore
+- **aemilia** — Marcus Aemilius Lepidus × Giulia Drusilla Princess Imperial of Rome
+  - `29T6-J8C` Aemilia Lepida
+  - `GXTB-JP4` Aemilia Lepidus Minor
+- **lucius** — Marcus Aemilius Mamercus × ?
+  - `LYGV-6QV` Lucius Aemilius Mamercus
+  - `PMBM-LB4` Lucius Aemilius Mamercus
+- **marcus** — Marcus Annius Verus  l × Aelia Domitia Lucilla Longina Aelius
+  - `LJ1D-5KB` Marcus Annius Verdadeiro I Di Roma
+  - `LV79-T54` Marcus Annius Verus Consul Du Haut Empire De Rome
+  - `LZBC-ZNX` Marcus Annius Verus II
+- **marcus** — Marcus Antonius Orator van Rome × ?
+  - `LH1F-CM9` Marcus Antonius Creticus,  Praetor
+  - `LNDP-CBK` Marcus Antonius II Praetor Creticus
+  - `PMC6-FBG` Marcus Iunius Brutus
+- **annia** — Marcus Aurelius Antonius Augustus Of Rome × Annia Galeria Faustina de Rome
+  - `GQY2-96J` Annia Aurelia Fadilla
+  - `LVP9-VLP` Annia Galeria Aurelia Faustina
+- **marcus** — Marcus Aurelius Antonius Augustus Of Rome × Annia Galeria Faustina de Rome
+  - `LVDZ-7TQ` Marcus Annias Verus Caesar Caesar
+  - `LZBC-ZFB` Marcus Aurelius Commodus Antoninus
+- **flavia** — Marcus Aurelius Valerius Maximianus × Eutropia Augusta de Galatie de Roma
+  - `LHGT-Q1F` Flavia Julia Helena  Augusta
+  - `PFH2-M9X` Flavia Maximiana Teodora
+- **claudia** — Marcus Claudius Marcellus of Rome × Octavia Thurina Minor 'the Younger'
+  - `GG6J-KRN` Claudia Marcella Major
+  - `LJ24-85T` Claudia Marcella Tertia
+- **fabia** — Marcus Fabius Ambustus × Marcus Fabius Ambustus
+  - `GGND-C6X` Fabia Maior
+  - `GGNN-2QM` Fabia Minor
+- **publius** — Marcus Licinius Crassus × Tertulla Lucellus Major De ROME
+  - `GDG5-J5M` Publius Licinius Crassus
+  - `PQHQ-JZJ` Publius Lucinus Crassus
+- **livia** — Marcus Livius Drusus "the Elder"  Consul and Censor of Rome × Cornelia Scipiones
+  - `LV9P-CQT` Livia Drusa de Roma
+  - `PXX6-4LN` Livia Drusilla Drusa
+- **marcus** — Marcus Livius Drusus "the Elder"  Consul and Censor of Rome × Cornelia Scipiones
+  - `G8M2-RGP` Marcus Livius Drusus III
+  - `LVDZ-CQB` Marcus Livius PORCIUS CATO SALONIANUS DE ROME
+- **proba** — Marcus Maecius Orfitus × Faustina Furia de Rome
+  - `G5DS-SRK` Proba Maecia De ROME
+  - `PMGJ-RBW` Proba Probus
+- **marcus** — Marcus Nonius Macrinus Consul of Rome × Arria Caesennia Paulina Caesennius
+  - `G54Q-B22` MARCUS NONIUS ARRIUS MUCIANUS
+  - `GF9R-QYK` Marcus Junior Maxime de Rome
+  - `PMK7-CY9` Marcus Laelius de Rome
+- **marcus** — Marcus Nonius Mucianus Publius Delpius Peregrinus × ?
+  - `GZ65-9QN` Marcus Aurelius Antoninus
+  - `L2GD-SR1` Marcus Aurelius Antonius Augustus Emperor Of Rome
+  - `L66Z-3LH` Marcus Nonius Macrinus Consul of Rome
+- **marcus** — Marcus Valerius Messalla Corvinus × Calpurnia
+  - `PMCJ-CY8` Marcus Aurelius Cotta Maximus Messalinus
+  - `PXXW-4F4` Marcus Valerius Messalla Messallinus
+- **vipsania** — Marcus Vipsanius Agrippa × Iulia Maior  Caesaris Augusti filia
+  - `GTJD-KMB` Vipsania Agrippina Maior
+  - `L6MJ-NGY` Vipsania Iulia Minor Agrippina
+  - `PCL7-QCD` Vipsania Julia Agrippina Maior
+- **bel-ibni** — Marduk Apla Iddina De Babylone Merodach-Balladan × Indala de Elam
+  - `L1MX-3NX` Bel-Ibni DE BABYLONE-D'ELAM
+  - `P4P5-WZD` Bel-Ibni De Babylone
+- **shammu** — Marduk Zakir Schumi × Shuma Damqa Assyria
+  - `GP2X-DYW` Shammu Ramat van Babylon
+  - `PF83-SGH` Shammu ramat Semiramis
+- **marduk** — Marduk Zera Uballit DE BABYLONE-? × ?
+  - `GKLH-5T1` Marduk Shahin Shumi DE BABYLONE-?
+  - `P4PP-GVT` Marduk Shahin Shumi De Babylone
+- **coel** — Marius King Marius of the Britons × Julia Victoria Panardun verch Prasutigas
+  - `L6FM-45R` Coel I Old Coel Roi Britain Coilus Apcyllin
+  - `LDJ6-ZJF` Coel I ap Marius de Camu-Lot de Silurie
+- **eigen** — Marius King Marius of the Britons × Julia Victoria Panardun verch Prasutigas
+  - `L21K-1Z1` EIGEN FERCH MARIUS
+  - `LK4T-7WZ` Eigen verch Marius
+  - `LXX1-1MD` Eigen verch Marius, of Siluria
+- **christian** — Markvard Clausen Rønnow af Hvidkilde × Mette Joachimsdatter Hardenberg
+  - `9C9R-JQJ` Christian Markvardsen Ronnow
+  - `9WJ9-847` Christian Ronnow
+- **jean** — Martin Frumerie × Elisabeth Sariasen Garencher
+  - `9X9S-48N` Jean Frumerie
+  - `9X9S-4ZY` Jean Frumerie
+- **jugurtha** — Mastanabal ben Massinissa 4th King of Numidia × Sophonisba bat Hasdrubal, Carthaginian Noblewoman
+  - `G3WB-L76` Jugurtha
+  - `G4S2-97B` Jugurtha,  7th King of Numidia
+- **anna** — Mats Halvarsson × Marit Anna Olofsdotter
+  - `P6VY-D7R` Anna Mattsdotter
+  - `PC7T-33S` Anna Mattsdotter
+- **marit** — Mats Halvarsson × Marit Anna Olofsdotter
+  - `P6VB-929` MARIT Mattsdotter
+  - `P6VY-D27` Marit Mattsdotter
+- **joseph** — Matthat ben Levi × Rachel bint Eleazor
+  - `LJK2-DGY` Joseph ben Matthat of Arimathea
+  - `LK7G-FP5` Joseph ben Matthat of Arimathea
+  - `LVSL-8YF` Joseph of Arimathea
+- **tollak** — Maurits Fintland × Nn
+  - `G3Q9-KVS` Tollak Mauritsen Hompland
+  - `GPPD-FM7` Tollak Mauritson Hompland d e
+  - `LZYC-MGB` Tollak Mauritsson Fintland Hompland
+- **flavia** — Maximian "Herculius" as Marcus Aurelius Valerius Maximianus Emperor of Rome × Eutropia Augusta  de Roma
+  - `LHGT-Q1F` Flavia Julia Helena  Augusta
+  - `PFH2-M9X` Flavia Maxima Fausta "Fausta"
+  - `PSLZ-DTQ` Flavia Maximiana Teodora
+- **methusael** — Mehujael ben Irad × Lia bint Yoel
+  - `9CHW-NLX` Methusael ben Mahujael
+  - `GPLJ-5GQ` Methusael ibn Mahūjāʾil
+- **levi** — Melchi ben Janna × Yulpath ben Mattathias
+  - `LRV4-9K9` Levi Ben Melchi
+  - `LRV4-9KM` Levi Ben Melchi
+  - `LRV4-CXZ` Levi Ben Melchi
+  - `LRV4-ZMX` Levi ben Melchi
+  - `LVKZ-KLF` Levi ben Melchi
+- **levi** — Melchi ben Janna × Yulpath ben Mattathias
+  - `LRV4-9KM` Levi
+  - `PNJF-VDV` Levi ben Melchi
+- **sera** — Menelik Ben Solomon I King of Axum 99th King of Ethopia × Arkyaten Bint Ahimaz
+  - `GWWT-MBS` Sera I Tomai ben Menelik 101st Emperor of Ethiopia
+  - `P45V-7XJ` Sera Tomay D'Ethiopie Roi Salomide d'Ethiopie
+- **intef** — Mentuhotep I 'the Great' , 2nd Pharaoh 11th Dynasty × Neferu I Queen of Egypt
+  - `9QQH-BPL` Intef I Sehertawy 3rd Pharaoh 11th Dynasty
+  - `GTLN-NC4` Intef II Wahankh 4th Pharaoh 11th Dynasty
+- **weldelphus** — Merwig I "der ältere " von Thüringen × Ymbergide Imberltrude de Thuringia des Francs
+  - `9Q4L-M4F` Weldelphus  König von Thüringen
+  - `LZLB-PLT` Weldelphus King of Thuringia
+- **enmerkar** — Meshkiangasher  of Uruk × Zimpir de SIPPAR
+  - `G2FX-7RM` Enmerkar  2nd King of Uruk
+  - `L5YX-CXC` Enmerkar Kish of Uruk
+- **lamech** — Methuselah ben Enoch 8th Patriarch × Ednâ Bat Azrial
+  - `939F-WLM` Lamech The Blind
+  - `LD19-FXX` Lamech ben Methuselah ben Enoch 9th Patriarch
+- **amuga** — Methuselah ben Enoch 8th Patriarch × 瑪土撒拉  夫人
+  - `GHJ3-Z94` Amuga bat Methuselah
+  - `GYJM-7C1` Amuga bat Methuselah
+- **marcus** — Metilia DE ROME-DE ROME × Marcus Atilius Postumus BRADUA DE ROME
+  - `G7G3-GS3` Marcus Appius Bradua
+  - `LT4G-H1F` Marcus Bradua de Rome
+- **mishma** — Mibsam ibn Shallum × A
+  - `GVCC-XBG` Mishma
+  - `L7LP-8JS` Mishma ibn Mibsam
+- **siri** — Michel Gundersen Veen × Joren Torgersdatter
+  - `9S4D-6J7` Siri Michelsdr
+  - `9S4D-6JX` Siri Mikkelsen
+- **ginevra** — Michele Guinigi × Filippa Buondelmonti
+  - `LYN4-3LP` Ginevra Guinigi
+  - `LYN4-H7J` Ginevra Guinigi
+- **lars** — Mikkel Olson × Berete Nilsdotter
+  - `9J7V-23N` Lars Mickelsson
+  - `GMD4-CHZ` Lars Mikkelson
+- **naphtuhim** — Mizraim ben Ham × Mut Ham
+  - `GLQ4-2S8` Naphtuhim
+  - `PHCG-1FX` Naphtuhim ben Mizraim
+- **caphtorim** — Mizraim ben Ham × Mut Ham
+  - `LH1F-F82` Caphtorim
+  - `PHCG-P6Y` Caphtorim ben Mizraim
+- **gjord** — Mogens Mogensen Drefeld × Mogens Drefeld
+  - `LYK2-PN8` Gjord Mogensen Derefeld
+  - `MGMX-XH1` Gjord Mogensen Drefeld
+- **gertrude** — Mogens Pedersen Munk × Kirsten Pedersdatter Thott
+  - `K4K1-7ZH` Gertrude Mogensdatter
+  - `P6H8-QJP` Gertrude Mogensdatter Munk
+- **mons** — Mons Gitlesen ØKSNEVAD × Anna Tjølsdatter Orre
+  - `G441-3VD` Mons Monson Oxnevad
+  - `MXNN-5MN` Mons Monson Øksnavad
+- **ingrid** — Mons Laffransen × Marthe Larsdtr.
+  - `L61M-R73` Ingrid Monsdatter
+  - `LHLY-TMQ` Ingrid Monsdtr.
+- **sjur** — Mons Sjursen Øksnevad × ?
+  - `LH5Y-SXG` Sjur Monsen Øksnevad
+  - `MBTM-2VC` Sjur Monsen Øksnevad
+- **mortensdatter** — Morten Bjørnson Fotland • × Ingeborg Toresdatter Underberge
+  - `2Z3C-JWF` Mortensdatter
+  - `GPPD-CRL` Mortensdatter Fotland
+  - `L5FX-JX5` Mortensdatter Ivesdal
+- **glob** — Morten Nielsen Krabbe × Karen Mogensdatter Skobe Glob
+  - `KHT1-2YB` Glob Lucas Mortenssøn Krabbe
+  - `KLY3-X6H` Glob Mortensen Krabbe
+- **mikkel** — Morten Nielsen Krabbe × Karen Mogensdatter Skobe Glob
+  - `KLY3-XB4` Mikkel Mortensen Krabbe
+  - `MRPD-9V4` Mikkel Mortensen Krabbe
+- **賈** — Mou Jia × Mou Jia
+  - `LF1M-WHB` 賈 氏
+  - `LFB1-5VV` 賈 氏
+- **moulay** — Moulay Hassan ben Mohammed Hassan Ier × ?
+  - `GW9J-2RC` Moulay Abdelaziz Ben Hassan
+  - `GW9J-FNX` Moulay Abdelhafid Ben El Hassan
+  - `GW9J-PX8` Moulay Youssef Ben El Hassan
+- **moulay** — Moulay Ismail Ben Rachid × ?
+  - `GW9J-4GQ` Moulay Abdallah Ben Moulay Ismail
+  - `GW9J-8ZH` Moulay Abdelmalek Ben Moulay Ismail
+  - `GW9J-DX9` Moulay Ahmed Ben Moulay Ismail
+  - `GW9J-FPQ` Moulay Ali Ben Moulay Ismail
+  - `GW9J-HH3` Moulay Mostadi Ben Moulay Ismail
+  - `GW9J-N59` Moulay Zine El Abidine Ben Moulay ismail
+- **eilyass** — Mudar × ?
+  - `2ZS8-S16` Eilyass
+  - `LF6Y-BXY` Eilyass
+- **conaire** — Mug Lama Modha Lugaid Allathach aka Modha Lawha Moglama Lamha Mac Lugaid King of Dal Riata × Eithne Ingen MacCoipre
+  - `931V-LJ7` Conaire  II
+  - `9CN7-MDM` Conaire II
+  - `LH2J-7H4` Conaire II MacMogha 111th King of Ireland
+- **yahya** — Muhammad al-Naqib ibn Ali al-Uraydi × Suada Binti Ja’far bin Muhammad
+  - `G2P5-36H` Yahya ibn Muhammad al-Naqib
+  - `G2P5-4Z3` Yahya ibn Muhammad al-Naqib
+  - `G2P5-4ZS` Yahya ibn Muhammad al-Naqib
+  - `G2P5-6DP` Yahya ibn Muhammad al-Naqib
+  - `G2P5-7KV` Yahya ibn Muhammad al-Naqib
+  - `G2P5-8W3` Yahya ibn Muhammad al-Naqib
+  - `G2P5-9GY` Yahya ibn Muhammad al-Naqib
+  - `G2P5-CM3` Yahya ibn Muhammad al-Naqib
+  - `G2P5-CMS` Yahya ibn Muhammad al-Naqib
+  - `G2P5-CNG` Yahya ibn Muhammad al-Naqib
+  - `G2P5-FKT` Yahya ibn Muhammad al-Naqib
+  - `G2P5-FKY` Yahya ibn Muhammad al-Naqib
+  - `G2P5-H6Q` Yahya ibn Muhammad al-Naqib
+  - `G2P5-N7B` Yahya ibn Muhammad al-Naqib
+  - `G2P5-QM9` Yahya ibn Muhammad al-Naqib
+  - `G2P5-QNX` Yahya ibn Muhammad al-Naqib
+  - `G2P5-SZ6` Yahya ibn Muhammad al-Naqib
+  - `G2P5-XFG` Yahya ibn Muhammad al-Naqib
+  - `G2P5-ZKV` Yahya ibn Muhammad al-Naqib
+  - `G2PP-1N2` Yahya ibn Muhammad al-Naqib
+  - `G2PP-23D` Yahya ibn Muhammad al-Naqib
+  - `G2PP-5MD` Yahya ibn Muhammad al-Naqib
+  - `G2PP-P6D` Yahya ibn Muhammad al-Naqib
+  - `G2PP-T47` Yahya ibn Muhammad al-Naqib
+  - `G2PP-T4W` Yahya ibn Muhammad al-Naqib
+  - `G2PP-YCN` Yahya ibn Muhammad al-Naqib
+  - `LYB5-4CG` Yahya ibn Muhammad al-Naqib
+- **domnall** — Muircheartach O'Néill × Flan Ingen Donchadd of Tara
+  - `G4FX-YC4` Domnall O'Neill
+  - `GL1H-S98` Domnall O'Néill
+- **findchad** — Muiredach Finn mac Fiachach Findamnas × Muiredach Finn mac Fiachach Findamnais Dal nAraidha
+  - `KVV9-X78` Findchad MacMuiredaig
+  - `LYZW-9RK` Findchad mac Muiredaig Dal nAraidhe
+- **bodogisel** — Mummolin of Soissons × Palatina “Bertha” of Troy
+  - `9HFC-QDC` Bodogisel  of Soissons
+  - `LZXM-C5B` Bodogisel of Austrasia of Metz’
+- **muiredach** — Murchad Mut Mac Brain O'Dunlainge × Conchenn Ingen Cualain
+  - `G3H6-YKT` Muiredach  Of Leinster
+  - `GPHZ-PBT` Muiredach Mac Murchado
+- **eder** — Mushi ben Merari × Mushi ben Merari
+  - `L5V7-8GY` Eder ben Mushi
+  - `PNFV-1BG` Eder ibn Mushi al-Lawi
+- **lisa** — Mårten Andersson × Mårten Andersson
+  - `L56C-8FT` Lisa Mårtensdotter
+  - `L56C-JVW` Lisa Mårtensdotter
+- **grotte** — Ménapius De Morinie van Menapië × Apa Mel
+  - `L269-17C` Grotte de Menapie
+  - `L6V3-Q2D` Grotte of the Menapii, of the Sicambrian Franks
+- **tshikala** — NGOIE LUKESE × SEYA MILUMBU
+  - `GRXZ-GFJ` TSHIKALA MALOBA KABANGE
+  - `LKP7-SR5` TSHIKALA MALOBA KABANGE
+- **mwenge** — NKUMWIMBA NGOMBE × INCONNUE
+  - `PJPH-1P1` MWENGE WA BUKUNDA
+  - `PJPH-553` MWENGE WA NGALABA
+  - `PJPH-P5L` MWENGE WA NGALABA
+- **kyona** — NKUMWIMBA NGOMBE × INCONNUE
+  - `PJPC-SXB` KYONA NGOIE
+  - `PJPH-1P7` KYONA NJINYA
+- **khamma** — Nachum ben Achaya, 2nd Exilarch of Judah × Hobah Bat Rab
+  - `G4LX-L1B` Khamma ben Nachum II fifth Exilarch Huna I
+  - `PWR6-2CM` Khamma ben Nachum II, 5th Exilarch Huna I
+- **terah** — Nahor ben Serug × Iyaska bint Nestag Chaldees
+  - `L6BG-9ZZ` Terah SÉMITES REY D´AGADE
+  - `LDYM-Q1N` Terah son of Nahor
+  - `LVHJ-CVT` Terah, Hebrew or Shemite Son of Nahor
+  - `LZD3-BJ4` Terah, Koning (thara, Zarah, Terach) van Agade
+- **buz** — Nahor ben Terah the Aramean × Milcah bat Haran
+  - `G25J-TX3` Buz
+  - `KG95-66Z` Buz ben Nachor
+- **kemuel** — Nahor ben Terah the Aramean × Milcah bat Haran
+  - `LJYV-3WD` Kemuel
+  - `PJLH-L3J` Kemuel ben Nahor
+- **jidlaph** — Nahor ben Terah the Aramean × Milcah bat Haran
+  - `KG95-6Q2` Jidlaph
+  - `PJLH-JTM` Jidlaph Ben Nahor
+- **hazo** — Nahor ben Terah the Aramean × Milcah bat Haran
+  - `KG95-6MB` Hazo
+  - `PJ6H-MZ9` Hazo Ben Nahor
+  - `PJLH-L2C` Hazo ben Nahor
+- **pildash** — Nahor ben Terah the Aramean × Milcah bat Haran
+  - `KG95-6CL` Pildash
+  - `PJL4-YQT` Pildash ben Nahor
+- **mugawwam** — Nahur Tayrah ibn Ya'rub × Zauja-e-Imaam Ameen
+  - `KF59-GMH` Mugawwam al Hamaysa bayt Kedar
+  - `KP4V-CT6` Mugawwam ibn Nahur
+- **ying** — Nan Yu Wang × Wang
+  - `LD83-W2P` Ying Han Wang
+  - `LD83-WLR` Ying Jing Wang
+- **elias** — Nassif Malouf × Nassif Malouf
+  - `LWRG-WCH` Elias Malouf
+  - `LWRP-RRX` Elias Malouf
+- **mesochris** — Nebka Sanakhte 3rd Pharaoh 3rd Dynasty × ?
+  - `GSLB-N1D` MESOCHRIS. KHABA. HA MIZRAIM.
+  - `LRQK-F37` MESOCHRIS. KHABA. HA MIZRAIM.
+- **ukba** — Nechemya ben Nathan × Nechemaya ben Nathan
+  - `P46L-RQC` Ukba (Ukvan) ben Nehemías
+  - `P6YX-J61` Ukba or Ukvan ben Nehemias Exhilarch
+- **scota** — Nectonibus  of Egypt × Nefertiti from Egypt Chedebnitjerbone
+  - `G6R5-34K` Scota Scythia Tephi of Egypt
+  - `LBJC-CQR` Scota Tea Bint Tephi Nectanebus
+- **haremakhet** — Neferkare Shabaka , 3rd Pharaoh, 25th Dynasty × Tabekenamun
+  - `GSGD-JLG` Haremakhet  High Priest of Amun
+  - `PX5T-CS6` Haremakhet,  High Priest of Amun
+- **shegar** — Negar or Genar ben Parmashta × ?
+  - `G235-4LR` Shegar ben Negar
+  - `G235-YP6` Shegar ben Negar
+- **abner** — Ner ben Abiel × ?
+  - `9C9Z-ZVF` Abner ben Ner
+  - `G3S9-9SQ` Abner ben Ner HA-MATRI
+- **lucius** — Neratius Priscus × Neratius Priscus
+  - `G2PL-GS6` Lucius Neratius Marcellus
+  - `GZV9-1PQ` Lucius Neratius Priscus
+- **sigurd** — Nevstein Haldorson af Hvitsten × Ingirith Sigurdsdottir
+  - `GTCW-WJ7` Sigurd "Hvite" Nevsteinsson
+  - `MQ6L-3MY` Sigurd Nevsteinsson
+- **joan** — Niall Caille Macaeda High King Of Ireland × Gormflaith ingen Donncadha
+  - `G8V7-GLS` Joan Ingen Naill Princess Of Ireland
+  - `PW9G-LQD` Joan ingen Naill, Princess of Ireland
+- **isabelle** — Nicolas de MALESMAINS × Yolette de FRÉAUVILLE
+  - `9Z45-MPF` Isabelle de MALESMAINS
+  - `PXR4-Y6Y` Isabelle de Malesmains
+- **erik** — Niels Eriksen Banner × Johanne Andersdatter Panter
+  - `MHZ6-K2T` Erik NIELSEN Banner
+  - `PHY6-28R` Erik Nielsen
+- **eskild** — Niels Eriksen Banner × Sophie Pedersdatter Høg
+  - `GDVC-4P6` Eskild Nielsen Høeg-Bannér
+  - `PQ5Y-B7N` Eskild Nielsen Høeg-Bannér Til Eskjær
+- **niels** — Niels Eriksen Banner × Sophie Pedersdatter Høg
+  - `LT8F-NNB` Niels Nielsen Høeg-Bannér
+  - `MD8X-8PZ` Niels Nielsen Høeg-Bannér
+- **erik** — Niels Eriksen Gyldenstierne × Edel Pedersdatter Saltensee
+  - `MXCY-G5P` Erik Nielsen Gyldenstierne
+  - `PQKC-KF4` Erik Nielsen Gyldenstjerne til Aagaard
+- **mogens** — Niels I. Skobe-Glob × Niels Skobe- Glob
+  - `GH6D-2WG` Mogens Nielsen Skobe
+  - `M6WF-3W8` Mogens Skobe
+- **johannes** — Niels Johnsen Bille × Niels Johnsen Bille
+  - `L7GD-6WD` Johannes Nielsen
+  - `LHGH-9LR` Johannes Nielsen Bille
+- **oluf** — Niels Johnsen Bille × Niels Johnsen Bille
+  - `KCHV-2YD` Oluf Nielsen
+  - `L7GD-6W8` Oluf Nielsen Bille
+- **margrethe** — Niels Lændi Kaas af Sparre × ?
+  - `GZT3-1BF` Margrethe Nielsdatter Lendi Kaas
+  - `PW92-597` Margrethe Nielsdatter Lændi Kaas
+- **jens** — Niels Lændi Kaas af Sparre × ?
+  - `G2Y4-P9M` Jens Nielsen
+  - `GLYZ-GQ3` Jens Nielsson Kaas av Sparre
+- **christiern** — Niels Lændi Kaas af Sparre × ?
+  - `GLYZ-1WZ` Christiern Nielsen
+  - `GLYZ-5R1` Christiern Nielsen Kaas
+- **else** — Niels Mikkelsen Krabbe × Bege Stigsdatter Munk
+  - `GDDS-67P` Else Jepsen Nielsdatter
+  - `KHDN-JZM` Else Krabbe
+  - `PHVR-P2W` Else Marie Nielsdatter Krabbe
+- **peder** — Niels Mikkelsen Krabbe × Bege Mortensdatter Munk
+  - `KLGP-R5X` Peder Krabbe
+  - `P89G-L75` Peder Nielsen Krabbe
+- **niels** — Niels Nielsen × Siri Nielsdatter
+  - `KHGY-CRV` Niels Andreas Nielsen
+  - `LBHQ-4DJ` Niels Nielsen
+- **anna** — Niels Nielsen × Siri Nielsdatter
+  - `L2RD-J2M` Anna Lisabeth Nielsdatter
+  - `L2RD-VH6` Anna Lisbeth Nielsdatter
+- **niels** — Niels Nielsen × Signe Nielsdr
+  - `L2RX-LCV` Niels Nielsen
+  - `L2RX-PMP` Niels Nielsen
+  - `MN6D-1XP` Niels Nielsen
+- **tale** — Niels Nielsen Rosenkrantz × Ide Nielsdatter Banner
+  - `LH5K-BQZ` Tale Nielsdatter Rosenkrantz
+  - `MK4C-S7R` Tale Rosenkrantz
+- **lars** — Niels Olsen Helland × Sissel Larsdatter Helland
+  - `G6PG-DLZ` Lars Nielsen Helleland
+  - `KZPF-RCP` Lars Nielsen Helleland
+  - `MFF6-SRF` Lars Nielsen Helleland
+- **signe** — Niels Torjusen × Ingrid Svensdatter
+  - `GNCK-HX1` Signe Nielsdatter
+  - `KZBK-VZ9` Signe Nielsdr
+- **vogn** — Niels Vognsen Juel × Edele Iversdatter Saltensee
+  - `G5Z3-179` Vogn Freese Nielsen
+  - `PHQT-4NR` Vogn Vognsen
+- **tannous** — Nijem Malouf × Nijem Malouf
+  - `L2QL-YJB` Tannous Malouf
+  - `M3PG-Q5Y` Tannous Malouf
+- **hanna** — Nijem Malouf × Nijem Malouf
+  - `K64C-Y34` Hanna "Abu Raaji" Malouf
+  - `MYMC-7Z5` Hanna "Fassooh" Malouf
+- **gregoria** — Niketas de Carthage Byzance × Gregoria de Byzance
+  - `97LP-2ZF` Gregoria Nicephora
+  - `P4RH-CB2` Gregoria Of Carthage
+- **fartegn** — Nils Fartegnsson Bøjd Arm × Cecilia Ingemarsdotter
+  - `L5B6-YV3` Fartegn "Unge" Nicolasson Nilsson Bøjd-Arm
+  - `PSKW-CXK` Fartegn Unge, Olof Nicolasson Nilsson
+- **anna** — Nils Johansson Smed × Anna Svensdotter
+  - `GQS4-XQ8` Anna Nilsdotter
+  - `M9JS-V71` Anna Nilsdotter
+- **kirsten** — Nils Jonson Austvoll Dysjaland × Nils Jonson
+  - `KJ5Z-NJ9` Kirsten Nilsson
+  - `MVBS-WG4` Kirsten Nilsson Helland
+- **carin** — Nils Nilsson × Ingrid Andersdotter
+  - `K86K-5TD` Carin Nilsdotter
+  - `KZKM-ZD4` Carin Nilsdotter
+- **siri** — Nils Sigbiornsen × Anna Olsdr
+  - `9SBM-F1D` Siri Nielsdatter
+  - `LBH3-TTY` Siri Nilsen
+- **gaodhal** — Niul ben Feinius Farsaidh 15th Patriarch × Scota
+  - `GMNM-TLN` Gaodhal
+  - `L5KH-56J` Gaodhal
+  - `LK5S-BJ7` Gaodhal Gathelus Son of Niul, Ancestor of Clan-na-Gael, 16th Patriarch
+  - `LKR3-H6M` Gaodhal Glas
+- **gadhol** — Niul ben Feinius Farsaidh 15th Patriarch × Scota
+  - `9QJG-CJW` Gadhol
+  - `P4D8-7G6` Gadhol
+- **shem** — Noah ben Lamech 10th Patriarch × Naamah bat Lamech ben Methusael
+  - `9HY3-221` Shem ben Noah
+  - `L6BG-SQ9` Shem ben Noah
+- **ralph** — Norman de Verdun × Lescelina de Clinton
+  - `GP57-Y39` Ralph de Verdun
+  - `K12H-HR4` Ralph de Verdun
+- **anne** — Nub Amundsen × Gunbjørg Eivindsdatter
+  - `KPD1-R6J` Anne Nubsdatter
+  - `L619-RF2` Anne Nubsdatter Vold
+- **scota** — Nékao II Wehemibre 2nd Pharaoh 26th Dynasty × Khedebneithirbinet I the Abyssinian
+  - `LBJC-SNC` Scota (Scythia Tephi) Egypt Queen
+  - `P6R4-VQ5` Scota Tephi verch Nectonibus princess of Egypt
+- **oberto** — Oberto II di Milano Palatino e Marchese di Milano × Railinde Ripondo
+  - `P89J-DB7` Oberto Obizzo I degli Obertenghi
+  - `PZTD-2BM` Oberto di Milano Conte di Vicenza
+- **richard** — Odinel de Umfreville II × Alice de Lucy
+  - `GRNR-NLW` Richard I de Umfraville
+  - `LBZW-KCK` Richard d'Umfreville
+- **marcomir** — Odomir I of Toxandria × Hasilda  of Rugi and Sicambria
+  - `LDCQ-ZY5` Marcomir IV of Sicambria of Franks
+  - `LDHG-3Z6` Marcomir de Sicambrie IV, King of the Franks
+- **wauthier** — Odon de Blangy × Alix de Chelers
+  - `LVG3-G74` Wauthier De Blangy
+  - `PF6Y-CCK` Wauthier de Blangy
+- **hallkjell** — Ogmund Krøkedans Ormsen Orkdal Lendmann × Ragnvaldsdatter Krøkedans
+  - `GGL8-1N1` Hallkjell Ogmundsen
+  - `LB86-GYM` Hallkjell Ogmundsen Krøkedans
+- **ingeborg** — Ola Bjørnsen Mydland × Gro Alfsdatter Frøyland
+  - `GQ52-J18` Ingeborg Olsdatter
+  - `GZ1V-QHT` Ingeborg Olsdotter Mydland
+- **ane** — Ola Helgesen Ytre- Lima × Anna Sirina Aadnesdatter
+  - `KV2L-N4Z` Ane Olasdtr
+  - `KV2L-NSM` Ane Oline Olsen
+- **birgit** — Ola Mekkelson × Guri Arnesdatter Golberg Haukstad
+  - `G615-7K1` Birgit Olsdatter
+  - `G61P-FBK` Birgit Olsdatter
+- **olav** — Ola Osmundsen Vågen × Kari Johannesd Stokka
+  - `KZD6-5JN` Olav Olavsen
+  - `L62C-3XT` Olav Olsen Vormestrand
+- **berit** — Ola Pederson × Torborg Kristensdtr
+  - `M66R-HBJ` Berit Olsdtr
+  - `MTR4-MRW` Berit Olsen
+- **peder** — Ola Pederson × Torborg Kristensdtr
+  - `MQJM-DQH` Peder Olsen
+  - `MTR4-MTQ` Peder Olson
+- **gunhild** — Ola Sigvardsen Berge × Ola Sigvartsen
+  - `G95S-VJP` Gunhild Oleson Berge Kylles
+  - `M8SC-YKL` Gunhild Olsdatter
+- **sjur** — Ola Taralsen Fossmork × Magle Eilevsdatter Lyse d.y.
+  - `G4ML-KXN` Sjur Olsen Lerang I
+  - `LHQF-53K` Sjur Olson Fossmark
+- **maren** — Ola Tollaksen × Gitlau Pedersen
+  - `KCGD-QML` Maren Olasdtr
+  - `KCXB-7J2` Maren Olasdtr
+  - `MFF9-YRG` Maren Olsen
+- **barbro** — Ola Tollaksen × Gitlau Pedersen
+  - `LZDJ-SLB` Barbro Olasdtr
+  - `MNF9-VK3` Barbro Olsen
+- **tollak** — Ola Tollaksen × Gitlau Pedersen
+  - `KZDW-FZM` Tollak Olason
+  - `MFJR-TRJ` Tollak Olsen
+  - `MFN7-8PN` Tollak Olsen
+- **anna** — Ola Tollaksen × Gitlau Pedersen
+  - `LZDJ-SRH` Anna Olasdtr
+  - `LZDJ-SRL` Anna Olasdtr
+  - `MFFH-XKM` Anna Olsen
+- **peder** — Ola Tollaksen × Gitlau Pedersen
+  - `KZLF-HKC` Peder Olason
+  - `MFF2-YPK` Peder Olsen
+- **taletta** — Ola Tollaksen × Gitlau Pedersen
+  - `LZDJ-STX` Taletta Olasdtr
+  - `MFFL-T16` Taletta Olsen
+- **olasdatter** — Ola Tollakson Salte × Steinvor Olsdatter Svihus
+  - `GLQH-FFK` Olasdatter
+  - `GLQH-NJG` Olasdatter Salte
+- **dan** — Olaf 'the Humble' Vermundsson Petty King of Jutland, Denmark × Danpi Rigsdotter Petty Queen of Jutland Denmark
+  - `GX93-JL9` Dan "the Proud" Olafsson King of Denmark
+  - `PZLB-4Z7` Dan Den Stolte Olafsson Kung Av Danmark
+- **thorstein** — Olaf Ingjaldsson Of Dublin × Auðr Ketilsdóttir
+  - `949D-P6W` Thorstein Olafsson
+  - `P6PF-3N8` Thorstein the Red
+- **guri** — Olav Gudulvsen Ringnes × Sigrid Gunnarsdatter Gulsvik
+  - `G2JC-B7M` Guri Gudulvsdatter
+  - `M728-RW9` Guri Olavsdatter
+- **ei** — Olav Knutsen Håland × Margrete Lauritsd Bjørheim
+  - `GBB2-VGN` Ei Olavsd Håland d.e
+  - `LZ8Z-N2S` Ei Olavsd Håland d.y
+- **joren** — Ole Bjørnsen Birkeland × Joren Halvardsdatter Austrumdal
+  - `KCYL-1CQ` Joren Olsdatter Birkeland
+  - `LT9H-BTK` Joren Olsdatter Birkeland
+- **ole** — Ole Eriksen × Guri Eriksdatter d.e.
+  - `K238-SJB` Ole Olsen
+  - `L229-W5N` Ole Olsen
+- **barbra** — Ole Knudsen × Guri Thoresdatter
+  - `KC61-2D2` Barbra Olsdotter
+  - `KCYP-7DM` Barbra Olsdotter
+  - `KZ1P-LGH` Barbra Olsdtr.
+- **knud** — Ole Knudsen × Guri Thoresdatter
+  - `K45Q-2DV` Knud Olsen
+  - `KCPQ-QFR` Knud Olsen
+- **siri** — Ole Kristofferson Bratheland × Magle Gunelle Aslaksen
+  - `KG9K-7HL` Siri Olsdatter
+  - `KG9K-7KK` Siri Olsen
+  - `LHQW-L6B` Siri Olsen
+- **joren** — Ole Mauritsen Hompland × Marta Olsdatter Søyland
+  - `L3X1-2X2` Joren Olsdatter
+  - `LK7D-2G2` Joren Olsdatter
+- **lars** — Ole Olsen × Malena Larsdatter
+  - `L4MR-WFM` Lars Olsen Fuglestad d.e
+  - `L4WZ-C3C` Lars Olsen Fuglestad d.y
+- **tollef** — Ole Olsen × Barbro Tollefsdatter
+  - `9J5B-W7L` Tollef Olsen
+  - `LB7R-YBW` Tollef Olsen
+- **birgit** — Ole Olsen Storla × Kari Olsdotter
+  - `94D3-PMD` Birgit Olsdotter Storla
+  - `LH1N-QP7` Birgit the second Olsdotter Storla
+  - `LZLN-NCG` Birgit the third Olsdotter Storla
+- **ole** — Ole Olsen Storla × Kari Olsdotter
+  - `L1BJ-HRK` Ole Olsen
+  - `LH3L-VMY` Ole Olsen Storla
+  - `LHS3-BD1` Ole Olsen Storla
+- **lars** — Ole Olsen Storla × Kari Olsdotter
+  - `KD96-B2X` Lars Olsen Storla
+  - `MHRV-VZ9` Lars Olsen Storla
+- **halvard** — Ole Pedersen Kyllingstad d.y × Marta Halvarsdatter Bjelland
+  - `G6QV-KXQ` Halvard Olsen
+  - `G6QV-L3R` Halvard Olsen
+  - `G6QV-NZR` Halvard Olsen
+- **inger** — Ole Pedersen Kyllingstad d.y × Marta Halvarsdatter Bjelland
+  - `G6QV-DJV` Inger Olasdatter Kyllingstad
+  - `MFFR-24F` Inger Olsdatter
+- **knud** — Ole Tollefsen Storla × Gunhild Halvorsdatter
+  - `KL1W-FSK` Knud Olsen
+  - `LB58-JN1` Knud Olsen
+- **samuel** — Ole Tollefsen Storla × Gunhild Halvorsdatter
+  - `KFRZ-SD9` Samuel Olsen
+  - `KL1W-6BT` Samuel Olsen
+- **birgit** — Ole Tollefsen Storla × Gunhild Halvorsdatter
+  - `KGKN-JYY` Birgit Olsdtr.
+  - `KGKN-KW8` Birgit Olsdtr.
+  - `KGSC-MVH` Birgit Olsdtr.
+- **halvor** — Ole Tollefsen Storla × Gunhild Halvorsdatter
+  - `2752-BRR` Halvor Olsen
+  - `KGSC-MKZ` Halvor Olsen
+- **tor** — Ole Torgeirsson Eide × Tyri Andersdatter
+  - `GF1Y-WLZ` Tor Oleson Eide
+  - `GK6N-BWR` Tor Olsen
+  - `GR5S-2N5` Tor Olsen
+  - `LCVQ-Q2V` Tor Olsen Eide
+- **tarald** — Ole Torgeirsson Eide × Tyri Andersdatter
+  - `2SC5-Z6C` Tarald Olsen
+  - `MNDC-298` Tarald Olsen
+- **malin** — Olof 'Gamle Olof' Jonsson Bure × Sigrid Sara Nilsdotter
+  - `GLD7-NM8` Malin Nilsson
+  - `LCFX-MCB` Malin Olofsdotter
+  - `PFJ1-B7P` Malin Olofsdotter Bure
+- **agnes** — Olof 'Gamle Olof' Jonsson Bure × Sigrid Sara Nilsdotter
+  - `GFK9-J8J` Agnes Olofsdotter Bure
+  - `LCFX-MRY` Agnes Olofsdotter-Bure
+- **anders** — Olof 'Gamle Olof' Jonsson Bure × Sigrid Sara Nilsdotter
+  - `LCFX-M3X` Anders Olofsson
+  - `PMVW-G8D` Anders Olovsson Bure Burman
+- **karin** — Olof 'Gamle Olof' Jonsson Bure × Sigrid Sara Nilsdotter
+  - `GLX8-GX7` Karin Olofsdotter
+  - `L519-F55` Karin Olofsdotter
+  - `PCQC-BP6` Karin Olofsdotter Bure
+- **marit** — Olof Bengtsson × Marit Bengtsson Henniksdotter Sparre
+  - `GZQR-7KN` Marit Anna Olofsdotter
+  - `P6KD-5CL` Marit Olovsdotter
+- **kerstin** — Olof Bengtsson × Marit Bengtsson Henniksdotter Sparre
+  - `P6VY-6V3` Kerstin Jönsdotter
+  - `P6VY-KJC` Kerstin Karin Olofsdotter
+- **anna** — Olof Bengtsson × Marit Bengtsson Henniksdotter Sparre
+  - `P6KD-5TP` Anna Olofsdotter
+  - `P6VY-3PX` Anna Olofsdotter
+  - `P71L-RSP` Anna Olofsdotter Hvit Rosenbielke
+- **anders** — Olof Eriksson × Sigrid Esbjornsdotter
+  - `GPMD-7FB` Anders Olofsson
+  - `PCMH-FTK` Anders Olofsson
+- **karin** — Olof Eriksson Garp × Kristina Jakobsdotter
+  - `G5PM-HBQ` Karin Olofsdotter
+  - `GPLB-5TR` Karin Olofsdotter Garp
+- **brita** — Olof Larsson × Kerstin Jonsdotter
+  - `GF9S-W23` Brita Olofsdotter
+  - `MD3S-CX8` Brita Olofsdotter
+- **cecilia** — Olof Nilsson Albrektsson × Malin Olofsdotter
+  - `GFXQ-44M` Cecilia Olofsdotter
+  - `PXLQ-ZTL` Cecilia Olofsdotter
+- **margareta** — Olof Nilsson Albrektsson × Malin Olofsdotter
+  - `GP4K-DX5` Margareta Olofsdotter
+  - `KG34-243` Margareta Olofsdotter
+  - `PXL3-S7R` Margareta Olofsdotter Bure
+- **lars** — Olof Nilsson Albrektsson × Malin Olofsdotter
+  - `L8WK-F1M` Lars Olofsson
+  - `PXLQ-G5C` Lars Olofsson
+- **nils** — Olof Nilsson Albrektsson × Malin Olofsdotter
+  - `LTQH-8L5` Nils Olofsson
+  - `PXLQ-W8Y` Nils Olofsson Linje
+- **olof** — Olof Nilsson Albrektsson × Malin Olofsdotter
+  - `LCF6-W5H` Olof Olofsson
+  - `PXLQ-J51` Olof Olofsson Bure
+- **anders** — Olof Nilsson Albrektsson × Malin Olofsdotter
+  - `G17B-47F` Anders Olofsdotter Bure
+  - `G648-DR4` Anders Olofsson
+  - `PXLQ-JRN` Anders Olofsson Nilsson
+- **nils** — Olof Olofsson × Anna Nilsdotter
+  - `LC7C-W8S` Nils Olofsson
+  - `PNMB-BKG` Nils Olofsson Bonde
+- **marit** — Ommund Bjelland × Gjertrud Sjursdatter Øksnevad
+  - `G333-7X2` Marit Omundsd Bjelland d.e
+  - `M3MC-4NX` Marit Omundsd Bjelland d.y
+- **jon** — Ommund Jonson Laland × Marit Jonsdatter VASHUS
+  - `G2G4-V9Z` Jon Ommundsen Laland d.e
+  - `PH7R-44R` Jon Ommundsen Laland d.y
+- **haldri** — Omund Monsen Edland × Joren Reiarsdatter Kyllingstad
+  - `L7FY-FLM` Haldri Omundsd Edland
+  - `M418-2BN` Haldri Omundsdatter Edland
+- **nils** — Omund Reime × Reime
+  - `GGRQ-RWS` Nils Amundson Skei
+  - `L44J-JS8` Nils Omundsen Reime
+- **berit** — Omund Reime × Reime
+  - `K2MF-YL8` Berit Omundsd Reime d.e
+  - `LQ5W-GR3` Berit Omundsd Reime d.y
+- **marit** — Omund Reime × Reime
+  - `L4YB-HCC` Marit Omundsd Reime d.e
+  - `P7ZW-LYJ` Marit Omundsd Reime d.y
+- **yoel** — On ibn Peleth al-Yaʿqūb × ?
+  - `L2H5-Q3R` Yoel ibn On
+  - `PX78-YVR` Yoel ibn On al-Yaʿqūb
+- **simon** — Onias II ben Simon I 41st High Priest × Mannaseh bint Hezekiah
+  - `9QQF-CG2` Simon I ben Onias II
+  - `LZBX-3NS` Simon II ben Onias II 42nd High Priest
+- **eva** — Onulphe de Wolvertem × Renewilde
+  - `GJ79-WGL` Eva Van Wolvertem
+  - `GKMW-XFJ` Eva de Wolvertem
+- **toralde** — Orm Hallvordson Kane × Toraldsdatter Hvit
+  - `GDZH-1ZB` Toralde Ormson Kane
+  - `GYQM-5TX` Toralde Ormson Kane
+- **hallvard** — Orm Hallvordson Kane × Toraldsdatter Hvit
+  - `GYQQ-ZQQ` Hallvard Ormsen Skoli
+  - `LRBL-B7N` Hallvard Ormson Skoli (født Kane)
+- **ogmund** — Orm Halvardsson × ?
+  - `GY3G-FZ3` Ogmund Ormssen
+  - `LRBL-YVS` Ogmund Ormsson
+- **gudrun** — Orm Ivarsen Sandven × Gyrid Bårdsdatter Torsnes
+  - `LHHC-845` Gudrun Ormsdatter Lydvo
+  - `PQL7-XFJ` Gudrun Ormsdtr
+- **berit** — Orm Jonsen Bjorland × Ragnhild Eriksdatter Torland
+  - `KJ5D-K7P` Berit Ormsdatter Bjorland d e
+  - `KNNX-PMZ` Berit Ormsdatter Bjorland d y
+- **lars** — Osmund Larsen Raunes × Guri Torkelsd Foss-Eikeland
+  - `L63V-JRD` Lars Osmundsen
+  - `MFN1-3P4` Lars Osmundson
+- **ola** — Osmund Olsen × Anna Omundsdatter
+  - `LH3B-FWP` Ola Osmundsen Vaagen
+  - `LH8N-X6H` Ola Osmundsen Vågen
+- **anna** — Osmund Olsen × Anna Omundsdatter
+  - `L4Y7-ZKQ` Anna Osmundsdatter
+  - `LZYC-9S2` Anna Osmundsdotter Vågen
+- **urihunu** — Osroes II de Parthie × nn d`Iberie
+  - `9CXH-HQZ` Urihunu de los Partos
+  - `PF8L-XPF` Urihunu des PARTHES
+- **peder** — Otte Strangesen Bild til Tange × Mette Ulfeld
+  - `GH6D-NBB` Peder Ottesen
+  - `KC3H-XT1` Peder Ottesen Bild i Vormark
+- **anne** — Otte Strangesen Bild til Tange × Mette Ulfeld
+  - `GSHF-CBF` Anne Ottesdatter Bild
+  - `LDQ1-MDT` Anne Ottosdatter Bild
+- **ottesdatter** — Otte Strangesen Bild til Tange × Mette Ulfeld
+  - `LZ75-FBQ` Ottesdatter Bild
+  - `LZT9-H1R` Ottesdatter Bild
+- **gisela** — Otto III. von Schweinfurt Herzog von Schwaben × Immilla di Torino
+  - `G44G-BCT` Gisela von Schweinfurt
+  - `PXS6-NSG` Gisela von Schweinfurt
+- **otto** — Otto IV. von Scheyern Pfalzgraf in Bayern × Heilika von Pettendorf
+  - `9Q9Q-1Z3` Otto I. 'der Rotkopf' von Wittelsbach Herzog von Bayern
+  - `G2CP-FG4` Otto VII. von Wittelsbach Pfalzgraf von Bayern
+- **jean** — Oudard III Hennequin × Guillemette de Mergey
+  - `GR8G-RPN` Jean Hennequin
+  - `GSMD-MPC` Jean II Hennequin
+- **calavia** — Pacuvius Calavius × Claudia Pulcher
+  - `G6RP-7W3` Calavia DE ROME
+  - `GKZ5-661` Calavia de Rome
+- **kirsten** — Palle Jørgensen Splid Fasti × Helvig Mogensdatter Krabbe
+  - `K4K1-NQX` Kirsten Pallesdatter Splid Fasti
+  - `K8FL-8RW` Kirsten Pallesdatter Splid Fasti
+- **bodil** — Palle Jørgensen Splid Fasti × Helvig Mogensdatter Krabbe
+  - `GQFD-RJD` Bodil Pallesdatter Splid
+  - `L788-JR7` Bodil Pallesdatter Splid
+  - `MD7J-V5S` Bodil Pallesdatter Splid
+- **barbara** — Palle Jørgensen Splid Fasti × Helvig Mogensdatter Krabbe
+  - `KVPR-M6M` Barbara Pallesdatter Splid Fasti
+  - `KVPR-ZSG` Barbara Pallesdatter Splid Fasti
+- **mette** — Palle Jørgensen Splid Fasti × Helvig Mogensdatter Krabbe
+  - `KZQH-XM5` Mette Pallesdatter Splid Fasti
+  - `KZXW-GN1` Mette Pallesdatter Splid Fasti
+- **johanne** — Palle Jørgensen Splid Fasti × Helvig Mogensdatter Krabbe
+  - `K8PV-LBP` Johanne Pallesdatter Splid Fasti
+  - `KHQR-51P` Johanne Pallesdatter Splid Fasti
+- **francesco** — Paolo Balbani × Filippa Totti
+  - `G6N1-269` Francesco Balbani
+  - `L7F9-T9S` Francesco Di Paolo Balbani
+- **karen** — Peder × Karen Torsteinsen
+  - `G9TZ-QSK` Karen Pedersdtr Joa
+  - `KHG8-MB9` Karen Persen
+- **ole** — Peder Eivindson Kluge × Eli Olsdatter Kyllingstad
+  - `GDLY-BK8` Ole Pedersen Kyllingstad d.e
+  - `PWLM-QYS` Ole Pedersen Kyllingstad d.y
+- **stig** — Peder Hvide Jurissen Jørgensen × ?
+  - `9ZZ8-1FH` Stig Pedersen
+  - `L6KV-STZ` Stig Skovgaard Pedersen
+- **bodil** — Peder Jensen Jensen Skjellerup Bonde × Maren Nielsdatter Borke
+  - `GZYK-CGM` Bodil Pedersd Schielderup
+  - `L84Q-G74` Bodil Pedersd Schjelderup
+- **ingegerd** — Peder Nielsen Krabbe × Ingeborg Rani
+  - `G39W-FDZ` Ingegerd Krabbe Pedersdotter
+  - `G47J-SWZ` Ingegerd Pedersdatter Krabbe
+- **paul** — Peder Paulson Borsheim × Berta Karlsdatter Myklebust
+  - `2S3R-YC7` Paul Pedersen
+  - `LVX2-18C` Paul Pederson Borsheim
+- **peter** — Peder Steyper Stefansson × Ingebjørg Magnusdatter
+  - `GDDX-YD4` Peter "den unge" Peterson på Sandven
+  - `GY3G-22T` Peter Ogmundsson Sponheim, den Ældre, Korsfarer
+  - `LK5S-GZL` Peter Peterson
+- **ogmund** — Peder Steyper Stefansson × Ingebjørg Magnusdatter
+  - `LRP5-HBK` Ogmund Petersen
+  - `LVQ4-YVZ` Ogmund Petersson Jorsalfarer Sponheim
+- **peder** — Peder Steyper Stefansson × Ingebjørg Magnusdatter
+  - `9VP3-8NY` Peder Jordsalfar Unge "Peterson Sandven, Sponheim"
+  - `GNHW-JHS` Peder Sandvin Pedersson
+- **sissel** — Peder Taraldsen Løland × Anna Bjørnsdatter Løland
+  - `K8YL-BBC` Sissel Pedersdatter Løland
+  - `MFG7-DWS` Sissel Pedersdatter Løland
+- **astri** — Peder Taraldsen Løland × Anna Bjørnsdatter Løland
+  - `KCH1-V8C` Astri Pedersdatter Løland
+  - `KZTP-XNH` Astri Pedersdatter Løland
+- **barbro** — Peder Tollaksen Kartevoll × Gitlaug Olsd Tjåland
+  - `LW13-CK2` Barbro Pedersdatter
+  - `MFN7-WSR` Barbro Pedersen
+- **ingeborg** — Peder Tollaksen Kartevoll × Gitlaug Olsd Tjåland
+  - `26LH-GQQ` Ingeborg Pedersdatter Kartevoll
+  - `GLQL-72Y` Ingeborg Pedersdtr
+  - `MFN9-YXR` Ingeborg Pedersen
+- **gitlaug** — Peder Tollaksen Kartevoll × Gitlaug Olsd Tjåland
+  - `26L7-D8D` Gitlaug Pedersdatter
+  - `LWVS-2Z8` Gitlaug Pedersen
+  - `MFFV-VTR` Gitlaug Pedersen
+- **anders** — Pehr Pehrsson Hagman × Maria Benjaminsdotter
+  - `GXZ6-JL3` Anders Pehrsson
+  - `LR25-2HP` Anders Pehrsson
+  - `LRLM-6Y3` Anders Pehrsson
+  - `MMR2-2RG` Anders Pehrsson Fröm
+- **gedor** — Penuel ibn Hur al-Yehuda × Penuel
+  - `94KJ-6GG` Gedor
+  - `P46V-FRH` Gedor ibn Penuel al-Yehuda
+- **ingeborg** — Per Andersson × Karin Hansdotter
+  - `GD3V-TZR` Ingeborg Persdotter
+  - `M387-K49` Ingeborg Persson
+- **david** — Per Isaksson × Cecilia Olofsdotter
+  - `GD97-XSJ` David Persson
+  - `PWDV-X1N` David persson
+- **lars** — Per Knutsen Helmikstøl × Inga Larsdatter Helmikstøl
+  - `GQNH-J44` Lars Persen Forsand
+  - `GQNH-N2R` Lars Persen Forsand
+- **mans** — Per Månsson × Kierstin Larsdotter
+  - `MGQ8-CHK` Mans Pehrsson
+  - `MMPD-DNQ` Mans Pehrsson
+  - `MMPV-S67` Mans Pehrsson
+- **brita** — Per Månsson × Kierstin Larsdotter
+  - `KZ7M-M3Y` Brita Pehrsson
+  - `KZHL-S5C` Brita Persdotter
+- **kerstin** — Per Olofsson × Anna Karin Larsdotter
+  - `P6KF-S14` Kerstin Anna Karin Persdotter Olofsdotter
+  - `P6KX-YNY` Kerstin Anna Mattsson Mattison Olofsdotter
+  - `P6VY-JP6` Kerstin Anna Olofsdotter
+- **olof** — Per Olofsson × Anna Karin Larsdotter
+  - `P6KF-W2V` Olof Hardvardson Persson
+  - `P6VT-PPJ` Olof Olofsson
+  - `PCQD-XDP` Olof Persson
+- **simon** — Per Olofsson × Anna Karin Larsdotter
+  - `P6VY-6M5` Simon PERSSON
+  - `P6VY-MB9` Simon Persson
+- **halvar** — Per Olofsson × Anna Karin Larsdotter
+  - `P6KX-BQM` Halvar Olofsson
+  - `P6VY-2JB` Halvar Olofsson
+- **elisabet** — Per Rasmussen Underberge × Åsa Levik
+  - `G9TZ-3VM` Elisabet Pedersdotter
+  - `K84F-YVD` Elisabet Persdatter Underberge
+- **ulam** — Peresh ben Machir × Peresh
+  - `9CHT-Q57` Ulam
+  - `P46L-VFT` Ulam ben Peresh
+- **ariobarzanes** — Pharnabazus II × Apama
+  - `94BJ-GH2` Ariobarzanes I
+  - `94BJ-GHD` Ariobarzanes II Of Phrygia
+- **katharina** — Philipp von Wildenberg IV × Johanna von der Mark
+  - `L5BV-K75` Katharina von Wildenberg
+  - `M1C8-T9L` Katharina von Wildenburg
+- **orseolo** — Pietro I Orseolo XXIII Doge di Venezia × Felicita Malipiero
+  - `PFS9-W6M` Orseolo
+  - `PFSS-D4G` Orseolo
+- **orseolo** — Pietro Orseolo II × Maria Candiano
+  - `GRHG-Y6M` Orseolo
+  - `PFS9-D6R` Orseolo
+  - `PFS9-HVH` Orseolo
+- **plesron** — Plaserius I  of the Cimmerians × Lady Of Plaserius Of The Cimmerians
+  - `L6F8-5HV` PLESRON, I King of the Cimmerians
+  - `PQDW-XBF` Plesron I  of the Cimmerians
+- **eliacor** — Plesron I  of the Cimmerians × Lady Of Cimmeriod
+  - `L6F8-541` Eliacor
+  - `P4DZ-JFT` Eliacor I  of the Cimmerians
+- **petronius** — Pompeius Probus de Rome × Proba Maecia De ROME
+  - `G1J2-SVF` Petronius Probianus I DE ROME
+  - `PWR9-QSX` Petronius Probus de Rome
+- **pontius** — Pontius Paulinus × Proba Probus
+  - `G5D9-DQV` Pontius Anicus Paulinus
+  - `GLPB-MT6` Pontius Paulinus Augustorii of Gironde
+- **julia** — Prasutagus of Britain's Icenians × Boudica verch Mandubratius of the Iceni
+  - `9397-DD7` Julia Victoria Panardun verch Prasutigas
+  - `L8WM-WN9` Julia Victoria verch Prasutagus
+  - `LLMN-RG9` Julia Victoria verch Prasutagus
+  - `LVV9-H13` Julia Victoria verch Prasutagus
+  - `LZFR-4BG` Julia ferch Prasutagus of the Iceni
+- **hvalimir** — Prelimir Krajinović × ?
+  - `L1Y3-YT6` Hvalimir Krajinović Prelimirović of Travunija
+  - `PCSG-ZDZ` Hvalimir Krajinović of Travunija
+- **knez** — Prosigoj Višeslavić of Serbia × ?
+  - `G1WP-526` Knez Vlastimir Višeslavić of Serbia
+  - `G1WP-9J8` Knez Časlav Strojimirović Vlastimirović of Serbia
+- **sabu** — Ptahshepses III de Memphis × ?
+  - `G5KY-5LC` Sabu Kem  High Priest of Ptah
+  - `LXDJ-6BZ` Sabu Kem , High Priest of Ptah
+- **philadelphus** — Ptolemy I Soter × Berenice I Magides
+  - `LBJH-P7H` Philadelphus Ptolemy of Egypt
+  - `LZV3-QGW` Philadelphus Ptolemy of Egypt
+- **ptolemy** — Ptolemy V Epiphanes, Pharaoh of Egypt × Cleópatra I Syra de Egipto Princesa de Siria
+  - `G758-LYH` Ptolemy Philometor Pharaoh of Egypt
+  - `G758-RQ2` Ptolemy VI Philometor
+  - `LZVD-J3S` Ptolemy VIII Euergetes II, Pharaoh of Egypt
+- **ptolemy** — Ptolemy V Epiphanes, Pharaoh of Egypt × Cleópatra I Syra de Egipto Princesa de Siria
+  - `G758-5KQ` Ptolemy IV Philometor Pharaoh of Egypt
+  - `G758-LYH` Ptolemy VI Philometor
+  - `LZVD-J3S` Ptolemy VIII Euergetes II, Pharaoh of Egypt
+- **cleopatra** — Ptolemy VIII Euergetes II, Pharaoh of Egypt × Cleopatra Thea Eueteria of Egypt III
+  - `L2BD-KWK` Cleopatra V Selene I  Queen of Egypt
+  - `LVS6-874` Cleopatra V Tryphaena, Queen from the Ptolemaic Dynasty of Egypt
+- **ptolemy** — Ptolemy VIII Euergetes II, Pharaoh of Egypt × Cleopatra Thea Eueteria of Egypt III
+  - `LC2H-HVT` Ptolemy IX Sotor II Pharaoh d'Egypt
+  - `LRV2-B1H` Ptolemy Memphites half-brother unknown parent
+  - `PQCM-WG2` Ptolemy X Alexander I Philomentor Egypt
+- **ptolemy** — Ptolemy VIII Euergetes II, Pharaoh of Egypt × Cleopatra Thea Eueteria of Egypt III
+  - `LC2H-HVT` Ptolemy IX Ptolemaic
+  - `PJX2-DTV` Ptolemy X Alexander I Philomentor Egypt
+- **cleopatra** — Ptolemy XII Auletes × Cleopatra V Tryphaena, Queen from the Ptolemaic Dynasty of Egypt
+  - `LDBC-3NL` Cleopatra VII Philopator
+  - `LRVL-561` Cleopatra VII Philopator
+- **tola** — Puah ben Dodo × Puah
+  - `G7NR-V1Q` Tola BEN ISSACHAR
+  - `P4KK-6DC` Tola Ben Puah
+  - `PFFF-MTF` Tola ben Puah
+- **quintus** — Publius Cornelius Scipio Nascica × Licinia Crassa Secunda
+  - `GLMJ-76H` Quintus Caecilius Metellus Celer
+  - `GZ2D-Q3V` Quintus Caecilius Metellus Pius Scipio
+- **publius** — Publius Cornelius Scipio Nasica Consul in 191 BC × Caecilia Metella
+  - `GJ19-S83` Publius Cornelius Lentulus Marcelinus  née Marcus Claudius Marcellus
+  - `GZT7-QRW` Publius Cornelius Scipio Nasica Corculum Triumvir
+- **publius** — Publius Cornelius Scipio Nasica Corculum Triumvir × Cornelia La Mayor
+  - `LD53-276` Publius Cornelius Nasica Serapio SCIPIO DE ROME-SCIPIO DE ROME
+  - `PMZW-QJP` Publius Cornelius Scipio Nasica Serapio of Rome, II
+- **cornelia** — Publius Cornelius Scipio “Africanus” × Aemilia Paulla Tercia
+  - `GZLN-K37` Cornelia Africana Minor
+  - `P4KW-TFV` Cornelia La Mayor
+- **delphia** — Publius Delphius Peregrinus De Rome × Alfia De Rome
+  - `G8S9-J25` Delphia DE ROME-AFER DE ROME
+  - `PMK4-WMM` Delphia De Rome
+- **domitia** — Publius Domitius Calvisius Tullus Ruso Calvisii × Domicia Lucilla Maior DE ROME
+  - `GPPN-XR7` Domitia Lucilla
+  - `L71K-47W` Domitia Lucilla Calvilla Minor
+  - `LVDX-MJS` Domitia Lucilla II
+- **licinia** — Publius Licinius Crassus Dives Mucianus × Claudia Pulcher
+  - `GGD4-F2N` Licinia Crassi  Minor
+  - `GZLV-NXP` Licinia Varo Maior
+- **publius** — Publius Quinctilius Varus -Roman General and Politician × Claudia Pulchera Messalina DE ROME
+  - `GX6G-1WG` Publius Calvisius Ruso I "El Mayor" de Roma
+  - `PXX6-Q9X` Publius Quinctilius Varus the Younger
+- **capoir** — Pyrr Ap Sawl  King of Britain × Pyrr ap Samuel Penissel
+  - `L8M3-H5T` Capoir ap Pyrr
+  - `LZBX-32R` Capoir verch Pyrr
+- **quintus** — Quintus Anicius Faustus Sextus di Anicii × Sergia Paulla Lucia of Rome
+  - `9Q68-R7D` Quintus Anicius Faustus of Tunisia
+  - `LJJM-SCX` Quintus Anticus Paulinus II
+- **quintus** — Quintus Anicius Faustus of Tunisia × Juliana Asinia V of The Roman Empire
+  - `L299-FDP` Quintus Anicius Paulinus Faustus
+  - `LKC9-KLG` Quintus Anicius Paulinus Faustus, Senator of Rome Procounsel of Africa
+- **quintus** — Quintus Aurelius Symmachus Of Roman Empire × Rusticiana of Rome
+  - `G21Z-3NN` Quintus Aurelius Symmachus
+  - `K8Q3-4BJ` Quintus Fabius Memmius Symmachus
+- **caecilia** — Quintus Caecilius Metellus Macedonicus × Aemilia Lepida
+  - `GGFL-6PS` Caecilia Metella Minor
+  - `GGFL-PW6` Caecilia Metella Tertia
+- **lucius** — Quintus Caecilius Metellus Macedonicus × Aemilia Lepida
+  - `GG8J-MMK` Lucius Caecilius Metellus Diadematus Senator Romano
+  - `PMB1-GXD` Lucius Quintus Caecilius Metellus Macedonicus DE ROME
+- **marcia** — Quintus Marcius Barea Sura Di Roma Senator of Rome × Antonia Furnilla Di Roma
+  - `L2PN-BXG` Marcia Di Roma
+  - `LVDF-BW5` Marcia Furnilla
+  - `LXSJ-VWK` Marcia Furnilla
+  - `LZBC-DG5` Marcia Furnilla
+- **servilia** — Quintus Servilius Caepio "the Elder" × Metalla Terentia Caepio de Rome
+  - `GZGR-M89` Servilia Caepia
+  - `L6FW-G4N` Servilia Major
+- **quintus** — Quintus Sulpicius Rufus × Caepionia Crispina DE ROME
+  - `LKJ1-SVR` Quintus Marcius Barea Soranus
+  - `LXWW-9KB` Quintus Marcius Barea Sura Di Roma Senator of Rome
+  - `LXWW-9NC` Quintus Sulpicius Camerinus Peticus
+- **sheba** — Raamah ben Cush × Raamah Ben Cush HA-NOACH
+  - `L5G7-M7X` Sheba
+  - `PNVM-ZNY` Sheba ben Raamah
+- **dedan** — Raamah ben Cush × Raamah Ben Cush HA-NOACH
+  - `L1KP-ZWC` Dedan
+  - `PNVM-MHY` Dedan ben Raamah
+- **dedán** — Raamah ben Cush × Raamah Ben Cush HA-NOACH
+  - `P6XL-7G9` Dedán
+  - `PXCS-LRN` Dedán
+- **elyakim** — Rabbi Yochanan HaSandler × Damaris HaSandler
+  - `GJWV-55W` Elyakim ben Rav Yokhanan
+  - `PM89-2BC` Elyakim ben Rav Yokhanan
+  - `PM89-2BZ` Elyakim ben Rav Yokhanan
+  - `PM89-CDS` Elyakim ben Rav Yokhanan
+  - `PM89-T6F` Elyakim ben Rav Yokhanan
+  - `PM8S-4BW` Elyakim ben Rav Yokhanan
+  - `PM8S-FM3` Elyakim ben Rav Yokhanan
+  - `PM8S-MY4` Elyakim ben Rav Yokhanan
+  - `PM8S-X6Y` Elyakim ben Rav Yokhanan
+- **yehoshua** — Rabbi Yochanan HaSandler × Damaris HaSandler
+  - `GVCW-BHZ` Yehoshua HaSandler
+  - `PM8S-3J7` Yehoshua HaSandler
+  - `PM8S-DRS` Yehoshua HaSandler
+- **asad** — Rabi'a bin Nizar al-Faras × Umm al-Aṣbū bint al-Hafi
+  - `LV9P-Y7S` Asad BIN RABI'A Bin Nizar
+  - `PXZN-RYG` Asad bin Rabi'a bin Nizar
+- **carisco** — Radagaisus Hasdingii, Chief of the Gunthungi Goths × Cécilia de Bourgogne
+  - `L2F6-8WG` Carisco  king of the Vandals
+  - `LW1Y-MWH` Carisco of the Vandals Roi des Hérules et des Vandales Hasdings
+- **poppon** — Radboud I van Friesland × Erika van Ascanie
+  - `G567-GK8` Poppon Aldegiesl Van Friesland
+  - `P97M-VGZ` Poppon II van Friesland
+- **cynewise** — Raedwald of East Anglia × Sigwise of Essex
+  - `L4L9-TDY` Cynewise  Queen of Mercia
+  - `P7Z2-7S3` Cynewise des Angles of East Anglia
+- **björn** — Ragnar Sigurdsson × Aslaug Sigurðardóttir Queen of Norway and Sweden And Denmark
+  - `PFK6-SWD` Björn 'Järnsida' Ragnarsson
+  - `PMDZ-M97` Björn Ragnarsson
+- **ransuide** — Raoul Arnould de Hainaut × Liegard de Namur
+  - `G4ZF-D48` Ransuide de Lillers
+  - `PZRH-YPJ` Ransuide de Valenciennes
+- **lancelin** — Raoul Ier de Beaugency × Mathilde de Vermandois
+  - `949X-BXP` Lancelin DE Beaugency III, Seigneur
+  - `KZ5B-66Q` Lancelin de Beaugency III
+- **richard** — Raoul de Beauffou × ?
+  - `P6F3-6Y6` Richard De Beauffoe
+  - `PFMC-LC2` Richard de Beauffou
+- **jean** — Raoul de Roye I × Marie Le Seigneur
+  - `G13W-N1S` Jean de Roye
+  - `G1DK-BTG` Jean de Roye
+- **mathieu** — Raoul de Roye II × Marie de Ville de la Ferté-en-Ponthieu
+  - `9CH7-TQ1` Mathieu de Roye
+  - `GDGK-S1C` Mathieu de la Ferté de Roye
+- **marie** — Raoul de Roye II × Marie de Ville de la Ferté-en-Ponthieu
+  - `G699-KKP` Marie de Roye
+  - `GLCM-413` Marie de Roye
+- **gautier** — Raoul de Vexin - de Valois IV × Adele De Bar Sur Aube De Valois
+  - `9WQY-17N` Gautier Walter DeCrespy DeVexin
+  - `P6YD-M5T` Gautier de Valois
+- **alix** — Raoul de Vexin - de Valois IV × Adele De Bar Sur Aube De Valois
+  - `GJR2-7VD` Alix Elizabeth deValois
+  - `P6BD-922` Alix de Valois
+- **inger** — Rasmus Andersson BRAUT × Stine Olson SÆRHEIM
+  - `9V1T-X2D` Inger Rasmusdatter Bore
+  - `LDCZ-8WW` Inger Rasmussen
+- **ingrid** — Rasmus Eivindson Hauge × Malena Lauritsd. TÅRLAND
+  - `KLBM-XTW` Ingrid Rasmusd. BRAUT
+  - `MFF2-D7N` Ingrid Rasmusen
+- **kari** — Rasmus Pedersen Underberge × Marita Torgersdatter Byrkja
+  - `G9TC-524` Kari Rasmusdatter
+  - `KLFH-LF5` Kari Rasmusdatter Under Berge
+- **marita** — Rasmus Pedersen Underberge × Marita Torgersdatter Byrkja
+  - `LHNB-NMX` Marita Rasmusdatter Berge d.e.
+  - `LTDZ-QDJ` Marita d. y. Rasmusdatter U- Berge
+- **ola** — Rasmus Rasmussen Kolnes × Kari Olsdatter Kolnes
+  - `K1V5-229` Ola Rasmussen Kolnes
+  - `K1V5-2FF` Ola Rasmussen Kolnes
+- **anna** — Rasmus Rasmussen Kolnes × Kari Olsdatter Kolnes
+  - `93G3-FFL` Anna Rasmusdtr. Kolnes
+  - `K1V5-2TG` Anna Rasmusdtr. Kolnes
+- **didrik** — Rasmus Sveinsen Erevik × Todni Tormodsdatter Østabø
+  - `MFG7-D3X` Didrik Rasmussen Lunden
+  - `P9H2-9TQ` Didrik Rassmussen Lunden
+- **rasmusdatter** — Rasmus Svensen Kolnes × datter
+  - `G3GG-BZP` Rasmusdatter Kolnes
+  - `KL6D-LGF` Rasmusdatter Kolnes
+  - `LH8N-9DK` Rasmusdatter Kolnes Sømme
+- **rasmussdatter** — Rasmus Togersen × Rasmus Togersen
+  - `L4FH-3VJ` Rasmussdatter
+  - `L4FH-3VN` Rasmussdatter
+  - `L4FH-3VV` Rasmussdatter
+- **rasmusdatter** — Rasmus Toresen Underberge I × Berita Jonsdatter
+  - `KL4G-MBV` Rasmusdatter
+  - `KL4L-TC1` Rasmusdatter
+- **richemer** — Ratherius Magnus  Of The Salian Franks × Grotte of the Menapii, of the Sicambrian Franks
+  - `9HPH-T8S` Richemer  I Franks
+  - `L6G4-Y2P` Richemer I Mangus , King of the Franks
+  - `LL9H-9N7` Richemer I de Lorraine King of the Sicambrian Franks
+- **abijah** — Rehoboam ben Solomon Ha David 1st King of Judah × Maachah bat Uriel or Absalom of Abiheah
+  - `GMC2-2LX` Abijah ben Rehoboam  2nd King of Judah
+  - `GMC2-85B` Abijah ben Rehoboam 2nd King of Judah
+  - `GMC2-8HF` Abijah ben Rehoboam 2nd King of Judah
+  - `GMC2-8HX` Abijah ben Rehoboam 2nd King of Judah
+  - `GMC2-DB9` Abijah ben Rehoboam 2nd King of Judah
+  - `GMC2-J8Z` Abijah ben Rehoboam 2nd King of Judah
+  - `GMC2-JBC` Abijah ben Rehoboam 2nd King of Judah
+  - `GMC2-K94` Abijah ben Rehoboam 2nd King of Judah
+  - `GMC2-K9H` Abijah ben Rehoboam 2nd King of Judah
+  - `GMC2-L4G` Abijah ben Rehoboam 2nd King of Judah
+  - `GMC2-N57` Abijah ben Rehoboam 2nd King of Judah
+  - `GMC2-N5Q` Abijah ben Rehoboam 2nd King of Judah
+  - `GMC2-NHZ` Abijah ben Rehoboam 2nd King of Judah
+  - `GMC2-P11` Abijah ben Rehoboam 2nd King of Judah
+  - `GMC2-R9D` Abijah ben Rehoboam 2nd King of Judah
+  - `GMC2-TQQ` Abijah ben Rehoboam 2nd King of Judah
+  - `GMC2-Z7R` Abijah ben Rehoboam 2nd King of Judah
+  - `GMC2-Z7T` Abijah ben Rehoboam 2nd King of Judah
+- **goswin** — Reiner II van Millen × ?
+  - `KC5G-MRC` Goswin I van Millen
+  - `PF6X-XS7` Goswin II de Born
+- **salentin** — Rembold V. von Isenburg-Kempenich × Hedwig von Heimbach
+  - `K8N7-6GN` Salentin I von Isenburg
+  - `PQZZ-DXW` Salentin von Isenburg
+- **clémence** — Renaud Ier de Bar × Gisèle de Vaudémont
+  - `LDMD-8L3` Clémence DE BAR-LE-DUC
+  - `PF2N-3WN` Clémence de Bar
+- **ermentrude** — Renaud de Roucy comte de Reims × Albérade de Lorraine
+  - `LCFL-9DP` Ermentrude Countess Of Rheims
+  - `PFYT-96V` Ermentrude de Roucy
+- **serug** — Reu ben Peleg of Lagash × Ora bint Ur of Babylon
+  - `9HY3-22F` Serug  bar Reu
+  - `LZ8C-SST` Serug ben Reu
+- **tiberius** — Rhescupopris III Du BOSPHORE × Saracatsanes
+  - `GZTT-9YT` Tiberius Julius Ininthimeus de Bosphore
+  - `P7WR-4H9` Tiberius Julius Rhescuporis IV, Aspurgidail DU BOSPHORE
+- **richard** — Richard de Rouen Comte de Rouen × Ermentrude
+  - `PFF8-QT2` Richard d' Amiens Comte d' Amiens
+  - `PZN7-RDG` Richard d'Amiens
+- **odomir** — Richemir I of Sicambria × Athildis  of Rugij of Saxony
+  - `99FP-G3R` Odomir De Lorraine De Los Francos Sicambres
+  - `9HL1-S1X` Odomir I of Toxandria
+  - `L299-W8K` Odomir der Sicambrische Franken
+- **ola** — Roald Olsen Fuglestad × Guri Tolleivsdatter Espeland
+  - `L6SQ-YLM` Ola Roaldsen Nordås
+  - `LDBY-X1Y` Ola Roaldson Nordås
+- **guri** — Roald Olsen Fuglestad × Guri Tolleivsdatter Espeland
+  - `2Z8Q-P48` Guri Roaldsdatter NORDÅS
+  - `GG83-45T` Guri Roaldsdatter Nordås
+- **robert** — Robert De Crux × Clémence De Saint-Saulge
+  - `G5KV-MR4` Robert II de Crux la Ville
+  - `PS83-LFY` Robert Ii De Crux
+- **robert** — Robert I de Béthune × ?
+  - `L2TG-PNX` Robert de Bethune
+  - `P644-RZ1` Robert de Béthune II
+- **robert** — Robert Ier 'le Frison'  comte de Flandre × Gertrud Billung von Sachsen
+  - `9QS2-17L` Robert II de Flandre le Hiérosolymitain
+  - `P6KT-XJH` Robert ll Ollec Of Flanders
+- **agnes** — Robert de Conteville × Mathilde de Montgommery
+  - `M8X3-52W` Agnes de Conteville
+  - `PFHC-CK2` Agnes de Mortain
+- **robert** — Robert de Haspengau × Williswinda van Wormsgau
+  - `9HS2-1D7` Robert Thuringbert of Wormsgau Count of Wormsgau and Rheingau, Hertog van Hesbaye
+  - `PZNW-8QQ` Robert VI vom Wormsgau
+- **elisabeth** — Robert de Vergy × Élisabeth de Dijon
+  - `G6TX-Q7F` Elisabeth DE VERGY
+  - `PNS4-34L` Elisabeth de Vergy
+- **robert** — Robin Von Esch zu Bissen Von Useldeng × ?
+  - `9C7F-JJB` Robert de Bissen
+  - `P41G-9BQ` Robert von Esch
+- **william** — Roger de Beaumont × Adeline de Meulan
+  - `G5GC-WX3` William de Beaumont
+  - `L62H-NM5` William de Beaumont
+- **guillaume** — Roger de Beaumont × Adeline de Meulan
+  - `GVDX-J6P` Guillaume de Beaumont
+  - `PFX6-NR1` Guillaume de Beaumont, Abbot of Monastery de Bec
+- **hadwide** — Roger de Joinville I × Aldérade de Vignory
+  - `G5GC-DT2` Hadwide de Joinville
+  - `GPMK-NR2` Hadwide de Luxembourg
+- **robert** — Roger de Montgommery Seigneur d’Alençon × Mabel de Bellême Dame d'Alençon
+  - `9C9F-XG2` Robert de Belleme II
+  - `9HZL-15C` Robert de Bellême 'de Montgommery 3rd Earl of Shrewsbury
+- **bjørn** — Rolf Halvardson × Gudbjørg Ketilsdatter
+  - `G4RS-FPQ` Bjørn Rolfsen
+  - `G76V-78H` Bjørn Rolfsen
+- **angus** — Romaich MacFincormach × ?
+  - `9HGT-24T` Angus
+  - `G766-XYZ` Angus Picts
+- **da** — Ru Wang × Wang
+  - `LD22-PFB` Da Bao Wang
+  - `LD22-PNL` Da Bin Wang
+  - `LD83-76L` Da Liang Wang
+- **crundmael** — Rónán mac Colmáin O'Chennselaig, King of Leinster × Eithne ingen Chummascaig
+  - `9C9Z-XY6` Crundmael 'Erbuilc' mac Ronan King of Kingdom of Osraige Kilkenny, Ireland
+  - `GLFW-2S4` Crundmael Erbuil macRonain O'cheinnselaig 18th king of Uí Cheinnselaig
+- **birger** — Rörik Birgersson × Katarina Folkesdotter Ängel
+  - `G1LV-FYB` Birger Röriksson
+  - `GPFL-T5Q` Birger Röriksson Balk
+  - `MC2P-TDS` Birger Snedbjelke Roriksson
+- **sigeberht** — Saeward of Essex × Æthelgede Queen Of East Saxon
+  - `G265-J3Z` Sigeberht "the Little"  King of the East Saxons
+  - `G5H5-7X9` Sigeberht of Essex III, Parvus
+- **son** — Saeward of Essex × Æthelgede Queen Of East Saxon
+  - `G26G-FX5` Son of Saeward
+  - `GWSD-NBY` Son of Saeweard
+- **unattested** — Saeward of Essex × Æthelgede Queen Of East Saxon
+  - `G265-R5L` Unattested son one
+  - `G265-XCX` Unattested son two
+- **smbat** — Sahak I Bagratuni Prince of the Bagratides × Isaac Sahak I. Bagratides
+  - `GTPQ-2FH` Smbat III Bagratuni
+  - `KH1H-V8Q` Smbat III Of Armenia
+- **zerubbabel** — Salathial ben Neri × Hachalya bint Jeconiah
+  - `9CSX-MD8` Zerubbabel
+  - `PJN2-99F` Zerubbabel ben Shealtiel ben Neri
+- **bethlehem** — Salma ibn Hur al-Yehuda × MRS SALMA BEN HUR
+  - `P46J-89K` Bethlehem
+  - `P46J-HRF` Bethlehem Judah
+- **zorites** — Salma ibn Hur al-Yehuda × MRS SALMA BEN HUR
+  - `9H1R-R6M` Zorites
+  - `P46J-5H5` Zorites
+  - `P46V-8CH` Zorites None
+- **mithridates** — Sames II Theosebes Dikaios × Pythodoris bat Mithradates V
+  - `9CCY-J59` Mithridates I CALLINICUS
+  - `LV9P-C16` Mithridates I Callinicus
+- **maren** — Samuel Pedersen Høyland × Maren Pedersdatter Bloch
+  - `GGRQ-G6V` Maren Samuelsdatter Vatne
+  - `K159-28X` Maren Samuelsdatter Vatne
+- **peder** — Samuel Pedersen Høyland × Maren Pedersdatter Bloch
+  - `LHDQ-4QB` Peder Samuelsen Vatne
+  - `MZM2-6W8` Peder d y Samuelsen Vatne Åse
+- **marken** — Samuel Samuelsen Vatne × Lisbet Henriksdatter Schurman
+  - `2MKK-SW5` Marken Samuelsdatter Vatne
+  - `KCFX-KXW` Marken Samuelsen
+- **vologaeses** — Sanatruces I Armenia King × UNKNOWN
+  - `L8RY-XZS` Vologaeses I King of ARMENIA
+  - `LXV2-PMP` Vologaeses I King of ARMENIA
+- **mongan** — Sarain mac Maine Dal n-Araidhe × ?
+  - `2Z8Q-P3B` Mongan Mac SARAIN
+  - `LB23-XSZ` Mongan mac Sarain Dál n-Araidi
+- **sennacherib** — Sargon II 'Sharru-kinu' Sargonid of Assyria × Athalia bar Jotham of Judah
+  - `94BJ-L6H` Sennacherib
+  - `P7P5-1WP` Sennacherib, King of the Neo-Assyrian Empire
+- **vram** — Savasp II Arcrouni × Artvas Mamikonian
+  - `G8D3-JCD` Vram Arcrouni
+  - `PXCR-PTM` Vram Arcrouni
+- **beaw** — Sceldius Sceldwa Scyld Sceafing Skjaldun Skjold Sceafsson II De'Troy × Skjjold Skjald des Asgard des Ases
+  - `9S56-F4D` Beaw
+  - `L2LD-39T` Beaw
+  - `L2LD-SCN` Beaw Beowulf Longobard
+  - `LVQ1-NWZ` Beaw Trojan
+  - `MWSV-HQX` Beaw of Scyld
+- **beowa** — Sceldius Sceldwa Scyld Sceafing Skjaldun Skjold Sceafsson II De'Troy × Skjjold Skjald des Asgard des Ases
+  - `L2LD-9PT` Beowa Beaw Trojan
+  - `L2LN-NVJ` Beowa Beaw Troy Trojan
+- **aldroen** — Selyfan ap Gradlon × Flavia Ferch Patricius Flavius de Rome
+  - `LHW3-3RB` Aldroen ap Selyf
+  - `LKBZ-8MJ` Aldroen ap Selyfan
+- **publius** — Senator Pulius Mucius Scaevola Minor of Rome × Laelia Major de Rome
+  - `L5YR-4J4` Publius Cornelius Scipio Nascica
+  - `LRJ7-T4W` Publius Mucius Scaevola
+- **esarhaddon** — Sennacherib, King of the Neo-Assyrian Empire × Tashmetum-sharrat Of Babylon princess of Babylon
+  - `94BJ-LDB` Esarhaddon
+  - `P7PR-WYV` Esarhaddon , King of the Neo-Assyrian Empire
+- **lucius** — Septimus Odaenathus, King of Palmyra × Zenobia bat Zabbai of Palmyra
+  - `L2BM-CXZ` Lucius Julius Aurelius Septimius Vaballathus Athendodorus
+  - `L7J2-JWZ` Lucius Julius Aurelius Septimius Vaballathus of Palmyra
+- **enos** — Seth ben Adam 2nd Patriarch × Azûrâ bint Adam
+  - `LZJ1-H8K` Enos
+  - `PJTR-S33` Enos ben Seth 3rd Patriarch
+- **anders** — Sevat Johannesen Leistrudlie × Marit Andersdatter Roo
+  - `9J25-W17` Anders Sevatsen Leistrudlie
+  - `9J25-WB6` Anders Sevatsen Leistrudlie
+  - `9J25-WBG` Anders Sevatsen Leistrudlie
+- **ole** — Sevat Olsen × Birgit Nielsdtr
+  - `P62G-5LR` Ole Sevatsen
+  - `P62P-77X` Ole Sevatsen
+- **gaius** — Sextus Julius Caesar I × Popilia Laenates
+  - `L1S9-HCV` Gaius Antonius
+  - `L6ZF-DPP` Gaius Julius Caesar II
+- **mattithiah** — Shallum × A
+  - `G68G-T9Y` Mattithiah
+  - `GVC8-SCN` Mattithiah
+- **ashur** — Shamshi Adad IV King d'Assyrie × of Babylon
+  - `GPFM-X9H` Ashur Nasir Apli I King of Assyria
+  - `PF83-44H` Ashur Nasir Pal I van Assyrië
+- **yazdagird** — Shapur ben Shapur Meshanshah × ?
+  - `PNPX-FH5` Yazdagird Son Of Shapur
+  - `PNPX-GXF` Yazdagird Son Of Shapur
+  - `PNPX-XGL` Yazdagird Son Of Shapur
+- **eber** — Shelah II Ben-Cainan II × Me'ak bat Kesed
+  - `L61H-K1Q` Eber Ben-Shelah II
+  - `L6BG-9RX` Eber Ibnshelan ben Salah
+  - `L6Q8-8MH` Eber ben Shelah
+- **eber** — Shelah II Ben-Cainan II × Mu'ak bint Madai
+  - `L6BG-9RX` Eber
+  - `L6Q8-8MH` Eber ben Shelah
+- **arphaxad** — Shem ben Noah × Sedeqetelebab Eliakim Mutwashluck
+  - `PJCB-LR6` Arphaxad
+  - `PJZZ-D19` Arphaxad Shem
+- **kana'an** — Shibly Malouf × Shibly Malouf
+  - `MLXR-B8K` Kana'an Malouf
+  - `MLXR-BDW` Kana'an Malouf
+- **tola** — Shimron ben Issachar × ?
+  - `GG5P-FZM` Tola ben Shimron of Samaria
+  - `GGXY-PS7` Tola ben Shimron of Samaria
+- **reaiah** — Shobal ben Hur × ?
+  - `LZ27-S1W` Reaiah
+  - `P46J-Y9X` Reaiah Haroeh ibn Shobal
+- **aribath** — Shomron ibn Molich × Shomron
+  - `G9WT-K13` Aribath Bint Shomron ( Of Zabran)
+  - `G9WT-LKG` Aribath Bint Shomron ( Of Zabran)
+  - `G9WY-SSM` Aribath bat Shomron
+- **rasueja** — Shushan ben Elam × ?
+  - `9CD1-2KG` Rasueja Bat Shushan
+  - `9WP8-LCP` Rasueja Bat Shushan
+  - `G6RP-CDZ` Rasueja Bat Shushan bat Elam
+- **eran** — Shuthelah ben Ephraim × Sutela ibn ʾEfrayim
+  - `GWYT-P7C` Eran
+  - `P4F6-67C` Eran  of Shuthelah
+- **bered** — Shuthelah ben Ephraim × Sutela ibn ʾEfrayim
+  - `GWYY-M5M` Bered
+  - `P4FX-C3F` Bered  of Shuthelah
+- **moulay** — Sidi Mohammed ben Abdallah Mohammed III × ?
+  - `GW9J-279` Moulay Hicham Ben Sidi Mohamed
+  - `GW9J-2KV` Moulay Slimane Ben Sidi Mohammed
+  - `GW9J-XZP` Moulay Yazid Ben Sidi Mohammed
+- **irmgard** — Siegfried II von Kleeberg und von Mörle × Euphemia von Stade
+  - `GBN9-C4X` Irmgard von Büdingen-Cleeberg
+  - `GR7V-9PC` Irmgard von Kleeberg und von Mörle
+- **sieghard** — Sieghard im Chiemgau III × Sieghard im Chiemgau III, Graf im Chiemgau
+  - `G5KD-NSN` Sieghard im Chiemgau IV
+  - `GY3P-WY1` Sieghard von BAYERN
+- **tor** — Sigbjørn Torsen Eide × Magnhild Ingvardsdatter Nes
+  - `LWYD-2HB` Tor Sibiornsen
+  - `MND4-FP4` Tor Sigbjornsen
+- **siri** — Sigbjørn Torsen Eide × Magnhild Ingvardsdatter Nes
+  - `9F3K-PW3` Siri Sigbiornsdatter
+  - `MNDZ-HV1` Siri Sigbjørnsdatter Eide
+- **sigfridsdotter** — Sigfrid Larsson Korhoinen × Katarina Sigfridsdotter
+  - `27H1-24H` Sigfridsdotter
+  - `LTZ3-XW4` Sigfridsdotter
+- **lars** — Sigge Larsson Sparre af Rossvik × Margareta Bengtsdotter Färla
+  - `GDD1-5HQ` Lars Siggesson Sparre Af Rossvik
+  - `PH9R-M5B` Lars Siggesson Sparre af Rossvik
+- **ingeborg** — Sigge Larsson Sparre av Rossvik × Kerstin Månsdotter Natt och Dag
+  - `LCX9-4PK` Ingeborg Siggesdotter Sparre Af Rossvik
+  - `PCQZ-J8M` Ingeborg Siggesdotter Sparre af Rossvik
+- **margareta** — Sigge Larsson Sparre av Rossvik × Kerstin Månsdotter Natt och Dag
+  - `G4D5-HMF` Margareta Siggesdotter Sparre
+  - `PHXK-WSW` Margareta Siggesdotter Sparre af Rossvik
+- **tumi** — Sighvatur Sturluson × Halldora Tumadottir
+  - `LHC7-2C9` Tumi Sighvatsson “eldri”
+  - `P41C-73K` Tumi Sighvatsson “yngri“
+- **þórður** — Sighvatur Sturluson × Halldora Tumadottir
+  - `M8J1-HGP` Þórður "kakali" Sighvatsson
+  - `P41H-ZY7` Þórður Sighvatsson “krókur“
+- **ola** — Sigmund Olsen Madland × Gyrid Torgrimsdatter Malmeim
+  - `2Z8Q-PS3` Ola Sigmundsen Nordås d.y
+  - `G6GX-VCQ` Ola Sigmundson Nordås
+- **ingeborg** — Sigmund Tostensen × wife of Sigmund
+  - `GXT3-BV2` Ingeborg Sigmundsdatter Rafoss
+  - `LC75-B1B` Ingeborg Sigmundsen
+- **karl** — Sigtrygg Bengtsson Boberg × Kristina Magnusdotter
+  - `GPG7-8GG` Karl Karlsson Folkungätten Ulv
+  - `GTCR-S4K` Karl Sigtryggsson
+- **hafrid** — Sigtrygg Bengtsson Boberg × Kristina Magnusdotter
+  - `GPG7-ZS6` Hafrid Leijon Boberg
+  - `GPJX-WQK` Hafrid Sigtryggsdotter Boberg
+- **sigurdsdatter** — Sigurd Jonsen × Sigrid Jonsen
+  - `GW1X-3FK` Sigurdsdatter
+  - `KNBZ-FPF` Sigurdsdatter
+- **guri** — Sigvard × Sigvard Berge
+  - `27CM-4ZT` Guri Olsdatter
+  - `MGHG-64F` Guri Sigvartsdatter Berge
+- **gunhild** — Sigvard Torkelsen Berge × Tore Augunsdatter
+  - `273H-G1Z` Gunhild Pedersdotter
+  - `GL8H-5NF` Gunhild Persdatter
+- **anna** — Simeon ben Eleazar × Anna  Bat Eleazer
+  - `9CZK-V8Z` Anna Bint Simon Eleazor Of Arimithia
+  - `GW11-NYL` Anna Rachel bint Simon Eleazor ben Eliud ha David
+  - `LJRL-WRD` Anna Rachel bint Simon Eleazor of Arimathea
+- **israel** — Simon En Blanco × Esposa En Blanco
+  - `G6RP-TTS` Israel bint Simon
+  - `GN4W-QPP` Israel bint Simon
+- **simon** — Simon Von Isenburg Kempenich I × Katharine von Sayn-Hachenburg
+  - `MRTX-PS5` Simon Von Isenburg-Kempenich
+  - `P92H-SM5` Simon von Isenburg Kempenich III
+- **robert** — Sir Geoffrey "Godefro" II de Turenne, Count of Turenne and Cahors × Godelinde de Poitiers of Turenne and Cahors
+  - `GPQG-FBR` Robert II de Turenne
+  - `P8Q3-5XJ` Robert de Turenne
+- **sune** — Skjalm Tokesson Hvide Earl of Zealand, Denmark × Signe Asbjørnsdatter
+  - `P64F-GXB` Sune Skjalmsen Hvide
+  - `PQ6X-TMX` Sune Skjalmsøn Hvide
+- **ragnfrid** — Skule Bårdsson House of Godwin × Ragnhild Jonsdatter
+  - `GY35-135` Ragnfrid Ingasson
+  - `GY35-13R` Ragnfrid Skulesen
+- **egdir** — Skuli Lofdasson × Ukjent Lafdasson
+  - `G5HZ-XLZ` Egdir SKULASSON
+  - `GLMJ-3KP` Egdir Skulsson
+- **gwawr** — St. Brychan of Breconshire × Ribrawst ferch Vortigern
+  - `GJJL-Y7X` Gwawr Verch Brychan Princess Of BRYCHEINIOG
+  - `MWGR-D8Z` Gwawr ferch Brychan
+- **brychan** — St. Brychan of Breconshire × Ribrawst ferch Vortigern
+  - `GGC8-G93` Brychan Ap-Brychan II
+  - `GLQY-L5N` Brychan II ap Brychan of Manau Gododdin
+- **daði** — Starkaður Kolbeinsson × Rannveig Marðardóttir
+  - `K4BZ-N7V` Daði Starkaðarsson
+  - `LHWV-437` Daði Starkaðarsson I
+- **aslak** — Steinar Berdorsen × Asgerd Bjørnsdatter
+  - `9Q79-3MC` Aslak Steinarson
+  - `LVW9-8MT` Aslak Steinarsson
+- **helge** — Steinar Berdorsen × Asgerd Bjørnsdatter
+  - `GHJJ-8PD` Helge Steinarsen
+  - `LHXR-FHX` Helge Steinarson
+- **anders** — Steinulv Olavson × Solvesdatter
+  - `KDMK-Q52` Anders Solberg
+  - `LQYX-MH5` Anders Steinulfsen
+- **peder** — Stig Pedersen Munk × Mette Eriksdatter Brune
+  - `9C7N-WFN` Peder Munk
+  - `9ZZ8-7KX` Peder Munk
+  - `GLLR-Y4N` Peder Munk Bjelke
+  - `M9NR-PP9` Peder Stigsen Munk
+- **lucie** — Stig Pedersen Munk × Mette Eriksdatter Brune
+  - `GLLR-ZXK` Lucie Nielsdatter Munk Bjelke
+  - `KHRN-SJQ` Lucie Stigsdatter Munk
+- **ellen** — Stig Pedersen Munk × Mette Eriksdatter Brune
+  - `GLLR-6R7` Ellen Nielsdatter Munk Bjelke
+  - `KZW3-G8Z` Ellen Stigsdatter Munk
+- **jackal** — Stork  of Upper Egypt × ?
+  - `P729-5TX` Jackal Anbu? 6th Predynastic Ruler of Upper Egypt
+  - `PHMR-YD9` Jackal Anbu? 6th Predynastic Ruler of Upper Egypt
+- **otte** — Strange Ebbesen Strange Bild Rigsråd,Ridder og ejer af Norringtoft Hundborg × Mette Pedersdatter af Smerupgaard,Hvidbjerg Strangesen Bild til Nærringtoft
+  - `LY1Q-VY7` Otte Strangesen Bild til Tange
+  - `P388-H3R` Otte Strangesen Bild, til Tange
+- **hippostratus** — Strato I Epiphanes Mathura Bactria × Sunga Vasumitra India
+  - `GWF6-TJ5` Hippostratus King of W. Gandara
+  - `LVSJ-VXS` Hippostratus of BACTRIA GANDARA I
+- **ingrid** — Sun Sik Sverkersson × Sverkersson
+  - `LRCG-M7M` Ingrid Ylva Sunesdotter
+  - `PX71-TLV` Ingrid Ylva Sunnesdottir Sverkerska Ätten
+- **johannes** — Sune Ebbesen Hvide Galen × Cecilie Sverkersdatter Glug of Skaane
+  - `GTCW-3CG` Johannes Sunesen Hvide, Ärkebiskop av Lund
+  - `GWSC-RP8` Johannes Sunesen to Alsted
+- **karl** — Sune Ivarsson × Astrid Ogmundsdottir Ladir
+  - `GR44-DDR` Karl Jarl Gautland , av Västergötland
+  - `GTZL-BTC` Karl Sunesson
+- **abishai** — Suri al-Naftaai × Zeruiah bat Jesse
+  - `L7LP-NV7` Abishai
+  - `PNVJ-3KT` Abishai ibn Suri al-Naftaai
+- **asahel** — Suri al-Naftaai × Zeruiah bat Jesse
+  - `LJYK-X4T` Asahel
+  - `PNVJ-L4B` Asahel ibn Suri al-Naftaai
+- **joab** — Suri al-Naftaai × Zeruiah bat Jesse
+  - `LJYK-XW1` Joab
+  - `PNVJ-9X9` Joab ben Suri by Zeruiah
+- **inga** — Svale Jonsson Smør × Sigrid Gunnarsdatter Kane
+  - `PHCK-Y3J` Inga Svalesdatter Smør
+  - `PQM7-8D6` Inga Svalesdotter Smor
+- **eivind** — Sven Bjørnsen Hognestad × Malena Rasmusdatter Re
+  - `G2T9-X9N` Eivind Svensen Fosse
+  - `LZ87-Y57` Eivind Svenson Garborg
+- **miss** — Sven Gunleivsen Maudal × Åshild Aadtzel Aresdatter Eik
+  - `9VGF-Z79` Miss Svendsdotter
+  - `9VGF-ZQR` Miss Svendsdotter
+- **torgeir** — Sven Kvaale × Asgjerd Tolleivsdtr
+  - `K425-PDP` Torgeir  Tarjei Svenson Kvaale
+  - `MBN3-CFD` Torgeir Svenson
+- **ola** — Sven Olsen Kyllingstad × Kirsten Olsdatter Madland
+  - `261T-C78` Ola Svensen Kyllingstad d.e
+  - `L4S6-NDY` Ola Svensen Kyllingstad d.y
+- **anna** — Sven Pehrsson × Kerstin Mårtensdotter
+  - `9K6C-HZN` Anna Svensdotter
+  - `M9JZ-BM1` Anna Svensdotter
+- **anders** — Sven Pehrsson × Sven Pehrsson
+  - `G8VJ-7HQ` Anders Svensson
+  - `G9X5-7PY` Anders Svensson Punt-Pims
+- **elsa** — Sven Pehrsson × Sven Pehrsson
+  - `G4SH-P2M` Elsa Pehrsdotter
+  - `GQH2-RJ3` Elsa Svensdotter
+- **karen** — Sven Rasmussen Kolnes × Helga Rasmusdatter Nese
+  - `L7LY-1C8` Karen Kjerstine Svendsdatter
+  - `L7LY-1Z5` Karen Svensdatter Sør- Kolnes
+- **gunhild** — Svend Estridsen Ulfsson af Danmark × Gyda Anundsdotter
+  - `G2M8-B7Z` Gunhild Sveinsdatter
+  - `G9P7-W3N` Gunhild Svensdatter of Denmark
+- **svend** — Svend Estridsen Ulfsson af Danmark × Gyda Anundsdotter
+  - `GYGS-29B` Svend "Korsfarer" "Crusader " Svendsson
+  - `P62H-GSF` Svend Tronkraever
+- **westerfalca** — Sæfugl ben Saebaid of Saxony × Mrs. Sefugl
+  - `GLBT-J67` Westerfalca  of The Angles
+  - `GS3C-484` Westerfalca Seafuglsson
+- **-** — Tahan ben Ephraim × ?
+  - `G4D9-QKK` - of Tahan
+  - `G4DM-B24` - of Tahan
+- **istemabat** — Taharqa, bint Piye 4th Pharaoh, 25th Dynasty × Khasalke
+  - `LV9P-CK8` Istemabat
+  - `LYZC-GXD` Istemabat
+  - `LYZC-LB9` Istemabat
+  - `LYZZ-9TL` Istemabat
+- **uriel** — Tahath ben Assir × Tahath
+  - `94KJ-6ZL` Uriel ibn Tahath al-Kohath
+  - `GLJJ-KF1` Uriel of The Gibeah
+- **cymbeline** — Tenuantius ap Lludd × Verica Cassandra des Arvernes
+  - `LJHB-6D8` Cymbeline ap Tenuantius
+  - `LJRJ-V13` Cymbeline ap Tenuantius of the Catuvellauni
+  - `LVDJ-NVS` Cymbeline of The Silures Tribe of Briton
+- **abraham** — Terah Ben Nahor × Yuna Amatlai Edna Bint-Karnevo
+  - `LDPP-3FG` Abraham Nabi Ibrahim AS Abul Anbiya Khalilullah Al Hanif
+  - `LRVL-KWW` Abraham ben Terah
+- **raoul** — Thakur  of Dijon × Thakur of Dijon
+  - `G2SR-F3F` Raoul de Dijon
+  - `G5HX-ZF4` Raoul de Dijon
+- **irmgard** — Theobald von Bettingen × ?
+  - `GHF7-47B` Irmgard VON BETTINGEN
+  - `KZ47-ZVN` Irmgard von Bettingen
+- **ulrich** — Theoderich von Ahr II × Hedwig von Sponheim
+  - `GQWP-XNM` Ulrich von Ahr, Graf von Ahr-Alpheim
+  - `PZ3Y-4D1` Ulrich von Are Nürburg Alpheim
+- **arnoul** — Theodric de Gand × Hildegarde van Holland
+  - `949J-Y54` Arnoul Count De Gand
+  - `PZTH-LLR` Arnoul de Gand
+- **thorvaldur** — Thidrandi or Þiðrandi "Gamli" Ketilsson × Ingvildur Aevarsdóttir
+  - `LTDX-2HQ` Thorvaldur Thidrandason
+  - `LZFX-XHQ` Thorvaldur Thidrandason
+- **dirk** — Thierry de Montbéliard-D'Altena II × Adèle Berthout de Malines-de Guines
+  - `L28K-4QN` Dirk II de Altena
+  - `LK9M-S7H` Dirk II van Altena
+- **jan** — Thierry van Altena × Maria Tielemansdr van Ooyen
+  - `GPPS-8WZ` Jan d'Altena Sieur
+  - `GT47-25D` Jan van Altena
+- **gisli** — Thorkell " Skerauki", Herse in Surnadal × Isgerdur
+  - `MFY5-3R6` Gisli Thorkelsson
+  - `MKVW-Q3H` Gisli Thorkelsson
+- **ari** — Thorkell " Skerauki", Herse in Surnadal × Isgerdur
+  - `MFY5-3RT` Ari Thorkelsson
+  - `MSSQ-VXM` Ari Thorkelsson
+- **abthane** — Thorstein Olafsson × Thurid Þórhildu Eivindsdotter Austmann
+  - `PQV1-587` Abthane Of Dule
+  - `PWBC-V87` Abthane Thorsteindottir
+- **genuissa** — Tiberius Claudius Caesar Augustus × Aemilia Lepida
+  - `27WL-15G` Genuissa Vanessa Claudia Germanicus lulii Claudii II
+  - `94RN-47D` Genuissa Venessa
+  - `9H4M-4WB` Genuissa Venessa Julia  of Siluria
+  - `L63D-F5V` Genuissa Venessa Julia Claudia
+  - `LDTD-YR9` Genuissa Venessa Julia Claudia III , Princess of the Holy Roman Empire
+  - `LVDJ-NR9` Genuissa Venessa Julia Venissa
+  - `LVKZ-2CJ` Genuissa Venessa Julia of Siluria
+  - `MBPW-7SY` Genuissa Venessia Julia of Siluria
+- **boionia** — Tiberius Claudius Caesar Augustus × Valeria Messalina
+  - `L618-YQW` Boionia Procilla
+  - `LK73-554` Boionia Procilla
+  - `LVD5-J59` Boionia Procilla Servilia
+- **claudia** — Tiberius Claudius Caesar Augustus × Valeria Messalina
+  - `G5TG-RM4` Claudia Antonia van Rome
+  - `L6MK-WQD` Claudia Octavia
+  - `LHVR-Q33` Claudia Octavia
+- **nero** — Tiberius Claudius Nero  II × Livia Drusilla Iulia Augusta
+  - `L8FB-T94` Nero Claudius Drusus Germanicus  of Rome
+  - `LNDP-8DX` Nero Claudius Drusus Governor of Gaul
+- **lucius** — Tiberius Claudius Pompeianus × Annia Galeria Aurelia Faustina
+  - `KJHH-K31` Lucius Aurelius Commodus Pompeianus
+  - `KLLR-LC7` Lucius Aurelius Commodus Pompeianus of Roman Empire
+- **drusus** — Tiberius Julius Caesar Augustus × Vipsania Agrippina
+  - `9HCQ-7ZT` Drusus Julius Caesar
+  - `LV7D-SVQ` Drusus Julius Caesar
+- **sjugurd** — Timann Johannesson Brattrud × Anne Sjugurdsdatter Sparkevik
+  - `9J2P-T7K` Sjugurd Timannsson Lie
+  - `9J2P-T7Z` Sjugurd Timannsson Lie
+- **marcus** — Titus Aurelius Fulvus Boionius Arrius Antoninus Pius × Augusta Annia Galeria Major Faustina Vera
+  - `GV7V-9D8` Marcus Aurelius Fulvius Antonis De Rome
+  - `PHS9-L4F` Marcus Galerius Aurelius Antoninus
+- **annia** — Titus Aurelius Fulvus Boionius Arrius Antoninus Pius × Augusta Annia Galeria Major Faustina Vera
+  - `L2G9-P26` Annia Galeria Faustina
+  - `LDL5-WK5` Annia Galeria Faustina Minor
+  - `LDTL-56T` Annia Galeria Faustina Minor
+  - `LXQS-Z7Y` Annia Galeria Faustina Minor Roman Empress
+  - `LXSV-XNX` Annia Galeria Faustina Minor de Rome
+- **titus** — Titus Flavius Petro × Tertulla
+  - `L6Q1-4PB` Titus Flavius Sabinus
+  - `LJ12-2R4` Titus Flavius Sabinus I
+  - `LJ12-2RM` Titus Flavius Sabinus IV
+  - `LXMT-29J` Titus Publius Flavius I Sabinus
+- **titus** — Titus Flavius Sabinus I × Vespasia Polla
+  - `9CZ2-MKK` Titus Flavius Sabinus II Consul AD 47
+  - `LD53-L62` Titus Flavius Vespasianus Augustus of Rome "Vespasian"
+- **titus** — Titus Flavius Sabinus II Consul AD 47 × Arrecina Clementina de ROME
+  - `P7H9-Q5B` TITUS CURTILIUS MANCIA DE ROME
+  - `P9W5-XDF` Titus Flavius Clémens Saint Flavius Clémens Rome (de)
+  - `PM4D-XFZ` Titus Flavius Sabinus III DE ROME-DE ROME
+- **titus** — Titus Flavius Sempronius Aquila de Rome , equestrian prefect of Africa × Claudia Attica
+  - `GVNV-59Q` Titus Flavius Claudius Sulpicianus
+  - `LK73-5JW` Titus Flavius Sabinus III de Rome
+- **titus** — Titus Flavius Sulpicianus Dorion de Rome × Sulpicia di Roma
+  - `GL6M-WFS` Titus Flavius Sempronius Aquila de Rome , equestrian prefect of Africa
+  - `LT3L-XDD` Titus Flavius Sulpicianus
+- **titus** — Titus Flavius Vespasianus × Marcia Furnilla
+  - `G7M6-PKZ` Titus Flavius Vespasianus
+  - `PMFB-CF9` Titus Titianus Flavius de Rome
+- **titus** — Titus Sextius Ælius Cornelius Africanus × Vivia Major De ROME
+  - `GQRL-RLW` Titus Secundus Lubius Volusius Torquatus Vestinus LATERANUS
+  - `PMP1-RZG` Titus Sextius Marcus Vibius Ovinius Secundus Lucius Volusius Toquatus Vestinus Lateranus De ROME
+- **statilia** — Titus Statilius Taurus I × Cornelia Sisenna
+  - `GQQF-RMD` Statilia
+  - `P6NY-BG4` Statilia L. Pisonis
+- **anna** — Tollak Bergesen Langhus Riska × Marit Helgesdatter Riska
+  - `K88V-RC7` Anna Tollaksen
+  - `L41C-3HR` Anna Tollaksen
+- **jens** — Tollak Guttormsen × Malli Olsdatter Erga
+  - `K8PJ-248` Jens Tollaksen
+  - `LCX7-ZGL` Jens Tollaksen
+- **tollak** — Tollak Guttormsen × Malli Olsdatter Erga
+  - `LC28-XKH` Tollak Tollaksen
+  - `LCX7-ZKX` Tollak Tollaksen
+- **niels** — Tollak Guttormsen × Malli Olsdatter Erga
+  - `K8YD-JF4` Niels Tollaksen
+  - `KHPW-HSN` Niels Tollaksen
+- **jon** — Tollak Mauritsen Hompland × Tollak Mauritson
+  - `G8YX-C2C` Jon Tollaksen
+  - `LHNP-7Y1` Jon Tollaksen Maudal
+- **torger** — Tolleiv Torgersen × Tolleiv Torgersen
+  - `GQXS-L2G` Torger Tolleivsen Skjæveland d.e
+  - `L89N-NGX` Torger Tolleivsen Skjæveland d.y
+- **gyrid** — Torberg Ivarssen Berge × Gudrun Toresdatter Berge
+  - `LY1T-CRV` Gyrid Torbergsdatter Brandvik
+  - `P647-GR3` Gyrid Torbergsdtr
+- **tore** — Tore " Hund" Bodvarsen × ?
+  - `97YV-NCY` Tore Toresson Hund den eldre
+  - `GY3P-Q7C` Tore Torsen
+- **siri** — Tore Bendiksen Veraland × Kristi Toresdatter
+  - `KLTB-L62` Siri Toresdatter Verland
+  - `KLTB-LJF` Siri Toresdatter Verland
+- **olav** — Tore Matson Nes × Margretha Nesheim
+  - `27D9-P5X` Olav Tordsson Nesheim
+  - `K4RD-8DT` Olav Torson Nesheim
+- **tore** — Tore Roreson Hamre VI × Gunhild Roarson Underberge
+  - `2X5S-18F` Tore Toresen
+  - `9QGN-N4S` Tore Toresen Haerum
+  - `L7FW-PP3` Tore Toresen Hamre
+- **toresdatter** — Tore Toresen Underberge × Tora Ingemundsdatter
+  - `L3SC-LSY` Toresdatter
+  - `LHQM-WML` Toresdatter
+- **josselin** — Torf de Pont-Audemer Giffard de Bolbec × Ermemberge de Bricquebec
+  - `G2B2-54D` Josselin I de Melun
+  - `GR4Q-M3K` Josselin Ier de Melun
+- **niels** — Torger Nilsen Foss × Sidsel Nielsdatter Helleland
+  - `K8GC-4FN` Niels Torgersen
+  - `LQ56-76V` Niels Torgersen
+- **rasmus** — Torger Njellsen Slettebø × Bodil
+  - `2Z3C-JJJ` Rasmus Torgersen
+  - `9H5X-8LW` Rasmus Torgerson
+- **torgersdatter** — Torger Sigmundsen Nordås × Torborg Reiarsdatter Kyllingstad
+  - `M6T9-CMP` Torgersdatter
+  - `MQHH-7SW` Torgersdatter
+- **knud** — Torger Tolleivsen Skjæveland d.e × Anna Torkelsdatter
+  - `L47M-J2L` Knud Torgensen
+  - `M4JL-T6P` Knud Torgersen Skjæveland
+- **osmund** — Torjei Bjørnsen Lunde × Gjertrud Jørundsdatter
+  - `G73R-43D` Osmund Torjeisen
+  - `LWFX-SXF` Osmund Torjeison Lunde
+- **joren** — Torjei Jørgensen Lunde × Berit Olavsdatter Finsnes
+  - `M3JY-ZG3` Joren Tollefsdatter Lunde
+  - `M8KC-J13` Joren Torgersen
+- **helge** — Torkel Indre Lima × Torkel Lima
+  - `L7FS-T7V` Helge Torkelsen Indre- Lima
+  - `LK1D-9KR` Helge Torkelson I. Lima
+- **ola** — Torkel Larsson × Herborg Olsdatter Asland
+  - `K4GT-DKG` Ola Torkellsen
+  - `LKJ9-FDB` Ola Torkellson
+- **gauciolenus** — Torquatus d'Anjou de Galatie × Pelagia De Lyon
+  - `L12T-Q2X` Gauciolenus d'Anjou
+  - `PHDV-BQN` Gauciolenus d'Anjou
+- **jon** — Torstein Njærheim × Torstein Njaerheim
+  - `9WYG-TJY` Jon Torsteinson
+  - `L2HS-17W` Jon Torsteinson Njærheim
+- **siri** — Torstein Olsen Rafoss × Åse Besse Olsen Rafoss
+  - `KCXQ-TY3` Siri Tostensdatter
+  - `MBTS-XQ4` Siri Tostensdatter
+  - `MT8X-ZBR` Siri Tostensen
+- **harek** — Torstein Olsen Rafoss × Åse Besse Olsen Rafoss
+  - `LHB1-6BC` Harek Tostensen
+  - `MBTS-X7S` Harek Tostensen
+- **gunbjørg** — Tosten Larsen d.e. × Ingrid Jonsdatter
+  - `KNDD-D78` Gunbjørg Torsteinsdatter Nos Hoftun
+  - `M66Z-WK1` Gunbjørg Tostensdatter
+- **helena** — Trotte Petersson Snedbjalke × Ingegerd Johansdotter, Bjälboätten oä gren
+  - `GBRB-XD8` Helena Trottedotter Eka
+  - `GTCY-1JH` Helena Trottesdotter af Eka"Hinsekindeätten"
+- **magnus** — Trotte Petersson Snedbjalke × Ingegerd Johansdotter, Bjälboätten oä gren
+  - `GSM1-LGQ` Magnus Eka
+  - `M76V-V2Z` Magnus Trottesson
+- **johan** — Trotte Petersson Snedbjalke × Ingegerd Johansdotter, Bjälboätten oä gren
+  - `LCVS-YCD` Johan Trottesson
+  - `MLT8-C2J` Johan Trottesson
+- **birgitta** — Trotte Petersson Snedbjalke × Ingegerd Johansdotter, Bjälboätten oä gren
+  - `LCVS-YCY` Birgitta Trottadotter
+  - `MR1V-GYB` Birgitta Trottesdotter
+- **elin** — Trotte Petersson Snedbjalke × Ingegerd Johansdotter, Bjälboätten oä gren
+  - `LCV3-JGR` Elin Trottadotter
+  - `MMTR-N7C` Elin Trottesdotter
+- **ingeborg** — Tryggve Olafsson × Astrid Eriksdotter de Bjordaskalle
+  - `L8YY-PT1` Ingeborg Tryggvasdotter
+  - `P9PS-L5T` Ingeborg Tryggvesdatter
+- **nils** — Ture Kettilsson Bielke af Åkerö × Sigrid Nilsdotter Natt och Dag
+  - `M4WS-6LR` Nils Dannæs Turesson Bielke af Åkerö
+  - `MCPD-C1C` Nils Turesson Bielke af Åkerö
+- **tørresdotter** — Tørres Einarson KLEPPE × ?
+  - `L4WL-TB8` Tørresdotter Kleppe
+  - `LQ5W-L97` Tørresdotter Kleppe
+- **jon** — Tørres Tørresen Grannes × Ragnhild Jonsdatter Austvoll
+  - `L7N1-S3J` Jon Tørresen Grannes
+  - `L7N1-SQY` Jon Tørresen Grannes
+- **rasmus** — Tørres Tørresen Grannes × Ragnhild Jonsdatter Austvoll
+  - `LQ58-1Z2` Rasmus Tørresen Grannes
+  - `P9H2-8LX` Rasmus Tørressen Grannes Laland
+- **tørres** — Tørres Tørresen Stangeland × Herborg Jonsdatter Gimre
+  - `G4C4-H24` Tørres Tørresen Grannes Stangeland
+  - `L7N1-S4P` Tørres Tørresen Grannes Stangeland IV
+- **margareta** — Ulf Karlsson Folkungatten Ulv × Katarina Karlsdotter Lejonbalk
+  - `GPJX-Q3M` Margareta Ulfsdotter "Ulv"
+  - `PCH8-V5F` Margareta Ulfsdotter Lejon
+- **finn** — Ulv Håkonsson × ?
+  - `GGW7-J1D` Finn Ulvsson
+  - `LRRS-YS7` Finn Ulvsson
+- **ir** — Undsech of Ulster × ?
+  - `LYG6-DLX` Ir Mac Und Sech
+  - `PMGG-869` Ir mac Undsech
+- **king** — Urbgen Mac Deman Of Wales × Cumne Find ingen Baetan
+  - `GXRF-FT1` King Congal of Ulster
+  - `GXRN-9P3` King Fiachna of Ulster
+- **lasse** — Valamies Beinet or Bengt Nilsson Posse Skräddare × Anna Karin Tidichsdotter i Stimmerbo
+  - `9QFQ-HF4` Lasse Bengtsson
+  - `L7P4-H87` Lasse Bengtsson
+- **erik** — Valamies Beinet or Bengt Nilsson Posse Skräddare × Anna Karin Tidichsdotter i Stimmerbo
+  - `9QFQ-HF1` Erik Bengtsson
+  - `L7P4-H66` Erik Bengtsson
+  - `LHD8-KH4` Erik Bengtsson
+- **nils** — Valamies Beinet or Bengt Nilsson Posse Skräddare × Anna Karin Tidichsdotter i Stimmerbo
+  - `L7P4-HDY` Nils Bengtsson
+  - `LHD8-K3G` Nils Bengtsson
+  - `LVHB-34Z` Nils Bengtsson
+- **julius** — Valerius Aurelio Constantinus I "The Great"  Emperor of Rome × Maxima Fausta
+  - `99NJ-6Q8` Julius Constans
+  - `LZJF-MSD` Julius Constantius
+- **varaz** — Varaz-Grigor I  of Cacausian Albania × Goridoukht d'Albanie
+  - `G4JT-RJF` Varaz Peroj D'AGHBANIE-D'IBERIE
+  - `PWRP-T41` Varaz Peroj Javanshir Of Caucasian Albania
+- **vespasia** — Vaspasius I Thuedion Pollio 'Polla' × Sconosciuta di Murcia
+  - `L61T-34D` Vespasia Polla
+  - `LV9G-RHQ` Vespasia Polla
+- **maurits** — Velle Ånundsson × Asgjerd Mauritsd Osen
+  - `L43M-LW2` Maurits Vellesen Espeland
+  - `LHQK-98R` Maurits Vellesen Espeland d.e.
+- **frodi** — Vemund "the Old" Vikingsson Viking Chieftain of Fjordane × Vemund Vikingsson Nausdal
+  - `LHKX-3GK` Frodi Vemundarsson
+  - `PX11-Y1K` Frodi Vermundsson
+- **ketil** — Vemundur"Ordlokarr" Thorolfsson × Vermundur Thorolfsson
+  - `G8SM-S9M` Ketil 'helluflagi' Vemundsson Norwegian Chieftain
+  - `LWJT-ZSM` Ketil Stenflak Vemundsson
+- **ævar** — Vemundur"Ordlokarr" Thorolfsson × Vermundur Thorolfsson
+  - `GPSB-ZQZ` Ævar Vemundsson
+  - `LZ6K-TJJ` Ævar Vemundsson
+- **tolleiv** — Vermund Regevik × fru Vermund Regevik
+  - `GW2Q-YD3` Tolleiv Vermundsen
+  - `KVLP-DZN` Tolleiv Vermundsen
+- **audun** — Vigleik " Verdalen" Audunsson × ?
+  - `9HFS-MHL` Audun " Lyng" Vigleiksson
+  - `L89K-SSB` Audun Vigleiksson
+- **tomas** — Vilhelm Olsen × Guri Størla
+  - `97TV-73H` Tomas Vilhelmsen
+  - `LY6Y-P4H` Tomas Vilhelmsen
+- **pierrot** — Vilhelm de Besche × Helena de Besche
+  - `LDHC-WJ4` Pierrot de Besche
+  - `LR6N-3H2` Pierrot de Besche
+- **østen** — Villum Jonsen × Ragnhild Østensdatter Stokka
+  - `G3YS-Q41` Østen Villumsen
+  - `LZDH-MYY` Østen Villumson
+- **lucius** — Vipstanus Messalla Gallus, Roman Consul 48 × unnamed wife
+  - `LYG1-GQ3` Lucius Valerius Messalla
+  - `LYG1-PTG` Lucius Vipstanus Messalla
+- **alaric** — Vitilaus de los Hérulos × Anamia Anaria de los Godos
+  - `9V58-MR8` Alaric I
+  - `L6MD-RGZ` Alaric I des Herules
+- **arlogia** — Vladimir I of Kiev × Rogneda Rogvolodovna  of Polotsk
+  - `PZDC-CCX` Arlogia Countess Orkney Vladimerovna
+  - `PZDZ-9MV` Arlogia Vladimirovna Rurikides
+- **vologases** — Vologases II pasar az Vologases I × Hawide Of Partia
+  - `9C3G-HJB` Vologases III  King of Parthia
+  - `G1Z3-69K` Vologases III Valagash Rey de Partia
+- **artabanus** — Vologases V , King of Armenia, King of Parthia × FNU daughter of Pharasmenes III Princess of Caucasian Iberia
+  - `KFL2-VG9` Artabanus IV  King of Parthia
+  - `LVSV-936` Artabanus IV Arcasid  King Of Media
+- **nahbi** — Vophsi al-Naftaai × ?
+  - `L2WB-FQP` Nahbi
+  - `P4ZC-W3C` Nahbi ibn Vophsi al-Naftaai
+- **ghislaine** — Wallerand de Cassel × Ancilie d'Ypres
+  - `LKZM-KLY` Ghislaine DE CASSEL
+  - `PXZQ-Q6L` Ghislaine de Cassel
+- **anstrude** — Waratton de Neustrie × Ansfledis De Neustria
+  - `GN59-Z4M` Anstrude De Nuestria
+  - `P33W-1Y2` Anstrude Grifin
+- **yves** — Wauthier d'Oisy × Ade de Mortagne
+  - `GBQH-3QZ` Yves d'Avesnes
+  - `GX2X-XVT` Yves d'Oisy
+- **philippe** — Wauthier de Berghes St Winoch × Adele De THEROUANNE
+  - `GJ1K-3TF` Philippe De BERGHES SAINT-WINOCH
+  - `P77K-KXX` Philippe de Berghes St Winoch
+- **ita** — Werner I. von Starkenberg von Thierstein × Comtes von Homberg von Hohenzollern
+  - `GYX1-BPB` Ita von Starkenberg
+  - `PHYM-P24` Ita von Thierstein
+- **werner** — Werner von Winterthur I, Graf von Winterthur × Irmgard von Nellenburg
+  - `GKM5-MYN` Werner II. von Winterthur
+  - `L1J7-Z67` Werner von Winterthur von Gudensberg
+- **landry** — Wigerius de Beaugency II × Agnès de Vendome
+  - `GMNM-FXX` Landry DE BEAUGENCY II,Sire de la Fleche
+  - `P7Q4-23F` Landry IV de Nevers
+- **mathilde** — Willem I de Béthune × Clémence D'OISY
+  - `GGDN-C9T` Mathilde Mahaut de Béthune
+  - `GX26-FJ8` Mathilde de Bethune
+- **sévérus** — Willichaire d'Aquitanie × Vy de BOURGOGNE
+  - `G3K6-68X` Sévérus IV Sereno d'Gasçogne et Aquitanie
+  - `PN9M-453` Sévérus IV Sereno d'Gasçogne et Aquitanie
+- **agnes** — Wolfrad von Veringen I × Berta - Berchta von Sulmetingen - von Zürchgau
+  - `GW3R-191` Agnes VON VERINGEN
+  - `LY2C-4N4` Agnes von Veringen
+- **dieter** — Wolfram I von WERTHEIM × Dieter de Wertheim
+  - `GHHB-T6M` Dieter II von Wertheim
+  - `GX26-332` Dieter Wertheim
+- **ida** — Wédric II d'Avesnes × Jehanne de Chièvres
+  - `GDL6-KLT` Ida d'Avesnes
+  - `P9XG-TSY` Ida d’Avesnes
+- **wédric** — Wédéric d’Avesnes Seigneur de d’Avesnes × Ava d’Artois Comtesse d'Ostrevent
+  - `GT3H-VGZ` Wédric II Le Roux D'AVESNES II
+  - `P6DD-8ZH` Wédric II d’Avesnes
+- **athildis** — Ybor of the Lombards × Sra de Chlodomer
+  - `L231-D3L` Athildis
+  - `LZP2-JYZ` Athildis de Toxandrie Blésinde Queen of The Sicambrian Franks
+- **訢** — Yin Mu × Shi Deng
+  - `GVJV-2K8` 訢 陰
+  - `LYD8-B63` 訢 陰
+- **興** — Yin Mu × Shi Deng
+  - `GVJV-F7V` 興 陰
+  - `LYD8-KD4` 興 陰 Xing Yin
+- **陰** — Yin Mu × Shi Deng
+  - `GVJV-SGN` 陰 氏
+  - `LYD8-PKD` 陰 氏 Yin Shi
+- **就** — Yin Mu × Shi Deng
+  - `GVJV-DXY` 就 陰
+  - `LYD8-KDC` 就 陰 Jiu Yin
+- **eliashib** — Yoiakim ibn Yeshua 32nd High Priest × Hamutahl
+  - `9CQ4-DSH` Eliashib ben Joiakim 33rd High Priest
+  - `KX9D-6PN` Eliashib ben Joiakim ha-Kohen
+- **yves** — Yves de Beaumont sur Oise III × Gisèle de Chevreuse
+  - `GC35-TBX` Yves Ivo Beaumont
+  - `PXPG-TJL` Yves de Beaumont sur Oise IV
+- **gosbert** — Yves de Beaumont sur Oise IV × Jeanne de Dreux- Mauvoisin
+  - `G8C9-Q6N` Gosbert de Beaumont
+  - `PD16-P7S` Gosbert de Beaumont-sur-Oise
+- **yvon** — Yves de Creil, de Belleme × Godechilde de Ponthieu de Ramerupt
+  - `LR5X-19F` Yvon II de La Jaille
+  - `PQZH-FS9` Yvon de Belleme
+- **shallum** — Zadok I ben Ahitub × Meshullam
+  - `K4Y7-197` Shallum ben Zadok , High Priest
+  - `KVJ2-1RH` Shallum ibn Saduq II 26th High Priest
+- **abdallah** — Zohran ibn Ka'b al-Hirah × Zohran ibn Kab of al Hirah
+  - `9CHR-KYW` 'abdallah of Al- Hira
+  - `K2WG-NV9` Abdallah ibn Zohran of al Hirah
+- **jether** — Zophah ben Hotham Helem × ?
+  - `G5RP-VHJ` Jether Ithran ben Zophah ha-Asher
+  - `L2T6-8SH` Jether ben Zophah ha-Asher
+- **abd** — Zuhrah ibn Kilab × Juml bint Malik
+  - `G2GN-FBX` Abd Manaf ibn Zuhrah al-Qurayshi
+  - `LBDD-J6L` Abd al-Harith ibn Zuhra
+- **hilarius** — Zélopius de Galatie × Flavia De Rome
+  - `GSMQ-W3Q` Hilarius Afranius Hannibalianus de Roma de Galatie
+  - `P7TG-SWN` Hilarius de Galatie
+- **imran** — al-Hafi ibn Quḍa'ah × Armad bint al-Ghafiq
+  - `LB6F-L15` 'Imran bin Haf al-Qada'iyyah
+  - `LK55-J6J` Imran ibn al-Hafi
+- **al** — al-Harith II ibn Jabalah 'ibn Maria' × al Harith II ibn Jabalah I
+  - `GXP8-2QC` Al Mundhir II Junior ibn Al Harith II
+  - `GXP8-NTJ` Al Nu'man I ibn al-Harith II
+- **unnamed** — brotherS of Zelophehad ben Hepher × ?
+  - `GNSN-7DW` unnamed son of Zelophehad's brother
+  - `GNSN-F3Z` unnamed son of Zelophehad's brother
+  - `GNSN-HM1` unnamed son of Zelophehad's brother
+  - `GNSN-SKF` unnamed son of Zelophehad's brother
+  - `GNSN-WXQ` unnamed son of Zelophehad's brother
+- **markvardus** — de Rennowe × Rennowe
+  - `KDSM-45M` Markvardus De Rennowe
+  - `MXGV-LDX` Markvardus von Rennowe
+- **laban** — missing link to Manasseh × ?
+  - `G7XT-1B4` Laban of Haran
+  - `L6CP-QW5` Laban of Menassah
+- **i** — Árpád-házi Bajnok Bela I Magyarország királya × Ryksa Piast
+  - `GQ1X-99J` I. László Árpád-házi Magyar és Horvát király
+  - `LD38-423` I. Magnus Géza Árpád-házi Magyarország királya
+- **kirsten** — Ådne Aslaksen Nødland × Høle
+  - `GX1B-QG1` Kirsten Ådnesdatter Nødland
+  - `LHF4-N51` Kirsten Ådnesdatter Nødland
+- **aslaug** — Ånund Stigansson Åkre × Ånund Stigandsson Åkre
+  - `GVWK-YP7` Aslaug or Oslov Ånundsdatter Åkre
+  - `KVGW-2CL` Aslaug Ånundsdatter Åkre
+- **elsebe** — Ølver Arnesson Skråbjelke × Sigrid Audunsdatter "Rose" av Hegranes
+  - `GYQS-JBR` Elsebe Ottesdatter Romer
+  - `L5L2-52R` Elsebe Ølversdotter Skråbjelke
+- **guri** — Østen Eilevsen × Sigrid "Siri" Toresdatter, of Øvre and Hilde
+  - `G4MG-DYB` Guri Denne Østensdatter
+  - `LC8N-LHJ` Guri Østensdatter
+- **ola** — Østen Olsen × Anna Knutsdatter
+  - `28YJ-8BS` Ola Ostensen
+  - `K4RV-CY8` Ola Oysteinsen
+- **torgeir** — Østen Olsen × Amundsdatter
+  - `9VG7-8HL` Torgeir Østensen
+  - `LH81-W24` Torgeir Østensen
+- **hallbera** — Úlfur Óargi Grimsson × Salbjorg Berlukarisdottir
+  - `GC4W-PRW` Hallbera Úlfsdóttir
+  - `P99F-HBN` Hallbera Úlfsdóttir
+- **peter** — Úlfur Óspaksson × Jorunn Torbergsdotter
+  - `9HFS-MPX` Peter Byrdasvein Ulvsson SAUDA
+  - `GTCW-7BH` Peter Byrdasvein Ulvsson Sauda
+- **jon** — Úlfur Óspaksson × Jorunn Torbergsdotter
+  - `949K-165` Jon " Den Staerke" ULFSSON
+  - `GTCW-6DG` Jon Ulfson
+  - `LCJ7-LHX` Jon Ulfson
+  - `MR8J-B5P` Jon Ulvson
+- **finn** — Úlfur Óspaksson × Jorunn Torbergsdotter
+  - `9HFS-MP5` Finn Ulvsson SAUDA
+  - `GTC6-FSF` Finn Ulvsson Sauda
+- **ari** — Þorgils Arasson × Gríma Hallkelsdóttir
+  - `GYQM-6ZK` Ari den Sterke
+  - `LBRZ-8SF` Ari Þorgilsson
+- **świętopełk** — Świętobór I Piast × Anna
+  - `9QQH-PRW` Świętopełk II
+  - `G1DZ-7GW` Świętopełk of Pomerania I
+- **takhmur** — ʿAbd Manāf ibn Quṣayy × Sulma bint 'Amirah
+  - `GTY2-1DZ` Takhmur bint `Abd ibn Qusai
+  - `GTYL-498` Takhmur bint `Abd ibn Qusai
+  - `GTYL-717` Takhmur bint `Abd ibn Qusai
+  - `GTYL-76N` Takhmur bint `Abd ibn Qusai
+  - `GTYL-D9J` Takhmur bint `Abd ibn Qusai
+  - `GTYL-D9V` Takhmur bint `Abd ibn Qusai
+  - `GTYL-JX8` Takhmur bint `Abd ibn Qusai
+  - `GTYL-K3D` Takhmur bint `Abd ibn Qusai
+  - `GTYL-QBJ` Takhmur bint `Abd ibn Qusai
+  - `GTYL-VJ3` Takhmur bint `Abd ibn Qusai
+  - `GTYL-VMT` Takhmur bint `Abd ibn Qusai
+  - `L584-6MJ` Takhmur bint `Abd ibn Qusai
+- **imaam** — ʿAdnān ibn Udad × Mahdad bint al-Laham
+  - `L84Z-DS2` Imaam Ma'ad Bin Imaam Adnaan
+  - `LFK8-HFG` Imaam Ma'ad Bin Imaam Adnaan
+- **malik** — أداد بن زيد بن يشجب القحطاني × Dalla bint Dhy Manjashan
+  - `G5WP-X13` Malik Al Saoudite D'ARABIE
+  - `GV1V-D5R` Malik ibn Udad
+- **الأزد** — الغوث بن نبت القحطاني × Wife of Al-Ghawth
+  - `93T3-4P1` الأزد درع بن الغوث القحطاني
+  - `PF5S-T61` الأزد درع بن الغوث الكهلاني
+- **مجد** — تيم الأدرم بن غالب بن فهر القرشي × فاطمة بنت معاوية بن بكر بن هوازن
+  - `P617-8K7` مجد بنت تيم الأدرم القرشية
+  - `P6FM-GZZ` مجد بنت تيم الأدرم بن غالب بن فهر القرشية
+- **abdullah** — عبد المطلب شيبة الحمد بن هاشم القرشي × Hálah binta Wuhaíb
+  - `PJ3R-PDM` 'Abdullah ibn' Abdul Muthalib
+  - `PQQ6-T1V` Abdullah bin Abdul Muthalib
+  - `PXZH-2HG` Abdullah ibn Abd al-Muttalib
+- **عبد** — عوف بن عبد عوف بن عبد بن الحارث × الشفاء بنت عوف بن عبد بن الحارث
+  - `GBNG-FH8` عبد الرحمن بن عوف
+  - `PSK7-J8V` عبد الله بن عوف بن عبد عوف بن عبد
+- **عبد** — عَلِيُّ بن عَبدِ الله بن العَبَّاس × العالية بنت عبيد الله بن العباس
+  - `PJ58-JMN` عبد الرحمن بن علي بن عبد الله العباسي الهاشمي
+  - `PJ5D-SHC` عبد الصمد بن علي بن عبد الله العباسي الهاشمي
+  - `PJ5Z-VSZ` عبد الملك بن علي بن عبد الله العباسي الهاشمي
+- **عبد** — قصي بن كلاب × حبة بنت هليل
+  - `LB6F-GCQ` عبد العزى بن قصي بن كلاب الأسدي
+  - `LBD7-Q6Y` عبد بن قصي
+- **ʿabd** — قُصَيٍّ بْن كِلَاب × حبى بنت حليل
+  - `GHGT-D1C` ʿAbd Manāf ibn Quṣayy
+  - `GVDZ-QDW` ʿAbd al-Dar ibn Quṣayy
+- **عبد** — قُصَيٍّ بْن كِلَاب × حبى بنت حليل
+  - `G79L-KYB` عبد العزى بن قصي
+  - `PX9M-S1C` عبد بن قصي القرشي
+- **هوازن** — منصور بن عكرمة بن خصفة × سلمى بنت غني بن أعصر
+  - `P31S-2TJ` هوازن بن منصور
+  - `P6HG-M4C` هوازن بن منصور
+- **عبد** — موسى بن نصير × آمِنَة بِنْت مَروان بن الحَكَم
+  - `G48B-25C` عبد العزيز بن موسى
+  - `GLKG-Q23` عبد الله بن موسى بن نصير
+  - `P7BP-NLY` عبد الملك بن موسى بن نصیر
+- **أبو** — مُحَمَّد بن علي العَبَّاسِي × سلامة البربرية
+  - `G5CP-2JJ` أبو العباس عبد الله السفاح بن محمد بن علي الهاشمي القرشي
+  - `PJB5-XND` أبو جعفر المنصور
+- **يربوع** — ناصرة بن غاضرة بن حطيط الثقفي × ?
+  - `P62Z-2SQ` يربوع بن ناصرة
+  - `P6ZR-5VB` يربوع بن ناصرة بن غاضرة الثقفي
+- **外** — 买 劉 × 买 劉 夫人
+  - `GGVH-RMW` 外 劉
+  - `L8TK-HP7` 外 劉
+- **董** — 董 某 × DONG
+  - `96M2-XQN` 董 某
+  - `G5PL-C95` 董 氏 孝仁皇后
+- **樊** — 重 樊 × 重 樊 夫人
+  - `GVL4-3DN` 樊 先生
+  - `GVL4-WW2` 樊 先生
+  - `GVLW-K89` 樊 氏
+  - `L1SX-2JS` 樊 氏
+  - `L1SX-N62` 樊 氏
