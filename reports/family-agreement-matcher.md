@@ -700,3 +700,31 @@ until the two items are merged, and that is hers to decide. Everything else this
 read. **NE-16** is now the whole of what is outstanding — the 138 proposals, and the four Wikidata-side defects
 (Ælfthryth's id on the wrong queen, the Werner duplicate this pipeline created, the Mathilde duplicate, and the two
 Hauteville women standing as Richard I of Normandy's daughters).
+
+## A second hand sample of the 138 new identities (2026-12-21 17:0x): 12 of 12 sound
+
+Taken the same deterministic way as the first — the 138 sorted by `fs_id`, every 11th — but **offset by 5 so none of
+the first twelve repeats**. All twelve hold:
+
+| FamilySearch | GEDCOM | Wikidata |
+|---|---|---|
+| `974N-V42` | Edmund of Scotland | `wd:Q729517` Edmund of Scotland |
+| `9Z8D-PM9` | Ada of Scotland | `wd:Q2483091` **Ada of Huntingdon** |
+| `GBNH-M5Y` | Rørek Haraldsson | `wd:Q5647561` Rørek Haraldsson |
+| `GJ1Q-YM6` | Wichfrid, Erzbischof von Köln | `wd:Q1867680` Wichfrid |
+| `GLQN-2RP` | Vsevolod Glebovich of Izyaslavl | `wd:Q17045022` Vsevolod Glebovitsch, **Prince of Strezev** |
+| `GTKX-RK8` | Alix de Dreux | `wd:Q84956838` Alix de Dreux |
+| `GZB2-H4L` | Isabeau de Dreux | `wd:Q106764111` Isabeau of Dreux |
+| `KVGN-F5N` | Holmger Karlsson | `wd:Q132443612` Holmger Karlsson (Lejonbalk) |
+| `LBG8-4ZH` | Israel Birgersson Finsta | `wd:Q5824847` Israel Birgersson |
+| `LV7M-MT9` | Gertrude de Flandre | `wd:Q3104402` Gertrude of Flanders |
+| `M6N5-MZ9` | Kristina Bengtsdotter ätten Bielke | `wd:Q96240809` Kristina Bengtsdotter av Kråkerun |
+| `PCK6-ZRL` | Eadgyth of Wessex | `wd:Q75386319` Eadgyth |
+
+**24 of 24 sound across the two samples**, which is 17% of the 138 read by hand.
+
+Three of the twelve carry the **byname-differs** flag and all three are right: *Ada of Scotland* against *Ada of
+Huntingdon* is the Maud case again (both styles belong to Henry of Scotland's children); *Vsevolod of Izyaslavl*
+against *Prince of Strezev* is one Rurikid prince holding more than one principality; *Gertrude de Flandre* against
+*Gertrude of Flanders* differs only by language. That is the third independent confirmation that the flag carries no
+signal — it was measured at 98.9% against 98.1% and should never have been called "the one thing to watch".
