@@ -20,7 +20,7 @@ Sources in merge order (later sources win value conflicts):
 | record | count |
 | --- | ---: |
 | FAM | 31568 |
-| INDI | 42391 |
+| INDI | 42385 |
 | SUBM | 119 |
 
 ## What each source contributed
@@ -29,7 +29,7 @@ Sources in merge order (later sources win value conflicts):
 | --- | ---: | ---: | ---: | ---: | ---: |
 | `export-Forest-6000000228516792080.ged` | 375 | 1496 | 118 | 0 | 0 |
 | `rootsmagic-PJ9Y-N11-GTX9-9RL-descendants-2026-11-28.ged` | 43 | 132 | 1 | 15 | 75 |
-| `rootsmagic-PJ9Y-N11-ancestors-2026-11-28.ged` | 18424 | 38141 | 0 | 171 | 549 |
+| `rootsmagic-PJ9Y-N11-ancestors-2026-11-28.ged` | 18424 | 38135 | 0 | 177 | 584 |
 | `rootsmagic-PJ9Y-N11-eli-stringfellow-hourglass-2026-11-28.ged` | 5 | 0 | 0 | 27 | 30 |
 | `rootsmagic-PJ9Y-N11-fathers-side-more-2026-11-28.ged` | 8172 | 51 | 0 | 16814 | 25742 |
 | `rootsmagic-PJ9Y-N11-maternal-side-2026-11-28.ged` | 4449 | 8 | 0 | 9167 | 13848 |
@@ -44,14 +44,14 @@ None: every pointer in the merged file resolves.
 
 ## Conflicts
 
-**91** value disagreements on single-valued paths. The value from the later source was kept; the other is recorded here and is not in the merged file.
+**99** value disagreements on single-valued paths. The value from the later source was kept; the other is recorded here and is not in the merged file.
 
 By path:
 
 | path | conflicts |
 | --- | ---: |
-| `INDI.BIRT.DATE` | 57 |
-| `INDI.DEAT.DATE` | 31 |
+| `INDI.BIRT.DATE` | 63 |
+| `INDI.DEAT.DATE` | 33 |
 | `INDI.BURI.DATE` | 2 |
 | `INDI.REFN` | 1 |
 
@@ -121,6 +121,14 @@ By path:
 | `@I6000000148794521953@` | `INDI.BIRT.DATE` | 1854 | rootsmagic-PJ9Y-N11-ancestors-2026-11-28.ged | MAR 1854 | export-Forest-6000000228516792080.ged |
 | `@I6000000148794521966@` | `INDI.BIRT.DATE` | 1859 | rootsmagic-PJ9Y-N11-ancestors-2026-11-28.ged | ABT 1859 | export-Forest-6000000228516792080.ged |
 | `@I6000000148794522002@` | `INDI.BIRT.DATE` | 1798 | rootsmagic-PJ9Y-N11-ancestors-2026-11-28.ged | ABT 1796 | export-Forest-6000000228516792080.ged |
+| `@I6000000148793646551@` | `INDI.BIRT.DATE` | 1866 | rootsmagic-PJ9Y-N11-ancestors-2026-11-28.ged | 1859 | export-Forest-6000000228516792080.ged |
+| `@I6000000148793646551@` | `INDI.DEAT.DATE` | 24 OCT 1868 | rootsmagic-PJ9Y-N11-ancestors-2026-11-28.ged | 9 APR 1918 | export-Forest-6000000228516792080.ged |
+| `@I6000000148793646529@` | `INDI.BIRT.DATE` | 8 APR 1868 | rootsmagic-PJ9Y-N11-ancestors-2026-11-28.ged | ABT 1869 | export-Forest-6000000228516792080.ged |
+| `@I6000000148793646579@` | `INDI.BIRT.DATE` | ABT 1860 | rootsmagic-PJ9Y-N11-ancestors-2026-11-28.ged | 1860 | export-Forest-6000000228516792080.ged |
+| `@I6000000148793646537@` | `INDI.BIRT.DATE` | 1855 | rootsmagic-PJ9Y-N11-ancestors-2026-11-28.ged | OCT 1855 | export-Forest-6000000228516792080.ged |
+| `@I6000000148793646537@` | `INDI.DEAT.DATE` | 6 JAN 1928 | rootsmagic-PJ9Y-N11-ancestors-2026-11-28.ged | MAR 1928 | export-Forest-6000000228516792080.ged |
+| `@I6000000148793646684@` | `INDI.BIRT.DATE` | 1865 | rootsmagic-PJ9Y-N11-ancestors-2026-11-28.ged | ABT 1865 | export-Forest-6000000228516792080.ged |
+| `@I6000000148793646661@` | `INDI.BIRT.DATE` | 1852 | rootsmagic-PJ9Y-N11-ancestors-2026-11-28.ged | 1853 | export-Forest-6000000228516792080.ged |
 | `@I6000000148793646630@` | `INDI.BIRT.DATE` | 8 APR 1810 | rootsmagic-PJ9Y-N11-ancestors-2026-11-28.ged | 4 AUG 1810 | export-Forest-6000000228516792080.ged |
 | `@I6000000148793646630@` | `INDI.DEAT.DATE` | 27 MAY 1868 | rootsmagic-PJ9Y-N11-ancestors-2026-11-28.ged | APR 1868 | export-Forest-6000000228516792080.ged |
 | `@I6000000148794521909@` | `INDI.BIRT.DATE` | 1792 | rootsmagic-PJ9Y-N11-ancestors-2026-11-28.ged | 1791 | export-Forest-6000000228516792080.ged |
