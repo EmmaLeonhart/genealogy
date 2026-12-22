@@ -68,10 +68,10 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 PROFILE_OUT = ROOT / "exports" / "tiny-profiles"
 PATH_OUT = ROOT / "exports" / "tiny-paths"
 
-SEX_OF_PHRASE = {
-    "son": "M", "husband": "M", "father": "M", "brother": "M", "half brother": "M",
-    "daughter": "F", "wife": "F", "mother": "F", "sister": "F", "half sister": "F",
-}
+#: The subject's own sex, from the prose line of the table: "Son of ... Husband of ... Father of ...". Until 2026-12-22
+#: it was taken from the first relative's word, so "wife: Judith Land" made Peter Renfro female: 121 of the 145 files.
+OWN_SEX = re.compile(r"(?:^|\s)(?:half |ex-)?(son|husband|father|brother|daughter|wife|mother|sister) of ", re.I)
+MALE = {"son", "husband", "father", "brother"}
 
 #: ⛔ **THE SCRAPE SAYS MORE THAN THIS READ.** Measured 2026-09-15 over the 120 files in
 #: `geni-families/`: the `relation` column carries `child` 270, `sibling` 232, `parent` 171,
@@ -255,34 +255,38 @@ def render(subject_note, people, sex, fams, source):
 
 def read_family_tsv(path):
     subject = name = ""
+    own = set()
     rows = []
     for line in path.read_text(encoding="utf-8").splitlines():
         if line.startswith("# subject\t"):
             parts = line.split("\t")
             subject = parts[1]
             name = parts[2] if len(parts) > 2 else ""
+        elif line.startswith("# prose\t"):
+            own = {"M" if w.lower() in MALE else "F" for w in OWN_SEX.findall(line.split("\t", 1)[1])}
         elif line and not line.startswith("#") and not line.startswith("subject_geni_id"):
             f = line.split("\t")
             if len(f) == 5:
                 rows.append({"relation": f[1], "phrase": f[2], "geni_id": f[3], "name": f[4]})
-    return subject, name, rows
+    return subject, name, rows, own.pop() if len(own) == 1 else None
 
 
-def profile_gedcom(subject, name, rels):
+def profile_gedcom(subject, name, rels, own_sex=None):
     if not subject or not rels:
         return None
     people = {subject: name}
     for r in rels:
         people.setdefault(r["geni_id"], r["name"])
     sex = {}
-    for r in rels:
-        s = SEX_OF_PHRASE.get(r["phrase"].strip().lower())
-        if s:
-            sex[subject] = s
-            break
+    if own_sex:
+        sex[subject] = own_sex
 
     def phrase_sex(r):
         return PHRASE_SEX.get((r.get("phrase") or "").strip().lower())
+
+    for r in rels:
+        if phrase_sex(r):
+            sex.setdefault(r["geni_id"], phrase_sex(r))
 
     parents = [r for r in rels if r["relation"] in PARENTS]
     adoptive = [r for r in rels if r["relation"] in ADOPTIVE_PARENTS]
@@ -573,7 +577,7 @@ def page_of(name, ids):
     two = re.match(r"page-(\d+)-(\d+)", name)
     if two:
         return "Geni relationship path geni:%s to geni:%s" % two.groups()
-    one = re.match(r"(?:harvested-path-geni|saved)-(\d+)", name)
+    one = re.match(r"(?:harvested-path-geni-|saved-|path-page-)?(\d+)", name)
     return "Geni profile geni:%s" % (one.group(1) if one else ids[-1])
 
 
@@ -589,10 +593,10 @@ def main():
 
     n_prof = n_path = 0
     for p in sorted((ROOT / "geni-families").glob("*-family.tsv")):
-        subject, name, rels = read_family_tsv(p)
-        text = profile_gedcom(subject, name, rels)
+        subject, name, rels, own = read_family_tsv(p)
+        text = profile_gedcom(subject, name, rels, own)
         if text:
-            (PROFILE_OUT / ("%s.ged" % subject)).write_text(text, encoding="utf-8")
+            (PROFILE_OUT / ("%s.ged" % subject)).write_text(cite(text, subject), encoding="utf-8", newline="\n")
             n_prof += 1
     # `geni-families/` is deleted; this glob finds nothing until the collector writes there again.
 
