@@ -245,11 +245,23 @@ def main() -> int:
 
     # ⛔ ONE ITEM IS ONE PERSON. Whatever reasoning produced them, two proposals naming the same
     # QID cannot both be right, and there is nothing here to say which one is. Both are dropped.
-    claimed = collections.Counter(r["proposed"] for r in proposals)
-    contested = {q for q, n in claimed.items() if n > 1}
+    # ⛔ THE SAME PERSON IN BOTH EXPORTS IS NOT TWO CLAIMANTS. Measured 2026-12-21: wd:Q205365
+    # Cain was dropped as "claimed by L6G6-PQZ L6G6-PQZ" -- one FamilySearch id, once from each
+    # GEDCOM. Counting rows instead of ids threw away a correct proposal. Count distinct ids.
+    claimed: dict[str, set[str]] = collections.defaultdict(set)
+    for r in proposals:
+        claimed[r["proposed"]].add(r["fs"] or "")
+    contested = {q for q, who in claimed.items() if len(who) > 1}
     if contested:
-        print(f"<!-- dropped {sum(claimed[q] for q in contested)} proposals over "
+        dropped = sum(1 for r in proposals if r["proposed"] in contested)
+        print(f"<!-- dropped {dropped} proposals over "
               f"{len(contested)} items claimed by more than one person -->")
+        # ⛔ NAME THEM. A contested item is the one shape of refusal a live FamilySearch
+        # check can settle: two records claiming one item are usually one merged person
+        # (Emma, 2026-12-21). Printing the ids is what makes that checkable at all.
+        for q in sorted(contested):
+            who = " ".join(r["fs"] for r in proposals if r["proposed"] == q)
+            print(f"<!--   {q} claimed by {who} -->")
     proposals = [r for r in proposals if r["proposed"] not in contested]
 
     scorable = [r for r in proposals if r["known"]]

@@ -796,3 +796,36 @@ in the order a browser should load them.
 
 **At roughly eight seconds a page, 1,196 pairs in both directions is about five hours of browser work.** That is a
 queue item, not a tick.
+
+## The guard was counting one person twice (2026-12-21 17:4x)
+
+`wd:Q205365` **Cain** was dropped as *"claimed by L6G6-PQZ L6G6-PQZ"* — **one** FamilySearch id, once from each
+export. The guard counted proposal rows rather than distinct ids, so a person present in both GEDCOMs looked like two
+claimants and a correct proposal was thrown away. It now counts distinct ids.
+
+| | before | after |
+|---|---:|---:|
+| proposals | 280 | **282** |
+| scorable | 142 | 142 |
+| precision | 98.6% | **98.6%** |
+| new identities | 138 | **140** |
+
+**And only one item is genuinely contested now**: `wd:Q313421` Abel, by `L7L1-HWZ` and `LDYB-V8Y`, which the live
+check already settled as a merge.
+
+### The set she actually asked about
+
+Her narrowing: *"I only give a shit about it as far as ... people who seemed like they were decent candidates, but we
+weren't sure about. We essentially, oftentimes having identical or very similar names."* That set is **four
+refusals**, and all four are now answered:
+
+| refusal | what it is | answer |
+|---|---|---|
+| `wd:Q9641412` Azûrâ | two FamilySearch records | **checked live** — both serve their own page, two people |
+| `wd:Q110549666` Catharine | two FamilySearch records | **checked live** — both serve their own page, two people |
+| `wd:Q98697738` NN Karlsdotter | two FamilySearch records, both nameless | **checked live** — two people |
+| `wd:Q76065625` Mathilde de Bourgogne | **two Wikidata items**, neither carrying a FamilySearch id | not a redirect question |
+| `wd:Q75449720` Heilwig von Friaul | **two Wikidata items**, neither carrying a FamilySearch id | not a redirect question |
+
+The last two cannot be resolved by any FamilySearch check, because the duplication is on Wikidata's side. They belong
+to **NE-16** with the other items waiting on her.
