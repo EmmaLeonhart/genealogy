@@ -54,6 +54,22 @@ STRICT_OFF = False
 #: so exact matching will miss real pairs. That is the point of measuring exact first: the variant
 #: table is the next widening, and it gets its own number rather than being folded in here.
 BY_NAME = False
+#: Emma, 2026-12-21: attempt it with a single identified parent and see what comes out.
+ONE_PARENT = False
+#: where the proposals land; --out puts a separate run in its own file.
+OUT_STEM = "reports/family-agreement"
+
+
+#: ⛔ A PLACEHOLDER IS NOT A NAME. Measured 2026-12-21: `974L-PTT` "Unknown of Poland" was matched
+#: to wd:Q75574614, whose own mul label is "unknown daughter" -- the word "unknown" agreeing with
+#: the word "unknown". That is the nameless-against-nameless case refused by hand for the Ponthieu
+#: family (both sides blank cannot identify anybody), and her own rule only makes an unnamed person
+#: ONE person with a NAMED one, never with another unnamed one.
+NOT_A_NAME = frozenset({
+    "unknown", "unnamed", "nn", "n", "none", "private", "deceased", "infant", "child", "baby",
+    "son", "daughter", "dau", "sons", "daughters", "filia", "filius", "fille", "fils", "tytar",
+    "mr", "mrs", "miss", "lady", "lord", "of", "de", "van", "von",
+})
 
 
 def byname_disagrees(ged_name, wd_label):
@@ -111,7 +127,16 @@ def main() -> int:
     global BY_NAME
     STRICT_OFF = "--all-siblings" in args or "--by-name" in args
     BY_NAME = "--by-name" in args
-    geds = [a for a in args if not a.startswith("--")]
+    global ONE_PARENT
+    ONE_PARENT = "--one-parent" in args
+    # ⛔ A FLAG'S VALUE IS NOT A GEDCOM. --out ate its own filename and the parser tried to read
+    # the TSV as a tree (2026-12-21). Her one-parent run must land in its own file: "The single
+    # parent attempts should be stored in a different spot".
+    global OUT_STEM
+    if "--out" in args:
+        OUT_STEM = args[args.index("--out") + 1]
+    skip = {args[args.index(f) + 1] for f in ("--out",) if f in args}
+    geds = [a for a in args if not a.startswith("--") and a not in skip]
     if not geds:
         print(__doc__)
         return 1
@@ -152,6 +177,7 @@ def main() -> int:
 
     # (father, mother) -> the items having exactly that pair.
     by_parents: dict[tuple[str, str], list[str]] = collections.defaultdict(list)
+    by_parent: dict[str, list[str]] = collections.defaultdict(list)
     with open(ROOT / "out/wikidata/relations.tsv", encoding="utf-8") as f:
         next(f)
         for line in f:
@@ -160,9 +186,18 @@ def main() -> int:
                 continue
             # A cell may hold several values; a person with two fathers is a disputed parentage
             # (CLAUDE.md, 2026-10-04) and every combination it states is a legitimate key.
-            for fa in [x for x in c[1].split("|") if x]:
-                for mo in [x for x in c[2].split("|") if x]:
+            fathers = [x for x in c[1].split("|") if x]
+            mothers = [x for x in c[2].split("|") if x]
+            for fa in fathers:
+                for mo in mothers:
                     by_parents[(fa, mo)].append(c[0])
+            # ⛔ ONE PARENT IS ENOUGH POSITIONALLY (Emma, 2026-12-21): "in my eyes, positionally,
+            # you kind of only need 1 parent". So index each parent alone as well. The candidate
+            # list is wider -- a man's children by every wife, not one couple's -- so --one-parent
+            # leans entirely on the sibling-name uniqueness test to cut it back down, and is
+            # measured separately from the two-parent run, never mixed into it.
+            for q in fathers + mothers:
+                by_parent[q].append(c[0])
 
     proposals = []
     for ged in geds:
@@ -191,13 +226,18 @@ def main() -> int:
             if not STRICT_OFF and sibs.get(x, 0) != 1:
                 continue
             fa_x, mo_x = parents.get(x, (None, None))
-            if not fa_x or not mo_x or fa_x not in byx or mo_x not in byx:
-                continue
-            fa_q = fs_to_qid.get(byx[fa_x]["fs"] or "")
-            mo_q = fs_to_qid.get(byx[mo_x]["fs"] or "")
-            if not fa_q or not mo_q:
-                continue
-            cands = by_parents.get((fa_q, mo_q), [])
+            fa_q = fs_to_qid.get(byx[fa_x]["fs"] or "") if fa_x in byx else None
+            mo_q = fs_to_qid.get(byx[mo_x]["fs"] or "") if mo_x in byx else None
+            if ONE_PARENT:
+                # exactly one side identified: the other is unknown to us, so the candidates are
+                # the known parent's children by anyone.
+                if bool(fa_q) == bool(mo_q):
+                    continue
+                cands = by_parent.get(fa_q or mo_q, [])
+            else:
+                if not fa_q or not mo_q:
+                    continue
+                cands = by_parents.get((fa_q, mo_q), [])
             # ⛔ An item that already states a DIFFERENT FamilySearch id is not this person.
             # Measured 2026-12-21: the sole failure at 94.7% was wd:Q141205930, which has the right
             # parents and already carries 27DS-T27, while the person's own id L4J2-99S sits on
@@ -211,15 +251,28 @@ def main() -> int:
             # new clothes. wd:Q135528860 went to both Sighvatur and Thórður Sturluson, wd:Q2656291
             # to two people, wd:Q130320401 to two. So the test runs whenever the person HAS
             # siblings, however many candidates there are.
-            if BY_NAME and (len(cands) > 1 or sibs.get(x, 0) > 1):
+            # ⛔ WITH ONE PARENT, A LONE CANDIDATE MUST STILL PASS THE NAME TEST. Measured
+            # 2026-12-21: two of the three wrong one-parent proposals were a lone candidate
+            # handed over unread -- wd:Q141216398 Malin Olofsdotter proposed for Jon Olofsson
+            # Bure (a woman for a man), and Thrugot Ulfsen Fagerskind for Thord Ulfsson
+            # Bonde. The two-parent run can afford to skip it because the couple's own
+            # children are a narrow list; one parent's children by anyone are not.
+            if BY_NAME and (ONE_PARENT or len(cands) > 1 or sibs.get(x, 0) > 1):
                 # Resolve the sibling set by name, unique on BOTH sides or not at all.
                 mine = given_name(p["name"])
-                if not mine:
+                if not mine or mine in NOT_A_NAME:
                     continue
                 kin = [c for c in (parents_children.get((fa_x, mo_x)) or []) if c in byx]
+                if ONE_PARENT and not kin:
+                    # the GEDCOM family may be keyed on the other spouse; fall back to every child
+                    # of the identified parent in this file.
+                    kin = [c for (f, m), ks in parents_children.items()
+                           for c in ks if c in byx and (f == fa_x or m == mo_x)]
                 if sum(1 for k in kin if given_name(byx[k]["name"]) == mine) != 1:
                     continue        # a brother of the same name: nothing to propose
-                named = [c for c in cands if given_name(label.get(c, "")) == mine]
+                named = [c for c in cands
+                         if given_name(label.get(c, "")) == mine
+                         and given_name(label.get(c, "")) not in NOT_A_NAME]
                 if len(named) != 1:
                     continue        # no candidate with that name, or two of them
                 cands = named
@@ -284,7 +337,7 @@ def main() -> int:
         print(f"- Carrying a byname that disagrees, to be READ and not trusted: "
               f"**{len(flagged):,}** ({100 * len(flagged) / len(proposals):.0f}%)")
 
-    with open(ROOT / "reports/family-agreement-proposals.tsv", "w",
+    with open(ROOT / f"{OUT_STEM}-proposals.tsv", "w",
               encoding="utf-8", newline="\n") as f:
         f.write("fs_id\tproposed_qid\tknown_qid\tverdict\tread_this\tfather_qid\tmother_qid"
                 "\tname\tgedcom\n")
@@ -292,14 +345,13 @@ def main() -> int:
             v = "" if not r["known"] else ("right" if r["known"] == r["proposed"] else "WRONG")
             f.write(f"{r['fs']}\t{r['proposed']}\t{r['known'] or ''}\t{v}\t{r.get('byname', '')}"
                     f"\t{r['father']}\t{r['mother']}\t{r['name']}\t{r['ged']}\n")
-    with open(ROOT / "reports/family-agreement-failures.tsv", "w",
+    with open(ROOT / f"{OUT_STEM}-failures.tsv", "w",
               encoding="utf-8", newline="\n") as f:
         f.write("fs_id\tproposed_qid\tknown_qid\tfather_qid\tmother_qid\tname\tgedcom\n")
         for r in wrong:
             f.write(f"{r['fs']}\t{r['proposed']}\t{r['known']}\t{r['father']}\t{r['mother']}"
                     f"\t{r['name']}\t{r['ged']}\n")
-    print("\nWrote reports/family-agreement-proposals.tsv and "
-          "reports/family-agreement-failures.tsv.")
+    print(f"\nWrote {OUT_STEM}-proposals.tsv and {OUT_STEM}-failures.tsv.")
     print("\nHer method requires the failures be read by hand before any of this is used.")
     return 0
 
