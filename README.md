@@ -46,15 +46,32 @@ and it tells you precisely which people stand between you and them.
 
 ## Layout
 
-```
-exports/       every Geni export, one directory per batch — the corpus
-paths/         Geni relationship paths, generated from saved pages
-geni_pages/    Geni profile pages saved from the browser (the source of the above)
-src/genimerge/ the package
-reports/       generated reports that are worth reviewing and keeping
-out/           generated data (gitignored)
-tests/         pytest
-```
+**The trees**
+
+| folder | what is in it |
+| --- | --- |
+| `exports/` | the Geni corpus, read recursively: real exports, one tiny GEDCOM per profile page (`tiny-profiles/`) and per relationship chain (`tiny-paths/`), and the parsed descendants lists (`sweep-parsed/`). Each tiny GEDCOM cites the Geni id of the page it came from; the pages are not kept |
+| `gedcom/` | trees that are not Geni exports: FamilySearch, the Samaritan sources, others |
+| `rootsmagic/` | RootsMagic databases (`.rmtree`) and the GEDCOMs exported from them |
+| `targets/` | one folder per person being connected, with the trees they came with |
+| `samaritans/`, `court-rank/` | sources and scripts for those two groups |
+| `research-exports/` | ancestor GEDCOMs written by a workflow |
+| `preservation/` | old family-tree databases, media and what was recovered from them |
+
+**The work**
+
+| folder | what is in it |
+| --- | --- |
+| `src/genimerge/`, `scripts/`, `tests/` | the package, the scripts, pytest |
+| `geni-extension/` | the browser extension that reads Geni |
+| `paths/`, `harvested-paths/`, `geni-paths/`, `geni-families/` | relationship chains and families as tables, which `build-tiny-gedcoms.py` turns into tiny GEDCOMs |
+| `wikidata/` | downloaded Wikidata items |
+| `out/` | generated data the pipeline reads |
+| `reports/` | generated reports |
+| `docs/` | rules, algorithms, handoffs, decisions from chats |
+
+**Separate projects kept here:** `order.life/` and `rootsmagic-import/` (submodules), `wikidata_to_gedcom/`,
+`wikidata-gothic-script-labels/`, `subtrees/INBE/`.
 
 **`exports/` is the corpus, read recursively.** Geni's downloads arrive as
 `export-geni (N).zip`, get extracted beside themselves, and are grouped under a
@@ -82,19 +99,6 @@ download announces itself.
 - `queue.md` — concrete steps currently in scope
 - `todo.md` — the long-horizon backlog
 - `devlog.md` — what has been finished, dated
-
-**On `geni_pages/`.** Pages are saved with the browser's "complete" option,
-which writes the HTML plus a `_files/` tree of JavaScript, CSS and images. Only
-the HTML is ever read — `genimerge.genipage` parses the relationship panel out
-of it and nothing touches the assets. They are kept anyway, and tracked, because
-they are what lets the saved page still open and render offline; a page saved
-HTML-only is a page you cannot look at later to check what the parser saw.
-
-The cost is real and worth knowing before saving the next one: the Jimmu page is
-**4.4 MB, of which 4.2 MB is assets across 55 files**. A handful of these is
-fine; a habit of them is not. If the directory grows past being useful, the
-decision to make is *which pages* to keep whole — not to strip the assets from
-all of them, which would leave HTML that no longer renders.
 
 ## Usage
 

@@ -24,8 +24,7 @@ import tempfile
 LIVE, OUT = sys.argv[1], sys.argv[2]
 SNAP = os.path.join(tempfile.gettempdir(), "rootsmagic-snapshot.rmtree")
 TMP = os.path.join(tempfile.gettempdir(), "rootsmagic-snapshot-new.ged")
-CONVERTER = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "new",
-                         "rootsmagic-import", "rmtree_to_gedcom.py")
+CONVERTER = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "rootsmagic-import", "rmtree_to_gedcom.py")
 
 
 def people(path):
