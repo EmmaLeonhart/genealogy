@@ -1194,7 +1194,7 @@ def test_the_contiguous_group_matches_what_is_known_to_be_outside_it(monkeypatch
 
     monkeypatch.setattr(mod.ledgers, "ONLY_ENTRY_POINTS", None)  # the full mode; Moon mode has no Arne or Bureus
     have = mod.ledger()
-    group = mod.wikidata_subgraph(universe=set(have.values()))
+    group = mod.wikidata_subgraph(roots=mod.subgraph_roots(), universe=set(have.values()))
 
     inside = {"Q11959067": "Arne Olaus Fjørtoft Garborg",
               "Q633094": "Johannes Bureus",
