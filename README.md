@@ -123,9 +123,7 @@ python -m genimerge frontier         # where the tree stops -> reports/frontier.
 python -m genimerge seeds            # what to export next  -> reports/seeds.md
 python -m genimerge density          # where the tree is thin -> reports/density.md
 python -m genimerge descendants      # lines that stop early -> reports/descendants.md
-# a saved Geni profile page -> a path file carrying every profile ID
-python -m genimerge path-from-html "geni_pages/<saved page>.html" -o paths/jimmu.tsv
-# how much of that path the tree holds -> reports/path-jimmu.md and .json
+# how much of a path the tree holds -> reports/path-jimmu.md and .json
 python -m genimerge path paths/jimmu.tsv
 python -m genimerge entity-resolution # hand-made links -> out/wikidata/entity-resolution.qs
 python -m genimerge profile-names    # what the profiles hold -> reports/profile-names.md
