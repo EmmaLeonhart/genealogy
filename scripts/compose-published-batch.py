@@ -273,6 +273,31 @@ day, n_got_day = no_gothic(day)
 print(f"gothic lines dropped: {n_got_fix + n_got_day}")
 # Every stored Q carries its namespace (wd and bare in still_to_do.py): written wd:Qn here, and build-pages-site.py
 # strips it at the one sending step, when it renders the copyable text.
-OUT.write_text("\n".join(wd(l) for l in fix + day) + "\n", encoding="utf-8", newline="\n")
+# ⛔ AND NO BATCH EVER BLANKS A LABEL. Found 2026-12-21 while fixing the merged-item defect: 58
+# blank-label lines were sitting in the published batch, 49 of them Lmul "", written by
+# scripts/remove-non-latin-mul.py. Emma, 2026-12-20: "these people need you know their actual
+# fucking mul labels in latin and not mass removal". The generator is fixed, and this guard is here
+# so the NEXT generator cannot do it either -- a blank label is a defect at any scale, from any
+# source, and the composition is the one place every line must pass.
+BLANK_LABEL = re.compile(r'^\S+\t[LDA][a-z-]+\t""$')
+_blank = [l for l in (wd(l) for l in fix + day) if BLANK_LABEL.match(l)]
+if _blank:
+    print(f"BLANK LABEL LINES DROPPED: {len(_blank)}")
+    for l in _blank[:6]:
+        print(f"  {l}")
+    _kept = set(_blank)
+    fix = [l for l in fix if wd(l) not in _kept]
+    day = [l for l in day if wd(l) not in _kept]
+
+# ⛔ NO BATCH EVER NAMES A MERGED ITEM. Emma, 2026-12-21, after six P40/P3373 lines went out
+# against Q142391988, which had been merged into Q142094657 (Brandon Reece Taylorian): "you have to
+# fix the pipeline so that it never tries to do this again". The guard is HERE, not in any
+# generator, because every line from every source -- the corrections file, the day batch, the
+# Cometan chain, a frozen snapshot nobody re-resolves -- passes through this one point.
+import runpy as _runpy
+_redir = _runpy.run_path(str(ROOT / "scripts" / "wikidata_redirects.py"))
+_all_lines, _rewritten, _dropped = _redir["scrub"]([wd(l) for l in fix + day])
+print(f"merged items rewritten: {_rewritten}; self-referential lines dropped after merge: {_dropped}")
+OUT.write_text("\n".join(_all_lines) + "\n", encoding="utf-8", newline="\n")
 print(f"{OUT.name}: {len(fix)} correction lines ({fix_done} done, removed) + {len(day)} day-batch lines "
       f"({day_done} already done, dropped); {sum(1 for l in day if l == 'CREATE')} creations")

@@ -71,11 +71,22 @@ def main():
                 if av and NON.search(av):
                     (mixed if (CYR.search(av) and LAT.search(av)) else aliases).append((q, av))
     lines  = [f'wd:{q}\tLmul\t"{new}"' for q, old, new in replaced]
-    lines += [f'wd:{q}\tLmul\t""' for q, old in cleared]
+    # ⛔ NEVER BLANK A mul LABEL. Emma, 2026-12-20: "these people need you know their actual fucking
+    # mul labels in latin and not mass removal", and 2026-12-21, finding 49 Lmul "" lines still in
+    # the published batch from THIS script. An item with a kanji mul is better off than one with
+    # none: where no Latin reading can be had the label STAYS and the person is reported so a name
+    # can be supplied. CLAUDE.md recorded this defect as fixed in build-label-repairs.py on
+    # 2026-12-20; this generator kept it, which is why the composition now guards it too.
+    CLEARED = ROOT / "reports" / "mul-labels-needing-a-latin-name.tsv"
+    with open(CLEARED, "w", encoding="utf-8", newline="\n") as fh:
+        fh.write("qid\tcurrent_mul\n")
+        for q, old in cleared:
+            fh.write(f"wd:{q}\t{old}\n")
     lines += [f'-wd:{q}\tAmul\t"{v}"' for q, v in aliases]
     import sys as _s
     print(f"# {len(replaced)} mul labels replaced with the Latin name the item already carries", file=_s.stderr)
-    print(f"# {len(cleared)} cleared: no Latin form anywhere on the item", file=_s.stderr)
+    print(f"# {len(cleared)} have no Latin form anywhere: label KEPT, listed in "
+          f"reports/mul-labels-needing-a-latin-name.tsv for a name to be supplied", file=_s.stderr)
     print(f"# {len(skipped)} left for the worklist: their only Latin label is a relationship phrase", file=_s.stderr)
     print(f"# {len(aliases)} non-Latin mul aliases removed", file=_s.stderr)
     print(f"# {len(mixed)} mixed Latin-and-Cyrillic left alone, not a campaign", file=_s.stderr)
