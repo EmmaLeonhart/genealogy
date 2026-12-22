@@ -422,10 +422,34 @@ LAST	P1705	mul:"Humberge"
 #   P282 writing system = Q8229 Latin script
 LAST	P282	wd:Q8229
 
+# Kellett -- family, 1 bearer(s) in the batches
+# create a new item
+CREATE
+#   set the en label to "Kellett"
+LAST	Len	"Kellett"
+#   set the mul label to "Kellett"
+LAST	Lmul	"Kellett"
+#   set the ja label to "ケレット"
+LAST	Lja	"ケレット"
+#   set the zh label to "凯莱特"
+LAST	Lzh	"凯莱特"
+#   set the ko label to "켈레트"
+LAST	Lko	"켈레트"
+#   set the en description to "family name"
+LAST	Den	"family name"
+#   P31 instance of = Q101352
+LAST	P31	wd:Q101352
+#   P1705 native label = mul:"Kellett"
+LAST	P1705	mul:"Kellett"
+#   P282 writing system = Q8229 Latin script
+LAST	P282	wd:Q8229
+#   Q142392408 Elizabeth A Kellett: P734 family name = the item just created
+wd:Q142392408	P734	LAST	S2600	"6000000149533523847"
+
 # King of England -- family, 1 bearer(s) in the batches
 # create a new item
 CREATE
-#   set the en label to "King of England"
+#   the item just created: set the en label to "King of England"
 LAST	Len	"King of England"
 #   set the mul label to "King of England"
 LAST	Lmul	"King of England"
@@ -700,6 +724,28 @@ LAST	P1705	mul:"de Conteville"
 #   P282 writing system = Q8229 Latin script
 LAST	P282	wd:Q8229
 
+# de Dunstanville -- family, 1 bearer(s) in the batches
+# create a new item
+CREATE
+#   set the en label to "de Dunstanville"
+LAST	Len	"de Dunstanville"
+#   set the mul label to "de Dunstanville"
+LAST	Lmul	"de Dunstanville"
+#   set the ja label to "デ・ドンスタンヴィレ"
+LAST	Lja	"デ・ドンスタンヴィレ"
+#   set the zh label to "德·敦斯坦维莱"
+LAST	Lzh	"德·敦斯坦维莱"
+#   set the ko label to "데 둔스탄빌레"
+LAST	Lko	"데 둔스탄빌레"
+#   set the en description to "family name"
+LAST	Den	"family name"
+#   P31 instance of = Q101352
+LAST	P31	wd:Q101352
+#   P1705 native label = mul:"de Dunstanville"
+LAST	P1705	mul:"de Dunstanville"
+#   P282 writing system = Q8229 Latin script
+LAST	P282	wd:Q8229
+
 # de Flandre -- family, 1 bearer(s) in the batches
 # create a new item
 CREATE
@@ -898,52 +944,10 @@ LAST	P1705	mul:"de Valèntia de Barcelona et Urgell"
 #   P282 writing system = Q8229 Latin script
 LAST	P282	wd:Q8229
 
-# de Vaudémont -- family, 1 bearer(s) in the batches
-# create a new item
-CREATE
-#   set the en label to "de Vaudémont"
-LAST	Len	"de Vaudémont"
-#   set the mul label to "de Vaudémont"
-LAST	Lmul	"de Vaudémont"
-#   set the ja label to "デ・ヴァウデモント"
-LAST	Lja	"デ・ヴァウデモント"
-#   set the zh label to "德·瓦乌德蒙特"
-LAST	Lzh	"德·瓦乌德蒙特"
-#   set the ko label to "데 바우데몬트"
-LAST	Lko	"데 바우데몬트"
-#   set the en description to "family name"
-LAST	Den	"family name"
-#   P31 instance of = Q101352
-LAST	P31	wd:Q101352
-#   P1705 native label = mul:"de Vaudémont"
-LAST	P1705	mul:"de Vaudémont"
-#   P282 writing system = Q8229 Latin script
-LAST	P282	wd:Q8229
-
-# d’Amiens -- family, 1 bearer(s) in the batches
-# create a new item
-CREATE
-#   set the en label to "d’Amiens"
-LAST	Len	"d’Amiens"
-#   set the mul label to "d’Amiens"
-LAST	Lmul	"d’Amiens"
-#   set the ja label to "ドアミエンス"
-LAST	Lja	"ドアミエンス"
-#   set the zh label to "德阿米恩斯"
-LAST	Lzh	"德阿米恩斯"
-#   set the ko label to "다미엔스"
-LAST	Lko	"다미엔스"
-#   set the en description to "family name"
-LAST	Den	"family name"
-#   P31 instance of = Q101352
-LAST	P31	wd:Q101352
-#   P1705 native label = mul:"d’Amiens"
-LAST	P1705	mul:"d’Amiens"
-#   P282 writing system = Q8229 Latin script
-LAST	P282	wd:Q8229
-
-# 5 more name items are needed and wait for a later
+# 7 more name items are needed and wait for a later
 # run -- 40 a day is the cap, not a limit of the data:
+#   de Vaudémont (family), 1 bearer(s)
+#   d’Amiens (family), 1 bearer(s)
 #   inconnues (given), 1 bearer(s)
 #   ingen Gilledoman (family), 1 bearer(s)
 #   maîtresses (given), 1 bearer(s)

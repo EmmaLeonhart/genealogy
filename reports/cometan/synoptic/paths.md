@@ -2,7 +2,7 @@
 
 Built by `scripts/cometan_synoptic.py` from local files only: his Ancestry tree (`targets/brandon-reese-taylor/Cometan's Family Tree.ged`), the five FamilySearch exports (`*.rmtree`), and the saved Geni pages (`Geni - *.html`). Ancestry and FamilySearch people are joined structurally from Cometan (PJ9Y-N11) outward; a Geni profile joins only where one of its Geni relatives also joins. The tree is `reports/cometan/synoptic/cometan-synoptic.ged`.
 
-Joined: 1303 Ancestry people to FamilySearch; 795 to Geni.
+Joined: 1303 Ancestry people to FamilySearch; 783 to Geni.
 
 Each step says which sources link the two people: **FS** = FamilySearch links them (both are joined and parent/child or spouse there), **Geni** = a saved Geni page links them, otherwise Ancestry only.
 
@@ -154,7 +154,7 @@ Wikidata link: whole immediate family agrees; Geni 6000000108014529960.
 | 9 | Henry Moon (1698-1771) | LQ5D-358 |  | Ancestry + FamilySearch |
 | 10 | Robert Moon (1674-1750) | LD37-3D6 |  | Ancestry + FamilySearch |
 | 11 | Henry Moon (1639-1705) | LDY2-VHZ | 6000000144077151851 | Ancestry + FamilySearch |
-| 12 | Robert Moone (1610-1691) | 94WX-XF2 | 6000000144075705834 | Ancestry + FamilySearch + Geni |
+| 12 | Robert Moone (1610-1691) | 94WX-XF2 | 6000000144075705834 | Ancestry + FamilySearch |
 | 13 | Robert Moon (1636-1691) | LDGL-WGP |  | Ancestry |
 | 14 | John Moon (1758) | LZL4-WXT |  | Ancestry |
 | 15 | Robert Moon (1715-1778) | LZLW-GHS |  | Ancestry |
