@@ -728,3 +728,37 @@ Huntingdon* is the Maud case again (both styles belong to Henry of Scotland's ch
 against *Prince of Strezev* is one Rurikid prince holding more than one principality; *Gertrude de Flandre* against
 *Gertrude of Flanders* differs only by language. That is the third independent confirmation that the flag carries no
 signal — it was measured at 98.9% against 98.1% and should never have been called "the one thing to watch".
+
+## ⛔ Checking FamilySearch itself answered four of the refusals (Emma, 2026-12-21 17:1x)
+
+Her instruction: *"You can check right now. You can check family search to see if these family search IDs are even
+there, because a lot of the people with multiple family search IDs, the reason is that they were merged, and that
+would be extremely obvious just checking on the site. You have the permission to go on the site."*
+
+She is right, and it took one page load each. **A merged FamilySearch id redirects to the surviving record**, and the
+public `ancestors.familysearch.org` page shows it. Four of the six "two records, one person" refusals were merges:
+
+| refused as ambiguous | live result | so the item belongs to |
+|---|---|---|
+| Abel `L7L1-HWZ` / `LDYB-V8Y` | `L7L1-HWZ` **redirects** | `LDYB-V8Y` → `wd:Q313421` |
+| Robert II of Flanders `9QS2-17L` / `P6KT-XJH` | `P6KT-XJH` **redirects** | `9QS2-17L` → `wd:Q333306` |
+| Agnès de Mortain `PFHC-CK2` / `M8X3-52W` | `PFHC-CK2` **redirects** | `M8X3-52W` → `wd:Q63436701` |
+| Beatrix (Conrad II) `GT3W-VKD` / `P6G8-7FX` | `GT3W-VKD` **redirects** | `P6G8-7FX` → `wd:Q76067591` |
+
+Two are genuinely two live records and stay refused: the **Azûrâ** pair (`LXL3-GVM` 3871–3769 BC and `L618-3ZX`
+3766 BC–2962, each serving its own page) and the **Catharine** pair (`KHVT-652` b1332 Limbek and `GTHP-PY9` b1342
+Clausdatter von Ahlefeldt). The two nameless **Karlsdotter** records (`GTYG-KJF` b1233, `GTZG-FZM` b1240–1301) are
+also two live people.
+
+### What I got wrong, and what it means for the rest
+
+I treated "two records with the same parents and the same name" as an unresolvable coin flip and refused it six times.
+**It was a question with a cheap answer I did not go and get.** The export carries ids that FamilySearch has since
+merged away, so the pattern is usually a stale id, not an ambiguity — and the live site says which way the merge went.
+
+`CLAUDE.md` already records the kind (*"FamilySearch holds duplicates of its own"*) but not the remedy. The remedy is
+to **check the id on the site before refusing a duplicate**, and it applies to the whole instrument, not only to these
+six. `curl` cannot do it: the redirect is client-side, so the shell returns 200 for a dead id and only a real browser
+resolves it.
+
+**188 identities judged by hand, 43 refused.**
