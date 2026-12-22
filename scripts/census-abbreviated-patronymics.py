@@ -113,6 +113,10 @@ FULL = re.compile(r"\b(\w+?)(datter|dotter)\b", re.I)
 DEFAULT_SUFFIX = "dotter"
 
 
+#: Named here, not read off the first row: with no rows that crashed after emptying the file, every run
+#: from 2026-11-30, when the corpus was narrowed and no such name was left in it.
+FIELDS = ("geni_id", "qid", "label", "token", "stem", "expansion", "basis", "corpus_datter", "corpus_dotter")
+
 FAMILY = ROOT / "reports" / "derived-family.csv"
 
 #: The full female endings a RELATIVE can attest, longest first so `sdóttir` is not read as
@@ -268,7 +272,7 @@ def main():
                 })
 
     with OUT.open("w", encoding="utf-8", newline="") as fh:
-        w = csv.DictWriter(fh, fieldnames=list(rows[0]))
+        w = csv.DictWriter(fh, fieldnames=FIELDS)
         w.writeheader()
         w.writerows(rows)
     print(f"wrote {OUT.relative_to(ROOT)} -- {len(rows):,} abbreviated tokens "
