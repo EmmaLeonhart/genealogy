@@ -36,7 +36,12 @@ PROTECTED = {"Q140568870", "Q141224814", "Q141223923", "Q141318957"}
 #: proposes wd:Q132083397 "Erik Stensson (Bielke)". Given name and family agree and the patronymic
 #: does not -- Ture against Sten is two different fathers -- so under her namosphere rule, where the
 #: patronymic is part of the name, this one is not settled and does not go out with the rest.
-HELD_BY_HAND = {("KZCR-M22", "Q132083397"): "patronymic disagrees: Turesson against Stensson"}
+HELD_BY_HAND = {
+    ("KZCR-M22", "Q132083397"): "patronymic disagrees: Turesson against Stensson",
+    # Found 2026-12-21 when Emma asked about Charles's ids; scripts/check-p2889-dates.py compares the years.
+    ("G6JF-SVL", "Q546611"): "another Charles: born 876, died 877, against 847 to 866 (a younger half-brother)",
+    ("P9H2-V4X", "Q16573125"): "Gudrod Halfdansson born 555 against 738",
+}
 
 
 def blocked_items() -> dict[str, str]:

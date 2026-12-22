@@ -22,6 +22,9 @@ OUT = ROOT / "reports" / "wikidata-published-batch.txt"
 # identification leaves the batch the moment it lands. Built by scripts/build-p2889-batch.py, each
 # statement carrying P1810 subject named as and P3452 inferred from (the parent items).
 IDENT = ROOT / "reports" / "p2889-identifications.qs"
+# The people matched from ONE identified parent, a second file of the same shape. Emma, 2026-12-21, asked whether these
+# go in beside the 309 with Erik Turesson Bielke left out: "Yes. By the patronymic rule, they're different people."
+IDENT_ONE = ROOT / "reports" / "p2889-one-parent.qs"
 
 _std = runpy.run_path(str(ROOT / "scripts" / "still_to_do.py"))
 still_to_do, bare, wd = _std["still_to_do"], _std["bare"], _std["wd"]
@@ -33,7 +36,13 @@ def read(p):
 
 
 fix, fix_done = still_to_do(read(FIX))
-ident, ident_done = still_to_do(read(IDENT))
+_two = read(IDENT)
+# An item matched from both parents keeps that id alone: a second profile from the weaker run is not added to it
+# (wd:Q546611 Charles the Child is LDVY-CC2 from both parents; the one-parent run also gave him
+# G6JF-SVL, a younger half-brother). The one-parent file is the reviewed set and is NOT rebuilt by pipeline.yml: over
+# every export that run proposes 128 people, and Emma has seen 39.
+_have = {l.split("\t")[0] for l in _two}
+ident, ident_done = still_to_do(_two + [l for l in read(IDENT_ONE) if l.split("\t")[0] not in _have])
 print(f"FamilySearch identifications: {len(ident)} to do, {ident_done} already on Wikidata (dropped)")
 FIX.write_text("".join(wd(l) + "\n" for l in fix), encoding="utf-8", newline="\n")
 
