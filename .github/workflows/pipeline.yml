@@ -741,6 +741,23 @@ jobs:
         continue-on-error: true
         run: python scripts/build-cometan-id-statements.py
 
+      # ⛔ THE FAMILYSEARCH IDENTIFICATIONS ARE REGENERATED HERE, NOT PASTED. Emma, 2026-12-21: "this stuff is
+      # supposed to feed directly into the pipeline ... You are not supposed to run the fucking 309 cited
+      # identifications through quick statements. You're supposed to put them in the pipeline." The matcher reads the
+      # FamilySearch and RootsMagic exports against out/wikidata/p2889-all.tsv and proposes an item for a person whose
+      # BOTH parents are already identified and whose given name is unique among the siblings on both sides; the
+      # builder turns each into P2889 with P1810 subject named as and a P3452 "inferred from" reference naming the
+      # parent items. The composer drops any line Wikidata already holds, so they prune themselves.
+      # Read-only and continue-on-error, like the two steps above: on any failure the composer finds a stale file or
+      # none and carries on.
+      - name: FamilySearch identifications from family agreement
+        continue-on-error: true
+        run: |
+          python scripts/match-on-family-agreement.py --by-name \
+            gedcom/familysearch/*.ged rootsmagic/*.ged --out reports/family-agreement
+          python scripts/build-p2889-batch.py reports/family-agreement-proposals.tsv \
+            reports/p2889-identifications.qs
+
       - name: Compose the one published batch
         run: python scripts/compose-published-batch.py
 
