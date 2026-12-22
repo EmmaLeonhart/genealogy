@@ -829,3 +829,30 @@ refusals**, and all four are now answered:
 
 The last two cannot be resolved by any FamilySearch check, because the duplication is on Wikidata's side. They belong
 to **NE-16** with the other items waiting on her.
+
+## The blank-label lines were two days old, and they would have destroyed the names since supplied
+
+Checked live 2026-12-21 19:2x, after the merged-item fix surfaced 58 blank-label lines in the published batch.
+
+**None of the 49 `Lmul ""` items has a blank label on Wikidata. All 49 carry a proper Latin name** —
+Fujiwara no Yorikata, Niohuru Muhatu, Matsudaira Yasuo, Oda Yoshiyori, Tsuchida Hidehisa. So the
+blanking never ran; it was caught in the file. `reports/blanked-mul-check-2026-12-21.tsv` has all 49.
+
+**Correcting what I said earlier in the day.** I reported the lines as written by
+`scripts/remove-non-latin-mul.py`, which reads as "written by today's pipeline run". They are from
+**2026-12-19 19:02**, commit `75a24d0b5c9`, "remove the 277 non-Latin mul labels and aliases we put
+there" — the day BEFORE her 2026-12-20 ruling against blanking. `reports/wikidata-corrections.txt` is
+opened `"a"`, append-only, so they have been re-published into every batch built since.
+
+**And that is what made them dangerous rather than merely wrong.** When they were written the labels
+really were kanji. Since then the Latin names were written in — `Q141636832` got `Fujiwara no
+Yorikata` from our own account at 2026-12-21 00:28. A stale `Lmul ""` would have deleted **exactly
+the name that was supplied in the meantime**, which is the destruction her rule is about, arriving by
+a path neither the generator nor the ruling was watching: an append-only file.
+
+Two separate defects, then, and the composition guard catches both:
+  1. the generator could emit a blank (fixed in the generator as well), and
+  2. a correction file nobody prunes keeps re-publishing a two-day-old removal.
+
+Only 3 removal lines of any other kind survive in the file, all `Amul` non-Latin alias removals,
+which is consistent with mul being categorically Latin. Not a campaign, left alone.
