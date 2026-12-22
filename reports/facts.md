@@ -3,20 +3,20 @@
 Plan items 3 and 4. Occupation is string work, and so are birthplace,
 birth date, death date, death place, burial date and burial place.
 
-One row per person in `reports/derived-facts.csv` — **42,385 people**, 
-of whom 2,807 carry a Wikidata item.
+One row per person in `reports/derived-facts.csv` — **42,383 people**, 
+of whom 2,810 carry a Wikidata item.
 
 ## What is actually present
 
 | field | people | share |
 | --- | ---: | ---: |
-| sex | 39,819 | 93.9% |
+| sex | 39,817 | 93.9% |
 | occupation | 46 | 0.1% |
-| birth date | 36,979 | 87.2% |
+| birth date | 36,977 | 87.2% |
 | birth place | 0 | 0.0% |
-| death date | 24,142 | 57.0% |
+| death date | 24,143 | 57.0% |
 | death place | 0 | 0.0% |
-| burial date | 5,504 | 13.0% |
+| burial date | 5,505 | 13.0% |
 | burial place | 0 | 0.0% |
 
 ## Addresses, kept as text
