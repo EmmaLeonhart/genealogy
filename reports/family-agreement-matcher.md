@@ -856,3 +856,41 @@ Two separate defects, then, and the composition guard catches both:
 
 Only 3 removal lines of any other kind survive in the file, all `Amul` non-Latin alias removals,
 which is consistent with mul being categorically Latin. Not a campaign, left alone.
+
+## The patronymic refusal, the wider corpus, and a lone candidate in two-parent mode (2026-12-21 19:5x)
+
+**Her ruling:** *"if there's different patronymics, usually that means different person. I think it's one of the
+strongest indications of being a different person."* Wired as a **refusal only**, on the sole surviving candidate,
+never as a filter over the candidate set — the same shape as the sex check, for the reason measured today: removing a
+candidate never makes the remaining one correct. **42 refused** on the full corpus.
+
+It compares **the father's name, not the token**. Comparing tokens refused `Olof Olsson` against `Olof Olofsson` and
+`Margareta Nilsdotter` against `Margareta Nilsson` — the same patronymic both times. `CLAUDE.md` already rules the son
+and daughter forms are one category, and the bearer's sex is the sex check's business. A stem that is a prefix of the
+other agrees, which keeps `Ols-` and `Olof-` together. Reuses `namemodel.is_patronymic` and `_patronymic_key`.
+
+**Its known cost, stated rather than hidden:** it refuses `Sigrid Bengtsdotter` against `Siri Pentintytär`, which I
+judged by hand today as one person (Pentti = Bengt in Finnish). No script can know that equivalence; her namosphere
+rule is the session's own judgment and never code. A refusal costs one proposal, a wrong statement costs an item.
+
+**⛔ THE CORPUS WAS NARROWER THAN THE NUMBERS SUGGESTED, AND WIDER THAN THE OUTPUT SUGGESTED.** She said the campaign
+looked *"really, really, really, really tiny scale"*. Running over every export rather than two:
+
+| run | proposals | scorable | precision | new identities |
+|---|---:|---:|---:|---:|
+| two exports | 282 | 142 | 98.6% | 140 |
+| **every export** | **499** | 190 | **98.4%** | **309** |
+
+**But first it printed 1,503 proposals, and that was a defect.** 1,503 rows were only **499 distinct people**:
+`rootsmagic/` keeps about thirty successive `helena-descendants` dumps of ONE export, and each proposed the same
+person again. Every id mapped to exactly one item (499 of each), so folding is lossless — but left in, the batch
+would have carried each statement thirty times. The matcher now folds to one proposal per person and says so.
+
+**⛔ AND A LONE CANDIDATE IN TWO-PARENT MODE SKIPS THE NAME TEST, WHICH IS HOW `GY3G-4PH` HAPPENED.** `Sigrid
+Sveinsdatter` was proposed `wd:Q2656291` **Gunnhildr Sveinsdóttir** — identical parents (`wd:Q31709` Sweyn Forkbeard
+and `wd:Q29042590`), and `wd:Q141612129`, our own item, holds the id. The patronymics agree; **the given names do
+not**, and nothing on the Wikidata item reads Sigrid in any language or alias. The name was never compared, because
+the two-parent gate skips the test for a single candidate on purpose. Sweyn Forkbeard may well have had two
+daughters, so this is **not** called a Wikidata defect like the other three. NEXT STEP, not done here: flag a
+proposal whose given name disagrees with the candidate's label, in both modes — information for a reader, not a
+refusal, since the two-parent skip is what gives it 98.6%.

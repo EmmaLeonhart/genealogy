@@ -35,6 +35,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts" / "rootsmagic-monitor"))
+import namemodel as _nm  # noqa: E402
 from gedcom_diff import parse  # noqa: E402
 
 #: With --all-siblings the sole-child gate is lifted, which is how the 48.3% was measured.
@@ -65,6 +66,36 @@ OUT_STEM = "reports/family-agreement"
 #: the word "unknown". That is the nameless-against-nameless case refused by hand for the Ponthieu
 #: family (both sides blank cannot identify anybody), and her own rule only makes an unnamed person
 #: ONE person with a NAMED one, never with another unnamed one.
+def patronymic_of(name: str) -> str:
+    """The folded patronymic in `name`, or "" if it carries none namemodel recognises.
+
+    Reuses `namemodel.is_patronymic` and `_patronymic_key` rather than adding a second parser:
+    the key folds spelling apart (`Olson`/`Olsson`, `Ericsen`/`Eriksen`) and nothing further.
+    """
+    for tok in reversed((name or "").replace("/", " ").split()):
+        if _nm.is_patronymic(tok):
+            key = _nm._patronymic_key(tok)
+            # ⛔ THE COMPARISON IS THE FATHER'S NAME, NOT THE TOKEN. Measured 2026-12-21: comparing
+            # whole tokens refused Olof Olsson against Olof Olofsson and Margareta Nilsdotter
+            # against Margareta Nilsson -- the SAME patronymic both times. CLAUDE.md already rules
+            # that "the daughter and son forms are the same thing -- one category, not two", and
+            # the sex of the bearer is the sex check's business, one block above. So strip the
+            # suffix and keep the stem.
+            # `tytar` and `poika` are the Finnish daughter and son words. They do NOT make the
+            # Finnish and Swedish forms of one patronymic agree -- Pentintytar against Bengtsdotter
+            # is Pentti against Bengt, one name in two languages, and no script can know that. That
+            # is her namosphere rule, which is the session's own judgment and never code, so this
+            # refusal WILL decline a true cross-language match. A refusal costs one proposal; a
+            # wrong statement costs an item, so the trade is the right way round.
+            for suf in ("sdttr", "sdtt", "sdtr", "doter", "dotir", "tytar", "poika", "son", "sen",
+                        "syn", "sd", "sdr", "sdt", "s"):
+                if key.endswith(suf) and len(key) > len(suf) + 1:
+                    key = key[: -len(suf)]
+                    break
+            return key.rstrip("s")
+    return ""
+
+
 NOT_A_NAME = frozenset({
     "unknown", "unnamed", "nn", "n", "none", "private", "deceased", "infant", "child", "baby",
     "son", "daughter", "dau", "sons", "daughters", "filia", "filius", "fille", "fils", "tytar",
@@ -118,6 +149,9 @@ def given_name(text):
     head = text.split("/")[0]
     parts = [w for w in head.replace(",", " ").split() if w]
     return parts[0].casefold() if parts else ""
+
+
+refused_patronymic: list = []
 
 
 def main() -> int:
@@ -289,6 +323,30 @@ def main() -> int:
             mine_sex = ged_sex.get(x)
             if mine_sex in ("M", "F") and wd_sex.get(cands[0]) not in (None, mine_sex):
                 continue
+
+            # ⛔ A DIFFERENT PATRONYMIC MEANS A DIFFERENT PERSON. Emma, 2026-12-21: "if there's
+            # different patronymics, usually that means different person. I think it's one of the
+            # strongest indications of being a different person." Found through KZCR-M22 Erik
+            # Turesson Bielke against wd:Q132083397 Erik Stensson (Bielke), where given name and
+            # family agree and Ture against Sten is two fathers.
+            #
+            # LIKE SEX, IT CAN ONLY REFUSE. It runs on the sole survivor, never as a filter over
+            # the candidate set, for the reason measured directly above: removing a candidate never
+            # makes the remaining one correct. And it fires only where BOTH sides carry a
+            # patronymic namemodel recognises and the two disagree -- a missing patronymic on
+            # either side says nothing, because the trees record a name at whatever length the
+            # clerk wrote it. Nothing else is inferred from the patronymic: her namosphere and
+            # pre-1900 rules stay the session's own judgment, never a script rule.
+            mine_pat = patronymic_of(p["name"])
+            theirs_pat = patronymic_of(label.get(cands[0], ""))
+            # A CONTRACTION IS NOT A DISAGREEMENT: Ols- is Olof- shortened, so a stem that is a
+            # prefix of the other agrees. That is the same folding the key does for spelling, one
+            # level up, and it is what keeps Olsson and Olofsson one patronymic.
+            if (mine_pat and theirs_pat
+                    and not mine_pat.startswith(theirs_pat)
+                    and not theirs_pat.startswith(mine_pat)):
+                refused_patronymic.append((p["fs"], p["name"], cands[0], label.get(cands[0], "")))
+                continue
             proposals.append({
                 "fs": p["fs"], "name": p["name"], "proposed": cands[0],
                 "father": fa_q, "mother": mo_q,
@@ -305,6 +363,27 @@ def main() -> int:
     for r in proposals:
         claimed[r["proposed"]].add(r["fs"] or "")
     contested = {q for q, who in claimed.items() if len(who) > 1}
+    # ⛔ ONE PERSON IS ONE PROPOSAL, HOWEVER MANY EXPORTS HOLD THEM. Measured 2026-12-21 running
+    # over every export instead of two: 1,503 proposal rows that were only 499 distinct people,
+    # because rootsmagic/ keeps about thirty successive helena-descendants dumps of ONE export and
+    # each proposes the same person again. Every id mapped to exactly one item (499 of each), so
+    # folding them is lossless -- but left in, the batch would have carried each statement thirty
+    # times. A row per (person, file) is right for the failure sheet and wrong for a batch.
+    seen: set = set()
+    folded = []
+    for r in proposals:
+        if r["fs"] in seen:
+            continue
+        seen.add(r["fs"])
+        folded.append(r)
+    if len(folded) != len(proposals):
+        print(f"<!-- {len(proposals)} rows folded to {len(folded)} distinct people -->")
+        proposals = folded
+
+    if refused_patronymic:
+        print(f"<!-- refused {len(refused_patronymic)} on a disagreeing patronymic -->")
+        for fs, mine, q, theirs in refused_patronymic[:10]:
+            print(f"<!--   {fs} {mine} vs {q} {theirs} -->")
     if contested:
         dropped = sum(1 for r in proposals if r["proposed"] in contested)
         print(f"<!-- dropped {dropped} proposals over "
