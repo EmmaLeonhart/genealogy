@@ -110,7 +110,15 @@ cometan, cometan_done = still_to_do(read(COMETAN))
 print(f"cometan id statements: {len(cometan)} lines ({cometan_done} already done)")
 fix = fix_labels + fix + cometan
 
-day, day_done = still_to_do(read(DAY))
+# The ten are for the whole batch: build-garborg-day.py has its own label cap (90 people), so its label edits only fill
+# what the corrections left of the ten. The rest are made again by a later run.
+_day = read(DAY)
+_day_labels = [l for l in _day if is_label(l)]
+day_labels, _, _d = first_labels([l for l in _day_labels if is_name(l)], LABEL_CAP - len(fix_labels))
+fix = day_labels + fix
+print(f"label edits from the day batch: {len(day_labels)} of {len(_day_labels)}")
+day, day_done = still_to_do([l for l in _day if not is_label(l)])
+day_done += _d
 
 
 def no_names(lines):
