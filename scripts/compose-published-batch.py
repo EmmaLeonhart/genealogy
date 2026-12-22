@@ -320,6 +320,29 @@ def no_relational_over_names(lines, fetch):
     return out, len(lines) - len(out)
 
 
+# ⛔ NEVER MORE THAN 50 NEW PEOPLE A DAY (Emma, 2026-12-22: "I do not believe that any more than 50 people ever should be
+# made by the pipeline. I think that should be like a hard cap of 50 people a day ... it gets too much attention").
+# Counted here, after every other rule has dropped its people, whatever the caps in the generators say.
+NEW_PEOPLE_CAP = 50
+
+
+def cap_people(lines, cap=NEW_PEOPLE_CAP):
+    """Keep the first `cap` CREATE blocks. A later block loses its CREATE and every line naming LAST; edits on existing
+    items that follow it stay."""
+    out, n, dropping = [], 0, False
+    for l in lines:
+        if l == "CREATE":
+            n += 1
+            dropping = n > cap
+        if dropping and (l == "CREATE" or l.startswith("LAST\t") or l.split("\t")[2:3] == ["LAST"]):
+            continue
+        out.append(l)
+    return out, max(0, n - cap)
+
+
+day, n_over_cap = cap_people(day)
+print(f"new people over the cap of {NEW_PEOPLE_CAP}, left for another day: {n_over_cap}")
+
 day, n_rel = no_relational_over_names(day, _std["fetch"])
 fix, n_rel_fix = no_relational_over_names(fix, _std["fetch"])
 print(f"relationship labels dropped over a live name: {n_rel + n_rel_fix}")
