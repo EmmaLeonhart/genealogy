@@ -1,47 +1,62 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000182913870868
 0 @I6000000182913870868@ INDI
 1 NAME Johan Wolter Arnberg
 1 SEX M
 1 RFN geni:6000000182913870868
+1 SOUR Geni profile geni:6000000182913870868
 0 @I6000000029658028836@ INDI
 1 NAME Johan Adolf Arnberg
 1 SEX M
 1 RFN geni:6000000029658028836
+1 SOUR Geni profile geni:6000000182913870868
+1 NOTE card dates: born 1803-03-20, died 1875-07-23
 0 @I6000000029657907989@ INDI
 1 NAME Sofia Luth
 1 SEX F
 1 RFN geni:6000000029657907989
+1 SOUR Geni profile geni:6000000182913870868
+1 NOTE card dates: born 1804-12-31, died 1873-04-18
 0 @I6000000195895707865@ INDI
 1 NAME Hedvig Sophia Arnberg
 1 SEX F
 1 RFN geni:6000000195895707865
+1 SOUR Geni profile geni:6000000182913870868
+1 NOTE card dates: born 1830-07-20, died ?
 0 @I6000000030488427576@ INDI
 1 NAME Laura Christina Arnberg
 1 SEX F
 1 RFN geni:6000000030488427576
+1 SOUR Geni profile geni:6000000182913870868
+1 NOTE card dates: born 1831-09-22, died 1888-07-09
 0 @I6000000195895957836@ INDI
 1 NAME Gabriela Charlotta Arnberg
 1 SEX F
 1 RFN geni:6000000195895957836
+1 SOUR Geni profile geni:6000000182913870868
+1 NOTE card dates: born 1833-09-09, died ?
 0 @I6000000195895958828@ INDI
 1 NAME Jenny Maria Arnberg
 1 SEX F
 1 RFN geni:6000000195895958828
+1 SOUR Geni profile geni:6000000182913870868
+1 NOTE card dates: born 1838-07-01, died ?
 0 @I6000000182512498835@ INDI
 1 NAME Carl Ulrik Arnberg
 1 SEX M
 1 RFN geni:6000000182512498835
+1 SOUR Geni profile geni:6000000182913870868
+1 NOTE card dates: born 1837-05-07, died 1889-05-08
 0 @F9990176987054496906@ FAM
 1 HUSB @I6000000029658028836@
 1 WIFE @I6000000029657907989@
 1 CHIL @I6000000182913870868@
-1 CHIL @I6000000030488427576@
-1 CHIL @I6000000182512498835@
 1 CHIL @I6000000195895707865@
+1 CHIL @I6000000030488427576@
 1 CHIL @I6000000195895957836@
 1 CHIL @I6000000195895958828@
+1 CHIL @I6000000182512498835@
 0 TRLR

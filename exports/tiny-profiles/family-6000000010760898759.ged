@@ -1,35 +1,45 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000010760898759
 0 @I6000000010760898759@ INDI
 1 NAME Ståle Eskeland
 1 SEX M
 1 RFN geni:6000000010760898759
+1 SOUR Geni profile geni:6000000010760898759
 0 @I6000000056890520855@ INDI
 1 NAME Odd Galtung Eskeland
 1 SEX M
 1 RFN geni:6000000056890520855
+1 SOUR Geni profile geni:6000000010760898759
+1 NOTE card dates: born 1911-08-26, died 1998-12-07
 0 @I6000000056890531884@ INDI
 1 NAME Hanna Marie Eskeland
 1 SEX F
 1 RFN geni:6000000056890531884
+1 SOUR Geni profile geni:6000000010760898759
+1 NOTE card dates: born 1920-03-06, died 2012-06-20
 0 @I6000000010760984574@ INDI
 1 NAME <private> Helliesen
 1 RFN geni:6000000010760984574
+1 SOUR Geni profile geni:6000000010760898759
 0 @I6000000010760913566@ INDI
 1 NAME <private> Eskeland
 1 RFN geni:6000000010760913566
+1 SOUR Geni profile geni:6000000010760898759
 0 @I6000000000434230523@ INDI
 1 NAME <private> Eskeland
 1 RFN geni:6000000000434230523
+1 SOUR Geni profile geni:6000000010760898759
 0 @I6000000223169144885@ INDI
 1 NAME <private> Eskeland
 1 RFN geni:6000000223169144885
+1 SOUR Geni profile geni:6000000010760898759
 0 @I6000000223169271829@ INDI
 1 NAME <private> Eskeland
 1 RFN geni:6000000223169271829
+1 SOUR Geni profile geni:6000000010760898759
 0 @F9990141981055103193@ FAM
 1 HUSB @I6000000056890520855@
 1 WIFE @I6000000056890531884@
@@ -43,4 +53,6 @@
 0 @F9990197967673527805@ FAM
 1 HUSB @I6000000010760898759@
 1 WIFE @I6000000010760984574@
+1 MARR
+1 DIV
 0 TRLR

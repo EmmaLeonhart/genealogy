@@ -1,47 +1,63 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000002188578738
 0 @I6000000002188578738@ INDI
 1 NAME Isabelle de Joigny
 1 SEX F
 1 RFN geni:6000000002188578738
+1 SOUR Geni profile geni:6000000002188578738
 0 @I6000000002188578732@ INDI
 1 NAME Count Jean I of Joigny
 1 SEX M
 1 RFN geni:6000000002188578732
+1 SOUR Geni profile geni:6000000002188578738
 0 @I6000000002188578769@ INDI
 1 NAME Baroness Marie of Mercoeur
 1 SEX F
 1 RFN geni:6000000002188578769
+1 SOUR Geni profile geni:6000000002188578738
 0 @I6000000000351087662@ INDI
 1 NAME Håkon V Magnusson, King of Norway
 1 SEX M
 1 RFN geni:6000000000351087662
+1 SOUR Geni profile geni:6000000002188578738
+1 NOTE card dates: born 1270-04-10, died 1319-05-08
 0 @I6000000016981350591@ INDI
 1 NAME Jeanne de Joigny
 1 SEX F
 1 RFN geni:6000000016981350591
+1 SOUR Geni profile geni:6000000002188578738
+1 NOTE card dates: born 1272-uu-uu, died 1313-08-28
 0 @I6000000002188578774@ INDI
 1 NAME Count Jean II of Joigny
 1 SEX M
 1 RFN geni:6000000002188578774
+1 SOUR Geni profile geni:6000000002188578738
+1 NOTE card dates: born 1277-uu-uu, died ?
 0 @I4077210@ INDI
 1 NAME Ingeborg of Norway
 1 SEX F
 1 RFN geni:4077210
+1 SOUR Geni profile geni:6000000002188578738
+1 NOTE stepdaughter of geni:6000000002188578738, as the page says
+1 NOTE card dates: born 1301-uu-uu, died 1361-06-17
 0 @I6000000018752060667@ INDI
 1 NAME Agnes Haakonsdatter
 1 SEX F
 1 RFN geni:6000000018752060667
+1 SOUR Geni profile geni:6000000002188578738
+1 NOTE stepdaughter of geni:6000000002188578738, as the page says
+1 NOTE card dates: born 1292-uu-uu, died 1319-08-05
 0 @F9990225983742662190@ FAM
 1 HUSB @I6000000002188578732@
 1 WIFE @I6000000002188578769@
 1 CHIL @I6000000002188578738@
-1 CHIL @I6000000002188578774@
 1 CHIL @I6000000016981350591@
+1 CHIL @I6000000002188578774@
 0 @F9990113553937337467@ FAM
 1 HUSB @I6000000000351087662@
 1 WIFE @I6000000002188578738@
+1 MARR
 0 TRLR

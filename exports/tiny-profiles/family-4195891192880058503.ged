@@ -1,49 +1,68 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:4195891192880058503
 0 @I4195891192880058503@ INDI
 1 NAME Sten Harald Bertel Hård af Segerstad
 1 SEX M
 1 RFN geni:4195891192880058503
+1 SOUR Geni profile geni:4195891192880058503
 0 @I6000000007150286666@ INDI
 1 NAME Adam Hård af Segerstad
 1 SEX M
 1 RFN geni:6000000007150286666
+1 SOUR Geni profile geni:4195891192880058503
+1 NOTE card dates: born 1822-09-20, died 1897-05-20
 0 @I6000000003568661683@ INDI
 1 NAME Anna Ottilia Eleonora Gyllenberg
 1 SEX F
 1 RFN geni:6000000003568661683
+1 SOUR Geni profile geni:4195891192880058503
+1 NOTE card dates: born 1846-02-23, died 1939-09-18
 0 @I6000000025124793875@ INDI
 1 NAME Louise Hedvig Elisabet Hård af Segerstad
 1 SEX F
 1 RFN geni:6000000025124793875
+1 SOUR Geni profile geni:4195891192880058503
+1 NOTE card dates: born 1892-08-09, died 1970-11-13
 0 @I4195905244270047052@ INDI
 1 NAME Axel Carl Bertelsson
 1 SEX M
 1 RFN geni:4195905244270047052
+1 SOUR Geni profile geni:4195891192880058503
+1 NOTE card dates: born 1918-12-12, died 1996-03-17
 0 @I4195917944140071113@ INDI
 1 NAME Nils Bertelsson Hård Af Segerstad
 1 SEX M
 1 RFN geni:4195917944140071113
+1 SOUR Geni profile geni:4195891192880058503
+1 NOTE card dates: born 1920-uu-uu, died 1992-uu-uu
 0 @I4195948006000122911@ INDI
 1 NAME <private> Sjögren (Hård Af Segerstad)
 1 RFN geni:4195948006000122911
+1 SOUR Geni profile geni:4195891192880058503
+1 NOTE card dates: born 1922-07-17, died 2013-02-20
 0 @I4195965235140061493@ INDI
 1 NAME <private> Shirokow (Hård Af Segerstad)
 1 RFN geni:4195965235140061493
+1 SOUR Geni profile geni:4195891192880058503
 0 @I6000000182920031826@ INDI
 1 NAME <private> (Hård)
 1 RFN geni:6000000182920031826
+1 SOUR Geni profile geni:4195891192880058503
 0 @I6000000007150056822@ INDI
 1 NAME Karl Adam Nils Gabriel Hård af Segerstad
 1 SEX M
 1 RFN geni:6000000007150056822
+1 SOUR Geni profile geni:4195891192880058503
+1 NOTE card dates: born 1873-01-28, died 1931-10-22
 0 @I6000000014764628648@ INDI
 1 NAME Karin Elsa Ottilia Hård af Segerstad
 1 SEX F
 1 RFN geni:6000000014764628648
+1 SOUR Geni profile geni:4195891192880058503
+1 NOTE card dates: born 1889-04-03, died 1928-09-06
 0 @F9990238358281849137@ FAM
 1 HUSB @I6000000007150286666@
 1 WIFE @I6000000003568661683@
@@ -60,4 +79,5 @@
 0 @F9990228877134109003@ FAM
 1 HUSB @I4195891192880058503@
 1 WIFE @I6000000025124793875@
+1 MARR
 0 TRLR

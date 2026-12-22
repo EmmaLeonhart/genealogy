@@ -1,48 +1,73 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000073125297058
 0 @I6000000073125297058@ INDI
 1 NAME Gottlob Friedrich Lipps
 1 SEX M
 1 RFN geni:6000000073125297058
+1 SOUR Geni profile geni:6000000073125297058
 0 @I6000000073124673202@ INDI
 1 NAME Carl Theodor Lipps
 1 SEX M
 1 RFN geni:6000000073124673202
+1 SOUR Geni profile geni:6000000073125297058
+1 NOTE card dates: born 1818-10-16, died 1891-07-03
 0 @I6000000073125510941@ INDI
 1 NAME Maria Christina Lipps
 1 SEX F
 1 RFN geni:6000000073125510941
+1 SOUR Geni profile geni:6000000073125297058
 0 @I6000000077668888844@ INDI
 1 NAME Marta Lipps
 1 SEX F
 1 RFN geni:6000000077668888844
+1 SOUR Geni profile geni:6000000073125297058
 0 @I6000000077193510630@ INDI
 1 NAME Elise Caroline Magdalene Feigel
+1 SEX F
 1 RFN geni:6000000077193510630
+1 SOUR Geni profile geni:6000000073125297058
+1 NOTE half sister of geni:6000000073125297058, as the page says
+1 NOTE card dates: born 1848-04-13, died 1923-02-02
 0 @I6000000077193240474@ INDI
 1 NAME Frieda Julia Lipps
+1 SEX F
 1 RFN geni:6000000077193240474
+1 SOUR Geni profile geni:6000000073125297058
+1 NOTE half sister of geni:6000000073125297058, as the page says
+1 NOTE card dates: born 1849-uu-uu, died ?
 0 @I6000000077193957871@ INDI
 1 NAME Karl Timotheus Daniel Lipps
+1 SEX M
 1 RFN geni:6000000077193957871
+1 SOUR Geni profile geni:6000000073125297058
+1 NOTE half brother of geni:6000000073125297058, as the page says
+1 NOTE card dates: born 1853-01-13, died 1853-01-21
 0 @I6000000073124838925@ INDI
 1 NAME Theodor Lipps
+1 SEX M
 1 RFN geni:6000000073124838925
+1 SOUR Geni profile geni:6000000073125297058
+1 NOTE half brother of geni:6000000073125297058, as the page says
+1 NOTE card dates: born 1851-07-28, died 1914-10-17
 0 @I6000000073125241846@ INDI
 1 NAME Elise Caroline Lipps
 1 SEX F
 1 RFN geni:6000000073125241846
+1 SOUR Geni profile geni:6000000073125297058
+1 NOTE stepmother of geni:6000000073125297058, as the page says
+1 NOTE card dates: born 1825-11-08, died 1853-01-18
 0 @F9990234336142596145@ FAM
 1 HUSB @I6000000073124673202@
 1 WIFE @I6000000073125510941@
 1 CHIL @I6000000073125297058@
-0 @F9990162638216163316@ FAM
-1 HUSB @I6000000073125297058@
-1 WIFE @I6000000077668888844@
 0 @F9990197294476453248@ FAM
 1 HUSB @I6000000073124673202@
 1 WIFE @I6000000073125241846@
+0 @F9990162638216163316@ FAM
+1 HUSB @I6000000073125297058@
+1 WIFE @I6000000077668888844@
+1 MARR
 0 TRLR

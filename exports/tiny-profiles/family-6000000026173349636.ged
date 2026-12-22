@@ -1,32 +1,44 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000026173349636
 0 @I6000000026173349636@ INDI
 1 NAME Vitus Räzinger
 1 SEX M
 1 RFN geni:6000000026173349636
+1 SOUR Geni profile geni:6000000026173349636
 0 @I6000000112538853251@ INDI
 1 NAME Sebastian Räzinger
 1 SEX M
 1 RFN geni:6000000112538853251
+1 SOUR Geni profile geni:6000000026173349636
+1 NOTE card dates: born 1708-uu-uu, died 1783-03-04
 0 @I6000000026173714975@ INDI
 1 NAME Maria Räzinger
 1 SEX F
 1 RFN geni:6000000026173714975
+1 SOUR Geni profile geni:6000000026173349636
+1 NOTE card dates: born 1710-uu-uu, died 1762-05-04
 0 @I6000000026173552786@ INDI
 1 NAME Maria Räzinger
 1 SEX F
 1 RFN geni:6000000026173552786
+1 SOUR Geni profile geni:6000000026173349636
+1 NOTE card dates: born 1736-03-31, died 1800-10-27
 0 @I6000000026173188815@ INDI
 1 NAME Johann Georg Räzinger
 1 SEX M
 1 RFN geni:6000000026173188815
+1 SOUR Geni profile geni:6000000026173349636
+1 NOTE card dates: born 1771-03-26, died 1819-10-21
 0 @I6000000112540071069@ INDI
 1 NAME Martin Ratzinger
 1 SEX M
 1 RFN geni:6000000112540071069
+1 SOUR Geni profile geni:6000000026173349636
+1 NOTE half brother of geni:6000000026173349636, as the page says
+1 NOTE card dates: born 1734-10-23, died 1805-10-26
 0 @F9990113537017823520@ FAM
 1 HUSB @I6000000112538853251@
 1 WIFE @I6000000026173714975@
@@ -37,4 +49,5 @@
 0 @F9990093231016694470@ FAM
 1 HUSB @I6000000026173349636@
 1 WIFE @I6000000026173552786@
+1 MARR
 0 TRLR

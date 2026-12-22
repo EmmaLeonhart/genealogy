@@ -1,7 +1,7 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000018698796190
 0 @I6000000018698796190@ INDI
 1 NAME Edward Albee
@@ -12,18 +12,25 @@
 2 FAMC @F9990275589140044276@
 3 ADOP BOTH
 1 RFN geni:6000000018698796190
+1 SOUR Geni profile geni:6000000018698796190
 0 @I6000000018698361432@ INDI
 1 NAME Reed A. Albee
 1 SEX M
 1 RFN geni:6000000018698361432
+1 SOUR Geni profile geni:6000000018698796190
+1 NOTE card dates: born 1885-uu-uu, died 1961-uu-uu
 0 @I6000000018698539171@ INDI
 1 NAME Frances Loring "Frankie" Albee
 1 SEX F
 1 RFN geni:6000000018698539171
+1 SOUR Geni profile geni:6000000018698796190
+1 NOTE card dates: born 1897-06-04, died 1989-03-24
 0 @I6000000040209931159@ INDI
 1 NAME Louise Holmes Albee
 1 SEX F
 1 RFN geni:6000000040209931159
+1 SOUR Geni profile geni:6000000018698796190
+1 NOTE stepmother of geni:6000000018698796190, as the page says
 0 @F9990275589140044276@ FAM
 1 HUSB @I6000000018698361432@
 1 WIFE @I6000000018698539171@

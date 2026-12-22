@@ -1,44 +1,61 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000007389262598
 0 @I6000000007389262598@ INDI
 1 NAME PM Ralf Törngren
 1 SEX M
 1 RFN geni:6000000007389262598
+1 SOUR Geni profile geni:6000000007389262598
 0 @I6000000003420861108@ INDI
 1 NAME Gustaf Reinhold Törngren
 1 SEX M
 1 RFN geni:6000000003420861108
+1 SOUR Geni profile geni:6000000007389262598
+1 NOTE card dates: born 1852-07-16, died 1924-02-12
 0 @I6000000003420786709@ INDI
 1 NAME Naema Törngren
 1 SEX F
 1 RFN geni:6000000003420786709
+1 SOUR Geni profile geni:6000000007389262598
+1 NOTE card dates: born 1871-08-14, died 1931-01-16
 0 @I6000000007388966697@ INDI
 1 NAME Alma Margareta Ehrnrooth
 1 SEX F
 1 RFN geni:6000000007388966697
+1 SOUR Geni profile geni:6000000007389262598
+1 NOTE card dates: born 1910-09-20, died 1991-03-29
 0 @I6000000003420733465@ INDI
 1 NAME Karl Henrik Gustaf Törngren
 1 SEX M
 1 RFN geni:6000000003420733465
+1 SOUR Geni profile geni:6000000007389262598
+1 NOTE card dates: born 1896-06-01, died 1959-11-07
 0 @I6000000003420807950@ INDI
 1 NAME Kristina (Stina) Törngren
+1 SEX F
 1 RFN geni:6000000003420807950
+1 SOUR Geni profile geni:6000000007389262598
+1 NOTE half sister of geni:6000000007389262598, as the page says
+1 NOTE card dates: born 1891-07-08, died 1959-08-04
 0 @I6000000003420858119@ INDI
 1 NAME Kristina Törngren
 1 SEX F
 1 RFN geni:6000000003420858119
+1 SOUR Geni profile geni:6000000007389262598
+1 NOTE stepmother of geni:6000000007389262598, as the page says
+1 NOTE card dates: born 1864-uu-uu, died 1891-uu-uu
 0 @F9990239779376503331@ FAM
 1 HUSB @I6000000003420861108@
 1 WIFE @I6000000003420786709@
 1 CHIL @I6000000007389262598@
 1 CHIL @I6000000003420733465@
-0 @F9990148074428123900@ FAM
-1 HUSB @I6000000007389262598@
-1 WIFE @I6000000007388966697@
 0 @F9990216066259037886@ FAM
 1 HUSB @I6000000003420861108@
 1 WIFE @I6000000003420858119@
+0 @F9990148074428123900@ FAM
+1 HUSB @I6000000007389262598@
+1 WIFE @I6000000007388966697@
+1 MARR
 0 TRLR

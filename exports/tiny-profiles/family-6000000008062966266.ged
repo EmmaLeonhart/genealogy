@@ -1,47 +1,65 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000008062966266
 0 @I6000000008062966266@ INDI
 1 NAME Hallvard Sandnes
 1 SEX M
 1 RFN geni:6000000008062966266
+1 SOUR Geni profile geni:6000000008062966266
 0 @I6000000019706823105@ INDI
 1 NAME Torjus Olsson Sandnes
 1 SEX M
 1 RFN geni:6000000019706823105
+1 SOUR Geni profile geni:6000000008062966266
+1 NOTE card dates: born 1853-uu-uu, died 1916-uu-uu
 0 @I6000000008088464310@ INDI
 1 NAME Anne Sandnes (Faremo)
 1 SEX F
 1 RFN geni:6000000008088464310
+1 SOUR Geni profile geni:6000000008062966266
+1 NOTE card dates: born 1867-uu-uu, died 1904-uu-uu
 0 @I6000000008062991218@ INDI
 1 NAME Hanna Sandnes
 1 SEX F
 1 RFN geni:6000000008062991218
+1 SOUR Geni profile geni:6000000008062966266
+1 NOTE card dates: born 1893-06-14, died 1986-12-31
 0 @I6000000008066560650@ INDI
 1 NAME <private> Sandnes.
 1 RFN geni:6000000008066560650
+1 SOUR Geni profile geni:6000000008062966266
 0 @I6000000008066678858@ INDI
 1 NAME Arne Sandnes
 1 SEX M
 1 RFN geni:6000000008066678858
+1 SOUR Geni profile geni:6000000008062966266
+1 NOTE card dates: born 1925-09-27, died 2006-12-23
 0 @I6000000008066864824@ INDI
 1 NAME Ingegjerd Skjeie
 1 SEX F
 1 RFN geni:6000000008066864824
+1 SOUR Geni profile geni:6000000008062966266
+1 NOTE card dates: born 1930-05-22, died 2020-uu-uu
 0 @I6000000008067268045@ INDI
 1 NAME Olav Torjusson Sandnes, d.e
 1 SEX M
 1 RFN geni:6000000008067268045
+1 SOUR Geni profile geni:6000000008062966266
+1 NOTE card dates: born 1889-uu-uu, died 1950-uu-uu
 0 @I6000000008067394993@ INDI
 1 NAME Olav Torjusson Sandnes., d.y.
 1 SEX M
 1 RFN geni:6000000008067394993
+1 SOUR Geni profile geni:6000000008062966266
+1 NOTE card dates: born 1895-uu-uu, died 1922-uu-uu
 0 @I6000000008067658251@ INDI
 1 NAME Tarjei Torjusson Sandnes.
 1 SEX M
 1 RFN geni:6000000008067658251
+1 SOUR Geni profile geni:6000000008062966266
+1 NOTE card dates: born 1901-uu-uu, died 1930-uu-uu
 0 @F9990096991940090592@ FAM
 1 HUSB @I6000000019706823105@
 1 WIFE @I6000000008088464310@
@@ -57,4 +75,5 @@
 0 @F9990016661785848422@ FAM
 1 HUSB @I6000000008062966266@
 1 WIFE @I6000000008062991218@
+1 MARR
 0 TRLR

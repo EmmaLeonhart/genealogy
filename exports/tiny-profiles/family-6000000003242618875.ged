@@ -1,58 +1,87 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000003242618875
 0 @I6000000003242618875@ INDI
 1 NAME Albrecht I, Fürst von Anhalt-Zerbst
 1 SEX M
 1 RFN geni:6000000003242618875
+1 SOUR Geni profile geni:6000000003242618875
 0 @I6000000009706010482@ INDI
 1 NAME Duke of Anhalt-Zerbst Siegfried I Duke of Anhalt-Zerbst, Prince of Anhalt-Zerbst
 1 SEX M
 1 RFN geni:6000000009706010482
+1 SOUR Geni profile geni:6000000003242618875
+1 NOTE card dates: born 1230-uu-uu, died 1298-03-25
 0 @I6000000008019682504@ INDI
 1 NAME Katharina von Schweden
 1 SEX F
 1 RFN geni:6000000008019682504
+1 SOUR Geni profile geni:6000000003242618875
+1 NOTE card dates: born 1245-uu-uu, died 1289-uu-uu
 0 @I6000000003242693601@ INDI
 1 NAME Agnes von Brandenburg-Stendal
 1 SEX F
 1 RFN geni:6000000003242693601
+1 SOUR Geni profile geni:6000000003242618875
+1 NOTE card dates: born 1261-uu-uu, died 1329-uu-uu
 0 @I6000000003827474182@ INDI
 1 NAME Luitgard von Holstein-Itzehoe, Fürstin zu Anhalt-Zerbst, Herzogin zu Braunschweig-Lüneburg
 1 SEX F
 1 RFN geni:6000000003827474182
+1 SOUR Geni profile geni:6000000003242618875
+1 NOTE card dates: born 1251-uu-uu, died 1289-03-28
 0 @I6000000003242867488@ INDI
 1 NAME Albrecht II Askanier, Fürst zu Anhalt-Zerbst
 1 SEX M
 1 RFN geni:6000000003242867488
+1 SOUR Geni profile geni:6000000003242618875
+1 NOTE card dates: born 1306-uu-uu, died 1361-07-17
 0 @I6000000003827635375@ INDI
 1 NAME Jutta von Anhalt-Zerbst, Gräfin von Regenstein
 1 SEX F
 1 RFN geni:6000000003827635375
+1 SOUR Geni profile geni:6000000003242618875
+1 NOTE card dates: born 1305-uu-uu, died 1346-uu-uu
 0 @I6000000015593753615@ INDI
 1 NAME Waldemar I Askanier, prince of Anhalt-Zerbst
 1 SEX M
 1 RFN geni:6000000015593753615
+1 SOUR Geni profile geni:6000000003242618875
+1 NOTE card dates: born 1308-uu-uu, died 1367-09-03
 0 @I6000000012808128187@ INDI
 1 NAME Mathilde von Anhalt
 1 SEX F
 1 RFN geni:6000000012808128187
+1 SOUR Geni profile geni:6000000003242618875
+1 NOTE card dates: born 1310-uu-uu, died 1348-uu-uu
 0 @I6000000003827765578@ INDI
 1 NAME Jutta von Anhalt-Zerbst
 1 SEX F
 1 RFN geni:6000000003827765578
+1 SOUR Geni profile geni:6000000003242618875
+1 NOTE card dates: born 1266-uu-uu, died 1352-09-11
 0 @I6000000011024212805@ INDI
 1 NAME Sophie von Anhalt, Gräfin von Anhalt-Zerbst
 1 SEX F
 1 RFN geni:6000000011024212805
+1 SOUR Geni profile geni:6000000003242618875
+1 NOTE card dates: born 1240-uu-uu, died 1290-uu-uu
 0 @I6000000002188021349@ INDI
 1 NAME Otto II von Braunshweig-Lüneburg, Herzog
+1 SEX M
 1 RFN geni:6000000002188021349
+1 SOUR Geni profile geni:6000000003242618875
+1 NOTE stepson of geni:6000000003242618875, as the page says
+1 NOTE card dates: born 1266-uu-uu, died 1330-04-10
 0 @I6000000006128279513@ INDI
 1 NAME Elisabeth Brunswick-Lüneburg
+1 SEX F
 1 RFN geni:6000000006128279513
+1 SOUR Geni profile geni:6000000003242618875
+1 NOTE stepdaughter of geni:6000000003242618875, as the page says
+1 NOTE card dates: born 1272-uu-uu, died 1294-uu-uu
 0 @F9990041028333028848@ FAM
 1 HUSB @I6000000009706010482@
 1 WIFE @I6000000008019682504@
@@ -63,12 +92,14 @@
 1 HUSB @I6000000003242618875@
 1 CHIL @I6000000003242867488@
 1 CHIL @I6000000003827635375@
-1 CHIL @I6000000012808128187@
 1 CHIL @I6000000015593753615@
+1 CHIL @I6000000012808128187@
 0 @F9990165696171833618@ FAM
 1 HUSB @I6000000003242618875@
 1 WIFE @I6000000003242693601@
+1 MARR
 0 @F9990193985144498249@ FAM
 1 HUSB @I6000000003242618875@
 1 WIFE @I6000000003827474182@
+1 MARR
 0 TRLR

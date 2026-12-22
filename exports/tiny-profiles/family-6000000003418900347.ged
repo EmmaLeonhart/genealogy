@@ -1,71 +1,95 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000003418900347
 0 @I6000000003418900347@ INDI
 1 NAME Svantepolk Knutsson Viby, Skarsholmsätten
 1 SEX M
 1 RFN geni:6000000003418900347
+1 SOUR Geni profile geni:6000000003418900347
 0 @I6000000003076221220@ INDI
 1 NAME Knut Valdemarsson, Duke of Estland, Blekinge and Lolland
 1 SEX M
 1 RFN geni:6000000003076221220
+1 SOUR Geni profile geni:6000000003418900347
+1 NOTE card dates: born 1205-uu-uu, died 1260-10-15
 0 @I6000000003358192683@ INDI
 1 NAME Hedvig Svantepolks de Gdańsk, of Danzig
 1 SEX F
 1 RFN geni:6000000003358192683
+1 SOUR Geni profile geni:6000000003418900347
+1 NOTE card dates: born 1210-uu-uu, died 1266-uu-uu
 0 @I6000000002601672538@ INDI
 1 NAME Benedicta Sunesdotter Folkungaätten
 1 SEX F
 1 RFN geni:6000000002601672538
+1 SOUR Geni profile geni:6000000003418900347
+1 NOTE card dates: born 1220-uu-uu, died 1261-uu-uu
 0 @I6000000006575228798@ INDI
 1 NAME Ingeborg Svantepolksdotter
 1 SEX F
 1 RFN geni:6000000006575228798
+1 SOUR Geni profile geni:6000000003418900347
+1 NOTE card dates: born 1250-uu-uu, died 1341-uu-uu
 0 @I6000000004533118085@ INDI
 1 NAME Ingrid Svantepolksdotter
 1 SEX F
 1 RFN geni:6000000004533118085
+1 SOUR Geni profile geni:6000000003418900347
+1 NOTE card dates: born 1255-uu-uu, died 1350-09-08
 0 @I6000000011371153681@ INDI
 1 NAME Abbedissa Katarina Svantepolksdotter
 1 SEX F
 1 RFN geni:6000000011371153681
+1 SOUR Geni profile geni:6000000003418900347
+1 NOTE card dates: born 1256-uu-uu, died 1329-uu-uu
 0 @I6000000011239201122@ INDI
 1 NAME Ingegerd Svantepolksdotter
 1 SEX F
 1 RFN geni:6000000011239201122
+1 SOUR Geni profile geni:6000000003418900347
+1 NOTE card dates: born 1260-uu-uu, died 1321-uu-uu
 0 @I4256851955360039759@ INDI
 1 NAME Lucia Svantepolksdotter Svantepolksdotter
 1 SEX F
 1 RFN geni:4256851955360039759
+1 SOUR Geni profile geni:6000000003418900347
+1 NOTE card dates: born 1262-uu-uu, died 1314-uu-uu
 0 @I6000000011371660324@ INDI
 1 NAME Knut Svantepolksson
 1 SEX M
 1 RFN geni:6000000011371660324
+1 SOUR Geni profile geni:6000000003418900347
+1 NOTE card dates: born ?, died 1300-uu-uu
 0 @I6000000059458491858@ INDI
 1 NAME Cecilie Knutsdotter Skarsholm
 1 SEX F
 1 RFN geni:6000000059458491858
+1 SOUR Geni profile geni:6000000003418900347
+1 NOTE card dates: born 1225-uu-uu, died 1279-03-27
 0 @I6000000005619727117@ INDI
 1 NAME Erik Knudsen til Skarsholm
 1 SEX M
 1 RFN geni:6000000005619727117
+1 SOUR Geni profile geni:6000000003418900347
+1 NOTE card dates: born 1235-uu-uu, died 1304-uu-uu
 0 @F9990247112846707658@ FAM
 1 HUSB @I6000000003076221220@
 1 WIFE @I6000000003358192683@
 1 CHIL @I6000000003418900347@
-1 CHIL @I6000000005619727117@
 1 CHIL @I6000000059458491858@
+1 CHIL @I6000000005619727117@
 0 @F9990145242046453608@ FAM
 1 HUSB @I6000000003418900347@
-1 CHIL @I4256851955360039759@
-1 CHIL @I6000000004533118085@
 1 CHIL @I6000000006575228798@
-1 CHIL @I6000000011239201122@
+1 CHIL @I6000000004533118085@
 1 CHIL @I6000000011371153681@
+1 CHIL @I6000000011239201122@
+1 CHIL @I4256851955360039759@
 1 CHIL @I6000000011371660324@
 0 @F9990091160258752047@ FAM
 1 HUSB @I6000000003418900347@
 1 WIFE @I6000000002601672538@
+1 MARR
 0 TRLR

@@ -1,54 +1,72 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000000378545599
 0 @I6000000000378545599@ INDI
 1 NAME Knut Emil Lundmark
 1 SEX M
 1 RFN geni:6000000000378545599
+1 SOUR Geni profile geni:6000000000378545599
 0 @I6000000000378384188@ INDI
 1 NAME Johan August Johansson Lundmark
 1 SEX M
 1 RFN geni:6000000000378384188
+1 SOUR Geni profile geni:6000000000378545599
+1 NOTE card dates: born 1848-07-26, died 1896-12-18
 0 @I6000000000378258852@ INDI
 1 NAME Anna Lovisa Lundmark
 1 SEX F
 1 RFN geni:6000000000378258852
+1 SOUR Geni profile geni:6000000000378545599
+1 NOTE card dates: born 1852-08-11, died 1939-12-17
 0 @I6000000000378709266@ INDI
 1 NAME Hilda Birgitta Lundmark
 1 SEX F
 1 RFN geni:6000000000378709266
+1 SOUR Geni profile geni:6000000000378545599
+1 NOTE card dates: born 1886-08-18, died 1974-02-20
 0 @I6000000000378546428@ INDI
 1 NAME Edla Lundmark
 1 SEX F
 1 RFN geni:6000000000378546428
+1 SOUR Geni profile geni:6000000000378545599
+1 NOTE card dates: born 1874-04-09, died 1885-12-03
 0 @I6000000000378387877@ INDI
 1 NAME Ruben Oskar Lundmark
 1 SEX M
 1 RFN geni:6000000000378387877
+1 SOUR Geni profile geni:6000000000378545599
+1 NOTE card dates: born 1877-05-04, died 1946-08-04
 0 @I6000000000378410738@ INDI
 1 NAME Johanna Elise Lundmark
 1 SEX F
 1 RFN geni:6000000000378410738
+1 SOUR Geni profile geni:6000000000378545599
+1 NOTE card dates: born 1880-07-21, died 1885-11-24
 0 @I6000000000378546575@ INDI
 1 NAME Esther Maria Lundmark
 1 SEX F
 1 RFN geni:6000000000378546575
+1 SOUR Geni profile geni:6000000000378545599
+1 NOTE card dates: born 1883-05-03, died 1885-11-29
 0 @I6000000000378367858@ INDI
 1 NAME Hilda Amanda Lundmark
 1 SEX F
 1 RFN geni:6000000000378367858
+1 SOUR Geni profile geni:6000000000378545599
+1 NOTE card dates: born 1888-05-11, died ?
 0 @F9990032568875254784@ FAM
 1 HUSB @I6000000000378384188@
 1 WIFE @I6000000000378258852@
 1 CHIL @I6000000000378545599@
-1 CHIL @I6000000000378367858@
+1 CHIL @I6000000000378546428@
 1 CHIL @I6000000000378387877@
 1 CHIL @I6000000000378410738@
-1 CHIL @I6000000000378546428@
 1 CHIL @I6000000000378546575@
+1 CHIL @I6000000000378367858@
 0 @F9990128297310602310@ FAM
 1 HUSB @I6000000000378545599@
 1 WIFE @I6000000000378709266@
+1 MARR
 0 TRLR

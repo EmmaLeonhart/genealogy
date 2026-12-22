@@ -1,45 +1,58 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000012284316316
 0 @I6000000012284316316@ INDI
 1 NAME Bjørn Hervik Nilsen
 1 SEX M
 1 RFN geni:6000000012284316316
+1 SOUR Geni profile geni:6000000012284316316
 0 @I6000000012284053191@ INDI
 1 NAME Hans Alfred Nilsen
 1 SEX M
 1 RFN geni:6000000012284053191
+1 SOUR Geni profile geni:6000000012284316316
+1 NOTE card dates: born 1891-08-03, died 1987-12-30
 0 @I6000000021688206653@ INDI
 1 NAME Sigrid Nilsen
 1 SEX F
 1 RFN geni:6000000021688206653
+1 SOUR Geni profile geni:6000000012284316316
+1 NOTE card dates: born 1892-03-06, died 1981-03-11
 0 @I6000000010677961293@ INDI
 1 NAME Martha Nilsen
 1 SEX F
 1 RFN geni:6000000010677961293
+1 SOUR Geni profile geni:6000000012284316316
+1 NOTE card dates: born 1940-04-27, died 2015-05-29
 0 @I6000000022978926830@ INDI
 1 NAME <private> Gotaas (Nilsen)
 1 RFN geni:6000000022978926830
+1 SOUR Geni profile geni:6000000012284316316
 0 @I6000000022978647966@ INDI
 1 NAME Edvard Charles Nilsen
 1 SEX M
 1 RFN geni:6000000022978647966
+1 SOUR Geni profile geni:6000000012284316316
+1 NOTE card dates: born 1916-10-31, died 1982-10-04
 0 @I6000000022977969218@ INDI
 1 NAME Guri Berge
 1 SEX F
 1 RFN geni:6000000022977969218
+1 SOUR Geni profile geni:6000000012284316316
+1 NOTE card dates: born 1919-12-14, died 2015-03-27
 0 @F9990139620394897506@ FAM
 1 HUSB @I6000000012284053191@
 1 WIFE @I6000000021688206653@
 1 CHIL @I6000000012284316316@
-1 CHIL @I6000000022977969218@
 1 CHIL @I6000000022978647966@
+1 CHIL @I6000000022977969218@
 0 @F9990040644415197693@ FAM
 1 HUSB @I6000000012284316316@
 1 CHIL @I6000000022978926830@
 0 @F9990174925003100799@ FAM
 1 HUSB @I6000000012284316316@
 1 WIFE @I6000000010677961293@
+1 MARR
 0 TRLR

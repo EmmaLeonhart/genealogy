@@ -1,40 +1,54 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000034357465956
 0 @I6000000034357465956@ INDI
 1 NAME Bjørn Trumpy
 1 SEX M
 1 RFN geni:6000000034357465956
+1 SOUR Geni profile geni:6000000034357465956
 0 @I6000000029463217931@ INDI
 1 NAME Georg Harmens Trumpy, 2
 1 SEX M
 1 RFN geni:6000000029463217931
+1 SOUR Geni profile geni:6000000034357465956
+1 NOTE card dates: born 1870-07-27, died 1964-05-27
 0 @I6000000034357760862@ INDI
 1 NAME Bjornhilda Fernanda Trumpy
 1 SEX F
 1 RFN geni:6000000034357760862
+1 SOUR Geni profile geni:6000000034357465956
+1 NOTE card dates: born 1871-11-06, died 1955-03-17
 0 @I6000000002785337209@ INDI
 1 NAME Esther Trumpy
 1 SEX F
 1 RFN geni:6000000002785337209
+1 SOUR Geni profile geni:6000000034357465956
+1 NOTE card dates: born 1906-11-02, died ?
 0 @I6000000034358308034@ INDI
 1 NAME Georg Trumpy
 1 SEX M
 1 RFN geni:6000000034358308034
+1 SOUR Geni profile geni:6000000034357465956
 0 @I6000000002371066148@ INDI
 1 NAME Karen Marie Martens
 1 SEX F
 1 RFN geni:6000000002371066148
+1 SOUR Geni profile geni:6000000034357465956
+1 NOTE card dates: born 1932-04-13, died 2025-10-15
 0 @I6000000034357615013@ INDI
 1 NAME Caspar Trumpy
 1 SEX M
 1 RFN geni:6000000034357615013
+1 SOUR Geni profile geni:6000000034357465956
+1 NOTE card dates: born 1898-04-28, died ?
 0 @I6000000210845624821@ INDI
 1 NAME Georg Trumpy
 1 SEX M
 1 RFN geni:6000000210845624821
+1 SOUR Geni profile geni:6000000034357465956
+1 NOTE card dates: born 1905-06-18, died ?
 0 @F9990244400888535203@ FAM
 1 HUSB @I6000000029463217931@
 1 WIFE @I6000000034357760862@
@@ -43,9 +57,10 @@
 1 CHIL @I6000000210845624821@
 0 @F9990119114543933743@ FAM
 1 HUSB @I6000000034357465956@
-1 CHIL @I6000000002371066148@
 1 CHIL @I6000000034358308034@
+1 CHIL @I6000000002371066148@
 0 @F9990247911118302028@ FAM
 1 HUSB @I6000000034357465956@
 1 WIFE @I6000000002785337209@
+1 MARR
 0 TRLR

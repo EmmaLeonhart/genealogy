@@ -1,30 +1,38 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000079290762052
 0 @I6000000079290762052@ INDI
 1 NAME Doctor Ammondt
 1 SEX M
 1 RFN geni:6000000079290762052
+1 SOUR Geni profile geni:6000000079290762052
 0 @I6000000079291029896@ INDI
 1 NAME Kaarlo Riiluoto
 1 SEX M
 1 RFN geni:6000000079291029896
+1 SOUR Geni profile geni:6000000079290762052
+1 NOTE card dates: born 1903-10-01, died 1975-08-01
 0 @I6000000079291735904@ INDI
 1 NAME Elna Josefiina Riiluoto
 1 SEX F
 1 RFN geni:6000000079291735904
+1 SOUR Geni profile geni:6000000079290762052
+1 NOTE card dates: born 1904-09-18, died 1985-02-23
 0 @I6000000079290196793@ INDI
 1 NAME <private> Ammondt (Johansson)
 1 RFN geni:6000000079290196793
+1 SOUR Geni profile geni:6000000079290762052
 0 @I6000000007060545204@ INDI
 1 NAME Selita Ammondt
 1 SEX F
 1 RFN geni:6000000007060545204
+1 SOUR Geni profile geni:6000000079290762052
 0 @I6000000079290628699@ INDI
 1 NAME <private> Riiluoto
 1 RFN geni:6000000079290628699
+1 SOUR Geni profile geni:6000000079290762052
 0 @F9990056695238732936@ FAM
 1 HUSB @I6000000079291029896@
 1 WIFE @I6000000079291735904@
@@ -36,4 +44,5 @@
 0 @F9990279400878987712@ FAM
 1 HUSB @I6000000079290762052@
 1 WIFE @I6000000079290196793@
+1 MARR
 0 TRLR

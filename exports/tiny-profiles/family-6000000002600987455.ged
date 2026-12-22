@@ -1,51 +1,67 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000002600987455
 0 @I6000000002600987455@ INDI
 1 NAME Aage Freunth Conradi
 1 SEX M
 1 RFN geni:6000000002600987455
+1 SOUR Geni profile geni:6000000002600987455
 0 @I6000000000649015865@ INDI
 1 NAME Theodor Conradi
 1 SEX M
 1 RFN geni:6000000000649015865
+1 SOUR Geni profile geni:6000000002600987455
+1 NOTE card dates: born 1854-12-16, died 1941-06-11
 0 @I6000000000649121564@ INDI
 1 NAME Anna (Ba) Conradi
 1 SEX F
 1 RFN geni:6000000000649121564
+1 SOUR Geni profile geni:6000000002600987455
+1 NOTE card dates: born 1869-04-23, died 1952-12-10
 0 @I6000000029363526786@ INDI
 1 NAME Vedastine Henriette de Bretteville Conradi
 1 SEX F
 1 RFN geni:6000000029363526786
+1 SOUR Geni profile geni:6000000002600987455
+1 NOTE card dates: born 1902-10-11, died 1932-10-03
 0 @I6000000078249422439@ INDI
 1 NAME Kari Conradi
 1 SEX F
 1 RFN geni:6000000078249422439
+1 SOUR Geni profile geni:6000000002600987455
+1 NOTE card dates: born 1930-06-20, died 2001-03-04
 0 @I6000000000767934350@ INDI
 1 NAME Leif Wagle Conradi
 1 SEX M
 1 RFN geni:6000000000767934350
+1 SOUR Geni profile geni:6000000002600987455
+1 NOTE card dates: born 1890-08-28, died 1929-04-23
 0 @I6000000016793443749@ INDI
 1 NAME Edith Wilsgaard
 1 SEX F
 1 RFN geni:6000000016793443749
+1 SOUR Geni profile geni:6000000002600987455
+1 NOTE card dates: born 1892-07-16, died 1970-10-03
 0 @I6000000002600932535@ INDI
 1 NAME Steivor Døscher
 1 SEX F
 1 RFN geni:6000000002600932535
+1 SOUR Geni profile geni:6000000002600987455
+1 NOTE card dates: born 1896-08-05, died 1975-02-05
 0 @F9990275354742470197@ FAM
 1 HUSB @I6000000000649015865@
 1 WIFE @I6000000000649121564@
 1 CHIL @I6000000002600987455@
 1 CHIL @I6000000000767934350@
-1 CHIL @I6000000002600932535@
 1 CHIL @I6000000016793443749@
+1 CHIL @I6000000002600932535@
 0 @F9990240439087262749@ FAM
 1 HUSB @I6000000002600987455@
 1 CHIL @I6000000078249422439@
 0 @F9990257572271694711@ FAM
 1 HUSB @I6000000002600987455@
 1 WIFE @I6000000029363526786@
+1 MARR
 0 TRLR

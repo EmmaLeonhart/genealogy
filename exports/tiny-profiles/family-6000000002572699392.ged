@@ -1,69 +1,102 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000002572699392
 0 @I6000000002572699392@ INDI
 1 NAME Knut Algotsson
 1 SEX M
 1 RFN geni:6000000002572699392
+1 SOUR Geni profile geni:6000000002572699392
 0 @I6000000005795638082@ INDI
 1 NAME Algot Bryniolfsson
 1 SEX M
 1 RFN geni:6000000005795638082
+1 SOUR Geni profile geni:6000000002572699392
+1 NOTE card dates: born 1285-uu-uu, died 1332-uu-uu
 0 @I340342479380013975@ INDI
 1 NAME Kristina Tolvesdotter Näs
 1 SEX F
 1 RFN geni:340342479380013975
+1 SOUR Geni profile geni:6000000002572699392
+1 NOTE card dates: born 1290-uu-uu, died 1330-uu-uu
 0 @I6000000002572783163@ INDI
 1 NAME Märta Ulfsdotter (Ulvåsa)
 1 SEX F
 1 RFN geni:6000000002572783163
+1 SOUR Geni profile geni:6000000002572699392
+1 NOTE card dates: born 1319-uu-uu, died 1371-uu-uu
 0 @I6000000004645401302@ INDI
 1 NAME NN (Frille)
 1 SEX F
 1 RFN geni:6000000004645401302
+1 SOUR Geni profile geni:6000000002572699392
 0 @I6000000004870648136@ INDI
 1 NAME Ramborg Knutsdotter Lejon
 1 SEX F
 1 RFN geni:6000000004870648136
+1 SOUR Geni profile geni:6000000002572699392
+1 NOTE card dates: born 1360-uu-uu, died 1408-uu-uu
 0 @I6000000004592551758@ INDI
 1 NAME Ingegerd Knutsdotter, (Bengt Hafridssons ätt)
 1 SEX F
 1 RFN geni:6000000004592551758
+1 SOUR Geni profile geni:6000000002572699392
+1 NOTE card dates: born 1358-uu-uu, died 1412-09-14
 0 @I6000000001669618226@ INDI
 1 NAME Katarina (Bengt Hafridssons ätt)
 1 SEX F
 1 RFN geni:6000000001669618226
+1 SOUR Geni profile geni:6000000002572699392
+1 NOTE card dates: born ?, died 1407-uu-uu
 0 @I6000000011907525781@ INDI
 1 NAME Ingrid Knutsdotter
 1 SEX F
 1 RFN geni:6000000011907525781
+1 SOUR Geni profile geni:6000000002572699392
+1 NOTE card dates: born ?, died 1381-uu-uu
 0 @I6000000004644158138@ INDI
 1 NAME Bengt Algotsson
 1 SEX M
 1 RFN geni:6000000004644158138
+1 SOUR Geni profile geni:6000000002572699392
+1 NOTE card dates: born ?, died 1360-uu-uu
 0 @I6000000004997134875@ INDI
 1 NAME Elin Haraldsdatter Humle
 1 RFN geni:6000000004997134875
+1 SOUR Geni profile geni:6000000002572699392
+1 NOTE half sibling of geni:6000000002572699392, as the page says
 0 @I6000000000054047746@ INDI
 1 NAME Märta Haraldsdatter Stengavel
 1 RFN geni:6000000000054047746
+1 SOUR Geni profile geni:6000000002572699392
+1 NOTE half sibling of geni:6000000002572699392, as the page says
 0 @I6000000000054133527@ INDI
 1 NAME Brynjulf Haraldson Stengavel
 1 RFN geni:6000000000054133527
+1 SOUR Geni profile geni:6000000002572699392
+1 NOTE half sibling of geni:6000000002572699392, as the page says
 0 @I6000000006904681554@ INDI
 1 NAME Arvid Sigvidsson Ribbing
 1 SEX M
 1 RFN geni:6000000006904681554
+1 SOUR Geni profile geni:6000000002572699392
+1 NOTE stepson of geni:6000000002572699392, as the page says
+1 NOTE card dates: born 1340-uu-uu, died 1390-uu-uu
 0 @I6000000004661569157@ INDI
 1 NAME Ingeborg Sigvidsdotter (Sjöblad)
 1 SEX F
 1 RFN geni:6000000004661569157
+1 SOUR Geni profile geni:6000000002572699392
+1 NOTE stepdaughter of geni:6000000002572699392, as the page says
+1 NOTE card dates: born 1350-uu-uu, died 1413-02-10
 0 @I6000000006906959035@ INDI
 1 NAME Peter Sigvidsson Ribbing
 1 SEX M
 1 RFN geni:6000000006906959035
+1 SOUR Geni profile geni:6000000002572699392
+1 NOTE stepson of geni:6000000002572699392, as the page says
+1 NOTE card dates: born ?, died 1379-uu-uu
 0 @F9990256419698648881@ FAM
 1 HUSB @I6000000005795638082@
 1 WIFE @I340342479380013975@
@@ -71,13 +104,14 @@
 1 CHIL @I6000000004644158138@
 0 @F9990028317069792564@ FAM
 1 HUSB @I6000000002572699392@
-1 CHIL @I6000000001669618226@
-1 CHIL @I6000000004592551758@
 1 CHIL @I6000000004870648136@
+1 CHIL @I6000000004592551758@
+1 CHIL @I6000000001669618226@
 1 CHIL @I6000000011907525781@
 0 @F9990257483740382293@ FAM
 1 HUSB @I6000000002572699392@
 1 WIFE @I6000000002572783163@
+1 MARR
 0 @F9990141790131453493@ FAM
 1 HUSB @I6000000002572699392@
 1 WIFE @I6000000004645401302@

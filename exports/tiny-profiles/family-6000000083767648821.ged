@@ -1,28 +1,37 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000083767648821
 0 @I6000000083767648821@ INDI
 1 NAME Uno Rudolf Agaton Wiklund
 1 SEX M
 1 RFN geni:6000000083767648821
+1 SOUR Geni profile geni:6000000083767648821
 0 @I6000000083767537112@ INDI
 1 NAME Salomon Petter Wiklund
 1 SEX M
 1 RFN geni:6000000083767537112
+1 SOUR Geni profile geni:6000000083767648821
+1 NOTE card dates: born 1864-12-07, died 1928-07-20
 0 @I6000000083766722494@ INDI
 1 NAME Johanna Kristina Wiklund
 1 SEX F
 1 RFN geni:6000000083766722494
+1 SOUR Geni profile geni:6000000083767648821
+1 NOTE card dates: born 1871-02-15, died ?
 0 @I6000000083766814434@ INDI
 1 NAME Blenda Elisabet Öberg
 1 SEX F
 1 RFN geni:6000000083766814434
+1 SOUR Geni profile geni:6000000083767648821
+1 NOTE card dates: born 1906-09-03, died 1998-11-21
 0 @I6000000017513039586@ INDI
 1 NAME Kerstin Brodin
 1 SEX F
 1 RFN geni:6000000017513039586
+1 SOUR Geni profile geni:6000000083767648821
+1 NOTE card dates: born 1930-05-05, died 2009-05-06
 0 @F9990040195339976110@ FAM
 1 HUSB @I6000000083767537112@
 1 WIFE @I6000000083766722494@
@@ -33,4 +42,6 @@
 0 @F9990213073471798244@ FAM
 1 HUSB @I6000000083767648821@
 1 WIFE @I6000000083766814434@
+1 MARR
+1 DIV
 0 TRLR

@@ -1,78 +1,105 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:4103872
 0 @I4103872@ INDI
 1 NAME Christian I King of Denmark, Norway and Sweden
 1 SEX M
 1 RFN geni:4103872
+1 SOUR Geni profile geni:4103872
 0 @I6000000000679384443@ INDI
 1 NAME Dietrich "The Lucky" of Oldenburg, Count
 1 SEX M
 1 RFN geni:6000000000679384443
+1 SOUR Geni profile geni:4103872
+1 NOTE card dates: born 1390-uu-uu, died 1440-01-22
 0 @I6000000000679344754@ INDI
 1 NAME Heilwig von Holstein-Rendsburg
 1 SEX F
 1 RFN geni:6000000000679344754
+1 SOUR Geni profile geni:4103872
+1 NOTE card dates: born 1395-uu-uu, died 1436-11-11
 0 @I4103927@ INDI
 1 NAME Dorothea of Brandenburg
 1 SEX F
 1 RFN geni:4103927
+1 SOUR Geni profile geni:4103872
+1 NOTE card dates: born 1430-11-25, died 1495-11-10
 0 @I6000000014571626149@ INDI
 1 NAME Olaf Oldenburg, Prince of Denmark and Norway
 1 SEX M
 1 RFN geni:6000000014571626149
+1 SOUR Geni profile geni:4103872
+1 NOTE card dates: born 1450-09-29, died 1451-uu-uu
 0 @I6000000001009244989@ INDI
 1 NAME Knud Oldenburg, Prince of Denmark and Norway
 1 SEX M
 1 RFN geni:6000000001009244989
+1 SOUR Geni profile geni:4103872
+1 NOTE card dates: born 1451-uu-uu, died 1455-uu-uu
 0 @I6000000004131116716@ INDI
 1 NAME Margaret of Denmark, Queen consort of Scotland
 1 SEX F
 1 RFN geni:6000000004131116716
+1 SOUR Geni profile geni:4103872
+1 NOTE card dates: born 1456-06-23, died 1486-07-14
 0 @I4104333@ INDI
 1 NAME Frederick I King of Denmark and Norway
 1 SEX M
 1 RFN geni:4104333
+1 SOUR Geni profile geni:4103872
+1 NOTE card dates: born 1471-10-07, died 1533-04-19
 0 @I4104041@ INDI
 1 NAME John I, King of Denmark, Norway and Sweden
 1 SEX M
 1 RFN geni:4104041
+1 SOUR Geni profile geni:4103872
+1 NOTE card dates: born 1455-02-02, died 1513-02-20
 0 @I6000000004388952681@ INDI
 1 NAME Adelheid von Oldenburg
 1 SEX F
 1 RFN geni:6000000004388952681
+1 SOUR Geni profile geni:4103872
+1 NOTE card dates: born 1425-uu-uu, died 1475-uu-uu
 0 @I6000000006727794018@ INDI
 1 NAME Moritz V von Oldenburg von Oldenburg, Graf von Delmenhorst
 1 SEX M
 1 RFN geni:6000000006727794018
+1 SOUR Geni profile geni:4103872
+1 NOTE card dates: born 1428-uu-uu, died 1464-08-09
 0 @I6000000004388761892@ INDI
 1 NAME Gerhard VI "the Quarrelsome", Count of Oldenburg
 1 SEX M
 1 RFN geni:6000000004388761892
+1 SOUR Geni profile geni:4103872
+1 NOTE card dates: born 1430-uu-uu, died 1500-02-22
 0 @I6000000007606745110@ INDI
 1 NAME Adelheid von Oldenburg-Delmenhorst, Gräfin zu Oldenburg
 1 SEX F
 1 RFN geni:6000000007606745110
+1 SOUR Geni profile geni:4103872
+1 NOTE stepmother of geni:4103872, as the page says
+1 NOTE card dates: born 1381-uu-uu, died 1404-uu-uu
 0 @F9990207274308094512@ FAM
 1 HUSB @I6000000000679384443@
 1 WIFE @I6000000000679344754@
 1 CHIL @I4103872@
-1 CHIL @I6000000004388761892@
 1 CHIL @I6000000004388952681@
 1 CHIL @I6000000006727794018@
-0 @F9990101694919427049@ FAM
-1 HUSB @I4103872@
-1 CHIL @I4104041@
-1 CHIL @I4104333@
-1 CHIL @I6000000001009244989@
-1 CHIL @I6000000004131116716@
-1 CHIL @I6000000014571626149@
-0 @F9990119749972791031@ FAM
-1 HUSB @I4103872@
-1 WIFE @I4103927@
+1 CHIL @I6000000004388761892@
 0 @F9990273813625493981@ FAM
 1 HUSB @I6000000000679384443@
 1 WIFE @I6000000007606745110@
+0 @F9990101694919427049@ FAM
+1 HUSB @I4103872@
+1 CHIL @I6000000014571626149@
+1 CHIL @I6000000001009244989@
+1 CHIL @I6000000004131116716@
+1 CHIL @I4104333@
+1 CHIL @I4104041@
+0 @F9990119749972791031@ FAM
+1 HUSB @I4103872@
+1 WIFE @I4103927@
+1 MARR
 0 TRLR

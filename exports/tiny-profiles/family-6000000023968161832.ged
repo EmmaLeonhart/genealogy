@@ -1,41 +1,53 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000023968161832
 0 @I6000000023968161832@ INDI
 1 NAME Torsten Ludvig Thunberg
 1 SEX M
 1 RFN geni:6000000023968161832
+1 SOUR Geni profile geni:6000000023968161832
 0 @I6000000017031633858@ INDI
 1 NAME Per Erik Thunberg
 1 SEX M
 1 RFN geni:6000000017031633858
+1 SOUR Geni profile geni:6000000023968161832
+1 NOTE card dates: born 1833-12-27, died 1885-04-12
 0 @I6000000017031938433@ INDI
 1 NAME Wendela Maria Elisabet Hård af Segerstad
 1 SEX F
 1 RFN geni:6000000017031938433
+1 SOUR Geni profile geni:6000000023968161832
+1 NOTE card dates: born 1840-02-18, died 1897-06-17
 0 @I6000000022967245838@ INDI
 1 NAME Eva Theresia Thunberg (Braun)
 1 SEX F
 1 RFN geni:6000000022967245838
+1 SOUR Geni profile geni:6000000023968161832
+1 NOTE card dates: born 1871-09-11, died 1952-06-20
 0 @I6000000023967821371@ INDI
 1 NAME Ellen Margareta Lindell
 1 SEX F
 1 RFN geni:6000000023967821371
+1 SOUR Geni profile geni:6000000023968161832
+1 NOTE card dates: born 1906-11-10, died 1991-02-22
 0 @I6000000023965669309@ INDI
 1 NAME Märta Thunberg (Wiwen-Nilsson)
 1 SEX F
 1 RFN geni:6000000023965669309
+1 SOUR Geni profile geni:6000000023968161832
+1 NOTE card dates: born 1909-11-02, died 1999-08-05
 0 @F9990202846915427723@ FAM
 1 HUSB @I6000000017031633858@
 1 WIFE @I6000000017031938433@
 1 CHIL @I6000000023968161832@
 0 @F9990176606203826661@ FAM
 1 HUSB @I6000000023968161832@
-1 CHIL @I6000000023965669309@
 1 CHIL @I6000000023967821371@
+1 CHIL @I6000000023965669309@
 0 @F9990262929563140503@ FAM
 1 HUSB @I6000000023968161832@
 1 WIFE @I6000000022967245838@
+1 MARR
 0 TRLR

@@ -1,66 +1,87 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000006183866418
 0 @I6000000006183866418@ INDI
 1 NAME Nils Store Brandvik Ragnvaldsson
 1 SEX M
 1 RFN geni:6000000006183866418
+1 SOUR Geni profile geni:6000000006183866418
 0 @I6000000003783022260@ INDI
 1 NAME Ragnvald Keniksson, Róald Í dali
 1 SEX M
 1 RFN geni:6000000003783022260
+1 SOUR Geni profile geni:6000000006183866418
+1 NOTE card dates: born 1390-uu-uu, died 1460-uu-uu
 0 @I6000000002726994497@ INDI
 1 NAME Ukjent Kønekadatter
 1 SEX F
 1 RFN geni:6000000002726994497
+1 SOUR Geni profile geni:6000000006183866418
+1 NOTE card dates: born 1395-uu-uu, died ?
 0 @I6000000007980739327@ INDI
 1 NAME Herborg Baardsdatter Torsnes
 1 SEX F
 1 RFN geni:6000000007980739327
+1 SOUR Geni profile geni:6000000006183866418
+1 NOTE card dates: born 1426-uu-uu, died 1497-uu-uu
 0 @I6000000003782918416@ INDI
 1 NAME Peter Tokheim
 1 SEX M
 1 RFN geni:6000000003782918416
+1 SOUR Geni profile geni:6000000006183866418
+1 NOTE card dates: born 1450-uu-uu, died 1530-uu-uu
 0 @I6000000001708363985@ INDI
 1 NAME Guttorm Nilssen
 1 SEX M
 1 RFN geni:6000000001708363985
+1 SOUR Geni profile geni:6000000006183866418
+1 NOTE card dates: born 1460-uu-uu, died 1541-uu-uu
 0 @I6000000001995121578@ INDI
 1 NAME Gottskalk “Grimmi” Nikulasson
 1 SEX M
 1 RFN geni:6000000001995121578
+1 SOUR Geni profile geni:6000000006183866418
+1 NOTE card dates: born 1469-uu-uu, died 1520-12-28
 0 @I6000000005848082012@ INDI
 1 NAME Astrid Nilsdatter
 1 SEX F
 1 RFN geni:6000000005848082012
+1 SOUR Geni profile geni:6000000006183866418
+1 NOTE card dates: born 1476-uu-uu, died ?
 0 @I6000000001995136544@ INDI
 1 NAME Hr. Peder Ragvaldsson
 1 SEX M
 1 RFN geni:6000000001995136544
+1 SOUR Geni profile geni:6000000006183866418
+1 NOTE card dates: born 1415-uu-uu, died ?
 0 @I6000000001462346909@ INDI
 1 NAME Olav Ragnvaldsson
 1 SEX M
 1 RFN geni:6000000001462346909
+1 SOUR Geni profile geni:6000000006183866418
+1 NOTE card dates: born ?, died 1495-uu-uu
 0 @I6000000083121881179@ INDI
 1 NAME Gottskalk Ragnvaldson
 1 SEX M
 1 RFN geni:6000000083121881179
+1 SOUR Geni profile geni:6000000006183866418
 0 @F9990017972299889273@ FAM
 1 HUSB @I6000000003783022260@
 1 WIFE @I6000000002726994497@
 1 CHIL @I6000000006183866418@
-1 CHIL @I6000000001462346909@
 1 CHIL @I6000000001995136544@
+1 CHIL @I6000000001462346909@
 1 CHIL @I6000000083121881179@
 0 @F9990231177877734320@ FAM
 1 HUSB @I6000000006183866418@
+1 CHIL @I6000000003782918416@
 1 CHIL @I6000000001708363985@
 1 CHIL @I6000000001995121578@
-1 CHIL @I6000000003782918416@
 1 CHIL @I6000000005848082012@
 0 @F9990246187276759942@ FAM
 1 HUSB @I6000000006183866418@
 1 WIFE @I6000000007980739327@
+1 MARR
 0 TRLR

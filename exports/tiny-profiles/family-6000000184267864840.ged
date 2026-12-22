@@ -1,50 +1,64 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000184267864840
 0 @I6000000184267864840@ INDI
 1 NAME Daniele Carlo Mario Milesi
 1 SEX M
 1 RFN geni:6000000184267864840
+1 SOUR Geni profile geni:6000000184267864840
 0 @I6000000184888139875@ INDI
 1 NAME Federico Carlo Milesi
 1 SEX M
 1 RFN geni:6000000184888139875
+1 SOUR Geni profile geni:6000000184267864840
+1 NOTE card dates: born 1870-uu-uu, died 1940-11-22
 0 @I6000000225187157829@ INDI
 1 NAME Carolina Milesi
 1 SEX F
 1 RFN geni:6000000225187157829
+1 SOUR Geni profile geni:6000000184267864840
 0 @I6000000184267898839@ INDI
 1 NAME Maria Milesi
 1 SEX F
 1 RFN geni:6000000184267898839
+1 SOUR Geni profile geni:6000000184267864840
 0 @I6000000184266592868@ INDI
 1 NAME <private> Milesi Saraval (Milesi)
 1 RFN geni:6000000184266592868
+1 SOUR Geni profile geni:6000000184267864840
 0 @I6000000225187041640@ INDI
 1 NAME Maria Catterina Cavalleri
 1 SEX F
 1 RFN geni:6000000225187041640
+1 SOUR Geni profile geni:6000000184267864840
+1 NOTE card dates: born 1899-09-04, died ?
 0 @I6000000225186858044@ INDI
 1 NAME Caterina Binetti
 1 SEX F
 1 RFN geni:6000000225186858044
+1 SOUR Geni profile geni:6000000184267864840
+1 NOTE card dates: born 1901-uu-uu, died ?
 0 @I6000000184888332896@ INDI
 1 NAME Carlo Giovanni Battista Milesi
 1 SEX M
 1 RFN geni:6000000184888332896
+1 SOUR Geni profile geni:6000000184267864840
+1 NOTE card dates: born 1908-08-18, died 1990-uu-uu
 0 @I6000000225187159853@ INDI
 1 NAME Anna Maria Antonietta Bianca Ventura Gregorini
 1 SEX F
 1 RFN geni:6000000225187159853
+1 SOUR Geni profile geni:6000000184267864840
+1 NOTE card dates: born 1918-04-16, died ?
 0 @F9990006655996883594@ FAM
 1 HUSB @I6000000184888139875@
 1 WIFE @I6000000225187157829@
 1 CHIL @I6000000184267864840@
-1 CHIL @I6000000184888332896@
-1 CHIL @I6000000225186858044@
 1 CHIL @I6000000225187041640@
+1 CHIL @I6000000225186858044@
+1 CHIL @I6000000184888332896@
 1 CHIL @I6000000225187159853@
 0 @F9990088393749823042@ FAM
 1 HUSB @I6000000184267864840@
@@ -52,4 +66,5 @@
 0 @F9990112123618819611@ FAM
 1 HUSB @I6000000184267864840@
 1 WIFE @I6000000184267898839@
+1 MARR
 0 TRLR

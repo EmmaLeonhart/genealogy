@@ -1,67 +1,92 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000003491988489
 0 @I6000000003491988489@ INDI
 1 NAME Marta Kristine Jonsdatter Raustad
 1 SEX F
 1 RFN geni:6000000003491988489
+1 SOUR Geni profile geni:6000000003491988489
 0 @I6000000003732742137@ INDI
 1 NAME Jon Samuelsen Raustad
 1 SEX M
 1 RFN geni:6000000003732742137
+1 SOUR Geni profile geni:6000000003491988489
+1 NOTE card dates: born 1779-uu-uu, died 1837-04-21
 0 @I6000000005609534511@ INDI
 1 NAME Inger Kristoffersdatter
 1 SEX F
 1 RFN geni:6000000005609534511
+1 SOUR Geni profile geni:6000000003491988489
+1 NOTE card dates: born 1788-uu-uu, died 1870-03-22
 0 @I6000000003491933538@ INDI
 1 NAME Tollak Pederson Folkvår
 1 SEX M
 1 RFN geni:6000000003491933538
+1 SOUR Geni profile geni:6000000003491988489
+1 NOTE card dates: born 1813-uu-uu, died 1877-03-01
 0 @I6000000003491988494@ INDI
 1 NAME Jorine Tollaksdatter Lura
 1 SEX F
 1 RFN geni:6000000003491988494
+1 SOUR Geni profile geni:6000000003491988489
+1 NOTE card dates: born 1845-08-10, died 1901-12-27
 0 @I6000000003491988499@ INDI
 1 NAME Oline Tollaksdtr.
 1 SEX F
 1 RFN geni:6000000003491988499
+1 SOUR Geni profile geni:6000000003491988489
+1 NOTE card dates: born 1845-08-10, died 1924-11-29
 0 @I6000000003491988504@ INDI
 1 NAME Samuel Tollakson
 1 SEX M
 1 RFN geni:6000000003491988504
+1 SOUR Geni profile geni:6000000003491988489
+1 NOTE card dates: born 1847-08-29, died 1876-04-10
 0 @I6000000003491988509@ INDI
 1 NAME Peder Tollakson Raugstad
 1 SEX M
 1 RFN geni:6000000003491988509
+1 SOUR Geni profile geni:6000000003491988489
+1 NOTE card dates: born 1850-01-17, died 1933-05-05
 0 @I6000000003491988514@ INDI
 1 NAME Inger Marie Tollaksdtr.
 1 SEX F
 1 RFN geni:6000000003491988514
+1 SOUR Geni profile geni:6000000003491988489
+1 NOTE card dates: born 1851-08-18, died ?
 0 @I6000000003491988519@ INDI
 1 NAME Maren Kristine Tollaksdatter Malmeim
 1 SEX F
 1 RFN geni:6000000003491988519
+1 SOUR Geni profile geni:6000000003491988489
+1 NOTE card dates: born 1853-07-03, died 1942-09-11
 0 @I6000000003491988821@ INDI
 1 NAME Samuel Jonson
 1 SEX M
 1 RFN geni:6000000003491988821
+1 SOUR Geni profile geni:6000000003491988489
+1 NOTE card dates: born 1824-01-07, died 1844-07-26
 0 @I6000000003491988269@ INDI
 1 NAME Kristine Jonsdatter Malmeim
 1 SEX F
 1 RFN geni:6000000003491988269
+1 SOUR Geni profile geni:6000000003491988489
+1 NOTE card dates: born 1826-12-28, died 1902-04-14
 0 @I6000000003491986946@ INDI
 1 NAME Ane Oline Jonsdatter Raugstad
 1 SEX F
 1 RFN geni:6000000003491986946
+1 SOUR Geni profile geni:6000000003491988489
+1 NOTE card dates: born 1832-02-23, died 1908-04-28
 0 @F9990187031949781027@ FAM
 1 HUSB @I6000000003732742137@
 1 WIFE @I6000000005609534511@
 1 CHIL @I6000000003491988489@
-1 CHIL @I6000000003491986946@
-1 CHIL @I6000000003491988269@
 1 CHIL @I6000000003491988821@
+1 CHIL @I6000000003491988269@
+1 CHIL @I6000000003491986946@
 0 @F9990090638801929159@ FAM
 1 WIFE @I6000000003491988489@
 1 CHIL @I6000000003491988494@
@@ -73,4 +98,5 @@
 0 @F9990247572349105558@ FAM
 1 HUSB @I6000000003491933538@
 1 WIFE @I6000000003491988489@
+1 MARR
 0 TRLR

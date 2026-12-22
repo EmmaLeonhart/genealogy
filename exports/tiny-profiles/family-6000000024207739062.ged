@@ -1,63 +1,86 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000024207739062
 0 @I6000000024207739062@ INDI
 1 NAME Jacques (Jacob) Ludvig Borelius
 1 SEX M
 1 RFN geni:6000000024207739062
+1 SOUR Geni profile geni:6000000024207739062
 0 @I6000000024207770334@ INDI
 1 NAME Carl Jakob Borelius
 1 SEX M
 1 RFN geni:6000000024207770334
+1 SOUR Geni profile geni:6000000024207739062
+1 NOTE card dates: born 1811-08-31, died 1871-11-04
 0 @I6000000025644335037@ INDI
 1 NAME Elisabet Matilda Lönegren
 1 SEX F
 1 RFN geni:6000000025644335037
+1 SOUR Geni profile geni:6000000024207739062
+1 NOTE card dates: born 1818-07-08, died 1881-03-22
 0 @I6000000082510818908@ INDI
 1 NAME Martha Bertha Borelius
 1 SEX F
 1 RFN geni:6000000082510818908
+1 SOUR Geni profile geni:6000000024207739062
+1 NOTE card dates: born 1865-12-04, died 1936-03-10
 0 @I6000000082521849666@ INDI
 1 NAME Elisabeth Borelius
 1 SEX F
 1 RFN geni:6000000082521849666
+1 SOUR Geni profile geni:6000000024207739062
+1 NOTE card dates: born 1893-03-20, died 1894-09-10
 0 @I6000000082529296949@ INDI
 1 NAME Ragnar Borelius
 1 SEX M
 1 RFN geni:6000000082529296949
+1 SOUR Geni profile geni:6000000024207739062
+1 NOTE card dates: born 1894-10-31, died 1931-11-11
 0 @I6000000082529619217@ INDI
 1 NAME Klara Welin
 1 SEX F
 1 RFN geni:6000000082529619217
+1 SOUR Geni profile geni:6000000024207739062
+1 NOTE card dates: born 1899-01-02, died 1989-12-25
 0 @I6000000082542544903@ INDI
 1 NAME Margret Christie Munck af Rosenschöld
 1 SEX F
 1 RFN geni:6000000082542544903
+1 SOUR Geni profile geni:6000000024207739062
+1 NOTE card dates: born 1904-02-25, died 1988-06-13
 0 @I6000000082545459292@ INDI
 1 NAME Ingeborg Mathilda Borelius
 1 SEX F
 1 RFN geni:6000000082545459292
+1 SOUR Geni profile geni:6000000024207739062
+1 NOTE card dates: born 1912-05-30, died 1930-10-10
 0 @I6000000025644335046@ INDI
 1 NAME Anna Sofia Lovisa Borelius
 1 SEX F
 1 RFN geni:6000000025644335046
+1 SOUR Geni profile geni:6000000024207739062
+1 NOTE card dates: born 1857-uu-uu, died 1857-uu-uu
 0 @I6000000025644335050@ INDI
 1 NAME Carl Samuel Borelius
 1 SEX M
 1 RFN geni:6000000025644335050
+1 SOUR Geni profile geni:6000000024207739062
+1 NOTE card dates: born 1854-uu-uu, died 1863-uu-uu
 0 @I6000000008062582995@ INDI
 1 NAME Emma Pallin
 1 SEX F
 1 RFN geni:6000000008062582995
+1 SOUR Geni profile geni:6000000024207739062
+1 NOTE card dates: born 1847-07-20, died 1927-01-17
 0 @F9990101154385269553@ FAM
 1 HUSB @I6000000024207770334@
 1 WIFE @I6000000025644335037@
 1 CHIL @I6000000024207739062@
-1 CHIL @I6000000008062582995@
 1 CHIL @I6000000025644335046@
 1 CHIL @I6000000025644335050@
+1 CHIL @I6000000008062582995@
 0 @F9990044947302664599@ FAM
 1 HUSB @I6000000024207739062@
 1 CHIL @I6000000082521849666@
@@ -68,4 +91,5 @@
 0 @F9990145928272429217@ FAM
 1 HUSB @I6000000024207739062@
 1 WIFE @I6000000082510818908@
+1 MARR
 0 TRLR

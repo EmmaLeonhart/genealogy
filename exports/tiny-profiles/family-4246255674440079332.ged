@@ -1,35 +1,47 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:4246255674440079332
 0 @I4246255674440079332@ INDI
 1 NAME Erland Jacob Ehnmark
 1 SEX M
 1 RFN geni:4246255674440079332
+1 SOUR Geni profile geni:4246255674440079332
 0 @I6000000213480275824@ INDI
 1 NAME Isak Ehnmark
 1 SEX M
 1 RFN geni:6000000213480275824
+1 SOUR Geni profile geni:4246255674440079332
+1 NOTE card dates: born 1859-01-25, died 1923-02-16
 0 @I6000000213480384828@ INDI
 1 NAME Magdalena Ehnmark
 1 SEX F
 1 RFN geni:6000000213480384828
+1 SOUR Geni profile geni:4246255674440079332
+1 NOTE card dates: born 1864-02-06, died 1943-10-04
 0 @I4246175958010047653@ INDI
 1 NAME Eva Charlotta Ehnmark
 1 SEX F
 1 RFN geni:4246175958010047653
+1 SOUR Geni profile geni:4246255674440079332
+1 NOTE card dates: born 1903-02-02, died 1976-03-05
 0 @I6000000029101154887@ INDI
 1 NAME <private> Ehnmark
 1 RFN geni:6000000029101154887
+1 SOUR Geni profile geni:4246255674440079332
 0 @I6000000213479314825@ INDI
 1 NAME Ernst Jacob Ehnmark
 1 SEX M
 1 RFN geni:6000000213479314825
+1 SOUR Geni profile geni:4246255674440079332
+1 NOTE card dates: born 1897-12-29, died 1955-04-11
 0 @I6000000213479575832@ INDI
 1 NAME Elof Einar Jacob Ehnmark
 1 SEX M
 1 RFN geni:6000000213479575832
+1 SOUR Geni profile geni:4246255674440079332
+1 NOTE card dates: born 1899-uu-uu, died 1978-uu-uu
 0 @F9990212369813069611@ FAM
 1 HUSB @I6000000213480275824@
 1 WIFE @I6000000213480384828@
@@ -42,4 +54,5 @@
 0 @F9990086545584531531@ FAM
 1 HUSB @I4246255674440079332@
 1 WIFE @I4246175958010047653@
+1 MARR
 0 TRLR

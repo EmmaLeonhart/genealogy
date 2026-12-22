@@ -1,30 +1,38 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000013291844252
 0 @I6000000013291844252@ INDI
 1 NAME Egil Wickstrøm
 1 SEX M
 1 RFN geni:6000000013291844252
+1 SOUR Geni profile geni:6000000013291844252
 0 @I6000000021143457434@ INDI
 1 NAME Leonard Wickstrøm
 1 SEX M
 1 RFN geni:6000000021143457434
+1 SOUR Geni profile geni:6000000013291844252
+1 NOTE card dates: born 1910-03-04, died 1944-12-05
 0 @I6000000021145163940@ INDI
-1 NAME Thelma (Ivarsdtr.) Wickstrøm
+1 NAME Thelma (Ivarsdatter) Wickstrøm
 1 SEX F
 1 RFN geni:6000000021145163940
+1 SOUR Geni profile geni:6000000013291844252
+1 NOTE card dates: born 1914-uu-uu, died ?
 0 @I6000000021141331709@ INDI
 1 NAME <private> Wickstrøm (Laland)
 1 RFN geni:6000000021141331709
+1 SOUR Geni profile geni:6000000013291844252
 0 @I6000000013291875294@ INDI
 1 NAME <private> Wickstrøm
 1 RFN geni:6000000013291875294
+1 SOUR Geni profile geni:6000000013291844252
 0 @I6000000031137843883@ INDI
 1 NAME Stig Wickstrøm
 1 SEX M
 1 RFN geni:6000000031137843883
+1 SOUR Geni profile geni:6000000013291844252
 0 @F9990156859346297977@ FAM
 1 HUSB @I6000000021143457434@
 1 WIFE @I6000000021145163940@
@@ -36,4 +44,5 @@
 0 @F9990137802363708308@ FAM
 1 HUSB @I6000000013291844252@
 1 WIFE @I6000000021141331709@
+1 MARR
 0 TRLR

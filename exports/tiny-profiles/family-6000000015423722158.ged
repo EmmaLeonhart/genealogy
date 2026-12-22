@@ -1,28 +1,37 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000015423722158
 0 @I6000000015423722158@ INDI
 1 NAME Ellen Lund
 1 SEX F
 1 RFN geni:6000000015423722158
+1 SOUR Geni profile geni:6000000015423722158
 0 @I6000000015900949871@ INDI
 1 NAME Georg Nicolai Tausan Monsen
 1 SEX M
 1 RFN geni:6000000015900949871
+1 SOUR Geni profile geni:6000000015423722158
+1 NOTE card dates: born 1866-uu-uu, died 1926-uu-uu
 0 @I6000000015423318064@ INDI
 1 NAME Martha Berner
 1 SEX F
 1 RFN geni:6000000015423318064
+1 SOUR Geni profile geni:6000000015423722158
+1 NOTE card dates: born 1869-04-23, died 1950-uu-uu
 0 @I6000000015423592428@ INDI
 1 NAME Axel Rosenkrantz de Lassen Lund
 1 SEX M
 1 RFN geni:6000000015423592428
+1 SOUR Geni profile geni:6000000015423722158
+1 NOTE card dates: born 1893-06-05, died 1978-04-28
 0 @I6000000015900537994@ INDI
 1 NAME Sverre Monsen
 1 SEX M
 1 RFN geni:6000000015900537994
+1 SOUR Geni profile geni:6000000015423722158
+1 NOTE card dates: born 1899-07-30, died 1977-03-03
 0 @F9990236659497158054@ FAM
 1 HUSB @I6000000015900949871@
 1 WIFE @I6000000015423318064@
@@ -31,4 +40,5 @@
 0 @F9990113350273051763@ FAM
 1 HUSB @I6000000015423592428@
 1 WIFE @I6000000015423722158@
+1 MARR
 0 TRLR

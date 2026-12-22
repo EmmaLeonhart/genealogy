@@ -1,44 +1,60 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000182737012832
 0 @I6000000182737012832@ INDI
 1 NAME Ådne Olsson Lima Kyllingstad. Lima
 1 SEX M
 1 RFN geni:6000000182737012832
+1 SOUR Geni profile geni:6000000182737012832
 0 @I6000000116694298987@ INDI
 1 NAME Ola Helgeson Lima
 1 SEX M
 1 RFN geni:6000000116694298987
+1 SOUR Geni profile geni:6000000182737012832
+1 NOTE card dates: born 1796-uu-uu, died 1839-uu-uu
 0 @I6000000178280363847@ INDI
 1 NAME Anna Ådnesdatter Lima
 1 SEX F
 1 RFN geni:6000000178280363847
+1 SOUR Geni profile geni:6000000182737012832
+1 NOTE card dates: born 1802-uu-uu, died 1868-11-28
 0 @I6000000182737184828@ INDI
 1 NAME Dorthe Sofie Nilsdtr. Kyllingstad. Fosdal
 1 SEX F
 1 RFN geni:6000000182737184828
+1 SOUR Geni profile geni:6000000182737012832
+1 NOTE card dates: born 1839-09-05, died ?
 0 @I6000000177969427823@ INDI
 1 NAME Dorte Sofie Nilsdatter Kyllingstad
 1 SEX F
 1 RFN geni:6000000177969427823
+1 SOUR Geni profile geni:6000000182737012832
 0 @I6000000005607196880@ INDI
 1 NAME Nikolai Ådneson Kyllingstad
 1 SEX M
 1 RFN geni:6000000005607196880
+1 SOUR Geni profile geni:6000000182737012832
+1 NOTE card dates: born 1867-uu-uu, died 1940-uu-uu
 0 @I6000000088015186826@ INDI
 1 NAME Olai Aadnesen Gjesdal
 1 SEX M
 1 RFN geni:6000000088015186826
+1 SOUR Geni profile geni:6000000182737012832
+1 NOTE card dates: born 1865-02-12, died 1934-05-03
 0 @I6000000177921459129@ INDI
 1 NAME Inger Serine Lerma Gunderson
 1 SEX F
 1 RFN geni:6000000177921459129
+1 SOUR Geni profile geni:6000000182737012832
+1 NOTE card dates: born 1880-07-23, died 1954-12-25
 0 @I6000000216588272880@ INDI
 1 NAME Torger Olsen Ålgård
 1 SEX M
 1 RFN geni:6000000216588272880
+1 SOUR Geni profile geni:6000000182737012832
+1 NOTE card dates: born 1830-03-14, died 1888-05-19
 0 @F9990181934920929954@ FAM
 1 HUSB @I6000000116694298987@
 1 WIFE @I6000000178280363847@
@@ -49,10 +65,12 @@
 1 CHIL @I6000000005607196880@
 1 CHIL @I6000000088015186826@
 1 CHIL @I6000000177921459129@
-0 @F9990154041387842248@ FAM
-1 HUSB @I6000000182737012832@
-1 WIFE @I6000000177969427823@
 0 @F9990047649994265233@ FAM
 1 HUSB @I6000000182737012832@
 1 WIFE @I6000000182737184828@
+1 MARR
+0 @F9990154041387842248@ FAM
+1 HUSB @I6000000182737012832@
+1 WIFE @I6000000177969427823@
+1 MARR
 0 TRLR

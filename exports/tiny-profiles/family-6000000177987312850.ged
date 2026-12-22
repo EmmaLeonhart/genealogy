@@ -1,51 +1,70 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000177987312850
 0 @I6000000177987312850@ INDI
 1 NAME Märeta Andersdotter
 1 SEX F
 1 RFN geni:6000000177987312850
+1 SOUR Geni profile geni:6000000177987312850
 0 @I6000000008286490755@ INDI
 1 NAME Anders Andersson
 1 SEX M
 1 RFN geni:6000000008286490755
+1 SOUR Geni profile geni:6000000177987312850
+1 NOTE card dates: born 1638-uu-uu, died 1687-uu-uu
 0 @I6000000008286293973@ INDI
 1 NAME Lisa Olofsdotter
 1 SEX F
 1 RFN geni:6000000008286293973
+1 SOUR Geni profile geni:6000000177987312850
+1 NOTE card dates: born 1648-uu-uu, died 1718-12-25
 0 @I6000000177987510843@ INDI
 1 NAME Jöns Persson
 1 SEX M
 1 RFN geni:6000000177987510843
+1 SOUR Geni profile geni:6000000177987312850
+1 NOTE card dates: born 1689-uu-uu, died 1749-06-02
 0 @I6000000024583905275@ INDI
 1 NAME Kerstin Jönsdotter
 1 SEX F
 1 RFN geni:6000000024583905275
+1 SOUR Geni profile geni:6000000177987312850
+1 NOTE card dates: born 1714-01-03, died 1779-05-06
 0 @I6000000008286170617@ INDI
 1 NAME Anders Andersson
 1 SEX M
 1 RFN geni:6000000008286170617
+1 SOUR Geni profile geni:6000000177987312850
+1 NOTE card dates: born 1687-uu-uu, died 1747-11-30
 0 @I6000000008612151241@ INDI
 1 NAME Ingrid Jönsdotter
+1 SEX F
 1 RFN geni:6000000008612151241
+1 SOUR Geni profile geni:6000000177987312850
+1 NOTE half sister of geni:6000000177987312850, as the page says
+1 NOTE card dates: born 1692-07-uu, died 1762-06-10
 0 @I6000000008286632566@ INDI
 1 NAME Jöns Pålsson
 1 SEX M
 1 RFN geni:6000000008286632566
+1 SOUR Geni profile geni:6000000177987312850
+1 NOTE stepfather of geni:6000000177987312850, as the page says
+1 NOTE card dates: born 1641-uu-uu, died 1718-11-09
 0 @F9990209257390097590@ FAM
 1 HUSB @I6000000008286490755@
 1 WIFE @I6000000008286293973@
 1 CHIL @I6000000177987312850@
 1 CHIL @I6000000008286170617@
+0 @F9990213775403581296@ FAM
+1 HUSB @I6000000008286632566@
+1 WIFE @I6000000008286293973@
 0 @F9990019832093363869@ FAM
 1 WIFE @I6000000177987312850@
 1 CHIL @I6000000024583905275@
 0 @F9990083112294229586@ FAM
 1 HUSB @I6000000177987510843@
 1 WIFE @I6000000177987312850@
-0 @F9990213775403581296@ FAM
-1 HUSB @I6000000008286632566@
-1 WIFE @I6000000008286293973@
+1 MARR
 0 TRLR

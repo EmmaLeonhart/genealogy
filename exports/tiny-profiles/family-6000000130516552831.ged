@@ -1,57 +1,80 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000130516552831
 0 @I6000000130516552831@ INDI
 1 NAME Anna Dorotea Wallmark
 1 SEX F
 1 RFN geni:6000000130516552831
+1 SOUR Geni profile geni:6000000130516552831
 0 @I6000000020492202008@ INDI
 1 NAME Markus Sundström
 1 SEX M
 1 RFN geni:6000000020492202008
+1 SOUR Geni profile geni:6000000130516552831
+1 NOTE card dates: born 1740-uu-uu, died 1828-uu-uu
 0 @I6000000020492585817@ INDI
 1 NAME Elsa Dorothea Hedström
 1 SEX F
 1 RFN geni:6000000020492585817
+1 SOUR Geni profile geni:6000000130516552831
+1 NOTE card dates: born 1735-07-06, died 1773-uu-uu
 0 @I6000000130515642875@ INDI
 1 NAME Gustaf Wallmark
 1 SEX M
 1 RFN geni:6000000130515642875
+1 SOUR Geni profile geni:6000000130516552831
+1 NOTE card dates: born 1766-uu-uu, died 1846-uu-uu
 0 @I6000000130515775874@ INDI
 1 NAME Aurora Gustava Edelstam
 1 SEX F
 1 RFN geni:6000000130515775874
+1 SOUR Geni profile geni:6000000130516552831
+1 NOTE card dates: born 1807-10-29, died 1890-07-13
 0 @I6000000003964332302@ INDI
 1 NAME Birgitta Catharina Sundström
 1 SEX F
 1 RFN geni:6000000003964332302
+1 SOUR Geni profile geni:6000000130516552831
+1 NOTE half sister of geni:6000000130516552831, as the page says
+1 NOTE card dates: born 1780-12-25, died 1871-uu-uu
 0 @I6000000079001929192@ INDI
 1 NAME Catharina Elisabetha Hallin
+1 SEX F
 1 RFN geni:6000000079001929192
+1 SOUR Geni profile geni:6000000130516552831
+1 NOTE half sister of geni:6000000130516552831, as the page says
+1 NOTE card dates: born 1759-12-07, died ?
 0 @I6000000218572350822@ INDI
 1 NAME Maria Elisabeth Sundström
 1 SEX F
 1 RFN geni:6000000218572350822
+1 SOUR Geni profile geni:6000000130516552831
+1 NOTE stepmother of geni:6000000130516552831, as the page says
+1 NOTE card dates: born 1758-uu-uu, died ?
 0 @I6000000020492202001@ INDI
 1 NAME Olof Hallin
 1 SEX M
 1 RFN geni:6000000020492202001
+1 SOUR Geni profile geni:6000000130516552831
+1 NOTE stepfather of geni:6000000130516552831, as the page says
+1 NOTE card dates: born 1723-uu-uu, died 1763-12-24
 0 @F9990077697441767427@ FAM
 1 HUSB @I6000000020492202008@
 1 WIFE @I6000000020492585817@
 1 CHIL @I6000000130516552831@
-0 @F9990033531632093364@ FAM
-1 WIFE @I6000000130516552831@
-1 CHIL @I6000000130515775874@
-0 @F9990107993799472781@ FAM
-1 HUSB @I6000000130515642875@
-1 WIFE @I6000000130516552831@
 0 @F9990210785505458992@ FAM
 1 HUSB @I6000000020492202008@
 1 WIFE @I6000000218572350822@
 0 @F9990251842937971582@ FAM
 1 HUSB @I6000000020492202001@
 1 WIFE @I6000000020492585817@
+0 @F9990033531632093364@ FAM
+1 WIFE @I6000000130516552831@
+1 CHIL @I6000000130515775874@
+0 @F9990107993799472781@ FAM
+1 HUSB @I6000000130515642875@
+1 WIFE @I6000000130516552831@
+1 MARR
 0 TRLR

@@ -1,46 +1,60 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000083768071842
 0 @I6000000083768071842@ INDI
 1 NAME Märta Helena Lund
 1 SEX F
 1 RFN geni:6000000083768071842
+1 SOUR Geni profile geni:6000000083768071842
 0 @I6000000073058052051@ INDI
 1 NAME Salmon Lund
 1 SEX M
 1 RFN geni:6000000073058052051
+1 SOUR Geni profile geni:6000000083768071842
+1 NOTE card dates: born 1807-12-06, died 1892-05-06
 0 @I6000000073058498001@ INDI
 1 NAME Lena Helena Nilsdotter
 1 SEX F
 1 RFN geni:6000000073058498001
+1 SOUR Geni profile geni:6000000083768071842
+1 NOTE card dates: born 1816-06-23, died 1891-05-14
 0 @I6000000083766844528@ INDI
 1 NAME Jonas Petter Wiklund
 1 SEX M
 1 RFN geni:6000000083766844528
+1 SOUR Geni profile geni:6000000083768071842
+1 NOTE card dates: born 1836-04-18, died ?
 0 @I6000000083767537112@ INDI
 1 NAME Salomon Petter Wiklund
 1 SEX M
 1 RFN geni:6000000083767537112
+1 SOUR Geni profile geni:6000000083768071842
+1 NOTE card dates: born 1864-12-07, died 1928-07-20
 0 @I6000000073057747827@ INDI
 1 NAME Nils Erik Edström
 1 SEX M
 1 RFN geni:6000000073057747827
+1 SOUR Geni profile geni:6000000083768071842
+1 NOTE card dates: born 1838-08-07, died 1874-11-27
 0 @I285844046140002020@ INDI
 1 NAME Ingeborg Johanna Lund
 1 SEX F
 1 RFN geni:285844046140002020
+1 SOUR Geni profile geni:6000000083768071842
+1 NOTE card dates: born 1836-10-26, died ?
 0 @F9990162902634407500@ FAM
 1 HUSB @I6000000073058052051@
 1 WIFE @I6000000073058498001@
 1 CHIL @I6000000083768071842@
-1 CHIL @I285844046140002020@
 1 CHIL @I6000000073057747827@
+1 CHIL @I285844046140002020@
 0 @F9990082814318008669@ FAM
 1 WIFE @I6000000083768071842@
 1 CHIL @I6000000083767537112@
 0 @F9990259922155591383@ FAM
 1 HUSB @I6000000083766844528@
 1 WIFE @I6000000083768071842@
+1 MARR
 0 TRLR

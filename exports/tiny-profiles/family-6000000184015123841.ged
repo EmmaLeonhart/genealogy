@@ -1,26 +1,40 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000184015123841
 0 @I6000000184015123841@ INDI
 1 NAME Pope Victor III
 1 SEX M
 1 RFN geni:6000000184015123841
+1 SOUR Geni profile geni:6000000184015123841
 0 @I6000000015432056098@ INDI
 1 NAME Landulf V, prince of Benevento
 1 SEX M
 1 RFN geni:6000000015432056098
+1 SOUR Geni profile geni:6000000184015123841
+1 NOTE card dates: born ?, died 1034-09-uu
 0 @I6000000091560748843@ INDI
 1 NAME Pandolfo III, principe di Benevento
+1 SEX M
 1 RFN geni:6000000091560748843
+1 SOUR Geni profile geni:6000000184015123841
+1 NOTE half brother of geni:6000000184015123841, as the page says
+1 NOTE card dates: born ?, died 1060-uu-uu
 0 @I6000000202907849821@ INDI
 1 NAME Atenuf
+1 SEX M
 1 RFN geni:6000000202907849821
+1 SOUR Geni profile geni:6000000184015123841
+1 NOTE half brother of geni:6000000184015123841, as the page says
+1 NOTE card dates: born ?, died 1041-uu-uu
 0 @I6000000091636076903@ INDI
 1 NAME Carda di Amalfi
 1 SEX F
 1 RFN geni:6000000091636076903
+1 SOUR Geni profile geni:6000000184015123841
+1 NOTE stepmother of geni:6000000184015123841, as the page says
+1 NOTE card dates: born 984-uu-uu, died 1007-uu-uu
 0 @F9990031152957381075@ FAM
 1 HUSB @I6000000015432056098@
 1 CHIL @I6000000184015123841@

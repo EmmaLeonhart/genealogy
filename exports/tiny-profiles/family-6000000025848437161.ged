@@ -1,51 +1,69 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000025848437161
 0 @I6000000025848437161@ INDI
 1 NAME Prof. Richard MacGillivray Dawkins, FBA
 1 SEX M
 1 RFN geni:6000000025848437161
+1 SOUR Geni profile geni:6000000025848437161
 0 @I6000000030585296029@ INDI
 1 NAME Rear-Admiral Richard Dawkins
 1 SEX M
 1 RFN geni:6000000030585296029
+1 SOUR Geni profile geni:6000000025848437161
+1 NOTE card dates: born 1828-10-03, died 1896-03-20
 0 @I6000000019272798358@ INDI
 1 NAME Mary Louisa Dawkins
 1 SEX F
 1 RFN geni:6000000019272798358
+1 SOUR Geni profile geni:6000000025848437161
+1 NOTE card dates: born 1840-11-03, died 1897-01-12
 0 @I6000000030583780121@ INDI
 1 NAME Annie Theodora Dawkins
 1 SEX F
 1 RFN geni:6000000030583780121
+1 SOUR Geni profile geni:6000000025848437161
+1 NOTE card dates: born 1873-03-01, died 1933-05-15
 0 @I6000000014952844787@ INDI
 1 NAME EDITH LOUISA Dawkins
 1 SEX F
 1 RFN geni:6000000014952844787
+1 SOUR Geni profile geni:6000000025848437161
+1 NOTE card dates: born 1878-05-07, died 1944-03-14
 0 @I6000000025828409051@ INDI
 1 NAME Mary Katherine Mazzarrini
 1 SEX F
 1 RFN geni:6000000025828409051
+1 SOUR Geni profile geni:6000000025848437161
+1 NOTE card dates: born 1874-11-08, died 1971-08-03
 0 @I6000000030584032180@ INDI
 1 NAME Frank Dawkins
 1 SEX M
 1 RFN geni:6000000030584032180
+1 SOUR Geni profile geni:6000000025848437161
+1 NOTE card dates: born 1876-06-09, died 1877-01-25
 0 @I6000000030584743934@ INDI
 1 NAME John McGillivray Dawkins
 1 SEX M
 1 RFN geni:6000000030584743934
+1 SOUR Geni profile geni:6000000025848437161
+1 NOTE card dates: born 1887-04-29, died 1965-09-27
 0 @I6000000074137937823@ INDI
 1 NAME Richard Bell Davies
 1 SEX M
 1 RFN geni:6000000074137937823
+1 SOUR Geni profile geni:6000000025848437161
+1 NOTE stepfather of geni:6000000025848437161, as the page says
+1 NOTE card dates: born 1835-11-22, died 1866-05-19
 0 @F9990256146360279316@ FAM
 1 HUSB @I6000000030585296029@
 1 WIFE @I6000000019272798358@
 1 CHIL @I6000000025848437161@
+1 CHIL @I6000000030583780121@
 1 CHIL @I6000000014952844787@
 1 CHIL @I6000000025828409051@
-1 CHIL @I6000000030583780121@
 1 CHIL @I6000000030584032180@
 1 CHIL @I6000000030584743934@
 0 @F9990234411199747061@ FAM

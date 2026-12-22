@@ -1,68 +1,101 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000112539909876
 0 @I6000000112539909876@ INDI
 1 NAME Anna Henriette Holling
 1 SEX F
 1 RFN geni:6000000112539909876
+1 SOUR Geni profile geni:6000000112539909876
 0 @I6000000112540003845@ INDI
 1 NAME Marcus Holling
 1 SEX M
 1 RFN geni:6000000112540003845
+1 SOUR Geni profile geni:6000000112539909876
+1 NOTE card dates: born 1828-07-20, died ?
 0 @I6000000112539932868@ INDI
 1 NAME Emely Saunders
 1 SEX F
 1 RFN geni:6000000112539932868
+1 SOUR Geni profile geni:6000000112539909876
+1 NOTE card dates: born ?, died 1924-01-20
 0 @I6000000112540114821@ INDI
 1 NAME <private> Paape
 1 RFN geni:6000000112540114821
+1 SOUR Geni profile geni:6000000112539909876
+1 NOTE card dates: born 1872-05-09, died ?
 0 @I6000000112540048870@ INDI
 1 NAME <private> Grzenia (Paape)
 1 RFN geni:6000000112540048870
+1 SOUR Geni profile geni:6000000112539909876
+1 NOTE card dates: born 1902-04-01, died ?
 0 @I6000000006964093867@ INDI
 1 NAME Daniel Webster Jones
 1 SEX M
 1 RFN geni:6000000006964093867
+1 SOUR Geni profile geni:6000000112539909876
+1 NOTE stepfather of geni:6000000112539909876, as the page says
+1 NOTE card dates: born 1830-08-26, died 1915-04-20
 0 @I6000000006963890799@ INDI
 1 NAME Daniel Philemon Jones
 1 SEX M
 1 RFN geni:6000000006963890799
+1 SOUR Geni profile geni:6000000112539909876
+1 NOTE stepbrother of geni:6000000112539909876, as the page says
+1 NOTE card dates: born 1856-04-01, died 1935-07-06
 0 @I6000000109140378920@ INDI
 1 NAME Edwin William Jones
 1 SEX M
 1 RFN geni:6000000109140378920
+1 SOUR Geni profile geni:6000000112539909876
+1 NOTE stepbrother of geni:6000000112539909876, as the page says
+1 NOTE card dates: born 1860-04-25, died 1922-09-16
 0 @I6000000006963984281@ INDI
 1 NAME Eleanor Ann Jones
 1 SEX F
 1 RFN geni:6000000006963984281
+1 SOUR Geni profile geni:6000000112539909876
+1 NOTE stepsister of geni:6000000112539909876, as the page says
+1 NOTE card dates: born 1863-09-26, died 1912-04-23
 0 @I6000000047279925960@ INDI
 1 NAME Wesley Lamoni Jones
 1 SEX M
 1 RFN geni:6000000047279925960
+1 SOUR Geni profile geni:6000000112539909876
+1 NOTE stepbrother of geni:6000000112539909876, as the page says
+1 NOTE card dates: born 1865-08-26, died 1909-08-29
 0 @I6000000006964029421@ INDI
 1 NAME Vina M. Wray (Jones)
 1 SEX F
 1 RFN geni:6000000006964029421
+1 SOUR Geni profile geni:6000000112539909876
+1 NOTE stepsister of geni:6000000112539909876, as the page says
+1 NOTE card dates: born 1870-01-24, died 1938-04-28
 0 @I6000000006963880288@ INDI
 1 NAME Mary Emily Jones
 1 SEX F
 1 RFN geni:6000000006963880288
+1 SOUR Geni profile geni:6000000112539909876
+1 NOTE stepsister of geni:6000000112539909876, as the page says
+1 NOTE card dates: born 1853-11-16, died 1919-08-10
 0 @I6000000108337900823@ INDI
 1 NAME <private> Jones
 1 RFN geni:6000000108337900823
+1 SOUR Geni profile geni:6000000112539909876
+1 NOTE step-sibling of geni:6000000112539909876, as the page says
 0 @F9990132546922129252@ FAM
 1 HUSB @I6000000112540003845@
 1 WIFE @I6000000112539932868@
 1 CHIL @I6000000112539909876@
+0 @F9990071744596135256@ FAM
+1 HUSB @I6000000006964093867@
+1 WIFE @I6000000112539932868@
 0 @F9990254943568209660@ FAM
 1 WIFE @I6000000112539909876@
 1 CHIL @I6000000112540048870@
 0 @F9990233643661668864@ FAM
 1 HUSB @I6000000112540114821@
 1 WIFE @I6000000112539909876@
-0 @F9990071744596135256@ FAM
-1 HUSB @I6000000006964093867@
-1 WIFE @I6000000112539932868@
+1 MARR
 0 TRLR

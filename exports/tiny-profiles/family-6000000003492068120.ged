@@ -1,69 +1,94 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000003492068120
 0 @I6000000003492068120@ INDI
 1 NAME Elisabet Samuelsdatter Thrane
 1 SEX F
 1 RFN geni:6000000003492068120
+1 SOUR Geni profile geni:6000000003492068120
 0 @I6000000003492064827@ INDI
 1 NAME Samuel Poulsen Thrane
 1 SEX M
 1 RFN geni:6000000003492064827
+1 SOUR Geni profile geni:6000000003492068120
+1 NOTE card dates: born 1617-uu-uu, died 1677-uu-uu
 0 @I6000000003492068095@ INDI
 1 NAME Bente Hiort
 1 SEX F
 1 RFN geni:6000000003492068095
+1 SOUR Geni profile geni:6000000003492068120
+1 NOTE card dates: born 1621-uu-uu, died 1691-uu-uu
 0 @I6000000003492068953@ INDI
 1 NAME Gjord Andersen
 1 SEX M
 1 RFN geni:6000000003492068953
+1 SOUR Geni profile geni:6000000003492068120
+1 NOTE card dates: born 1651-03-05, died 1720-04-19
 0 @I6000000001504816842@ INDI
 1 NAME Benedikte Dorothea von Scheel
 1 SEX F
 1 RFN geni:6000000001504816842
+1 SOUR Geni profile geni:6000000003492068120
+1 NOTE card dates: born 1684-10-28, died 1752-12-22
 0 @I6000000011296224619@ INDI
 1 NAME Dorotea Gjordsdatter
 1 SEX F
 1 RFN geni:6000000011296224619
+1 SOUR Geni profile geni:6000000003492068120
+1 NOTE card dates: born 1686-uu-uu, died 1742-uu-uu
 0 @I6000000003492068105@ INDI
 1 NAME Povl Samuelson Thrane
 1 SEX M
 1 RFN geni:6000000003492068105
+1 SOUR Geni profile geni:6000000003492068120
+1 NOTE card dates: born 1645-uu-uu, died ?
 0 @I6000000003492068110@ INDI
 1 NAME Niels Samuelson Thrane
 1 SEX M
 1 RFN geni:6000000003492068110
+1 SOUR Geni profile geni:6000000003492068120
+1 NOTE card dates: born 1647-uu-uu, died ?
 0 @I6000000003492068115@ INDI
 1 NAME Claus Samuelsen Samuelson
 1 SEX M
 1 RFN geni:6000000003492068115
+1 SOUR Geni profile geni:6000000003492068120
+1 NOTE card dates: born 1649-uu-uu, died ?
 0 @I6000000003492068125@ INDI
 1 NAME Anna Catharina Samuelsdatter
 1 SEX F
 1 RFN geni:6000000003492068125
+1 SOUR Geni profile geni:6000000003492068120
+1 NOTE card dates: born 1652-uu-uu, died 1712-uu-uu
 0 @I6000000003492068130@ INDI
 1 NAME Eline Samuelsdatter Samuelsdtr.
 1 SEX F
 1 RFN geni:6000000003492068130
+1 SOUR Geni profile geni:6000000003492068120
+1 NOTE card dates: born 1654-uu-uu, died 1722-uu-uu
 0 @I6000000003492068135@ INDI
 1 NAME Boel Maren Samuelsdtr.
 1 SEX F
 1 RFN geni:6000000003492068135
+1 SOUR Geni profile geni:6000000003492068120
+1 NOTE card dates: born 1655-uu-uu, died 1689-uu-uu
 0 @I6000000003492068140@ INDI
 1 NAME Holger Samuelsen Thrane
 1 SEX M
 1 RFN geni:6000000003492068140
+1 SOUR Geni profile geni:6000000003492068120
+1 NOTE card dates: born 1656-uu-uu, died 1709-uu-uu
 0 @I6000000003492068100@ INDI
 1 NAME Hannibal Samuelsen Samuelson
 1 SEX M
 1 RFN geni:6000000003492068100
+1 SOUR Geni profile geni:6000000003492068120
 0 @F9990119596281198330@ FAM
 1 HUSB @I6000000003492064827@
 1 WIFE @I6000000003492068095@
 1 CHIL @I6000000003492068120@
-1 CHIL @I6000000003492068100@
 1 CHIL @I6000000003492068105@
 1 CHIL @I6000000003492068110@
 1 CHIL @I6000000003492068115@
@@ -71,6 +96,7 @@
 1 CHIL @I6000000003492068130@
 1 CHIL @I6000000003492068135@
 1 CHIL @I6000000003492068140@
+1 CHIL @I6000000003492068100@
 0 @F9990249576278144524@ FAM
 1 WIFE @I6000000003492068120@
 1 CHIL @I6000000001504816842@
@@ -78,4 +104,5 @@
 0 @F9990251092916377995@ FAM
 1 HUSB @I6000000003492068953@
 1 WIFE @I6000000003492068120@
+1 MARR
 0 TRLR

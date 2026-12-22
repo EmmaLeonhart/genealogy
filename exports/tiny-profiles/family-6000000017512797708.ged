@@ -1,36 +1,49 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000017512797708
 0 @I6000000017512797708@ INDI
 1 NAME Ingrid Katarina Edberg
 1 SEX F
 1 RFN geni:6000000017512797708
+1 SOUR Geni profile geni:6000000017512797708
 0 @I6000000024583871129@ INDI
 1 NAME Erik Johan Karlsson
 1 SEX M
 1 RFN geni:6000000024583871129
+1 SOUR Geni profile geni:6000000017512797708
+1 NOTE card dates: born 1833-04-08, died 1915-04-16
 0 @I6000000017512682319@ INDI
 1 NAME Kristina Jönsdotter
 1 SEX F
 1 RFN geni:6000000017512682319
+1 SOUR Geni profile geni:6000000017512797708
+1 NOTE card dates: born 1836-06-18, died 1908-12-05
 0 @I6000000002076958254@ INDI
 1 NAME Olof Edberg
 1 SEX M
 1 RFN geni:6000000002076958254
+1 SOUR Geni profile geni:6000000017512797708
+1 NOTE card dates: born 1868-03-31, died 1956-05-08
 0 @I6000000017512648427@ INDI
 1 NAME Agnes Serida Brodin
 1 SEX F
 1 RFN geni:6000000017512648427
+1 SOUR Geni profile geni:6000000017512797708
+1 NOTE card dates: born 1901-02-11, died 1986-11-01
 0 @I6000000124344267898@ INDI
 1 NAME Karl Gunnar Edberg
 1 SEX M
 1 RFN geni:6000000124344267898
+1 SOUR Geni profile geni:6000000017512797708
+1 NOTE card dates: born 1905-06-21, died 1906-05-10
 0 @I6000000124344268034@ INDI
 1 NAME Kristina Albertina Edberg
 1 SEX F
 1 RFN geni:6000000124344268034
+1 SOUR Geni profile geni:6000000017512797708
+1 NOTE card dates: born 1896-08-29, died 1941-09-19
 0 @F9990113496655436748@ FAM
 1 HUSB @I6000000024583871129@
 1 WIFE @I6000000017512682319@
@@ -43,4 +56,5 @@
 0 @F9990166764824668146@ FAM
 1 HUSB @I6000000002076958254@
 1 WIFE @I6000000017512797708@
+1 MARR
 0 TRLR

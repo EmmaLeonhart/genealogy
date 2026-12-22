@@ -1,28 +1,37 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000091812725828
 0 @I6000000091812725828@ INDI
 1 NAME Johann Vollrath Christian Heinrich Bünger
 1 SEX M
 1 RFN geni:6000000091812725828
+1 SOUR Geni profile geni:6000000091812725828
 0 @I6000000091812725834@ INDI
 1 NAME Friedrich Julius BÜNGER
 1 SEX M
 1 RFN geni:6000000091812725834
+1 SOUR Geni profile geni:6000000091812725828
+1 NOTE card dates: born 1719-uu-uu, died 1795-uu-uu
 0 @I6000000091812725840@ INDI
 1 NAME Wilhelmina Friederica Catherina BRESUN
 1 SEX F
 1 RFN geni:6000000091812725840
+1 SOUR Geni profile geni:6000000091812725828
+1 NOTE card dates: born 1753-uu-uu, died 1809-uu-uu
 0 @I6000000091812725822@ INDI
 1 NAME Catherine Dorothea Christina "Maria" Peters
 1 SEX F
 1 RFN geni:6000000091812725822
+1 SOUR Geni profile geni:6000000091812725828
+1 NOTE card dates: born 1786-06-27, died 1857-11-16
 0 @I6000000091812217418@ INDI
 1 NAME Friederich Carl Wilhelm Georg Bünger
 1 SEX M
 1 RFN geni:6000000091812217418
+1 SOUR Geni profile geni:6000000091812725828
+1 NOTE card dates: born 1795-05-08, died 1866-08-04
 0 @F9990074398836602970@ FAM
 1 HUSB @I6000000091812725834@
 1 WIFE @I6000000091812725840@
@@ -33,4 +42,5 @@
 0 @F9990040558060128609@ FAM
 1 HUSB @I6000000091812725828@
 1 WIFE @I6000000091812725822@
+1 MARR
 0 TRLR

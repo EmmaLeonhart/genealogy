@@ -1,31 +1,40 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000096399963028
 0 @I6000000096399963028@ INDI
 1 NAME Sigvald Johan Flåto
 1 SEX M
 1 RFN geni:6000000096399963028
+1 SOUR Geni profile geni:6000000096399963028
 0 @I6000000096401503822@ INDI
 1 NAME Severin Johnsen Flåto
 1 SEX M
 1 RFN geni:6000000096401503822
+1 SOUR Geni profile geni:6000000096399963028
+1 NOTE card dates: born 1863-09-24, died 1933-10-08
 0 @I6000000096400842905@ INDI
 1 NAME Kristine Tørresdatter Flåto
 1 SEX F
 1 RFN geni:6000000096400842905
+1 SOUR Geni profile geni:6000000096399963028
+1 NOTE card dates: born 1864-09-24, died 1958-11-08
 0 @I6000000096398991038@ INDI
 1 NAME Elfi Flåto
 1 SEX F
 1 RFN geni:6000000096398991038
+1 SOUR Geni profile geni:6000000096399963028
+1 NOTE card dates: born 1901-07-20, died 1981-10-24
 0 @I6000000201974102844@ INDI
 1 NAME <private> Flåto
 1 RFN geni:6000000201974102844
+1 SOUR Geni profile geni:6000000096399963028
 0 @I6000000201974227825@ INDI
 1 NAME Kristin Elfi Flåto
 1 SEX F
 1 RFN geni:6000000201974227825
+1 SOUR Geni profile geni:6000000096399963028
 0 @F9990270224471963123@ FAM
 1 HUSB @I6000000096401503822@
 1 WIFE @I6000000096400842905@
@@ -37,4 +46,5 @@
 0 @F9990203896537057452@ FAM
 1 HUSB @I6000000096399963028@
 1 WIFE @I6000000096398991038@
+1 MARR
 0 TRLR

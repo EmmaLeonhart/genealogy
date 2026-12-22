@@ -1,32 +1,40 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000014300629210
 0 @I6000000014300629210@ INDI
 1 NAME Dennis Ritchie
 1 SEX M
 1 RFN geni:6000000014300629210
+1 SOUR Geni profile geni:6000000014300629210
 0 @I6000000014300507790@ INDI
 1 NAME Alistair English Ritchie
 1 SEX M
 1 RFN geni:6000000014300507790
+1 SOUR Geni profile geni:6000000014300629210
+1 NOTE card dates: born 1914-02-28, died 1996-04-10
 0 @I6000000014300507795@ INDI
 1 NAME Jean C. Ritchie
 1 SEX F
 1 RFN geni:6000000014300507795
+1 SOUR Geni profile geni:6000000014300629210
+1 NOTE card dates: born 1915-04-27, died 1988-07-29
 0 @I6000000014300507799@ INDI
 1 NAME Bill Ritchie
 1 SEX M
 1 RFN geni:6000000014300507799
+1 SOUR Geni profile geni:6000000014300629210
 0 @I6000000014300641237@ INDI
 1 NAME John Ritchie
 1 SEX M
 1 RFN geni:6000000014300641237
+1 SOUR Geni profile geni:6000000014300629210
 0 @I6000000014300641241@ INDI
 1 NAME Lynn Ritchie
 1 SEX F
 1 RFN geni:6000000014300641241
+1 SOUR Geni profile geni:6000000014300629210
 0 @F9990163822932175506@ FAM
 1 HUSB @I6000000014300507790@
 1 WIFE @I6000000014300507795@

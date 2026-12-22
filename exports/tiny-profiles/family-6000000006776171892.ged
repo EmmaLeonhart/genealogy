@@ -1,60 +1,85 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000006776171892
 0 @I6000000006776171892@ INDI
 1 NAME Alv Olson Særheim
 1 SEX M
 1 RFN geni:6000000006776171892
+1 SOUR Geni profile geni:6000000006776171892
 0 @I6000000006776187362@ INDI
 1 NAME Ola Jakobson Vestre Barstad
 1 SEX M
 1 RFN geni:6000000006776187362
+1 SOUR Geni profile geni:6000000006776171892
+1 NOTE card dates: born 1658-uu-uu, died 1696-uu-uu
 0 @I6000000006776187370@ INDI
 1 NAME Inger Larsdatter Østre Barstad
 1 SEX F
 1 RFN geni:6000000006776187370
+1 SOUR Geni profile geni:6000000006776171892
+1 NOTE card dates: born 1660-uu-uu, died 1701-uu-uu
 0 @I6000000006776171900@ INDI
 1 NAME Steinvor Sivertsdatter Gjedrem
 1 SEX F
 1 RFN geni:6000000006776171900
+1 SOUR Geni profile geni:6000000006776171892
+1 NOTE card dates: born 1685-uu-uu, died 1732-uu-uu
 0 @I6000000005609547691@ INDI
 1 NAME Ola Alvson Særheim
 1 SEX M
 1 RFN geni:6000000005609547691
+1 SOUR Geni profile geni:6000000006776171892
+1 NOTE card dates: born 1718-uu-uu, died 1783-uu-uu
 0 @I6000000006776171341@ INDI
 1 NAME Joren Alvsdatter Særheim
 1 SEX F
 1 RFN geni:6000000006776171341
+1 SOUR Geni profile geni:6000000006776171892
+1 NOTE card dates: born 1720-uu-uu, died 1816-05-10
 0 @I6000000150597764914@ INDI
 1 NAME Inger Alvsdatter
 1 SEX F
 1 RFN geni:6000000150597764914
+1 SOUR Geni profile geni:6000000006776171892
+1 NOTE card dates: born 1724-uu-uu, died 1746-uu-uu
 0 @I6000000014544956034@ INDI
 1 NAME Ingeborg Alvsdatter Grude
 1 SEX F
 1 RFN geni:6000000014544956034
+1 SOUR Geni profile geni:6000000006776171892
+1 NOTE card dates: born 1727-uu-uu, died 1761-uu-uu
 0 @I6000000150597764932@ INDI
 1 NAME Peder Alvsen Tjøtta
 1 SEX M
 1 RFN geni:6000000150597764932
+1 SOUR Geni profile geni:6000000006776171892
+1 NOTE card dates: born 1731-uu-uu, died 1816-07-14
 0 @I6000000150597764943@ INDI
 1 NAME Kirsten Alvsdatter Særheim
 1 SEX F
 1 RFN geni:6000000150597764943
+1 SOUR Geni profile geni:6000000006776171892
+1 NOTE card dates: born 1732-uu-uu, died 1816-05-10
 0 @I6000000150597764897@ INDI
 1 NAME Anna Rasmusdatter
 1 SEX F
 1 RFN geni:6000000150597764897
+1 SOUR Geni profile geni:6000000006776171892
+1 NOTE card dates: born 1697-uu-uu, died ?
 0 @I6000000150597764881@ INDI
 1 NAME Borgny Olsen
 1 SEX F
 1 RFN geni:6000000150597764881
+1 SOUR Geni profile geni:6000000006776171892
+1 NOTE card dates: born 1688-uu-uu, died ?
 0 @I6000000150597764889@ INDI
 1 NAME Ingeborg /Olsen
 1 SEX F
 1 RFN geni:6000000150597764889
+1 SOUR Geni profile geni:6000000006776171892
+1 NOTE card dates: born 1696-uu-uu, died ?
 0 @F9990125292454127694@ FAM
 1 HUSB @I6000000006776187362@
 1 WIFE @I6000000006776187370@
@@ -65,12 +90,13 @@
 1 HUSB @I6000000006776171892@
 1 CHIL @I6000000005609547691@
 1 CHIL @I6000000006776171341@
-1 CHIL @I6000000014544956034@
-1 CHIL @I6000000150597764897@
 1 CHIL @I6000000150597764914@
+1 CHIL @I6000000014544956034@
 1 CHIL @I6000000150597764932@
 1 CHIL @I6000000150597764943@
+1 CHIL @I6000000150597764897@
 0 @F9990053601613096799@ FAM
 1 HUSB @I6000000006776171892@
 1 WIFE @I6000000006776171900@
+1 MARR
 0 TRLR

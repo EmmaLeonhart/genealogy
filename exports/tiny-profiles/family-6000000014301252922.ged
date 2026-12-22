@@ -1,40 +1,55 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000014301252922
 0 @I6000000014301252922@ INDI
 1 NAME Eliza Eddelman
 1 SEX F
 1 RFN geni:6000000014301252922
+1 SOUR Geni profile geni:6000000014301252922
 0 @I6000000014301322889@ INDI
 1 NAME George McNutt
 1 SEX M
 1 RFN geni:6000000014301322889
+1 SOUR Geni profile geni:6000000014301252922
+1 NOTE card dates: born 1815-uu-uu, died 1896-uu-uu
 0 @I6000000009288970429@ INDI
 1 NAME Rachel McNutt
 1 SEX F
 1 RFN geni:6000000009288970429
+1 SOUR Geni profile geni:6000000014301252922
+1 NOTE card dates: born 1820-12-06, died 1845-05-27
 0 @I6000000014301252915@ INDI
 1 NAME Pvt. Fielding C. Eddelman
 1 SEX M
 1 RFN geni:6000000014301252915
+1 SOUR Geni profile geni:6000000014301252922
+1 NOTE card dates: born 1831-09-21, died 1917-01-08
 0 @I6000000014300860839@ INDI
 1 NAME Rachel E. McGee
 1 SEX F
 1 RFN geni:6000000014300860839
+1 SOUR Geni profile geni:6000000014301252922
+1 NOTE card dates: born 1880-03-12, died 1933-06-26
 0 @I6000000014302033780@ INDI
 1 NAME Joseph E. Eddelman
 1 SEX M
 1 RFN geni:6000000014302033780
+1 SOUR Geni profile geni:6000000014301252922
+1 NOTE card dates: born 1878-uu-uu, died ?
 0 @I6000000014301322901@ INDI
 1 NAME Samuel McNutt
 1 SEX M
 1 RFN geni:6000000014301322901
+1 SOUR Geni profile geni:6000000014301252922
+1 NOTE card dates: born 1840-uu-uu, died 1860-04-30
 0 @I6000000014301322907@ INDI
 1 NAME Elisabeth McNutt
 1 SEX F
 1 RFN geni:6000000014301322907
+1 SOUR Geni profile geni:6000000014301252922
+1 NOTE card dates: born 1842-07-uu, died 1895-07-28
 0 @F9990167681916883516@ FAM
 1 HUSB @I6000000014301322889@
 1 WIFE @I6000000009288970429@
@@ -48,4 +63,5 @@
 0 @F9990154011935692489@ FAM
 1 HUSB @I6000000014301252915@
 1 WIFE @I6000000014301252922@
+1 MARR
 0 TRLR

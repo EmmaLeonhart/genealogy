@@ -1,36 +1,49 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000016524856961
 0 @I6000000016524856961@ INDI
 1 NAME Pope Clement X
 1 SEX M
 1 RFN geni:6000000016524856961
+1 SOUR Geni profile geni:6000000016524856961
 0 @I6000000016524697799@ INDI
 1 NAME Lorenzo Altieri, Nobile Romano
 1 SEX M
 1 RFN geni:6000000016524697799
+1 SOUR Geni profile geni:6000000016524856961
+1 NOTE card dates: born ?, died 1638-11-01
 0 @I6000000016525074253@ INDI
 1 NAME Vittoria Delfini, Nobile Romana
 1 SEX F
 1 RFN geni:6000000016525074253
+1 SOUR Geni profile geni:6000000016524856961
 0 @I6000000067863244166@ INDI
 1 NAME Giovanni Battista Altieri, cardinale
 1 SEX M
 1 RFN geni:6000000067863244166
+1 SOUR Geni profile geni:6000000016524856961
+1 NOTE card dates: born 1589-06-20, died 1654-11-26
 0 @I6000000174070232096@ INDI
 1 NAME Paolo Mario Altieri, Nobile Romano
 1 SEX M
 1 RFN geni:6000000174070232096
+1 SOUR Geni profile geni:6000000016524856961
 0 @I6000000081526357916@ INDI
 1 NAME Emilio Altieri, Nobile Romano
 1 SEX M
 1 RFN geni:6000000081526357916
+1 SOUR Geni profile geni:6000000016524856961
+1 NOTE half brother of geni:6000000016524856961, as the page says
+1 NOTE card dates: born ?, died 1585-10-02
 0 @I6000000081525834158@ INDI
 1 NAME Ottavia de Torres
 1 SEX F
 1 RFN geni:6000000081525834158
+1 SOUR Geni profile geni:6000000016524856961
+1 NOTE stepmother of geni:6000000016524856961, as the page says
+1 NOTE card dates: born ?, died 1585-10-02
 0 @F9990171550278943964@ FAM
 1 HUSB @I6000000016524697799@
 1 WIFE @I6000000016525074253@

@@ -1,52 +1,69 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000106643828977
 0 @I6000000106643828977@ INDI
 1 NAME Ingvald Enersen
 1 SEX M
 1 RFN geni:6000000106643828977
+1 SOUR Geni profile geni:6000000106643828977
 0 @I6000000013342839910@ INDI
 1 NAME Christian Einarson Enersen
 1 SEX M
 1 RFN geni:6000000013342839910
+1 SOUR Geni profile geni:6000000106643828977
+1 NOTE card dates: born 1827-04-11, died 1876-10-31
 0 @I6000000013343136641@ INDI
 1 NAME Adrianne Olsdotter Enersen
 1 SEX F
 1 RFN geni:6000000013343136641
+1 SOUR Geni profile geni:6000000106643828977
+1 NOTE card dates: born 1827-01-08, died 1899-10-17
 0 @I6000000106645292986@ INDI
 1 NAME Marie Holm
 1 SEX F
 1 RFN geni:6000000106645292986
+1 SOUR Geni profile geni:6000000106643828977
+1 NOTE card dates: born 1853-08-22, died 1879-12-10
 0 @I6000000106645641910@ INDI
 1 NAME Olene "Lina" Aske
 1 SEX F
 1 RFN geni:6000000106645641910
+1 SOUR Geni profile geni:6000000106643828977
+1 NOTE card dates: born 1855-01-13, died 1896-uu-uu
 0 @I6000000013343216318@ INDI
 1 NAME Enock Enersen
 1 SEX M
 1 RFN geni:6000000013343216318
+1 SOUR Geni profile geni:6000000106643828977
+1 NOTE card dates: born 1857-02-02, died 1922-uu-uu
 0 @I6000000106646167821@ INDI
 1 NAME Karoline Arntzen
 1 SEX F
 1 RFN geni:6000000106646167821
+1 SOUR Geni profile geni:6000000106643828977
+1 NOTE card dates: born 1862-03-14, died 1942-10-05
 0 @I6000000106644986002@ INDI
 1 NAME Andrea Enersen
 1 SEX F
 1 RFN geni:6000000106644986002
+1 SOUR Geni profile geni:6000000106643828977
+1 NOTE card dates: born 1864-04-12, died ?
 0 @I6000000118833898900@ INDI
 1 NAME Andrea Enersen
 1 SEX F
 1 RFN geni:6000000118833898900
+1 SOUR Geni profile geni:6000000106643828977
+1 NOTE card dates: born 1867-04-20, died 1935-06-02
 0 @F9990186447980246807@ FAM
 1 HUSB @I6000000013342839910@
 1 WIFE @I6000000013343136641@
 1 CHIL @I6000000106643828977@
-1 CHIL @I6000000013343216318@
-1 CHIL @I6000000106644986002@
 1 CHIL @I6000000106645292986@
 1 CHIL @I6000000106645641910@
+1 CHIL @I6000000013343216318@
 1 CHIL @I6000000106646167821@
+1 CHIL @I6000000106644986002@
 1 CHIL @I6000000118833898900@
 0 TRLR

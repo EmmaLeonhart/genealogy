@@ -1,50 +1,69 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:4776154
 0 @I4776154@ INDI
 1 NAME Pope Gregory V
 1 SEX M
 1 RFN geni:4776154
+1 SOUR Geni profile geni:4776154
 0 @I6000000001210422424@ INDI
 1 NAME Otto I Herzog von Kärnten
 1 SEX M
 1 RFN geni:6000000001210422424
+1 SOUR Geni profile geni:4776154
+1 NOTE card dates: born 948-uu-uu, died 1004-10-04
 0 @I6000000000436429336@ INDI
 1 NAME Judith of Bavaria
 1 SEX F
 1 RFN geni:6000000000436429336
+1 SOUR Geni profile geni:4776154
+1 NOTE card dates: born 952-uu-uu, died 991-uu-uu
 0 @I4776106@ INDI
 1 NAME Henry of Speyer, Count in the Wormsgau
 1 SEX M
 1 RFN geni:4776106
+1 SOUR Geni profile geni:4776154
+1 NOTE card dates: born 969-uu-uu, died 990-09-28
 0 @I6000000002188286868@ INDI
 1 NAME Wilhelm Von Bamburg, Bishop Of Bamberg
 1 SEX M
 1 RFN geni:6000000002188286868
+1 SOUR Geni profile geni:4776154
+1 NOTE card dates: born 974-uu-uu, died 1047-11-07
 0 @I4776176@ INDI
 1 NAME Konrad I, Duke of Carinthia
 1 SEX M
 1 RFN geni:4776176
+1 SOUR Geni profile geni:4776154
+1 NOTE card dates: born 975-uu-uu, died 1011-12-12
 0 @I6000000007293202838@ INDI
 1 NAME Unknown Lorraine
 1 SEX M
 1 RFN geni:6000000007293202838
+1 SOUR Geni profile geni:4776154
 0 @I6000000003949871172@ INDI
 1 NAME Count Meginhard
+1 SEX M
 1 RFN geni:6000000003949871172
+1 SOUR Geni profile geni:4776154
+1 NOTE half brother of geni:4776154, as the page says
+1 NOTE card dates: born 955-uu-uu, died 987-uu-uu
 0 @I6000000003949871179@ INDI
 1 NAME Meginhard I [II] von Gilching, Count
 1 SEX M
 1 RFN geni:6000000003949871179
+1 SOUR Geni profile geni:4776154
+1 NOTE stepfather of geni:4776154, as the page says
+1 NOTE card dates: born 920-uu-uu, died 987-uu-uu
 0 @F9990029738155891784@ FAM
 1 HUSB @I6000000001210422424@
 1 WIFE @I6000000000436429336@
 1 CHIL @I4776154@
 1 CHIL @I4776106@
-1 CHIL @I4776176@
 1 CHIL @I6000000002188286868@
+1 CHIL @I4776176@
 1 CHIL @I6000000007293202838@
 0 @F9990139614134539317@ FAM
 1 HUSB @I6000000003949871179@

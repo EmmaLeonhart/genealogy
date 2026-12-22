@@ -1,37 +1,45 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000010293673038
 0 @I6000000010293673038@ INDI
 1 NAME Pope Gregory XII
 1 SEX M
 1 RFN geni:6000000010293673038
+1 SOUR Geni profile geni:6000000010293673038
 0 @I6000000010293847635@ INDI
 1 NAME Nicolò Correr
 1 SEX M
 1 RFN geni:6000000010293847635
+1 SOUR Geni profile geni:6000000010293673038
 0 @I6000000110216553828@ INDI
 1 NAME Polissena
 1 SEX F
 1 RFN geni:6000000110216553828
+1 SOUR Geni profile geni:6000000010293673038
 0 @I6000000014734402845@ INDI
 1 NAME Francesca Condulmer, "Bariola"
 1 SEX F
 1 RFN geni:6000000014734402845
+1 SOUR Geni profile geni:6000000010293673038
+1 NOTE card dates: born 1350-uu-uu, died ?
 0 @I6000000087728297865@ INDI
 1 NAME Caterina Correr
 1 SEX F
 1 RFN geni:6000000087728297865
+1 SOUR Geni profile geni:6000000010293673038
 0 @I6000000024209975271@ INDI
 1 NAME Filippo Correr
 1 SEX M
 1 RFN geni:6000000024209975271
+1 SOUR Geni profile geni:6000000010293673038
+1 NOTE card dates: born ?, died 1410-uu-uu
 0 @F9990270370941402326@ FAM
 1 HUSB @I6000000010293847635@
 1 WIFE @I6000000110216553828@
 1 CHIL @I6000000010293673038@
 1 CHIL @I6000000014734402845@
-1 CHIL @I6000000024209975271@
 1 CHIL @I6000000087728297865@
+1 CHIL @I6000000024209975271@
 0 TRLR

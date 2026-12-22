@@ -1,62 +1,93 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000000518902212
 0 @I6000000000518902212@ INDI
 1 NAME Arne Beurling
 1 SEX M
 1 RFN geni:6000000000518902212
+1 SOUR Geni profile geni:6000000000518902212
 0 @I6000000036011523332@ INDI
 1 NAME Gustaf Werner Conrad Beurling
 1 SEX M
 1 RFN geni:6000000036011523332
+1 SOUR Geni profile geni:6000000000518902212
+1 NOTE card dates: born 1872-09-18, died 1959-02-19
 0 @I6000000007494074790@ INDI
 1 NAME Eva Elsa Elisabeth Raab
 1 SEX F
 1 RFN geni:6000000007494074790
+1 SOUR Geni profile geni:6000000000518902212
+1 NOTE card dates: born 1878-05-15, died 1957-03-12
 0 @I6000000036011634291@ INDI
 1 NAME Karin Viola Beurling
 1 SEX F
 1 RFN geni:6000000036011634291
+1 SOUR Geni profile geni:6000000000518902212
+1 NOTE card dates: born 1920-03-11, died 2006-10-12
 0 @I6000000036012099913@ INDI
 1 NAME Britta Lisa Sofia Avréus
 1 SEX F
 1 RFN geni:6000000036012099913
+1 SOUR Geni profile geni:6000000000518902212
+1 NOTE card dates: born 1907-11-03, died 1971-07-25
 0 @I6000000124953610977@ INDI
 1 NAME Pehr Beurling
 1 SEX M
 1 RFN geni:6000000124953610977
+1 SOUR Geni profile geni:6000000000518902212
+1 NOTE card dates: born 1936-12-11, died 1962-04-26
 0 @I6000000124953736936@ INDI
 1 NAME Jane Christina Harbury
 1 SEX F
 1 RFN geni:6000000124953736936
+1 SOUR Geni profile geni:6000000000518902212
+1 NOTE card dates: born 1938-03-15, died 1992-07-16
 0 @I6000000036012302028@ INDI
 1 NAME Åke Gustaf Beurling
 1 SEX M
 1 RFN geni:6000000036012302028
+1 SOUR Geni profile geni:6000000000518902212
+1 NOTE card dates: born 1902-05-16, died 1985-09-07
 0 @I6000000036012019490@ INDI
 1 NAME Per Henric Konrad Beurling
 1 SEX M
 1 RFN geni:6000000036012019490
+1 SOUR Geni profile geni:6000000000518902212
 0 @I6000000007095056232@ INDI
 1 NAME <private> De Rueda (Beurling)
 1 RFN geni:6000000007095056232
+1 SOUR Geni profile geni:6000000000518902212
+1 NOTE half sibling of geni:6000000000518902212, as the page says
+1 NOTE card dates: born 1910-07-27, died ?
 0 @I6000000007094292147@ INDI
 1 NAME Anna Maria Carlström
+1 SEX F
 1 RFN geni:6000000007094292147
+1 SOUR Geni profile geni:6000000000518902212
+1 NOTE father's ex-wife of geni:6000000000518902212, as the page says
+1 NOTE card dates: born 1873-07-16, died 1951-05-18
 0 @I6000000007094925436@ INDI
 1 NAME Ragnar Carlström
+1 SEX M
 1 RFN geni:6000000007094925436
+1 SOUR Geni profile geni:6000000000518902212
+1 NOTE father's ex-wife's son of geni:6000000000518902212, as the page says
+1 NOTE card dates: born 1892-07-22, died 1962-02-06
 0 @I6000000007095007247@ INDI
 1 NAME Wilhelm Carlström
+1 SEX M
 1 RFN geni:6000000007095007247
+1 SOUR Geni profile geni:6000000000518902212
+1 NOTE father's ex-wife's son of geni:6000000000518902212, as the page says
+1 NOTE card dates: born 1893-uu-uu, died 1912-uu-uu
 0 @F9990141587866189294@ FAM
 1 HUSB @I6000000036011523332@
 1 WIFE @I6000000007494074790@
 1 CHIL @I6000000000518902212@
-1 CHIL @I6000000036012019490@
 1 CHIL @I6000000036012302028@
+1 CHIL @I6000000036012019490@
 0 @F9990212609386949958@ FAM
 1 HUSB @I6000000000518902212@
 1 CHIL @I6000000124953610977@
@@ -64,7 +95,10 @@
 0 @F9990216254056631991@ FAM
 1 HUSB @I6000000000518902212@
 1 WIFE @I6000000036011634291@
+1 MARR
 0 @F9990216875150094791@ FAM
 1 HUSB @I6000000000518902212@
 1 WIFE @I6000000036012099913@
+1 MARR
+1 DIV
 0 TRLR

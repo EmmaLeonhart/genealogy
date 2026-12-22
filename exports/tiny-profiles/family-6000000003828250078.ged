@@ -1,46 +1,59 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000003828250078
 0 @I6000000003828250078@ INDI
 1 NAME Marie de Moncada
 1 SEX F
 1 RFN geni:6000000003828250078
+1 SOUR Geni profile geni:6000000003828250078
 0 @I6000000003827657797@ INDI
 1 NAME Guillem-Ramon II de Moncada
 1 SEX M
 1 RFN geni:6000000003827657797
+1 SOUR Geni profile geni:6000000003828250078
+1 NOTE card dates: born 1125-uu-uu, died 1180-uu-uu
 0 @I6000000004868825686@ INDI
 1 NAME Marie de Gabarret, Vicomtesse de Béarn
 1 SEX F
 1 RFN geni:6000000004868825686
+1 SOUR Geni profile geni:6000000003828250078
+1 NOTE card dates: born 1145-uu-uu, died 1186-uu-uu
 0 @I6000000003828250084@ INDI
 1 NAME Senebrun I de Goth
 1 SEX M
 1 RFN geni:6000000003828250084
+1 SOUR Geni profile geni:6000000003828250078
+1 NOTE card dates: born 1160-uu-uu, died 1211-uu-uu
 0 @I6000000004868825651@ INDI
 1 NAME Raymond de Goth
 1 SEX M
 1 RFN geni:6000000004868825651
+1 SOUR Geni profile geni:6000000003828250078
+1 NOTE card dates: born 1185-uu-uu, died 1254-uu-uu
 0 @I6000000007159669623@ INDI
 1 NAME Guillem I Ramón de Montcada, vicomte de Béarn
 1 SEX M
 1 RFN geni:6000000007159669623
+1 SOUR Geni profile geni:6000000003828250078
+1 NOTE card dates: born 1173-uu-uu, died 1224-02-26
 0 @I6000000000172348921@ INDI
 1 NAME Gaston VI le Bon de Béarn
 1 SEX M
 1 RFN geni:6000000000172348921
+1 SOUR Geni profile geni:6000000003828250078
 0 @F9990086137542786689@ FAM
 1 HUSB @I6000000003827657797@
 1 WIFE @I6000000004868825686@
 1 CHIL @I6000000003828250078@
-1 CHIL @I6000000000172348921@
 1 CHIL @I6000000007159669623@
+1 CHIL @I6000000000172348921@
 0 @F9990124685192623893@ FAM
 1 WIFE @I6000000003828250078@
 1 CHIL @I6000000004868825651@
 0 @F9990062379169787063@ FAM
 1 HUSB @I6000000003828250084@
 1 WIFE @I6000000003828250078@
+1 MARR
 0 TRLR

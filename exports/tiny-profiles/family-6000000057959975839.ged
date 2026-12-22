@@ -1,45 +1,59 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000057959975839
 0 @I6000000057959975839@ INDI
 1 NAME Ludovico Montini
 1 SEX M
 1 RFN geni:6000000057959975839
+1 SOUR Geni profile geni:6000000057959975839
 0 @I6000000057960053852@ INDI
 1 NAME Giorgio Montini
 1 SEX M
 1 RFN geni:6000000057960053852
+1 SOUR Geni profile geni:6000000057959975839
+1 NOTE card dates: born 1860-06-30, died 1943-01-uu
 0 @I6000000054879413180@ INDI
 1 NAME Giuditta Alghisi
 1 SEX F
 1 RFN geni:6000000054879413180
+1 SOUR Geni profile geni:6000000057959975839
+1 NOTE card dates: born 1874-07-17, died 1943-05-uu
 0 @I6000000140114350029@ INDI
 1 NAME Giuseppina Maria Giovanna Folonari
 1 SEX F
 1 RFN geni:6000000140114350029
+1 SOUR Geni profile geni:6000000057959975839
+1 NOTE card dates: born 1899-01-16, died ?
 0 @I6000000178553155830@ INDI
 1 NAME <private> Montini
 1 RFN geni:6000000178553155830
+1 SOUR Geni profile geni:6000000057959975839
+1 NOTE card dates: born 1925-12-24, died 2005-11-28
 0 @I6000000057959889971@ INDI
 1 NAME Pope Paul VI
 1 SEX M
 1 RFN geni:6000000057959889971
+1 SOUR Geni profile geni:6000000057959975839
+1 NOTE card dates: born 1897-09-26, died 1978-08-06
 0 @I6000000057959838026@ INDI
 1 NAME Francesco Montini
 1 SEX M
 1 RFN geni:6000000057959838026
+1 SOUR Geni profile geni:6000000057959975839
+1 NOTE card dates: born 1900-uu-uu, died 1971-uu-uu
 0 @F9990014438436549686@ FAM
 1 HUSB @I6000000057960053852@
 1 WIFE @I6000000054879413180@
 1 CHIL @I6000000057959975839@
-1 CHIL @I6000000057959838026@
 1 CHIL @I6000000057959889971@
+1 CHIL @I6000000057959838026@
 0 @F9990040450422607476@ FAM
 1 HUSB @I6000000057959975839@
 1 CHIL @I6000000178553155830@
 0 @F9990078426576873184@ FAM
 1 HUSB @I6000000057959975839@
 1 WIFE @I6000000140114350029@
+1 MARR
 0 TRLR

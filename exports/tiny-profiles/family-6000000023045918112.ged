@@ -1,48 +1,67 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000023045918112
 0 @I6000000023045918112@ INDI
 1 NAME José Luis de Saldanha Oliveira e Sousa
 1 SEX M
 1 RFN geni:6000000023045918112
+1 SOUR Geni profile geni:6000000023045918112
 0 @I6000000023046070980@ INDI
 1 NAME João Maria de Saldanha Oliveira e Sousa, 3º conde de Rio Maior
 1 SEX M
 1 RFN geni:6000000023046070980
+1 SOUR Geni profile geni:6000000023045918112
+1 NOTE card dates: born 1811-09-18, died 1872-08-27
 0 @I6000000021331531124@ INDI
 1 NAME Isabel Maria José de Sousa Botelho Mourão e Vasconcelos
 1 SEX F
 1 RFN geni:6000000021331531124
+1 SOUR Geni profile geni:6000000023045918112
+1 NOTE card dates: born 1812-06-12, died ?
 0 @I6000000023046063976@ INDI
 1 NAME Maria Bárbara Tavares de Almeida de Proença
 1 SEX F
 1 RFN geni:6000000023046063976
+1 SOUR Geni profile geni:6000000023045918112
+1 NOTE card dates: born 1851-09-15, died 1889-05-24
 0 @I6000000024144710168@ INDI
 1 NAME João de Saldanha Oliveira e Sousa, 2º marquês de Rio Maior
 1 SEX M
 1 RFN geni:6000000024144710168
+1 SOUR Geni profile geni:6000000023045918112
+1 NOTE card dates: born 1878-10-01, died 1970-06-21
 0 @I6000000024106601099@ INDI
 1 NAME Maria Teresa de Saldanha de Oliveira e Sousa
 1 SEX F
 1 RFN geni:6000000024106601099
+1 SOUR Geni profile geni:6000000023045918112
+1 NOTE card dates: born 1879-12-09, died 1973-02-01
 0 @I6000000024144710178@ INDI
 1 NAME D. José Luis de Saldanha Oliveira e Sousa
 1 SEX M
 1 RFN geni:6000000024144710178
+1 SOUR Geni profile geni:6000000023045918112
+1 NOTE card dates: born 1881-04-28, died 1950-12-09
 0 @I6000000020654664852@ INDI
 1 NAME Maria da Piedade Saldanha Oliveira e Souza
 1 SEX F
 1 RFN geni:6000000020654664852
+1 SOUR Geni profile geni:6000000023045918112
+1 NOTE card dates: born 1877-06-30, died 1940-03-09
 0 @I6000000020241535551@ INDI
 1 NAME António José de Saldanha Oliveira e Sousa, 1.º marquês de Rio Maior
 1 SEX M
 1 RFN geni:6000000020241535551
+1 SOUR Geni profile geni:6000000023045918112
+1 NOTE card dates: born 1836-07-08, died 1891-02-04
 0 @I6000000023046313888@ INDI
 1 NAME Teresa Rosa Fernanda Saldanha Oliveira Sousa
 1 SEX F
 1 RFN geni:6000000023046313888
+1 SOUR Geni profile geni:6000000023045918112
+1 NOTE card dates: born 1837-09-04, died 1916-01-08
 0 @F9990038248307446162@ FAM
 1 HUSB @I6000000023046070980@
 1 WIFE @I6000000021331531124@
@@ -51,11 +70,12 @@
 1 CHIL @I6000000023046313888@
 0 @F9990134950293599846@ FAM
 1 HUSB @I6000000023045918112@
-1 CHIL @I6000000020654664852@
-1 CHIL @I6000000024106601099@
 1 CHIL @I6000000024144710168@
+1 CHIL @I6000000024106601099@
 1 CHIL @I6000000024144710178@
+1 CHIL @I6000000020654664852@
 0 @F9990032783354036373@ FAM
 1 HUSB @I6000000023045918112@
 1 WIFE @I6000000023046063976@
+1 MARR
 0 TRLR

@@ -1,47 +1,62 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000179031212825
 0 @I6000000179031212825@ INDI
 1 NAME Jaakko Alfred Ahokas
 1 SEX M
 1 RFN geni:6000000179031212825
+1 SOUR Geni profile geni:6000000179031212825
 0 @I6000000004878674557@ INDI
 1 NAME Viljo Jaakko Ahokas
 1 SEX M
 1 RFN geni:6000000004878674557
+1 SOUR Geni profile geni:6000000179031212825
+1 NOTE card dates: born 1901-05-13, died 1994-09-05
 0 @I6000000004878680703@ INDI
 1 NAME Laila Ahokas (Liuksiala)
 1 SEX F
 1 RFN geni:6000000004878680703
+1 SOUR Geni profile geni:6000000179031212825
+1 NOTE card dates: born 1903-06-02, died 1988-03-20
 0 @I6000000079231928869@ INDI
 1 NAME Elda Emilia Ada Lucia Ahokas
 1 SEX F
 1 RFN geni:6000000079231928869
+1 SOUR Geni profile geni:6000000179031212825
+1 NOTE card dates: born 1919-01-03, died 1995-04-25
 0 @I6000000179017601837@ INDI
 1 NAME Marita Aleksandra Amberla
 1 SEX F
 1 RFN geni:6000000179017601837
+1 SOUR Geni profile geni:6000000179031212825
+1 NOTE card dates: born 1923-03-11, died 1964-10-06
 0 @I6000000179031413822@ INDI
 1 NAME Yrjö Jaakko Arthur Amberla
 1 SEX M
 1 RFN geni:6000000179031413822
+1 SOUR Geni profile geni:6000000179031212825
+1 NOTE card dates: born 1947-12-08, died 1999-08-14
 0 @I6000000179031188850@ INDI
 1 NAME <private> (Ahokas)
 1 RFN geni:6000000179031188850
+1 SOUR Geni profile geni:6000000179031212825
 0 @F9990039144727482414@ FAM
 1 HUSB @I6000000004878674557@
 1 WIFE @I6000000004878680703@
 1 CHIL @I6000000179031212825@
 0 @F9990117836161587459@ FAM
 1 HUSB @I6000000179031212825@
-1 CHIL @I6000000179031188850@
 1 CHIL @I6000000179031413822@
+1 CHIL @I6000000179031188850@
 0 @F9990179518202567565@ FAM
 1 HUSB @I6000000179031212825@
 1 WIFE @I6000000079231928869@
+1 MARR
 0 @F9990146368761261536@ FAM
 1 HUSB @I6000000179031212825@
 1 WIFE @I6000000179017601837@
+1 MARR
+1 DIV
 0 TRLR

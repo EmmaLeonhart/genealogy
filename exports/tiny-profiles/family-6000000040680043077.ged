@@ -1,28 +1,37 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000040680043077
 0 @I6000000040680043077@ INDI
 1 NAME Burkard Wilhelm Leist
 1 SEX M
 1 RFN geni:6000000040680043077
+1 SOUR Geni profile geni:6000000040680043077
 0 @I6000000040680152896@ INDI
 1 NAME Friedrich Wilhelm Leist
 1 SEX M
 1 RFN geni:6000000040680152896
+1 SOUR Geni profile geni:6000000040680043077
+1 NOTE card dates: born 1781-uu-uu, died 1820-uu-uu
 0 @I6000000040679871399@ INDI
 1 NAME Henriette Leist
 1 SEX F
 1 RFN geni:6000000040679871399
+1 SOUR Geni profile geni:6000000040680043077
+1 NOTE card dates: born 1791-uu-uu, died 1874-uu-uu
 0 @I6000000040679871354@ INDI
 1 NAME Julie Leist
 1 SEX F
 1 RFN geni:6000000040679871354
+1 SOUR Geni profile geni:6000000040680043077
+1 NOTE card dates: born 1826-uu-uu, died 1907-uu-uu
 0 @I6000000040679616715@ INDI
 1 NAME Gerhard Alexander Leist
 1 SEX M
 1 RFN geni:6000000040679616715
+1 SOUR Geni profile geni:6000000040680043077
+1 NOTE card dates: born 1862-10-17, died 1918-12-03
 0 @F9990070863427754027@ FAM
 1 HUSB @I6000000040680152896@
 1 WIFE @I6000000040679871399@
@@ -33,4 +42,5 @@
 0 @F9990249219942961453@ FAM
 1 HUSB @I6000000040680043077@
 1 WIFE @I6000000040679871354@
+1 MARR
 0 TRLR

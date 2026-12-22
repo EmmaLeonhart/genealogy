@@ -1,52 +1,67 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000006910524128
 0 @I6000000006910524128@ INDI
 1 NAME Louise Dauphin d'Auvergne
 1 SEX F
 1 RFN geni:6000000006910524128
+1 SOUR Geni profile geni:6000000006910524128
 0 @I6000000000571789704@ INDI
 1 NAME Robert IV d'Auvergne, seigneur de Saint-Ilpize
 1 SEX M
 1 RFN geni:6000000000571789704
+1 SOUR Geni profile geni:6000000006910524128
+1 NOTE card dates: born 1290-uu-uu, died 1330-10-19
 0 @I6000000002604142268@ INDI
 1 NAME Isabeau de Chastel-Peron, Dame de la Ferté-Chauderon
 1 SEX F
 1 RFN geni:6000000002604142268
+1 SOUR Geni profile geni:6000000006910524128
 0 @I6000000006909945929@ INDI
 1 NAME Robert de Chaslus, Seigneur d'Entragues
 1 SEX M
 1 RFN geni:6000000006909945929
+1 SOUR Geni profile geni:6000000006910524128
 0 @I6000000006910371360@ INDI
 1 NAME Marie de Chaslus
 1 SEX F
 1 RFN geni:6000000006910371360
+1 SOUR Geni profile geni:6000000006910524128
 0 @I6000000016701346168@ INDI
 1 NAME Guichard d'Auvergne
 1 SEX M
 1 RFN geni:6000000016701346168
+1 SOUR Geni profile geni:6000000006910524128
+1 NOTE card dates: born ?, died 1403-uu-uu
 0 @I6000000003828250475@ INDI
 1 NAME Robert Dauphin III d'Auvergne, seigneur de Combronde
 1 SEX M
 1 RFN geni:6000000003828250475
+1 SOUR Geni profile geni:6000000006910524128
+1 NOTE half brother of geni:6000000006910524128, as the page says
+1 NOTE card dates: born ?, died 1347-04-24
 0 @I6000000003828250481@ INDI
 1 NAME Almodie, dame de Combronde
 1 SEX F
 1 RFN geni:6000000003828250481
+1 SOUR Geni profile geni:6000000006910524128
+1 NOTE stepmother of geni:6000000006910524128, as the page says
+1 NOTE card dates: born 1290-uu-uu, died ?
 0 @F9990142212615565417@ FAM
 1 HUSB @I6000000000571789704@
 1 WIFE @I6000000002604142268@
 1 CHIL @I6000000006910524128@
 1 CHIL @I6000000016701346168@
+0 @F9990168767267776218@ FAM
+1 HUSB @I6000000000571789704@
+1 WIFE @I6000000003828250481@
 0 @F9990007018859708261@ FAM
 1 WIFE @I6000000006910524128@
 1 CHIL @I6000000006910371360@
 0 @F9990209572446369922@ FAM
 1 HUSB @I6000000006909945929@
 1 WIFE @I6000000006910524128@
-0 @F9990168767267776218@ FAM
-1 HUSB @I6000000000571789704@
-1 WIFE @I6000000003828250481@
+1 MARR
 0 TRLR

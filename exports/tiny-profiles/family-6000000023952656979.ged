@@ -1,50 +1,75 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000023952656979
 0 @I6000000023952656979@ INDI
 1 NAME Julius Severin Wilhelm Lassen
 1 SEX M
 1 RFN geni:6000000023952656979
+1 SOUR Geni profile geni:6000000023952656979
 0 @I6000000020189415781@ INDI
 1 NAME Christian August Lassen
 1 SEX M
 1 RFN geni:6000000020189415781
+1 SOUR Geni profile geni:6000000023952656979
+1 NOTE card dates: born 1808-03-06, died 1871-02-09
 0 @I6000000020185776383@ INDI
 1 NAME Marie Elisabeth Margrethe Gram
 1 SEX F
 1 RFN geni:6000000020185776383
+1 SOUR Geni profile geni:6000000023952656979
+1 NOTE card dates: born 1815-07-29, died 1898-03-20
 0 @I6000000023952852888@ INDI
 1 NAME Therese Susanne Hvidt
 1 SEX F
 1 RFN geni:6000000023952852888
+1 SOUR Geni profile geni:6000000023952656979
+1 NOTE card dates: born 1856-12-02, died 1926-09-19
 0 @I6000000040787179150@ INDI
 1 NAME Frands Ferdinand Terkel Lassen
 1 SEX M
 1 RFN geni:6000000040787179150
+1 SOUR Geni profile geni:6000000023952656979
+1 NOTE card dates: born 1849-08-28, died 1903-11-15
 0 @I6000000040873402456@ INDI
 1 NAME Henriette Gerhardine Vilhelmine Lassen
+1 SEX F
 1 RFN geni:6000000040873402456
+1 SOUR Geni profile geni:6000000023952656979
+1 NOTE half sister of geni:6000000023952656979, as the page says
+1 NOTE card dates: born 1837-01-09, died 1886-01-10
 0 @I6000000040874480416@ INDI
 1 NAME Cathrine Augusta Lassen
+1 SEX F
 1 RFN geni:6000000040874480416
+1 SOUR Geni profile geni:6000000023952656979
+1 NOTE half sister of geni:6000000023952656979, as the page says
+1 NOTE card dates: born 1839-12-31, died 1914-12-11
 0 @I6000000040882216515@ INDI
 1 NAME Carl Vilhelm Lassen
+1 SEX M
 1 RFN geni:6000000040882216515
+1 SOUR Geni profile geni:6000000023952656979
+1 NOTE half brother of geni:6000000023952656979, as the page says
+1 NOTE card dates: born 1838-05-01, died 1918-11-01
 0 @I6000000040786788683@ INDI
 1 NAME Bodil Katrine Boesen Bruun
 1 SEX F
 1 RFN geni:6000000040786788683
+1 SOUR Geni profile geni:6000000023952656979
+1 NOTE stepmother of geni:6000000023952656979, as the page says
+1 NOTE card dates: born 1807-11-01, died 1840-01-16
 0 @F9990154033803738176@ FAM
 1 HUSB @I6000000020189415781@
 1 WIFE @I6000000020185776383@
 1 CHIL @I6000000023952656979@
 1 CHIL @I6000000040787179150@
-0 @F9990210694163795379@ FAM
-1 HUSB @I6000000023952656979@
-1 WIFE @I6000000023952852888@
 0 @F9990165818940768235@ FAM
 1 HUSB @I6000000020189415781@
 1 WIFE @I6000000040786788683@
+0 @F9990210694163795379@ FAM
+1 HUSB @I6000000023952656979@
+1 WIFE @I6000000023952852888@
+1 MARR
 0 TRLR

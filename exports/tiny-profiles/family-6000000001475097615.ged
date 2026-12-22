@@ -1,38 +1,51 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000001475097615
 0 @I6000000001475097615@ INDI
 1 NAME Yngve Zotterman
 1 SEX M
 1 RFN geni:6000000001475097615
+1 SOUR Geni profile geni:6000000001475097615
 0 @I6000000003483860906@ INDI
 1 NAME Lars Henrik Zotterman
 1 SEX M
 1 RFN geni:6000000003483860906
+1 SOUR Geni profile geni:6000000001475097615
+1 NOTE card dates: born 1854-06-12, died 1919-06-04
 0 @I6000000003534432209@ INDI
 1 NAME Carolina Ljungkvist
 1 SEX F
 1 RFN geni:6000000003534432209
+1 SOUR Geni profile geni:6000000001475097615
+1 NOTE card dates: born 1862-02-08, died 1946-01-uu
 0 @I6000000007471924545@ INDI
 1 NAME Brita Johansson
 1 SEX F
 1 RFN geni:6000000007471924545
+1 SOUR Geni profile geni:6000000001475097615
+1 NOTE card dates: born 1899-06-09, died ?
 0 @I6000000007484801259@ INDI
 1 NAME <private> Zotterman
 1 RFN geni:6000000007484801259
+1 SOUR Geni profile geni:6000000001475097615
 0 @I6000000007484531939@ INDI
 1 NAME <private> Zotterman
 1 RFN geni:6000000007484531939
+1 SOUR Geni profile geni:6000000001475097615
 0 @I6000000007484757642@ INDI
 1 NAME Johan Zotterman
 1 SEX M
 1 RFN geni:6000000007484757642
+1 SOUR Geni profile geni:6000000001475097615
+1 NOTE card dates: born 1937-09-16, died 2010-09-uu
 0 @I6000000003483965251@ INDI
 1 NAME Agne Zotterman
 1 SEX M
 1 RFN geni:6000000003483965251
+1 SOUR Geni profile geni:6000000001475097615
+1 NOTE card dates: born 1889-10-21, died 1913-02-12
 0 @F9990025821172815749@ FAM
 1 HUSB @I6000000003483860906@
 1 WIFE @I6000000003534432209@
@@ -40,10 +53,11 @@
 1 CHIL @I6000000003483965251@
 0 @F9990079223914181552@ FAM
 1 HUSB @I6000000001475097615@
+1 CHIL @I6000000007484801259@
 1 CHIL @I6000000007484531939@
 1 CHIL @I6000000007484757642@
-1 CHIL @I6000000007484801259@
 0 @F9990177375053248012@ FAM
 1 HUSB @I6000000001475097615@
 1 WIFE @I6000000007471924545@
+1 MARR
 0 TRLR

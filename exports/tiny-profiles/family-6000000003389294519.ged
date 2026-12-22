@@ -1,67 +1,91 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000003389294519
 0 @I6000000003389294519@ INDI
 1 NAME Jacob Nicolaus Bording
 1 SEX M
 1 RFN geni:6000000003389294519
+1 SOUR Geni profile geni:6000000003389294519
 0 @I2128288@ INDI
 1 NAME Nicolaus Bording
 1 SEX M
 1 RFN geni:2128288
+1 SOUR Geni profile geni:6000000003389294519
+1 NOTE card dates: born 1480-uu-uu, died 1528-10-03
 0 @I2128292@ INDI
 1 NAME Adriane Bording
 1 SEX F
 1 RFN geni:2128292
+1 SOUR Geni profile geni:6000000003389294519
+1 NOTE card dates: born 1478-uu-uu, died 1538-uu-uu
 0 @I6000000003389310955@ INDI
 1 NAME Francesca Negroni (Negrone)
 1 SEX F
 1 RFN geni:6000000003389310955
+1 SOUR Geni profile geni:6000000003389294519
+1 NOTE card dates: born 1523-uu-uu, died 1582-08-16
 0 @I2126764@ INDI
 1 NAME Philipp Bording
 1 SEX M
 1 RFN geni:2126764
+1 SOUR Geni profile geni:6000000003389294519
+1 NOTE card dates: born 1542-05-01, died 1565-09-05
 0 @I2126946@ INDI
 1 NAME Johanna Jakobina Bording
 1 SEX F
 1 RFN geni:2126946
+1 SOUR Geni profile geni:6000000003389294519
+1 NOTE card dates: born 1544-02-11, died 1584-07-29
 0 @I2127088@ INDI
 1 NAME Nicolaus Bording
 1 SEX M
 1 RFN geni:2127088
+1 SOUR Geni profile geni:6000000003389294519
+1 NOTE card dates: born 1545-03-27, died 1567-uu-uu
 0 @I2127230@ INDI
 1 NAME Jacobus Bording
 1 SEX M
 1 RFN geni:2127230
+1 SOUR Geni profile geni:6000000003389294519
+1 NOTE card dates: born 1547-01-27, died 1616-02-21
 0 @I2127456@ INDI
 1 NAME Petrus Bording
 1 SEX M
 1 RFN geni:2127456
+1 SOUR Geni profile geni:6000000003389294519
+1 NOTE card dates: born 1549-09-02, died 1567-11-24
 0 @I2127825@ INDI
 1 NAME Henrich Bording
 1 SEX M
 1 RFN geni:2127825
+1 SOUR Geni profile geni:6000000003389294519
+1 NOTE card dates: born 1551-09-12, died ?
 0 @I2127992@ INDI
 1 NAME Sara Bording, verw. Hollenhagen
 1 SEX F
 1 RFN geni:2127992
+1 SOUR Geni profile geni:6000000003389294519
+1 NOTE card dates: born 1553-12-17, died 1618-uu-uu
 0 @I2128140@ INDI
 1 NAME Dorothea Bording
 1 SEX F
 1 RFN geni:2128140
+1 SOUR Geni profile geni:6000000003389294519
+1 NOTE card dates: born 1557-11-12, died 1564-uu-uu
 0 @I2125635@ INDI
 1 NAME Margrethe Jacobsdatter Bording
 1 SEX F
 1 RFN geni:2125635
+1 SOUR Geni profile geni:6000000003389294519
+1 NOTE card dates: born 1559-01-22, died 1583-uu-uu
 0 @F9990073202259805711@ FAM
 1 HUSB @I2128288@
 1 WIFE @I2128292@
 1 CHIL @I6000000003389294519@
 0 @F9990251174012388187@ FAM
 1 HUSB @I6000000003389294519@
-1 CHIL @I2125635@
 1 CHIL @I2126764@
 1 CHIL @I2126946@
 1 CHIL @I2127088@
@@ -70,7 +94,9 @@
 1 CHIL @I2127825@
 1 CHIL @I2127992@
 1 CHIL @I2128140@
+1 CHIL @I2125635@
 0 @F9990230050362992891@ FAM
 1 HUSB @I6000000003389294519@
 1 WIFE @I6000000003389310955@
+1 MARR
 0 TRLR

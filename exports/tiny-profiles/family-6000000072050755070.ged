@@ -1,28 +1,37 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000072050755070
 0 @I6000000072050755070@ INDI
 1 NAME Otto Halpern
 1 SEX M
 1 RFN geni:6000000072050755070
+1 SOUR Geni profile geni:6000000072050755070
 0 @I6000000072050817940@ INDI
 1 NAME Dr. Heinrich (Uscher Ensel) Halpern
 1 SEX M
 1 RFN geni:6000000072050817940
+1 SOUR Geni profile geni:6000000072050755070
+1 NOTE card dates: born 1861-01-24, died 1929-08-23
 0 @I6000000072050884863@ INDI
 1 NAME Ernestine Tina Marie Halpern
 1 SEX F
 1 RFN geni:6000000072050884863
+1 SOUR Geni profile geni:6000000072050755070
+1 NOTE card dates: born 1876-06-12, died ?
 0 @I6000000186408122821@ INDI
 1 NAME Hildegard Hilde Halpern
 1 SEX F
 1 RFN geni:6000000186408122821
+1 SOUR Geni profile geni:6000000072050755070
+1 NOTE card dates: born 1904-11-28, died ?
 0 @I6000000072050362522@ INDI
 1 NAME Stephan Halpern
 1 SEX M
 1 RFN geni:6000000072050362522
+1 SOUR Geni profile geni:6000000072050755070
+1 NOTE card dates: born 1902-08-30, died ?
 0 @F9990017387081008147@ FAM
 1 HUSB @I6000000072050817940@
 1 WIFE @I6000000072050884863@
@@ -31,4 +40,5 @@
 0 @F9990000338289887628@ FAM
 1 HUSB @I6000000072050755070@
 1 WIFE @I6000000186408122821@
+1 MARR
 0 TRLR

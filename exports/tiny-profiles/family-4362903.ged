@@ -1,69 +1,93 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:4362903
 0 @I4362903@ INDI
 1 NAME Gabriel Racin Frafjord
 1 SEX M
 1 RFN geni:4362903
+1 SOUR Geni profile geni:4362903
 0 @I4365626@ INDI
 1 NAME Gabriel Tormodson Frafjord
 1 SEX M
 1 RFN geni:4365626
+1 SOUR Geni profile geni:4362903
+1 NOTE card dates: born 1866-03-21, died 1949-08-16
 0 @I4365730@ INDI
 1 NAME Rakel Gurine Espedal
 1 SEX F
 1 RFN geni:4365730
+1 SOUR Geni profile geni:4362903
+1 NOTE card dates: born 1868-03-29, died 1957-06-07
 0 @I4362921@ INDI
 1 NAME Kari(ne) Frafjord
 1 SEX F
 1 RFN geni:4362921
+1 SOUR Geni profile geni:4362903
+1 NOTE card dates: born 1902-08-01, died 1995-09-30
 0 @I4362883@ INDI
 1 NAME Reidar Sverre Frafjord
 1 SEX M
 1 RFN geni:4362883
+1 SOUR Geni profile geni:4362903
 0 @I4362986@ INDI
 1 NAME <private> Frafjord
 1 RFN geni:4362986
+1 SOUR Geni profile geni:4362903
+1 NOTE card dates: born 1929-01-10, died 2023-uu-uu
 0 @I6000000019453972205@ INDI
 1 NAME Gunhild Bertea Frafjord
 1 SEX F
 1 RFN geni:6000000019453972205
+1 SOUR Geni profile geni:4362903
+1 NOTE card dates: born 1893-08-20, died 1976-08-10
 0 @I6000000084934010993@ INDI
 1 NAME Tormod Frafjord
 1 SEX M
 1 RFN geni:6000000084934010993
+1 SOUR Geni profile geni:4362903
+1 NOTE card dates: born 1894-11-26, died 1986-05-09
 0 @I6000000019454020214@ INDI
 1 NAME Mikal Gabrielsen Frafjord
 1 SEX M
 1 RFN geni:6000000019454020214
+1 SOUR Geni profile geni:4362903
+1 NOTE card dates: born 1896-11-19, died 1980-09-22
 0 @I347867882660011338@ INDI
 1 NAME Ragnvald Gustav Frafjord
 1 SEX M
 1 RFN geni:347867882660011338
+1 SOUR Geni profile geni:4362903
+1 NOTE card dates: born 1898-11-06, died 1978-12-10
 0 @I6000000019453695841@ INDI
 1 NAME Ivar Gabrielsen Frafjord
 1 SEX M
 1 RFN geni:6000000019453695841
+1 SOUR Geni profile geni:4362903
+1 NOTE card dates: born 1901-03-28, died 1994-10-27
 0 @I6000000019453457884@ INDI
 1 NAME Peder Gabrielsen Frafjord
 1 SEX M
 1 RFN geni:6000000019453457884
+1 SOUR Geni profile geni:4362903
+1 NOTE card dates: born 1906-09-07, died 1991-03-16
 0 @I6000000003095166849@ INDI
 1 NAME <private> Fløysvik (Frafjord)
 1 RFN geni:6000000003095166849
+1 SOUR Geni profile geni:4362903
+1 NOTE card dates: born 1910-04-04, died 1994-10-16
 0 @F9990177235922322738@ FAM
 1 HUSB @I4365626@
 1 WIFE @I4365730@
 1 CHIL @I4362903@
-1 CHIL @I347867882660011338@
-1 CHIL @I6000000003095166849@
-1 CHIL @I6000000019453457884@
-1 CHIL @I6000000019453695841@
 1 CHIL @I6000000019453972205@
-1 CHIL @I6000000019454020214@
 1 CHIL @I6000000084934010993@
+1 CHIL @I6000000019454020214@
+1 CHIL @I347867882660011338@
+1 CHIL @I6000000019453695841@
+1 CHIL @I6000000019453457884@
+1 CHIL @I6000000003095166849@
 0 @F9990089734283195294@ FAM
 1 HUSB @I4362903@
 1 CHIL @I4362883@
@@ -71,4 +95,6 @@
 0 @F9990272563253968391@ FAM
 1 HUSB @I4362903@
 1 WIFE @I4362921@
+1 MARR
+1 DIV
 0 TRLR

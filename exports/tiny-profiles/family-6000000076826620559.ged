@@ -1,27 +1,35 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000076826620559
 0 @I6000000076826620559@ INDI
 1 NAME Burton Watson
 1 SEX M
 1 RFN geni:6000000076826620559
+1 SOUR Geni profile geni:6000000076826620559
 0 @I6000000057857196826@ INDI
 1 NAME Arthur James Watson
 1 SEX M
 1 RFN geni:6000000057857196826
+1 SOUR Geni profile geni:6000000076826620559
+1 NOTE card dates: born 1886-08-21, died 1970-01-16
 0 @I6000000076826114560@ INDI
 1 NAME Carolyn LeHentz Currier
 1 SEX F
 1 RFN geni:6000000076826114560
+1 SOUR Geni profile geni:6000000076826620559
+1 NOTE card dates: born 1889-05-24, died 1968-uu-uu
 0 @I6000000076827370068@ INDI
 1 NAME <private> Hayashi
 1 RFN geni:6000000076827370068
+1 SOUR Geni profile geni:6000000076826620559
 0 @I6000000057857288821@ INDI
 1 NAME Janet LeHentz Dundon
 1 SEX F
 1 RFN geni:6000000057857288821
+1 SOUR Geni profile geni:6000000076826620559
+1 NOTE card dates: born 1919-08-01, died 2006-09-05
 0 @F9990010099260116555@ FAM
 1 HUSB @I6000000057857196826@
 1 WIFE @I6000000076826114560@

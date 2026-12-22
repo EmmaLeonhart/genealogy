@@ -1,66 +1,97 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000180745893830
 0 @I6000000180745893830@ INDI
 1 NAME Richard Venable Gaines
 1 SEX M
 1 RFN geni:6000000180745893830
+1 SOUR Geni profile geni:6000000180745893830
 0 @I6000000022981121872@ INDI
 1 NAME Clement "Clem" Carrington Gaines
 1 SEX M
 1 RFN geni:6000000022981121872
+1 SOUR Geni profile geni:6000000180745893830
+1 NOTE card dates: born 1857-03-15, died 1943-01-13
 0 @I6000000022981550907@ INDI
 1 NAME Elisabeth Cecilia Gaines (Castle)
 1 SEX F
 1 RFN geni:6000000022981550907
+1 SOUR Geni profile geni:6000000180745893830
+1 NOTE card dates: born 1883-uu-uu, died 1962-uu-uu
 0 @I6000000059809756110@ INDI
 1 NAME Denise Martin
 1 SEX F
 1 RFN geni:6000000059809756110
+1 SOUR Geni profile geni:6000000180745893830
+1 NOTE card dates: born 1925-07-31, died 2016-10-19
 0 @I6000000022981453176@ INDI
 1 NAME Clement Carrington Gaines, II
 1 SEX M
 1 RFN geni:6000000022981453176
+1 SOUR Geni profile geni:6000000180745893830
+1 NOTE card dates: born 1912-03-24, died 1995-11-04
 0 @I6000000022980822216@ INDI
 1 NAME Elisabeth Castle Gaines
 1 SEX F
 1 RFN geni:6000000022980822216
+1 SOUR Geni profile geni:6000000180745893830
+1 NOTE card dates: born 1913-10-12, died 1990-11-23
 0 @I6000000022981869000@ INDI
 1 NAME Beatrice Forster Hrubec
 1 SEX F
 1 RFN geni:6000000022981869000
+1 SOUR Geni profile geni:6000000180745893830
+1 NOTE card dates: born 1914-10-28, died 1990-10-21
 0 @I6000000059810168846@ INDI
 1 NAME <private> Heilbronn
 1 RFN geni:6000000059810168846
+1 SOUR Geni profile geni:6000000180745893830
+1 NOTE stepchild of geni:6000000180745893830, as the page says
 0 @I6000000193222461828@ INDI
 1 NAME <private> (Heilbronn)
 1 RFN geni:6000000193222461828
+1 SOUR Geni profile geni:6000000180745893830
+1 NOTE stepchild of geni:6000000180745893830, as the page says
 0 @I6000000193222462831@ INDI
 1 NAME <private> (Heilbronn)
 1 RFN geni:6000000193222462831
+1 SOUR Geni profile geni:6000000180745893830
+1 NOTE stepchild of geni:6000000180745893830, as the page says
 0 @I6000000022981277051@ INDI
 1 NAME Mary Minerva Gaines
 1 SEX F
 1 RFN geni:6000000022981277051
+1 SOUR Geni profile geni:6000000180745893830
+1 NOTE stepmother of geni:6000000180745893830, as the page says
+1 NOTE card dates: born 1837-10-09, died 1907-01-25
 0 @I6000000056339256862@ INDI
 1 NAME Cora Clark Woodruff
+1 SEX F
 1 RFN geni:6000000056339256862
+1 SOUR Geni profile geni:6000000180745893830
+1 NOTE stepsister of geni:6000000180745893830, as the page says
+1 NOTE card dates: born 1858-10-16, died 1904-04-04
 0 @I6000000022981554035@ INDI
 1 NAME Carlotta Clark Eastman
+1 SEX F
 1 RFN geni:6000000022981554035
+1 SOUR Geni profile geni:6000000180745893830
+1 NOTE stepsister of geni:6000000180745893830, as the page says
+1 NOTE card dates: born 1867-07-07, died 1911-10-04
 0 @F9990009330284851940@ FAM
 1 HUSB @I6000000022981121872@
 1 WIFE @I6000000022981550907@
 1 CHIL @I6000000180745893830@
-1 CHIL @I6000000022980822216@
 1 CHIL @I6000000022981453176@
+1 CHIL @I6000000022980822216@
 1 CHIL @I6000000022981869000@
-0 @F9990004053183857576@ FAM
-1 HUSB @I6000000180745893830@
-1 WIFE @I6000000059809756110@
 0 @F9990281140276631147@ FAM
 1 HUSB @I6000000022981121872@
 1 WIFE @I6000000022981277051@
+0 @F9990004053183857576@ FAM
+1 HUSB @I6000000180745893830@
+1 WIFE @I6000000059809756110@
+1 MARR
 0 TRLR

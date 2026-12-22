@@ -1,40 +1,55 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000007051275051
 0 @I6000000007051275051@ INDI
 1 NAME Jaakko Forsman
 1 SEX M
 1 RFN geni:6000000007051275051
+1 SOUR Geni profile geni:6000000007051275051
 0 @I6000000006892741240@ INDI
 1 NAME Carl Julian Forsman
 1 SEX M
 1 RFN geni:6000000006892741240
+1 SOUR Geni profile geni:6000000007051275051
+1 NOTE card dates: born 1835-06-02, died 1888-08-25
 0 @I6000000006892871018@ INDI
 1 NAME Johanna Teresia Forsman
 1 SEX F
 1 RFN geni:6000000006892871018
+1 SOUR Geni profile geni:6000000007051275051
+1 NOTE card dates: born 1841-08-21, died 1921-10-03
 0 @I6000000007085832122@ INDI
 1 NAME Jenny Lovisa Forsman
 1 SEX F
 1 RFN geni:6000000007085832122
+1 SOUR Geni profile geni:6000000007051275051
+1 NOTE card dates: born 1870-06-14, died 1951-05-25
 0 @I6000000051276273861@ INDI
 1 NAME Rafael Koskimies
 1 SEX M
 1 RFN geni:6000000051276273861
+1 SOUR Geni profile geni:6000000007051275051
+1 NOTE card dates: born 1898-02-09, died 1977-11-19
 0 @I6000000031635219095@ INDI
 1 NAME Eeva Lovisa Seiro (Forsman)
 1 SEX F
 1 RFN geni:6000000031635219095
+1 SOUR Geni profile geni:6000000007051275051
+1 NOTE card dates: born 1899-10-21, died 1976-uu-uu
 0 @I6000000007150467614@ INDI
 1 NAME Akseli Yrjö Koskimies
 1 SEX M
 1 RFN geni:6000000007150467614
+1 SOUR Geni profile geni:6000000007051275051
+1 NOTE card dates: born 1869-02-16, died 1943-03-24
 0 @I6000000018439930480@ INDI
 1 NAME Anna Katarina Schreck
 1 SEX F
 1 RFN geni:6000000018439930480
+1 SOUR Geni profile geni:6000000007051275051
+1 NOTE card dates: born 1871-03-26, died 1938-07-01
 0 @F9990236222411069101@ FAM
 1 HUSB @I6000000006892741240@
 1 WIFE @I6000000006892871018@
@@ -43,9 +58,10 @@
 1 CHIL @I6000000018439930480@
 0 @F9990107150300129124@ FAM
 1 HUSB @I6000000007051275051@
-1 CHIL @I6000000031635219095@
 1 CHIL @I6000000051276273861@
+1 CHIL @I6000000031635219095@
 0 @F9990025164703486726@ FAM
 1 HUSB @I6000000007051275051@
 1 WIFE @I6000000007085832122@
+1 MARR
 0 TRLR

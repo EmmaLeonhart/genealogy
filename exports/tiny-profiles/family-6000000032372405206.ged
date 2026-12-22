@@ -1,27 +1,36 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000032372405206
 0 @I6000000032372405206@ INDI
 1 NAME Mary Noble Garretson
 1 SEX F
 1 RFN geni:6000000032372405206
+1 SOUR Geni profile geni:6000000032372405206
 0 @I6000000032372465137@ INDI
 1 NAME Ernst Welleck
 1 SEX M
 1 RFN geni:6000000032372465137
+1 SOUR Geni profile geni:6000000032372405206
+1 NOTE card dates: born 1853-uu-uu, died 1941-uu-uu
 0 @I6000000032372312144@ INDI
 1 NAME Mary R. Welleck
 1 SEX F
 1 RFN geni:6000000032372312144
+1 SOUR Geni profile geni:6000000032372405206
+1 NOTE card dates: born 1869-uu-uu, died 1942-uu-uu
 0 @I6000000032372355074@ INDI
 1 NAME William Melvin Garretson
 1 SEX M
 1 RFN geni:6000000032372355074
+1 SOUR Geni profile geni:6000000032372405206
+1 NOTE card dates: born 1892-uu-uu, died 1978-uu-uu
 0 @I6000000002035025293@ INDI
 1 NAME <private> Glass (Welleck)
 1 RFN geni:6000000002035025293
+1 SOUR Geni profile geni:6000000032372405206
+1 NOTE half sibling of geni:6000000032372405206, as the page says
 0 @F9990240033598629050@ FAM
 1 HUSB @I6000000032372465137@
 1 WIFE @I6000000032372312144@
@@ -29,4 +38,5 @@
 0 @F9990191014582040974@ FAM
 1 HUSB @I6000000032372355074@
 1 WIFE @I6000000032372405206@
+1 MARR
 0 TRLR

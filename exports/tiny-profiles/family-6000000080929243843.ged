@@ -1,57 +1,78 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000080929243843
 0 @I6000000080929243843@ INDI
 1 NAME Helge Finn Rancken
 1 SEX M
 1 RFN geni:6000000080929243843
+1 SOUR Geni profile geni:6000000080929243843
 0 @I6000000000646636987@ INDI
 1 NAME Johan Oskar Immanuel Rancken
 1 SEX M
 1 RFN geni:6000000000646636987
+1 SOUR Geni profile geni:6000000080929243843
+1 NOTE card dates: born 1824-01-23, died 1895-03-30
 0 @I6000000000646740659@ INDI
 1 NAME Christina Wilhelmina Asp
 1 SEX F
 1 RFN geni:6000000000646740659
+1 SOUR Geni profile geni:6000000080929243843
+1 NOTE card dates: born 1830-05-27, died 1870-05-29
 0 @I6000000198430055825@ INDI
 1 NAME Celia Armida Rancken
 1 SEX F
 1 RFN geni:6000000198430055825
+1 SOUR Geni profile geni:6000000080929243843
+1 NOTE card dates: born 1851-10-09, died 1870-06-15
 0 @I6000000008519672191@ INDI
 1 NAME Runar Freyvid Rancken
 1 SEX M
 1 RFN geni:6000000008519672191
+1 SOUR Geni profile geni:6000000080929243843
+1 NOTE card dates: born 1854-01-13, died 1901-01-01
 0 @I6000000080927707871@ INDI
 1 NAME Ina Almerinda Rancken
 1 SEX F
 1 RFN geni:6000000080927707871
+1 SOUR Geni profile geni:6000000080929243843
+1 NOTE card dates: born 1855-01-14, died 1913-uu-uu
 0 @I6000000000646732601@ INDI
 1 NAME Ingrid Malvina Björkenheim
 1 SEX F
 1 RFN geni:6000000000646732601
+1 SOUR Geni profile geni:6000000080929243843
+1 NOTE card dates: born 1859-06-06, died 1948-05-07
 0 @I6000000003915226322@ INDI
 1 NAME Alf Einar Engelbrekt Rancken
 1 SEX M
 1 RFN geni:6000000003915226322
+1 SOUR Geni profile geni:6000000080929243843
+1 NOTE card dates: born 1861-11-27, died 1956-11-16
 0 @I6000000002271181436@ INDI
 1 NAME Runar Rancken
 1 SEX M
 1 RFN geni:6000000002271181436
+1 SOUR Geni profile geni:6000000080929243843
+1 NOTE half brother of geni:6000000080929243843, as the page says
+1 NOTE card dates: born 1895-01-20, died ?
 0 @I6000000011798769982@ INDI
 1 NAME Elin Maria Mannelin
 1 SEX F
 1 RFN geni:6000000011798769982
+1 SOUR Geni profile geni:6000000080929243843
+1 NOTE stepmother of geni:6000000080929243843, as the page says
+1 NOTE card dates: born 1855-10-20, died 1927-uu-uu
 0 @F9990078348330425379@ FAM
 1 HUSB @I6000000000646636987@
 1 WIFE @I6000000000646740659@
 1 CHIL @I6000000080929243843@
-1 CHIL @I6000000000646732601@
-1 CHIL @I6000000003915226322@
+1 CHIL @I6000000198430055825@
 1 CHIL @I6000000008519672191@
 1 CHIL @I6000000080927707871@
-1 CHIL @I6000000198430055825@
+1 CHIL @I6000000000646732601@
+1 CHIL @I6000000003915226322@
 0 @F9990201967877773269@ FAM
 1 HUSB @I6000000000646636987@
 1 WIFE @I6000000011798769982@

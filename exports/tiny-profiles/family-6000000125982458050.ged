@@ -1,24 +1,30 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000125982458050
 0 @I6000000125982458050@ INDI
 1 NAME Erik Albrecht Sparre Andersen
 1 SEX M
 1 RFN geni:6000000125982458050
+1 SOUR Geni profile geni:6000000125982458050
 0 @I6000000124269827168@ INDI
 1 NAME Kirsten Sparre Andersen
 1 SEX F
 1 RFN geni:6000000124269827168
+1 SOUR Geni profile geni:6000000125982458050
+1 NOTE card dates: born 1920-05-31, died 2019-12-31
 0 @I6000000126010455840@ INDI
 1 NAME Henriette Neerstrand Clausen
 1 SEX F
 1 RFN geni:6000000126010455840
+1 SOUR Geni profile geni:6000000125982458050
+1 NOTE card dates: born 1948-09-17, died 1992-09-11
 0 @F9990177949635711076@ FAM
 1 HUSB @I6000000125982458050@
 1 CHIL @I6000000126010455840@
 0 @F9990240868704453096@ FAM
 1 HUSB @I6000000125982458050@
 1 WIFE @I6000000124269827168@
+1 MARR
 0 TRLR

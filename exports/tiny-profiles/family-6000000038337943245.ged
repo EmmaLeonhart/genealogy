@@ -1,36 +1,49 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000038337943245
 0 @I6000000038337943245@ INDI
 1 NAME Eliel Lagercrantz
 1 SEX M
 1 RFN geni:6000000038337943245
+1 SOUR Geni profile geni:6000000038337943245
 0 @I6000000038337845314@ INDI
 1 NAME Anders Alfred Lagercrantz
 1 SEX M
 1 RFN geni:6000000038337845314
+1 SOUR Geni profile geni:6000000038337943245
+1 NOTE card dates: born 1859-08-12, died 1935-01-05
 0 @I6000000031493335293@ INDI
 1 NAME Elin Anna Theolinda Lagercrantz
 1 SEX F
 1 RFN geni:6000000031493335293
+1 SOUR Geni profile geni:6000000038337943245
+1 NOTE card dates: born 1861-05-05, died 1923-05-12
 0 @I6000000173618344018@ INDI
 1 NAME Ludvig Andreasson Lagercrantz
 1 SEX M
 1 RFN geni:6000000173618344018
+1 SOUR Geni profile geni:6000000038337943245
+1 NOTE card dates: born 1884-08-20, died 1951-02-22
 0 @I6000000192236949821@ INDI
 1 NAME Olof Lagercrantz
 1 SEX M
 1 RFN geni:6000000192236949821
+1 SOUR Geni profile geni:6000000038337943245
+1 NOTE card dates: born 1886-08-15, died 1906-10-10
 0 @I6000000192237710856@ INDI
 1 NAME Sylvia Lagercrantz
 1 SEX F
 1 RFN geni:6000000192237710856
+1 SOUR Geni profile geni:6000000038337943245
+1 NOTE card dates: born 1888-08-24, died 1986-02-24
 0 @I6000000192238036873@ INDI
 1 NAME Ester Lagercrantz
 1 SEX F
 1 RFN geni:6000000192238036873
+1 SOUR Geni profile geni:6000000038337943245
+1 NOTE card dates: born 1892-01-03, died 1967-07-17
 0 @F9990071352806325725@ FAM
 1 HUSB @I6000000038337845314@
 1 WIFE @I6000000031493335293@

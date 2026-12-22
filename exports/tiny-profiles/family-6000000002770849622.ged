@@ -1,50 +1,66 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000002770849622
 0 @I6000000002770849622@ INDI
 1 NAME Sven Björkenstam
 1 SEX M
 1 RFN geni:6000000002770849622
+1 SOUR Geni profile geni:6000000002770849622
 0 @I6000000006128227804@ INDI
 1 NAME Knut Oskar Fredrik Björkenstam
 1 SEX M
 1 RFN geni:6000000006128227804
+1 SOUR Geni profile geni:6000000002770849622
+1 NOTE card dates: born 1859-02-25, died 1950-12-22
 0 @I6000000006128227797@ INDI
 1 NAME Anna Elisabet Maria Toll
 1 SEX F
 1 RFN geni:6000000006128227797
+1 SOUR Geni profile geni:6000000002770849622
+1 NOTE card dates: born 1864-05-01, died 1910-09-20
 0 @I6000000002770896230@ INDI
 1 NAME Elisabeth Björkenstam
 1 SEX F
 1 RFN geni:6000000002770896230
+1 SOUR Geni profile geni:6000000002770849622
+1 NOTE card dates: born 1895-07-28, died 1985-11-02
 0 @I6000000002770972670@ INDI
 1 NAME <private> Lindman (Björkenstam)
 1 RFN geni:6000000002770972670
+1 SOUR Geni profile geni:6000000002770849622
 0 @I6000000122082689822@ INDI
 1 NAME Annie Sigrid Margareta Palmborg
 1 SEX F
 1 RFN geni:6000000122082689822
+1 SOUR Geni profile geni:6000000002770849622
+1 NOTE card dates: born 1897-03-11, died 1987-11-25
 0 @I6000000122082689838@ INDI
 1 NAME Karl Gustaf Knutsson Björkenstam
 1 SEX M
 1 RFN geni:6000000122082689838
+1 SOUR Geni profile geni:6000000002770849622
+1 NOTE card dates: born 1893-08-09, died 1949-10-05
 0 @I6000000122082689830@ INDI
 1 NAME Hedvig Eva Henrietta Björkenstam
 1 SEX F
 1 RFN geni:6000000122082689830
+1 SOUR Geni profile geni:6000000002770849622
+1 NOTE card dates: born 1899-06-22, died 1988-11-24
 0 @I6000000122082689846@ INDI
 1 NAME Knut Erik Knutsson Björkenstam
 1 SEX M
 1 RFN geni:6000000122082689846
+1 SOUR Geni profile geni:6000000002770849622
+1 NOTE card dates: born 1900-10-30, died 1987-03-25
 0 @F9990170554864243947@ FAM
 1 HUSB @I6000000006128227804@
 1 WIFE @I6000000006128227797@
 1 CHIL @I6000000002770849622@
 1 CHIL @I6000000122082689822@
-1 CHIL @I6000000122082689830@
 1 CHIL @I6000000122082689838@
+1 CHIL @I6000000122082689830@
 1 CHIL @I6000000122082689846@
 0 @F9990232705167584655@ FAM
 1 HUSB @I6000000002770849622@
@@ -52,4 +68,5 @@
 0 @F9990138405483381807@ FAM
 1 HUSB @I6000000002770849622@
 1 WIFE @I6000000002770896230@
+1 MARR
 0 TRLR

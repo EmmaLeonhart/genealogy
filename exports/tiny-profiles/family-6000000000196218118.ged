@@ -1,82 +1,113 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000000196218118
 0 @I6000000000196218118@ INDI
 1 NAME Amadeus II, count of Savoy
 1 SEX M
 1 RFN geni:6000000000196218118
+1 SOUR Geni profile geni:6000000000196218118
 0 @I4957925890120125479@ INDI
 1 NAME Otto, count of Savoy
 1 SEX M
 1 RFN geni:4957925890120125479
+1 SOUR Geni profile geni:6000000000196218118
+1 NOTE card dates: born 1023-uu-uu, died 1060-uu-uu
 0 @I4957925920090125485@ INDI
 1 NAME Adelaide of Susa
 1 SEX F
 1 RFN geni:4957925920090125485
+1 SOUR Geni profile geni:6000000000196218118
+1 NOTE card dates: born 1016-uu-uu, died 1091-10-10
 0 @I6000000005598867316@ INDI
 1 NAME Countess Jeanne Savoy
 1 SEX F
 1 RFN geni:6000000005598867316
+1 SOUR Geni profile geni:6000000000196218118
+1 NOTE card dates: born 1040-uu-uu, died 1095-uu-uu
 0 @I6000000001126486976@ INDI
 1 NAME Adélaïde de Maurienne, Comtesse de Savoie et de Maurienne
 1 SEX F
 1 RFN geni:6000000001126486976
+1 SOUR Geni profile geni:6000000000196218118
+1 NOTE card dates: born 1061-uu-uu, died 1090-uu-uu
 0 @I6000000001588481943@ INDI
 1 NAME Alice? de Bâgé
 1 SEX F
 1 RFN geni:6000000001588481943
+1 SOUR Geni profile geni:6000000000196218118
+1 NOTE card dates: born 1063-uu-uu, died 1124-uu-uu
 0 @I6000000000135924403@ INDI
 1 NAME Humbert II, count of Savoy "the Fat"
 1 SEX M
 1 RFN geni:6000000000135924403
+1 SOUR Geni profile geni:6000000000196218118
+1 NOTE card dates: born 1065-uu-uu, died 1103-10-14
 0 @I6000000002188179918@ INDI
 1 NAME Oddon de Savoy, count
 1 SEX M
 1 RFN geni:6000000002188179918
+1 SOUR Geni profile geni:6000000000196218118
+1 NOTE card dates: born 1071-uu-uu, died ?
 0 @I6000000011034077502@ INDI
 1 NAME Auxilia de Savoie
 1 SEX F
 1 RFN geni:6000000011034077502
+1 SOUR Geni profile geni:6000000000196218118
+1 NOTE card dates: born ?, died 1094-09-uu
 0 @I6000000000437316601@ INDI
 1 NAME Peter I, count of Savoy
 1 SEX M
 1 RFN geni:6000000000437316601
+1 SOUR Geni profile geni:6000000000196218118
+1 NOTE card dates: born 1048-uu-uu, died 1078-08-09
 0 @I6000000005598872395@ INDI
 1 NAME Oddon de Savoie
 1 SEX M
 1 RFN geni:6000000005598872395
+1 SOUR Geni profile geni:6000000000196218118
+1 NOTE card dates: born 1049-uu-uu, died 1097-uu-uu
 0 @I6000000003531090432@ INDI
 1 NAME Bertha of Savoy
 1 SEX F
 1 RFN geni:6000000003531090432
+1 SOUR Geni profile geni:6000000000196218118
+1 NOTE card dates: born 1051-09-21, died 1087-12-27
 0 @I6000000001789016114@ INDI
 1 NAME Adelaide de Maurienne (de Savoie, di Susa)
 1 SEX F
 1 RFN geni:6000000001789016114
+1 SOUR Geni profile geni:6000000000196218118
+1 NOTE card dates: born 1052-uu-uu, died 1079-uu-uu
 0 @I6000000006906578280@ INDI
 1 NAME Gebhard I, count of Sulzbach
+1 SEX M
 1 RFN geni:6000000006906578280
+1 SOUR Geni profile geni:6000000000196218118
+1 NOTE half sibling of geni:6000000000196218118, as the page says
 0 @I6000000006906570538@ INDI
 1 NAME Hermann I, Graf von Kastl
 1 RFN geni:6000000006906570538
+1 SOUR Geni profile geni:6000000000196218118
+1 NOTE half sibling of geni:6000000000196218118, as the page says
 0 @F9990009775806257439@ FAM
 1 HUSB @I4957925890120125479@
 1 WIFE @I4957925920090125485@
 1 CHIL @I6000000000196218118@
 1 CHIL @I6000000000437316601@
-1 CHIL @I6000000001789016114@
-1 CHIL @I6000000003531090432@
 1 CHIL @I6000000005598872395@
+1 CHIL @I6000000003531090432@
+1 CHIL @I6000000001789016114@
 0 @F9990151171649614714@ FAM
 1 HUSB @I6000000000196218118@
-1 CHIL @I6000000000135924403@
 1 CHIL @I6000000001126486976@
 1 CHIL @I6000000001588481943@
+1 CHIL @I6000000000135924403@
 1 CHIL @I6000000002188179918@
 1 CHIL @I6000000011034077502@
 0 @F9990159977369547346@ FAM
 1 HUSB @I6000000000196218118@
 1 WIFE @I6000000005598867316@
+1 MARR
 0 TRLR

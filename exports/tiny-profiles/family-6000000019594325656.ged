@@ -1,36 +1,49 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000019594325656
 0 @I6000000019594325656@ INDI
 1 NAME Birgit (Birgitta) Elisabeth Renström
 1 SEX F
 1 RFN geni:6000000019594325656
+1 SOUR Geni profile geni:6000000019594325656
 0 @I6000000000127612134@ INDI
 1 NAME Arne Wilhelm Rancken
 1 SEX M
 1 RFN geni:6000000000127612134
+1 SOUR Geni profile geni:6000000019594325656
+1 NOTE card dates: born 1880-06-28, died 1954-08-17
 0 @I6000000000127516362@ INDI
 1 NAME Anna Rancken (Broström)
 1 SEX F
 1 RFN geni:6000000000127516362
+1 SOUR Geni profile geni:6000000019594325656
+1 NOTE card dates: born 1885-12-14, died 1975-02-21
 0 @I6000000019594560054@ INDI
 1 NAME Birger Rehnström
 1 SEX M
 1 RFN geni:6000000019594560054
+1 SOUR Geni profile geni:6000000019594325656
+1 NOTE card dates: born 1911-uu-uu, died 2004-uu-uu
 0 @I6000000212971067823@ INDI
 1 NAME Birgitta Karlsson
 1 SEX F
 1 RFN geni:6000000212971067823
+1 SOUR Geni profile geni:6000000019594325656
+1 NOTE card dates: born 1946-uu-uu, died 2007-uu-uu
 0 @I6000000167857079822@ INDI
 1 NAME Per Birger Rehnström
 1 SEX M
 1 RFN geni:6000000167857079822
+1 SOUR Geni profile geni:6000000019594325656
+1 NOTE card dates: born 1940-06-29, died 2015-08-20
 0 @I6000000218869443919@ INDI
 1 NAME Ulla Margareta Suomalainen
 1 SEX F
 1 RFN geni:6000000218869443919
+1 SOUR Geni profile geni:6000000019594325656
+1 NOTE card dates: born 1915-uu-uu, died 2008-uu-uu
 0 @F9990089644507192385@ FAM
 1 HUSB @I6000000000127612134@
 1 WIFE @I6000000000127516362@
@@ -38,9 +51,10 @@
 1 CHIL @I6000000218869443919@
 0 @F9990081274480780356@ FAM
 1 WIFE @I6000000019594325656@
-1 CHIL @I6000000167857079822@
 1 CHIL @I6000000212971067823@
+1 CHIL @I6000000167857079822@
 0 @F9990264920311865278@ FAM
 1 HUSB @I6000000019594560054@
 1 WIFE @I6000000019594325656@
+1 MARR
 0 TRLR

@@ -1,36 +1,49 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:4275395618020068615
 0 @I4275395618020068615@ INDI
 1 NAME Christen Lauritsen Hillemand
 1 SEX M
 1 RFN geni:4275395618020068615
+1 SOUR Geni profile geni:4275395618020068615
 0 @I4275583273970045423@ INDI
 1 NAME Laurits Sørensen Hilleman
 1 SEX M
 1 RFN geni:4275583273970045423
+1 SOUR Geni profile geni:4275395618020068615
+1 NOTE card dates: born 1625-uu-uu, died 1709-uu-uu
 0 @I4275583289130033084@ INDI
 1 NAME Maren Gabrielsdatter Lind
 1 SEX F
 1 RFN geni:4275583289130033084
+1 SOUR Geni profile geni:4275395618020068615
+1 NOTE card dates: born 1621-uu-uu, died 1695-uu-uu
 0 @I4275395641540033051@ INDI
 1 NAME Anne Sørensdatter Hofmann
 1 SEX F
 1 RFN geni:4275395641540033051
+1 SOUR Geni profile geni:4275395618020068615
+1 NOTE card dates: born 1660-uu-uu, died 1723-uu-uu
 0 @I4275364558860033048@ INDI
 1 NAME Anne Marie Helmann
 1 SEX F
 1 RFN geni:4275364558860033048
+1 SOUR Geni profile geni:4275395618020068615
+1 NOTE card dates: born 1697-07-14, died 1750-10-02
 0 @I6000000025417643394@ INDI
 1 NAME Lars Christensen Hilmand
 1 SEX M
 1 RFN geni:6000000025417643394
+1 SOUR Geni profile geni:4275395618020068615
+1 NOTE card dates: born 1686-07-uu, died 1728-06-28
 0 @I6000000010598672967@ INDI
 1 NAME Helle Christensen Hellemann
 1 SEX M
 1 RFN geni:6000000010598672967
+1 SOUR Geni profile geni:4275395618020068615
+1 NOTE card dates: born 1690-uu-uu, died 1750-uu-uu
 0 @F9990004455333154444@ FAM
 1 HUSB @I4275583273970045423@
 1 WIFE @I4275583289130033084@
@@ -38,9 +51,10 @@
 0 @F9990225382756205640@ FAM
 1 HUSB @I4275395618020068615@
 1 CHIL @I4275364558860033048@
-1 CHIL @I6000000010598672967@
 1 CHIL @I6000000025417643394@
+1 CHIL @I6000000010598672967@
 0 @F9990153808335774118@ FAM
 1 HUSB @I4275395618020068615@
 1 WIFE @I4275395641540033051@
+1 MARR
 0 TRLR

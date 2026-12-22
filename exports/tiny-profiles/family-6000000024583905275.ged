@@ -1,28 +1,37 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000024583905275
 0 @I6000000024583905275@ INDI
 1 NAME Kerstin Jönsdotter
 1 SEX F
 1 RFN geni:6000000024583905275
+1 SOUR Geni profile geni:6000000024583905275
 0 @I6000000177987510843@ INDI
 1 NAME Jöns Persson
 1 SEX M
 1 RFN geni:6000000177987510843
+1 SOUR Geni profile geni:6000000024583905275
+1 NOTE card dates: born 1689-uu-uu, died 1749-06-02
 0 @I6000000177987312850@ INDI
 1 NAME Märeta Andersdotter
 1 SEX F
 1 RFN geni:6000000177987312850
+1 SOUR Geni profile geni:6000000024583905275
+1 NOTE card dates: born 1687-uu-uu, died 1762-04-21
 0 @I6000000024583496161@ INDI
 1 NAME Hans Olofsson
 1 SEX M
 1 RFN geni:6000000024583496161
+1 SOUR Geni profile geni:6000000024583905275
+1 NOTE card dates: born 1712-08-01, died 1767-05-22
 0 @I6000000017512579814@ INDI
 1 NAME Jöns Hansson
 1 SEX M
 1 RFN geni:6000000017512579814
+1 SOUR Geni profile geni:6000000024583905275
+1 NOTE card dates: born 1745-uu-uu, died 1815-uu-uu
 0 @F9990240600054811509@ FAM
 1 HUSB @I6000000177987510843@
 1 WIFE @I6000000177987312850@
@@ -33,4 +42,5 @@
 0 @F9990184063310748253@ FAM
 1 HUSB @I6000000024583496161@
 1 WIFE @I6000000024583905275@
+1 MARR
 0 TRLR

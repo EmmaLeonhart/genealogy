@@ -1,71 +1,95 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000004647605698
 0 @I6000000004647605698@ INDI
 1 NAME Anne Ludvigsdatter Barsebek
 1 SEX F
 1 RFN geni:6000000004647605698
+1 SOUR Geni profile geni:6000000004647605698
 0 @I6000000007773654412@ INDI
 1 NAME Ludvig Gotskalksson Barsebek
 1 SEX M
 1 RFN geni:6000000007773654412
+1 SOUR Geni profile geni:6000000004647605698
+1 NOTE card dates: born 1350-uu-uu, died 1413-uu-uu
 0 @I6000000001827572132@ INDI
 1 NAME Magdalena Endsdatter Barsebæk (Svare)
 1 SEX F
 1 RFN geni:6000000001827572132
+1 SOUR Geni profile geni:6000000004647605698
+1 NOTE card dates: born 1380-uu-uu, died ?
 0 @I6000000001169126886@ INDI
 1 NAME Hans (Johannes) Jannikusson Kruckow
 1 SEX M
 1 RFN geni:6000000001169126886
+1 SOUR Geni profile geni:6000000004647605698
+1 NOTE card dates: born 1400-uu-uu, died 1453-10-08
 0 @I6000000002893824611@ INDI
 1 NAME Hans Hanson Kruckow
 1 SEX M
 1 RFN geni:6000000002893824611
+1 SOUR Geni profile geni:6000000004647605698
+1 NOTE card dates: born 1440-uu-uu, died 1524-uu-uu
 0 @I6000000007588187344@ INDI
 1 NAME Lauritz Hanssøn Foss
 1 SEX M
 1 RFN geni:6000000007588187344
+1 SOUR Geni profile geni:6000000004647605698
+1 NOTE card dates: born 1440-uu-uu, died ?
 0 @I6000000001344573511@ INDI
 1 NAME Margreta Johannesdatter Kruckow
 1 SEX F
 1 RFN geni:6000000001344573511
+1 SOUR Geni profile geni:6000000004647605698
+1 NOTE card dates: born 1445-uu-uu, died 1500-uu-uu
 0 @I6000000004647605726@ INDI
 1 NAME Henrik Ludvigsen Barsebek
 1 SEX M
 1 RFN geni:6000000004647605726
+1 SOUR Geni profile geni:6000000004647605698
+1 NOTE card dates: born 1414-uu-uu, died ?
 0 @I6000000001505002916@ INDI
 1 NAME Sophie Barsebek
 1 SEX F
 1 RFN geni:6000000001505002916
+1 SOUR Geni profile geni:6000000004647605698
+1 NOTE card dates: born 1426-uu-uu, died ?
 0 @I6000000001505002925@ INDI
 1 NAME Bulow Barsebek
 1 SEX M
 1 RFN geni:6000000001505002925
+1 SOUR Geni profile geni:6000000004647605698
+1 NOTE card dates: born 1420-uu-uu, died ?
 0 @I6000000001505005334@ INDI
 1 NAME Albrecht Barsebek
 1 SEX M
 1 RFN geni:6000000001505005334
+1 SOUR Geni profile geni:6000000004647605698
+1 NOTE card dates: born 1418-uu-uu, died ?
 0 @I6000000007773104021@ INDI
 1 NAME Cecilie Ludvigsdatter Barsebek
 1 SEX F
 1 RFN geni:6000000007773104021
+1 SOUR Geni profile geni:6000000004647605698
+1 NOTE card dates: born ?, died 1450-04-07
 0 @F9990106491852251678@ FAM
 1 HUSB @I6000000007773654412@
 1 WIFE @I6000000001827572132@
 1 CHIL @I6000000004647605698@
+1 CHIL @I6000000004647605726@
 1 CHIL @I6000000001505002916@
 1 CHIL @I6000000001505002925@
 1 CHIL @I6000000001505005334@
-1 CHIL @I6000000004647605726@
 1 CHIL @I6000000007773104021@
 0 @F9990076458159164789@ FAM
 1 WIFE @I6000000004647605698@
-1 CHIL @I6000000001344573511@
 1 CHIL @I6000000002893824611@
 1 CHIL @I6000000007588187344@
+1 CHIL @I6000000001344573511@
 0 @F9990005058281863935@ FAM
 1 HUSB @I6000000001169126886@
 1 WIFE @I6000000004647605698@
+1 MARR
 0 TRLR

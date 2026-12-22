@@ -1,24 +1,31 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000037581589491
 0 @I6000000037581589491@ INDI
 1 NAME Unto Uuno Uotila
 1 SEX M
 1 RFN geni:6000000037581589491
+1 SOUR Geni profile geni:6000000037581589491
 0 @I6000000066824269825@ INDI
 1 NAME Frans Evert Juhanpoika Uotila
 1 SEX M
 1 RFN geni:6000000066824269825
+1 SOUR Geni profile geni:6000000037581589491
+1 NOTE card dates: born 1885-05-15, died 1939-09-04
 0 @I6000000066824616833@ INDI
 1 NAME Maria Elise Helena Uotila
 1 SEX F
 1 RFN geni:6000000066824616833
+1 SOUR Geni profile geni:6000000037581589491
+1 NOTE card dates: born 1890-08-03, died ?
 0 @I6000000066815625821@ INDI
 1 NAME Hilkka-Liisa Tiisala
 1 SEX F
 1 RFN geni:6000000066815625821
+1 SOUR Geni profile geni:6000000037581589491
+1 NOTE card dates: born 1919-11-28, died ?
 0 @F9990125911668391835@ FAM
 1 HUSB @I6000000066824269825@
 1 WIFE @I6000000066824616833@
@@ -26,4 +33,5 @@
 0 @F9990037414737554408@ FAM
 1 HUSB @I6000000037581589491@
 1 WIFE @I6000000066815625821@
+1 MARR
 0 TRLR

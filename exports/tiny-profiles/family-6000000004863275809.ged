@@ -1,36 +1,49 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000004863275809
 0 @I6000000004863275809@ INDI
 1 NAME Anna Nilsdotter
 1 SEX F
 1 RFN geni:6000000004863275809
+1 SOUR Geni profile geni:6000000004863275809
 0 @I6000000004863611375@ INDI
 1 NAME Nils Andersson
 1 SEX M
 1 RFN geni:6000000004863611375
+1 SOUR Geni profile geni:6000000004863275809
+1 NOTE card dates: born 1644-uu-uu, died 1729-uu-uu
 0 @I6000000021050534654@ INDI
 1 NAME Kerstin Holgersdotter
 1 SEX F
 1 RFN geni:6000000021050534654
+1 SOUR Geni profile geni:6000000004863275809
+1 NOTE card dates: born ?, died 1718-uu-uu
 0 @I6000000004863453409@ INDI
 1 NAME Anders Nilsson
 1 SEX M
 1 RFN geni:6000000004863453409
+1 SOUR Geni profile geni:6000000004863275809
+1 NOTE card dates: born 1655-uu-uu, died 1716-uu-uu
 0 @I6000000011079343735@ INDI
 1 NAME Per Andersson Roth
 1 SEX M
 1 RFN geni:6000000011079343735
+1 SOUR Geni profile geni:6000000004863275809
+1 NOTE card dates: born 1683-uu-uu, died 1710-uu-uu
 0 @I6000000004863416510@ INDI
 1 NAME Nils Andersson Roth
 1 SEX M
 1 RFN geni:6000000004863416510
+1 SOUR Geni profile geni:6000000004863275809
+1 NOTE card dates: born 1702-uu-uu, died 1766-uu-uu
 0 @I6000000021050580493@ INDI
 1 NAME Anders Nilsson
 1 SEX M
 1 RFN geni:6000000021050580493
+1 SOUR Geni profile geni:6000000004863275809
+1 NOTE card dates: born 1683-uu-uu, died 1744-uu-uu
 0 @F9990219338794262079@ FAM
 1 HUSB @I6000000004863611375@
 1 WIFE @I6000000021050534654@
@@ -38,9 +51,10 @@
 1 CHIL @I6000000021050580493@
 0 @F9990191152175292689@ FAM
 1 WIFE @I6000000004863275809@
-1 CHIL @I6000000004863416510@
 1 CHIL @I6000000011079343735@
+1 CHIL @I6000000004863416510@
 0 @F9990190137702770285@ FAM
 1 HUSB @I6000000004863453409@
 1 WIFE @I6000000004863275809@
+1 MARR
 0 TRLR

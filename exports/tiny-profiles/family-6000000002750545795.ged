@@ -1,51 +1,67 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000002750545795
 0 @I6000000002750545795@ INDI
 1 NAME Richardis VON NORTAL von Sponheim
 1 SEX F
 1 RFN geni:6000000002750545795
+1 SOUR Geni profile geni:6000000002750545795
 0 @I6000000008469756742@ INDI
 1 NAME Engelbert IV, Graf im Inngau
 1 SEX M
 1 RFN geni:6000000008469756742
+1 SOUR Geni profile geni:6000000002750545795
+1 NOTE card dates: born 990-uu-uu, died 1040-03-15
 0 @I6000000003858547566@ INDI
 1 NAME Luitgard, Gräfin im Inngau
 1 SEX F
 1 RFN geni:6000000003858547566
+1 SOUR Geni profile geni:6000000002750545795
+1 NOTE card dates: born 1012-uu-uu, died 1050-uu-uu
 0 @I6000000002750141103@ INDI
 1 NAME Count Siegfried I von Sponheim, Graf im Pustertal
 1 SEX M
 1 RFN geni:6000000002750141103
+1 SOUR Geni profile geni:6000000002750545795
+1 NOTE card dates: born 1000-uu-uu, died 1065-02-07
 0 @I6000000010226740465@ INDI
 1 NAME Engelbert I von Sponheim, Markgraf von Istrien
 1 SEX M
 1 RFN geni:6000000010226740465
+1 SOUR Geni profile geni:6000000002750545795
+1 NOTE card dates: born 1040-uu-uu, died 1096-04-01
 0 @I6000000003827624086@ INDI
 1 NAME Hermann Burggraf von Magdeburg, Burggraf von Magdeburg
 1 SEX M
 1 RFN geni:6000000003827624086
+1 SOUR Geni profile geni:6000000002750545795
+1 NOTE card dates: born 1045-uu-uu, died 1118-07-22
 0 @I6000000002187812781@ INDI
 1 NAME Eberhard Stephan Graf von Sponheim
 1 SEX M
 1 RFN geni:6000000002187812781
+1 SOUR Geni profile geni:6000000002750545795
+1 NOTE card dates: born 1052-uu-uu, died 1080-uu-uu
 0 @I6000000035274354531@ INDI
 1 NAME Hartwig von Sponheim
 1 SEX M
 1 RFN geni:6000000035274354531
+1 SOUR Geni profile geni:6000000002750545795
+1 NOTE card dates: born ?, died 1102-06-17
 0 @F9990167428885335859@ FAM
 1 HUSB @I6000000008469756742@
 1 WIFE @I6000000003858547566@
 1 CHIL @I6000000002750545795@
 0 @F9990179224982216088@ FAM
 1 WIFE @I6000000002750545795@
-1 CHIL @I6000000002187812781@
-1 CHIL @I6000000003827624086@
 1 CHIL @I6000000010226740465@
+1 CHIL @I6000000003827624086@
+1 CHIL @I6000000002187812781@
 1 CHIL @I6000000035274354531@
 0 @F9990106926348768011@ FAM
 1 HUSB @I6000000002750141103@
 1 WIFE @I6000000002750545795@
+1 MARR
 0 TRLR

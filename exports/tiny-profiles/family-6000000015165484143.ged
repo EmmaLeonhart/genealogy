@@ -1,34 +1,53 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000015165484143
 0 @I6000000015165484143@ INDI
 1 NAME Olaf Helliesen Lange
 1 SEX M
 1 RFN geni:6000000015165484143
+1 SOUR Geni profile geni:6000000015165484143
 0 @I6000000015130348717@ INDI
 1 NAME Emil Lange, I
 1 SEX M
 1 RFN geni:6000000015130348717
+1 SOUR Geni profile geni:6000000015165484143
+1 NOTE card dates: born 1821-07-31, died 1904-07-21
 0 @I6000000015130455953@ INDI
 1 NAME Marthe Gurine Ingeborg Marie Lange
 1 SEX F
 1 RFN geni:6000000015130455953
+1 SOUR Geni profile geni:6000000015165484143
+1 NOTE card dates: born 1840-10-24, died 1916-02-08
 0 @I6000000015165062697@ INDI
 1 NAME Johan Christian Vibe Lange
+1 SEX M
 1 RFN geni:6000000015165062697
+1 SOUR Geni profile geni:6000000015165484143
+1 NOTE half brother of geni:6000000015165484143, as the page says
+1 NOTE card dates: born 1853-05-21, died 1937-01-02
 0 @I6000000015164888405@ INDI
 1 NAME Christiane Antoinette Hansen
 1 SEX F
 1 RFN geni:6000000015164888405
+1 SOUR Geni profile geni:6000000015165484143
+1 NOTE half sister of geni:6000000015165484143, as the page says
+1 NOTE card dates: born 1856-06-03, died 1941-10-24
 0 @I6000000015165216644@ INDI
 1 NAME Bernt Christopher Lange, V
+1 SEX M
 1 RFN geni:6000000015165216644
+1 SOUR Geni profile geni:6000000015165484143
+1 NOTE half brother of geni:6000000015165484143, as the page says
+1 NOTE card dates: born 1859-07-02, died ?
 0 @I6000000015130528407@ INDI
 1 NAME Mathilde Magdalena Christence Antoinette Lange
 1 SEX F
 1 RFN geni:6000000015130528407
+1 SOUR Geni profile geni:6000000015165484143
+1 NOTE stepmother of geni:6000000015165484143, as the page says
+1 NOTE card dates: born 1832-05-20, died 1868-09-03
 0 @F9990059766165871696@ FAM
 1 HUSB @I6000000015130348717@
 1 WIFE @I6000000015130455953@

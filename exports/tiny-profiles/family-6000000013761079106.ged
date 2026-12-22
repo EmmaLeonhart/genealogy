@@ -1,42 +1,60 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000013761079106
 0 @I6000000013761079106@ INDI
 1 NAME Gunnar Bull-Gundersen
 1 SEX M
 1 RFN geni:6000000013761079106
+1 SOUR Geni profile geni:6000000013761079106
 0 @I6000000013761102126@ INDI
 1 NAME Gunnar Gundersen
 1 SEX M
 1 RFN geni:6000000013761102126
+1 SOUR Geni profile geni:6000000013761079106
+1 NOTE card dates: born 1898-01-01, died 1950-06-22
 0 @I6000000033799670318@ INDI
 1 NAME Synnøve Gundersen
 1 SEX F
 1 RFN geni:6000000033799670318
+1 SOUR Geni profile geni:6000000013761079106
+1 NOTE card dates: born 1903-03-31, died 1980-10-20
 0 @I6000000013761078027@ INDI
 1 NAME <private> Bull-Gundersen (Riise)
 1 RFN geni:6000000013761078027
+1 SOUR Geni profile geni:6000000013761079106
 0 @I6000000014328557098@ INDI
 1 NAME <private> Bull-Gundersen
 1 RFN geni:6000000014328557098
+1 SOUR Geni profile geni:6000000013761079106
 0 @I6000000013760965108@ INDI
 1 NAME <private> Bull-Gundersen
 1 RFN geni:6000000013760965108
+1 SOUR Geni profile geni:6000000013761079106
 0 @I6000000038886968686@ INDI
 1 NAME Reidar Bull Gundersen
 1 SEX M
 1 RFN geni:6000000038886968686
+1 SOUR Geni profile geni:6000000013761079106
 0 @I6000000038887151711@ INDI
 1 NAME unknown Gundersen
 1 RFN geni:6000000038887151711
+1 SOUR Geni profile geni:6000000013761079106
 0 @I6000000026717659045@ INDI
 1 NAME Anne Margrethe Munthe
+1 SEX F
 1 RFN geni:6000000026717659045
+1 SOUR Geni profile geni:6000000013761079106
+1 NOTE half sister of geni:6000000013761079106, as the page says
+1 NOTE card dates: born 1924-10-20, died 1928-08-07
 0 @I6000000002702279816@ INDI
 1 NAME Gerhard Munthe
+1 SEX M
 1 RFN geni:6000000002702279816
+1 SOUR Geni profile geni:6000000013761079106
+1 NOTE mother's ex-husband of geni:6000000013761079106, as the page says
+1 NOTE card dates: born 1891-07-05, died 1957-uu-uu
 0 @F9990192640342025420@ FAM
 1 HUSB @I6000000013761102126@
 1 WIFE @I6000000033799670318@
@@ -45,9 +63,10 @@
 1 CHIL @I6000000038887151711@
 0 @F9990076213103702667@ FAM
 1 HUSB @I6000000013761079106@
-1 CHIL @I6000000013760965108@
 1 CHIL @I6000000014328557098@
+1 CHIL @I6000000013760965108@
 0 @F9990060619546425024@ FAM
 1 HUSB @I6000000013761079106@
 1 WIFE @I6000000013761078027@
+1 MARR
 0 TRLR

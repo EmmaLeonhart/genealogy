@@ -1,34 +1,49 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000178955260842
 0 @I6000000178955260842@ INDI
 1 NAME Carl Gustaf Thomson
 1 SEX M
 1 RFN geni:6000000178955260842
+1 SOUR Geni profile geni:6000000178955260842
 0 @I6000000138541359824@ INDI
 1 NAME Johan Thomson
 1 SEX M
 1 RFN geni:6000000138541359824
+1 SOUR Geni profile geni:6000000178955260842
+1 NOTE card dates: born 1775-12-08, died 1843-uu-uu
 0 @I6000000178955066855@ INDI
 1 NAME Christina Andersson
 1 SEX F
 1 RFN geni:6000000178955066855
+1 SOUR Geni profile geni:6000000178955260842
+1 NOTE card dates: born 1789-09-01, died ?
 0 @I6000000178956015834@ INDI
 1 NAME Bothilda Andersdotter
 1 RFN geni:6000000178956015834
+1 SOUR Geni profile geni:6000000178955260842
+1 NOTE card dates: born 1822-12-10, died 1876-03-16
 0 @I6000000178955719831@ INDI
 1 NAME Carolina Thomson
 1 SEX F
 1 RFN geni:6000000178955719831
+1 SOUR Geni profile geni:6000000178955260842
+1 NOTE card dates: born 1850-10-17, died 1928-01-20
 0 @I6000000178956203824@ INDI
 1 NAME Johan Axel Thomson
 1 SEX M
 1 RFN geni:6000000178956203824
+1 SOUR Geni profile geni:6000000178955260842
+1 NOTE card dates: born 1858-03-29, died 1907-08-04
 0 @I6000000178956626840@ INDI
 1 NAME Nils Edvard
+1 SEX M
 1 RFN geni:6000000178956626840
+1 SOUR Geni profile geni:6000000178955260842
+1 NOTE partner's son of geni:6000000178955260842, as the page says
+1 NOTE card dates: born 1862-03-03, died 1868-06-04
 0 @F9990158482440732433@ FAM
 1 HUSB @I6000000138541359824@
 1 WIFE @I6000000178955066855@

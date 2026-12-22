@@ -1,31 +1,44 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000079267271590
 0 @I6000000079267271590@ INDI
 1 NAME Anitra Linnéa Christina Karsten
 1 SEX F
 1 RFN geni:6000000079267271590
+1 SOUR Geni profile geni:6000000079267271590
 0 @I6000000003116932225@ INDI
 1 NAME Erland August Karsten
 1 SEX M
 1 RFN geni:6000000003116932225
+1 SOUR Geni profile geni:6000000079267271590
+1 NOTE card dates: born 1874-02-17, died 1928-07-25
 0 @I6000000014349023517@ INDI
 1 NAME Mary Walmquist
 1 SEX F
 1 RFN geni:6000000014349023517
+1 SOUR Geni profile geni:6000000079267271590
+1 NOTE card dates: born 1868-05-01, died 1913-02-10
 0 @I6000000014349082143@ INDI
 1 NAME Carl Carl Gustav Ehrenfried Wollert
 1 SEX M
 1 RFN geni:6000000014349082143
+1 SOUR Geni profile geni:6000000079267271590
+1 NOTE half brother of geni:6000000079267271590, as the page says
+1 NOTE card dates: born 1894-uu-uu, died 1918-uu-uu
 0 @I6000000014348875687@ INDI
 1 NAME Oskar Ehrenfried Wollert
 1 SEX M
 1 RFN geni:6000000014348875687
+1 SOUR Geni profile geni:6000000079267271590
+1 NOTE stepfather of geni:6000000079267271590, as the page says
+1 NOTE card dates: born 1868-07-21, died 1909-12-02
 0 @I6000000014349078084@ INDI
 1 NAME <private> Wollert
 1 RFN geni:6000000014349078084
+1 SOUR Geni profile geni:6000000079267271590
+1 NOTE step-sibling of geni:6000000079267271590, as the page says
 0 @F9990034021514418894@ FAM
 1 HUSB @I6000000003116932225@
 1 WIFE @I6000000014349023517@

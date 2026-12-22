@@ -1,89 +1,120 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000006127322318
 0 @I6000000006127322318@ INDI
 1 NAME Estrid Knutsdotter (Hård af Torestorp)
 1 SEX F
 1 RFN geni:6000000006127322318
+1 SOUR Geni profile geni:6000000006127322318
 0 @I6000000004456080013@ INDI
 1 NAME Knut Bengtsson, till Mollungen (Hård af Torestorp)
 1 SEX M
 1 RFN geni:6000000004456080013
+1 SOUR Geni profile geni:6000000006127322318
+1 NOTE card dates: born 1522-uu-uu, died 1575-uu-uu
 0 @I6000000006127322330@ INDI
 1 NAME Märta Pedersdotter till Hårdinge
 1 SEX F
 1 RFN geni:6000000006127322330
+1 SOUR Geni profile geni:6000000006127322318
+1 NOTE card dates: born 1523-uu-uu, died 1560-uu-uu
 0 @I6000000004455240002@ INDI
 1 NAME Claes Arvidsson Uggla, till Påarp
 1 SEX M
 1 RFN geni:6000000004455240002
+1 SOUR Geni profile geni:6000000006127322318
+1 NOTE card dates: born 1546-uu-uu, died 1611-uu-uu
 0 @I6000000004456897015@ INDI
 1 NAME Göran Claesson Uggla, till Påarp (stamfar Påarps ättegren)
 1 SEX M
 1 RFN geni:6000000004456897015
+1 SOUR Geni profile geni:6000000006127322318
+1 NOTE card dates: born 1581-uu-uu, died 1627-06-09
 0 @I6000000004457022019@ INDI
 1 NAME Adm. Claes Claesson Uggla, till Kaggnäs (stamfar Finska ättegren)
 1 SEX M
 1 RFN geni:6000000004457022019
+1 SOUR Geni profile geni:6000000006127322318
+1 NOTE card dates: born 1583-uu-uu, died 1624-uu-uu
 0 @I6000000004368620555@ INDI
 1 NAME Brita Claesdotter Uggla, till Riddaretorp
 1 SEX F
 1 RFN geni:6000000004368620555
+1 SOUR Geni profile geni:6000000006127322318
+1 NOTE card dates: born 1584-uu-uu, died 1651-07-02
 0 @I6000000011571843547@ INDI
 1 NAME Märta Claesdotter Uggla
 1 SEX F
 1 RFN geni:6000000011571843547
+1 SOUR Geni profile geni:6000000006127322318
+1 NOTE card dates: born 1585-uu-uu, died 1657-07-10
 0 @I6000000004457023001@ INDI
 1 NAME Knut Claesson Uggla, till Lastorp (stamfar Claestorps ättegren)
 1 SEX M
 1 RFN geni:6000000004457023001
+1 SOUR Geni profile geni:6000000006127322318
+1 NOTE card dates: born 1587-uu-uu, died 1634-04-27
 0 @I6000000004457114006@ INDI
 1 NAME Lt. Col. Jakob Claesson Uggla, till Saleby
 1 SEX M
 1 RFN geni:6000000004457114006
+1 SOUR Geni profile geni:6000000006127322318
+1 NOTE card dates: born 1589-uu-uu, died 1654-05-24
 0 @I6000000006127509428@ INDI
 1 NAME Col. Johan Uggla, till Dömö (Stamfar Averstads och Krokstads ättegren)
 1 SEX M
 1 RFN geni:6000000006127509428
+1 SOUR Geni profile geni:6000000006127322318
+1 NOTE card dates: born 1590-uu-uu, died 1649-07-16
 0 @I6000000031629513981@ INDI
 1 NAME Märta Knutsdotter (Hård af Torestorp)
 1 SEX F
 1 RFN geni:6000000031629513981
+1 SOUR Geni profile geni:6000000006127322318
+1 NOTE card dates: born 1552-uu-uu, died 1620-uu-uu
 0 @I6000000006329399645@ INDI
 1 NAME Bengt Knutsson, till Ikornatorp (Hård af Torestorp)
 1 SEX M
 1 RFN geni:6000000006329399645
+1 SOUR Geni profile geni:6000000006127322318
+1 NOTE card dates: born 1556-uu-uu, died 1611-uu-uu
 0 @I6000000013306287639@ INDI
 1 NAME Beata Knutsdotter Hård af Torestorp
 1 SEX F
 1 RFN geni:6000000013306287639
+1 SOUR Geni profile geni:6000000006127322318
 0 @I6000000007511975199@ INDI
 1 NAME Claes Knutsson, till Mollungen (Hård af Torestorp)
 1 SEX M
 1 RFN geni:6000000007511975199
+1 SOUR Geni profile geni:6000000006127322318
 0 @I6000000010889891104@ INDI
 1 NAME Karin Pedersdotter Hård av Segerstad
+1 SEX F
 1 RFN geni:6000000010889891104
+1 SOUR Geni profile geni:6000000006127322318
+1 NOTE half sibling of geni:6000000006127322318, as the page says
 0 @F9990227112914217331@ FAM
 1 HUSB @I6000000004456080013@
 1 WIFE @I6000000006127322330@
 1 CHIL @I6000000006127322318@
-1 CHIL @I6000000006329399645@
-1 CHIL @I6000000007511975199@
-1 CHIL @I6000000013306287639@
 1 CHIL @I6000000031629513981@
+1 CHIL @I6000000006329399645@
+1 CHIL @I6000000013306287639@
+1 CHIL @I6000000007511975199@
 0 @F9990219494301415345@ FAM
 1 WIFE @I6000000006127322318@
-1 CHIL @I6000000004368620555@
 1 CHIL @I6000000004456897015@
 1 CHIL @I6000000004457022019@
+1 CHIL @I6000000004368620555@
+1 CHIL @I6000000011571843547@
 1 CHIL @I6000000004457023001@
 1 CHIL @I6000000004457114006@
 1 CHIL @I6000000006127509428@
-1 CHIL @I6000000011571843547@
 0 @F9990109092265665071@ FAM
 1 HUSB @I6000000004455240002@
 1 WIFE @I6000000006127322318@
+1 MARR
 0 TRLR

@@ -1,36 +1,45 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000071408689846
 0 @I6000000071408689846@ INDI
 1 NAME Tuomo Mannermaa
 1 SEX M
 1 RFN geni:6000000071408689846
+1 SOUR Geni profile geni:6000000071408689846
 0 @I6000000031451333105@ INDI
 1 NAME Johannes Abraham Juhonpoika Mannermaa
 1 SEX M
 1 RFN geni:6000000031451333105
+1 SOUR Geni profile geni:6000000071408689846
+1 NOTE card dates: born 1903-01-03, died 1941-03-07
 0 @I6000000031451494854@ INDI
 1 NAME Aili Martha Mannermaa
 1 SEX F
 1 RFN geni:6000000031451494854
+1 SOUR Geni profile geni:6000000071408689846
+1 NOTE card dates: born 1903-08-02, died 1988-08-15
 0 @I6000000071408312014@ INDI
 1 NAME <private> (Häkkinen)
 1 RFN geni:6000000071408312014
+1 SOUR Geni profile geni:6000000071408689846
 0 @I6000000031451298207@ INDI
 1 NAME <private> Seppänen (Mannermaa)
 1 RFN geni:6000000031451298207
+1 SOUR Geni profile geni:6000000071408689846
 0 @I6000000031451246296@ INDI
 1 NAME <private> (Mannermaa)
 1 RFN geni:6000000031451246296
+1 SOUR Geni profile geni:6000000071408689846
 0 @F9990034716246237508@ FAM
 1 HUSB @I6000000031451333105@
 1 WIFE @I6000000031451494854@
 1 CHIL @I6000000071408689846@
-1 CHIL @I6000000031451246296@
 1 CHIL @I6000000031451298207@
+1 CHIL @I6000000031451246296@
 0 @F9990177569063065285@ FAM
 1 HUSB @I6000000071408689846@
 1 WIFE @I6000000071408312014@
+1 MARR
 0 TRLR

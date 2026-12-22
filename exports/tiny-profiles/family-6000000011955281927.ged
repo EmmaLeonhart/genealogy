@@ -1,28 +1,37 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000011955281927
 0 @I6000000011955281927@ INDI
 1 NAME Cæsar Peter Møller Boeck
 1 SEX M
 1 RFN geni:6000000011955281927
+1 SOUR Geni profile geni:6000000011955281927
 0 @I6000000011954163674@ INDI
 1 NAME Caesar Boeck
 1 SEX M
 1 RFN geni:6000000011954163674
+1 SOUR Geni profile geni:6000000011955281927
+1 NOTE card dates: born 1807-uu-uu, died 1884-05-12
 0 @I6000000016507237215@ INDI
 1 NAME Elen Petronelle Boeck
 1 SEX F
 1 RFN geni:6000000016507237215
+1 SOUR Geni profile geni:6000000011955281927
+1 NOTE card dates: born 1819-08-31, died 1884-01-30
 0 @I6000000012559441226@ INDI
 1 NAME Hansine Sørine Boeck
 1 SEX F
 1 RFN geni:6000000012559441226
+1 SOUR Geni profile geni:6000000011955281927
+1 NOTE card dates: born 1862-03-25, died 1951-07-23
 0 @I6000000000767552283@ INDI
 1 NAME Wilhelmine Margrethe Bang
 1 SEX F
 1 RFN geni:6000000000767552283
+1 SOUR Geni profile geni:6000000011955281927
+1 NOTE card dates: born 1843-08-26, died 1878-10-21
 0 @F9990026310279329891@ FAM
 1 HUSB @I6000000011954163674@
 1 WIFE @I6000000016507237215@
@@ -31,4 +40,5 @@
 0 @F9990071532325851296@ FAM
 1 HUSB @I6000000011955281927@
 1 WIFE @I6000000012559441226@
+1 MARR
 0 TRLR

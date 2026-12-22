@@ -1,61 +1,81 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000003491988831
 0 @I6000000003491988831@ INDI
 1 NAME Samuel Jonson Raustad
 1 SEX M
 1 RFN geni:6000000003491988831
+1 SOUR Geni profile geni:6000000003491988831
 0 @I6000000003491988836@ INDI
 1 NAME Jon Olson Raustad
 1 SEX M
 1 RFN geni:6000000003491988836
+1 SOUR Geni profile geni:6000000003491988831
+1 NOTE card dates: born 1708-09-29, died 1769-uu-uu
 0 @I6000000003491988841@ INDI
 1 NAME Kirsten Gabrielsdatter Austråt
 1 SEX F
 1 RFN geni:6000000003491988841
+1 SOUR Geni profile geni:6000000003491988831
+1 NOTE card dates: born 1712-03-05, died 1778-03-08
 0 @I6000000003491988826@ INDI
 1 NAME Marta Jonsdatter Li
 1 SEX F
 1 RFN geni:6000000003491988826
+1 SOUR Geni profile geni:6000000003491988831
+1 NOTE card dates: born 1751-uu-uu, died ?
 0 @I6000000003732742137@ INDI
 1 NAME Jon Samuelsen Raustad
 1 SEX M
 1 RFN geni:6000000003732742137
+1 SOUR Geni profile geni:6000000003491988831
+1 NOTE card dates: born 1779-uu-uu, died 1837-04-21
 0 @I6000000111817455021@ INDI
 1 NAME Eunice Nix
 1 SEX F
 1 RFN geni:6000000111817455021
+1 SOUR Geni profile geni:6000000003491988831
+1 NOTE card dates: born 1729-09-29, died 1757-uu-uu
 0 @I6000000003491988846@ INDI
 1 NAME Kari Jonsdatter Raustad
 1 SEX F
 1 RFN geni:6000000003491988846
+1 SOUR Geni profile geni:6000000003491988831
+1 NOTE card dates: born 1735-uu-uu, died ?
 0 @I6000000003491988851@ INDI
 1 NAME Ola Jonson Folkvår
 1 SEX M
 1 RFN geni:6000000003491988851
+1 SOUR Geni profile geni:6000000003491988831
+1 NOTE card dates: born 1737-uu-uu, died 1805-uu-uu
 0 @I6000000003491988856@ INDI
 1 NAME Helga Jonsdatter Raustad
 1 SEX F
 1 RFN geni:6000000003491988856
+1 SOUR Geni profile geni:6000000003491988831
+1 NOTE card dates: born 1739-uu-uu, died 1824-04-26
 0 @I6000000003491988861@ INDI
 1 NAME Gabriel Jonson Malmeim
 1 SEX M
 1 RFN geni:6000000003491988861
+1 SOUR Geni profile geni:6000000003491988831
+1 NOTE card dates: born 1745-uu-uu, died 1814-uu-uu
 0 @F9990172762544989501@ FAM
 1 HUSB @I6000000003491988836@
 1 WIFE @I6000000003491988841@
 1 CHIL @I6000000003491988831@
+1 CHIL @I6000000111817455021@
 1 CHIL @I6000000003491988846@
 1 CHIL @I6000000003491988851@
 1 CHIL @I6000000003491988856@
 1 CHIL @I6000000003491988861@
-1 CHIL @I6000000111817455021@
 0 @F9990194496869115006@ FAM
 1 HUSB @I6000000003491988831@
 1 CHIL @I6000000003732742137@
 0 @F9990054151903504882@ FAM
 1 HUSB @I6000000003491988831@
 1 WIFE @I6000000003491988826@
+1 MARR
 0 TRLR

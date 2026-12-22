@@ -1,24 +1,31 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000143231712883
 0 @I6000000143231712883@ INDI
 1 NAME Vincenzo Francesco Maria Errante
 1 SEX M
 1 RFN geni:6000000143231712883
+1 SOUR Geni profile geni:6000000143231712883
 0 @I6000000143231239024@ INDI
 1 NAME Celidonio Luigi Errante
 1 SEX M
 1 RFN geni:6000000143231239024
+1 SOUR Geni profile geni:6000000143231712883
+1 NOTE card dates: born 1863-12-09, died 1951-10-20
 0 @I6000000143231637889@ INDI
 1 NAME Maria Errante
 1 SEX F
 1 RFN geni:6000000143231637889
+1 SOUR Geni profile geni:6000000143231712883
+1 NOTE card dates: born 1863-uu-uu, died 1952-12-10
 0 @I6000000175445901855@ INDI
 1 NAME Guido Errante
 1 SEX M
 1 RFN geni:6000000175445901855
+1 SOUR Geni profile geni:6000000143231712883
+1 NOTE card dates: born 1893-06-07, died ?
 0 @F9990259137214622629@ FAM
 1 HUSB @I6000000143231239024@
 1 WIFE @I6000000143231637889@

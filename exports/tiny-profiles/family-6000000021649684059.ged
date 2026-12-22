@@ -1,36 +1,47 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000021649684059
 0 @I6000000021649684059@ INDI
 1 NAME António Caldeira Cabral
 1 SEX M
 1 RFN geni:6000000021649684059
+1 SOUR Geni profile geni:6000000021649684059
 0 @I6000000021649357634@ INDI
 1 NAME Francisco Augusto Caldeira de Albuquerque Vilhena
 1 SEX M
 1 RFN geni:6000000021649357634
+1 SOUR Geni profile geni:6000000021649684059
 0 @I6000000021649706168@ INDI
 1 NAME Ana Henriqueta Cabral Soares de Albergaria
 1 SEX F
 1 RFN geni:6000000021649706168
+1 SOUR Geni profile geni:6000000021649684059
+1 NOTE card dates: born ?, died 1912-uu-uu
 0 @I6000000022470278356@ INDI
 1 NAME Alice Monteiro Caldeira Cabral
 1 SEX F
 1 RFN geni:6000000022470278356
+1 SOUR Geni profile geni:6000000021649684059
+1 NOTE card dates: born 1885-08-29, died 1961-08-28
 0 @I6000000003152860875@ INDI
 1 NAME Francisco Caldeira Cabral
 1 SEX M
 1 RFN geni:6000000003152860875
+1 SOUR Geni profile geni:6000000021649684059
+1 NOTE card dates: born 1908-10-26, died 1992-11-10
 0 @I6000000011246476671@ INDI
 1 NAME Maria Henriqueta Caldeira Cabral Ferreira da Fonseca
 1 SEX F
 1 RFN geni:6000000011246476671
+1 SOUR Geni profile geni:6000000021649684059
+1 NOTE card dates: born 1910-03-12, died 1999-12-19
 0 @I6000000010292099659@ INDI
 1 NAME Leopoldina Montenegro
 1 SEX F
 1 RFN geni:6000000010292099659
+1 SOUR Geni profile geni:6000000021649684059
 0 @F9990019461242408806@ FAM
 1 HUSB @I6000000021649357634@
 1 WIFE @I6000000021649706168@
@@ -43,4 +54,5 @@
 0 @F9990232769276633741@ FAM
 1 HUSB @I6000000021649684059@
 1 WIFE @I6000000022470278356@
+1 MARR
 0 TRLR

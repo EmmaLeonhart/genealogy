@@ -1,54 +1,76 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000026423927151
 0 @I6000000026423927151@ INDI
 1 NAME Wolfgang Anton de Boor
 1 SEX M
 1 RFN geni:6000000026423927151
+1 SOUR Geni profile geni:6000000026423927151
 0 @I6000000016300437155@ INDI
 1 NAME Wolfgang de Boor
 1 SEX M
 1 RFN geni:6000000016300437155
+1 SOUR Geni profile geni:6000000026423927151
+1 NOTE card dates: born 1881-08-06, died 1967-01-01
 0 @I6000000026424163841@ INDI
 1 NAME Elisabeth (Lisa) de Boor
 1 SEX F
 1 RFN geni:6000000026424163841
+1 SOUR Geni profile geni:6000000026423927151
 0 @I6000000026423681579@ INDI
 1 NAME Marianne (Nanne) Graefin Gezek v. Rittersfeld
 1 SEX F
 1 RFN geni:6000000026423681579
+1 SOUR Geni profile geni:6000000026423927151
+1 NOTE card dates: born 1919-08-02, died 2016-03-26
 0 @I6000000026423983151@ INDI
 1 NAME Ursula Monika Seemann
 1 SEX F
 1 RFN geni:6000000026423983151
+1 SOUR Geni profile geni:6000000026423927151
+1 NOTE card dates: born 1915-03-03, died 2001-05-01
 0 @I6000000026423897249@ INDI
 1 NAME <private> de Boor
 1 RFN geni:6000000026423897249
+1 SOUR Geni profile geni:6000000026423927151
 0 @I6000000204834099821@ INDI
 1 NAME <private> Seemann (de Boor)
 1 RFN geni:6000000204834099821
+1 SOUR Geni profile geni:6000000026423927151
+1 NOTE half sibling of geni:6000000026423927151, as the page says
+1 NOTE card dates: born 1915-03-03, died 2001-05-05
 0 @I6000000204834020827@ INDI
 1 NAME <private> de Boor
 1 RFN geni:6000000204834020827
+1 SOUR Geni profile geni:6000000026423927151
+1 NOTE half sibling of geni:6000000026423927151, as the page says
+1 NOTE card dates: born 1917-02-23, died 2014-05-07
 0 @I6000000204833989869@ INDI
 1 NAME <private> de Boor
 1 RFN geni:6000000204833989869
+1 SOUR Geni profile geni:6000000026423927151
+1 NOTE half sibling of geni:6000000026423927151, as the page says
+1 NOTE card dates: born 1920-06-11, died 2005-10-19
 0 @I6000000204834070821@ INDI
 1 NAME Elisabeth de Boor
 1 SEX F
 1 RFN geni:6000000204834070821
+1 SOUR Geni profile geni:6000000026423927151
+1 NOTE stepmother of geni:6000000026423927151, as the page says
+1 NOTE card dates: born 1894-07-23, died 1957-03-07
 0 @F9990040097166973357@ FAM
 1 HUSB @I6000000016300437155@
 1 WIFE @I6000000026424163841@
 1 CHIL @I6000000026423927151@
-1 CHIL @I6000000026423897249@
 1 CHIL @I6000000026423983151@
-0 @F9990083577126427771@ FAM
-1 HUSB @I6000000026423927151@
-1 WIFE @I6000000026423681579@
+1 CHIL @I6000000026423897249@
 0 @F9990225223199441597@ FAM
 1 HUSB @I6000000016300437155@
 1 WIFE @I6000000204834070821@
+0 @F9990083577126427771@ FAM
+1 HUSB @I6000000026423927151@
+1 WIFE @I6000000026423681579@
+1 MARR
 0 TRLR

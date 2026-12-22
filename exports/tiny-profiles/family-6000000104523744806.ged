@@ -1,54 +1,73 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000104523744806
 0 @I6000000104523744806@ INDI
 1 NAME Prof. Dr. phil. Karl Wilhelm Baedeker
 1 SEX M
 1 RFN geni:6000000104523744806
+1 SOUR Geni profile geni:6000000104523744806
 0 @I6000000104527249987@ INDI
 1 NAME Dr. h.c. Friedrich Diedrich Gottschalk Baedeker
 1 SEX M
 1 RFN geni:6000000104527249987
+1 SOUR Geni profile geni:6000000104523744806
+1 NOTE card dates: born 1844-12-04, died 1925-04-09
 0 @I6000000104526771999@ INDI
 1 NAME Florentina Paulina Rosalia Baedeker
 1 SEX F
 1 RFN geni:6000000104526771999
+1 SOUR Geni profile geni:6000000104523744806
+1 NOTE card dates: born 1849-08-13, died 1916-03-25
 0 @I6000000041781048919@ INDI
 1 NAME Katharina Fielitz
 1 SEX F
 1 RFN geni:6000000041781048919
+1 SOUR Geni profile geni:6000000104523744806
+1 NOTE card dates: born 1888-05-13, died 1973-05-08
 0 @I6000000000301809239@ INDI
 1 NAME Charlotte Baader
 1 SEX F
 1 RFN geni:6000000000301809239
+1 SOUR Geni profile geni:6000000104523744806
+1 NOTE card dates: born 1908-06-20, died 1976-10-19
 0 @I6000000000301818134@ INDI
 1 NAME Karl Friedrich Baedeker
 1 SEX M
 1 RFN geni:6000000000301818134
+1 SOUR Geni profile geni:6000000104523744806
+1 NOTE card dates: born 1910-08-21, died 1979-06-05
 0 @I6000000020769762915@ INDI
 1 NAME Johannes Emil Friedrich Ferdinand Paul Baedeker
 1 SEX M
 1 RFN geni:6000000020769762915
+1 SOUR Geni profile geni:6000000104523744806
+1 NOTE card dates: born 1874-07-29, died 1959-05-04
 0 @I6000000000301230466@ INDI
 1 NAME Ernst Dietrich Florenz Baedeker
 1 SEX M
 1 RFN geni:6000000000301230466
+1 SOUR Geni profile geni:6000000104523744806
+1 NOTE card dates: born 1878-06-06, died 1948-09-01
 0 @I6000000104527177927@ INDI
 1 NAME Marianne Louise Emilie Hacke
 1 SEX F
 1 RFN geni:6000000104527177927
+1 SOUR Geni profile geni:6000000104523744806
+1 NOTE card dates: born 1881-09-22, died 1966-04-18
 0 @I6000000104527664855@ INDI
 1 NAME Dr. phil. Dietrich Otto Heinrich Baedeker
 1 SEX M
 1 RFN geni:6000000104527664855
+1 SOUR Geni profile geni:6000000104523744806
+1 NOTE card dates: born 1886-10-03, died 1969-03-10
 0 @F9990136798977151828@ FAM
 1 HUSB @I6000000104527249987@
 1 WIFE @I6000000104526771999@
 1 CHIL @I6000000104523744806@
-1 CHIL @I6000000000301230466@
 1 CHIL @I6000000020769762915@
+1 CHIL @I6000000000301230466@
 1 CHIL @I6000000104527177927@
 1 CHIL @I6000000104527664855@
 0 @F9990256759356910262@ FAM
@@ -58,4 +77,5 @@
 0 @F9990043770585182273@ FAM
 1 HUSB @I6000000104523744806@
 1 WIFE @I6000000041781048919@
+1 MARR
 0 TRLR

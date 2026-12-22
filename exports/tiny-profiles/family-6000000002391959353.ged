@@ -1,52 +1,73 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000002391959353
 0 @I6000000002391959353@ INDI
 1 NAME Sigrid Jonsdatter Seim
 1 SEX F
 1 RFN geni:6000000002391959353
+1 SOUR Geni profile geni:6000000002391959353
 0 @I6000000000574028558@ INDI
 1 NAME Jon Holteson Holter
 1 SEX M
 1 RFN geni:6000000000574028558
+1 SOUR Geni profile geni:6000000002391959353
+1 NOTE card dates: born 1365-uu-uu, died 1427-uu-uu
 0 @I6000000020708827372@ INDI
 1 NAME NN Geirlaugsdatter Holter
 1 SEX F
 1 RFN geni:6000000020708827372
+1 SOUR Geni profile geni:6000000002391959353
+1 NOTE card dates: born 1384-uu-uu, died 1461-uu-uu
 0 @I6000000000129999702@ INDI
 1 NAME Dyre Erlandson Sørum
 1 SEX M
 1 RFN geni:6000000000129999702
+1 SOUR Geni profile geni:6000000002391959353
+1 NOTE card dates: born 1415-uu-uu, died 1457-uu-uu
 0 @I6000000007522833483@ INDI
 1 NAME Erland Dyresen Sørum
 1 SEX M
 1 RFN geni:6000000007522833483
+1 SOUR Geni profile geni:6000000002391959353
+1 NOTE card dates: born 1440-uu-uu, died 1514-uu-uu
 0 @I6000000007980718358@ INDI
 1 NAME Gunnar Dyresen Sørum
 1 SEX M
 1 RFN geni:6000000007980718358
+1 SOUR Geni profile geni:6000000002391959353
+1 NOTE card dates: born 1440-uu-uu, died 1529-uu-uu
 0 @I6000000000101143665@ INDI
 1 NAME Sevald Dyresen Lunner
 1 SEX M
 1 RFN geni:6000000000101143665
+1 SOUR Geni profile geni:6000000002391959353
+1 NOTE card dates: born 1452-uu-uu, died 1528-uu-uu
 0 @I6000000001169313832@ INDI
 1 NAME Væpner Amund Jonsson Holter
 1 SEX M
 1 RFN geni:6000000001169313832
+1 SOUR Geni profile geni:6000000002391959353
+1 NOTE card dates: born 1395-uu-uu, died 1480-uu-uu
 0 @I6000000005442039236@ INDI
 1 NAME nn Jonsdatter Holter
 1 SEX F
 1 RFN geni:6000000005442039236
+1 SOUR Geni profile geni:6000000002391959353
+1 NOTE card dates: born 1407-uu-uu, died 1488-uu-uu
 0 @I6000000176082398833@ INDI
 1 NAME Gudbrand Jonsson
 1 SEX M
 1 RFN geni:6000000176082398833
+1 SOUR Geni profile geni:6000000002391959353
+1 NOTE card dates: born ?, died 1448-uu-uu
 0 @I6000000176082653824@ INDI
 1 NAME Holte Jonsson
 1 SEX M
 1 RFN geni:6000000176082653824
+1 SOUR Geni profile geni:6000000002391959353
+1 NOTE card dates: born ?, died 1438-uu-uu
 0 @F9990115455702674941@ FAM
 1 HUSB @I6000000000574028558@
 1 WIFE @I6000000020708827372@
@@ -57,10 +78,11 @@
 1 CHIL @I6000000176082653824@
 0 @F9990156785863625365@ FAM
 1 WIFE @I6000000002391959353@
-1 CHIL @I6000000000101143665@
 1 CHIL @I6000000007522833483@
 1 CHIL @I6000000007980718358@
+1 CHIL @I6000000000101143665@
 0 @F9990252663257170946@ FAM
 1 HUSB @I6000000000129999702@
 1 WIFE @I6000000002391959353@
+1 MARR
 0 TRLR

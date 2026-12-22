@@ -1,49 +1,63 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000020669241036
 0 @I6000000020669241036@ INDI
 1 NAME Wilfried Karl Theodor Schlau
 1 SEX M
 1 RFN geni:6000000020669241036
+1 SOUR Geni profile geni:6000000020669241036
 0 @I6000000020669128188@ INDI
 1 NAME Wilhelm* Carl Emil Schlau
 1 SEX M
 1 RFN geni:6000000020669128188
+1 SOUR Geni profile geni:6000000020669241036
+1 NOTE card dates: born 1886-03-11, died 1976-03-16
 0 @I6000000020669130265@ INDI
 1 NAME Freda Dorothea Schlau
 1 SEX F
 1 RFN geni:6000000020669130265
+1 SOUR Geni profile geni:6000000020669241036
+1 NOTE card dates: born 1888-02-13, died 1984-02-03
 0 @I6000000020669282605@ INDI
 1 NAME Ruth Schlau (Grave)
 1 SEX F
 1 RFN geni:6000000020669282605
+1 SOUR Geni profile geni:6000000020669241036
+1 NOTE card dates: born 1918-03-10, died ?
 0 @I6000000020668934419@ INDI
 1 NAME Rotraut Dorothea Jordan
 1 SEX F
 1 RFN geni:6000000020668934419
+1 SOUR Geni profile geni:6000000020669241036
+1 NOTE card dates: born 1914-02-18, died 2009-uu-uu
 0 @I6000000020669447301@ INDI
 1 NAME Karl Otto Wolfgang Schlau
 1 SEX M
 1 RFN geni:6000000020669447301
+1 SOUR Geni profile geni:6000000020669241036
 0 @I6000000020670044905@ INDI
 1 NAME Irmela Maria Schlau
 1 SEX F
 1 RFN geni:6000000020670044905
+1 SOUR Geni profile geni:6000000020669241036
 0 @I6000000008479740528@ INDI
 1 NAME Hella Elisabeth Jordan
 1 SEX F
 1 RFN geni:6000000008479740528
+1 SOUR Geni profile geni:6000000020669241036
+1 NOTE card dates: born 1926-06-21, died 2023-09-06
 0 @F9990057465390890430@ FAM
 1 HUSB @I6000000020669128188@
 1 WIFE @I6000000020669130265@
 1 CHIL @I6000000020669241036@
-1 CHIL @I6000000008479740528@
 1 CHIL @I6000000020668934419@
 1 CHIL @I6000000020669447301@
 1 CHIL @I6000000020670044905@
+1 CHIL @I6000000008479740528@
 0 @F9990018052386651682@ FAM
 1 HUSB @I6000000020669241036@
 1 WIFE @I6000000020669282605@
+1 MARR
 0 TRLR

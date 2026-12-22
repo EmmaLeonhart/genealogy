@@ -1,36 +1,47 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000015117958521
 0 @I6000000015117958521@ INDI
 1 NAME Olaf Gunderson
 1 SEX M
 1 RFN geni:6000000015117958521
+1 SOUR Geni profile geni:6000000015117958521
 0 @I6000000177944025822@ INDI
 1 NAME Gunder Hansen
 1 SEX M
 1 RFN geni:6000000177944025822
+1 SOUR Geni profile geni:6000000015117958521
+1 NOTE card dates: born 1822-08-uu, died 1908-06-12
 0 @I6000000177969322833@ INDI
 1 NAME Mary Rasmussen
 1 SEX F
 1 RFN geni:6000000177969322833
+1 SOUR Geni profile geni:6000000015117958521
+1 NOTE card dates: born 1825-uu-uu, died ?
 0 @I6000000177921459129@ INDI
 1 NAME Inger Serine Lerma Gunderson
 1 SEX F
 1 RFN geni:6000000177921459129
+1 SOUR Geni profile geni:6000000015117958521
+1 NOTE card dates: born 1880-07-23, died 1954-12-25
 0 @I6000000177921459094@ INDI
 1 NAME Sophia Borgit Hoknes
 1 SEX F
 1 RFN geni:6000000177921459094
+1 SOUR Geni profile geni:6000000015117958521
+1 NOTE card dates: born 1912-06-30, died 1993-05-30
 0 @I6000000177921459179@ INDI
 1 NAME Clarence Gunderson
 1 SEX M
 1 RFN geni:6000000177921459179
+1 SOUR Geni profile geni:6000000015117958521
 0 @I6000000177921459184@ INDI
 1 NAME Gunder Gunderson
 1 SEX M
 1 RFN geni:6000000177921459184
+1 SOUR Geni profile geni:6000000015117958521
 0 @F9990174599214735574@ FAM
 1 HUSB @I6000000177944025822@
 1 WIFE @I6000000177969322833@
@@ -43,4 +54,5 @@
 0 @F9990050579360022693@ FAM
 1 HUSB @I6000000015117958521@
 1 WIFE @I6000000177921459129@
+1 MARR
 0 TRLR

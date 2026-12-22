@@ -1,46 +1,60 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000003102253400
 0 @I6000000003102253400@ INDI
 1 NAME Ole Eivindson Koll
 1 SEX M
 1 RFN geni:6000000003102253400
+1 SOUR Geni profile geni:6000000003102253400
 0 @I6000000003102295068@ INDI
 1 NAME Eivind Arnbjørnsson Nessa
 1 SEX M
 1 RFN geni:6000000003102295068
+1 SOUR Geni profile geni:6000000003102253400
+1 NOTE card dates: born 1430-uu-uu, died 1475-uu-uu
 0 @I6000000191537817833@ INDI
 1 NAME NN Toresdatter Nessa
 1 SEX F
 1 RFN geni:6000000191537817833
+1 SOUR Geni profile geni:6000000003102253400
+1 NOTE card dates: born 1450-uu-uu, died ?
 0 @I6000000007981027616@ INDI
 1 NAME Karen Pedersdatter Koll
 1 SEX F
 1 RFN geni:6000000007981027616
+1 SOUR Geni profile geni:6000000003102253400
+1 NOTE card dates: born 1480-uu-uu, died ?
 0 @I6000000007433269624@ INDI
 1 NAME Mikkel Olsen Nessa
 1 SEX M
 1 RFN geni:6000000007433269624
+1 SOUR Geni profile geni:6000000003102253400
+1 NOTE card dates: born 1500-uu-uu, died ?
 0 @I6000000006801001235@ INDI
 1 NAME Peder Oleson Koll Nessa
 1 SEX M
 1 RFN geni:6000000006801001235
+1 SOUR Geni profile geni:6000000003102253400
+1 NOTE card dates: born 1530-uu-uu, died 1565-uu-uu
 0 @I6000000002277862058@ INDI
 1 NAME Liva Olesdatter Nessa
 1 SEX F
 1 RFN geni:6000000002277862058
+1 SOUR Geni profile geni:6000000003102253400
+1 NOTE card dates: born 1535-uu-uu, died 1606-11-uu
 0 @F9990154353316191150@ FAM
 1 HUSB @I6000000003102295068@
 1 WIFE @I6000000191537817833@
 1 CHIL @I6000000003102253400@
 0 @F9990058964055194983@ FAM
 1 HUSB @I6000000003102253400@
-1 CHIL @I6000000002277862058@
-1 CHIL @I6000000006801001235@
 1 CHIL @I6000000007433269624@
+1 CHIL @I6000000006801001235@
+1 CHIL @I6000000002277862058@
 0 @F9990018560223778070@ FAM
 1 HUSB @I6000000003102253400@
 1 WIFE @I6000000007981027616@
+1 MARR
 0 TRLR

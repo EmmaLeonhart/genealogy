@@ -1,47 +1,62 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000008177438021
 0 @I6000000008177438021@ INDI
 1 NAME Frederick of Lorraine, pope Stephen IX
 1 SEX M
 1 RFN geni:6000000008177438021
+1 SOUR Geni profile geni:6000000008177438021
 0 @I6000000002224010720@ INDI
 1 NAME Gozelon, Duke Of Lower Lotharingia, Duke of Upper Lotharingia
 1 SEX M
 1 RFN geni:6000000002224010720
+1 SOUR Geni profile geni:6000000008177438021
+1 NOTE card dates: born 968-uu-uu, died 1044-04-19
 0 @I6000000004998941157@ INDI
 1 NAME wife of Gothelo “the Great”
 1 SEX F
 1 RFN geni:6000000004998941157
+1 SOUR Geni profile geni:6000000008177438021
+1 NOTE card dates: born 966-uu-uu, died 1040-uu-uu
 0 @I6000000007907751260@ INDI
 1 NAME Maud de Lorraine
 1 SEX F
 1 RFN geni:6000000007907751260
+1 SOUR Geni profile geni:6000000008177438021
+1 NOTE card dates: born 990-uu-uu, died ?
 0 @I6000000003649687777@ INDI
 1 NAME Ada de Lorraine
 1 SEX F
 1 RFN geni:6000000003649687777
+1 SOUR Geni profile geni:6000000008177438021
+1 NOTE card dates: born 990-uu-uu, died 1044-10-23
 0 @I6000000002043208992@ INDI
 1 NAME Regilinde of Lorraine
 1 SEX F
 1 RFN geni:6000000002043208992
+1 SOUR Geni profile geni:6000000008177438021
+1 NOTE card dates: born 994-uu-uu, died 1064-11-15
 0 @I6000000002082113861@ INDI
 1 NAME Godfrey III, the Bearded, duke of Lorraine
 1 SEX M
 1 RFN geni:6000000002082113861
+1 SOUR Geni profile geni:6000000008177438021
+1 NOTE card dates: born 997-uu-uu, died 1069-12-24
 0 @I6000000000437178030@ INDI
 1 NAME Gonzelon II, duc de Basse-Lorraine
 1 SEX M
 1 RFN geni:6000000000437178030
+1 SOUR Geni profile geni:6000000008177438021
+1 NOTE card dates: born 998-uu-uu, died 1046-05-22
 0 @F9990126891650466970@ FAM
 1 HUSB @I6000000002224010720@
 1 WIFE @I6000000004998941157@
 1 CHIL @I6000000008177438021@
-1 CHIL @I6000000000437178030@
+1 CHIL @I6000000007907751260@
+1 CHIL @I6000000003649687777@
 1 CHIL @I6000000002043208992@
 1 CHIL @I6000000002082113861@
-1 CHIL @I6000000003649687777@
-1 CHIL @I6000000007907751260@
+1 CHIL @I6000000000437178030@
 0 TRLR

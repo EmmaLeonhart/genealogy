@@ -1,44 +1,59 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000209068285866
 0 @I6000000209068285866@ INDI
 1 NAME Psamtik II Pharaoh of Egypt
 1 SEX M
 1 RFN geni:6000000209068285866
+1 SOUR Geni profile geni:6000000209068285866
 0 @I6000000000437045133@ INDI
 1 NAME Necho II, Pharaoh of Egypt
 1 SEX M
 1 RFN geni:6000000000437045133
+1 SOUR Geni profile geni:6000000209068285866
+1 NOTE card dates: born -660-uu-uu, died -595-uu-uu
 0 @I6000000006091345087@ INDI
 1 NAME Chedebnit Jerbone Queen Consort of Egypt
 1 SEX F
 1 RFN geni:6000000006091345087
+1 SOUR Geni profile geni:6000000209068285866
 0 @I6000000003645847872@ INDI
 1 NAME Neferibre Psamtek, Pharaoh of Egypt
 1 SEX M
 1 RFN geni:6000000003645847872
+1 SOUR Geni profile geni:6000000209068285866
+1 NOTE card dates: born -630-uu-uu, died -589-uu-uu
 0 @I6000000006101370437@ INDI
 1 NAME Shapertap
 1 SEX F
 1 RFN geni:6000000006101370437
+1 SOUR Geni profile geni:6000000209068285866
 0 @I6000000002188108865@ INDI
 1 NAME Nitocris
 1 SEX F
 1 RFN geni:6000000002188108865
+1 SOUR Geni profile geni:6000000209068285866
+1 NOTE stepmother of geni:6000000209068285866, as the page says
 0 @I6000000002188108848@ INDI
 1 NAME Mimautiu
 1 SEX F
 1 RFN geni:6000000002188108848
+1 SOUR Geni profile geni:6000000209068285866
+1 NOTE stepmother of geni:6000000209068285866, as the page says
 0 @I6000000002187604156@ INDI
 1 NAME Shapenuapit, Divine Adoratrice of Amun
 1 SEX F
 1 RFN geni:6000000002187604156
+1 SOUR Geni profile geni:6000000209068285866
+1 NOTE stepmother of geni:6000000209068285866, as the page says
 0 @I6000000010100975683@ INDI
 1 NAME Chedbnitierbone of Egypt
 1 SEX F
 1 RFN geni:6000000010100975683
+1 SOUR Geni profile geni:6000000209068285866
+1 NOTE stepmother of geni:6000000209068285866, as the page says
 0 @F9990135382817734782@ FAM
 1 HUSB @I6000000000437045133@
 1 WIFE @I6000000006091345087@

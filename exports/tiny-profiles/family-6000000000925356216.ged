@@ -1,32 +1,40 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000000925356216
 0 @I6000000000925356216@ INDI
 1 NAME Wilhelm Lanzky-Otto
 1 SEX M
 1 RFN geni:6000000000925356216
+1 SOUR Geni profile geni:6000000000925356216
 0 @I6000000000925330979@ INDI
 1 NAME Frederik Adolf Julius T. Otto
 1 SEX M
 1 RFN geni:6000000000925330979
+1 SOUR Geni profile geni:6000000000925356216
+1 NOTE card dates: born 1882-uu-uu, died ?
 0 @I6000000000925307346@ INDI
 1 NAME Karen Anna Elisabeth Otto
 1 SEX F
 1 RFN geni:6000000000925307346
+1 SOUR Geni profile geni:6000000000925356216
 0 @I6000000000925398085@ INDI
 1 NAME <private> Otto (Foss)
 1 RFN geni:6000000000925398085
+1 SOUR Geni profile geni:6000000000925356216
 0 @I6000000000925341410@ INDI
 1 NAME <private> Otto
 1 RFN geni:6000000000925341410
+1 SOUR Geni profile geni:6000000000925356216
 0 @I6000000000925395060@ INDI
 1 NAME <private> Otto
 1 RFN geni:6000000000925395060
+1 SOUR Geni profile geni:6000000000925356216
 0 @I6000000000925371101@ INDI
 1 NAME <private> Otto
 1 RFN geni:6000000000925371101
+1 SOUR Geni profile geni:6000000000925356216
 0 @F9990151719424529713@ FAM
 1 HUSB @I6000000000925330979@
 1 WIFE @I6000000000925307346@
@@ -39,4 +47,5 @@
 0 @F9990249925438799082@ FAM
 1 HUSB @I6000000000925356216@
 1 WIFE @I6000000000925398085@
+1 MARR
 0 TRLR

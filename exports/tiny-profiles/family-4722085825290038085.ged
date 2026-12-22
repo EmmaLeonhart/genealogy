@@ -1,36 +1,49 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:4722085825290038085
 0 @I4722085825290038085@ INDI
 1 NAME Camillo Pamfili
 1 SEX M
 1 RFN geni:4722085825290038085
+1 SOUR Geni profile geni:4722085825290038085
 0 @I4722088534830060608@ INDI
 1 NAME Pamfilio Pamfili
 1 SEX M
 1 RFN geni:4722088534830060608
+1 SOUR Geni profile geni:4722085825290038085
+1 NOTE card dates: born ?, died 1560-uu-uu
 0 @I6000000026226697810@ INDI
 1 NAME Orazia Mattei
 1 SEX F
 1 RFN geni:6000000026226697810
+1 SOUR Geni profile geni:4722085825290038085
+1 NOTE card dates: born 1518-uu-uu, died ?
 0 @I4722085853270026698@ INDI
 1 NAME Maria Flaminia Cancellieri del Bufalo
 1 SEX F
 1 RFN geni:4722085853270026698
+1 SOUR Geni profile geni:4722085825290038085
+1 NOTE card dates: born 1540-uu-uu, died 1580-uu-uu
 0 @I4722083112690060786@ INDI
 1 NAME Pamphilio Pamphili
 1 SEX M
 1 RFN geni:4722083112690060786
+1 SOUR Geni profile geni:4722085825290038085
+1 NOTE card dates: born 1563-uu-uu, died 1639-08-29
 0 @I6000000009544774015@ INDI
 1 NAME Pope Innocent X
 1 SEX M
 1 RFN geni:6000000009544774015
+1 SOUR Geni profile geni:4722085825290038085
+1 NOTE card dates: born 1574-05-06, died 1655-01-07
 0 @I6000000109263065907@ INDI
 1 NAME Antonina Pamphili, Nobile Romana
 1 SEX F
 1 RFN geni:6000000109263065907
+1 SOUR Geni profile geni:4722085825290038085
+1 NOTE card dates: born 1579-uu-uu, died ?
 0 @F9990033242627872020@ FAM
 1 HUSB @I4722088534830060608@
 1 WIFE @I6000000026226697810@
@@ -43,4 +56,5 @@
 0 @F9990262761318742302@ FAM
 1 HUSB @I4722085825290038085@
 1 WIFE @I4722085853270026698@
+1 MARR
 0 TRLR

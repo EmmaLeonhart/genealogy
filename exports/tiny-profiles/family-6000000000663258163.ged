@@ -1,47 +1,65 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000000663258163
 0 @I6000000000663258163@ INDI
 1 NAME Werner von Troil
 1 SEX M
 1 RFN geni:6000000000663258163
+1 SOUR Geni profile geni:6000000000663258163
 0 @I5543143787480081135@ INDI
 1 NAME Valter Verner Axel von Troil
 1 SEX M
 1 RFN geni:5543143787480081135
+1 SOUR Geni profile geni:6000000000663258163
+1 NOTE card dates: born 1863-09-02, died 1934-05-24
 0 @I6000000007343929123@ INDI
 1 NAME Gerda Charlotta Stjernschantz
 1 SEX F
 1 RFN geni:6000000007343929123
+1 SOUR Geni profile geni:6000000000663258163
+1 NOTE card dates: born 1878-08-22, died 1957-04-13
 0 @I6000000000663149325@ INDI
 1 NAME Aagot Marie Rasmussen
 1 SEX F
 1 RFN geni:6000000000663149325
+1 SOUR Geni profile geni:6000000000663258163
+1 NOTE card dates: born 1900-12-12, died 1969-09-19
 0 @I6000000000663304084@ INDI
 1 NAME Nils Walter Samuel von Troil
 1 SEX M
 1 RFN geni:6000000000663304084
+1 SOUR Geni profile geni:6000000000663258163
+1 NOTE card dates: born 1928-03-03, died 2000-12-12
 0 @I6000000010006902644@ INDI
 1 NAME <private> Sirén (von Troil)
 1 RFN geni:6000000010006902644
+1 SOUR Geni profile geni:6000000000663258163
+1 NOTE card dates: born 1930-10-12, died 2015-11-13
 0 @I6000000009767231123@ INDI
 1 NAME Maria Charlotta Rosenius
 1 SEX F
 1 RFN geni:6000000009767231123
+1 SOUR Geni profile geni:6000000000663258163
 0 @I5543150380830115800@ INDI
 1 NAME Anita Charlotta Sanmark
 1 SEX F
 1 RFN geni:5543150380830115800
+1 SOUR Geni profile geni:6000000000663258163
+1 NOTE card dates: born 1898-03-23, died 1942-05-15
 0 @I6000000007344143066@ INDI
 1 NAME Kaj Wilhelm Samuel von Troil
 1 SEX M
 1 RFN geni:6000000007344143066
+1 SOUR Geni profile geni:6000000000663258163
+1 NOTE card dates: born 1904-12-18, died 1979-01-22
 0 @I6000000008352466911@ INDI
 1 NAME Maria Elisabeth von Wright
 1 SEX F
 1 RFN geni:6000000008352466911
+1 SOUR Geni profile geni:6000000000663258163
+1 NOTE card dates: born 1919-05-28, died 2011-12-12
 0 @F9990117735918027269@ FAM
 1 HUSB @I5543143787480081135@
 1 WIFE @I6000000007343929123@
@@ -52,9 +70,10 @@
 0 @F9990181653533277556@ FAM
 1 HUSB @I6000000000663258163@
 1 CHIL @I6000000000663304084@
-1 CHIL @I6000000009767231123@
 1 CHIL @I6000000010006902644@
+1 CHIL @I6000000009767231123@
 0 @F9990129042171803349@ FAM
 1 HUSB @I6000000000663258163@
 1 WIFE @I6000000000663149325@
+1 MARR
 0 TRLR

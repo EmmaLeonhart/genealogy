@@ -1,64 +1,90 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000003491988599
 0 @I6000000003491988599@ INDI
 1 NAME Dortea Pedersdatter Borsheim
 1 SEX F
 1 RFN geni:6000000003491988599
+1 SOUR Geni profile geni:6000000003491988599
 0 @I6000000003491988509@ INDI
 1 NAME Peder Tollakson Raugstad
 1 SEX M
 1 RFN geni:6000000003491988509
+1 SOUR Geni profile geni:6000000003491988599
+1 NOTE card dates: born 1850-01-17, died 1933-05-05
 0 @I6000000003491988584@ INDI
 1 NAME Berta Karina Tørresdatter Raugstad
 1 SEX F
 1 RFN geni:6000000003491988584
+1 SOUR Geni profile geni:6000000003491988599
+1 NOTE card dates: born 1860-03-08, died 1912-04-02
 0 @I6000000005609064518@ INDI
 1 NAME Lauritz Pederson Borsheim
 1 SEX M
 1 RFN geni:6000000005609064518
+1 SOUR Geni profile geni:6000000003491988599
+1 NOTE card dates: born 1875-11-10, died 1964-01-03
 0 @I6000000015291148027@ INDI
 1 NAME Dagny Sømme
 1 SEX F
 1 RFN geni:6000000015291148027
+1 SOUR Geni profile geni:6000000003491988599
+1 NOTE card dates: born 1925-05-24, died 2019-06-10
 0 @I6000000005609028769@ INDI
 1 NAME Per Borsheim
 1 SEX M
 1 RFN geni:6000000005609028769
+1 SOUR Geni profile geni:6000000003491988599
+1 NOTE card dates: born 1913-02-08, died 1994-11-08
 0 @I6000000003491988589@ INDI
 1 NAME Tolleiv Pederson
 1 SEX M
 1 RFN geni:6000000003491988589
+1 SOUR Geni profile geni:6000000003491988599
+1 NOTE card dates: born 1876-12-18, died ?
 0 @I6000000003491988594@ INDI
 1 NAME Marta Pedersdtr.
 1 SEX F
 1 RFN geni:6000000003491988594
+1 SOUR Geni profile geni:6000000003491988599
+1 NOTE card dates: born 1879-09-15, died ?
 0 @I6000000003491988604@ INDI
 1 NAME Tørres Pederson
 1 SEX M
 1 RFN geni:6000000003491988604
+1 SOUR Geni profile geni:6000000003491988599
+1 NOTE card dates: born 1885-12-04, died 1904-11-08
 0 @I6000000003491988609@ INDI
 1 NAME Jon Pederson Raugstad
 1 SEX M
 1 RFN geni:6000000003491988609
+1 SOUR Geni profile geni:6000000003491988599
+1 NOTE card dates: born 1888-01-29, died 1935-08-05
 0 @I6000000003491988614@ INDI
 1 NAME Marie Pedersdtr.
 1 SEX F
 1 RFN geni:6000000003491988614
+1 SOUR Geni profile geni:6000000003491988599
+1 NOTE card dates: born 1889-uu-uu, died ?
 0 @I6000000003491988619@ INDI
 1 NAME Selma Pedersdtr. Borsheim
 1 SEX F
 1 RFN geni:6000000003491988619
+1 SOUR Geni profile geni:6000000003491988599
+1 NOTE card dates: born 1890-02-24, died 1918-10-07
 0 @I6000000003491988624@ INDI
 1 NAME Beate Pedersdtr.
 1 SEX F
 1 RFN geni:6000000003491988624
+1 SOUR Geni profile geni:6000000003491988599
+1 NOTE card dates: born 1895-04-03, died ?
 0 @I6000000003491988629@ INDI
 1 NAME Olaug Pedersdtr.
 1 SEX F
 1 RFN geni:6000000003491988629
+1 SOUR Geni profile geni:6000000003491988599
 0 @F9990161897527544167@ FAM
 1 HUSB @I6000000003491988509@
 1 WIFE @I6000000003491988584@
@@ -73,9 +99,10 @@
 1 CHIL @I6000000003491988629@
 0 @F9990139748610310415@ FAM
 1 WIFE @I6000000003491988599@
-1 CHIL @I6000000005609028769@
 1 CHIL @I6000000015291148027@
+1 CHIL @I6000000005609028769@
 0 @F9990031513911039314@ FAM
 1 HUSB @I6000000005609064518@
 1 WIFE @I6000000003491988599@
+1 MARR
 0 TRLR

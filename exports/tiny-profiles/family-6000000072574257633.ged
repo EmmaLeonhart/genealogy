@@ -1,28 +1,37 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000072574257633
 0 @I6000000072574257633@ INDI
 1 NAME August Malmström
 1 SEX M
 1 RFN geni:6000000072574257633
+1 SOUR Geni profile geni:6000000072574257633
 0 @I6000000072574666968@ INDI
 1 NAME Anders Gustaf Malmström
 1 SEX M
 1 RFN geni:6000000072574666968
+1 SOUR Geni profile geni:6000000072574257633
+1 NOTE card dates: born 1794-11-24, died 1856-03-12
 0 @I6000000072574946833@ INDI
 1 NAME Brita Stina Håkansdotter
 1 SEX F
 1 RFN geni:6000000072574946833
+1 SOUR Geni profile geni:6000000072574257633
+1 NOTE card dates: born 1796-uu-uu, died ?
 0 @I6000000199965870825@ INDI
 1 NAME Anders Israel Malmström
 1 SEX M
 1 RFN geni:6000000199965870825
+1 SOUR Geni profile geni:6000000072574257633
+1 NOTE card dates: born 1825-03-05, died ?
 0 @I6000000199965976821@ INDI
 1 NAME Augusta Charlotta Malmström
 1 SEX F
 1 RFN geni:6000000199965976821
+1 SOUR Geni profile geni:6000000072574257633
+1 NOTE card dates: born 1835-01-01, died ?
 0 @F9990183631623361969@ FAM
 1 HUSB @I6000000072574666968@
 1 WIFE @I6000000072574946833@

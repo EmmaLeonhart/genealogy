@@ -1,52 +1,72 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000018909112139
 0 @I6000000018909112139@ INDI
 1 NAME Lorentz Nielsen Thue
 1 SEX M
 1 RFN geni:6000000018909112139
+1 SOUR Geni profile geni:6000000018909112139
 0 @I6000000018909038179@ INDI
 1 NAME Nils Jensen Thue
 1 SEX M
 1 RFN geni:6000000018909038179
+1 SOUR Geni profile geni:6000000018909112139
+1 NOTE card dates: born 1746-uu-uu, died 1824-uu-uu
 0 @I6000000029364704546@ INDI
 1 NAME Anne Maria Lorentzen
 1 SEX F
 1 RFN geni:6000000029364704546
+1 SOUR Geni profile geni:6000000018909112139
+1 NOTE card dates: born 1755-uu-uu, died 1791-uu-uu
 0 @I6000000029364875213@ INDI
 1 NAME Andrea Baltsersdatter Rustad
 1 SEX F
 1 RFN geni:6000000029364875213
+1 SOUR Geni profile geni:6000000018909112139
+1 NOTE card dates: born 1798-uu-uu, died ?
 0 @I6000000018821123732@ INDI
 1 NAME Nils Thue
 1 SEX M
 1 RFN geni:6000000018821123732
+1 SOUR Geni profile geni:6000000018909112139
+1 NOTE card dates: born 1825-uu-uu, died 1895-uu-uu
 0 @I6000000029364843326@ INDI
 1 NAME Lorentz Thue
 1 SEX M
 1 RFN geni:6000000029364843326
+1 SOUR Geni profile geni:6000000018909112139
+1 NOTE card dates: born 1830-uu-uu, died ?
 0 @I6000000029364243774@ INDI
 1 NAME Marthe Magdalene Thue
 1 SEX F
 1 RFN geni:6000000029364243774
+1 SOUR Geni profile geni:6000000018909112139
+1 NOTE card dates: born 1779-uu-uu, died 1861-uu-uu
 0 @I6000000029364746235@ INDI
 1 NAME Barbara Laurentia Thue
 1 SEX F
 1 RFN geni:6000000029364746235
+1 SOUR Geni profile geni:6000000018909112139
+1 NOTE card dates: born 1781-uu-uu, died ?
 0 @I6000000029364766709@ INDI
 1 NAME Jens Thue
 1 SEX M
 1 RFN geni:6000000029364766709
+1 SOUR Geni profile geni:6000000018909112139
+1 NOTE card dates: born 1785-uu-uu, died ?
 0 @I6000000029364968036@ INDI
 1 NAME Karen Thue
 1 SEX F
 1 RFN geni:6000000029364968036
+1 SOUR Geni profile geni:6000000018909112139
+1 NOTE card dates: born 1788-uu-uu, died 1864-uu-uu
 0 @I6000000029365033249@ INDI
 1 NAME Johanne Kathrine THUE Rafen
 1 SEX F
 1 RFN geni:6000000029365033249
+1 SOUR Geni profile geni:6000000018909112139
 0 @F9990091462341185893@ FAM
 1 HUSB @I6000000018909038179@
 1 WIFE @I6000000029364704546@
@@ -63,4 +83,5 @@
 0 @F9990106012476704071@ FAM
 1 HUSB @I6000000018909112139@
 1 WIFE @I6000000029364875213@
+1 MARR
 0 TRLR

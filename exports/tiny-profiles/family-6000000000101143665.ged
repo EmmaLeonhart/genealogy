@@ -1,40 +1,54 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000000101143665
 0 @I6000000000101143665@ INDI
 1 NAME Sevald Dyresen Lunner
 1 SEX M
 1 RFN geni:6000000000101143665
+1 SOUR Geni profile geni:6000000000101143665
 0 @I6000000000129999702@ INDI
 1 NAME Dyre Erlandson Sørum
 1 SEX M
 1 RFN geni:6000000000129999702
+1 SOUR Geni profile geni:6000000000101143665
+1 NOTE card dates: born 1415-uu-uu, died 1457-uu-uu
 0 @I6000000002391959353@ INDI
 1 NAME Sigrid Jonsdatter Seim
 1 SEX F
 1 RFN geni:6000000002391959353
+1 SOUR Geni profile geni:6000000000101143665
+1 NOTE card dates: born 1420-uu-uu, died 1490-uu-uu
 0 @I6000000176296079874@ INDI
 1 NAME Kari(?)
 1 SEX F
 1 RFN geni:6000000176296079874
+1 SOUR Geni profile geni:6000000000101143665
 0 @I6000000000129999656@ INDI
 1 NAME Bjørn Sevaldsen Lunner
 1 SEX M
 1 RFN geni:6000000000129999656
+1 SOUR Geni profile geni:6000000000101143665
+1 NOTE card dates: born 1490-uu-uu, died 1528-uu-uu
 0 @I6000000007425369965@ INDI
 1 NAME Dyre Sevaldsen Hanestad
 1 SEX M
 1 RFN geni:6000000007425369965
+1 SOUR Geni profile geni:6000000000101143665
+1 NOTE card dates: born 1485-uu-uu, died 1548-uu-uu
 0 @I6000000007522833483@ INDI
 1 NAME Erland Dyresen Sørum
 1 SEX M
 1 RFN geni:6000000007522833483
+1 SOUR Geni profile geni:6000000000101143665
+1 NOTE card dates: born 1440-uu-uu, died 1514-uu-uu
 0 @I6000000007980718358@ INDI
 1 NAME Gunnar Dyresen Sørum
 1 SEX M
 1 RFN geni:6000000007980718358
+1 SOUR Geni profile geni:6000000000101143665
+1 NOTE card dates: born 1440-uu-uu, died 1529-uu-uu
 0 @F9990083412215242094@ FAM
 1 HUSB @I6000000000129999702@
 1 WIFE @I6000000002391959353@
@@ -48,4 +62,5 @@
 0 @F9990111291604519324@ FAM
 1 HUSB @I6000000000101143665@
 1 WIFE @I6000000176296079874@
+1 MARR
 0 TRLR

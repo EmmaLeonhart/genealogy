@@ -1,48 +1,67 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000014044440566
 0 @I6000000014044440566@ INDI
 1 NAME Elise Ovidia Amanda Wallem
 1 SEX F
 1 RFN geni:6000000014044440566
+1 SOUR Geni profile geni:6000000014044440566
 0 @I6000000014044322940@ INDI
 1 NAME Jonas Ellingsen
 1 SEX M
 1 RFN geni:6000000014044322940
+1 SOUR Geni profile geni:6000000014044440566
+1 NOTE card dates: born 1853-02-20, died 1916-03-04
 0 @I6000000014044468426@ INDI
 1 NAME Martha Serina Ellingsen
 1 SEX F
 1 RFN geni:6000000014044468426
+1 SOUR Geni profile geni:6000000014044440566
+1 NOTE card dates: born 1854-07-30, died 1938-09-20
 0 @I6000000005608851479@ INDI
 1 NAME Jens Jakobson Wallem
 1 SEX M
 1 RFN geni:6000000005608851479
+1 SOUR Geni profile geni:6000000014044440566
+1 NOTE card dates: born 1886-06-27, died 1942-01-27
 0 @I6000000219471873847@ INDI
 1 NAME Aagot Marie Rovik
 1 SEX F
 1 RFN geni:6000000219471873847
+1 SOUR Geni profile geni:6000000014044440566
+1 NOTE card dates: born 1920-01-29, died 2015-08-29
 0 @I6000000003095260434@ INDI
 1 NAME Johan Marin Ellingsen
 1 SEX M
 1 RFN geni:6000000003095260434
+1 SOUR Geni profile geni:6000000014044440566
+1 NOTE card dates: born 1898-11-29, died 1967-05-08
 0 @I6000000216445409830@ INDI
 1 NAME Gurine Ellingsen
 1 SEX F
 1 RFN geni:6000000216445409830
+1 SOUR Geni profile geni:6000000014044440566
+1 NOTE card dates: born 1877-12-13, died 1877-12-13
 0 @I6000000216445578830@ INDI
 1 NAME Elling Georg Ellingsen
 1 SEX M
 1 RFN geni:6000000216445578830
+1 SOUR Geni profile geni:6000000014044440566
+1 NOTE card dates: born 1883-04-24, died 1893-02-28
 0 @I6000000216446021821@ INDI
 1 NAME Elling Georg Ellingsen
 1 SEX M
 1 RFN geni:6000000216446021821
+1 SOUR Geni profile geni:6000000014044440566
+1 NOTE card dates: born 1893-11-05, died 1895-12-13
 0 @I6000000216446465821@ INDI
 1 NAME Elling Ellingsen
 1 SEX M
 1 RFN geni:6000000216446465821
+1 SOUR Geni profile geni:6000000014044440566
+1 NOTE card dates: born 1902-06-02, died 1902-uu-uu
 0 @F9990124714626748199@ FAM
 1 HUSB @I6000000014044322940@
 1 WIFE @I6000000014044468426@
@@ -58,4 +77,5 @@
 0 @F9990174423011638106@ FAM
 1 HUSB @I6000000005608851479@
 1 WIFE @I6000000014044440566@
+1 MARR
 0 TRLR

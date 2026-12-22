@@ -1,49 +1,65 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000176566961861
 0 @I6000000176566961861@ INDI
 1 NAME Ernst Ensio Kivikoski
 1 SEX M
 1 RFN geni:6000000176566961861
+1 SOUR Geni profile geni:6000000176566961861
 0 @I6000000007240818590@ INDI
 1 NAME Ernst Wilhelm Stenfors
 1 SEX M
 1 RFN geni:6000000007240818590
+1 SOUR Geni profile geni:6000000176566961861
+1 NOTE card dates: born 1863-12-09, died 1926-12-13
 0 @I6000000024403886098@ INDI
 1 NAME Anna Sofia Stenfors
 1 SEX F
 1 RFN geni:6000000024403886098
+1 SOUR Geni profile geni:6000000176566961861
+1 NOTE card dates: born 1861-11-18, died 1937-07-uu
 0 @I6000000177990372264@ INDI
 1 NAME Aino Kerttu Sallima Kivikoski
 1 SEX F
 1 RFN geni:6000000177990372264
+1 SOUR Geni profile geni:6000000176566961861
+1 NOTE card dates: born 1894-03-29, died 1979-10-26
 0 @I6000000007240765524@ INDI
 1 NAME Toini Tammiala
 1 SEX F
 1 RFN geni:6000000007240765524
+1 SOUR Geni profile geni:6000000176566961861
+1 NOTE card dates: born 1893-01-06, died 1972-04-21
 0 @I6000000040414508373@ INDI
 1 NAME Veikko Aarne Kivikoski
 1 SEX M
 1 RFN geni:6000000040414508373
+1 SOUR Geni profile geni:6000000176566961861
+1 NOTE card dates: born 1894-10-19, died 1957-01-15
 0 @I6000000176566843861@ INDI
 1 NAME Reino Johannes Kivikoski
 1 SEX M
 1 RFN geni:6000000176566843861
+1 SOUR Geni profile geni:6000000176566961861
+1 NOTE card dates: born 1897-03-28, died 1951-uu-uu
 0 @I6000000176565975825@ INDI
 1 NAME Kerttu Linnea Kivikoski
 1 SEX F
 1 RFN geni:6000000176565975825
+1 SOUR Geni profile geni:6000000176566961861
+1 NOTE card dates: born 1900-09-24, died 1972-10-30
 0 @F9990057562610620838@ FAM
 1 HUSB @I6000000007240818590@
 1 WIFE @I6000000024403886098@
 1 CHIL @I6000000176566961861@
 1 CHIL @I6000000007240765524@
 1 CHIL @I6000000040414508373@
-1 CHIL @I6000000176565975825@
 1 CHIL @I6000000176566843861@
+1 CHIL @I6000000176565975825@
 0 @F9990028549322970790@ FAM
 1 HUSB @I6000000176566961861@
 1 WIFE @I6000000177990372264@
+1 MARR
 0 TRLR

@@ -1,64 +1,99 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000023855089493
 0 @I6000000023855089493@ INDI
 1 NAME Anna Catharine Christensdtr Kiøbmand
 1 SEX F
 1 RFN geni:6000000023855089493
+1 SOUR Geni profile geni:6000000023855089493
 0 @I6000000007060422125@ INDI
 1 NAME Christen Christensen Kiøbmand
 1 SEX M
 1 RFN geni:6000000007060422125
+1 SOUR Geni profile geni:6000000023855089493
+1 NOTE card dates: born 1707-uu-uu, died 1758-10-10
 0 @I6000000007060635081@ INDI
 1 NAME Karen Arentsdatter Christensen
 1 SEX F
 1 RFN geni:6000000007060635081
+1 SOUR Geni profile geni:6000000023855089493
+1 NOTE card dates: born 1724-08-17, died 1751-uu-uu
 0 @I6000000023855571140@ INDI
 1 NAME Rasmus Nielsen Møglestue, sogneprest
 1 SEX M
 1 RFN geni:6000000023855571140
+1 SOUR Geni profile geni:6000000023855089493
+1 NOTE card dates: born 1739-uu-uu, died 1808-11-11
 0 @I6000000024841032051@ INDI
 1 NAME Arnt Rasmussen Møglestue
 1 SEX M
 1 RFN geni:6000000024841032051
+1 SOUR Geni profile geni:6000000023855089493
+1 NOTE card dates: born 1770-08-19, died 1823-02-24
 0 @I6000000027083806285@ INDI
 1 NAME Søren Rasmusen Dometius
 1 SEX M
 1 RFN geni:6000000027083806285
+1 SOUR Geni profile geni:6000000023855089493
+1 NOTE card dates: born 1782-uu-uu, died 1824-02-25
 0 @I6000000009761129542@ INDI
 1 NAME Margrethe Kristensdatter Fasting
 1 SEX F
 1 RFN geni:6000000009761129542
+1 SOUR Geni profile geni:6000000023855089493
+1 NOTE card dates: born 1743-uu-uu, died 1804-uu-uu
 0 @I6000000014364735279@ INDI
 1 NAME Ingeborg Feiff Christensdatter Kiøbmand
 1 SEX F
 1 RFN geni:6000000014364735279
+1 SOUR Geni profile geni:6000000023855089493
+1 NOTE card dates: born 1744-uu-uu, died ?
 0 @I6000000023855411457@ INDI
 1 NAME Arent Kristensen Kiøbmand
 1 SEX M
 1 RFN geni:6000000023855411457
+1 SOUR Geni profile geni:6000000023855089493
+1 NOTE card dates: born 1749-uu-uu, died 1769-uu-uu
 0 @I6000000023855596990@ INDI
 1 NAME Kristiane Kiøbmand
 1 SEX F
 1 RFN geni:6000000023855596990
+1 SOUR Geni profile geni:6000000023855089493
+1 NOTE card dates: born 1751-uu-uu, died 1751-uu-uu
 0 @I6000000007060452139@ INDI
 1 NAME Cathrine Marie Krogh Christensdatter Kiøbmand
+1 SEX F
 1 RFN geni:6000000007060452139
+1 SOUR Geni profile geni:6000000023855089493
+1 NOTE half sister of geni:6000000023855089493, as the page says
+1 NOTE card dates: born 1735-uu-uu, died 1775-11-15
 0 @I6000000028324028484@ INDI
 1 NAME Maren Christensdtr Købmand
+1 SEX F
 1 RFN geni:6000000028324028484
+1 SOUR Geni profile geni:6000000023855089493
+1 NOTE half sister of geni:6000000023855089493, as the page says
+1 NOTE card dates: born 1737-uu-uu, died ?
 0 @I6000000007241767606@ INDI
 1 NAME Peder Kristensen
+1 SEX M
 1 RFN geni:6000000007241767606
+1 SOUR Geni profile geni:6000000023855089493
+1 NOTE half sibling of geni:6000000023855089493, as the page says
 0 @I6000000007241753616@ INDI
 1 NAME Margrete Kristensen
 1 RFN geni:6000000007241753616
+1 SOUR Geni profile geni:6000000023855089493
+1 NOTE half sibling of geni:6000000023855089493, as the page says
 0 @I6000000007060024466@ INDI
 1 NAME Margrethe Pedersdatter Krogh
 1 SEX F
 1 RFN geni:6000000007060024466
+1 SOUR Geni profile geni:6000000023855089493
+1 NOTE stepmother of geni:6000000023855089493, as the page says
+1 NOTE card dates: born 1706-uu-uu, died 1741-uu-uu
 0 @F9990179974155589562@ FAM
 1 HUSB @I6000000007060422125@
 1 WIFE @I6000000007060635081@
@@ -67,6 +102,9 @@
 1 CHIL @I6000000014364735279@
 1 CHIL @I6000000023855411457@
 1 CHIL @I6000000023855596990@
+0 @F9990005885587459227@ FAM
+1 HUSB @I6000000007060422125@
+1 WIFE @I6000000007060024466@
 0 @F9990043502863330904@ FAM
 1 WIFE @I6000000023855089493@
 1 CHIL @I6000000024841032051@
@@ -74,7 +112,5 @@
 0 @F9990224583771870752@ FAM
 1 HUSB @I6000000023855571140@
 1 WIFE @I6000000023855089493@
-0 @F9990005885587459227@ FAM
-1 HUSB @I6000000007060422125@
-1 WIFE @I6000000007060024466@
+1 MARR
 0 TRLR

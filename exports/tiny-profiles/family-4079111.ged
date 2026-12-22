@@ -1,76 +1,101 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:4079111
 0 @I4079111@ INDI
 1 NAME Gerhard VI von Holstein, Herzog von Schleswig-Holstein
 1 SEX M
 1 RFN geni:4079111
+1 SOUR Geni profile geni:4079111
 0 @I6000000003827400708@ INDI
 1 NAME Count Henry II of Holstein-Rendsburg
 1 SEX M
 1 RFN geni:6000000003827400708
+1 SOUR Geni profile geni:4079111
+1 NOTE card dates: born 1317-uu-uu, died 1389-11-16
 0 @I6000000003858749453@ INDI
 1 NAME Ingeburg von Mecklenburg
 1 SEX F
 1 RFN geni:6000000003858749453
+1 SOUR Geni profile geni:4079111
+1 NOTE card dates: born 1342-uu-uu, died 1395-07-25
 0 @I6000000003858645218@ INDI
 1 NAME Catherine von Braunschweig-Lüneburg
 1 SEX F
 1 RFN geni:6000000003858645218
+1 SOUR Geni profile geni:4079111
+1 NOTE card dates: born 1367-uu-uu, died 1422-04-03
 0 @I6000000000679344754@ INDI
 1 NAME Heilwig von Holstein-Rendsburg
 1 SEX F
 1 RFN geni:6000000000679344754
+1 SOUR Geni profile geni:4079111
+1 NOTE card dates: born 1395-uu-uu, died 1436-11-11
 0 @I6000000006727805645@ INDI
 1 NAME Heinrich IV von Holstein-Schauenburg, Graf zu Holstein-Rendsburg, Herzog zu Schleswig
 1 SEX M
 1 RFN geni:6000000006727805645
+1 SOUR Geni profile geni:4079111
+1 NOTE card dates: born 1397-uu-uu, died 1427-05-28
 0 @I6000000004386182182@ INDI
 1 NAME Ingeborg von Holstein-Plön, Gräfin zu Oldenburg
 1 SEX F
 1 RFN geni:6000000004386182182
+1 SOUR Geni profile geni:4079111
+1 NOTE card dates: born 1398-uu-uu, died 1465-uu-uu
 0 @I6000000002188017738@ INDI
 1 NAME Adolf VIII Herzog von Holstein-Schauenburg, Graf zu Holstein-Rendsburg, Herzog zu Schleswig
 1 SEX M
 1 RFN geni:6000000002188017738
+1 SOUR Geni profile geni:4079111
+1 NOTE card dates: born 1401-uu-uu, died 1459-12-04
 0 @I6000000006727805662@ INDI
 1 NAME Gerhard VII von Holstein-Schauenburg, Graf zu Holstein-Rendsburg, Herzog zu Schleswig
 1 SEX M
 1 RFN geni:6000000006727805662
+1 SOUR Geni profile geni:4079111
+1 NOTE card dates: born 1404-08-uu, died 1433-07-24
 0 @I6000000001009256826@ INDI
 1 NAME Albrecht II von Holstein-Rendsburg, Graf zu Holstein-Rendsburg, Herzog von Schleswig
 1 SEX M
 1 RFN geni:6000000001009256826
+1 SOUR Geni profile geni:4079111
+1 NOTE card dates: born 1369-uu-uu, died 1403-09-28
 0 @I6000000006727823207@ INDI
 1 NAME Heinrich III von Holstein-Schauenburg, Graf zu Holstein-Rendsburg
 1 SEX M
 1 RFN geni:6000000006727823207
+1 SOUR Geni profile geni:4079111
+1 NOTE card dates: born 1371-uu-uu, died 1421-02-10
 0 @I6000000003858556443@ INDI
 1 NAME Duchess of Pomerania Sophia Van Holstein
 1 SEX F
 1 RFN geni:6000000003858556443
+1 SOUR Geni profile geni:4079111
+1 NOTE card dates: born 1373-uu-uu, died 1451-uu-uu
 0 @I6000000007445744317@ INDI
 1 NAME Metta von Holstein-Rendsburg
 1 SEX F
 1 RFN geni:6000000007445744317
+1 SOUR Geni profile geni:4079111
 0 @F9990021710988787409@ FAM
 1 HUSB @I6000000003827400708@
 1 WIFE @I6000000003858749453@
 1 CHIL @I4079111@
 1 CHIL @I6000000001009256826@
-1 CHIL @I6000000003858556443@
 1 CHIL @I6000000006727823207@
+1 CHIL @I6000000003858556443@
 1 CHIL @I6000000007445744317@
 0 @F9990148123005869870@ FAM
 1 HUSB @I4079111@
 1 CHIL @I6000000000679344754@
-1 CHIL @I6000000002188017738@
-1 CHIL @I6000000004386182182@
 1 CHIL @I6000000006727805645@
+1 CHIL @I6000000004386182182@
+1 CHIL @I6000000002188017738@
 1 CHIL @I6000000006727805662@
 0 @F9990166591137852918@ FAM
 1 HUSB @I4079111@
 1 WIFE @I6000000003858645218@
+1 MARR
 0 TRLR

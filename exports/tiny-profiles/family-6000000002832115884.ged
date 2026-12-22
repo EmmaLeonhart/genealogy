@@ -1,61 +1,86 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000002832115884
 0 @I6000000002832115884@ INDI
 1 NAME Lucrezia Strozzi
 1 SEX F
 1 RFN geni:6000000002832115884
+1 SOUR Geni profile geni:6000000002832115884
 0 @I6000000003493191538@ INDI
 1 NAME Bernardo Rucellai
 1 SEX M
 1 RFN geni:6000000003493191538
+1 SOUR Geni profile geni:6000000002832115884
+1 NOTE card dates: born 1448-08-11, died 1514-10-07
 0 @I5119671559010045041@ INDI
 1 NAME Lucrezia de' Medici, Nannina
 1 SEX F
 1 RFN geni:5119671559010045041
+1 SOUR Geni profile geni:6000000002832115884
+1 NOTE card dates: born 1448-02-14, died 1493-05-14
 0 @I6000000023047744563@ INDI
 1 NAME Lorenzo Strozzi
 1 SEX M
 1 RFN geni:6000000023047744563
+1 SOUR Geni profile geni:6000000002832115884
+1 NOTE card dates: born 1482-uu-uu, died 1549-uu-uu
 0 @I6000000023047704443@ INDI
 1 NAME Giambattista Strozzi "il Cieco"
 1 SEX M
 1 RFN geni:6000000023047704443
+1 SOUR Geni profile geni:6000000002832115884
+1 NOTE card dates: born 1504-uu-uu, died 1571-uu-uu
 0 @I6000000023048439020@ INDI
 1 NAME PALLA Strozzi
 1 SEX M
 1 RFN geni:6000000023048439020
+1 SOUR Geni profile geni:6000000002832115884
+1 NOTE card dates: born 1514-uu-uu, died 1554-uu-uu
 0 @I6000000019762685253@ INDI
 1 NAME Palla Rucellai
 1 SEX M
 1 RFN geni:6000000019762685253
+1 SOUR Geni profile geni:6000000002832115884
+1 NOTE card dates: born 1473-07-01, died 1543-04-04
 0 @I6000000023000647840@ INDI
 1 NAME Pietro Rucellai
 1 SEX M
 1 RFN geni:6000000023000647840
+1 SOUR Geni profile geni:6000000002832115884
+1 NOTE card dates: born 1474-uu-uu, died 1511-uu-uu
 0 @I6000000019762559718@ INDI
 1 NAME Giovanni II di Bernardo Rucellai
 1 SEX M
 1 RFN geni:6000000019762559718
+1 SOUR Geni profile geni:6000000002832115884
+1 NOTE card dates: born 1475-10-20, died 1525-04-03
 0 @I6000000089981795868@ INDI
 1 NAME Cosimo Rucellai
 1 SEX M
 1 RFN geni:6000000089981795868
+1 SOUR Geni profile geni:6000000002832115884
+1 NOTE card dates: born ?, died 1497-uu-uu
 0 @I6000000185449862877@ INDI
 1 NAME "Zoroaster da Peretola"
+1 SEX M
 1 RFN geni:6000000185449862877
+1 SOUR Geni profile geni:6000000002832115884
+1 NOTE half brother of geni:6000000002832115884, as the page says
+1 NOTE card dates: born 1462-uu-uu, died 1520-uu-uu
 0 @I6000000185449954891@ INDI
 1 NAME (No Name)
 1 RFN geni:6000000185449954891
+1 SOUR Geni profile geni:6000000002832115884
+1 NOTE father's ex-partner of geni:6000000002832115884, as the page says
 0 @F9990156385782962712@ FAM
 1 HUSB @I6000000003493191538@
 1 WIFE @I5119671559010045041@
 1 CHIL @I6000000002832115884@
-1 CHIL @I6000000019762559718@
 1 CHIL @I6000000019762685253@
 1 CHIL @I6000000023000647840@
+1 CHIL @I6000000019762559718@
 1 CHIL @I6000000089981795868@
 0 @F9990121943606165498@ FAM
 1 WIFE @I6000000002832115884@
@@ -64,4 +89,5 @@
 0 @F9990178329041814853@ FAM
 1 HUSB @I6000000023047744563@
 1 WIFE @I6000000002832115884@
+1 MARR
 0 TRLR

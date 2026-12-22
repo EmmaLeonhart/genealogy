@@ -1,28 +1,37 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000025221850026
 0 @I6000000025221850026@ INDI
 1 NAME Hans Christian Tscherning
 1 SEX M
 1 RFN geni:6000000025221850026
+1 SOUR Geni profile geni:6000000025221850026
 0 @I6000000025221824932@ INDI
 1 NAME Hans Christian Tscherning
 1 SEX M
 1 RFN geni:6000000025221824932
+1 SOUR Geni profile geni:6000000025221850026
+1 NOTE card dates: born 1775-09-uu, died 1821-uu-uu
 0 @I6000000025221815965@ INDI
 1 NAME Marie Sophie Viborg
 1 SEX F
 1 RFN geni:6000000025221815965
+1 SOUR Geni profile geni:6000000025221850026
+1 NOTE card dates: born 1782-uu-uu, died 1859-05-31
 0 @I6000000025222086987@ INDI
 1 NAME Constance Ludolphine Schubart
 1 SEX F
 1 RFN geni:6000000025222086987
+1 SOUR Geni profile geni:6000000025221850026
+1 NOTE card dates: born 1823-07-06, died 1893-12-30
 0 @I6000000186576772835@ INDI
 1 NAME Carl Rasmus Tscherning
 1 SEX M
 1 RFN geni:6000000186576772835
+1 SOUR Geni profile geni:6000000025221850026
+1 NOTE card dates: born 1806-02-15, died 1871-01-04
 0 @F9990118471208534309@ FAM
 1 HUSB @I6000000025221824932@
 1 WIFE @I6000000025221815965@
@@ -31,4 +40,5 @@
 0 @F9990132506053007097@ FAM
 1 HUSB @I6000000025221850026@
 1 WIFE @I6000000025222086987@
+1 MARR
 0 TRLR

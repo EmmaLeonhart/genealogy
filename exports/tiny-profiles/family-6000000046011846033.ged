@@ -1,31 +1,44 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000046011846033
 0 @I6000000046011846033@ INDI
 1 NAME Andreas Bauer
 1 SEX M
 1 RFN geni:6000000046011846033
+1 SOUR Geni profile geni:6000000046011846033
 0 @I6000000046011793986@ INDI
 1 NAME Andreas Bauer
 1 SEX M
 1 RFN geni:6000000046011793986
+1 SOUR Geni profile geni:6000000046011846033
+1 NOTE card dates: born ?, died 1595-06-29
 0 @I6000000046012107855@ INDI
 1 NAME Ursula Bauer
 1 SEX F
 1 RFN geni:6000000046012107855
+1 SOUR Geni profile geni:6000000046011846033
+1 NOTE card dates: born 1552-05-07, died 1613-09-19
 0 @I6000000045996581853@ INDI
 1 NAME Margarita Bauer
 1 SEX F
 1 RFN geni:6000000045996581853
+1 SOUR Geni profile geni:6000000046011846033
+1 NOTE card dates: born 1607-05-17, died 1657-10-29
 0 @I6000000046012372821@ INDI
 1 NAME Rebecca Bauer
 1 SEX F
 1 RFN geni:6000000046012372821
+1 SOUR Geni profile geni:6000000046011846033
+1 NOTE card dates: born ?, died 1631-uu-uu
 0 @I6000000070742241638@ INDI
 1 NAME Margarita Geier
+1 SEX F
 1 RFN geni:6000000070742241638
+1 SOUR Geni profile geni:6000000046011846033
+1 NOTE stepdaughter of geni:6000000046011846033, as the page says
+1 NOTE card dates: born 1628-01-10, died 1654-11-20
 0 @F9990036716176400778@ FAM
 1 HUSB @I6000000046011793986@
 1 WIFE @I6000000046012107855@
@@ -33,7 +46,9 @@
 0 @F9990232357901491672@ FAM
 1 HUSB @I6000000046011846033@
 1 WIFE @I6000000045996581853@
+1 MARR
 0 @F9990172224842951438@ FAM
 1 HUSB @I6000000046011846033@
 1 WIFE @I6000000046012372821@
+1 MARR
 0 TRLR

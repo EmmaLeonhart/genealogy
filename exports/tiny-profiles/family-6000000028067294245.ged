@@ -1,32 +1,43 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000028067294245
 0 @I6000000028067294245@ INDI
 1 NAME Hermann Theodor Simon
 1 SEX M
 1 RFN geni:6000000028067294245
+1 SOUR Geni profile geni:6000000028067294245
 0 @I6000000028069752848@ INDI
 1 NAME Theodor Simon
 1 SEX M
 1 RFN geni:6000000028069752848
+1 SOUR Geni profile geni:6000000028067294245
+1 NOTE card dates: born 1832-05-31, died 1899-07-13
 0 @I6000000028069697978@ INDI
 1 NAME Catharina Simon
 1 SEX F
 1 RFN geni:6000000028069697978
+1 SOUR Geni profile geni:6000000028067294245
+1 NOTE card dates: born 1833-uu-uu, died 1878-uu-uu
 0 @I6000000028067390168@ INDI
 1 NAME Agnes Elisabeth Caroline Simon
 1 SEX F
 1 RFN geni:6000000028067390168
+1 SOUR Geni profile geni:6000000028067294245
+1 NOTE card dates: born 1871-10-13, died 1930-05-15
 0 @I6000000028067787041@ INDI
 1 NAME Agnes Catherine Caroline Droemer
 1 SEX F
 1 RFN geni:6000000028067787041
+1 SOUR Geni profile geni:6000000028067294245
+1 NOTE card dates: born 1896-11-09, died 1982-09-30
 0 @I6000000028067160572@ INDI
 1 NAME Theodor Wilhelm Simon
 1 SEX M
 1 RFN geni:6000000028067160572
+1 SOUR Geni profile geni:6000000028067294245
+1 NOTE card dates: born 1861-12-20, died 1940-uu-uu
 0 @F9990163815640990730@ FAM
 1 HUSB @I6000000028069752848@
 1 WIFE @I6000000028069697978@
@@ -38,4 +49,5 @@
 0 @F9990152180407773772@ FAM
 1 HUSB @I6000000028067294245@
 1 WIFE @I6000000028067390168@
+1 MARR
 0 TRLR

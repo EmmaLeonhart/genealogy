@@ -1,24 +1,31 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000005391699089
 0 @I6000000005391699089@ INDI
 1 NAME Oluf Eilert Løseth
 1 SEX M
 1 RFN geni:6000000005391699089
+1 SOUR Geni profile geni:6000000005391699089
 0 @I6000000009458860739@ INDI
 1 NAME Ola Olson Løseth
 1 SEX M
 1 RFN geni:6000000009458860739
+1 SOUR Geni profile geni:6000000005391699089
+1 NOTE card dates: born 1821-10-02, died 1893-08-07
 0 @I6000000009459071690@ INDI
 1 NAME Eline Magdalene Holthe
 1 SEX F
 1 RFN geni:6000000009459071690
+1 SOUR Geni profile geni:6000000005391699089
+1 NOTE card dates: born 1838-03-08, died ?
 0 @I6000000009458946669@ INDI
 1 NAME Signe Schjoldager
 1 SEX F
 1 RFN geni:6000000009458946669
+1 SOUR Geni profile geni:6000000005391699089
+1 NOTE card dates: born 1865-12-02, died 1947-07-06
 0 @F9990180180585409726@ FAM
 1 HUSB @I6000000009458860739@
 1 WIFE @I6000000009459071690@
@@ -26,4 +33,5 @@
 0 @F9990041037799691056@ FAM
 1 HUSB @I6000000005391699089@
 1 WIFE @I6000000009458946669@
+1 MARR
 0 TRLR

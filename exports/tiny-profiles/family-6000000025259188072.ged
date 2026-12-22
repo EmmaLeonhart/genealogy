@@ -1,24 +1,31 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000025259188072
 0 @I6000000025259188072@ INDI
 1 NAME Laurids Engelstoft
 1 SEX M
 1 RFN geni:6000000025259188072
+1 SOUR Geni profile geni:6000000025259188072
 0 @I6000000021315174593@ INDI
 1 NAME Christian Lauridsen Engelstoft
 1 SEX M
 1 RFN geni:6000000021315174593
+1 SOUR Geni profile geni:6000000025259188072
+1 NOTE card dates: born 1734-05-28, died 1803-03-15
 0 @I6000000025253254457@ INDI
 1 NAME Elenora Hedevig Thomasdatter Lillelund
 1 SEX F
 1 RFN geni:6000000025253254457
+1 SOUR Geni profile geni:6000000025259188072
+1 NOTE card dates: born 1742-uu-uu, died 1815-04-01
 0 @I6000000025260055791@ INDI
 1 NAME Magdalene Cathrine Estrup
 1 SEX F
 1 RFN geni:6000000025260055791
+1 SOUR Geni profile geni:6000000025259188072
+1 NOTE card dates: born 1786-09-06, died 1878-06-06
 0 @I6000000017252356267@ INDI
 1 NAME Mette Marie Bornemann
 1 SEX F
@@ -28,19 +35,24 @@
 2 FAMC @F9990190587904961993@
 3 ADOP BOTH
 1 RFN geni:6000000017252356267
+1 SOUR Geni profile geni:6000000025259188072
+1 NOTE card dates: born 1811-07-23, died 1846-11-23
 0 @I6000000021315915905@ INDI
 1 NAME Ingeborg Marie Christiansdatter Engelstoft
 1 SEX F
 1 RFN geni:6000000021315915905
+1 SOUR Geni profile geni:6000000025259188072
+1 NOTE card dates: born 1777-06-uu, died 1832-02-04
 0 @F9990121863686395662@ FAM
 1 HUSB @I6000000021315174593@
 1 WIFE @I6000000025253254457@
 1 CHIL @I6000000025259188072@
 1 CHIL @I6000000021315915905@
-0 @F9990075985596905342@ FAM
-1 HUSB @I6000000025259188072@
-1 WIFE @I6000000025260055791@
 0 @F9990190587904961993@ FAM
 1 HUSB @I6000000025259188072@
 1 CHIL @I6000000017252356267@
+0 @F9990075985596905342@ FAM
+1 HUSB @I6000000025259188072@
+1 WIFE @I6000000025260055791@
+1 MARR
 0 TRLR

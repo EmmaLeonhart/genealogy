@@ -1,45 +1,64 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000040845899938
 0 @I6000000040845899938@ INDI
 1 NAME Léopold Sancke
 1 SEX M
 1 RFN geni:6000000040845899938
+1 SOUR Geni profile geni:6000000040845899938
 0 @I6000000040845990091@ INDI
 1 NAME Antoine Sancke
 1 SEX M
 1 RFN geni:6000000040845990091
+1 SOUR Geni profile geni:6000000040845899938
+1 NOTE card dates: born 1784-uu-uu, died 1849-06-05
 0 @I6000000040845868119@ INDI
 1 NAME Marie Anne Sancke
 1 SEX F
 1 RFN geni:6000000040845868119
+1 SOUR Geni profile geni:6000000040845899938
+1 NOTE card dates: born ?, died 1843-uu-uu
 0 @I6000000040845988871@ INDI
 1 NAME Caroline Sancke
 1 SEX F
 1 RFN geni:6000000040845988871
+1 SOUR Geni profile geni:6000000040845899938
+1 NOTE card dates: born 1824-01-21, died ?
 0 @I6000000037516563814@ INDI
 1 NAME Lucie Euphémie Françoise Van Dievoet
 1 SEX F
 1 RFN geni:6000000037516563814
+1 SOUR Geni profile geni:6000000040845899938
+1 NOTE card dates: born 1852-01-28, died 1925-11-19
 0 @I6000000040845762144@ INDI
 1 NAME Gustave Sancke
 1 SEX M
 1 RFN geni:6000000040845762144
+1 SOUR Geni profile geni:6000000040845899938
+1 NOTE card dates: born 1854-uu-uu, died 1909-uu-uu
 0 @I6000000040846146832@ INDI
 1 NAME Jacques Edouard Sancke
 1 SEX M
 1 RFN geni:6000000040846146832
+1 SOUR Geni profile geni:6000000040845899938
+1 NOTE card dates: born 1820-07-07, died 1879-02-02
 0 @I6000000040845713551@ INDI
 1 NAME Jeanne Sancke
 1 SEX F
 1 RFN geni:6000000040845713551
+1 SOUR Geni profile geni:6000000040845899938
+1 NOTE stepmother of geni:6000000040845899938, as the page says
+1 NOTE card dates: born 1815-05-08, died 1885-09-21
 0 @F9990176304431507243@ FAM
 1 HUSB @I6000000040845990091@
 1 WIFE @I6000000040845868119@
 1 CHIL @I6000000040845899938@
 1 CHIL @I6000000040846146832@
+0 @F9990014749337648991@ FAM
+1 HUSB @I6000000040845990091@
+1 WIFE @I6000000040845713551@
 0 @F9990182287059794340@ FAM
 1 HUSB @I6000000040845899938@
 1 CHIL @I6000000037516563814@
@@ -47,7 +66,5 @@
 0 @F9990239382927053508@ FAM
 1 HUSB @I6000000040845899938@
 1 WIFE @I6000000040845988871@
-0 @F9990014749337648991@ FAM
-1 HUSB @I6000000040845990091@
-1 WIFE @I6000000040845713551@
+1 MARR
 0 TRLR

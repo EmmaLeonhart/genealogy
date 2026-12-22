@@ -1,51 +1,68 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000071638302829
 0 @I6000000071638302829@ INDI
 1 NAME Pomponio Torelli d'Aragona Visconti
 1 SEX M
 1 RFN geni:6000000071638302829
+1 SOUR Geni profile geni:6000000071638302829
 0 @I6000000073011933821@ INDI
 1 NAME Paolo Torelli d'Aragona Visconti
 1 SEX M
 1 RFN geni:6000000073011933821
+1 SOUR Geni profile geni:6000000071638302829
+1 NOTE card dates: born 1509-uu-uu, died 1545-01-02
 0 @I6000000073011630896@ INDI
 1 NAME Beatrice Pico
 1 SEX F
 1 RFN geni:6000000073011630896
+1 SOUR Geni profile geni:6000000071638302829
+1 NOTE card dates: born ?, died 1546-12-uu
 0 @I6000000071638053857@ INDI
 1 NAME Isabella Bonelli
 1 SEX F
 1 RFN geni:6000000071638053857
+1 SOUR Geni profile geni:6000000071638302829
+1 NOTE card dates: born 1554-05-08, died 1591-uu-uu
 0 @I6000000103918258832@ INDI
 1 NAME Flavia Torelli
 1 SEX F
 1 RFN geni:6000000103918258832
+1 SOUR Geni profile geni:6000000071638302829
 0 @I6000000073011159880@ INDI
 1 NAME Angela Torelli d'Aragona Visconti
 1 SEX F
 1 RFN geni:6000000073011159880
+1 SOUR Geni profile geni:6000000071638302829
 0 @I6000000185433512169@ INDI
 1 NAME Francesco Torelli
+1 SEX M
 1 RFN geni:6000000185433512169
+1 SOUR Geni profile geni:6000000071638302829
+1 NOTE half brother of geni:6000000071638302829, as the page says
+1 NOTE card dates: born 1530-uu-uu, died 1530-uu-uu
 0 @I6000000185438562836@ INDI
 1 NAME Isabella Torelli
 1 SEX F
 1 RFN geni:6000000185438562836
+1 SOUR Geni profile geni:6000000071638302829
+1 NOTE stepmother of geni:6000000071638302829, as the page says
+1 NOTE card dates: born ?, died 1530-uu-uu
 0 @F9990015912855698997@ FAM
 1 HUSB @I6000000073011933821@
 1 WIFE @I6000000073011630896@
 1 CHIL @I6000000071638302829@
 1 CHIL @I6000000073011159880@
+0 @F9990120222241878889@ FAM
+1 HUSB @I6000000073011933821@
+1 WIFE @I6000000185438562836@
 0 @F9990235350925446236@ FAM
 1 HUSB @I6000000071638302829@
 1 CHIL @I6000000103918258832@
 0 @F9990207042797098413@ FAM
 1 HUSB @I6000000071638302829@
 1 WIFE @I6000000071638053857@
-0 @F9990120222241878889@ FAM
-1 HUSB @I6000000073011933821@
-1 WIFE @I6000000185438562836@
+1 MARR
 0 TRLR

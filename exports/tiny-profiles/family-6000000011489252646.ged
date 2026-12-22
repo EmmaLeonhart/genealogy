@@ -1,77 +1,105 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000011489252646
 0 @I6000000011489252646@ INDI
 1 NAME Birgitte Johanne Thomasdatter
 1 SEX F
 1 RFN geni:6000000011489252646
+1 SOUR Geni profile geni:6000000011489252646
 0 @I6000000004862474531@ INDI
 1 NAME Thomas Olsen
 1 SEX M
 1 RFN geni:6000000004862474531
+1 SOUR Geni profile geni:6000000011489252646
+1 NOTE card dates: born 1705-uu-uu, died 1784-uu-uu
 0 @I6000000007295508055@ INDI
 1 NAME Karen Pedersdatter Grimlund
 1 SEX F
 1 RFN geni:6000000007295508055
+1 SOUR Geni profile geni:6000000011489252646
+1 NOTE card dates: born 1725-uu-uu, died 1767-uu-uu
 0 @I6000000011489423211@ INDI
 1 NAME Helge Larsen, Sandnes
 1 SEX M
 1 RFN geni:6000000011489423211
+1 SOUR Geni profile geni:6000000011489252646
+1 NOTE card dates: born 1740-uu-uu, died 1801-uu-uu
 0 @I6000000015118038862@ INDI
 1 NAME Lars Helgesen
 1 SEX M
 1 RFN geni:6000000015118038862
+1 SOUR Geni profile geni:6000000011489252646
+1 NOTE card dates: born 1775-uu-uu, died 1839-04-09
 0 @I6000000011489352296@ INDI
 1 NAME Thomas Helgesen
 1 SEX M
 1 RFN geni:6000000011489352296
+1 SOUR Geni profile geni:6000000011489252646
+1 NOTE card dates: born 1777-uu-uu, died 1825-uu-uu
 0 @I6000000011526274640@ INDI
 1 NAME Ane Chatharina Helgesdatter
 1 SEX F
 1 RFN geni:6000000011526274640
+1 SOUR Geni profile geni:6000000011489252646
+1 NOTE card dates: born 1779-uu-uu, died ?
 0 @I6000000011526274643@ INDI
 1 NAME Methe Sophie Helgesdatter
 1 SEX F
 1 RFN geni:6000000011526274643
+1 SOUR Geni profile geni:6000000011489252646
+1 NOTE card dates: born 1785-uu-uu, died 1804-uu-uu
 0 @I6000000011526274646@ INDI
 1 NAME Karen Kierstina Blix
 1 SEX F
 1 RFN geni:6000000011526274646
+1 SOUR Geni profile geni:6000000011489252646
+1 NOTE card dates: born 1789-uu-uu, died 1884-uu-uu
 0 @I6000000015117399351@ INDI
 1 NAME Bereth Maria Helgesdatter
 1 SEX F
 1 RFN geni:6000000015117399351
+1 SOUR Geni profile geni:6000000011489252646
+1 NOTE card dates: born 1792-uu-uu, died 1868-uu-uu
 0 @I6000000007295498733@ INDI
 1 NAME Ole Thomesen
 1 SEX M
 1 RFN geni:6000000007295498733
+1 SOUR Geni profile geni:6000000011489252646
+1 NOTE card dates: born 1753-uu-uu, died 1810-uu-uu
 0 @I6000000008400602256@ INDI
 1 NAME Birgitte Kristine Thomasdatter
 1 SEX F
 1 RFN geni:6000000008400602256
+1 SOUR Geni profile geni:6000000011489252646
+1 NOTE half sister of geni:6000000011489252646, as the page says
+1 NOTE card dates: born 1743-uu-uu, died 1811-02-22
 0 @I6000000007295499118@ INDI
 1 NAME Kirsten Benkestok Gundersdatter
 1 SEX F
 1 RFN geni:6000000007295499118
+1 SOUR Geni profile geni:6000000011489252646
+1 NOTE stepmother of geni:6000000011489252646, as the page says
+1 NOTE card dates: born 1707-uu-uu, died 1746-uu-uu
 0 @F9990266683940242212@ FAM
 1 HUSB @I6000000004862474531@
 1 WIFE @I6000000007295508055@
 1 CHIL @I6000000011489252646@
 1 CHIL @I6000000007295498733@
+0 @F9990119021498048314@ FAM
+1 HUSB @I6000000004862474531@
+1 WIFE @I6000000007295499118@
 0 @F9990127215756713996@ FAM
 1 WIFE @I6000000011489252646@
+1 CHIL @I6000000015118038862@
 1 CHIL @I6000000011489352296@
 1 CHIL @I6000000011526274640@
 1 CHIL @I6000000011526274643@
 1 CHIL @I6000000011526274646@
 1 CHIL @I6000000015117399351@
-1 CHIL @I6000000015118038862@
 0 @F9990125384657872331@ FAM
 1 HUSB @I6000000011489423211@
 1 WIFE @I6000000011489252646@
-0 @F9990119021498048314@ FAM
-1 HUSB @I6000000004862474531@
-1 WIFE @I6000000007295499118@
+1 MARR
 0 TRLR

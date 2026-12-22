@@ -1,49 +1,65 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000020475690473
 0 @I6000000020475690473@ INDI
 1 NAME Erland Bassøe
 1 SEX M
 1 RFN geni:6000000020475690473
+1 SOUR Geni profile geni:6000000020475690473
 0 @I6000000018348056712@ INDI
 1 NAME Jens Lauritz Arup Bassøe
 1 SEX M
 1 RFN geni:6000000018348056712
+1 SOUR Geni profile geni:6000000020475690473
+1 NOTE card dates: born 1853-11-16, died 1946-09-20
 0 @I6000000031270409333@ INDI
 1 NAME Marie Eleonore Erike Krefting
 1 SEX F
 1 RFN geni:6000000031270409333
+1 SOUR Geni profile geni:6000000020475690473
+1 NOTE card dates: born 1862-09-28, died 1942-12-05
 0 @I6000000020475622749@ INDI
 1 NAME Ruth Bassøe
 1 SEX F
 1 RFN geni:6000000020475622749
+1 SOUR Geni profile geni:6000000020475690473
+1 NOTE card dates: born 1908-01-24, died 1999-04-12
 0 @I6000000084346308508@ INDI
 1 NAME Karl Fredrik Bassøe
 1 SEX M
 1 RFN geni:6000000084346308508
+1 SOUR Geni profile geni:6000000020475690473
+1 NOTE card dates: born 1885-07-07, died 1955-12-15
 0 @I6000000031270543873@ INDI
 1 NAME Angeline Bassøe Meling
 1 SEX F
 1 RFN geni:6000000031270543873
+1 SOUR Geni profile geni:6000000020475690473
+1 NOTE card dates: born 1888-08-26, died 1978-05-01
 0 @I6000000025982188589@ INDI
 1 NAME Audun Bassøe
 1 SEX M
 1 RFN geni:6000000025982188589
+1 SOUR Geni profile geni:6000000020475690473
+1 NOTE card dates: born 1895-uu-uu, died ?
 0 @I6000000025982897771@ INDI
 1 NAME Else Bassøe Bøckmann
 1 SEX F
 1 RFN geni:6000000025982897771
+1 SOUR Geni profile geni:6000000020475690473
+1 NOTE card dates: born 1899-08-28, died 1988-11-09
 0 @F9990209707457390382@ FAM
 1 HUSB @I6000000018348056712@
 1 WIFE @I6000000031270409333@
 1 CHIL @I6000000020475690473@
+1 CHIL @I6000000084346308508@
+1 CHIL @I6000000031270543873@
 1 CHIL @I6000000025982188589@
 1 CHIL @I6000000025982897771@
-1 CHIL @I6000000031270543873@
-1 CHIL @I6000000084346308508@
 0 @F9990182142551787328@ FAM
 1 HUSB @I6000000020475690473@
 1 WIFE @I6000000020475622749@
+1 MARR
 0 TRLR

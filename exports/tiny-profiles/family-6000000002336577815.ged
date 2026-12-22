@@ -1,44 +1,56 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000002336577815
 0 @I6000000002336577815@ INDI
 1 NAME Else von Krogh Hvoslef
 1 SEX F
 1 RFN geni:6000000002336577815
+1 SOUR Geni profile geni:6000000002336577815
 0 @I6000000010885141312@ INDI
 1 NAME Einar Eriksen
 1 SEX M
 1 RFN geni:6000000010885141312
+1 SOUR Geni profile geni:6000000002336577815
 0 @I6000000011460254487@ INDI
 1 NAME Molly Clasen von Krogh Eriksen
 1 SEX F
 1 RFN geni:6000000011460254487
+1 SOUR Geni profile geni:6000000002336577815
+1 NOTE card dates: born 1885-11-08, died 1958-04-25
 0 @I6000000002336697043@ INDI
 1 NAME Jens Christian Hvoslef
 1 SEX M
 1 RFN geni:6000000002336697043
+1 SOUR Geni profile geni:6000000002336577815
+1 NOTE card dates: born 1913-03-13, died 1971-07-uu
 0 @I6000000010879726011@ INDI
 1 NAME Ida Elisabeth Hvoslef
 1 SEX F
 1 RFN geni:6000000010879726011
+1 SOUR Geni profile geni:6000000002336577815
 0 @I6000000002336662264@ INDI
 1 NAME Kjell Einar Hvoslef
 1 SEX M
 1 RFN geni:6000000002336662264
+1 SOUR Geni profile geni:6000000002336577815
 0 @I6000000010885141315@ INDI
 1 NAME Gerd von Krogh Eriksen
 1 SEX F
 1 RFN geni:6000000010885141315
+1 SOUR Geni profile geni:6000000002336577815
 0 @I6000000010885141318@ INDI
 1 NAME Finn Eriksen
 1 SEX M
 1 RFN geni:6000000010885141318
+1 SOUR Geni profile geni:6000000002336577815
 0 @I6000000010885141321@ INDI
 1 NAME Molly Thune Eriksen
 1 SEX F
 1 RFN geni:6000000010885141321
+1 SOUR Geni profile geni:6000000002336577815
+1 NOTE card dates: born ?, died 2011-uu-uu
 0 @F9990243032756918622@ FAM
 1 HUSB @I6000000010885141312@
 1 WIFE @I6000000011460254487@
@@ -48,9 +60,10 @@
 1 CHIL @I6000000010885141321@
 0 @F9990180480134561997@ FAM
 1 WIFE @I6000000002336577815@
-1 CHIL @I6000000002336662264@
 1 CHIL @I6000000010879726011@
+1 CHIL @I6000000002336662264@
 0 @F9990158642744145560@ FAM
 1 HUSB @I6000000002336697043@
 1 WIFE @I6000000002336577815@
+1 MARR
 0 TRLR

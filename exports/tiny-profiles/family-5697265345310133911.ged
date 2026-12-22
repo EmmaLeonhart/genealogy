@@ -1,37 +1,49 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:5697265345310133911
 0 @I5697265345310133911@ INDI
 1 NAME Torsten Hägerstrand
 1 SEX M
 1 RFN geni:5697265345310133911
+1 SOUR Geni profile geni:5697265345310133911
 0 @I6000000002246156034@ INDI
 1 NAME Erik Peter Hägerstrand
 1 SEX M
 1 RFN geni:6000000002246156034
+1 SOUR Geni profile geni:5697265345310133911
+1 NOTE card dates: born 1878-09-30, died 1938-12-01
 0 @I5697259410850113448@ INDI
 1 NAME Frida Vilhelmina Hägerstrand
 1 SEX F
 1 RFN geni:5697259410850113448
+1 SOUR Geni profile geni:5697265345310133911
+1 NOTE card dates: born 1878-09-30, died 1966-01-07
 0 @I5697410337920062186@ INDI
 1 NAME Britt Hägerstrand
 1 SEX F
 1 RFN geni:5697410337920062186
+1 SOUR Geni profile geni:5697265345310133911
+1 NOTE card dates: born 1916-10-29, died ?
 0 @I5697411916430080581@ INDI
 1 NAME <private> Hägerstrand
 1 RFN geni:5697411916430080581
+1 SOUR Geni profile geni:5697265345310133911
 0 @I5697415024390100397@ INDI
 1 NAME <private> Magnusson (Hägerstrand)
 1 RFN geni:5697415024390100397
+1 SOUR Geni profile geni:5697265345310133911
 0 @I5697425900810052281@ INDI
 1 NAME <private> Hägerstrand
 1 RFN geni:5697425900810052281
+1 SOUR Geni profile geni:5697265345310133911
 0 @I5697259276430113442@ INDI
 1 NAME Olle Hägerstrand
 1 SEX M
 1 RFN geni:5697259276430113442
+1 SOUR Geni profile geni:5697265345310133911
+1 NOTE card dates: born 1910-12-28, died 1969-11-20
 0 @F9990247976990546803@ FAM
 1 HUSB @I6000000002246156034@
 1 WIFE @I5697259410850113448@
@@ -45,4 +57,5 @@
 0 @F9990279594594363473@ FAM
 1 HUSB @I5697265345310133911@
 1 WIFE @I5697410337920062186@
+1 MARR
 0 TRLR

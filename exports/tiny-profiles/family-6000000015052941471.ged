@@ -1,32 +1,41 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000015052941471
 0 @I6000000015052941471@ INDI
 1 NAME August Allebé
 1 SEX M
 1 RFN geni:6000000015052941471
+1 SOUR Geni profile geni:6000000015052941471
 0 @I6000000015052732792@ INDI
 1 NAME Gerardus Arnoldus Nicolaus Allebé
 1 SEX M
 1 RFN geni:6000000015052732792
+1 SOUR Geni profile geni:6000000015052941471
+1 NOTE card dates: born 1810-10-29, died 1892-07-18
 0 @I6000000015052993101@ INDI
 1 NAME Neeltje Scheltema
 1 SEX F
 1 RFN geni:6000000015052993101
+1 SOUR Geni profile geni:6000000015052941471
+1 NOTE card dates: born 1810-uu-uu, died 1888-09-17
 0 @I6000000015052771503@ INDI
 1 NAME Anna Maria Allebé
 1 SEX F
 1 RFN geni:6000000015052771503
+1 SOUR Geni profile geni:6000000015052941471
+1 NOTE card dates: born 1846-09-25, died ?
 0 @I6000000015052756960@ INDI
 1 NAME Gerard Allebé
 1 SEX M
 1 RFN geni:6000000015052756960
+1 SOUR Geni profile geni:6000000015052941471
+1 NOTE card dates: born 1849-07-21, died ?
 0 @F9990182975566723368@ FAM
 1 HUSB @I6000000015052732792@
 1 WIFE @I6000000015052993101@
 1 CHIL @I6000000015052941471@
-1 CHIL @I6000000015052756960@
 1 CHIL @I6000000015052771503@
+1 CHIL @I6000000015052756960@
 0 TRLR

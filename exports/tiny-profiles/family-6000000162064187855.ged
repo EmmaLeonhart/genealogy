@@ -1,36 +1,49 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000162064187855
 0 @I6000000162064187855@ INDI
 1 NAME Freiherr Karl Heinrich Ernst* Stromer von Reichenbach
 1 SEX M
 1 RFN geni:6000000162064187855
+1 SOUR Geni profile geni:6000000162064187855
 0 @I6000000136293794938@ INDI
 1 NAME Freiherr Karl Otto* Stromer von Reichenbach
 1 SEX M
 1 RFN geni:6000000136293794938
+1 SOUR Geni profile geni:6000000162064187855
+1 NOTE card dates: born 1831-08-07, died 1891-09-11
 0 @I6000000162066347821@ INDI
 1 NAME Freifrau Bertha Stromer von Reichenbach
 1 SEX F
 1 RFN geni:6000000162066347821
+1 SOUR Geni profile geni:6000000162064187855
+1 NOTE card dates: born 1842-07-06, died 1916-09-05
 0 @I6000000162065789825@ INDI
 1 NAME Freifrau Elisabeth Stromer von Reichenbach
 1 SEX F
 1 RFN geni:6000000162065789825
+1 SOUR Geni profile geni:6000000162064187855
+1 NOTE card dates: born 1886-12-22, died 1977-09-18
 0 @I6000000162094359931@ INDI
 1 NAME Freiherr Otto Erwin Fritz Ulman* Stromer von Reichenbach
 1 SEX M
 1 RFN geni:6000000162094359931
+1 SOUR Geni profile geni:6000000162064187855
+1 NOTE card dates: born 1921-uu-uu, died 1941-uu-uu
 0 @I6000000162097802821@ INDI
 1 NAME Freiherr Otto Ernst Wolfgang* Stromer von Reichenbach
 1 SEX M
 1 RFN geni:6000000162097802821
+1 SOUR Geni profile geni:6000000162064187855
+1 NOTE card dates: born 1922-04-28, died 1999-09-08
 0 @I6000000162097245839@ INDI
 1 NAME Freiherr Otto Arthur Hans Gerhard* Stromer von Reichenbach
 1 SEX M
 1 RFN geni:6000000162097245839
+1 SOUR Geni profile geni:6000000162064187855
+1 NOTE card dates: born 1927-uu-uu, died 1941-uu-uu
 0 @F9990072924022559585@ FAM
 1 HUSB @I6000000136293794938@
 1 WIFE @I6000000162066347821@
@@ -38,9 +51,10 @@
 0 @F9990209300515101135@ FAM
 1 HUSB @I6000000162064187855@
 1 CHIL @I6000000162094359931@
-1 CHIL @I6000000162097245839@
 1 CHIL @I6000000162097802821@
+1 CHIL @I6000000162097245839@
 0 @F9990003386233955687@ FAM
 1 HUSB @I6000000162064187855@
 1 WIFE @I6000000162065789825@
+1 MARR
 0 TRLR

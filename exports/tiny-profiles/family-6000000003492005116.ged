@@ -1,60 +1,85 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000003492005116
 0 @I6000000003492005116@ INDI
 1 NAME Arne Garborg
 1 SEX M
 1 RFN geni:6000000003492005116
+1 SOUR Geni profile geni:6000000003492005116
 0 @I6000000003492005111@ INDI
 1 NAME Eivind Aadnesson Garborg
 1 SEX M
 1 RFN geni:6000000003492005111
+1 SOUR Geni profile geni:6000000003492005116
+1 NOTE card dates: born 1822-07-26, died 1870-02-13
 0 @I6000000003491986946@ INDI
 1 NAME Ane Oline Jonsdatter Raugstad
 1 SEX F
 1 RFN geni:6000000003491986946
+1 SOUR Geni profile geni:6000000003492005116
+1 NOTE card dates: born 1832-02-23, died 1908-04-28
 0 @I6000000005606976813@ INDI
 1 NAME Karen Hulda Garborg
 1 SEX F
 1 RFN geni:6000000005606976813
+1 SOUR Geni profile geni:6000000003492005116
+1 NOTE card dates: born 1862-02-22, died 1934-11-05
 0 @I6000000005607426327@ INDI
 1 NAME Arne Olaus Fjørtoft Garborg
 1 SEX M
 1 RFN geni:6000000005607426327
+1 SOUR Geni profile geni:6000000003492005116
+1 NOTE card dates: born 1888-05-25, died 1968-10-12
 0 @I6000000003492005121@ INDI
 1 NAME Stine "Stena" Eivindsdatter Jacobson
 1 SEX F
 1 RFN geni:6000000003492005121
+1 SOUR Geni profile geni:6000000003492005116
+1 NOTE card dates: born 1852-12-12, died 1877-10-04
 0 @I6000000003492005126@ INDI
 1 NAME Jon Eivindson Garborg
 1 SEX M
 1 RFN geni:6000000003492005126
+1 SOUR Geni profile geni:6000000003492005116
+1 NOTE card dates: born 1855-02-22, died 1915-05-15
 0 @I6000000003492005131@ INDI
 1 NAME Samuel Eivindsen Garborg
 1 SEX M
 1 RFN geni:6000000003492005131
+1 SOUR Geni profile geni:6000000003492005116
+1 NOTE card dates: born 1857-03-16, died 1943-03-01
 0 @I6000000003492005136@ INDI
 1 NAME Even Eivindson Garborg
 1 SEX M
 1 RFN geni:6000000003492005136
+1 SOUR Geni profile geni:6000000003492005116
+1 NOTE card dates: born 1859-11-28, died 1878-02-09
 0 @I6000000003492005141@ INDI
 1 NAME Inger Marie "Mary" Eivindsdatter Ronneberg
 1 SEX F
 1 RFN geni:6000000003492005141
+1 SOUR Geni profile geni:6000000003492005116
+1 NOTE card dates: born 1863-03-09, died 1955-01-03
 0 @I6000000003492005146@ INDI
 1 NAME Abel Eivindsen Garborg
 1 SEX M
 1 RFN geni:6000000003492005146
+1 SOUR Geni profile geni:6000000003492005116
+1 NOTE card dates: born 1865-07-09, died 1927-uu-uu
 0 @I6000000003492005151@ INDI
 1 NAME Ole Eivindsen Garborg
 1 SEX M
 1 RFN geni:6000000003492005151
+1 SOUR Geni profile geni:6000000003492005116
+1 NOTE card dates: born 1868-01-24, died 1889-09-08
 0 @I6000000003492005156@ INDI
 1 NAME Ane Oline "Lena" Eivindsdatter Tunheim
 1 SEX F
 1 RFN geni:6000000003492005156
+1 SOUR Geni profile geni:6000000003492005116
+1 NOTE card dates: born 1870-01-26, died 1916-01-15
 0 @F9990030664464385479@ FAM
 1 HUSB @I6000000003492005111@
 1 WIFE @I6000000003491986946@
@@ -73,4 +98,5 @@
 0 @F9990094168110183343@ FAM
 1 HUSB @I6000000003492005116@
 1 WIFE @I6000000005606976813@
+1 MARR
 0 TRLR

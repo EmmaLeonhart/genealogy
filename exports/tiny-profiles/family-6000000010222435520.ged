@@ -1,56 +1,80 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000010222435520
 0 @I6000000010222435520@ INDI
 1 NAME Snefrid Håkonsdotter
 1 SEX F
 1 RFN geni:6000000010222435520
+1 SOUR Geni profile geni:6000000010222435520
 0 @I6000000007549309545@ INDI
 1 NAME Haakon Jonsson Rose, til Sudrheim
 1 SEX M
 1 RFN geni:6000000007549309545
+1 SOUR Geni profile geni:6000000010222435520
+1 NOTE card dates: born 1330-uu-uu, died 1391-uu-uu
 0 @I6000000016069351438@ INDI
 1 NAME Margrethe Eilefsdatter Naustdal
 1 SEX F
 1 RFN geni:6000000016069351438
+1 SOUR Geni profile geni:6000000010222435520
+1 NOTE card dates: born 1338-uu-uu, died 1425-uu-uu
 0 @I6000000003287668210@ INDI
 1 NAME Riddar Kønike Gottskalkson
 1 SEX M
 1 RFN geni:6000000003287668210
+1 SOUR Geni profile geni:6000000010222435520
+1 NOTE card dates: born 1345-uu-uu, died 1392-uu-uu
 0 @I6000000128667476933@ INDI
 1 NAME Nils Guttormsson
 1 SEX M
 1 RFN geni:6000000128667476933
+1 SOUR Geni profile geni:6000000010222435520
+1 NOTE card dates: born ?, died 1425-uu-uu
 0 @I6000000003783022260@ INDI
 1 NAME Ragnvald Keniksson, Róald Í dali
 1 SEX M
 1 RFN geni:6000000003783022260
+1 SOUR Geni profile geni:6000000010222435520
+1 NOTE card dates: born 1390-uu-uu, died 1460-uu-uu
 0 @I6000000007848023949@ INDI
 1 NAME Gotskalk bispur á Hólum í Íslandi
+1 SEX M
 1 RFN geni:6000000007848023949
+1 SOUR Geni profile geni:6000000010222435520
+1 NOTE stepson of geni:6000000010222435520, as the page says
+1 NOTE card dates: born 1390-uu-uu, died 1457-uu-uu
 0 @I6000000001995116582@ INDI
 1 NAME Hans Kønekasen
+1 SEX M
 1 RFN geni:6000000001995116582
+1 SOUR Geni profile geni:6000000010222435520
+1 NOTE stepson of geni:6000000010222435520, as the page says
+1 NOTE card dates: born 1395-uu-uu, died ?
 0 @I6000000001169087642@ INDI
 1 NAME Diderik Vistenaker
 1 SEX M
 1 RFN geni:6000000001169087642
+1 SOUR Geni profile geni:6000000010222435520
+1 NOTE stepfather of geni:6000000010222435520, as the page says
+1 NOTE card dates: born ?, died 1416-uu-uu
 0 @F9990111869190419743@ FAM
 1 HUSB @I6000000007549309545@
 1 WIFE @I6000000016069351438@
 1 CHIL @I6000000010222435520@
+0 @F9990035316866222324@ FAM
+1 HUSB @I6000000001169087642@
+1 WIFE @I6000000016069351438@
 0 @F9990263404263831294@ FAM
 1 WIFE @I6000000010222435520@
 1 CHIL @I6000000003783022260@
 0 @F9990134765027065403@ FAM
 1 HUSB @I6000000003287668210@
 1 WIFE @I6000000010222435520@
+1 MARR
 0 @F9990161231604576963@ FAM
 1 HUSB @I6000000128667476933@
 1 WIFE @I6000000010222435520@
-0 @F9990035316866222324@ FAM
-1 HUSB @I6000000001169087642@
-1 WIFE @I6000000016069351438@
+1 MARR
 0 TRLR

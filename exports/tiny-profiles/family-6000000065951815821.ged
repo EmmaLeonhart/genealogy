@@ -1,52 +1,69 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000065951815821
 0 @I6000000065951815821@ INDI
 1 NAME Botaniker Per Axel Rydberg
 1 SEX M
 1 RFN geni:6000000065951815821
+1 SOUR Geni profile geni:6000000065951815821
 0 @I6000000040045635627@ INDI
 1 NAME Ernst Fredrik Fredric Rydberg
 1 SEX M
 1 RFN geni:6000000040045635627
+1 SOUR Geni profile geni:6000000065951815821
+1 NOTE card dates: born 1821-04-20, died 1894-02-07
 0 @I6000000042899058911@ INDI
 1 NAME Tekla Elfrida Rydberg
 1 SEX F
 1 RFN geni:6000000042899058911
+1 SOUR Geni profile geni:6000000065951815821
+1 NOTE card dates: born 1839-01-21, died 1891-10-31
 0 @I6000000042898865342@ INDI
 1 NAME Jenny Maria Rydberg
 1 SEX F
 1 RFN geni:6000000042898865342
+1 SOUR Geni profile geni:6000000065951815821
+1 NOTE card dates: born 1859-04-11, died 1919-05-03
 0 @I6000000065950615821@ INDI
 1 NAME Ernst Gustaf Frans Rydberg
 1 SEX M
 1 RFN geni:6000000065950615821
+1 SOUR Geni profile geni:6000000065951815821
+1 NOTE card dates: born 1862-11-08, died 1933-12-13
 0 @I6000000042898699755@ INDI
 1 NAME Knut Erland Vilhelm Rydberg
 1 SEX M
 1 RFN geni:6000000042898699755
+1 SOUR Geni profile geni:6000000065951815821
+1 NOTE card dates: born 1864-09-20, died 1940-09-30
 0 @I6000000042898756304@ INDI
 1 NAME Lovisa Eleonora Alfrida Rydberg
 1 SEX F
 1 RFN geni:6000000042898756304
+1 SOUR Geni profile geni:6000000065951815821
+1 NOTE card dates: born 1866-03-25, died 1938-05-20
 0 @I6000000042898849491@ INDI
 1 NAME Hedvig Edla Gustava Rydberg
 1 SEX F
 1 RFN geni:6000000042898849491
+1 SOUR Geni profile geni:6000000065951815821
+1 NOTE card dates: born 1867-10-14, died 1869-07-17
 0 @I6000000065950881840@ INDI
 1 NAME Edvin Adolph Fredric Rydberg
 1 SEX M
 1 RFN geni:6000000065950881840
+1 SOUR Geni profile geni:6000000065951815821
+1 NOTE card dates: born 1869-03-31, died 1933-12-19
 0 @F9990165147703829494@ FAM
 1 HUSB @I6000000040045635627@
 1 WIFE @I6000000042899058911@
 1 CHIL @I6000000065951815821@
+1 CHIL @I6000000042898865342@
+1 CHIL @I6000000065950615821@
 1 CHIL @I6000000042898699755@
 1 CHIL @I6000000042898756304@
 1 CHIL @I6000000042898849491@
-1 CHIL @I6000000042898865342@
-1 CHIL @I6000000065950615821@
 1 CHIL @I6000000065950881840@
 0 TRLR

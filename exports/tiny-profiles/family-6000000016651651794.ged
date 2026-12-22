@@ -1,36 +1,54 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000016651651794
 0 @I6000000016651651794@ INDI
 1 NAME Bert Bolin
 1 SEX M
 1 RFN geni:6000000016651651794
+1 SOUR Geni profile geni:6000000016651651794
 0 @I6000000004827509868@ INDI
 1 NAME Richard Johannes Bolin
 1 SEX M
 1 RFN geni:6000000004827509868
+1 SOUR Geni profile geni:6000000016651651794
+1 NOTE card dates: born 1880-07-12, died 1955-07-26
 0 @I6000000007073281009@ INDI
 1 NAME Katarina (Karin) Lovisa Bolin f.Johansson
 1 SEX F
 1 RFN geni:6000000007073281009
+1 SOUR Geni profile geni:6000000016651651794
+1 NOTE card dates: born 1898-11-27, died 1981-05-26
 0 @I6000000016651795228@ INDI
 1 NAME <private> Bolin (Frykstrand)
 1 RFN geni:6000000016651795228
+1 SOUR Geni profile geni:6000000016651651794
 0 @I6000000010361917999@ INDI
 1 NAME Göran Bolin
 1 SEX M
 1 RFN geni:6000000010361917999
+1 SOUR Geni profile geni:6000000016651651794
 0 @I6000000004545597486@ INDI
 1 NAME Carl Gunnar Esbjörnson
+1 SEX M
 1 RFN geni:6000000004545597486
+1 SOUR Geni profile geni:6000000016651651794
+1 NOTE half brother of geni:6000000016651651794, as the page says
+1 NOTE card dates: born 1917-06-02, died 1996-01-24
 0 @I6000000004827402531@ INDI
 1 NAME Tekla Alfrida Ingvarsson
 1 RFN geni:6000000004827402531
+1 SOUR Geni profile geni:6000000016651651794
+1 NOTE father's ex-partner of geni:6000000016651651794, as the page says
+1 NOTE card dates: born 1883-05-21, died 1957-03-22
 0 @I6000000004827544345@ INDI
 1 NAME Anna Britta Gunlög Ingvarsson
+1 SEX F
 1 RFN geni:6000000004827544345
+1 SOUR Geni profile geni:6000000016651651794
+1 NOTE father's ex-partner's daughter of geni:6000000016651651794, as the page says
+1 NOTE card dates: born 1918-11-20, died 1999-12-18
 0 @F9990128296011809006@ FAM
 1 HUSB @I6000000004827509868@
 1 WIFE @I6000000007073281009@
@@ -41,4 +59,5 @@
 0 @F9990245346784920965@ FAM
 1 HUSB @I6000000016651651794@
 1 WIFE @I6000000016651795228@
+1 MARR
 0 TRLR

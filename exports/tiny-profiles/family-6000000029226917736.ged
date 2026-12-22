@@ -1,54 +1,70 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000029226917736
 0 @I6000000029226917736@ INDI
 1 NAME Karl Birger Blomdahl
 1 SEX M
 1 RFN geni:6000000029226917736
+1 SOUR Geni profile geni:6000000029226917736
 0 @I6000000008237153447@ INDI
 1 NAME Jonas Fritiof Blomdahl
 1 SEX M
 1 RFN geni:6000000008237153447
+1 SOUR Geni profile geni:6000000029226917736
+1 NOTE card dates: born 1871-11-24, died 1933-07-02
 0 @I6000000008237004605@ INDI
 1 NAME Naemi Naëmi Elisabeth Elisabet Blomdahl
 1 SEX F
 1 RFN geni:6000000008237004605
+1 SOUR Geni profile geni:6000000029226917736
+1 NOTE card dates: born 1886-12-28, died ?
 0 @I6000000016062020152@ INDI
 1 NAME Eva Blomdahl
 1 SEX F
 1 RFN geni:6000000016062020152
+1 SOUR Geni profile geni:6000000029226917736
 0 @I2737587@ INDI
 1 NAME Birgit Ahlborg
 1 SEX F
 1 RFN geni:2737587
+1 SOUR Geni profile geni:6000000029226917736
+1 NOTE card dates: born 1915-02-03, died 2011-04-16
 0 @I6000000015708282100@ INDI
 1 NAME Per Gunnar Blomdahl
 1 SEX M
 1 RFN geni:6000000015708282100
+1 SOUR Geni profile geni:6000000029226917736
+1 NOTE card dates: born 1918-02-09, died 1991-02-06
 0 @I6000000015713192154@ INDI
 1 NAME Arvid Frithiof Blomdahl
 1 SEX M
 1 RFN geni:6000000015713192154
+1 SOUR Geni profile geni:6000000029226917736
+1 NOTE card dates: born 1919-07-27, died 1940-12-04
 0 @I6000000015708040465@ INDI
 1 NAME Barbro Margareta Blomdahl
 1 SEX F
 1 RFN geni:6000000015708040465
+1 SOUR Geni profile geni:6000000029226917736
 0 @I2737601@ INDI
 1 NAME Elsa Ingeborg Blomdahl
 1 SEX F
 1 RFN geni:2737601
+1 SOUR Geni profile geni:6000000029226917736
+1 NOTE card dates: born 1925-06-08, died 2003-11-05
 0 @F9990268447299959875@ FAM
 1 HUSB @I6000000008237153447@
 1 WIFE @I6000000008237004605@
 1 CHIL @I6000000029226917736@
 1 CHIL @I2737587@
-1 CHIL @I2737601@
-1 CHIL @I6000000015708040465@
 1 CHIL @I6000000015708282100@
 1 CHIL @I6000000015713192154@
+1 CHIL @I6000000015708040465@
+1 CHIL @I2737601@
 0 @F9990071755812614388@ FAM
 1 HUSB @I6000000029226917736@
 1 WIFE @I6000000016062020152@
+1 MARR
 0 TRLR

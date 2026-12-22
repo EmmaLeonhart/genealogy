@@ -1,51 +1,74 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000000136616524
 0 @I6000000000136616524@ INDI
 1 NAME Ingeleiv Ormsdatter Årstad
 1 SEX F
 1 RFN geni:6000000000136616524
+1 SOUR Geni profile geni:6000000000136616524
 0 @I6000000000136688085@ INDI
 1 NAME Orm Bergulfsen Årstad
 1 SEX M
 1 RFN geni:6000000000136688085
+1 SOUR Geni profile geni:6000000000136616524
+1 NOTE card dates: born 1460-uu-uu, died 1521-uu-uu
 0 @I6000000005609443742@ INDI
 1 NAME Karen Knutsdatter Årstad
 1 SEX F
 1 RFN geni:6000000005609443742
+1 SOUR Geni profile geni:6000000000136616524
+1 NOTE card dates: born 1470-uu-uu, died ?
 0 @I6000000003086797714@ INDI
 1 NAME Tollak Assersen Grøsfjell/ Årstad
 1 SEX M
 1 RFN geni:6000000003086797714
+1 SOUR Geni profile geni:6000000000136616524
+1 NOTE card dates: born 1500-uu-uu, died 1567-uu-uu
 0 @I6000000007559278400@ INDI
 1 NAME Helga Tollaksdatter Fotland
 1 SEX F
 1 RFN geni:6000000007559278400
+1 SOUR Geni profile geni:6000000000136616524
+1 NOTE card dates: born 1520-uu-uu, died 1594-uu-uu
 0 @I6000000012152026520@ INDI
 1 NAME NN Tollaksdatter Dybing
 1 SEX F
 1 RFN geni:6000000012152026520
+1 SOUR Geni profile geni:6000000000136616524
+1 NOTE card dates: born 1530-uu-uu, died 1563-uu-uu
 0 @I6000000005607536004@ INDI
 1 NAME Lars Tollaksen Ege
 1 SEX M
 1 RFN geni:6000000005607536004
+1 SOUR Geni profile geni:6000000000136616524
+1 NOTE card dates: born 1540-uu-uu, died 1628-uu-uu
 0 @I6000000007520209228@ INDI
 1 NAME Endre Tollaksen Årstad
 1 SEX M
 1 RFN geni:6000000007520209228
+1 SOUR Geni profile geni:6000000000136616524
+1 NOTE card dates: born 1550-uu-uu, died 1619-uu-uu
 0 @I6000000150600615887@ INDI
 1 NAME Tollak Tollakson
 1 SEX M
 1 RFN geni:6000000150600615887
+1 SOUR Geni profile geni:6000000000136616524
+1 NOTE card dates: born 1535-uu-uu, died ?
 0 @I6000000012420643564@ INDI
 1 NAME Sokneprest Knut Ormsen Årstad
 1 SEX M
 1 RFN geni:6000000012420643564
+1 SOUR Geni profile geni:6000000000136616524
+1 NOTE card dates: born 1500-uu-uu, died 1585-uu-uu
 0 @I6000000000172040444@ INDI
 1 NAME Torkel Tollaksen Nedre Hetland
+1 SEX M
 1 RFN geni:6000000000172040444
+1 SOUR Geni profile geni:6000000000136616524
+1 NOTE stepson of geni:6000000000136616524, as the page says
+1 NOTE card dates: born 1510-uu-uu, died 1563-uu-uu
 0 @F9990230199083117815@ FAM
 1 HUSB @I6000000000136688085@
 1 WIFE @I6000000005609443742@
@@ -53,12 +76,13 @@
 1 CHIL @I6000000012420643564@
 0 @F9990275992135809890@ FAM
 1 WIFE @I6000000000136616524@
-1 CHIL @I6000000005607536004@
-1 CHIL @I6000000007520209228@
 1 CHIL @I6000000007559278400@
 1 CHIL @I6000000012152026520@
+1 CHIL @I6000000005607536004@
+1 CHIL @I6000000007520209228@
 1 CHIL @I6000000150600615887@
 0 @F9990019643596501737@ FAM
 1 HUSB @I6000000003086797714@
 1 WIFE @I6000000000136616524@
+1 MARR
 0 TRLR

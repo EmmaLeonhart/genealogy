@@ -1,28 +1,37 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000177921458999
 0 @I6000000177921458999@ INDI
 1 NAME Maja Greta Pehrsdotter
 1 SEX F
 1 RFN geni:6000000177921458999
+1 SOUR Geni profile geni:6000000177921458999
 0 @I6000000177921516822@ INDI
 1 NAME Per Eriksson
 1 SEX M
 1 RFN geni:6000000177921516822
+1 SOUR Geni profile geni:6000000177921458999
+1 NOTE card dates: born 1790-09-26, died 1860-11-19
 0 @I6000000177921516828@ INDI
 1 NAME Anna Lovisa Persdotter
 1 SEX F
 1 RFN geni:6000000177921516828
+1 SOUR Geni profile geni:6000000177921458999
+1 NOTE card dates: born 1806-06-11, died 1870-05-15
 0 @I6000000177921458993@ INDI
 1 NAME Gustaf Alfred Karlsson
 1 SEX M
 1 RFN geni:6000000177921458993
+1 SOUR Geni profile geni:6000000177921458999
+1 NOTE card dates: born 1838-07-11, died 1920-04-19
 0 @I6000000177921458845@ INDI
 1 NAME Gustaf Emil Karlsson Frisk
 1 SEX M
 1 RFN geni:6000000177921458845
+1 SOUR Geni profile geni:6000000177921458999
+1 NOTE card dates: born 1869-02-26, died 1951-08-24
 0 @F9990062756693533992@ FAM
 1 HUSB @I6000000177921516822@
 1 WIFE @I6000000177921516828@
@@ -33,4 +42,5 @@
 0 @F9990200922071660332@ FAM
 1 HUSB @I6000000177921458993@
 1 WIFE @I6000000177921458999@
+1 MARR
 0 TRLR

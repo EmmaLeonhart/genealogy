@@ -1,41 +1,53 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000104580051843
 0 @I6000000104580051843@ INDI
 1 NAME Carl Jørgen Wesenberg-Lund
 1 SEX M
 1 RFN geni:6000000104580051843
+1 SOUR Geni profile geni:6000000104580051843
 0 @I6000000104580346843@ INDI
 1 NAME Carl Thorvald Valdemar Lund
 1 SEX M
 1 RFN geni:6000000104580346843
+1 SOUR Geni profile geni:6000000104580051843
+1 NOTE card dates: born 1833-uu-uu, died 1870-uu-uu
 0 @I6000000104577848547@ INDI
 1 NAME Caroline Vilhelmine Germanica (Manna) Wesenberg
 1 SEX F
 1 RFN geni:6000000104577848547
+1 SOUR Geni profile geni:6000000104580051843
+1 NOTE card dates: born 1836-uu-uu, died 1929-uu-uu
 0 @I6000000213045661841@ INDI
 1 NAME Jenny Susanne Mengela Wesenberg-Lund
 1 SEX F
 1 RFN geni:6000000213045661841
+1 SOUR Geni profile geni:6000000104580051843
+1 NOTE card dates: born 1867-10-11, died 1953-10-10
 0 @I6000000212847691828@ INDI
 1 NAME Manna Elise Lieberkind
 1 SEX F
 1 RFN geni:6000000212847691828
+1 SOUR Geni profile geni:6000000104580051843
+1 NOTE card dates: born 1896-04-25, died 1969-07-19
 0 @I6000000056331159998@ INDI
 1 NAME Rigmor Laura Johanna Wesenberg-Lund
 1 SEX F
 1 RFN geni:6000000056331159998
+1 SOUR Geni profile geni:6000000104580051843
+1 NOTE card dates: born 1906-01-22, died ?
 0 @F9990145763842622316@ FAM
 1 HUSB @I6000000104580346843@
 1 WIFE @I6000000104577848547@
 1 CHIL @I6000000104580051843@
 0 @F9990146530600154733@ FAM
 1 HUSB @I6000000104580051843@
-1 CHIL @I6000000056331159998@
 1 CHIL @I6000000212847691828@
+1 CHIL @I6000000056331159998@
 0 @F9990215621530963037@ FAM
 1 HUSB @I6000000104580051843@
 1 WIFE @I6000000213045661841@
+1 MARR
 0 TRLR

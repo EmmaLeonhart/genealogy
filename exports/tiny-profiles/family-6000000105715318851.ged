@@ -1,66 +1,89 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000105715318851
 0 @I6000000105715318851@ INDI
 1 NAME Hansine Haaland
 1 SEX F
 1 RFN geni:6000000105715318851
+1 SOUR Geni profile geni:6000000105715318851
 0 @I6000000074345046137@ INDI
 1 NAME Børge Kristian Thorssøn
 1 SEX M
 1 RFN geni:6000000074345046137
+1 SOUR Geni profile geni:6000000105715318851
+1 NOTE card dates: born 1860-uu-uu, died 1936-uu-uu
 0 @I6000000074345416843@ INDI
 1 NAME Hansine Laurense Tormodsdatter Øverland
 1 SEX F
 1 RFN geni:6000000074345416843
+1 SOUR Geni profile geni:6000000105715318851
+1 NOTE card dates: born 1859-02-04, died 1942-uu-uu
 0 @I6000000105712682826@ INDI
 1 NAME Ernst Pederson Haaland
 1 SEX M
 1 RFN geni:6000000105712682826
+1 SOUR Geni profile geni:6000000105715318851
+1 NOTE card dates: born 1888-06-03, died 1986-uu-uu
 0 @I6000000039185052391@ INDI
 1 NAME Helga Horne
 1 SEX F
 1 RFN geni:6000000039185052391
+1 SOUR Geni profile geni:6000000105715318851
+1 NOTE card dates: born 1923-04-21, died 2021-04-08
 0 @I6000000220363068842@ INDI
 1 NAME Tore Børgesson Sandsgård
 1 SEX M
 1 RFN geni:6000000220363068842
+1 SOUR Geni profile geni:6000000105715318851
+1 NOTE card dates: born 1886-12-14, died 1976-uu-uu
 0 @I6000000220363102827@ INDI
 1 NAME Magdalena Kristine Børgesdtr. Sandsgård
 1 SEX F
 1 RFN geni:6000000220363102827
+1 SOUR Geni profile geni:6000000105715318851
+1 NOTE card dates: born 1888-10-26, died 1927-01-13
 0 @I6000000220363536823@ INDI
 1 NAME Marta Karina Børgesdtr. Sandsgård
 1 SEX F
 1 RFN geni:6000000220363536823
+1 SOUR Geni profile geni:6000000105715318851
+1 NOTE card dates: born 1891-uu-uu, died ?
 0 @I6000000074342040898@ INDI
 1 NAME Tormod Børgesson Sandsgård
 1 SEX M
 1 RFN geni:6000000074342040898
+1 SOUR Geni profile geni:6000000105715318851
+1 NOTE card dates: born 1893-uu-uu, died 1986-uu-uu
 0 @I6000000220363628822@ INDI
 1 NAME Børgine Børgesdtr. Sandsgård
 1 SEX F
 1 RFN geni:6000000220363628822
+1 SOUR Geni profile geni:6000000105715318851
+1 NOTE card dates: born 1896-12-30, died ?
 0 @I6000000220363388825@ INDI
 1 NAME Helga Margrete Børgesdtr. Sandsgård
 1 SEX F
 1 RFN geni:6000000220363388825
+1 SOUR Geni profile geni:6000000105715318851
+1 NOTE card dates: born 1899-uu-uu, died 1994-uu-uu
 0 @I6000000220363716832@ INDI
 1 NAME Laura Sandsgård
 1 SEX F
 1 RFN geni:6000000220363716832
+1 SOUR Geni profile geni:6000000105715318851
+1 NOTE card dates: born 1904-uu-uu, died ?
 0 @F9990165109893351114@ FAM
 1 HUSB @I6000000074345046137@
 1 WIFE @I6000000074345416843@
 1 CHIL @I6000000105715318851@
-1 CHIL @I6000000074342040898@
 1 CHIL @I6000000220363068842@
 1 CHIL @I6000000220363102827@
-1 CHIL @I6000000220363388825@
 1 CHIL @I6000000220363536823@
+1 CHIL @I6000000074342040898@
 1 CHIL @I6000000220363628822@
+1 CHIL @I6000000220363388825@
 1 CHIL @I6000000220363716832@
 0 @F9990200270684969522@ FAM
 1 WIFE @I6000000105715318851@
@@ -68,4 +91,5 @@
 0 @F9990141638058915277@ FAM
 1 HUSB @I6000000105712682826@
 1 WIFE @I6000000105715318851@
+1 MARR
 0 TRLR

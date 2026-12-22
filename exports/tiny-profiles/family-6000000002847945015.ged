@@ -1,32 +1,42 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000002847945015
 0 @I6000000002847945015@ INDI
 1 NAME Cord Aslakssøn
 1 SEX M
 1 RFN geni:6000000002847945015
+1 SOUR Geni profile geni:6000000002847945015
 0 @I6000000000564714815@ INDI
 1 NAME Aslak Magnussøn
 1 SEX M
 1 RFN geni:6000000000564714815
+1 SOUR Geni profile geni:6000000002847945015
+1 NOTE card dates: born 1535-uu-uu, died 1614-uu-uu
 0 @I6000000000564714822@ INDI
 1 NAME Kirstine Jacobsdatter
 1 SEX F
 1 RFN geni:6000000000564714822
+1 SOUR Geni profile geni:6000000002847945015
+1 NOTE card dates: born 1545-uu-uu, died 1564-uu-uu
 0 @I6000000000564714829@ INDI
 1 NAME Barbara Olufsdatter
 1 SEX F
 1 RFN geni:6000000000564714829
+1 SOUR Geni profile geni:6000000002847945015
+1 NOTE card dates: born 1586-uu-uu, died 1628-11-12
 0 @I6000000002847945008@ INDI
 1 NAME Kirstine Cordsdatter Aslaksen
 1 SEX F
 1 RFN geni:6000000002847945008
+1 SOUR Geni profile geni:6000000002847945015
+1 NOTE card dates: born 1608-uu-uu, died 1654-05-11
 0 @I6000000221151631885@ INDI
 1 NAME Karen Cortsdatter
 1 SEX F
 1 RFN geni:6000000221151631885
+1 SOUR Geni profile geni:6000000002847945015
 0 @F9990262990283858266@ FAM
 1 HUSB @I6000000000564714815@
 1 WIFE @I6000000000564714822@
@@ -38,4 +48,5 @@
 0 @F9990064292935347461@ FAM
 1 HUSB @I6000000002847945015@
 1 WIFE @I6000000000564714829@
+1 MARR
 0 TRLR

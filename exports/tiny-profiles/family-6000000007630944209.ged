@@ -1,44 +1,61 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000007630944209
 0 @I6000000007630944209@ INDI
 1 NAME Valborg Larsdotter Gallus
 1 SEX F
 1 RFN geni:6000000007630944209
+1 SOUR Geni profile geni:6000000007630944209
 0 @I6000000007733919182@ INDI
 1 NAME Laurentius Johannis Gallus
 1 SEX M
 1 RFN geni:6000000007733919182
+1 SOUR Geni profile geni:6000000007630944209
+1 NOTE card dates: born 1588-uu-uu, died 1633-06-13
 0 @I6000000007735037269@ INDI
 1 NAME Margareta Mårtensdotter Warg
 1 SEX F
 1 RFN geni:6000000007735037269
+1 SOUR Geni profile geni:6000000007630944209
+1 NOTE card dates: born 1590-uu-uu, died 1647-uu-uu
 0 @I6000000007630935212@ INDI
 1 NAME Per Jönsson Kalm
 1 SEX M
 1 RFN geni:6000000007630935212
+1 SOUR Geni profile geni:6000000007630944209
+1 NOTE card dates: born 1630-uu-uu, died 1711-uu-uu
 0 @I6000000001209922326@ INDI
 1 NAME Anna Pehrsdotter Arenius
 1 SEX F
 1 RFN geni:6000000001209922326
+1 SOUR Geni profile geni:6000000007630944209
+1 NOTE card dates: born 1650-uu-uu, died 1702-uu-uu
 0 @I6000000003122719482@ INDI
 1 NAME Margareta Pehrsdotter Brennerus
 1 SEX F
 1 RFN geni:6000000003122719482
+1 SOUR Geni profile geni:6000000007630944209
+1 NOTE card dates: born 1654-uu-uu, died 1690-uu-uu
 0 @I6000000007676466396@ INDI
 1 NAME Gabriel Petri Kalm
 1 SEX M
 1 RFN geni:6000000007676466396
+1 SOUR Geni profile geni:6000000007630944209
+1 NOTE card dates: born 1662-uu-uu, died 1716-01-uu
 0 @I1383165@ INDI
 1 NAME Anna Larsdotter Galle
 1 SEX F
 1 RFN geni:1383165
+1 SOUR Geni profile geni:6000000007630944209
+1 NOTE card dates: born ?, died 1689-05-01
 0 @I6000000010229747719@ INDI
 1 NAME Mårten Larsson Gallus
 1 SEX M
 1 RFN geni:6000000010229747719
+1 SOUR Geni profile geni:6000000007630944209
+1 NOTE card dates: born ?, died 1711-uu-uu
 0 @F9990213130120265824@ FAM
 1 HUSB @I6000000007733919182@
 1 WIFE @I6000000007735037269@
@@ -53,4 +70,5 @@
 0 @F9990187995539558313@ FAM
 1 HUSB @I6000000007630935212@
 1 WIFE @I6000000007630944209@
+1 MARR
 0 TRLR

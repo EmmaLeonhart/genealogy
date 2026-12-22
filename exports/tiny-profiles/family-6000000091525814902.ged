@@ -1,36 +1,48 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000091525814902
 0 @I6000000091525814902@ INDI
 1 NAME Everso II dell'Anguillara
 1 SEX M
 1 RFN geni:6000000091525814902
+1 SOUR Geni profile geni:6000000091525814902
 0 @I6000000091525536068@ INDI
 1 NAME Dolce dell'Anguillara
 1 SEX M
 1 RFN geni:6000000091525536068
+1 SOUR Geni profile geni:6000000091525814902
+1 NOTE card dates: born ?, died 1400-12-uu
 0 @I6000000091526491838@ INDI
 1 NAME Battista dell'Anguillara, contessa di Nola
 1 SEX F
 1 RFN geni:6000000091526491838
+1 SOUR Geni profile geni:6000000091525814902
+1 NOTE card dates: born ?, died 1446-09-13
 0 @I6000000091525003065@ INDI
 1 NAME Francesca dell'Anguillara
 1 SEX F
 1 RFN geni:6000000091525003065
+1 SOUR Geni profile geni:6000000091525814902
 0 @I6000000015518649039@ INDI
 1 NAME Francesco dell'Anguillara
 1 SEX M
 1 RFN geni:6000000015518649039
+1 SOUR Geni profile geni:6000000091525814902
+1 NOTE card dates: born 1425-uu-uu, died 1473-uu-uu
 0 @I6000000091525587107@ INDI
 1 NAME Deifobo dell'Anguillara, signore di Ceri
 1 SEX M
 1 RFN geni:6000000091525587107
+1 SOUR Geni profile geni:6000000091525814902
+1 NOTE card dates: born ?, died 1490-07-uu
 0 @I6000000125036689966@ INDI
 1 NAME Dolce II dell'Anguillara
 1 SEX M
 1 RFN geni:6000000125036689966
+1 SOUR Geni profile geni:6000000091525814902
+1 NOTE card dates: born 1401-uu-uu, died 1450-04-uu
 0 @F9990015620099253623@ FAM
 1 HUSB @I6000000091525536068@
 1 WIFE @I6000000091526491838@
@@ -43,4 +55,5 @@
 0 @F9990081643240709461@ FAM
 1 HUSB @I6000000091525814902@
 1 WIFE @I6000000091525003065@
+1 MARR
 0 TRLR

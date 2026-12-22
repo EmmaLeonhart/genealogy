@@ -1,53 +1,70 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000008798323789
 0 @I6000000008798323789@ INDI
 1 NAME Johannes Jacobi Jacobi Bureus
 1 SEX M
 1 RFN geni:6000000008798323789
+1 SOUR Geni profile geni:6000000008798323789
 0 @I6000000004032942523@ INDI
 1 NAME Bishop Jacobus Johannis Zebrozynthius
 1 SEX M
 1 RFN geni:6000000004032942523
+1 SOUR Geni profile geni:6000000008798323789
+1 NOTE card dates: born 1582-11-17, died 1642-07-09
 0 @I6000000002797426818@ INDI
 1 NAME Catharina Nilsdotter Stjernman
 1 SEX F
 1 RFN geni:6000000002797426818
+1 SOUR Geni profile geni:6000000008798323789
+1 NOTE card dates: born 1595-01-05, died 1681-07-22
 0 @I6000000008798575043@ INDI
 1 NAME Catharina von Scheffer
 1 SEX F
 1 RFN geni:6000000008798575043
+1 SOUR Geni profile geni:6000000008798323789
+1 NOTE card dates: born ?, died 1711-uu-uu
 0 @I6000000009298744750@ INDI
 1 NAME Anna Jacobsdotter Gyldenklou
 1 SEX F
 1 RFN geni:6000000009298744750
+1 SOUR Geni profile geni:6000000008798323789
+1 NOTE card dates: born 1615-uu-uu, died 1673-12-06
 0 @I6000000003025546705@ INDI
 1 NAME Kristina Jakobsdotter Zebrozynthia
 1 SEX F
 1 RFN geni:6000000003025546705
+1 SOUR Geni profile geni:6000000008798323789
+1 NOTE card dates: born 1622-01-22, died 1696-07-01
 0 @I6000000024594396398@ INDI
 1 NAME Laurentius Bureus
 1 SEX M
 1 RFN geni:6000000024594396398
+1 SOUR Geni profile geni:6000000008798323789
+1 NOTE card dates: born 1623-uu-uu, died 1665-uu-uu
 0 @I6000000007277919295@ INDI
 1 NAME Nils Jakobsson Burensköld
 1 SEX M
 1 RFN geni:6000000007277919295
+1 SOUR Geni profile geni:6000000008798323789
+1 NOTE card dates: born 1625-03-06, died 1681-01-20
 0 @I6000000008978472545@ INDI
 1 NAME Elisabeth Catharina Jacobsdotter Bure
 1 SEX F
 1 RFN geni:6000000008978472545
+1 SOUR Geni profile geni:6000000008798323789
+1 NOTE card dates: born 1624-uu-uu, died 1705-01-14
 0 @F9990049755484078696@ FAM
 1 HUSB @I6000000004032942523@
 1 WIFE @I6000000002797426818@
 1 CHIL @I6000000008798323789@
+1 CHIL @I6000000009298744750@
 1 CHIL @I6000000003025546705@
+1 CHIL @I6000000024594396398@
 1 CHIL @I6000000007277919295@
 1 CHIL @I6000000008978472545@
-1 CHIL @I6000000009298744750@
-1 CHIL @I6000000024594396398@
 0 @F9990029506166570592@ FAM
 1 HUSB @I6000000008798323789@
 1 CHIL @I6000000008798575043@

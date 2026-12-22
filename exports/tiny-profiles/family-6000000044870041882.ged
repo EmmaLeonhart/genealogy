@@ -1,43 +1,58 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000044870041882
 0 @I6000000044870041882@ INDI
 1 NAME Tore Renberg
 1 SEX M
 1 RFN geni:6000000044870041882
+1 SOUR Geni profile geni:6000000044870041882
 0 @I6000000051666931942@ INDI
 1 NAME Jan Renberg
 1 SEX M
 1 RFN geni:6000000051666931942
+1 SOUR Geni profile geni:6000000044870041882
+1 NOTE card dates: born 1938-07-02, died 1998-11-04
 0 @I6000000051569513841@ INDI
 1 NAME <private> Renberg (Ludvigsen)
 1 RFN geni:6000000051569513841
+1 SOUR Geni profile geni:6000000044870041882
 0 @I6000000007695171423@ INDI
 1 NAME <private> Tunsberg (Frøyland)
 1 RFN geni:6000000007695171423
+1 SOUR Geni profile geni:6000000044870041882
 0 @I6000000069308577863@ INDI
 1 NAME <private> Renberg (Gudmundson)
 1 RFN geni:6000000069308577863
+1 SOUR Geni profile geni:6000000044870041882
 0 @I6000000055086303932@ INDI
 1 NAME <private>
 1 RFN geni:6000000055086303932
+1 SOUR Geni profile geni:6000000044870041882
 0 @I6000000055086315885@ INDI
 1 NAME <private>
 1 RFN geni:6000000055086315885
+1 SOUR Geni profile geni:6000000044870041882
 0 @I6000000055086414821@ INDI
 1 NAME <private> Renberg
 1 RFN geni:6000000055086414821
+1 SOUR Geni profile geni:6000000044870041882
 0 @I6000000018920920579@ INDI
 1 NAME <private> Tunsberg
 1 RFN geni:6000000018920920579
+1 SOUR Geni profile geni:6000000044870041882
+1 NOTE stepchild of geni:6000000044870041882, as the page says
 0 @I6000000018921047348@ INDI
 1 NAME <private> Tunsberg
 1 RFN geni:6000000018921047348
+1 SOUR Geni profile geni:6000000044870041882
+1 NOTE stepchild of geni:6000000044870041882, as the page says
 0 @I6000000018920984316@ INDI
 1 NAME <private> Tunsberg
 1 RFN geni:6000000018920984316
+1 SOUR Geni profile geni:6000000044870041882
+1 NOTE stepchild of geni:6000000044870041882, as the page says
 0 @F9990209193719492696@ FAM
 1 HUSB @I6000000051666931942@
 1 WIFE @I6000000051569513841@
@@ -50,7 +65,10 @@
 0 @F9990265948172520990@ FAM
 1 HUSB @I6000000044870041882@
 1 WIFE @I6000000007695171423@
+1 MARR
 0 @F9990055879441436329@ FAM
 1 HUSB @I6000000044870041882@
 1 WIFE @I6000000069308577863@
+1 MARR
+1 DIV
 0 TRLR

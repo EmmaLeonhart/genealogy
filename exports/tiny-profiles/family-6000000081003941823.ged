@@ -1,46 +1,57 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000081003941823
 0 @I6000000081003941823@ INDI
 1 NAME Henry Collings Jones
 1 SEX M
 1 RFN geni:6000000081003941823
+1 SOUR Geni profile geni:6000000081003941823
 0 @I6000000081003931839@ INDI
 1 NAME Richard Jones
 1 SEX M
 1 RFN geni:6000000081003931839
+1 SOUR Geni profile geni:6000000081003941823
+1 NOTE card dates: born 1778-uu-uu, died ?
 0 @I6000000081003290197@ INDI
 1 NAME Elizabeth Jones
 1 SEX F
 1 RFN geni:6000000081003290197
+1 SOUR Geni profile geni:6000000081003941823
+1 NOTE card dates: born 1782-08-30, died ?
 0 @I6000000081003553178@ INDI
 1 NAME Mary Ann Jones
 1 SEX F
 1 RFN geni:6000000081003553178
+1 SOUR Geni profile geni:6000000081003941823
 0 @I6000000081003222288@ INDI
 1 NAME Peter Jones
 1 SEX M
 1 RFN geni:6000000081003222288
+1 SOUR Geni profile geni:6000000081003941823
+1 NOTE card dates: born 1844-07-uu, died 1910-01-04
 0 @I6000000081017311990@ INDI
 1 NAME Elizabeth Bates
 1 SEX F
 1 RFN geni:6000000081017311990
+1 SOUR Geni profile geni:6000000081003941823
 0 @I6000000081017163056@ INDI
 1 NAME Peter Jones
 1 SEX M
 1 RFN geni:6000000081017163056
+1 SOUR Geni profile geni:6000000081003941823
 0 @F9990099894223487872@ FAM
 1 HUSB @I6000000081003931839@
 1 WIFE @I6000000081003290197@
 1 CHIL @I6000000081003941823@
-1 CHIL @I6000000081017163056@
 1 CHIL @I6000000081017311990@
+1 CHIL @I6000000081017163056@
 0 @F9990009222029059688@ FAM
 1 HUSB @I6000000081003941823@
 1 CHIL @I6000000081003222288@
 0 @F9990148993345288995@ FAM
 1 HUSB @I6000000081003941823@
 1 WIFE @I6000000081003553178@
+1 MARR
 0 TRLR

@@ -1,39 +1,54 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000081000509607
 0 @I6000000081000509607@ INDI
 1 NAME Grace Dorothy Martin
 1 SEX F
 1 RFN geni:6000000081000509607
+1 SOUR Geni profile geni:6000000081000509607
 0 @I6000000081001960578@ INDI
 1 NAME George Broughton Jones, Sr.
 1 SEX M
 1 RFN geni:6000000081001960578
+1 SOUR Geni profile geni:6000000081000509607
+1 NOTE card dates: born 1876-09-25, died 1947-03-04
 0 @I6000000081002819164@ INDI
 1 NAME Anna M. Jones
 1 SEX F
 1 RFN geni:6000000081002819164
+1 SOUR Geni profile geni:6000000081000509607
+1 NOTE card dates: born 1877-06-30, died 1954-06-02
 0 @I6000000081002435451@ INDI
 1 NAME Lewis “Louie” Martin
 1 SEX M
 1 RFN geni:6000000081002435451
+1 SOUR Geni profile geni:6000000081000509607
+1 NOTE card dates: born 1896-uu-uu, died ?
 0 @I6000000085676763948@ INDI
 1 NAME Joseph "Paddy" Perlmutter
 1 SEX M
 1 RFN geni:6000000085676763948
+1 SOUR Geni profile geni:6000000081000509607
+1 NOTE card dates: born 1896-03-18, died ?
 0 @I6000000081001758592@ INDI
 1 NAME <private> Hattenburg (Martin)
 1 RFN geni:6000000081001758592
+1 SOUR Geni profile geni:6000000081000509607
+1 NOTE card dates: born 1917-02-28, died 1993-02-13
 0 @I6000000081001770518@ INDI
 1 NAME Raymond “Smokey” Martin
 1 SEX M
 1 RFN geni:6000000081001770518
+1 SOUR Geni profile geni:6000000081000509607
+1 NOTE card dates: born 1920-08-04, died 1975-05-11
 0 @I6000000081003703953@ INDI
 1 NAME George Broughton Jones, Jr.
 1 SEX M
 1 RFN geni:6000000081003703953
+1 SOUR Geni profile geni:6000000081000509607
+1 NOTE card dates: born 1911-10-26, died 1973-12-uu
 0 @F9990163256464111196@ FAM
 1 HUSB @I6000000081001960578@
 1 WIFE @I6000000081002819164@
@@ -46,6 +61,7 @@
 0 @F9990230759011037276@ FAM
 1 HUSB @I6000000081002435451@
 1 WIFE @I6000000081000509607@
+1 MARR
 0 @F9990236419193425591@ FAM
 1 HUSB @I6000000085676763948@
 1 WIFE @I6000000081000509607@

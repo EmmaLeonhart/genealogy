@@ -1,48 +1,66 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000007632160030
 0 @I6000000007632160030@ INDI
 1 NAME Kerstin Nilsdotter (Balk av Billa)
 1 SEX F
 1 RFN geni:6000000007632160030
+1 SOUR Geni profile geni:6000000007632160030
 0 @I6000000006845419813@ INDI
 1 NAME Nils Turesson (Balk av Billa)
 1 SEX M
 1 RFN geni:6000000006845419813
+1 SOUR Geni profile geni:6000000007632160030
+1 NOTE card dates: born 1420-uu-uu, died 1473-uu-uu
 0 @I6000000006845609473@ INDI
 1 NAME Birgitta Bagge af Berga
 1 SEX F
 1 RFN geni:6000000006845609473
+1 SOUR Geni profile geni:6000000007632160030
+1 NOTE card dates: born 1449-uu-uu, died 1473-uu-uu
 0 @I6000000022290536916@ INDI
 1 NAME Mats Håkansson (Båt av Billa)
 1 SEX M
 1 RFN geni:6000000022290536916
+1 SOUR Geni profile geni:6000000007632160030
+1 NOTE card dates: born 1430-uu-uu, died 1498-uu-uu
 0 @I6000000006927613398@ INDI
 1 NAME Håkan Matsson (Båt av Billa)
 1 SEX M
 1 RFN geni:6000000006927613398
+1 SOUR Geni profile geni:6000000007632160030
+1 NOTE card dates: born 1498-06-02, died 1534-04-25
 0 @I6000000007220041535@ INDI
 1 NAME Asle Mattsson (Båt av Billa)
 1 SEX M
 1 RFN geni:6000000007220041535
+1 SOUR Geni profile geni:6000000007632160030
+1 NOTE card dates: born ?, died 1546-uu-uu
 0 @I6000000041133409597@ INDI
 1 NAME Ture Nilsson (Balk av Billa)
 1 SEX M
 1 RFN geni:6000000041133409597
+1 SOUR Geni profile geni:6000000007632160030
+1 NOTE card dates: born 1459-uu-uu, died ?
 0 @I6000000041133889828@ INDI
 1 NAME Johan Nilsson (Balk av Billa)
 1 SEX M
 1 RFN geni:6000000041133889828
+1 SOUR Geni profile geni:6000000007632160030
+1 NOTE card dates: born 1459-uu-uu, died ?
 0 @I6000000084819896086@ INDI
 1 NAME Ingeborg Nilsdotter (Balk af Billa)
 1 SEX F
 1 RFN geni:6000000084819896086
+1 SOUR Geni profile geni:6000000007632160030
 0 @I6000000010245768802@ INDI
 1 NAME Johan Håkansson
 1 SEX M
 1 RFN geni:6000000010245768802
+1 SOUR Geni profile geni:6000000007632160030
+1 NOTE stepfather of geni:6000000007632160030, as the page says
 0 @F9990122965653186816@ FAM
 1 HUSB @I6000000006845419813@
 1 WIFE @I6000000006845609473@
@@ -50,6 +68,9 @@
 1 CHIL @I6000000041133409597@
 1 CHIL @I6000000041133889828@
 1 CHIL @I6000000084819896086@
+0 @F9990242687676444661@ FAM
+1 HUSB @I6000000010245768802@
+1 WIFE @I6000000006845609473@
 0 @F9990112069892250010@ FAM
 1 WIFE @I6000000007632160030@
 1 CHIL @I6000000006927613398@
@@ -57,7 +78,5 @@
 0 @F9990106266218979366@ FAM
 1 HUSB @I6000000022290536916@
 1 WIFE @I6000000007632160030@
-0 @F9990242687676444661@ FAM
-1 HUSB @I6000000010245768802@
-1 WIFE @I6000000006845609473@
+1 MARR
 0 TRLR

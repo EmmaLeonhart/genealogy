@@ -1,32 +1,46 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000110231426840
 0 @I6000000110231426840@ INDI
 1 NAME George Armitage Miller, PhD
 1 SEX M
 1 RFN geni:6000000110231426840
+1 SOUR Geni profile geni:6000000110231426840
 0 @I6000000110228658688@ INDI
 1 NAME <private> Miller
 1 RFN geni:6000000110228658688
+1 SOUR Geni profile geni:6000000110231426840
+1 NOTE parent of geni:6000000110231426840, as the page says
 0 @I6000000219558796868@ INDI
 1 NAME George Ellsworth Miller, Jr.
 1 SEX M
 1 RFN geni:6000000219558796868
+1 SOUR Geni profile geni:6000000110231426840
+1 NOTE card dates: born 1896-05-18, died 1971-06-20
 0 @I6000000110231385872@ INDI
 1 NAME <private> Miller (Armitage)
 1 RFN geni:6000000110231385872
+1 SOUR Geni profile geni:6000000110231426840
+1 NOTE parent of geni:6000000110231426840, as the page says
 0 @I6000000110230493146@ INDI
 1 NAME <private> (James)
 1 RFN geni:6000000110230493146
+1 SOUR Geni profile geni:6000000110231426840
 0 @I6000000110231036923@ INDI
 1 NAME <private> Miller (Ferguson Skutch Page)
 1 RFN geni:6000000110231036923
+1 SOUR Geni profile geni:6000000110231426840
+0 @F9990005244363851013@ FAM
+1 HUSB @I6000000219558796868@
+1 CHIL @I6000000110231426840@
 0 @F9990243276392503938@ FAM
 1 HUSB @I6000000110231426840@
 1 WIFE @I6000000110230493146@
+1 MARR
 0 @F9990021464529970041@ FAM
 1 HUSB @I6000000110231426840@
 1 WIFE @I6000000110231036923@
+1 MARR
 0 TRLR

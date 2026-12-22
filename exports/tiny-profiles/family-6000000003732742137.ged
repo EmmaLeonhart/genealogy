@@ -1,51 +1,67 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000003732742137
 0 @I6000000003732742137@ INDI
 1 NAME Jon Samuelsen Raustad
 1 SEX M
 1 RFN geni:6000000003732742137
+1 SOUR Geni profile geni:6000000003732742137
 0 @I6000000003491988831@ INDI
 1 NAME Samuel Jonson Raustad
 1 SEX M
 1 RFN geni:6000000003491988831
+1 SOUR Geni profile geni:6000000003732742137
+1 NOTE card dates: born 1753-uu-uu, died 1840-03-25
 0 @I6000000003491988826@ INDI
 1 NAME Marta Jonsdatter Li
 1 SEX F
 1 RFN geni:6000000003491988826
+1 SOUR Geni profile geni:6000000003732742137
+1 NOTE card dates: born 1751-uu-uu, died ?
 0 @I6000000005609534511@ INDI
 1 NAME Inger Kristoffersdatter
 1 SEX F
 1 RFN geni:6000000005609534511
+1 SOUR Geni profile geni:6000000003732742137
+1 NOTE card dates: born 1788-uu-uu, died 1870-03-22
 0 @I6000000003491988489@ INDI
 1 NAME Marta Kristine Jonsdatter Raustad
 1 SEX F
 1 RFN geni:6000000003491988489
+1 SOUR Geni profile geni:6000000003732742137
+1 NOTE card dates: born 1821-05-07, died 1855-05-05
 0 @I6000000003491988821@ INDI
 1 NAME Samuel Jonson
 1 SEX M
 1 RFN geni:6000000003491988821
+1 SOUR Geni profile geni:6000000003732742137
+1 NOTE card dates: born 1824-01-07, died 1844-07-26
 0 @I6000000003491988269@ INDI
 1 NAME Kristine Jonsdatter Malmeim
 1 SEX F
 1 RFN geni:6000000003491988269
+1 SOUR Geni profile geni:6000000003732742137
+1 NOTE card dates: born 1826-12-28, died 1902-04-14
 0 @I6000000003491986946@ INDI
 1 NAME Ane Oline Jonsdatter Raugstad
 1 SEX F
 1 RFN geni:6000000003491986946
+1 SOUR Geni profile geni:6000000003732742137
+1 NOTE card dates: born 1832-02-23, died 1908-04-28
 0 @F9990038184911004852@ FAM
 1 HUSB @I6000000003491988831@
 1 WIFE @I6000000003491988826@
 1 CHIL @I6000000003732742137@
 0 @F9990192474578744248@ FAM
 1 HUSB @I6000000003732742137@
-1 CHIL @I6000000003491986946@
-1 CHIL @I6000000003491988269@
 1 CHIL @I6000000003491988489@
 1 CHIL @I6000000003491988821@
+1 CHIL @I6000000003491988269@
+1 CHIL @I6000000003491986946@
 0 @F9990129093733106940@ FAM
 1 HUSB @I6000000003732742137@
 1 WIFE @I6000000005609534511@
+1 MARR
 0 TRLR

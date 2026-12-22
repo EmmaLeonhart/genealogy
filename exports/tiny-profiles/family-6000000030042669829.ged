@@ -1,39 +1,54 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000030042669829
 0 @I6000000030042669829@ INDI
 1 NAME Carl Johan Josef Ernst Wiman
 1 SEX M
 1 RFN geni:6000000030042669829
+1 SOUR Geni profile geni:6000000030042669829
 0 @I6000000037499373524@ INDI
 1 NAME Johan Gustaf Ernst Wiman
 1 SEX M
 1 RFN geni:6000000037499373524
+1 SOUR Geni profile geni:6000000030042669829
+1 NOTE card dates: born 1831-uu-uu, died 1907-08-14
 0 @I6000000182620582859@ INDI
 1 NAME Elisabeth Josefina Juliana Wiman
 1 SEX F
 1 RFN geni:6000000182620582859
+1 SOUR Geni profile geni:6000000030042669829
+1 NOTE card dates: born 1837-uu-uu, died 1898-uu-uu
 0 @I6000000030042705826@ INDI
 1 NAME Agnes Uggla
 1 SEX F
 1 RFN geni:6000000030042705826
+1 SOUR Geni profile geni:6000000030042669829
+1 NOTE card dates: born 1875-10-17, died 1964-02-29
 0 @I6000000039590153240@ INDI
 1 NAME Erik Alexander Wiman
 1 SEX M
 1 RFN geni:6000000039590153240
+1 SOUR Geni profile geni:6000000030042669829
+1 NOTE card dates: born 1901-10-01, died 1967-06-27
 0 @I6000000039590307949@ INDI
 1 NAME Hans Wiman
 1 SEX M
 1 RFN geni:6000000039590307949
+1 SOUR Geni profile geni:6000000030042669829
+1 NOTE card dates: born 1904-08-12, died ?
 0 @I6000000194073278834@ INDI
 1 NAME <private> Wiman
 1 RFN geni:6000000194073278834
+1 SOUR Geni profile geni:6000000030042669829
+1 NOTE card dates: born 1904-uu-uu, died ?
 0 @I6000000024075656917@ INDI
 1 NAME Maria August Rosalie Julie Bratt
 1 SEX F
 1 RFN geni:6000000024075656917
+1 SOUR Geni profile geni:6000000030042669829
+1 NOTE card dates: born 1869-07-31, died 1939-uu-uu
 0 @F9990264304617349642@ FAM
 1 HUSB @I6000000037499373524@
 1 WIFE @I6000000182620582859@
@@ -47,4 +62,5 @@
 0 @F9990047666225266367@ FAM
 1 HUSB @I6000000030042669829@
 1 WIFE @I6000000030042705826@
+1 MARR
 0 TRLR

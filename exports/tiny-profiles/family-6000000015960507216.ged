@@ -1,41 +1,51 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000015960507216
 0 @I6000000015960507216@ INDI
 1 NAME Salomon Munk
 1 SEX M
 1 RFN geni:6000000015960507216
+1 SOUR Geni profile geni:6000000015960507216
 0 @I6000000019553657427@ INDI
 1 NAME Lippmann Samuel Munk
 1 SEX M
 1 RFN geni:6000000019553657427
+1 SOUR Geni profile geni:6000000015960507216
 0 @I6000000019553876114@ INDI
 1 NAME Melka Munk
 1 SEX F
 1 RFN geni:6000000019553876114
+1 SOUR Geni profile geni:6000000015960507216
 0 @I6000000015960265640@ INDI
 1 NAME Fanny Munk
 1 SEX F
 1 RFN geni:6000000015960265640
+1 SOUR Geni profile geni:6000000015960507216
+1 NOTE card dates: born 1819-08-18, died 1908-10-25
 0 @I6000000041106637572@ INDI
 1 NAME Alice Adèle Franck
 1 SEX F
 1 RFN geni:6000000041106637572
+1 SOUR Geni profile geni:6000000015960507216
+1 NOTE card dates: born 1842-07-27, died 1908-10-26
 0 @I6000000011852218952@ INDI
 1 NAME Camille Dina Munk
 1 SEX F
 1 RFN geni:6000000011852218952
+1 SOUR Geni profile geni:6000000015960507216
+1 NOTE card dates: born 1848-03-16, died 1912-05-17
 0 @F9990137987029717133@ FAM
 1 HUSB @I6000000019553657427@
 1 WIFE @I6000000019553876114@
 1 CHIL @I6000000015960507216@
 0 @F9990011394927085315@ FAM
 1 HUSB @I6000000015960507216@
-1 CHIL @I6000000011852218952@
 1 CHIL @I6000000041106637572@
+1 CHIL @I6000000011852218952@
 0 @F9990248696144094025@ FAM
 1 HUSB @I6000000015960507216@
 1 WIFE @I6000000015960265640@
+1 MARR
 0 TRLR

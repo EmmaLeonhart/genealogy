@@ -1,59 +1,80 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000073011630896
 0 @I6000000073011630896@ INDI
 1 NAME Beatrice Pico
 1 SEX F
 1 RFN geni:6000000073011630896
+1 SOUR Geni profile geni:6000000073011630896
 0 @I6000000016582078281@ INDI
 1 NAME Giovan Francesco Pico, 2°signore della Mirandola, conte di Concordia
 1 SEX M
 1 RFN geni:6000000016582078281
+1 SOUR Geni profile geni:6000000073011630896
+1 NOTE card dates: born 1469-uu-uu, died 1533-10-15
 0 @I6000000034316860542@ INDI
 1 NAME Giovanna Carafa, signora di Roddi
 1 SEX F
 1 RFN geni:6000000034316860542
+1 SOUR Geni profile geni:6000000073011630896
+1 NOTE card dates: born ?, died 1536-08-24
 0 @I6000000073011933821@ INDI
 1 NAME Paolo Torelli d'Aragona Visconti
 1 SEX M
 1 RFN geni:6000000073011933821
+1 SOUR Geni profile geni:6000000073011630896
+1 NOTE card dates: born 1509-uu-uu, died 1545-01-02
 0 @I6000000071638302829@ INDI
 1 NAME Pomponio Torelli d'Aragona Visconti
 1 SEX M
 1 RFN geni:6000000071638302829
+1 SOUR Geni profile geni:6000000073011630896
+1 NOTE card dates: born 1539-uu-uu, died 1608-04-12
 0 @I6000000073011159880@ INDI
 1 NAME Angela Torelli d'Aragona Visconti
 1 SEX F
 1 RFN geni:6000000073011159880
+1 SOUR Geni profile geni:6000000073011630896
 0 @I6000000082032280526@ INDI
 1 NAME Giovanni Tommaso Pico, conte di Concordia
 1 SEX M
 1 RFN geni:6000000082032280526
+1 SOUR Geni profile geni:6000000073011630896
+1 NOTE card dates: born 1492-uu-uu, died 1567-uu-uu
 0 @I6000000185927095880@ INDI
 1 NAME Paolo Pico, signore di Roddi
 1 SEX M
 1 RFN geni:6000000185927095880
+1 SOUR Geni profile geni:6000000073011630896
+1 NOTE card dates: born 1511-03-uu, died 1567-03-uu
 0 @I6000000034316474303@ INDI
 1 NAME Anna Pico
 1 SEX F
 1 RFN geni:6000000034316474303
+1 SOUR Geni profile geni:6000000073011630896
+1 NOTE card dates: born 1496-uu-uu, died 1542-uu-uu
 0 @I6000000029011465403@ INDI
 1 NAME Giulia Pico
 1 SEX F
 1 RFN geni:6000000029011465403
+1 SOUR Geni profile geni:6000000073011630896
 0 @I6000000185433512169@ INDI
 1 NAME Francesco Torelli
+1 SEX M
 1 RFN geni:6000000185433512169
+1 SOUR Geni profile geni:6000000073011630896
+1 NOTE stepson of geni:6000000073011630896, as the page says
+1 NOTE card dates: born 1530-uu-uu, died 1530-uu-uu
 0 @F9990204623626827068@ FAM
 1 HUSB @I6000000016582078281@
 1 WIFE @I6000000034316860542@
 1 CHIL @I6000000073011630896@
-1 CHIL @I6000000029011465403@
-1 CHIL @I6000000034316474303@
 1 CHIL @I6000000082032280526@
 1 CHIL @I6000000185927095880@
+1 CHIL @I6000000034316474303@
+1 CHIL @I6000000029011465403@
 0 @F9990145575083699792@ FAM
 1 WIFE @I6000000073011630896@
 1 CHIL @I6000000071638302829@
@@ -61,4 +82,5 @@
 0 @F9990136916720183271@ FAM
 1 HUSB @I6000000073011933821@
 1 WIFE @I6000000073011630896@
+1 MARR
 0 TRLR

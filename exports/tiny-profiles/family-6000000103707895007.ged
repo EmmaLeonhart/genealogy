@@ -1,32 +1,41 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000103707895007
 0 @I6000000103707895007@ INDI
 1 NAME Erik Wilhelm Hulthén
 1 SEX M
 1 RFN geni:6000000103707895007
+1 SOUR Geni profile geni:6000000103707895007
 0 @I6000000079177090968@ INDI
 1 NAME Anton* Bernard Hulthén
 1 SEX M
 1 RFN geni:6000000079177090968
+1 SOUR Geni profile geni:6000000103707895007
+1 NOTE card dates: born 1859-02-24, died 1944-02-24
 0 @I6000000103708181934@ INDI
 1 NAME Ida Davida Swensson
 1 SEX F
 1 RFN geni:6000000103708181934
+1 SOUR Geni profile geni:6000000103707895007
+1 NOTE card dates: born 1864-07-06, died 1909-03-31
 0 @I6000000103708679847@ INDI
 1 NAME Ellen Maria Oddgeirsson
 1 SEX F
 1 RFN geni:6000000103708679847
+1 SOUR Geni profile geni:6000000103707895007
+1 NOTE card dates: born 1886-04-02, died 1980-04-11
 0 @I6000000103708535899@ INDI
 1 NAME Lilly Elvira Westergren
 1 SEX F
 1 RFN geni:6000000103708535899
+1 SOUR Geni profile geni:6000000103707895007
+1 NOTE card dates: born 1889-05-13, died 1974-09-25
 0 @F9990071832724509318@ FAM
 1 HUSB @I6000000079177090968@
 1 WIFE @I6000000103708181934@
 1 CHIL @I6000000103707895007@
-1 CHIL @I6000000103708535899@
 1 CHIL @I6000000103708679847@
+1 CHIL @I6000000103708535899@
 0 TRLR

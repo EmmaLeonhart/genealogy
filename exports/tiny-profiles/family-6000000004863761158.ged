@@ -1,52 +1,64 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000004863761158
 0 @I6000000004863761158@ INDI
 1 NAME Hans Nilsson
 1 SEX M
 1 RFN geni:6000000004863761158
+1 SOUR Geni profile geni:6000000004863761158
 0 @I6000000007062931723@ INDI
 1 NAME Nils Hansson
 1 SEX M
 1 RFN geni:6000000007062931723
+1 SOUR Geni profile geni:6000000004863761158
+1 NOTE card dates: born 1540-uu-uu, died 1606-uu-uu
 0 @I6000000007062931743@ INDI
 1 NAME Kälug Larsdotter
 1 SEX F
 1 RFN geni:6000000007062931743
+1 SOUR Geni profile geni:6000000004863761158
+1 NOTE card dates: born 1560-uu-uu, died ?
 0 @I6000000004863823276@ INDI
 1 NAME Anders Hansson
 1 SEX M
 1 RFN geni:6000000004863823276
+1 SOUR Geni profile geni:6000000004863761158
+1 NOTE card dates: born 1600-uu-uu, died 1651-uu-uu
 0 @I6000000041827061411@ INDI
 1 NAME Sara Segrid Nilsdotter
 1 SEX F
 1 RFN geni:6000000041827061411
+1 SOUR Geni profile geni:6000000004863761158
 0 @I6000000047620474242@ INDI
 1 NAME Cecilia Nilsdotter
 1 SEX F
 1 RFN geni:6000000047620474242
+1 SOUR Geni profile geni:6000000004863761158
 0 @I6000000047620584176@ INDI
 1 NAME Anna Nilsdotter
 1 SEX F
 1 RFN geni:6000000047620584176
+1 SOUR Geni profile geni:6000000004863761158
 0 @I6000000047620240281@ INDI
 1 NAME Kerstin Nilsdotter
 1 SEX F
 1 RFN geni:6000000047620240281
+1 SOUR Geni profile geni:6000000004863761158
 0 @I6000000176039153822@ INDI
 1 NAME Sara Nilsdotter
 1 SEX F
 1 RFN geni:6000000176039153822
+1 SOUR Geni profile geni:6000000004863761158
 0 @F9990016433998454311@ FAM
 1 HUSB @I6000000007062931723@
 1 WIFE @I6000000007062931743@
 1 CHIL @I6000000004863761158@
 1 CHIL @I6000000041827061411@
-1 CHIL @I6000000047620240281@
 1 CHIL @I6000000047620474242@
 1 CHIL @I6000000047620584176@
+1 CHIL @I6000000047620240281@
 1 CHIL @I6000000176039153822@
 0 @F9990174282773960490@ FAM
 1 HUSB @I6000000004863761158@

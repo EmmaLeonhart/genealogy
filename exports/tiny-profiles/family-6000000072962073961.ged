@@ -1,36 +1,47 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000072962073961
 0 @I6000000072962073961@ INDI
 1 NAME conte Guido VI Guerra II Guidi
 1 SEX M
 1 RFN geni:6000000072962073961
+1 SOUR Geni profile geni:6000000072962073961
 0 @I6000000089141527885@ INDI
 1 NAME conte Guido V "Guerra I-II" Guidi
 1 SEX M
 1 RFN geni:6000000089141527885
+1 SOUR Geni profile geni:6000000072962073961
+1 NOTE card dates: born 1075-uu-uu, died 1124-10-06
 0 @I6000000090634880821@ INDI
 1 NAME Imilia
 1 SEX F
 1 RFN geni:6000000090634880821
+1 SOUR Geni profile geni:6000000072962073961
+1 NOTE card dates: born ?, died 1146-07-uu
 0 @I6000000089141178845@ INDI
 1 NAME Guido Guerra III, conte palatino di Toscana
 1 SEX M
 1 RFN geni:6000000089141178845
+1 SOUR Geni profile geni:6000000072962073961
+1 NOTE card dates: born 1139-uu-uu, died 1210-09-20
 0 @I6000000072962662821@ INDI
 1 NAME Imilia Alberti
 1 SEX F
 1 RFN geni:6000000072962662821
+1 SOUR Geni profile geni:6000000072962073961
+1 NOTE card dates: born ?, died 1184-uu-uu
 0 @I6000000091734889823@ INDI
 1 NAME Adaleita Guidi
 1 SEX F
 1 RFN geni:6000000091734889823
+1 SOUR Geni profile geni:6000000072962073961
 0 @I6000000091732515913@ INDI
 1 NAME Sofia Guidi, badessa di Pratovecchio
 1 SEX F
 1 RFN geni:6000000091732515913
+1 SOUR Geni profile geni:6000000072962073961
 0 @F9990107711963810503@ FAM
 1 HUSB @I6000000089141527885@
 1 WIFE @I6000000090634880821@
@@ -38,7 +49,7 @@
 1 CHIL @I6000000091732515913@
 0 @F9990137700699532402@ FAM
 1 HUSB @I6000000072962073961@
-1 CHIL @I6000000072962662821@
 1 CHIL @I6000000089141178845@
+1 CHIL @I6000000072962662821@
 1 CHIL @I6000000091734889823@
 0 TRLR

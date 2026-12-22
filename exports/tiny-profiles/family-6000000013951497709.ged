@@ -1,57 +1,72 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000013951497709
 0 @I6000000013951497709@ INDI
 1 NAME Friedrich Wilhelm Hans Ludendorff
 1 SEX M
 1 RFN geni:6000000013951497709
+1 SOUR Geni profile geni:6000000013951497709
 0 @I6000000010624911366@ INDI
 1 NAME August Wilhelm Ludendorff
 1 SEX M
 1 RFN geni:6000000010624911366
+1 SOUR Geni profile geni:6000000013951497709
+1 NOTE card dates: born 1833-03-13, died 1905-01-11
 0 @I6000000015432727134@ INDI
 1 NAME Klara Ludendorff
 1 SEX F
 1 RFN geni:6000000015432727134
+1 SOUR Geni profile geni:6000000013951497709
+1 NOTE card dates: born 1840-12-19, died 1914-03-06
 0 @I6000000010624275454@ INDI
 1 NAME Generalquartiermeister Erich Ludendorff
 1 SEX M
 1 RFN geni:6000000010624275454
+1 SOUR Geni profile geni:6000000013951497709
+1 NOTE card dates: born 1865-04-09, died 1937-12-20
 0 @I341993465200011818@ INDI
 1 NAME Richard Ludendorff
 1 SEX M
 1 RFN geni:341993465200011818
+1 SOUR Geni profile geni:6000000013951497709
+1 NOTE card dates: born 1867-07-06, died 1919-uu-uu
 0 @I6000000013951506795@ INDI
 1 NAME Gertrud Ludendorff
 1 SEX F
 1 RFN geni:6000000013951506795
+1 SOUR Geni profile geni:6000000013951497709
 0 @I341987180810007199@ INDI
 1 NAME Prof. Dr. Hans Ludendorff
 1 SEX M
 1 RFN geni:341987180810007199
+1 SOUR Geni profile geni:6000000013951497709
 0 @I341993143380007077@ INDI
 1 NAME Eugen Ludendorff
 1 SEX M
 1 RFN geni:341993143380007077
+1 SOUR Geni profile geni:6000000013951497709
 0 @I341993810980011860@ INDI
 1 NAME Trudi Ludendorff
 1 SEX F
 1 RFN geni:341993810980011860
+1 SOUR Geni profile geni:6000000013951497709
 0 @I6000000147257764901@ INDI
 1 NAME Friedrich Wilhelm Ludendorff
 1 SEX M
 1 RFN geni:6000000147257764901
+1 SOUR Geni profile geni:6000000013951497709
+1 NOTE card dates: born 1867-07-06, died 1919-uu-uu
 0 @F9990256833590795317@ FAM
 1 HUSB @I6000000010624911366@
 1 WIFE @I6000000015432727134@
 1 CHIL @I6000000013951497709@
+1 CHIL @I6000000010624275454@
+1 CHIL @I341993465200011818@
+1 CHIL @I6000000013951506795@
 1 CHIL @I341987180810007199@
 1 CHIL @I341993143380007077@
-1 CHIL @I341993465200011818@
 1 CHIL @I341993810980011860@
-1 CHIL @I6000000010624275454@
-1 CHIL @I6000000013951506795@
 1 CHIL @I6000000147257764901@
 0 TRLR

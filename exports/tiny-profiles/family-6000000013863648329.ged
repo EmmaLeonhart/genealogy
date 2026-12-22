@@ -1,42 +1,57 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000013863648329
 0 @I6000000013863648329@ INDI
 1 NAME Arne Tiselius
 1 SEX M
 1 RFN geni:6000000013863648329
+1 SOUR Geni profile geni:6000000013863648329
 0 @I6000000003002673804@ INDI
 1 NAME Hans Abraham Johansson Tiselius
 1 SEX M
 1 RFN geni:6000000003002673804
+1 SOUR Geni profile geni:6000000013863648329
+1 NOTE card dates: born 1869-08-15, died 1916-12-19
 0 @I6000000003002800304@ INDI
 1 NAME Rosalide "Rosa" Ludoviska Tiselius
 1 SEX F
 1 RFN geni:6000000003002800304
+1 SOUR Geni profile geni:6000000013863648329
+1 NOTE card dates: born 1868-12-18, died 1957-09-19
 0 @I6000000017969040116@ INDI
 1 NAME Ingrid Margareta Tiselius
 1 SEX F
 1 RFN geni:6000000017969040116
+1 SOUR Geni profile geni:6000000013863648329
+1 NOTE card dates: born 1905-12-02, died 1986-10-03
 0 @I6000000013863959643@ INDI
 1 NAME <private> Bohlin (Tiselius)
 1 RFN geni:6000000013863959643
+1 SOUR Geni profile geni:6000000013863648329
 0 @I6000000013864290599@ INDI
 1 NAME <private> Tiselius
 1 RFN geni:6000000013864290599
+1 SOUR Geni profile geni:6000000013863648329
 0 @I4215101627180034831@ INDI
 1 NAME Nils Christian Kristian Tiselius
 1 SEX M
 1 RFN geni:4215101627180034831
+1 SOUR Geni profile geni:6000000013863648329
+1 NOTE card dates: born 1898-uu-uu, died 1907-04-05
 0 @I4215115634000127246@ INDI
 1 NAME Odöpt Tiselius
 1 SEX F
 1 RFN geni:4215115634000127246
+1 SOUR Geni profile geni:6000000013863648329
+1 NOTE card dates: born 1900-uu-uu, died ?
 0 @I6000000003444394306@ INDI
 1 NAME Ingrid Karolina Tiselius
 1 SEX F
 1 RFN geni:6000000003444394306
+1 SOUR Geni profile geni:6000000013863648329
+1 NOTE card dates: born 1900-12-29, died 1968-03-17
 0 @F9990003131779430606@ FAM
 1 HUSB @I6000000003002673804@
 1 WIFE @I6000000003002800304@
@@ -51,4 +66,5 @@
 0 @F9990247509571335854@ FAM
 1 HUSB @I6000000013863648329@
 1 WIFE @I6000000017969040116@
+1 MARR
 0 TRLR

@@ -1,53 +1,80 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000007676466396
 0 @I6000000007676466396@ INDI
 1 NAME Gabriel Petri Kalm
 1 SEX M
 1 RFN geni:6000000007676466396
+1 SOUR Geni profile geni:6000000007676466396
 0 @I6000000007630935212@ INDI
 1 NAME Per Jönsson Kalm
 1 SEX M
 1 RFN geni:6000000007630935212
+1 SOUR Geni profile geni:6000000007676466396
+1 NOTE card dates: born 1630-uu-uu, died 1711-uu-uu
 0 @I6000000007630944209@ INDI
 1 NAME Valborg Larsdotter Gallus
 1 SEX F
 1 RFN geni:6000000007630944209
+1 SOUR Geni profile geni:6000000007676466396
+1 NOTE card dates: born 1620-uu-uu, died 1706-uu-uu
 0 @I6000000008040064132@ INDI
 1 NAME Christina Johansdotter Hoffrenius
 1 SEX F
 1 RFN geni:6000000008040064132
+1 SOUR Geni profile geni:6000000007676466396
 0 @I345862568250012939@ INDI
 1 NAME Magdalena Johansdotter Kalm
 1 SEX F
 1 RFN geni:345862568250012939
+1 SOUR Geni profile geni:6000000007676466396
+1 NOTE card dates: born ?, died 1710-uu-uu
 0 @I6000000005962073478@ INDI
 1 NAME Catharina Hermansdotter Kalm
 1 SEX F
 1 RFN geni:6000000005962073478
+1 SOUR Geni profile geni:6000000007676466396
+1 NOTE card dates: born 1681-10-uu, died 1765-uu-uu
 0 @I6000000007676113728@ INDI
 1 NAME Pehr Kalm
 1 SEX M
 1 RFN geni:6000000007676113728
+1 SOUR Geni profile geni:6000000007676466396
+1 NOTE card dates: born 1716-03-06, died 1779-11-16
 0 @I6000000001209922326@ INDI
 1 NAME Anna Pehrsdotter Arenius
 1 SEX F
 1 RFN geni:6000000001209922326
+1 SOUR Geni profile geni:6000000007676466396
+1 NOTE card dates: born 1650-uu-uu, died 1702-uu-uu
 0 @I6000000003122719482@ INDI
 1 NAME Margareta Pehrsdotter Brennerus
 1 SEX F
 1 RFN geni:6000000003122719482
+1 SOUR Geni profile geni:6000000007676466396
+1 NOTE card dates: born 1654-uu-uu, died 1690-uu-uu
 0 @I345863963930006754@ INDI
 1 NAME Jakob Eliasson Holmius
+1 SEX M
 1 RFN geni:345863963930006754
+1 SOUR Geni profile geni:6000000007676466396
+1 NOTE stepson of geni:6000000007676466396, as the page says
+1 NOTE card dates: born 1670-uu-uu, died 1701-uu-uu
 0 @I6000000006629042110@ INDI
 1 NAME Anna Eliasdotter Enholm
+1 SEX F
 1 RFN geni:6000000006629042110
+1 SOUR Geni profile geni:6000000007676466396
+1 NOTE stepdaughter of geni:6000000007676466396, as the page says
+1 NOTE card dates: born 1680-uu-uu, died 1756-01-31
 0 @I6000000135597747837@ INDI
 1 NAME Christina Eliasdotter Enholm
+1 SEX F
 1 RFN geni:6000000135597747837
+1 SOUR Geni profile geni:6000000007676466396
+1 NOTE stepdaughter of geni:6000000007676466396, as the page says
 0 @F9990214332751147147@ FAM
 1 HUSB @I6000000007630935212@
 1 WIFE @I6000000007630944209@
@@ -57,13 +84,16 @@
 0 @F9990155571450113097@ FAM
 1 HUSB @I6000000007676466396@
 1 CHIL @I6000000007676113728@
-0 @F9990166124133171755@ FAM
-1 HUSB @I6000000007676466396@
-1 WIFE @I345862568250012939@
-0 @F9990189104112572563@ FAM
-1 HUSB @I6000000007676466396@
-1 WIFE @I6000000005962073478@
 0 @F9990261951679805431@ FAM
 1 HUSB @I6000000007676466396@
 1 WIFE @I6000000008040064132@
+1 MARR
+0 @F9990166124133171755@ FAM
+1 HUSB @I6000000007676466396@
+1 WIFE @I345862568250012939@
+1 MARR
+0 @F9990189104112572563@ FAM
+1 HUSB @I6000000007676466396@
+1 WIFE @I6000000005962073478@
+1 MARR
 0 TRLR

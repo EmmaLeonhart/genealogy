@@ -1,28 +1,37 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000013153614307
 0 @I6000000013153614307@ INDI
 1 NAME Àrni Magnússon
 1 SEX M
 1 RFN geni:6000000013153614307
+1 SOUR Geni profile geni:6000000013153614307
 0 @I6000000015749620815@ INDI
 1 NAME Magnús Jónsson
 1 SEX M
 1 RFN geni:6000000015749620815
+1 SOUR Geni profile geni:6000000013153614307
+1 NOTE card dates: born 1610-uu-uu, died 1684-uu-uu
 0 @I6000000015749144995@ INDI
 1 NAME Guðrún Ketilsdóttir
 1 SEX F
 1 RFN geni:6000000015749144995
+1 SOUR Geni profile geni:6000000013153614307
+1 NOTE card dates: born 1640-uu-uu, died 1690-uu-uu
 0 @I6000000013153651307@ INDI
 1 NAME Mette Fischer
 1 SEX F
 1 RFN geni:6000000013153651307
+1 SOUR Geni profile geni:6000000013153614307
+1 NOTE card dates: born 1653-uu-uu, died 1730-09-15
 0 @I343426165890011185@ INDI
 1 NAME Jón Magnússon
 1 SEX M
 1 RFN geni:343426165890011185
+1 SOUR Geni profile geni:6000000013153614307
+1 NOTE card dates: born 1662-uu-uu, died 1738-12-07
 0 @F9990048504255992848@ FAM
 1 HUSB @I6000000015749620815@
 1 WIFE @I6000000015749144995@
@@ -31,4 +40,5 @@
 0 @F9990200755630509249@ FAM
 1 HUSB @I6000000013153614307@
 1 WIFE @I6000000013153651307@
+1 MARR
 0 TRLR

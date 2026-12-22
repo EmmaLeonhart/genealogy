@@ -1,76 +1,99 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000003495384814
 0 @I6000000003495384814@ INDI
 1 NAME Otto Orseolo, 27th doge of Venice
 1 SEX M
 1 RFN geni:6000000003495384814
+1 SOUR Geni profile geni:6000000003495384814
 0 @I6000000003051295005@ INDI
 1 NAME Pietro II Orseolo, 26th doge of Venice
 1 SEX M
 1 RFN geni:6000000003051295005
+1 SOUR Geni profile geni:6000000003495384814
+1 NOTE card dates: born 960-uu-uu, died 1009-09-uu
 0 @I6000000003051146777@ INDI
 1 NAME dogaressa Maria CANDIANA Orseolo
 1 SEX F
 1 RFN geni:6000000003051146777
+1 SOUR Geni profile geni:6000000003495384814
+1 NOTE card dates: born 965-uu-uu, died ?
 0 @I6000000002187656492@ INDI
 1 NAME dogaressa Grimelda Árpád, princess of Hungary
 1 SEX F
 1 RFN geni:6000000002187656492
+1 SOUR Geni profile geni:6000000003495384814
+1 NOTE card dates: born ?, died 1026-uu-uu
 0 @I6000000006253635635@ INDI
 1 NAME Peter Orseolo, "the Venetian" king of Hungary
 1 SEX M
 1 RFN geni:6000000006253635635
+1 SOUR Geni profile geni:6000000003495384814
+1 NOTE card dates: born 1011-uu-uu, died 1059-08-30
 0 @I6000000003495351521@ INDI
 1 NAME Frozza Adelheid Orseolo
 1 SEX F
 1 RFN geni:6000000003495351521
+1 SOUR Geni profile geni:6000000003495384814
+1 NOTE card dates: born 1015-uu-uu, died 1071-02-17
 0 @I385917474870012104@ INDI
 1 NAME Giovanni Orseolo, dux Dalmatiae
 1 SEX M
 1 RFN geni:385917474870012104
+1 SOUR Geni profile geni:6000000003495384814
+1 NOTE card dates: born 983-uu-uu, died 1005-uu-uu
 0 @I6000000013589310426@ INDI
 1 NAME Orso Orseolo, vescovo di Torcello, patriarca di Grado
 1 SEX M
 1 RFN geni:6000000013589310426
+1 SOUR Geni profile geni:6000000003495384814
+1 NOTE card dates: born 987-uu-uu, died 1049-uu-uu
 0 @I6000000091748391984@ INDI
 1 NAME Felicia Orseolo, abbatissa
 1 SEX F
 1 RFN geni:6000000091748391984
+1 SOUR Geni profile geni:6000000003495384814
 0 @I6000000091747193871@ INDI
 1 NAME Domenico Orseolo, doge usurper
 1 SEX M
 1 RFN geni:6000000091747193871
+1 SOUR Geni profile geni:6000000003495384814
+1 NOTE card dates: born ?, died 1036-uu-uu
 0 @I6000000044128793940@ INDI
 1 NAME Hicela ORSEOLO Svetislavić, of Croatia
 1 SEX F
 1 RFN geni:6000000044128793940
+1 SOUR Geni profile geni:6000000003495384814
 0 @I6000000013589333492@ INDI
 1 NAME Vitale Orseolo, vescovo di Torcello
 1 SEX M
 1 RFN geni:6000000013589333492
+1 SOUR Geni profile geni:6000000003495384814
+1 NOTE card dates: born 997-uu-uu, died ?
 0 @I6000000114721432843@ INDI
 1 NAME Enrico Orseolo
 1 SEX M
 1 RFN geni:6000000114721432843
+1 SOUR Geni profile geni:6000000003495384814
 0 @F9990267390394857894@ FAM
 1 HUSB @I6000000003051295005@
 1 WIFE @I6000000003051146777@
 1 CHIL @I6000000003495384814@
 1 CHIL @I385917474870012104@
 1 CHIL @I6000000013589310426@
-1 CHIL @I6000000013589333492@
-1 CHIL @I6000000044128793940@
-1 CHIL @I6000000091747193871@
 1 CHIL @I6000000091748391984@
+1 CHIL @I6000000091747193871@
+1 CHIL @I6000000044128793940@
+1 CHIL @I6000000013589333492@
 1 CHIL @I6000000114721432843@
 0 @F9990203915448889883@ FAM
 1 HUSB @I6000000003495384814@
-1 CHIL @I6000000003495351521@
 1 CHIL @I6000000006253635635@
+1 CHIL @I6000000003495351521@
 0 @F9990008216063618782@ FAM
 1 HUSB @I6000000003495384814@
 1 WIFE @I6000000002187656492@
+1 MARR
 0 TRLR

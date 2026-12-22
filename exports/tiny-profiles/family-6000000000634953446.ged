@@ -1,24 +1,30 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000000634953446
 0 @I6000000000634953446@ INDI
 1 NAME Alberico I di Tuscolo
 1 SEX M
 1 RFN geni:6000000000634953446
+1 SOUR Geni profile geni:6000000000634953446
 0 @I6000000003367963534@ INDI
 1 NAME Teodoro di via Lata
 1 SEX M
 1 RFN geni:6000000003367963534
+1 SOUR Geni profile geni:6000000000634953446
+1 NOTE card dates: born ?, died 705-uu-uu
 0 @I6000000010644712727@ INDI
 1 NAME Benedetto di Tuscolo
 1 SEX M
 1 RFN geni:6000000010644712727
+1 SOUR Geni profile geni:6000000000634953446
 0 @I6000000003367976924@ INDI
 1 NAME Pope Adrian I di via Lata
 1 SEX M
 1 RFN geni:6000000003367976924
+1 SOUR Geni profile geni:6000000000634953446
+1 NOTE card dates: born 700-uu-uu, died 795-uu-uu
 0 @F9990275662043032026@ FAM
 1 HUSB @I6000000003367963534@
 1 CHIL @I6000000000634953446@

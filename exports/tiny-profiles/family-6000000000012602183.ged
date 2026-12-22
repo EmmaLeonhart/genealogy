@@ -1,60 +1,85 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000000012602183
 0 @I6000000000012602183@ INDI
 1 NAME Douce I de Gévaudan, comtesse de Provence
 1 SEX F
 1 RFN geni:6000000000012602183
+1 SOUR Geni profile geni:6000000000012602183
 0 @I6000000000186421249@ INDI
 1 NAME Gilbert I, vicomte de Millau et Gévaudan
 1 SEX M
 1 RFN geni:6000000000186421249
+1 SOUR Geni profile geni:6000000000012602183
+1 NOTE card dates: born ?, died 1110-uu-uu
 0 @I6000000002459920044@ INDI
 1 NAME Gerberge, comtesse de Provence
 1 SEX F
 1 RFN geni:6000000002459920044
+1 SOUR Geni profile geni:6000000000012602183
+1 NOTE card dates: born ?, died 1112-02-03
 0 @I6000000000011075006@ INDI
 1 NAME Ramon Berenguer III "the Great" count of Barcelona
 1 SEX M
 1 RFN geni:6000000000011075006
+1 SOUR Geni profile geni:6000000000012602183
+1 NOTE card dates: born 1082-11-11, died 1131-07-19
 0 @I6000000005598851255@ INDI
 1 NAME Ximena Foix, comtesse d'Osona
 1 SEX F
 1 RFN geni:6000000005598851255
+1 SOUR Geni profile geni:6000000000012602183
+1 NOTE card dates: born 1105-uu-uu, died 1169-uu-uu
 0 @I6000000010463529059@ INDI
 1 NAME Ramon Berenguer IV "the Saint" count of Barcelona
 1 SEX M
 1 RFN geni:6000000010463529059
+1 SOUR Geni profile geni:6000000000012602183
+1 NOTE card dates: born 1114-02-uu, died 1162-08-06
 0 @I6000000010607133323@ INDI
 1 NAME Bérenger-Raimond I, comte de Provence
 1 SEX M
 1 RFN geni:6000000010607133323
+1 SOUR Geni profile geni:6000000000012602183
+1 NOTE card dates: born 1115-uu-uu, died 1144-03-uu
 0 @I6000000002187750363@ INDI
 1 NAME Bernat, Infant de Barcelona
 1 SEX M
 1 RFN geni:6000000002187750363
+1 SOUR Geni profile geni:6000000000012602183
+1 NOTE card dates: born 1116-uu-uu, died 1117-uu-uu
 0 @I5271608185130057937@ INDI
 1 NAME Berenguela de Barcelona, reina consorte de León y Castilla
 1 SEX F
 1 RFN geni:5271608185130057937
+1 SOUR Geni profile geni:6000000000012602183
+1 NOTE card dates: born 1116-uu-uu, died 1149-01-15
 0 @I6000000000898069208@ INDI
 1 NAME Estefania de Barcelona, vescomte consort de Dacs
 1 SEX F
 1 RFN geni:6000000000898069208
+1 SOUR Geni profile geni:6000000000012602183
+1 NOTE card dates: born 1118-uu-uu, died 1131-uu-uu
 0 @I6000000004533522361@ INDI
 1 NAME Almodis de Barcelona, vescomtessa de Bas
 1 SEX F
 1 RFN geni:6000000004533522361
+1 SOUR Geni profile geni:6000000000012602183
+1 NOTE card dates: born 1114-uu-uu, died 1171-uu-uu
 0 @I6000000001501000003@ INDI
 1 NAME Mafalda de Barcelona
 1 SEX F
 1 RFN geni:6000000001501000003
+1 SOUR Geni profile geni:6000000000012602183
+1 NOTE card dates: born 1119-uu-uu, died 1157-uu-uu
 0 @I6000000004533176419@ INDI
 1 NAME Étiennette (Stéphanette) de Gévaudan
 1 SEX F
 1 RFN geni:6000000004533176419
+1 SOUR Geni profile geni:6000000000012602183
+1 NOTE card dates: born 1100-uu-uu, died 1160-uu-uu
 0 @F9990182861839415583@ FAM
 1 HUSB @I6000000000186421249@
 1 WIFE @I6000000002459920044@
@@ -62,15 +87,16 @@
 1 CHIL @I6000000004533176419@
 0 @F9990079240101573769@ FAM
 1 WIFE @I6000000000012602183@
-1 CHIL @I5271608185130057937@
-1 CHIL @I6000000000898069208@
-1 CHIL @I6000000001501000003@
-1 CHIL @I6000000002187750363@
-1 CHIL @I6000000004533522361@
 1 CHIL @I6000000005598851255@
 1 CHIL @I6000000010463529059@
 1 CHIL @I6000000010607133323@
+1 CHIL @I6000000002187750363@
+1 CHIL @I5271608185130057937@
+1 CHIL @I6000000000898069208@
+1 CHIL @I6000000004533522361@
+1 CHIL @I6000000001501000003@
 0 @F9990142150260327043@ FAM
 1 HUSB @I6000000000011075006@
 1 WIFE @I6000000000012602183@
+1 MARR
 0 TRLR

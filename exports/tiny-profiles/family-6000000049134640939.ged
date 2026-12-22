@@ -1,55 +1,74 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000049134640939
 0 @I6000000049134640939@ INDI
 1 NAME Ida Fredrica Petersén
 1 SEX F
 1 RFN geni:6000000049134640939
+1 SOUR Geni profile geni:6000000049134640939
 0 @I6000000026311761648@ INDI
 1 NAME Gabriel Abrahamson
 1 SEX M
 1 RFN geni:6000000026311761648
+1 SOUR Geni profile geni:6000000049134640939
+1 NOTE card dates: born 1823-09-24, died 1896-uu-uu
 0 @I6000000026312034887@ INDI
 1 NAME Evelina Abramson
 1 SEX F
 1 RFN geni:6000000026312034887
+1 SOUR Geni profile geni:6000000049134640939
+1 NOTE card dates: born 1835-09-18, died 1915-01-22
 0 @I6000000078378778833@ INDI
 1 NAME Carl August Petersén
 1 SEX M
 1 RFN geni:6000000078378778833
+1 SOUR Geni profile geni:6000000049134640939
+1 NOTE card dates: born 1849-02-08, died 1886-10-17
 0 @I6000000006127621001@ INDI
 1 NAME Ida Evelina Augusta Uggla
 1 SEX F
 1 RFN geni:6000000006127621001
+1 SOUR Geni profile geni:6000000049134640939
+1 NOTE card dates: born 1879-01-16, died 1967-08-24
 0 @I6000000078379920859@ INDI
 1 NAME Axel* Nathanael Abramson
 1 SEX M
 1 RFN geni:6000000078379920859
+1 SOUR Geni profile geni:6000000049134640939
+1 NOTE card dates: born 1855-01-17, died 1914-04-08
 0 @I6000000026311902277@ INDI
 1 NAME Ellen Gustava Abramson
 1 SEX F
 1 RFN geni:6000000026311902277
+1 SOUR Geni profile geni:6000000049134640939
+1 NOTE card dates: born 1858-12-19, died 1940-08-15
 0 @I6000000035169266389@ INDI
 1 NAME Gerda Henrietta Medin
 1 SEX F
 1 RFN geni:6000000035169266389
+1 SOUR Geni profile geni:6000000049134640939
+1 NOTE card dates: born 1864-01-21, died 1951-11-25
 0 @I6000000078378459041@ INDI
 1 NAME Carö
 1 SEX M
 1 RFN geni:6000000078378459041
+1 SOUR Geni profile geni:6000000049134640939
+1 NOTE stepson of geni:6000000049134640939, as the page says
+1 NOTE card dates: born 1883-04-18, died 1963-04-14
 0 @F9990200821198346439@ FAM
 1 HUSB @I6000000026311761648@
 1 WIFE @I6000000026312034887@
 1 CHIL @I6000000049134640939@
+1 CHIL @I6000000078379920859@
 1 CHIL @I6000000026311902277@
 1 CHIL @I6000000035169266389@
-1 CHIL @I6000000078379920859@
 0 @F9990218622396742004@ FAM
 1 WIFE @I6000000049134640939@
 1 CHIL @I6000000006127621001@
 0 @F9990245944374400484@ FAM
 1 HUSB @I6000000078378778833@
 1 WIFE @I6000000049134640939@
+1 MARR
 0 TRLR

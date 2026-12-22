@@ -1,20 +1,25 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000077550921671
 0 @I6000000077550921671@ INDI
 1 NAME Dr. Henry Pancoast
 1 SEX M
 1 RFN geni:6000000077550921671
+1 SOUR Geni profile geni:6000000077550921671
 0 @I6000000077551081563@ INDI
 1 NAME Dr. Seth Pancoast
 1 SEX M
 1 RFN geni:6000000077551081563
+1 SOUR Geni profile geni:6000000077550921671
+1 NOTE card dates: born 1823-07-28, died 1889-12-16
 0 @I6000000077551187482@ INDI
 1 NAME Susan George Pancoast
 1 SEX F
 1 RFN geni:6000000077551187482
+1 SOUR Geni profile geni:6000000077550921671
+1 NOTE card dates: born 1835-10-07, died 1876-12-16
 0 @F9990255533336825700@ FAM
 1 HUSB @I6000000077551081563@
 1 WIFE @I6000000077551187482@

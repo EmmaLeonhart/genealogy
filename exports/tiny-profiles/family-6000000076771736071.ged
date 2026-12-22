@@ -1,51 +1,67 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000076771736071
 0 @I6000000076771736071@ INDI
 1 NAME Graf Philipp Christian Friedrich von Normann-Ehrenfels
 1 SEX M
 1 RFN geni:6000000076771736071
+1 SOUR Geni profile geni:6000000076771736071
 0 @I6000000185740761870@ INDI
 1 NAME Christian Friedrich von Normann-Ehrenfels
 1 SEX M
 1 RFN geni:6000000185740761870
+1 SOUR Geni profile geni:6000000076771736071
+1 NOTE card dates: born 1712-08-10, died 1767-06-02
 0 @I6000000185741188857@ INDI
 1 NAME Ida Isabel von Normann-Ehrenfels
 1 SEX F
 1 RFN geni:6000000185741188857
+1 SOUR Geni profile geni:6000000076771736071
+1 NOTE card dates: born 1727-uu-uu, died 1758-uu-uu
 0 @I6000000076771848075@ INDI
 1 NAME Freiin Henriette FRANZISKA Auguste von Normann-Ehrenfels
 1 SEX F
 1 RFN geni:6000000076771848075
+1 SOUR Geni profile geni:6000000076771736071
+1 NOTE card dates: born 1766-07-09, died 1818-01-05
 0 @I6000000038545699897@ INDI
 1 NAME Graf Carl August Ludwig Friedrich von Normann-Ehrenfels
 1 SEX M
 1 RFN geni:6000000038545699897
+1 SOUR Geni profile geni:6000000076771736071
+1 NOTE card dates: born 1783-01-25, died 1824-02-11
 0 @I6000000076771973309@ INDI
 1 NAME Graf Karl Friedrich Franz von Normann-Ehrenfels
 1 SEX M
 1 RFN geni:6000000076771973309
+1 SOUR Geni profile geni:6000000076771736071
+1 NOTE card dates: born 1787-05-23, died 1834-10-31
 0 @I6000000021633231600@ INDI
 1 NAME Graf Karl Friedrich FERDINAND von Normann-Ehrenfels
 1 SEX M
 1 RFN geni:6000000021633231600
+1 SOUR Geni profile geni:6000000076771736071
+1 NOTE card dates: born 1801-08-13, died 1847-10-31
 0 @I6000000025206147233@ INDI
 1 NAME Graf Karl FRIEDRICH Lebrecht von Normann-Ehrenfels
 1 SEX M
 1 RFN geni:6000000025206147233
+1 SOUR Geni profile geni:6000000076771736071
+1 NOTE card dates: born 1784-09-14, died 1822-11-15
 0 @F9990111913451679705@ FAM
 1 HUSB @I6000000185740761870@
 1 WIFE @I6000000185741188857@
 1 CHIL @I6000000076771736071@
 0 @F9990189760451526479@ FAM
 1 HUSB @I6000000076771736071@
-1 CHIL @I6000000021633231600@
-1 CHIL @I6000000025206147233@
 1 CHIL @I6000000038545699897@
 1 CHIL @I6000000076771973309@
+1 CHIL @I6000000021633231600@
+1 CHIL @I6000000025206147233@
 0 @F9990219836425111460@ FAM
 1 HUSB @I6000000076771736071@
 1 WIFE @I6000000076771848075@
+1 MARR
 0 TRLR

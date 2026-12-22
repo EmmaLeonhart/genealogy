@@ -1,39 +1,51 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000011807777264
 0 @I6000000011807777264@ INDI
 1 NAME Georg Stein Rokkan
 1 SEX M
 1 RFN geni:6000000011807777264
+1 SOUR Geni profile geni:6000000011807777264
 0 @I6000000011276917624@ INDI
 1 NAME Georg Emil Rokkan
 1 SEX M
 1 RFN geni:6000000011276917624
+1 SOUR Geni profile geni:6000000011807777264
+1 NOTE card dates: born 1889-04-22, died 1959-08-19
 0 @I6000000013122624376@ INDI
 1 NAME Charlotte (Day) Rokkan
 1 SEX F
 1 RFN geni:6000000013122624376
+1 SOUR Geni profile geni:6000000011807777264
+1 NOTE card dates: born 1898-04-17, died 1973-uu-uu
 0 @I6000000016461111433@ INDI
 1 NAME <private> Rokkan (?)
 1 RFN geni:6000000016461111433
+1 SOUR Geni profile geni:6000000011807777264
 0 @I6000000030653402374@ INDI
 1 NAME <private> Rokkan (Clough Harris)
 1 RFN geni:6000000030653402374
+1 SOUR Geni profile geni:6000000011807777264
 0 @I6000000011807387186@ INDI
 1 NAME <private> Rokkan
 1 RFN geni:6000000011807387186
+1 SOUR Geni profile geni:6000000011807777264
 0 @I6000000011807471012@ INDI
 1 NAME <private> Rokkan
 1 RFN geni:6000000011807471012
+1 SOUR Geni profile geni:6000000011807777264
 0 @I6000000030653055802@ INDI
 1 NAME <private> (Rokkan)
 1 RFN geni:6000000030653055802
+1 SOUR Geni profile geni:6000000011807777264
 0 @I6000000016461079332@ INDI
 1 NAME Bjørg Frölich
 1 SEX F
 1 RFN geni:6000000016461079332
+1 SOUR Geni profile geni:6000000011807777264
+1 NOTE card dates: born 1926-04-16, died 2010-10-18
 0 @F9990217460582317690@ FAM
 1 HUSB @I6000000011276917624@
 1 WIFE @I6000000013122624376@
@@ -47,7 +59,9 @@
 0 @F9990054895038247189@ FAM
 1 HUSB @I6000000011807777264@
 1 WIFE @I6000000016461111433@
+1 MARR
 0 @F9990185505254712971@ FAM
 1 HUSB @I6000000011807777264@
 1 WIFE @I6000000030653402374@
+1 MARR
 0 TRLR

@@ -1,32 +1,42 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000175635238922
 0 @I6000000175635238922@ INDI
 1 NAME Walter Weisbach
 1 SEX M
 1 RFN geni:6000000175635238922
+1 SOUR Geni profile geni:6000000175635238922
 0 @I6000000175636834853@ INDI
 1 NAME Max Weisbach
 1 SEX M
 1 RFN geni:6000000175636834853
+1 SOUR Geni profile geni:6000000175635238922
+1 NOTE card dates: born 1854-01-31, died 1919-07-08
 0 @I6000000175637231834@ INDI
 1 NAME Marie Esther Weisbach
 1 SEX F
 1 RFN geni:6000000175637231834
+1 SOUR Geni profile geni:6000000175635238922
+1 NOTE card dates: born 1861-uu-uu, died 1923-uu-uu
 0 @I6000000175637129852@ INDI
 1 NAME Irma Marie Weisbach
 1 SEX F
 1 RFN geni:6000000175637129852
+1 SOUR Geni profile geni:6000000175635238922
+1 NOTE card dates: born 1900-12-20, died ?
 0 @I6000000186272604297@ INDI
 1 NAME Ingeborg Feitz
 1 SEX F
 1 RFN geni:6000000186272604297
+1 SOUR Geni profile geni:6000000175635238922
 0 @I6000000175637427830@ INDI
 1 NAME Albert Weisbach
 1 SEX M
 1 RFN geni:6000000175637427830
+1 SOUR Geni profile geni:6000000175635238922
+1 NOTE card dates: born 1893-04-05, died 1893-04-15
 0 @F9990208083579367533@ FAM
 1 HUSB @I6000000175636834853@
 1 WIFE @I6000000175637231834@
@@ -38,4 +48,5 @@
 0 @F9990154460227731474@ FAM
 1 HUSB @I6000000175635238922@
 1 WIFE @I6000000175637129852@
+1 MARR
 0 TRLR

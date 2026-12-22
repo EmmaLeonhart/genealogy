@@ -1,28 +1,37 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000020475622749
 0 @I6000000020475622749@ INDI
 1 NAME Ruth Bassøe
 1 SEX F
 1 RFN geni:6000000020475622749
+1 SOUR Geni profile geni:6000000020475622749
 0 @I6000000020467616440@ INDI
 1 NAME Jørgen Nærum
 1 SEX M
 1 RFN geni:6000000020467616440
+1 SOUR Geni profile geni:6000000020475622749
+1 NOTE card dates: born 1869-06-16, died 1952-08-21
 0 @I6000000014652275852@ INDI
 1 NAME Louise Nærum
 1 SEX F
 1 RFN geni:6000000014652275852
+1 SOUR Geni profile geni:6000000020475622749
+1 NOTE card dates: born 1888-03-27, died 1971-05-01
 0 @I6000000020475690473@ INDI
 1 NAME Erland Bassøe
 1 SEX M
 1 RFN geni:6000000020475690473
+1 SOUR Geni profile geni:6000000020475622749
+1 NOTE card dates: born 1893-06-28, died 1976-07-05
 0 @I6000000020475660647@ INDI
 1 NAME Ester Undem
 1 SEX F
 1 RFN geni:6000000020475660647
+1 SOUR Geni profile geni:6000000020475622749
+1 NOTE card dates: born 1909-11-07, died ?
 0 @F9990154122795589118@ FAM
 1 HUSB @I6000000020467616440@
 1 WIFE @I6000000014652275852@
@@ -31,4 +40,5 @@
 0 @F9990182142551787328@ FAM
 1 HUSB @I6000000020475690473@
 1 WIFE @I6000000020475622749@
+1 MARR
 0 TRLR

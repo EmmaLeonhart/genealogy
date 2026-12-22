@@ -1,68 +1,114 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000007770373058
 0 @I6000000007770373058@ INDI
 1 NAME Kristian Birkeland
 1 SEX M
 1 RFN geni:6000000007770373058
+1 SOUR Geni profile geni:6000000007770373058
 0 @I6000000009450089566@ INDI
 1 NAME Reinert Tønnes Birkeland
 1 SEX M
 1 RFN geni:6000000009450089566
+1 SOUR Geni profile geni:6000000007770373058
+1 NOTE card dates: born 1838-11-17, died 1899-09-25
 0 @I6000000014616502873@ INDI
 1 NAME Ingeborg Susanne Birkeland
 1 SEX F
 1 RFN geni:6000000014616502873
+1 SOUR Geni profile geni:6000000007770373058
+1 NOTE card dates: born 1841-04-11, died 1913-12-05
 0 @I6000000007770599702@ INDI
 1 NAME Ida Augusta Charlotte Birkeland
 1 SEX F
 1 RFN geni:6000000007770599702
+1 SOUR Geni profile geni:6000000007770373058
+1 NOTE card dates: born 1863-01-21, died 1927-08-21
 0 @I6000000008572822808@ INDI
 1 NAME Tønnes Gunnar Birkeland
 1 SEX M
 1 RFN geni:6000000008572822808
+1 SOUR Geni profile geni:6000000007770373058
+1 NOTE card dates: born 1865-uu-uu, died 1951-uu-uu
 0 @I6000000010924137840@ INDI
 1 NAME Ingeborg Susanne Coucheron-Aamot
+1 SEX F
 1 RFN geni:6000000010924137840
+1 SOUR Geni profile geni:6000000007770373058
+1 NOTE half sister of geni:6000000007770373058, as the page says
+1 NOTE card dates: born 1894-11-20, died 1977-04-02
 0 @I6000000014617065664@ INDI
 1 NAME Signe Birkeland
+1 SEX F
 1 RFN geni:6000000014617065664
+1 SOUR Geni profile geni:6000000007770373058
+1 NOTE half sister of geni:6000000007770373058, as the page says
+1 NOTE card dates: born 1896-07-07, died 1977-04-02
 0 @I6000000014617548036@ INDI
 1 NAME Kristian Reinert Birkeland
+1 SEX M
 1 RFN geni:6000000014617548036
+1 SOUR Geni profile geni:6000000007770373058
+1 NOTE half brother of geni:6000000007770373058, as the page says
+1 NOTE card dates: born 1898-12-17, died 1966-09-17
 0 @I6000000014617589044@ INDI
 1 NAME Margit Birkeland
+1 SEX F
 1 RFN geni:6000000014617589044
+1 SOUR Geni profile geni:6000000007770373058
+1 NOTE half sister of geni:6000000007770373058, as the page says
+1 NOTE card dates: born 1902-02-17, died 2001-07-05
 0 @I6000000014617601014@ INDI
 1 NAME Anne Birkeland
+1 SEX F
 1 RFN geni:6000000014617601014
+1 SOUR Geni profile geni:6000000007770373058
+1 NOTE half sister of geni:6000000007770373058, as the page says
+1 NOTE card dates: born 1904-03-02, died ?
 0 @I6000000014616733573@ INDI
 1 NAME Olav Birkeland
+1 SEX M
 1 RFN geni:6000000014616733573
+1 SOUR Geni profile geni:6000000007770373058
+1 NOTE half brother of geni:6000000007770373058, as the page says
+1 NOTE card dates: born 1906-05-13, died 1991-02-16
 0 @I6000000014617580079@ INDI
 1 NAME Eivind Tønnessen Birkeland
+1 SEX M
 1 RFN geni:6000000014617580079
+1 SOUR Geni profile geni:6000000007770373058
+1 NOTE half brother of geni:6000000007770373058, as the page says
+1 NOTE card dates: born 1907-12-03, died 1962-02-10
 0 @I6000000014617127960@ INDI
 1 NAME Else Birkeland
 1 RFN geni:6000000014617127960
+1 SOUR Geni profile geni:6000000007770373058
+1 NOTE half sibling of geni:6000000007770373058, as the page says
 0 @I6000000014617502123@ INDI
 1 NAME Torgeir Birkeland
 1 RFN geni:6000000014617502123
+1 SOUR Geni profile geni:6000000007770373058
+1 NOTE half sibling of geni:6000000007770373058, as the page says
 0 @I6000000199006563924@ INDI
 1 NAME Sigrid Tarjeisdatter Birkeland
 1 SEX F
 1 RFN geni:6000000199006563924
+1 SOUR Geni profile geni:6000000007770373058
+1 NOTE stepmother of geni:6000000007770373058, as the page says
+1 NOTE card dates: born 1873-01-11, died ?
 0 @F9990275135688591697@ FAM
 1 HUSB @I6000000009450089566@
 1 WIFE @I6000000014616502873@
 1 CHIL @I6000000007770373058@
 1 CHIL @I6000000008572822808@
-0 @F9990127216788850210@ FAM
-1 HUSB @I6000000007770373058@
-1 WIFE @I6000000007770599702@
 0 @F9990091984626642402@ FAM
 1 HUSB @I6000000009450089566@
 1 WIFE @I6000000199006563924@
+0 @F9990127216788850210@ FAM
+1 HUSB @I6000000007770373058@
+1 WIFE @I6000000007770599702@
+1 MARR
+1 DIV
 0 TRLR

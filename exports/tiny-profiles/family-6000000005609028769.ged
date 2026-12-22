@@ -1,40 +1,53 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000005609028769
 0 @I6000000005609028769@ INDI
 1 NAME Per Borsheim
 1 SEX M
 1 RFN geni:6000000005609028769
+1 SOUR Geni profile geni:6000000005609028769
 0 @I6000000005609064518@ INDI
 1 NAME Lauritz Pederson Borsheim
 1 SEX M
 1 RFN geni:6000000005609064518
+1 SOUR Geni profile geni:6000000005609028769
+1 NOTE card dates: born 1875-11-10, died 1964-01-03
 0 @I6000000003491988599@ INDI
 1 NAME Dortea Pedersdatter Borsheim
 1 SEX F
 1 RFN geni:6000000003491988599
+1 SOUR Geni profile geni:6000000005609028769
+1 NOTE card dates: born 1884-03-22, died 1966-uu-uu
 0 @I6000000021546131052@ INDI
 1 NAME Aslaug Borsheim
 1 SEX F
 1 RFN geni:6000000021546131052
+1 SOUR Geni profile geni:6000000005609028769
+1 NOTE card dates: born 1915-10-04, died 2008-12-21
 0 @I6000000005609056492@ INDI
 1 NAME Dagny Borsheim
 1 SEX F
 1 RFN geni:6000000005609056492
+1 SOUR Geni profile geni:6000000005609028769
 0 @I6000000005609056497@ INDI
 1 NAME Målfrid Reime
 1 SEX F
 1 RFN geni:6000000005609056497
+1 SOUR Geni profile geni:6000000005609028769
+1 NOTE card dates: born 1946-12-03, died 2019-12-11
 0 @I6000000005609056502@ INDI
 1 NAME Livar Borsheim
 1 SEX M
 1 RFN geni:6000000005609056502
+1 SOUR Geni profile geni:6000000005609028769
 0 @I6000000015291148027@ INDI
 1 NAME Dagny Sømme
 1 SEX F
 1 RFN geni:6000000015291148027
+1 SOUR Geni profile geni:6000000005609028769
+1 NOTE card dates: born 1925-05-24, died 2019-06-10
 0 @F9990016182443087960@ FAM
 1 HUSB @I6000000005609064518@
 1 WIFE @I6000000003491988599@
@@ -48,4 +61,5 @@
 0 @F9990240564197312396@ FAM
 1 HUSB @I6000000005609028769@
 1 WIFE @I6000000021546131052@
+1 MARR
 0 TRLR

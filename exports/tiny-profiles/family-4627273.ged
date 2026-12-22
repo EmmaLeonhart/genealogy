@@ -1,81 +1,107 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:4627273
 0 @I4627273@ INDI
 1 NAME Gunnhild Torsteinsdatter Kjosavik
 1 SEX F
 1 RFN geni:4627273
+1 SOUR Geni profile geni:4627273
 0 @I6000000003094936943@ INDI
 1 NAME Torstein Toreson Frafjord
 1 SEX M
 1 RFN geni:6000000003094936943
+1 SOUR Geni profile geni:4627273
+1 NOTE card dates: born 1625-uu-uu, died 1665-uu-uu
 0 @I6000000014233507631@ INDI
 1 NAME Ingeborg Rasmusdatter Frafjord
 1 SEX F
 1 RFN geni:6000000014233507631
+1 SOUR Geni profile geni:4627273
 0 @I5413393304250084700@ INDI
 1 NAME Soldat Anders Andersson Auglend
 1 SEX M
 1 RFN geni:5413393304250084700
+1 SOUR Geni profile geni:4627273
+1 NOTE card dates: born 1646-uu-uu, died 1728-05-13
 0 @I6000000003095156680@ INDI
 1 NAME Marita Andersdatter Auglend
 1 SEX F
 1 RFN geni:6000000003095156680
+1 SOUR Geni profile geni:4627273
+1 NOTE card dates: born 1685-uu-uu, died 1782-uu-uu
 0 @I6000000003095156690@ INDI
 1 NAME Anna Andersdatter Auglend
 1 SEX F
 1 RFN geni:6000000003095156690
+1 SOUR Geni profile geni:4627273
+1 NOTE card dates: born 1691-10-25, died ?
 0 @I5413412517210046689@ INDI
 1 NAME Gabriel Andersson Auglend
 1 SEX M
 1 RFN geni:5413412517210046689
+1 SOUR Geni profile geni:4627273
+1 NOTE card dates: born 1696-10-05, died 1748-uu-uu
 0 @I6000000014276465552@ INDI
 1 NAME Kari Andersdatter Lunde
 1 SEX F
 1 RFN geni:6000000014276465552
+1 SOUR Geni profile geni:4627273
+1 NOTE card dates: born 1699-uu-uu, died 1763-uu-uu
 0 @I6000000003095156745@ INDI
 1 NAME Anders Andersson Auglend
 1 SEX M
 1 RFN geni:6000000003095156745
+1 SOUR Geni profile geni:4627273
+1 NOTE card dates: born 1701-12-08, died 1721-12-05
 0 @I6000000003094916337@ INDI
 1 NAME Bonde Rasmus Andersson Litle Vatne
 1 SEX M
 1 RFN geni:6000000003094916337
+1 SOUR Geni profile geni:4627273
+1 NOTE card dates: born 1710-02-13, died 1794-02-uu
 0 @I6000000003094912381@ INDI
 1 NAME Ragnhild Torsteinsdatter Kjosavik
 1 SEX F
 1 RFN geni:6000000003094912381
+1 SOUR Geni profile geni:4627273
+1 NOTE card dates: born 1641-uu-uu, died 1732-uu-uu
 0 @I6000000006979615557@ INDI
 1 NAME Liva Torsteinsdatter Høle
 1 SEX F
 1 RFN geni:6000000006979615557
+1 SOUR Geni profile geni:4627273
+1 NOTE card dates: born 1654-uu-uu, died 1723-04-14
 0 @I6000000005607012909@ INDI
 1 NAME Tore Torsteinson Kjosavik
 1 SEX M
 1 RFN geni:6000000005607012909
+1 SOUR Geni profile geni:4627273
+1 NOTE card dates: born 1656-uu-uu, died ?
 0 @I6000000003095060610@ INDI
 1 NAME Nils Torsteinson Kjosavik
 1 SEX M
 1 RFN geni:6000000003095060610
+1 SOUR Geni profile geni:4627273
 0 @F9990084513663540498@ FAM
 1 HUSB @I6000000003094936943@
 1 WIFE @I6000000014233507631@
 1 CHIL @I4627273@
 1 CHIL @I6000000003094912381@
-1 CHIL @I6000000003095060610@
-1 CHIL @I6000000005607012909@
 1 CHIL @I6000000006979615557@
+1 CHIL @I6000000005607012909@
+1 CHIL @I6000000003095060610@
 0 @F9990137052893737861@ FAM
 1 WIFE @I4627273@
-1 CHIL @I5413412517210046689@
-1 CHIL @I6000000003094916337@
 1 CHIL @I6000000003095156680@
 1 CHIL @I6000000003095156690@
-1 CHIL @I6000000003095156745@
+1 CHIL @I5413412517210046689@
 1 CHIL @I6000000014276465552@
+1 CHIL @I6000000003095156745@
+1 CHIL @I6000000003094916337@
 0 @F9990121935685014425@ FAM
 1 HUSB @I5413393304250084700@
 1 WIFE @I4627273@
+1 MARR
 0 TRLR

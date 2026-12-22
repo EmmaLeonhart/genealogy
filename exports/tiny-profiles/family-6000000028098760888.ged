@@ -1,36 +1,49 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000028098760888
 0 @I6000000028098760888@ INDI
 1 NAME Ärkebiskop Anton Niklas Sundberg
 1 SEX M
 1 RFN geni:6000000028098760888
+1 SOUR Geni profile geni:6000000028098760888
 0 @I6000000028097351510@ INDI
 1 NAME Sven Nilsson Sundberg
 1 SEX M
 1 RFN geni:6000000028097351510
+1 SOUR Geni profile geni:6000000028098760888
+1 NOTE card dates: born 1781-03-26, died 1852-05-16
 0 @I6000000033454955837@ INDI
 1 NAME Sara Lund
 1 SEX F
 1 RFN geni:6000000033454955837
+1 SOUR Geni profile geni:6000000028098760888
+1 NOTE card dates: born 1789-12-29, died 1839-11-07
 0 @I6000000033454902989@ INDI
 1 NAME Klara Kristina Charlotta Sundberg
 1 SEX F
 1 RFN geni:6000000033454902989
+1 SOUR Geni profile geni:6000000028098760888
+1 NOTE card dates: born 1835-11-25, died 1917-01-25
 0 @I6000000023187806324@ INDI
 1 NAME Carolina Maria Sundberg
 1 SEX F
 1 RFN geni:6000000023187806324
+1 SOUR Geni profile geni:6000000028098760888
+1 NOTE card dates: born 1820-10-16, died 1891-09-16
 0 @I6000000033456683967@ INDI
 1 NAME Bernhardina Sophia Radhe
 1 SEX F
 1 RFN geni:6000000033456683967
+1 SOUR Geni profile geni:6000000028098760888
+1 NOTE card dates: born 1825-09-01, died 1898-12-06
 0 @I6000000101283331491@ INDI
 1 NAME Svante Ludvig Sundberg
 1 SEX M
 1 RFN geni:6000000101283331491
+1 SOUR Geni profile geni:6000000028098760888
+1 NOTE card dates: born 1827-09-01, died 1828-11-07
 0 @F9990043063563085513@ FAM
 1 HUSB @I6000000028097351510@
 1 WIFE @I6000000033454955837@
@@ -41,4 +54,5 @@
 0 @F9990271730134947408@ FAM
 1 HUSB @I6000000028098760888@
 1 WIFE @I6000000033454902989@
+1 MARR
 0 TRLR

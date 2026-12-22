@@ -1,56 +1,74 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000017055223022
 0 @I6000000017055223022@ INDI
 1 NAME Christen Thomsen Barfoed
 1 SEX M
 1 RFN geni:6000000017055223022
+1 SOUR Geni profile geni:6000000017055223022
 0 @I6000000014200933293@ INDI
 1 NAME Erik Christian Barfoed
 1 SEX M
 1 RFN geni:6000000014200933293
+1 SOUR Geni profile geni:6000000017055223022
+1 NOTE card dates: born 1786-01-21, died 1854-08-05
 0 @I6000000014200732855@ INDI
 1 NAME Anneke Cathrine Laurberg
 1 SEX F
 1 RFN geni:6000000014200732855
+1 SOUR Geni profile geni:6000000017055223022
+1 NOTE card dates: born 1789-01-02, died 1869-11-11
 0 @I6000000017054849371@ INDI
 1 NAME Elise Petrine Hedvig Mathilde Lise Viborg
 1 SEX F
 1 RFN geni:6000000017054849371
+1 SOUR Geni profile geni:6000000017055223022
+1 NOTE card dates: born 1817-03-12, died 1897-01-13
 0 @I6000000023952545926@ INDI
 1 NAME Erik Christian Nissen Barfoed
 1 SEX M
 1 RFN geni:6000000023952545926
+1 SOUR Geni profile geni:6000000017055223022
+1 NOTE card dates: born 1847-12-06, died 1935-05-09
 0 @I6000000021437727248@ INDI
 1 NAME Anna Cathrine Barfoed
 1 SEX F
 1 RFN geni:6000000021437727248
+1 SOUR Geni profile geni:6000000017055223022
+1 NOTE card dates: born 1849-05-11, died ?
 0 @I6000000021437793218@ INDI
 1 NAME Charlotte Amalie Barfoed, blev ½ dag gammel
 1 SEX F
 1 RFN geni:6000000021437793218
+1 SOUR Geni profile geni:6000000017055223022
+1 NOTE card dates: born 1852-08-24, died 1852-08-24
 0 @I6000000205869068821@ INDI
 1 NAME Laura Christine Thayssen
 1 SEX F
 1 RFN geni:6000000205869068821
+1 SOUR Geni profile geni:6000000017055223022
+1 NOTE card dates: born 1811-03-23, died 1901-12-09
 0 @I6000000014200793970@ INDI
 1 NAME Cathrine Elisabeth Barfoed
 1 SEX F
 1 RFN geni:6000000014200793970
+1 SOUR Geni profile geni:6000000017055223022
+1 NOTE card dates: born 1813-04-01, died 1883-10-29
 0 @F9990186634203543761@ FAM
 1 HUSB @I6000000014200933293@
 1 WIFE @I6000000014200732855@
 1 CHIL @I6000000017055223022@
-1 CHIL @I6000000014200793970@
 1 CHIL @I6000000205869068821@
+1 CHIL @I6000000014200793970@
 0 @F9990172066041193277@ FAM
 1 HUSB @I6000000017055223022@
+1 CHIL @I6000000023952545926@
 1 CHIL @I6000000021437727248@
 1 CHIL @I6000000021437793218@
-1 CHIL @I6000000023952545926@
 0 @F9990235042125013529@ FAM
 1 HUSB @I6000000017055223022@
 1 WIFE @I6000000017054849371@
+1 MARR
 0 TRLR

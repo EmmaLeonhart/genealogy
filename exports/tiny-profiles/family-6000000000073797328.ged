@@ -1,48 +1,66 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000000073797328
 0 @I6000000000073797328@ INDI
 1 NAME Catarina Anes de Berredo
 1 SEX F
 1 RFN geni:6000000000073797328
+1 SOUR Geni profile geni:6000000000073797328
 0 @I6000000003854400441@ INDI
 1 NAME Gonçalo Anes de Briteiros
 1 SEX M
 1 RFN geni:6000000003854400441
+1 SOUR Geni profile geni:6000000000073797328
+1 NOTE card dates: born 1280-uu-uu, died 1329-uu-uu
 0 @I6000000003854233791@ INDI
 1 NAME Sancha Pérez de Guzmán
 1 SEX F
 1 RFN geni:6000000003854233791
+1 SOUR Geni profile geni:6000000000073797328
+1 NOTE card dates: born 1290-uu-uu, died ?
 0 @I6000000000073718927@ INDI
 1 NAME Vasco Gonçalves Teixeira
 1 SEX M
 1 RFN geni:6000000000073718927
+1 SOUR Geni profile geni:6000000000073797328
+1 NOTE card dates: born 1328-uu-uu, died ?
 0 @I6000000020358998905@ INDI
 1 NAME João Teixeira
 1 SEX M
 1 RFN geni:6000000020358998905
+1 SOUR Geni profile geni:6000000000073797328
+1 NOTE card dates: born 1360-uu-uu, died ?
 0 @I6000000016155179984@ INDI
 1 NAME Gonçalo Vaz Teixeira
 1 SEX M
 1 RFN geni:6000000016155179984
+1 SOUR Geni profile geni:6000000000073797328
+1 NOTE card dates: born 1370-uu-uu, died ?
 0 @I6000000003493162078@ INDI
 1 NAME Tristão Vaz Teixeira, 1º capitão donatário de Machico
 1 SEX M
 1 RFN geni:6000000003493162078
+1 SOUR Geni profile geni:6000000000073797328
+1 NOTE card dates: born 1395-uu-uu, died 1480-uu-uu
 0 @I6000000000072477716@ INDI
 1 NAME Cavaleiro Pedro Vasques Teixeira, senhor de Teixeira
 1 SEX M
 1 RFN geni:6000000000072477716
+1 SOUR Geni profile geni:6000000000073797328
+1 NOTE card dates: born 1390-uu-uu, died 1460-uu-uu
 0 @I6000000126092616438@ INDI
 1 NAME Rui Vaz Teixeira
 1 SEX M
 1 RFN geni:6000000126092616438
+1 SOUR Geni profile geni:6000000000073797328
 0 @I6000000003854191986@ INDI
 1 NAME Maria Gonçalves de Briteiros
 1 SEX F
 1 RFN geni:6000000003854191986
+1 SOUR Geni profile geni:6000000000073797328
+1 NOTE card dates: born 1310-uu-uu, died 1387-uu-uu
 0 @F9990080781244870517@ FAM
 1 HUSB @I6000000003854400441@
 1 WIFE @I6000000003854233791@
@@ -50,12 +68,13 @@
 1 CHIL @I6000000003854191986@
 0 @F9990075930061753577@ FAM
 1 WIFE @I6000000000073797328@
-1 CHIL @I6000000000072477716@
-1 CHIL @I6000000003493162078@
-1 CHIL @I6000000016155179984@
 1 CHIL @I6000000020358998905@
+1 CHIL @I6000000016155179984@
+1 CHIL @I6000000003493162078@
+1 CHIL @I6000000000072477716@
 1 CHIL @I6000000126092616438@
 0 @F9990211623625896880@ FAM
 1 HUSB @I6000000000073718927@
 1 WIFE @I6000000000073797328@
+1 MARR
 0 TRLR

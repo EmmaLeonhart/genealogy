@@ -1,47 +1,62 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000104759702112
 0 @I6000000104759702112@ INDI
 1 NAME Lars Larsen Hertervig
 1 SEX M
 1 RFN geni:6000000104759702112
+1 SOUR Geni profile geni:6000000104759702112
 0 @I6000000019034996250@ INDI
 1 NAME Lars Larsen Hertervig
 1 SEX M
 1 RFN geni:6000000019034996250
+1 SOUR Geni profile geni:6000000104759702112
+1 NOTE card dates: born 1799-uu-uu, died 1885-12-14
 0 @I6000000104759469150@ INDI
-1 NAME Joren Larsdtr. Hertervig
+1 NAME Joren Larsdatter Hertervig
 1 SEX F
 1 RFN geni:6000000104759469150
+1 SOUR Geni profile geni:6000000104759702112
+1 NOTE card dates: born 1804-uu-uu, died 1858-uu-uu
 0 @I6000000104760142993@ INDI
-1 NAME Sissel Larsdtr. Ommundsen
+1 NAME Sissel Larsdatter Ommundsen
 1 SEX F
 1 RFN geni:6000000104760142993
+1 SOUR Geni profile geni:6000000104759702112
+1 NOTE card dates: born 1825-10-14, died 1917-11-25
 0 @I6000000019034996239@ INDI
-1 NAME Åse Larsdtr. Hertervig
+1 NAME Åse Larsdatter Hertervig
 1 SEX F
 1 RFN geni:6000000019034996239
+1 SOUR Geni profile geni:6000000104759702112
+1 NOTE card dates: born 1828-03-02, died ?
 0 @I6000000019034996245@ INDI
 1 NAME Ole Larsen Hertervig
 1 SEX M
 1 RFN geni:6000000019034996245
+1 SOUR Geni profile geni:6000000104759702112
+1 NOTE card dates: born 1832-04-30, died ?
 0 @I6000000162524538855@ INDI
 1 NAME Elisabeth Larsdatter
 1 SEX F
 1 RFN geni:6000000162524538855
+1 SOUR Geni profile geni:6000000104759702112
+1 NOTE card dates: born 1837-05-26, died 1928-11-23
 0 @I6000000104737390821@ INDI
 1 NAME Dorthe Larsdatter Hertervig
 1 SEX F
 1 RFN geni:6000000104737390821
+1 SOUR Geni profile geni:6000000104759702112
+1 NOTE card dates: born 1839-06-06, died 1870-uu-uu
 0 @F9990274340411366593@ FAM
 1 HUSB @I6000000019034996250@
 1 WIFE @I6000000104759469150@
 1 CHIL @I6000000104759702112@
+1 CHIL @I6000000104760142993@
 1 CHIL @I6000000019034996239@
 1 CHIL @I6000000019034996245@
-1 CHIL @I6000000104737390821@
-1 CHIL @I6000000104760142993@
 1 CHIL @I6000000162524538855@
+1 CHIL @I6000000104737390821@
 0 TRLR

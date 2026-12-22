@@ -1,32 +1,43 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000026651136015
 0 @I6000000026651136015@ INDI
 1 NAME Aaron Louis Treadwell, Ph.D.
 1 SEX M
 1 RFN geni:6000000026651136015
+1 SOUR Geni profile geni:6000000026651136015
 0 @I6000000026649876489@ INDI
 1 NAME Aaron Treadwell
 1 SEX M
 1 RFN geni:6000000026649876489
+1 SOUR Geni profile geni:6000000026651136015
+1 NOTE card dates: born 1828-03-07, died 1896-01-08
 0 @I6000000026649901148@ INDI
 1 NAME Lois Rebecca Treadwell
 1 SEX F
 1 RFN geni:6000000026649901148
+1 SOUR Geni profile geni:6000000026651136015
+1 NOTE card dates: born 1830-09-16, died 1888-10-16
 0 @I6000000026652592091@ INDI
 1 NAME Sarah Maria Treadwell
 1 SEX F
 1 RFN geni:6000000026652592091
+1 SOUR Geni profile geni:6000000026651136015
+1 NOTE card dates: born 1865-09-26, died ?
 0 @I6000000026654142666@ INDI
 1 NAME Lt. Alvin Hill Treadwell
 1 SEX M
 1 RFN geni:6000000026654142666
+1 SOUR Geni profile geni:6000000026651136015
+1 NOTE card dates: born 1896-08-16, died 1918-11-16
 0 @I6000000026660536397@ INDI
 1 NAME Louis Mead Treadwell
 1 SEX M
 1 RFN geni:6000000026660536397
+1 SOUR Geni profile geni:6000000026651136015
+1 NOTE card dates: born 1903-08-25, died ?
 0 @F9990219944643782586@ FAM
 1 HUSB @I6000000026649876489@
 1 WIFE @I6000000026649901148@
@@ -38,4 +49,5 @@
 0 @F9990087704711644285@ FAM
 1 HUSB @I6000000026651136015@
 1 WIFE @I6000000026652592091@
+1 MARR
 0 TRLR

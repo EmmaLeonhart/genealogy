@@ -1,28 +1,37 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000006352209093
 0 @I6000000006352209093@ INDI
 1 NAME Karl Gunnar Sandelin
 1 SEX M
 1 RFN geni:6000000006352209093
+1 SOUR Geni profile geni:6000000006352209093
 0 @I6000000006351988253@ INDI
 1 NAME Thure Richard Sandelin
 1 SEX M
 1 RFN geni:6000000006351988253
+1 SOUR Geni profile geni:6000000006352209093
+1 NOTE card dates: born 1848-10-22, died 1920-09-05
 0 @I6000000006352101232@ INDI
 1 NAME Alma Rosalie Johansdotter Sandelin
 1 SEX F
 1 RFN geni:6000000006352101232
+1 SOUR Geni profile geni:6000000006352209093
+1 NOTE card dates: born 1856-05-02, died 1915-11-06
 0 @I6000000037080891969@ INDI
 1 NAME Thyra Sandelin
 1 SEX F
 1 RFN geni:6000000037080891969
+1 SOUR Geni profile geni:6000000006352209093
+1 NOTE card dates: born 1882-09-28, died 1963-02-03
 0 @I6000000006352314057@ INDI
 1 NAME Ernst Richard Sandelin
 1 SEX M
 1 RFN geni:6000000006352314057
+1 SOUR Geni profile geni:6000000006352209093
+1 NOTE card dates: born 1882-09-04, died 1961-05-26
 0 @F9990195596532134997@ FAM
 1 HUSB @I6000000006351988253@
 1 WIFE @I6000000006352101232@
@@ -31,4 +40,5 @@
 0 @F9990224612342139677@ FAM
 1 HUSB @I6000000006352209093@
 1 WIFE @I6000000037080891969@
+1 MARR
 0 TRLR

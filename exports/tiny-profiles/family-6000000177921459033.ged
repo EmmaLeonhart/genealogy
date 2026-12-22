@@ -1,28 +1,37 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000177921459033
 0 @I6000000177921459033@ INDI
 1 NAME Christina, Sofia Carlsdotter
 1 SEX F
 1 RFN geni:6000000177921459033
+1 SOUR Geni profile geni:6000000177921459033
 0 @I6000000177920129826@ INDI
 1 NAME Carl Ersson
 1 SEX M
 1 RFN geni:6000000177920129826
+1 SOUR Geni profile geni:6000000177921459033
+1 NOTE card dates: born 1809-02-01, died ?
 0 @I6000000177920129831@ INDI
 1 NAME Ulrika Persdotter
 1 SEX F
 1 RFN geni:6000000177920129831
+1 SOUR Geni profile geni:6000000177921459033
+1 NOTE card dates: born 1811-07-16, died 1894-02-05
 0 @I6000000177921459028@ INDI
 1 NAME Carl, Johan Ersson
 1 SEX M
 1 RFN geni:6000000177921459028
+1 SOUR Geni profile geni:6000000177921459033
+1 NOTE card dates: born 1833-02-21, died ?
 0 @I6000000177921458863@ INDI
 1 NAME Johanna Matilda Carlsdotter
 1 SEX F
 1 RFN geni:6000000177921458863
+1 SOUR Geni profile geni:6000000177921459033
+1 NOTE card dates: born 1866-03-15, died 1933-05-08
 0 @F9990271440924848105@ FAM
 1 HUSB @I6000000177920129826@
 1 WIFE @I6000000177920129831@
@@ -33,4 +42,5 @@
 0 @F9990064675381141046@ FAM
 1 HUSB @I6000000177921459028@
 1 WIFE @I6000000177921459033@
+1 MARR
 0 TRLR

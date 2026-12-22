@@ -1,67 +1,92 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000007980369200
 0 @I6000000007980369200@ INDI
 1 NAME Ingeborg Jepsdatter Hvas
 1 SEX F
 1 RFN geni:6000000007980369200
+1 SOUR Geni profile geni:6000000007980369200
 0 @I6000000040710239131@ INDI
 1 NAME Jeppe Vognsen
 1 SEX M
 1 RFN geni:6000000040710239131
+1 SOUR Geni profile geni:6000000007980369200
 0 @I6000000008063252550@ INDI
 1 NAME Ingjerd Jepsdatter Vognsen af Tvede
 1 SEX F
 1 RFN geni:6000000008063252550
+1 SOUR Geni profile geni:6000000007980369200
+1 NOTE card dates: born 1385-uu-uu, died 1440-uu-uu
 0 @I6000000007980369196@ INDI
 1 NAME Jens Lauridsen Hvas
 1 SEX M
 1 RFN geni:6000000007980369196
+1 SOUR Geni profile geni:6000000007980369200
+1 NOTE card dates: born 1393-uu-uu, died 1461-uu-uu
 0 @I6000000007770332213@ INDI
 1 NAME Christen Jensen Hvas af Ormstrup
 1 SEX M
 1 RFN geni:6000000007770332213
+1 SOUR Geni profile geni:6000000007980369200
+1 NOTE card dates: born 1423-uu-uu, died 1493-uu-uu
 0 @I6000000003783354319@ INDI
 1 NAME Morten Nielsen Vognsen
 1 SEX M
 1 RFN geni:6000000003783354319
+1 SOUR Geni profile geni:6000000007980369200
+1 NOTE half brother of geni:6000000007980369200, as the page says
+1 NOTE card dates: born 1410-uu-uu, died 1480-uu-uu
 0 @I6000000018167181449@ INDI
 1 NAME Jens Nielsen Vognsen
 1 SEX M
 1 RFN geni:6000000018167181449
+1 SOUR Geni profile geni:6000000007980369200
+1 NOTE half brother of geni:6000000007980369200, as the page says
 0 @I6000000107576804931@ INDI
 1 NAME Martine Nielsdatter Vognsen, af Stenshede
 1 SEX F
 1 RFN geni:6000000107576804931
+1 SOUR Geni profile geni:6000000007980369200
+1 NOTE half sister of geni:6000000007980369200, as the page says
 0 @I6000000107578126821@ INDI
 1 NAME Palle Nielsen Vognsen, af Stenshede
 1 SEX M
 1 RFN geni:6000000107578126821
+1 SOUR Geni profile geni:6000000007980369200
+1 NOTE half brother of geni:6000000007980369200, as the page says
 0 @I6000000107577607038@ INDI
 1 NAME Thomas Nielsen Vognsen, af Stenshede
 1 SEX M
 1 RFN geni:6000000107577607038
+1 SOUR Geni profile geni:6000000007980369200
+1 NOTE half brother of geni:6000000007980369200, as the page says
 0 @I6000000107619549848@ INDI
 1 NAME N.N. Nielsdatter Vognsen, af Stenshede
 1 SEX F
 1 RFN geni:6000000107619549848
+1 SOUR Geni profile geni:6000000007980369200
+1 NOTE half sister of geni:6000000007980369200, as the page says
 0 @I6000000008063252554@ INDI
 1 NAME Niels Pallesen Vognsen
 1 SEX M
 1 RFN geni:6000000008063252554
+1 SOUR Geni profile geni:6000000007980369200
+1 NOTE stepfather of geni:6000000007980369200, as the page says
+1 NOTE card dates: born 1365-uu-uu, died 1440-uu-uu
 0 @F9990249919151933928@ FAM
 1 HUSB @I6000000040710239131@
 1 WIFE @I6000000008063252550@
 1 CHIL @I6000000007980369200@
+0 @F9990237132035753649@ FAM
+1 HUSB @I6000000008063252554@
+1 WIFE @I6000000008063252550@
 0 @F9990196516707877422@ FAM
 1 WIFE @I6000000007980369200@
 1 CHIL @I6000000007770332213@
 0 @F9990017590952004066@ FAM
 1 HUSB @I6000000007980369196@
 1 WIFE @I6000000007980369200@
-0 @F9990237132035753649@ FAM
-1 HUSB @I6000000008063252554@
-1 WIFE @I6000000008063252550@
+1 MARR
 0 TRLR

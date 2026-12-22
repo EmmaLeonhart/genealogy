@@ -1,54 +1,72 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000212832088822
 0 @I6000000212832088822@ INDI
 1 NAME Anna H Nelsen / Nelson
 1 SEX F
 1 RFN geni:6000000212832088822
+1 SOUR Geni profile geni:6000000212832088822
 0 @I6000000212832173824@ INDI
 1 NAME Carl C / Karl Kristian Carlson
 1 SEX M
 1 RFN geni:6000000212832173824
+1 SOUR Geni profile geni:6000000212832088822
+1 NOTE card dates: born 1856-uu-uu, died 1922-11-24
 0 @I6000000212832177835@ INDI
 1 NAME Karoline Josefine Carlsen / Carlson
 1 SEX F
 1 RFN geni:6000000212832177835
+1 SOUR Geni profile geni:6000000212832088822
+1 NOTE card dates: born 1853-uu-uu, died 1920-uu-uu
 0 @I6000000082895620836@ INDI
 1 NAME Henrik / Henry Nelson
 1 SEX M
 1 RFN geni:6000000082895620836
+1 SOUR Geni profile geni:6000000212832088822
+1 NOTE card dates: born 1878-03-11, died 1910-uu-uu
 0 @I6000000212834657821@ INDI
 1 NAME Fridtjof Carlsen / Carlson
 1 SEX M
 1 RFN geni:6000000212834657821
+1 SOUR Geni profile geni:6000000212832088822
+1 NOTE card dates: born 1877-uu-uu, died ?
 0 @I6000000212835696855@ INDI
 1 NAME Hildus Emil Carlson
 1 SEX M
 1 RFN geni:6000000212835696855
+1 SOUR Geni profile geni:6000000212832088822
+1 NOTE card dates: born 1881-01-13, died 1977-uu-uu
 0 @I6000000212838053825@ INDI
 1 NAME Hjalmar Ragnvald Carlsen
 1 SEX M
 1 RFN geni:6000000212838053825
+1 SOUR Geni profile geni:6000000212832088822
+1 NOTE card dates: born 1884-03-15, died 1950-08-17
 0 @I6000000212863740826@ INDI
 1 NAME Karl Karlsen
 1 SEX M
 1 RFN geni:6000000212863740826
+1 SOUR Geni profile geni:6000000212832088822
+1 NOTE card dates: born 1884-03-15, died ?
 0 @I6000000212832554822@ INDI
 1 NAME Hilma Josefine Moluf
 1 SEX F
 1 RFN geni:6000000212832554822
+1 SOUR Geni profile geni:6000000212832088822
+1 NOTE card dates: born 1891-11-30, died 1988-08-20
 0 @F9990158592373492580@ FAM
 1 HUSB @I6000000212832173824@
 1 WIFE @I6000000212832177835@
 1 CHIL @I6000000212832088822@
-1 CHIL @I6000000212832554822@
 1 CHIL @I6000000212834657821@
 1 CHIL @I6000000212835696855@
 1 CHIL @I6000000212838053825@
 1 CHIL @I6000000212863740826@
+1 CHIL @I6000000212832554822@
 0 @F9990236576336338379@ FAM
 1 HUSB @I6000000082895620836@
 1 WIFE @I6000000212832088822@
+1 MARR
 0 TRLR

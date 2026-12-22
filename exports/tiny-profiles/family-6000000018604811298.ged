@@ -1,36 +1,57 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000018604811298
 0 @I6000000018604811298@ INDI
 1 NAME Annik (Anna Constance) Saxegaard
 1 SEX F
 1 RFN geni:6000000018604811298
+1 SOUR Geni profile geni:6000000018604811298
 0 @I6000000034806803251@ INDI
 1 NAME Andreas Saxegaard
 1 SEX M
 1 RFN geni:6000000034806803251
+1 SOUR Geni profile geni:6000000018604811298
+1 NOTE card dates: born 1867-01-06, died 1941-12-29
 0 @I6000000018455282332@ INDI
 1 NAME Laura Saxegaard
 1 SEX F
 1 RFN geni:6000000018455282332
+1 SOUR Geni profile geni:6000000018604811298
+1 NOTE card dates: born 1873-07-12, died 1953-04-07
 0 @I6000000013144712596@ INDI
 1 NAME Christian Joachim Mohn
 1 SEX M
 1 RFN geni:6000000013144712596
+1 SOUR Geni profile geni:6000000018604811298
+1 NOTE card dates: born 1876-05-25, died 1963-11-22
 0 @I6000000018604858204@ INDI
 1 NAME <private> Rognes (Saxegaard)
 1 RFN geni:6000000018604858204
+1 SOUR Geni profile geni:6000000018604811298
+1 NOTE card dates: born 1907-08-12, died ?
 0 @I6000000009350384504@ INDI
 1 NAME Alf Christian Mohn
+1 SEX M
 1 RFN geni:6000000009350384504
+1 SOUR Geni profile geni:6000000018604811298
+1 NOTE stepson of geni:6000000018604811298, as the page says
+1 NOTE card dates: born 1906-02-07, died 1988-uu-uu
 0 @I6000000034807645969@ INDI
 1 NAME Edith Johanne Mohn
+1 SEX F
 1 RFN geni:6000000034807645969
+1 SOUR Geni profile geni:6000000018604811298
+1 NOTE stepdaughter of geni:6000000018604811298, as the page says
+1 NOTE card dates: born 1910-06-09, died ?
 0 @I6000000034807492138@ INDI
 1 NAME Astrid Elisabeth Mohn
+1 SEX F
 1 RFN geni:6000000034807492138
+1 SOUR Geni profile geni:6000000018604811298
+1 NOTE stepdaughter of geni:6000000018604811298, as the page says
+1 NOTE card dates: born 1916-05-22, died ?
 0 @F9990242220955081418@ FAM
 1 HUSB @I6000000034806803251@
 1 WIFE @I6000000018455282332@
@@ -39,4 +60,5 @@
 0 @F9990156390332582868@ FAM
 1 HUSB @I6000000013144712596@
 1 WIFE @I6000000018604811298@
+1 MARR
 0 TRLR

@@ -1,54 +1,71 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000003645870789
 0 @I6000000003645870789@ INDI
 1 NAME Theophylactos Rangabe, byzantine co-emperor
 1 SEX M
 1 RFN geni:6000000003645870789
+1 SOUR Geni profile geni:6000000003645870789
 0 @I6000000003645870800@ INDI
 1 NAME Michael I Rangabe, byzantine emperor
 1 SEX M
 1 RFN geni:6000000003645870800
+1 SOUR Geni profile geni:6000000003645870789
+1 NOTE card dates: born 770-uu-uu, died 844-01-11
 0 @I6000000003645870795@ INDI
 1 NAME Procopia, byzantine empress consort
 1 SEX F
 1 RFN geni:6000000003645870795
+1 SOUR Geni profile geni:6000000003645870789
+1 NOTE card dates: born 770-uu-uu, died 815-uu-uu
 0 @I6000000026977697140@ INDI
 1 NAME Irene
 1 SEX F
 1 RFN geni:6000000026977697140
+1 SOUR Geni profile geni:6000000003645870789
+1 NOTE card dates: born 805-uu-uu, died ?
 0 @I6000000002187596688@ INDI
 1 NAME Melissena Martinakia
 1 SEX F
 1 RFN geni:6000000002187596688
+1 SOUR Geni profile geni:6000000003645870789
+1 NOTE card dates: born 814-uu-uu, died 882-uu-uu
 0 @I6000000010973844195@ INDI
 1 NAME Prokopios Rangabe
 1 SEX M
 1 RFN geni:6000000010973844195
+1 SOUR Geni profile geni:6000000003645870789
+1 NOTE card dates: born 830-uu-uu, died ?
 0 @I6000000008958860442@ INDI
 1 NAME Staurakios Rangabe
 1 SEX M
 1 RFN geni:6000000008958860442
+1 SOUR Geni profile geni:6000000003645870789
+1 NOTE card dates: born 793-uu-uu, died 813-uu-uu
 0 @I6000000008958857534@ INDI
 1 NAME Saint Ignatius, patriarch of Constantinople
 1 SEX M
 1 RFN geni:6000000008958857534
+1 SOUR Geni profile geni:6000000003645870789
+1 NOTE card dates: born 798-uu-uu, died 877-10-23
 0 @I6000000008958960497@ INDI
 1 NAME Theophano Rangabe
 1 SEX F
 1 RFN geni:6000000008958960497
+1 SOUR Geni profile geni:6000000003645870789
 0 @I6000000008959032768@ INDI
 1 NAME Georgo Rangabe
 1 SEX M
 1 RFN geni:6000000008959032768
+1 SOUR Geni profile geni:6000000003645870789
 0 @F9990026725044876280@ FAM
 1 HUSB @I6000000003645870800@
 1 WIFE @I6000000003645870795@
 1 CHIL @I6000000003645870789@
-1 CHIL @I6000000008958857534@
 1 CHIL @I6000000008958860442@
+1 CHIL @I6000000008958857534@
 1 CHIL @I6000000008958960497@
 1 CHIL @I6000000008959032768@
 0 @F9990013319780643355@ FAM
@@ -58,4 +75,5 @@
 0 @F9990234238061228141@ FAM
 1 HUSB @I6000000003645870789@
 1 WIFE @I6000000026977697140@
+1 MARR
 0 TRLR

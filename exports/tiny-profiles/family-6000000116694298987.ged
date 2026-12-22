@@ -1,56 +1,75 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000116694298987
 0 @I6000000116694298987@ INDI
 1 NAME Ola Helgeson Lima
 1 SEX M
 1 RFN geni:6000000116694298987
+1 SOUR Geni profile geni:6000000116694298987
 0 @I6000000005607599821@ INDI
 1 NAME Helge Olsen Ytre Lima
 1 SEX M
 1 RFN geni:6000000005607599821
+1 SOUR Geni profile geni:6000000116694298987
+1 NOTE card dates: born 1768-uu-uu, died 1852-uu-uu
 0 @I6000000065991527068@ INDI
 1 NAME Inger Sørensdatter Lima
 1 SEX F
 1 RFN geni:6000000065991527068
+1 SOUR Geni profile geni:6000000116694298987
+1 NOTE card dates: born 1770-uu-uu, died 1841-08-02
 0 @I6000000178280363847@ INDI
 1 NAME Anna Ådnesdatter Lima
 1 SEX F
 1 RFN geni:6000000178280363847
+1 SOUR Geni profile geni:6000000116694298987
+1 NOTE card dates: born 1802-uu-uu, died 1868-11-28
 0 @I6000000182737012832@ INDI
 1 NAME Ådne Olsson Lima Kyllingstad. Lima
 1 SEX M
 1 RFN geni:6000000182737012832
+1 SOUR Geni profile geni:6000000116694298987
+1 NOTE card dates: born 1829-01-29, died ?
 0 @I6000000216588272880@ INDI
 1 NAME Torger Olsen Ålgård
 1 SEX M
 1 RFN geni:6000000216588272880
+1 SOUR Geni profile geni:6000000116694298987
+1 NOTE card dates: born 1830-03-14, died 1888-05-19
 0 @I6000000116694298993@ INDI
 1 NAME Marta Helgesdtr. Helgesdotter
 1 SEX F
 1 RFN geni:6000000116694298993
+1 SOUR Geni profile geni:6000000116694298987
+1 NOTE card dates: born 1800-uu-uu, died ?
 0 @I6000000116694298998@ INDI
 1 NAME Søren Helgesen
 1 SEX M
 1 RFN geni:6000000116694298998
+1 SOUR Geni profile geni:6000000116694298987
+1 NOTE card dates: born 1804-uu-uu, died 1869-uu-uu
 0 @I6000000035948046347@ INDI
 1 NAME David Helgeson Lima
 1 SEX M
 1 RFN geni:6000000035948046347
+1 SOUR Geni profile geni:6000000116694298987
+1 NOTE card dates: born 1813-uu-uu, died 1892-01-29
 0 @I6000000116694298932@ INDI
 1 NAME Eli Helgesdotter
 1 SEX F
 1 RFN geni:6000000116694298932
+1 SOUR Geni profile geni:6000000116694298987
+1 NOTE card dates: born 1807-uu-uu, died 1879-uu-uu
 0 @F9990062763299695079@ FAM
 1 HUSB @I6000000005607599821@
 1 WIFE @I6000000065991527068@
 1 CHIL @I6000000116694298987@
-1 CHIL @I6000000035948046347@
-1 CHIL @I6000000116694298932@
 1 CHIL @I6000000116694298993@
 1 CHIL @I6000000116694298998@
+1 CHIL @I6000000035948046347@
+1 CHIL @I6000000116694298932@
 0 @F9990015167801673443@ FAM
 1 HUSB @I6000000116694298987@
 1 CHIL @I6000000182737012832@
@@ -58,4 +77,5 @@
 0 @F9990140329561788946@ FAM
 1 HUSB @I6000000116694298987@
 1 WIFE @I6000000178280363847@
+1 MARR
 0 TRLR

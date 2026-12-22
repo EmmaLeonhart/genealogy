@@ -1,42 +1,53 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000071765934146
 0 @I6000000071765934146@ INDI
 1 NAME Pope Honorius IV
 1 SEX M
 1 RFN geni:6000000071765934146
+1 SOUR Geni profile geni:6000000071765934146
 0 @I6000000071765478383@ INDI
 1 NAME sen. Luca Savelli, 1°signore di Albano
 1 SEX M
 1 RFN geni:6000000071765478383
+1 SOUR Geni profile geni:6000000071765934146
+1 NOTE card dates: born 1190-uu-uu, died 1266-uu-uu
 0 @I6000000071765769147@ INDI
 1 NAME Giovanna Aldobrandeschi
 1 SEX F
 1 RFN geni:6000000071765769147
+1 SOUR Geni profile geni:6000000071765934146
+1 NOTE card dates: born 1190-uu-uu, died ?
 0 @I6000000071765333914@ INDI
 1 NAME Giovanni Savelli, signore di Albano e Palombara
 1 SEX M
 1 RFN geni:6000000071765333914
+1 SOUR Geni profile geni:6000000071765934146
+1 NOTE card dates: born 1220-uu-uu, died 1278-06-17
 0 @I6000000071764880648@ INDI
 1 NAME Pandolfo Savelli, senatore romano
 1 SEX M
 1 RFN geni:6000000071764880648
+1 SOUR Geni profile geni:6000000071765934146
+1 NOTE card dates: born 1230-uu-uu, died 1306-10-18
 0 @I6000000071765823205@ INDI
 1 NAME Marsilia Orsini, Marsibilia
 1 SEX F
 1 RFN geni:6000000071765823205
+1 SOUR Geni profile geni:6000000071765934146
 0 @I6000000090940456913@ INDI
 1 NAME Finizia Savelli
 1 SEX F
 1 RFN geni:6000000090940456913
+1 SOUR Geni profile geni:6000000071765934146
 0 @F9990151980419492985@ FAM
 1 HUSB @I6000000071765478383@
 1 WIFE @I6000000071765769147@
 1 CHIL @I6000000071765934146@
-1 CHIL @I6000000071764880648@
 1 CHIL @I6000000071765333914@
+1 CHIL @I6000000071764880648@
 1 CHIL @I6000000071765823205@
 1 CHIL @I6000000090940456913@
 0 TRLR

@@ -1,50 +1,66 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000003500144245
 0 @I6000000003500144245@ INDI
 1 NAME Gunnar Fougstedt
 1 SEX M
 1 RFN geni:6000000003500144245
+1 SOUR Geni profile geni:6000000003500144245
 0 @I6000000003500210426@ INDI
 1 NAME Johan Lorentz Fougstedt
 1 SEX M
 1 RFN geni:6000000003500210426
+1 SOUR Geni profile geni:6000000003500144245
+1 NOTE card dates: born 1872-10-03, died 1933-08-31
 0 @I6000000003500218124@ INDI
 1 NAME Thyra Helena Fougstedt
 1 SEX F
 1 RFN geni:6000000003500218124
+1 SOUR Geni profile geni:6000000003500144245
+1 NOTE card dates: born 1879-10-01, died 1941-03-08
 0 @I6000000003556501865@ INDI
 1 NAME Lilli Elise Fougstedt
 1 SEX F
 1 RFN geni:6000000003556501865
+1 SOUR Geni profile geni:6000000003500144245
+1 NOTE card dates: born 1905-09-02, died 1984-11-16
 0 @I6000000003556767815@ INDI
 1 NAME Johan Lorentz Fougstedt
 1 SEX M
 1 RFN geni:6000000003556767815
+1 SOUR Geni profile geni:6000000003500144245
+1 NOTE card dates: born 1939-10-28, died 1986-07-09
 0 @I6000000003557006114@ INDI
 1 NAME <private> Vyskovsky (Fougstedt)
 1 RFN geni:6000000003557006114
+1 SOUR Geni profile geni:6000000003500144245
 0 @I6000000003500055340@ INDI
 1 NAME Nils-Eric Fougstedt
 1 SEX M
 1 RFN geni:6000000003500055340
+1 SOUR Geni profile geni:6000000003500144245
+1 NOTE card dates: born 1910-05-24, died 1961-04-12
 0 @I6000000003500162378@ INDI
 1 NAME Sven Lorentz Fougstedt
 1 SEX M
 1 RFN geni:6000000003500162378
+1 SOUR Geni profile geni:6000000003500144245
+1 NOTE card dates: born 1912-08-11, died 1962-02-07
 0 @I6000000003499988820@ INDI
 1 NAME Björn Johan Fougstedt
 1 SEX M
 1 RFN geni:6000000003499988820
+1 SOUR Geni profile geni:6000000003500144245
+1 NOTE card dates: born 1915-03-07, died 1988-02-10
 0 @F9990224733735099753@ FAM
 1 HUSB @I6000000003500210426@
 1 WIFE @I6000000003500218124@
 1 CHIL @I6000000003500144245@
-1 CHIL @I6000000003499988820@
 1 CHIL @I6000000003500055340@
 1 CHIL @I6000000003500162378@
+1 CHIL @I6000000003499988820@
 0 @F9990066643451277643@ FAM
 1 HUSB @I6000000003500144245@
 1 CHIL @I6000000003556767815@
@@ -52,4 +68,5 @@
 0 @F9990250331994324294@ FAM
 1 HUSB @I6000000003500144245@
 1 WIFE @I6000000003556501865@
+1 MARR
 0 TRLR

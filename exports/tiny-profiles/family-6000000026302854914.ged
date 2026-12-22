@@ -1,59 +1,78 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000026302854914
 0 @I6000000026302854914@ INDI
 1 NAME Endre Nedre Lekve
 1 SEX M
 1 RFN geni:6000000026302854914
+1 SOUR Geni profile geni:6000000026302854914
 0 @I6000000013694336485@ INDI
 1 NAME Torkel Paalson Nedre Lekve
 1 SEX M
 1 RFN geni:6000000013694336485
+1 SOUR Geni profile geni:6000000026302854914
+1 NOTE card dates: born 1792-uu-uu, died 1858-uu-uu
 0 @I6000000013693820863@ INDI
 1 NAME Sigrid Endresdatter Nedre Lekve
 1 SEX F
 1 RFN geni:6000000013693820863
+1 SOUR Geni profile geni:6000000026302854914
+1 NOTE card dates: born 1807-uu-uu, died 1899-uu-uu
 0 @I6000000026302380604@ INDI
 1 NAME Antonia Nedre Lekve
 1 SEX F
 1 RFN geni:6000000026302380604
+1 SOUR Geni profile geni:6000000026302854914
 0 @I6000000014856122122@ INDI
 1 NAME Poul Torkelson Nedre Lekve
 1 SEX M
 1 RFN geni:6000000014856122122
+1 SOUR Geni profile geni:6000000026302854914
+1 NOTE card dates: born 1828-uu-uu, died ?
 0 @I6000000015191471305@ INDI
 1 NAME Kristi Torkelsdatter Nedre Lekve
 1 SEX F
 1 RFN geni:6000000015191471305
+1 SOUR Geni profile geni:6000000026302854914
+1 NOTE card dates: born 1842-uu-uu, died ?
 0 @I6000000015191528302@ INDI
 1 NAME Torbjørn Torkjellson Nedre Lekve
 1 SEX M
 1 RFN geni:6000000015191528302
+1 SOUR Geni profile geni:6000000026302854914
+1 NOTE card dates: born 1845-uu-uu, died ?
 0 @I6000000015191384925@ INDI
 1 NAME Ole Torkelson Nedre Lekve
 1 SEX M
 1 RFN geni:6000000015191384925
+1 SOUR Geni profile geni:6000000026302854914
+1 NOTE card dates: born 1838-uu-uu, died ?
 0 @I6000000015191558189@ INDI
 1 NAME Torkjell Torkjellson Nedre Lekve
 1 SEX M
 1 RFN geni:6000000015191558189
+1 SOUR Geni profile geni:6000000026302854914
+1 NOTE card dates: born 1824-uu-uu, died ?
 0 @I6000000015191294462@ INDI
 1 NAME Iver Torkelson Nedre Lekve
 1 SEX M
 1 RFN geni:6000000015191294462
+1 SOUR Geni profile geni:6000000026302854914
+1 NOTE card dates: born 1835-uu-uu, died ?
 0 @F9990162127100120444@ FAM
 1 HUSB @I6000000013694336485@
 1 WIFE @I6000000013693820863@
 1 CHIL @I6000000026302854914@
 1 CHIL @I6000000014856122122@
-1 CHIL @I6000000015191294462@
-1 CHIL @I6000000015191384925@
 1 CHIL @I6000000015191471305@
 1 CHIL @I6000000015191528302@
+1 CHIL @I6000000015191384925@
 1 CHIL @I6000000015191558189@
+1 CHIL @I6000000015191294462@
 0 @F9990228582105881710@ FAM
 1 HUSB @I6000000026302854914@
 1 WIFE @I6000000026302380604@
+1 MARR
 0 TRLR

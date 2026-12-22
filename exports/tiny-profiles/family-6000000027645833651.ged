@@ -1,71 +1,96 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000027645833651
 0 @I6000000027645833651@ INDI
 1 NAME Mons Lauritsson Foss, ug.
 1 SEX M
 1 RFN geni:6000000027645833651
+1 SOUR Geni profile geni:6000000027645833651
 0 @I6000000027654634894@ INDI
 1 NAME Laurits Monsson Foss
 1 SEX M
 1 RFN geni:6000000027654634894
+1 SOUR Geni profile geni:6000000027645833651
+1 NOTE card dates: born 1847-09-13, died 1899-05-28
 0 @I6000000022352621243@ INDI
-1 NAME Helga Lovisa Helgesdtr. Foss
+1 NAME Helga Lovisa Helgesdatter Foss
 1 SEX F
 1 RFN geni:6000000022352621243
+1 SOUR Geni profile geni:6000000027645833651
+1 NOTE card dates: born 1851-02-13, died 1923-uu-uu
 0 @I6000000027754762992@ INDI
 1 NAME Anne Marie Andersdtr. Iversen
 1 SEX F
 1 RFN geni:6000000027754762992
+1 SOUR Geni profile geni:6000000027645833651
+1 NOTE card dates: born 1871-01-03, died 1957-uu-uu
 0 @I6000000007826127365@ INDI
 1 NAME Louise Johannessen
 1 SEX F
 1 RFN geni:6000000007826127365
+1 SOUR Geni profile geni:6000000027645833651
+1 NOTE card dates: born 1901-11-11, died 1989-06-04
 0 @I6000000013714477110@ INDI
 1 NAME Mons Eide
 1 SEX M
 1 RFN geni:6000000013714477110
+1 SOUR Geni profile geni:6000000027645833651
+1 NOTE card dates: born 1901-11-11, died 1997-05-10
 0 @I6000000022352919871@ INDI
-1 NAME Karen Sofie Lauritsdtr. Foss
+1 NAME Karen Sofie Lauritsdatter Foss
 1 SEX F
 1 RFN geni:6000000022352919871
+1 SOUR Geni profile geni:6000000027645833651
+1 NOTE card dates: born 1875-10-16, died 1952-uu-uu
 0 @I6000000022352645401@ INDI
 1 NAME Helge Lauritsson Foss
 1 SEX M
 1 RFN geni:6000000022352645401
+1 SOUR Geni profile geni:6000000027645833651
+1 NOTE card dates: born 1877-04-25, died ?
 0 @I6000000022352871322@ INDI
-1 NAME Helga Lovise Lauritsdtr. Foss, ug.
+1 NAME Helga Lovise Lauritsdatter Foss, ug.
 1 SEX F
 1 RFN geni:6000000022352871322
+1 SOUR Geni profile geni:6000000027645833651
+1 NOTE card dates: born 1879-10-14, died 1900-uu-uu
 0 @I6000000022352954989@ INDI
-1 NAME Marie Lauritsdtr. Foss
+1 NAME Marie Lauritsdatter Foss
 1 SEX F
 1 RFN geni:6000000022352954989
+1 SOUR Geni profile geni:6000000027645833651
+1 NOTE card dates: born 1882-12-02, died ?
 0 @I6000000022352832298@ INDI
 1 NAME Laurits Lauritsson Foss
 1 SEX M
 1 RFN geni:6000000022352832298
+1 SOUR Geni profile geni:6000000027645833651
+1 NOTE card dates: born 1889-06-20, died 1951-uu-uu
 0 @I6000000022352885191@ INDI
 1 NAME Dominikus Nagell Foss
 1 SEX M
 1 RFN geni:6000000022352885191
+1 SOUR Geni profile geni:6000000027645833651
+1 NOTE card dates: born 1891-12-11, died 1894-uu-uu
 0 @I6000000019948644244@ INDI
-1 NAME Liv Lauritsdtr. Risdal
+1 NAME Liv Lauritsdatter Risdal
 1 SEX F
 1 RFN geni:6000000019948644244
+1 SOUR Geni profile geni:6000000027645833651
+1 NOTE card dates: born 1897-02-27, died 1990-03-04
 0 @F9990212491154409756@ FAM
 1 HUSB @I6000000027654634894@
 1 WIFE @I6000000022352621243@
 1 CHIL @I6000000027645833651@
-1 CHIL @I6000000019948644244@
-1 CHIL @I6000000022352645401@
-1 CHIL @I6000000022352832298@
-1 CHIL @I6000000022352871322@
-1 CHIL @I6000000022352885191@
 1 CHIL @I6000000022352919871@
+1 CHIL @I6000000022352645401@
+1 CHIL @I6000000022352871322@
 1 CHIL @I6000000022352954989@
+1 CHIL @I6000000022352832298@
+1 CHIL @I6000000022352885191@
+1 CHIL @I6000000019948644244@
 0 @F9990066416430261137@ FAM
 1 HUSB @I6000000027645833651@
 1 CHIL @I6000000007826127365@

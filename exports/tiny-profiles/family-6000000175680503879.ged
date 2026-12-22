@@ -1,48 +1,67 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000175680503879
 0 @I6000000175680503879@ INDI
 1 NAME Lars Monsson Kalberg
 1 SEX M
 1 RFN geni:6000000175680503879
+1 SOUR Geni profile geni:6000000175680503879
 0 @I6000000013019269108@ INDI
 1 NAME Mons Svensen Kaldberg
 1 SEX M
 1 RFN geni:6000000013019269108
+1 SOUR Geni profile geni:6000000175680503879
+1 NOTE card dates: born 1734-uu-uu, died 1819-09-04
 0 @I6000000013019602706@ INDI
 1 NAME Anna Larsdatter Aarreberg
 1 SEX F
 1 RFN geni:6000000013019602706
+1 SOUR Geni profile geni:6000000175680503879
+1 NOTE card dates: born 1744-uu-uu, died 1827-uu-uu
 0 @I6000000175680912869@ INDI
 1 NAME Mari Pedersdatter Foss-Eikeland
 1 SEX F
 1 RFN geni:6000000175680912869
+1 SOUR Geni profile geni:6000000175680503879
+1 NOTE card dates: born 1782-uu-uu, died 1860-12-30
 0 @I6000000172044328987@ INDI
 1 NAME Lukas Larsson Foss
 1 SEX M
 1 RFN geni:6000000172044328987
+1 SOUR Geni profile geni:6000000175680503879
+1 NOTE card dates: born 1819-09-18, died ?
 0 @I6000000026000110126@ INDI
 1 NAME Dorte Marie Larsdatter Larsdatter Åse
 1 SEX F
 1 RFN geni:6000000026000110126
+1 SOUR Geni profile geni:6000000175680503879
+1 NOTE card dates: born 1807-09-20, died 1885-12-18
 0 @I6000000027665609376@ INDI
 1 NAME Mons Larsson Foss
 1 SEX M
 1 RFN geni:6000000027665609376
+1 SOUR Geni profile geni:6000000175680503879
+1 NOTE card dates: born 1815-uu-uu, died 1904-06-27
 0 @I6000000005607402297@ INDI
 1 NAME Sven Monsen Kalberg
 1 SEX M
 1 RFN geni:6000000005607402297
+1 SOUR Geni profile geni:6000000175680503879
+1 NOTE card dates: born 1772-uu-uu, died 1863-10-09
 0 @I6000000013019754231@ INDI
 1 NAME Ranveig Monsdatter Kalberg
 1 SEX F
 1 RFN geni:6000000013019754231
+1 SOUR Geni profile geni:6000000175680503879
+1 NOTE card dates: born 1773-uu-uu, died 1817-uu-uu
 0 @I6000000090936740120@ INDI
 1 NAME Kari Monsdatter Kalberg
 1 SEX F
 1 RFN geni:6000000090936740120
+1 SOUR Geni profile geni:6000000175680503879
+1 NOTE card dates: born 1788-uu-uu, died 1819-07-31
 0 @F9990070273662398210@ FAM
 1 HUSB @I6000000013019269108@
 1 WIFE @I6000000013019602706@
@@ -52,10 +71,11 @@
 1 CHIL @I6000000090936740120@
 0 @F9990203654790598104@ FAM
 1 HUSB @I6000000175680503879@
+1 CHIL @I6000000172044328987@
 1 CHIL @I6000000026000110126@
 1 CHIL @I6000000027665609376@
-1 CHIL @I6000000172044328987@
 0 @F9990157050501992207@ FAM
 1 HUSB @I6000000175680503879@
 1 WIFE @I6000000175680912869@
+1 MARR
 0 TRLR

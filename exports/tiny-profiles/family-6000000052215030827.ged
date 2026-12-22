@@ -1,54 +1,76 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000052215030827
 0 @I6000000052215030827@ INDI
 1 NAME Violante Conti
 1 SEX F
 1 RFN geni:6000000052215030827
+1 SOUR Geni profile geni:6000000052215030827
 0 @I6000000015518684068@ INDI
 1 NAME Galeazzo Farnese, signore di Latera
 1 SEX M
 1 RFN geni:6000000015518684068
+1 SOUR Geni profile geni:6000000052215030827
+1 NOTE card dates: born 1477-uu-uu, died 1537-uu-uu
 0 @I6000000015518649296@ INDI
 1 NAME Isabella dell'Anguillara
 1 SEX F
 1 RFN geni:6000000015518649296
+1 SOUR Geni profile geni:6000000052215030827
+1 NOTE card dates: born 1497-uu-uu, died 1564-uu-uu
 0 @I6000000052215047888@ INDI
 1 NAME Torquato I Conti, duca di Poli
 1 SEX M
 1 RFN geni:6000000052215047888
+1 SOUR Geni profile geni:6000000052215030827
+1 NOTE card dates: born 1519-uu-uu, died 1572-09-03
 0 @I6000000052215334833@ INDI
 1 NAME Duca Lotario Conti, II duca di Poli
 1 SEX M
 1 RFN geni:6000000052215334833
+1 SOUR Geni profile geni:6000000052215030827
+1 NOTE card dates: born 1550-uu-uu, died 1635-10-08
 0 @I6000000080409724427@ INDI
 1 NAME cardinal Carlo Conti
 1 SEX M
 1 RFN geni:6000000080409724427
+1 SOUR Geni profile geni:6000000052215030827
+1 NOTE card dates: born 1556-08-28, died 1615-12-03
 0 @I6000000086653400994@ INDI
 1 NAME Appio Conti
 1 SEX M
 1 RFN geni:6000000086653400994
+1 SOUR Geni profile geni:6000000052215030827
 0 @I6000000015518509642@ INDI
 1 NAME Bertoldo, duca di Latera e Farnese
 1 SEX M
 1 RFN geni:6000000015518509642
+1 SOUR Geni profile geni:6000000052215030827
+1 NOTE card dates: born 1516-uu-uu, died 1560-08-20
 0 @I6000000015518620130@ INDI
 1 NAME Giulia Orsini
 1 SEX F
 1 RFN geni:6000000015518620130
+1 SOUR Geni profile geni:6000000052215030827
+1 NOTE card dates: born 1527-uu-uu, died 1557-uu-uu
 0 @I6000000015518659247@ INDI
 1 NAME Ersilia Farnese
 1 SEX F
 1 RFN geni:6000000015518659247
+1 SOUR Geni profile geni:6000000052215030827
+1 NOTE stepmother of geni:6000000052215030827, as the page says
+1 NOTE card dates: born 1490-uu-uu, died 1509-uu-uu
 0 @F9990182002200014692@ FAM
 1 HUSB @I6000000015518684068@
 1 WIFE @I6000000015518649296@
 1 CHIL @I6000000052215030827@
 1 CHIL @I6000000015518509642@
 1 CHIL @I6000000015518620130@
+0 @F9990240894137850671@ FAM
+1 HUSB @I6000000015518684068@
+1 WIFE @I6000000015518659247@
 0 @F9990271758211086965@ FAM
 1 WIFE @I6000000052215030827@
 1 CHIL @I6000000052215334833@
@@ -57,7 +79,5 @@
 0 @F9990044507392491204@ FAM
 1 HUSB @I6000000052215047888@
 1 WIFE @I6000000052215030827@
-0 @F9990240894137850671@ FAM
-1 HUSB @I6000000015518684068@
-1 WIFE @I6000000015518659247@
+1 MARR
 0 TRLR

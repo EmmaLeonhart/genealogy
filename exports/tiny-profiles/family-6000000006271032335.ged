@@ -1,47 +1,64 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000006271032335
 0 @I6000000006271032335@ INDI
 1 NAME Juan Orrego Salas
 1 SEX M
 1 RFN geni:6000000006271032335
+1 SOUR Geni profile geni:6000000006271032335
 0 @I6000000000111181854@ INDI
 1 NAME Fernando Orrego Puelma
 1 SEX M
 1 RFN geni:6000000000111181854
+1 SOUR Geni profile geni:6000000006271032335
+1 NOTE card dates: born 1895-01-15, died 1975-uu-uu
 0 @I6000000000639824677@ INDI
 1 NAME Filomena Salas González
 1 SEX F
 1 RFN geni:6000000000639824677
+1 SOUR Geni profile geni:6000000006271032335
+1 NOTE card dates: born 1898-uu-uu, died ?
 0 @I6000000000389147640@ INDI
 1 NAME <private> Benavente Puga
 1 RFN geni:6000000000389147640
+1 SOUR Geni profile geni:6000000006271032335
+1 NOTE card dates: born 1921-12-17, died 2025-09-29
 0 @I6000000056529561291@ INDI
 1 NAME Cristián Orrego Benavente
 1 SEX M
 1 RFN geni:6000000056529561291
+1 SOUR Geni profile geni:6000000006271032335
+1 NOTE card dates: born 1944-01-31, died 2018-12-12
 0 @I6000000103851382184@ INDI
 1 NAME <private> (Orrego Benavente)
 1 RFN geni:6000000103851382184
+1 SOUR Geni profile geni:6000000006271032335
 0 @I6000000130190829984@ INDI
 1 NAME <private> Orrego Benavente
 1 RFN geni:6000000130190829984
+1 SOUR Geni profile geni:6000000006271032335
 0 @I6000000130191168953@ INDI
 1 NAME <private> Orrego Benavente
 1 RFN geni:6000000130191168953
+1 SOUR Geni profile geni:6000000006271032335
 0 @I6000000103852130080@ INDI
 1 NAME <private> Orrego Benavente
 1 RFN geni:6000000103852130080
+1 SOUR Geni profile geni:6000000006271032335
 0 @I6000000056524749024@ INDI
 1 NAME Teresa Orrego Salas
 1 SEX F
 1 RFN geni:6000000056524749024
+1 SOUR Geni profile geni:6000000006271032335
+1 NOTE card dates: born 1921-03-06, died 2017-03-21
 0 @I6000000056530229925@ INDI
 1 NAME Fernando Orrego Salas
 1 SEX M
 1 RFN geni:6000000056530229925
+1 SOUR Geni profile geni:6000000006271032335
+1 NOTE card dates: born 1923-02-13, died 1961-02-uu
 0 @F9990280444364650705@ FAM
 1 HUSB @I6000000000111181854@
 1 WIFE @I6000000000639824677@
@@ -52,10 +69,11 @@
 1 HUSB @I6000000006271032335@
 1 CHIL @I6000000056529561291@
 1 CHIL @I6000000103851382184@
-1 CHIL @I6000000103852130080@
 1 CHIL @I6000000130190829984@
 1 CHIL @I6000000130191168953@
+1 CHIL @I6000000103852130080@
 0 @F9990186273016234554@ FAM
 1 HUSB @I6000000006271032335@
 1 WIFE @I6000000000389147640@
+1 MARR
 0 TRLR

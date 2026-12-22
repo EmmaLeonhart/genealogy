@@ -1,69 +1,94 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000100082504307
 0 @I6000000100082504307@ INDI
 1 NAME contessa Gualdrada Guidi
 1 SEX F
 1 RFN geni:6000000100082504307
+1 SOUR Geni profile geni:6000000100082504307
 0 @I6000000089141178845@ INDI
 1 NAME Guido Guerra III, conte palatino di Toscana
 1 SEX M
 1 RFN geni:6000000089141178845
+1 SOUR Geni profile geni:6000000100082504307
+1 NOTE card dates: born 1139-uu-uu, died 1210-09-20
 0 @I6000000089140608005@ INDI
 1 NAME Gualdrada Guidi
 1 SEX F
 1 RFN geni:6000000089140608005
+1 SOUR Geni profile geni:6000000100082504307
+1 NOTE card dates: born 1160-uu-uu, died 1226-uu-uu
 0 @I6000000122451193867@ INDI
 1 NAME Alberto V Alberti, conte di Mangona
 1 SEX M
 1 RFN geni:6000000122451193867
+1 SOUR Geni profile geni:6000000100082504307
+1 NOTE card dates: born 1203-uu-uu, died 1250-01-uu
 0 @I6000000122450336924@ INDI
 1 NAME Alessandro Alberti, conte di Mangona
 1 SEX M
 1 RFN geni:6000000122450336924
+1 SOUR Geni profile geni:6000000100082504307
+1 NOTE card dates: born ?, died 1286-uu-uu
 0 @I6000000122495153923@ INDI
 1 NAME Napoleone Alberti, conte di Cerbaia
 1 SEX M
 1 RFN geni:6000000122495153923
+1 SOUR Geni profile geni:6000000100082504307
+1 NOTE card dates: born ?, died 1286-uu-uu
 0 @I6000000212031442857@ INDI
 1 NAME Guglielmo Alberti
 1 SEX M
 1 RFN geni:6000000212031442857
+1 SOUR Geni profile geni:6000000100082504307
 0 @I6000000089141965041@ INDI
 1 NAME Guido VIII Guerra IV Guidi, "il Vecchio" conte di Bagno, Poppi e Battifolle
 1 SEX M
 1 RFN geni:6000000089141965041
+1 SOUR Geni profile geni:6000000100082504307
+1 NOTE card dates: born 1180-uu-uu, died 1239-uu-uu
 0 @I6000000089142889848@ INDI
 1 NAME Aghinolfo Guidi, conte di Romena
 1 SEX M
 1 RFN geni:6000000089142889848
+1 SOUR Geni profile geni:6000000100082504307
+1 NOTE card dates: born 1182-uu-uu, died 1247-uu-uu
 0 @I6000000090607034113@ INDI
 1 NAME Marcovaldo Guidi, conte di Dovadola
 1 SEX M
 1 RFN geni:6000000090607034113
+1 SOUR Geni profile geni:6000000100082504307
+1 NOTE card dates: born 1185-uu-uu, died 1229-uu-uu
 0 @I6000000090608713857@ INDI
 1 NAME Ruggero Guidi
 1 SEX M
 1 RFN geni:6000000090608713857
+1 SOUR Geni profile geni:6000000100082504307
+1 NOTE card dates: born ?, died 1225-uu-uu
 0 @I6000000021796758029@ INDI
 1 NAME Teudegrimo V Guidi, count of Modigliana & Porciano
 1 SEX M
 1 RFN geni:6000000021796758029
+1 SOUR Geni profile geni:6000000100082504307
+1 NOTE card dates: born ?, died 1270-uu-uu
 0 @I6000000002188017652@ INDI
 1 NAME Agnes Guidi, of Montferrat
 1 SEX F
 1 RFN geni:6000000002188017652
+1 SOUR Geni profile geni:6000000100082504307
+1 NOTE father's ex-wife of geni:6000000100082504307, as the page says
+1 NOTE card dates: born 1155-uu-uu, died 1176-uu-uu
 0 @F9990032693180884916@ FAM
 1 HUSB @I6000000089141178845@
 1 WIFE @I6000000089140608005@
 1 CHIL @I6000000100082504307@
-1 CHIL @I6000000021796758029@
 1 CHIL @I6000000089141965041@
 1 CHIL @I6000000089142889848@
 1 CHIL @I6000000090607034113@
 1 CHIL @I6000000090608713857@
+1 CHIL @I6000000021796758029@
 0 @F9990027080007693320@ FAM
 1 WIFE @I6000000100082504307@
 1 CHIL @I6000000122450336924@
@@ -72,4 +97,5 @@
 0 @F9990126965405938860@ FAM
 1 HUSB @I6000000122451193867@
 1 WIFE @I6000000100082504307@
+1 MARR
 0 TRLR

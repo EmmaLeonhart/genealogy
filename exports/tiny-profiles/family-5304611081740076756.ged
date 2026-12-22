@@ -1,86 +1,111 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:5304611081740076756
 0 @I5304611081740076756@ INDI
 1 NAME Eric V Klipping, King of Denmark
 1 SEX M
 1 RFN geni:5304611081740076756
+1 SOUR Geni profile geni:5304611081740076756
 0 @I6000000007006053264@ INDI
 1 NAME Christopher I, King of Denmark
 1 SEX M
 1 RFN geni:6000000007006053264
+1 SOUR Geni profile geni:5304611081740076756
+1 NOTE card dates: born 1219-uu-uu, died 1259-05-29
 0 @I6000000003343488225@ INDI
 1 NAME Margarethe Sambiria av Pommern, Herzogin von Pommerellen-Ljubesow, Dronning af Danmark
 1 SEX F
 1 RFN geni:6000000003343488225
+1 SOUR Geni profile geni:5304611081740076756
+1 NOTE card dates: born 1230-uu-uu, died 1282-12-uu
 0 @I4103327@ INDI
 1 NAME Queen Agnes of Denmark
 1 SEX F
 1 RFN geni:4103327
+1 SOUR Geni profile geni:5304611081740076756
+1 NOTE card dates: born 1257-uu-uu, died 1304-09-29
 0 @I6000000003166139147@ INDI
 1 NAME Richeza of Denmark
 1 SEX F
 1 RFN geni:6000000003166139147
+1 SOUR Geni profile geni:5304611081740076756
+1 NOTE card dates: born 1272-uu-uu, died 1308-10-27
 0 @I5304606047970088500@ INDI
 1 NAME Christopher II, King of Denmark
 1 SEX M
 1 RFN geni:5304606047970088500
+1 SOUR Geni profile geni:5304611081740076756
+1 NOTE card dates: born 1276-09-29, died 1332-08-02
 0 @I4284989@ INDI
 1 NAME Queen Margrete Eriksdotter Klipping, of Sweden
 1 SEX F
 1 RFN geni:4284989
+1 SOUR Geni profile geni:5304611081740076756
+1 NOTE card dates: born 1278-uu-uu, died 1341-10-03
 0 @I6000000002512346294@ INDI
 1 NAME Katharine Eriksdatter
 1 SEX F
 1 RFN geni:6000000002512346294
+1 SOUR Geni profile geni:5304611081740076756
+1 NOTE card dates: born 1281-uu-uu, died 1283-uu-uu
 0 @I6000000010855695792@ INDI
 1 NAME Valdemar Eriksen of Danmark
 1 SEX M
 1 RFN geni:6000000010855695792
+1 SOUR Geni profile geni:5304611081740076756
+1 NOTE card dates: born ?, died 1304-uu-uu
 0 @I6000000011867535288@ INDI
 1 NAME Elisabeth Eriksdatter av Danmark
 1 SEX F
 1 RFN geni:6000000011867535288
+1 SOUR Geni profile geni:5304611081740076756
 0 @I6000000220952145855@ INDI
 1 NAME Margrethe Eriksdatter van Denemarken
 1 SEX F
 1 RFN geni:6000000220952145855
+1 SOUR Geni profile geni:5304611081740076756
 0 @I6000000220952338836@ INDI
 1 NAME Catharina Jelling Prinses van Denemarken
 1 SEX F
 1 RFN geni:6000000220952338836
+1 SOUR Geni profile geni:5304611081740076756
 0 @I6000000003827464418@ INDI
 1 NAME Mechtilde Christofferdatter av Danmark
 1 SEX F
 1 RFN geni:6000000003827464418
+1 SOUR Geni profile geni:5304611081740076756
+1 NOTE card dates: born 1252-uu-uu, died 1311-uu-uu
 0 @I6000000008085287568@ INDI
 1 NAME Niels Christoffersen +
 1 SEX M
 1 RFN geni:6000000008085287568
+1 SOUR Geni profile geni:5304611081740076756
 0 @I6000000008327173875@ INDI
 1 NAME Margrethe Christoffersdotter af Danmark
 1 SEX F
 1 RFN geni:6000000008327173875
+1 SOUR Geni profile geni:5304611081740076756
 0 @I6000000008085287532@ INDI
 1 NAME Ingeborg Christoffersdatter
 1 SEX F
 1 RFN geni:6000000008085287532
+1 SOUR Geni profile geni:5304611081740076756
 0 @F9990083797328891714@ FAM
 1 HUSB @I6000000007006053264@
 1 WIFE @I6000000003343488225@
 1 CHIL @I5304611081740076756@
 1 CHIL @I6000000003827464418@
-1 CHIL @I6000000008085287532@
 1 CHIL @I6000000008085287568@
 1 CHIL @I6000000008327173875@
+1 CHIL @I6000000008085287532@
 0 @F9990090218602996226@ FAM
 1 HUSB @I5304611081740076756@
-1 CHIL @I4284989@
-1 CHIL @I5304606047970088500@
-1 CHIL @I6000000002512346294@
 1 CHIL @I6000000003166139147@
+1 CHIL @I5304606047970088500@
+1 CHIL @I4284989@
+1 CHIL @I6000000002512346294@
 1 CHIL @I6000000010855695792@
 1 CHIL @I6000000011867535288@
 1 CHIL @I6000000220952145855@
@@ -88,4 +113,5 @@
 0 @F9990160925018350060@ FAM
 1 HUSB @I5304611081740076756@
 1 WIFE @I4103327@
+1 MARR
 0 TRLR

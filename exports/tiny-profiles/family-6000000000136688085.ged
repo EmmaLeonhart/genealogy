@@ -1,40 +1,55 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000000136688085
 0 @I6000000000136688085@ INDI
 1 NAME Orm Bergulfsen Årstad
 1 SEX M
 1 RFN geni:6000000000136688085
+1 SOUR Geni profile geni:6000000000136688085
 0 @I6000000003086967414@ INDI
 1 NAME Bergulf Ormson Årstad
 1 SEX M
 1 RFN geni:6000000003086967414
+1 SOUR Geni profile geni:6000000000136688085
+1 NOTE card dates: born 1390-uu-uu, died 1438-uu-uu
 0 @I6000000014265035290@ INDI
 1 NAME Ingeborg Sveinsdatter Årstad
 1 SEX F
 1 RFN geni:6000000014265035290
+1 SOUR Geni profile geni:6000000000136688085
+1 NOTE card dates: born 1390-uu-uu, died 1460-uu-uu
 0 @I6000000005609443742@ INDI
 1 NAME Karen Knutsdatter Årstad
 1 SEX F
 1 RFN geni:6000000005609443742
+1 SOUR Geni profile geni:6000000000136688085
+1 NOTE card dates: born 1470-uu-uu, died ?
 0 @I6000000012420643564@ INDI
 1 NAME Sokneprest Knut Ormsen Årstad
 1 SEX M
 1 RFN geni:6000000012420643564
+1 SOUR Geni profile geni:6000000000136688085
+1 NOTE card dates: born 1500-uu-uu, died 1585-uu-uu
 0 @I6000000000136616524@ INDI
 1 NAME Ingeleiv Ormsdatter Årstad
 1 SEX F
 1 RFN geni:6000000000136616524
+1 SOUR Geni profile geni:6000000000136688085
+1 NOTE card dates: born 1500-uu-uu, died 1585-uu-uu
 0 @I6000000000172045679@ INDI
 1 NAME Omund Bergulfsen Årstad
 1 SEX M
 1 RFN geni:6000000000172045679
+1 SOUR Geni profile geni:6000000000136688085
+1 NOTE card dates: born 1440-uu-uu, died ?
 0 @I6000000007255394375@ INDI
 1 NAME Torger Bergulfsen Årstad
 1 SEX M
 1 RFN geni:6000000007255394375
+1 SOUR Geni profile geni:6000000000136688085
+1 NOTE card dates: born 1460-uu-uu, died 1521-uu-uu
 0 @F9990152820465075844@ FAM
 1 HUSB @I6000000003086967414@
 1 WIFE @I6000000014265035290@
@@ -43,9 +58,10 @@
 1 CHIL @I6000000007255394375@
 0 @F9990070911745408626@ FAM
 1 HUSB @I6000000000136688085@
-1 CHIL @I6000000000136616524@
 1 CHIL @I6000000012420643564@
+1 CHIL @I6000000000136616524@
 0 @F9990101946738152842@ FAM
 1 HUSB @I6000000000136688085@
 1 WIFE @I6000000005609443742@
+1 MARR
 0 TRLR

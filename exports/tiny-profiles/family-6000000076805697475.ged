@@ -1,64 +1,91 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000076805697475
 0 @I6000000076805697475@ INDI
 1 NAME James Rhind of Carse
 1 SEX M
 1 RFN geni:6000000076805697475
+1 SOUR Geni profile geni:6000000076805697475
 0 @I6000000076805721526@ INDI
 1 NAME James Rynd, the Younger
 1 SEX M
 1 RFN geni:6000000076805721526
+1 SOUR Geni profile geni:6000000076805697475
+1 NOTE card dates: born 1465-uu-uu, died ?
 0 @I6000000004078906672@ INDI
 1 NAME Margaret Lyon
 1 SEX F
 1 RFN geni:6000000004078906672
+1 SOUR Geni profile geni:6000000076805697475
+1 NOTE card dates: born 1451-uu-uu, died 1536-uu-uu
 0 @I6000000076807199992@ INDI
 1 NAME Alexander Archibald Rhind of Carse
 1 SEX M
 1 RFN geni:6000000076807199992
+1 SOUR Geni profile geni:6000000076805697475
+1 NOTE card dates: born 1508-uu-uu, died 1573-uu-uu
 0 @I6000000026867172821@ INDI
 1 NAME Elizabeth Guthrie
 1 SEX F
 1 RFN geni:6000000026867172821
+1 SOUR Geni profile geni:6000000076805697475
+1 NOTE half sister of geni:6000000076805697475, as the page says
 0 @I6000000026872683218@ INDI
 1 NAME David Guthrie
 1 SEX M
 1 RFN geni:6000000026872683218
+1 SOUR Geni profile geni:6000000076805697475
+1 NOTE half brother of geni:6000000076805697475, as the page says
+1 NOTE card dates: born ?, died 1513-09-09
 0 @I6000000026269888860@ INDI
 1 NAME Alexander Guthrie, 4th of Kincaldrum
 1 SEX M
 1 RFN geni:6000000026269888860
+1 SOUR Geni profile geni:6000000076805697475
+1 NOTE half brother of geni:6000000076805697475, as the page says
+1 NOTE card dates: born ?, died 1513-09-09
 0 @I6000000026269886880@ INDI
 1 NAME George Guthrie of Kincreich
 1 SEX M
 1 RFN geni:6000000026269886880
+1 SOUR Geni profile geni:6000000076805697475
+1 NOTE half brother of geni:6000000076805697475, as the page says
 0 @I6000000026269515672@ INDI
 1 NAME William Guthrie
 1 SEX M
 1 RFN geni:6000000026269515672
+1 SOUR Geni profile geni:6000000076805697475
+1 NOTE half brother of geni:6000000076805697475, as the page says
 0 @I6000000026270429865@ INDI
 1 NAME RIchard Guthrie
 1 SEX M
 1 RFN geni:6000000026270429865
+1 SOUR Geni profile geni:6000000076805697475
+1 NOTE half brother of geni:6000000076805697475, as the page says
 0 @I6000000004078804897@ INDI
 1 NAME John Guthrie, 1st of Hiltoun
 1 SEX M
 1 RFN geni:6000000004078804897
+1 SOUR Geni profile geni:6000000076805697475
+1 NOTE half brother of geni:6000000076805697475, as the page says
+1 NOTE card dates: born ?, died 1507-uu-uu
 0 @I6000000004079131230@ INDI
 1 NAME Sir Alexander Guthrie, 2nd of Guthrie and 3rd of Kincaldrum
 1 SEX M
 1 RFN geni:6000000004079131230
+1 SOUR Geni profile geni:6000000076805697475
+1 NOTE stepfather of geni:6000000076805697475, as the page says
+1 NOTE card dates: born 1457-uu-uu, died 1513-09-09
 0 @F9990199441537599352@ FAM
 1 HUSB @I6000000076805721526@
 1 WIFE @I6000000004078906672@
 1 CHIL @I6000000076805697475@
-0 @F9990270623214669089@ FAM
-1 HUSB @I6000000076805697475@
-1 CHIL @I6000000076807199992@
 0 @F9990043966174993613@ FAM
 1 HUSB @I6000000004079131230@
 1 WIFE @I6000000004078906672@
+0 @F9990270623214669089@ FAM
+1 HUSB @I6000000076805697475@
+1 CHIL @I6000000076807199992@
 0 TRLR

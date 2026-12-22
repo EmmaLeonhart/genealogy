@@ -1,48 +1,72 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000177921458863
 0 @I6000000177921458863@ INDI
 1 NAME Johanna Matilda Carlsdotter
 1 SEX F
 1 RFN geni:6000000177921458863
+1 SOUR Geni profile geni:6000000177921458863
 0 @I6000000177921459028@ INDI
 1 NAME Carl, Johan Ersson
 1 SEX M
 1 RFN geni:6000000177921459028
+1 SOUR Geni profile geni:6000000177921458863
+1 NOTE card dates: born 1833-02-21, died ?
 0 @I6000000177921459033@ INDI
 1 NAME Christina, Sofia Carlsdotter
 1 SEX F
 1 RFN geni:6000000177921459033
+1 SOUR Geni profile geni:6000000177921458863
+1 NOTE card dates: born 1837-08-10, died 1866-04-02
 0 @I6000000021652410546@ INDI
 1 NAME Johan Fredrik Wedberg
 1 SEX M
 1 RFN geni:6000000021652410546
+1 SOUR Geni profile geni:6000000177921458863
+1 NOTE card dates: born 1855-09-07, died 1934-03-04
 0 @I6000000177921458833@ INDI
 1 NAME Beda Elvira Wedberg
 1 SEX F
 1 RFN geni:6000000177921458833
+1 SOUR Geni profile geni:6000000177921458863
+1 NOTE card dates: born 1906-03-09, died 1979-10-02
 0 @I6000000021653156982@ INDI
 1 NAME Hedvig Fredrika Wedberg
 1 SEX F
 1 RFN geni:6000000021653156982
+1 SOUR Geni profile geni:6000000177921458863
+1 NOTE stepdaughter of geni:6000000177921458863, as the page says
+1 NOTE card dates: born 1876-12-08, died ?
 0 @I6000000021652413708@ INDI
 1 NAME Selma Charlotta Wedberg
 1 SEX F
 1 RFN geni:6000000021652413708
+1 SOUR Geni profile geni:6000000177921458863
+1 NOTE stepdaughter of geni:6000000177921458863, as the page says
+1 NOTE card dates: born 1879-07-17, died ?
 0 @I6000000021652495549@ INDI
 1 NAME Carl August Wedberg
 1 SEX M
 1 RFN geni:6000000021652495549
+1 SOUR Geni profile geni:6000000177921458863
+1 NOTE stepson of geni:6000000177921458863, as the page says
+1 NOTE card dates: born 1880-12-03, died ?
 0 @I6000000021651310257@ INDI
 1 NAME Gerda Matilda Wedberg
 1 SEX F
 1 RFN geni:6000000021651310257
+1 SOUR Geni profile geni:6000000177921458863
+1 NOTE stepdaughter of geni:6000000177921458863, as the page says
+1 NOTE card dates: born 1883-06-03, died ?
 0 @I6000000021652749382@ INDI
 1 NAME Hilda Maria Wedberg
 1 SEX F
 1 RFN geni:6000000021652749382
+1 SOUR Geni profile geni:6000000177921458863
+1 NOTE stepdaughter of geni:6000000177921458863, as the page says
+1 NOTE card dates: born 1888-11-26, died ?
 0 @F9990095153822846467@ FAM
 1 HUSB @I6000000177921459028@
 1 WIFE @I6000000177921459033@
@@ -53,4 +77,5 @@
 0 @F9990017430763599665@ FAM
 1 HUSB @I6000000021652410546@
 1 WIFE @I6000000177921458863@
+1 MARR
 0 TRLR

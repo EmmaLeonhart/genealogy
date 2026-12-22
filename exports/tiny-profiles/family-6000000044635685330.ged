@@ -1,42 +1,60 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000044635685330
 0 @I6000000044635685330@ INDI
 1 NAME Francis Barton Gummere
 1 SEX M
 1 RFN geni:6000000044635685330
+1 SOUR Geni profile geni:6000000044635685330
 0 @I6000000044636628946@ INDI
 1 NAME Samuel J. Gummere
 1 SEX M
 1 RFN geni:6000000044636628946
+1 SOUR Geni profile geni:6000000044635685330
+1 NOTE card dates: born 1811-04-28, died 1874-10-23
 0 @I6000000044636433042@ INDI
 1 NAME Elizabeth Hooten Gummere
 1 SEX F
 1 RFN geni:6000000044636433042
+1 SOUR Geni profile geni:6000000044635685330
 0 @I6000000044634680857@ INDI
 1 NAME Amelia Smith Gummere
 1 SEX F
 1 RFN geni:6000000044634680857
+1 SOUR Geni profile geni:6000000044635685330
+1 NOTE card dates: born 1859-07-17, died 1937-uu-uu
 0 @I6000000044637461821@ INDI
 1 NAME Caroline E. Gummere
+1 SEX F
 1 RFN geni:6000000044637461821
+1 SOUR Geni profile geni:6000000044635685330
+1 NOTE half sister of geni:6000000044635685330, as the page says
+1 NOTE card dates: born 1836-01-24, died ?
 0 @I6000000044637463833@ INDI
 1 NAME John Gummere
+1 SEX M
 1 RFN geni:6000000044637463833
+1 SOUR Geni profile geni:6000000044635685330
+1 NOTE half brother of geni:6000000044635685330, as the page says
+1 NOTE card dates: born 1838-07-23, died ?
 0 @I6000000044637157030@ INDI
 1 NAME Abigail Gummere
 1 SEX F
 1 RFN geni:6000000044637157030
+1 SOUR Geni profile geni:6000000044635685330
+1 NOTE stepmother of geni:6000000044635685330, as the page says
+1 NOTE card dates: born 1816-03-25, died 1840-09-29
 0 @F9990101665845388978@ FAM
 1 HUSB @I6000000044636628946@
 1 WIFE @I6000000044636433042@
 1 CHIL @I6000000044635685330@
-0 @F9990115009409780244@ FAM
-1 HUSB @I6000000044635685330@
-1 WIFE @I6000000044634680857@
 0 @F9990148799851645832@ FAM
 1 HUSB @I6000000044636628946@
 1 WIFE @I6000000044637157030@
+0 @F9990115009409780244@ FAM
+1 HUSB @I6000000044635685330@
+1 WIFE @I6000000044634680857@
+1 MARR
 0 TRLR

@@ -1,61 +1,92 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000000127612134
 0 @I6000000000127612134@ INDI
 1 NAME Arne Wilhelm Rancken
 1 SEX M
 1 RFN geni:6000000000127612134
+1 SOUR Geni profile geni:6000000000127612134
 0 @I6000000000127612116@ INDI
 1 NAME Wilhelm Rancken
 1 SEX M
 1 RFN geni:6000000000127612116
+1 SOUR Geni profile geni:6000000000127612134
+1 NOTE card dates: born 1839-02-06, died 1915-02-03
 0 @I6000000000127405919@ INDI
 1 NAME Gerda Brakel
 1 SEX F
 1 RFN geni:6000000000127405919
+1 SOUR Geni profile geni:6000000000127612134
+1 NOTE card dates: born 1855-02-19, died 1942-07-26
 0 @I6000000000127516362@ INDI
 1 NAME Anna Rancken (Broström)
 1 SEX F
 1 RFN geni:6000000000127516362
+1 SOUR Geni profile geni:6000000000127612134
+1 NOTE card dates: born 1885-12-14, died 1975-02-21
 0 @I6000000019594325656@ INDI
 1 NAME Birgit (Birgitta) Elisabeth Renström
 1 SEX F
 1 RFN geni:6000000019594325656
+1 SOUR Geni profile geni:6000000000127612134
+1 NOTE card dates: born 1913-08-12, died 1996-06-07
 0 @I6000000218869443919@ INDI
 1 NAME Ulla Margareta Suomalainen
 1 SEX F
 1 RFN geni:6000000218869443919
+1 SOUR Geni profile geni:6000000000127612134
+1 NOTE card dates: born 1915-uu-uu, died 2008-uu-uu
 0 @I6000000004794957017@ INDI
 1 NAME Aina Maria Rancken
 1 SEX F
 1 RFN geni:6000000004794957017
+1 SOUR Geni profile geni:6000000000127612134
+1 NOTE card dates: born 1873-06-10, died ?
 0 @I6000000020527998573@ INDI
 1 NAME Charlotta Wilhelmina Harvio
 1 SEX F
 1 RFN geni:6000000020527998573
+1 SOUR Geni profile geni:6000000000127612134
+1 NOTE half sister of geni:6000000000127612134, as the page says
+1 NOTE card dates: born 1876-08-01, died 1931-05-01
 0 @I6000000027665635077@ INDI
 1 NAME Ingrid Sofia Rancken
 1 SEX F
 1 RFN geni:6000000027665635077
+1 SOUR Geni profile geni:6000000000127612134
+1 NOTE half sister of geni:6000000000127612134, as the page says
+1 NOTE card dates: born 1874-02-27, died 1945-02-19
 0 @I6000000028357935915@ INDI
 1 NAME Magnus Fredrik Rancken
 1 SEX M
 1 RFN geni:6000000028357935915
+1 SOUR Geni profile geni:6000000000127612134
+1 NOTE half brother of geni:6000000000127612134, as the page says
+1 NOTE card dates: born 1869-uu-uu, died 1875-uu-uu
 0 @I6000000008417619161@ INDI
 1 NAME Ellen Johanna Öhquist
 1 SEX F
 1 RFN geni:6000000008417619161
+1 SOUR Geni profile geni:6000000000127612134
+1 NOTE half sister of geni:6000000000127612134, as the page says
+1 NOTE card dates: born 1870-12-16, died 1962-03-01
 0 @I5328942263110085536@ INDI
 1 NAME Charlotte Sofia Josefina Ekman
 1 SEX F
 1 RFN geni:5328942263110085536
+1 SOUR Geni profile geni:6000000000127612134
+1 NOTE stepmother of geni:6000000000127612134, as the page says
+1 NOTE card dates: born 1839-10-29, died 1876-08-05
 0 @F9990043766083973549@ FAM
 1 HUSB @I6000000000127612116@
 1 WIFE @I6000000000127405919@
 1 CHIL @I6000000000127612134@
 1 CHIL @I6000000004794957017@
+0 @F9990216198132188984@ FAM
+1 HUSB @I6000000000127612116@
+1 WIFE @I5328942263110085536@
 0 @F9990201742287047688@ FAM
 1 HUSB @I6000000000127612134@
 1 CHIL @I6000000019594325656@
@@ -63,7 +94,5 @@
 0 @F9990176700862678553@ FAM
 1 HUSB @I6000000000127612134@
 1 WIFE @I6000000000127516362@
-0 @F9990216198132188984@ FAM
-1 HUSB @I6000000000127612116@
-1 WIFE @I5328942263110085536@
+1 MARR
 0 TRLR

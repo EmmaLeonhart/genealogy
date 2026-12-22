@@ -1,44 +1,61 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000007150056822
 0 @I6000000007150056822@ INDI
 1 NAME Karl Adam Nils Gabriel Hård af Segerstad
 1 SEX M
 1 RFN geni:6000000007150056822
+1 SOUR Geni profile geni:6000000007150056822
 0 @I6000000007150286666@ INDI
 1 NAME Adam Hård af Segerstad
 1 SEX M
 1 RFN geni:6000000007150286666
+1 SOUR Geni profile geni:6000000007150056822
+1 NOTE card dates: born 1822-09-20, died 1897-05-20
 0 @I6000000003568661683@ INDI
 1 NAME Anna Ottilia Eleonora Gyllenberg
 1 SEX F
 1 RFN geni:6000000003568661683
+1 SOUR Geni profile geni:6000000007150056822
+1 NOTE card dates: born 1846-02-23, died 1939-09-18
 0 @I6000000007149829030@ INDI
 1 NAME Maria Ivarintytär Hård af Segerstad
 1 SEX F
 1 RFN geni:6000000007149829030
+1 SOUR Geni profile geni:6000000007150056822
+1 NOTE card dates: born 1879-06-06, died 1970-uu-uu
 0 @I6000000011613442175@ INDI
 1 NAME Inger Johanna Hård af Segerstad
 1 SEX F
 1 RFN geni:6000000011613442175
+1 SOUR Geni profile geni:6000000007150056822
+1 NOTE card dates: born 1902-06-10, died ?
 0 @I6000000007273899738@ INDI
 1 NAME Jan Adam Hård af Segerstad
 1 SEX M
 1 RFN geni:6000000007273899738
+1 SOUR Geni profile geni:6000000007150056822
+1 NOTE card dates: born 1903-08-03, died ?
 0 @I6000000006059380009@ INDI
 1 NAME Elli-Lita Maria Margareta Lillsunde
 1 SEX F
 1 RFN geni:6000000006059380009
+1 SOUR Geni profile geni:6000000007150056822
+1 NOTE card dates: born 1913-09-04, died 1997-04-16
 0 @I4195891192880058503@ INDI
 1 NAME Sten Harald Bertel Hård af Segerstad
 1 SEX M
 1 RFN geni:4195891192880058503
+1 SOUR Geni profile geni:6000000007150056822
+1 NOTE card dates: born 1884-01-09, died 1957-03-10
 0 @I6000000014764628648@ INDI
 1 NAME Karin Elsa Ottilia Hård af Segerstad
 1 SEX F
 1 RFN geni:6000000014764628648
+1 SOUR Geni profile geni:6000000007150056822
+1 NOTE card dates: born 1889-04-03, died 1928-09-06
 0 @F9990238358281849137@ FAM
 1 HUSB @I6000000007150286666@
 1 WIFE @I6000000003568661683@
@@ -47,10 +64,11 @@
 1 CHIL @I6000000014764628648@
 0 @F9990137030463030496@ FAM
 1 HUSB @I6000000007150056822@
-1 CHIL @I6000000006059380009@
-1 CHIL @I6000000007273899738@
 1 CHIL @I6000000011613442175@
+1 CHIL @I6000000007273899738@
+1 CHIL @I6000000006059380009@
 0 @F9990081137423586773@ FAM
 1 HUSB @I6000000007150056822@
 1 WIFE @I6000000007149829030@
+1 MARR
 0 TRLR

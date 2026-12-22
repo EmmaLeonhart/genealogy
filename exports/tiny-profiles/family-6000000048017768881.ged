@@ -1,27 +1,38 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000048017768881
 0 @I6000000048017768881@ INDI
 1 NAME Tage Gillis Torsten* Carleman
 1 SEX M
 1 RFN geni:6000000048017768881
+1 SOUR Geni profile geni:6000000048017768881
 0 @I6000000048018017172@ INDI
 1 NAME Carl Johan Carleman
 1 SEX M
 1 RFN geni:6000000048018017172
+1 SOUR Geni profile geni:6000000048017768881
+1 NOTE card dates: born 1850-04-03, died 1927-03-09
 0 @I6000000048018399952@ INDI
 1 NAME Alma* Linnéa Carlman
 1 SEX F
 1 RFN geni:6000000048018399952
+1 SOUR Geni profile geni:6000000048017768881
+1 NOTE card dates: born 1856-11-26, died 1939-06-06
 0 @I6000000019291816768@ INDI
 1 NAME Anna Lovisa Carleman
 1 SEX F
 1 RFN geni:6000000019291816768
+1 SOUR Geni profile geni:6000000048017768881
+1 NOTE card dates: born 1885-07-20, died 1954-07-07
 0 @I6000000019292194328@ INDI
 1 NAME Ebba Britt Wilhelmsdotter Berger
+1 SEX F
 1 RFN geni:6000000019292194328
+1 SOUR Geni profile geni:6000000048017768881
+1 NOTE ex-wife's daughter of geni:6000000048017768881, as the page says
+1 NOTE card dates: born 1918-12-21, died 2003-03-17
 0 @F9990069738838157511@ FAM
 1 HUSB @I6000000048018017172@
 1 WIFE @I6000000048018399952@
@@ -29,4 +40,6 @@
 0 @F9990005120859199025@ FAM
 1 HUSB @I6000000048017768881@
 1 WIFE @I6000000019291816768@
+1 MARR
+1 DIV
 0 TRLR

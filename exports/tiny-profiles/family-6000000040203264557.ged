@@ -1,39 +1,51 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000040203264557
 0 @I6000000040203264557@ INDI
 1 NAME Bengt I. Samuelsson
 1 SEX M
 1 RFN geni:6000000040203264557
+1 SOUR Geni profile geni:6000000040203264557
 0 @I6000000040203288460@ INDI
 1 NAME Anders Gottfrid Samuelsson
 1 SEX M
 1 RFN geni:6000000040203288460
+1 SOUR Geni profile geni:6000000040203264557
+1 NOTE card dates: born 1901-05-15, died 1982-04-18
 0 @I6000000040203641869@ INDI
 1 NAME Kristina Alfhild Samuelsson
 1 SEX F
 1 RFN geni:6000000040203641869
+1 SOUR Geni profile geni:6000000040203264557
+1 NOTE card dates: born 1904-06-22, died 1994-07-01
 0 @I6000000146391286838@ INDI
 1 NAME <private> Samuelsson (Bergstein)
 1 RFN geni:6000000146391286838
+1 SOUR Geni profile geni:6000000040203264557
 0 @I6000000019130006993@ INDI
 1 NAME <private> Samuelson
 1 RFN geni:6000000019130006993
+1 SOUR Geni profile geni:6000000040203264557
 0 @I6000000019131051079@ INDI
 1 NAME <private> Samuelson
 1 RFN geni:6000000019131051079
+1 SOUR Geni profile geni:6000000040203264557
 0 @I6000000019130736515@ INDI
 1 NAME <private> Samuelson
 1 RFN geni:6000000019130736515
+1 SOUR Geni profile geni:6000000040203264557
 0 @I6000000146469745185@ INDI
 1 NAME <private> (Samuelsson)
 1 RFN geni:6000000146469745185
+1 SOUR Geni profile geni:6000000040203264557
 0 @I6000000146472367895@ INDI
 1 NAME Sonja Birgit Andersson
 1 SEX F
 1 RFN geni:6000000146472367895
+1 SOUR Geni profile geni:6000000040203264557
+1 NOTE card dates: born 1932-04-14, died 2011-01-30
 0 @F9990111166754569844@ FAM
 1 HUSB @I6000000040203288460@
 1 WIFE @I6000000040203641869@
@@ -43,9 +55,10 @@
 0 @F9990047039476620934@ FAM
 1 HUSB @I6000000040203264557@
 1 CHIL @I6000000019130006993@
-1 CHIL @I6000000019130736515@
 1 CHIL @I6000000019131051079@
+1 CHIL @I6000000019130736515@
 0 @F9990016140227695603@ FAM
 1 HUSB @I6000000040203264557@
 1 WIFE @I6000000146391286838@
+1 MARR
 0 TRLR

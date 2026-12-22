@@ -1,68 +1,91 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:4376103
 0 @I4376103@ INDI
 1 NAME Rasmus Rasmussen Eikeland
 1 SEX M
 1 RFN geni:4376103
+1 SOUR Geni profile geni:4376103
 0 @I6000000003095195002@ INDI
 1 NAME Rasmus Sveinson Eikeland
 1 SEX M
 1 RFN geni:6000000003095195002
+1 SOUR Geni profile geni:4376103
+1 NOTE card dates: born 1721-10-12, died 1800-11-19
 0 @I6000000003095003918@ INDI
 1 NAME Todni Tormodsdatter Oaland
 1 SEX F
 1 RFN geni:6000000003095003918
+1 SOUR Geni profile geni:4376103
+1 NOTE card dates: born 1715-06-25, died 1771-11-30
 0 @I6000000002735003819@ INDI
 1 NAME Gunhild Knutdsdatter Molaug
 1 SEX F
 1 RFN geni:6000000002735003819
+1 SOUR Geni profile geni:4376103
+1 NOTE card dates: born 1756-uu-uu, died 1811-04-11
 0 @I4366030@ INDI
 1 NAME Ragnhild Rasmusdatter Giljabrekken Rage
 1 SEX F
 1 RFN geni:4366030
+1 SOUR Geni profile geni:4376103
+1 NOTE card dates: born 1788-08-03, died 1862-04-26
 0 @I6000000009299169816@ INDI
 1 NAME Knud Rasmusson Rettedal
 1 SEX M
 1 RFN geni:6000000009299169816
+1 SOUR Geni profile geni:4376103
+1 NOTE card dates: born 1793-04-28, died 1864-uu-uu
 0 @I6000000003095080287@ INDI
 1 NAME Rasmus Rasmusson Rage
 1 SEX M
 1 RFN geni:6000000003095080287
+1 SOUR Geni profile geni:4376103
+1 NOTE card dates: born 1790-uu-uu, died 1865-03-19
 0 @I6000000012491543759@ INDI
 1 NAME Joren Rasmusdtr. Mork
 1 SEX F
 1 RFN geni:6000000012491543759
+1 SOUR Geni profile geni:4376103
+1 NOTE card dates: born 1793-uu-uu, died 1878-uu-uu
 0 @I4771125430840074465@ INDI
 1 NAME Sven Rasmusson Egeland
 1 SEX M
 1 RFN geni:4771125430840074465
+1 SOUR Geni profile geni:4376103
+1 NOTE card dates: born 1746-07-24, died 1821-03-04
 0 @I6000000003095195017@ INDI
 1 NAME Gunvor Rasmusdatter Eikeland
 1 SEX F
 1 RFN geni:6000000003095195017
+1 SOUR Geni profile geni:4376103
+1 NOTE card dates: born 1744-uu-uu, died 1825-uu-uu
 0 @I6000000003095195159@ INDI
 1 NAME Ragnhild Eriksdatter Espedal
 1 SEX F
 1 RFN geni:6000000003095195159
+1 SOUR Geni profile geni:4376103
+1 NOTE stepmother of geni:4376103, as the page says
+1 NOTE card dates: born 1731-uu-uu, died 1809-uu-uu
 0 @F9990212340595755656@ FAM
 1 HUSB @I6000000003095195002@
 1 WIFE @I6000000003095003918@
 1 CHIL @I4376103@
 1 CHIL @I4771125430840074465@
 1 CHIL @I6000000003095195017@
+0 @F9990040432501419131@ FAM
+1 HUSB @I6000000003095195002@
+1 WIFE @I6000000003095195159@
 0 @F9990257125707072028@ FAM
 1 HUSB @I4376103@
 1 CHIL @I4366030@
-1 CHIL @I6000000003095080287@
 1 CHIL @I6000000009299169816@
+1 CHIL @I6000000003095080287@
 1 CHIL @I6000000012491543759@
 0 @F9990002018638370850@ FAM
 1 HUSB @I4376103@
 1 WIFE @I6000000002735003819@
-0 @F9990040432501419131@ FAM
-1 HUSB @I6000000003095195002@
-1 WIFE @I6000000003095195159@
+1 MARR
 0 TRLR

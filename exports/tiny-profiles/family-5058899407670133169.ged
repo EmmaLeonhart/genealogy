@@ -1,31 +1,41 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:5058899407670133169
 0 @I5058899407670133169@ INDI
 1 NAME Axel Nicolai Herlofson
 1 SEX M
 1 RFN geni:5058899407670133169
+1 SOUR Geni profile geni:5058899407670133169
 0 @I6000000004292344380@ INDI
 1 NAME Axel Herlofson
 1 SEX M
 1 RFN geni:6000000004292344380
+1 SOUR Geni profile geni:5058899407670133169
+1 NOTE card dates: born 1874-02-21, died 1957-06-04
 0 @I5058893593570126397@ INDI
 1 NAME Ruth Esther Herlofson
 1 SEX F
 1 RFN geni:5058893593570126397
+1 SOUR Geni profile geni:5058899407670133169
+1 NOTE card dates: born 1883-uu-uu, died 1981-02-17
 0 @I6000000004292281445@ INDI
 1 NAME Olga Israela Barbro Herlofson
 1 SEX F
 1 RFN geni:6000000004292281445
+1 SOUR Geni profile geni:5058899407670133169
+1 NOTE card dates: born 1913-03-10, died 1990-02-uu
 0 @I5364184417950089128@ INDI
 1 NAME <private> Herlofson
 1 RFN geni:5364184417950089128
+1 SOUR Geni profile geni:5058899407670133169
 0 @I5058907641490079050@ INDI
 1 NAME Eva Augusta Knudsen
 1 SEX F
 1 RFN geni:5058907641490079050
+1 SOUR Geni profile geni:5058899407670133169
+1 NOTE card dates: born 1919-11-27, died 1988-04-06
 0 @F9990232467884226320@ FAM
 1 HUSB @I6000000004292344380@
 1 WIFE @I5058893593570126397@
@@ -37,4 +47,5 @@
 0 @F9990163209269230671@ FAM
 1 HUSB @I5058899407670133169@
 1 WIFE @I6000000004292281445@
+1 MARR
 0 TRLR

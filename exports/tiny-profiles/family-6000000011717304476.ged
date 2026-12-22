@@ -1,32 +1,41 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000011717304476
 0 @I6000000011717304476@ INDI
 1 NAME Professor Abraham Thorberg
 1 SEX M
 1 RFN geni:6000000011717304476
+1 SOUR Geni profile geni:6000000011717304476
 0 @I6000000010521711866@ INDI
 1 NAME Länsman Anders Thorberg
 1 SEX M
 1 RFN geni:6000000010521711866
+1 SOUR Geni profile geni:6000000011717304476
+1 NOTE card dates: born 1715-10-30, died 1785-uu-uu
 0 @I6000000011717182630@ INDI
 1 NAME Anna Maria Berglin
 1 SEX F
 1 RFN geni:6000000011717182630
+1 SOUR Geni profile geni:6000000011717304476
+1 NOTE card dates: born 1721-uu-uu, died 1779-02-25
 0 @I6000000011717187821@ INDI
 1 NAME Sara Thorberg
 1 SEX F
 1 RFN geni:6000000011717187821
+1 SOUR Geni profile geni:6000000011717304476
+1 NOTE card dates: born 1755-01-08, died 1790-uu-uu
 0 @I6000000011716660886@ INDI
 1 NAME Prosten Isaac Thorberg
 1 SEX M
 1 RFN geni:6000000011716660886
+1 SOUR Geni profile geni:6000000011717304476
+1 NOTE card dates: born 1760-10-13, died 1830-10-06
 0 @F9990169362663960931@ FAM
 1 HUSB @I6000000010521711866@
 1 WIFE @I6000000011717182630@
 1 CHIL @I6000000011717304476@
-1 CHIL @I6000000011716660886@
 1 CHIL @I6000000011717187821@
+1 CHIL @I6000000011716660886@
 0 TRLR

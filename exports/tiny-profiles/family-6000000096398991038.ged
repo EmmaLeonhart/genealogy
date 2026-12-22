@@ -1,52 +1,69 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000096398991038
 0 @I6000000096398991038@ INDI
 1 NAME Elfi Flåto
 1 SEX F
 1 RFN geni:6000000096398991038
+1 SOUR Geni profile geni:6000000096398991038
 0 @I6000000070396611338@ INDI
 1 NAME Prest Sigurd Engebret Engebret Erichsen
 1 SEX M
 1 RFN geni:6000000070396611338
+1 SOUR Geni profile geni:6000000096398991038
+1 NOTE card dates: born 1869-03-14, died 1920-uu-uu
 0 @I6000000096396196866@ INDI
 1 NAME Anna Christine Emilsdatter Erichsen
 1 SEX F
 1 RFN geni:6000000096396196866
+1 SOUR Geni profile geni:6000000096398991038
+1 NOTE card dates: born 1878-12-09, died 1930-uu-uu
 0 @I6000000096399963028@ INDI
 1 NAME Sigvald Johan Flåto
 1 SEX M
 1 RFN geni:6000000096399963028
+1 SOUR Geni profile geni:6000000096398991038
+1 NOTE card dates: born 1897-01-02, died 1974-01-16
 0 @I6000000201974102844@ INDI
 1 NAME <private> Flåto
 1 RFN geni:6000000201974102844
+1 SOUR Geni profile geni:6000000096398991038
 0 @I6000000201974227825@ INDI
 1 NAME Kristin Elfi Flåto
 1 SEX F
 1 RFN geni:6000000201974227825
+1 SOUR Geni profile geni:6000000096398991038
 0 @I6000000096400297823@ INDI
 1 NAME Cato Emil Erichsen
 1 SEX M
 1 RFN geni:6000000096400297823
+1 SOUR Geni profile geni:6000000096398991038
+1 NOTE card dates: born 1903-03-27, died 1990-08-15
 0 @I6000000096393672266@ INDI
 1 NAME Erling Erichsen
 1 SEX M
 1 RFN geni:6000000096393672266
+1 SOUR Geni profile geni:6000000096398991038
+1 NOTE card dates: born 1904-11-23, died 1938-11-06
 0 @I6000000096407614895@ INDI
 1 NAME Anna Camilla Feydt
 1 SEX F
 1 RFN geni:6000000096407614895
+1 SOUR Geni profile geni:6000000096398991038
+1 NOTE card dates: born 1912-06-13, died 2007-01-09
 0 @I6000000193025837343@ INDI
 1 NAME <private> (Erichsen)
 1 RFN geni:6000000193025837343
+1 SOUR Geni profile geni:6000000096398991038
+1 NOTE card dates: born 1901-07-20, died ?
 0 @F9990212363535671269@ FAM
 1 HUSB @I6000000070396611338@
 1 WIFE @I6000000096396196866@
 1 CHIL @I6000000096398991038@
-1 CHIL @I6000000096393672266@
 1 CHIL @I6000000096400297823@
+1 CHIL @I6000000096393672266@
 1 CHIL @I6000000096407614895@
 1 CHIL @I6000000193025837343@
 0 @F9990182117636783984@ FAM
@@ -56,4 +73,5 @@
 0 @F9990203896537057452@ FAM
 1 HUSB @I6000000096399963028@
 1 WIFE @I6000000096398991038@
+1 MARR
 0 TRLR

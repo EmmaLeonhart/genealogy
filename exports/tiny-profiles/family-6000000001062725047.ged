@@ -1,56 +1,74 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000001062725047
 0 @I6000000001062725047@ INDI
 1 NAME Sibilia d'Escrivà i de Pròixita
 1 SEX F
 1 RFN geni:6000000001062725047
+1 SOUR Geni profile geni:6000000001062725047
 0 @I6000000010866352326@ INDI
 1 NAME Guillèn IV de Anglesola, IV Barón de Bellpuig
 1 SEX M
 1 RFN geni:6000000010866352326
+1 SOUR Geni profile geni:6000000001062725047
+1 NOTE card dates: born 1292-uu-uu, died 1333-uu-uu
 0 @I6000000011536465369@ INDI
 1 NAME Beatriu (Beatriz) de Pallars, Vizcondesa de Villamur
 1 SEX F
 1 RFN geni:6000000011536465369
+1 SOUR Geni profile geni:6000000001062725047
+1 NOTE card dates: born 1285-uu-uu, died 1320-uu-uu
 0 @I6000000001062662217@ INDI
 1 NAME Rodrigo Gil de Borja
 1 SEX M
 1 RFN geni:6000000001062662217
+1 SOUR Geni profile geni:6000000001062725047
+1 NOTE card dates: born 1370-uu-uu, died 1419-uu-uu
 0 @I4259042@ INDI
 1 NAME Jofré de Borja y Escrivà, 1er Señor de la Casa de Borja en Xátiva
 1 SEX M
 1 RFN geni:4259042
+1 SOUR Geni profile geni:6000000001062725047
+1 NOTE card dates: born 1390-uu-uu, died 1436-uu-uu
 0 @I6000000007758448400@ INDI
 1 NAME Joan and Gil de BORJA Escriva
 1 SEX M
 1 RFN geni:6000000007758448400
+1 SOUR Geni profile geni:6000000001062725047
 0 @I6000000007758770117@ INDI
 1 NAME Rodrigo de BORJA
 1 SEX M
 1 RFN geni:6000000007758770117
+1 SOUR Geni profile geni:6000000001062725047
 0 @I6000000007759062982@ INDI
 1 NAME Joana de BORJA y Escrivà
 1 SEX F
 1 RFN geni:6000000007759062982
+1 SOUR Geni profile geni:6000000001062725047
 0 @I6000000007759407955@ INDI
 1 NAME Galceran de BORJA y Escrivà
 1 SEX M
 1 RFN geni:6000000007759407955
+1 SOUR Geni profile geni:6000000001062725047
 0 @I6000000009119967544@ INDI
 1 NAME Beatriz de Anglesola Pallars y Grecia, VI Baronesa de Bellpuig
 1 SEX F
 1 RFN geni:6000000009119967544
+1 SOUR Geni profile geni:6000000001062725047
+1 NOTE card dates: born 1307-uu-uu, died 1330-uu-uu
 0 @I6000000010656299783@ INDI
 1 NAME Timbor de Bellpuig
 1 SEX F
 1 RFN geni:6000000010656299783
+1 SOUR Geni profile geni:6000000001062725047
+1 NOTE card dates: born 1320-uu-uu, died ?
 0 @I6000000012646717606@ INDI
 1 NAME Ramon II de Anglesola i Pallars, V Barón de Bellpuig
 1 SEX M
 1 RFN geni:6000000012646717606
+1 SOUR Geni profile geni:6000000001062725047
 0 @F9990152296860694565@ FAM
 1 HUSB @I6000000010866352326@
 1 WIFE @I6000000011536465369@
@@ -68,4 +86,5 @@
 0 @F9990091495122303663@ FAM
 1 HUSB @I6000000001062662217@
 1 WIFE @I6000000001062725047@
+1 MARR
 0 TRLR

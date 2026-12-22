@@ -1,31 +1,40 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:4760501467940073096
 0 @I4760501467940073096@ INDI
 1 NAME Walter Laqueur
 1 SEX M
 1 RFN geni:4760501467940073096
+1 SOUR Geni profile geni:4760501467940073096
 0 @I6000000008426151615@ INDI
 1 NAME Fritz Laqueur
 1 SEX M
 1 RFN geni:6000000008426151615
+1 SOUR Geni profile geni:4760501467940073096
+1 NOTE card dates: born 1879-07-11, died 1942-uu-uu
 0 @I6000000008426151621@ INDI
 1 NAME Else Laqueur
 1 SEX F
 1 RFN geni:6000000008426151621
+1 SOUR Geni profile geni:4760501467940073096
+1 NOTE card dates: born 1881-06-21, died 1942-uu-uu
 0 @I6000000007738858875@ INDI
 1 NAME Barbara Laqueur
 1 SEX F
 1 RFN geni:6000000007738858875
+1 SOUR Geni profile geni:4760501467940073096
+1 NOTE card dates: born 1920-11-21, died 1995-08-uu
 0 @I6000000008426151640@ INDI
 1 NAME <private> Laqueur
 1 RFN geni:6000000008426151640
+1 SOUR Geni profile geni:4760501467940073096
 0 @I6000000017378297541@ INDI
 1 NAME Shlomit Laqueur
 1 SEX F
 1 RFN geni:6000000017378297541
+1 SOUR Geni profile geni:4760501467940073096
 0 @F9990015360783189354@ FAM
 1 HUSB @I6000000008426151615@
 1 WIFE @I6000000008426151621@
@@ -37,4 +46,5 @@
 0 @F9990104332240731732@ FAM
 1 HUSB @I4760501467940073096@
 1 WIFE @I6000000007738858875@
+1 MARR
 0 TRLR

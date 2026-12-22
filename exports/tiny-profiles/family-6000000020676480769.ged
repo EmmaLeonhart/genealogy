@@ -1,56 +1,76 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000020676480769
 0 @I6000000020676480769@ INDI
 1 NAME Bror Marklund
 1 SEX M
 1 RFN geni:6000000020676480769
+1 SOUR Geni profile geni:6000000020676480769
 0 @I6000000045920256564@ INDI
 1 NAME Knut Hjalmar Marklund
 1 SEX M
 1 RFN geni:6000000045920256564
+1 SOUR Geni profile geni:6000000020676480769
+1 NOTE card dates: born 1882-11-28, died 1918-11-14
 0 @I6000000020676505679@ INDI
 1 NAME Beda Elisabet Persson
 1 SEX F
 1 RFN geni:6000000020676505679
+1 SOUR Geni profile geni:6000000020676480769
+1 NOTE card dates: born 1886-08-11, died 1918-11-15
 0 @I6000000020970995752@ INDI
 1 NAME Gunborg / Gun Margareta Robertson
 1 SEX F
 1 RFN geni:6000000020970995752
+1 SOUR Geni profile geni:6000000020676480769
+1 NOTE card dates: born 1917-05-03, died ?
 0 @I6000000020971491065@ INDI
 1 NAME Margit Eleonora Forsberg
 1 SEX F
 1 RFN geni:6000000020971491065
+1 SOUR Geni profile geni:6000000020676480769
+1 NOTE card dates: born 1910-05-04, died ?
 0 @I6000000020676597217@ INDI
 1 NAME Sven Gustaf Marklund
 1 SEX M
 1 RFN geni:6000000020676597217
+1 SOUR Geni profile geni:6000000020676480769
+1 NOTE card dates: born 1910-10-09, died 1994-uu-uu
 0 @I6000000045920815005@ INDI
 1 NAME Oskar William Marklund
 1 SEX M
 1 RFN geni:6000000045920815005
+1 SOUR Geni profile geni:6000000020676480769
+1 NOTE card dates: born 1912-06-20, died 1998-uu-uu
 0 @I6000000020676429686@ INDI
 1 NAME Knut Joakim Marklund
 1 SEX M
 1 RFN geni:6000000020676429686
+1 SOUR Geni profile geni:6000000020676480769
+1 NOTE card dates: born 1914-09-25, died ?
 0 @I6000000020676575607@ INDI
 1 NAME Karl Yngve Marklund
 1 SEX M
 1 RFN geni:6000000020676575607
+1 SOUR Geni profile geni:6000000020676480769
+1 NOTE card dates: born 1918-06-17, died ?
 0 @F9990098095883793808@ FAM
 1 HUSB @I6000000045920256564@
 1 WIFE @I6000000020676505679@
 1 CHIL @I6000000020676480769@
-1 CHIL @I6000000020676429686@
-1 CHIL @I6000000020676575607@
 1 CHIL @I6000000020676597217@
 1 CHIL @I6000000045920815005@
+1 CHIL @I6000000020676429686@
+1 CHIL @I6000000020676575607@
 0 @F9990242798803854922@ FAM
 1 HUSB @I6000000020676480769@
 1 WIFE @I6000000020970995752@
+1 MARR
 0 @F9990245496928621858@ FAM
 1 HUSB @I6000000020676480769@
 1 WIFE @I6000000020971491065@
+1 MARR
+1 DIV
 0 TRLR

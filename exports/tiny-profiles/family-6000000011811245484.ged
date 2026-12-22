@@ -1,47 +1,68 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000011811245484
 0 @I6000000011811245484@ INDI
 1 NAME Brita Henriksdotter Uddman
 1 SEX F
 1 RFN geni:6000000011811245484
+1 SOUR Geni profile geni:6000000011811245484
 0 @I6000000012705284324@ INDI
 1 NAME Henrik Uddman
 1 SEX M
 1 RFN geni:6000000012705284324
+1 SOUR Geni profile geni:6000000011811245484
+1 NOTE card dates: born 1670-uu-uu, died 1739-uu-uu
 0 @I6000000011601412945@ INDI
 1 NAME Anna Maria Gavelius
 1 SEX F
 1 RFN geni:6000000011601412945
+1 SOUR Geni profile geni:6000000011811245484
+1 NOTE card dates: born 1678-uu-uu, died 1734-uu-uu
 0 @I6000000039451696711@ INDI
 1 NAME Johan Johansson Finshell
 1 SEX M
 1 RFN geni:6000000039451696711
+1 SOUR Geni profile geni:6000000011811245484
+1 NOTE card dates: born 1690-uu-uu, died 1719-uu-uu
 0 @I6000000203561297857@ INDI
 1 NAME Hans Mattsson Berg
 1 SEX M
 1 RFN geni:6000000203561297857
+1 SOUR Geni profile geni:6000000011811245484
+1 NOTE card dates: born 1687-uu-uu, died 1756-05-16
 0 @I1548918@ INDI
 1 NAME Rebecka Berg
 1 SEX F
 1 RFN geni:1548918
+1 SOUR Geni profile geni:6000000011811245484
+1 NOTE card dates: born 1715-uu-uu, died 1803-02-04
 0 @I6000000002792761904@ INDI
 1 NAME Magdalena Henriksdotter Uddman
 1 SEX F
 1 RFN geni:6000000002792761904
+1 SOUR Geni profile geni:6000000011811245484
+1 NOTE card dates: born 1714-uu-uu, died 1755-06-07
 0 @I6000000016747918818@ INDI
 1 NAME Elisabet Uddman
 1 SEX F
 1 RFN geni:6000000016747918818
+1 SOUR Geni profile geni:6000000011811245484
+1 NOTE card dates: born ?, died 1763-03-20
 0 @I6000000178260612901@ INDI
 1 NAME Petrus Uddman
 1 SEX M
 1 RFN geni:6000000178260612901
+1 SOUR Geni profile geni:6000000011811245484
+1 NOTE card dates: born ?, died 1760-03-22
 0 @I6000000012694057849@ INDI
 1 NAME Walborg Finsell
+1 SEX F
 1 RFN geni:6000000012694057849
+1 SOUR Geni profile geni:6000000011811245484
+1 NOTE stepdaughter of geni:6000000011811245484, as the page says
+1 NOTE card dates: born 1707-uu-uu, died 1777-03-26
 0 @F9990227715977149731@ FAM
 1 HUSB @I6000000012705284324@
 1 WIFE @I6000000011601412945@
@@ -55,7 +76,9 @@
 0 @F9990235030581401931@ FAM
 1 HUSB @I6000000039451696711@
 1 WIFE @I6000000011811245484@
+1 MARR
 0 @F9990137694508533275@ FAM
 1 HUSB @I6000000203561297857@
 1 WIFE @I6000000011811245484@
+1 MARR
 0 TRLR

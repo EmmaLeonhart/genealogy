@@ -1,52 +1,68 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000020013489270
 0 @I6000000020013489270@ INDI
 1 NAME Michelangelo Conti - Pope Innocent XIII
 1 SEX M
 1 RFN geni:6000000020013489270
+1 SOUR Geni profile geni:6000000020013489270
 0 @I6000000052215809962@ INDI
 1 NAME Carlo Conti, duca di Poli e Guadagnolo
 1 SEX M
 1 RFN geni:6000000052215809962
+1 SOUR Geni profile geni:6000000020013489270
+1 NOTE card dates: born 1613-uu-uu, died 1688-uu-uu
 0 @I6000000020013896452@ INDI
 1 NAME Isabella Muti di Rignano
 1 SEX F
 1 RFN geni:6000000020013896452
+1 SOUR Geni profile geni:6000000020013489270
+1 NOTE card dates: born 1630-uu-uu, died 1687-12-30
 0 @I6000000015325552115@ INDI
 1 NAME Giuseppe Lotario Conti, duca di Poli
 1 SEX M
 1 RFN geni:6000000015325552115
+1 SOUR Geni profile geni:6000000020013489270
+1 NOTE card dates: born 1651-10-03, died 1724-09-04
 0 @I6000000020013767307@ INDI
 1 NAME Giacinta Maria Conti
 1 SEX F
 1 RFN geni:6000000020013767307
+1 SOUR Geni profile geni:6000000020013489270
+1 NOTE card dates: born 1652-11-11, died 1728-03-22
 0 @I6000000067867835966@ INDI
 1 NAME Bernardo Maria Conti, cardinale
 1 SEX M
 1 RFN geni:6000000067867835966
+1 SOUR Geni profile geni:6000000020013489270
+1 NOTE card dates: born 1664-03-29, died 1730-04-23
 0 @I6000000052245006964@ INDI
 1 NAME Giulia Cecilia Conti
 1 SEX F
 1 RFN geni:6000000052245006964
+1 SOUR Geni profile geni:6000000020013489270
+1 NOTE card dates: born ?, died 1719-10-08
 0 @I6000000110447503963@ INDI
 1 NAME Torquato III Conti
 1 SEX M
 1 RFN geni:6000000110447503963
+1 SOUR Geni profile geni:6000000020013489270
+1 NOTE card dates: born ?, died 1678-08-12
 0 @I6000000178282011821@ INDI
 1 NAME Isabella Conti
 1 SEX F
 1 RFN geni:6000000178282011821
+1 SOUR Geni profile geni:6000000020013489270
 0 @F9990226931275291271@ FAM
 1 HUSB @I6000000052215809962@
 1 WIFE @I6000000020013896452@
 1 CHIL @I6000000020013489270@
 1 CHIL @I6000000015325552115@
 1 CHIL @I6000000020013767307@
-1 CHIL @I6000000052245006964@
 1 CHIL @I6000000067867835966@
+1 CHIL @I6000000052245006964@
 1 CHIL @I6000000110447503963@
 1 CHIL @I6000000178282011821@
 0 TRLR

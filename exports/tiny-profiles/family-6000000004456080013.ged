@@ -1,69 +1,95 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000004456080013
 0 @I6000000004456080013@ INDI
 1 NAME Knut Bengtsson, till Mollungen (Hård af Torestorp)
 1 SEX M
 1 RFN geni:6000000004456080013
+1 SOUR Geni profile geni:6000000004456080013
 0 @I6000000005074489379@ INDI
 1 NAME Bengt Olofsson Hård, till Mollungen (Stamfar Hård af Torestorp)
 1 SEX M
 1 RFN geni:6000000005074489379
+1 SOUR Geni profile geni:6000000004456080013
+1 NOTE card dates: born 1480-uu-uu, died 1530-uu-uu
 0 @I6000000005055147432@ INDI
 1 NAME Kristina Måne och Stjärna
 1 SEX F
 1 RFN geni:6000000005055147432
+1 SOUR Geni profile geni:6000000004456080013
+1 NOTE card dates: born 1506-uu-uu, died 1585-uu-uu
 0 @I6000000006127322330@ INDI
 1 NAME Märta Pedersdotter till Hårdinge
 1 SEX F
 1 RFN geni:6000000006127322330
+1 SOUR Geni profile geni:6000000004456080013
+1 NOTE card dates: born 1523-uu-uu, died 1560-uu-uu
 0 @I6000000006127322318@ INDI
 1 NAME Estrid Knutsdotter (Hård af Torestorp)
 1 SEX F
 1 RFN geni:6000000006127322318
+1 SOUR Geni profile geni:6000000004456080013
+1 NOTE card dates: born 1550-uu-uu, died 1594-uu-uu
 0 @I6000000031629513981@ INDI
 1 NAME Märta Knutsdotter (Hård af Torestorp)
 1 SEX F
 1 RFN geni:6000000031629513981
+1 SOUR Geni profile geni:6000000004456080013
+1 NOTE card dates: born 1552-uu-uu, died 1620-uu-uu
 0 @I6000000006329399645@ INDI
 1 NAME Bengt Knutsson, till Ikornatorp (Hård af Torestorp)
 1 SEX M
 1 RFN geni:6000000006329399645
+1 SOUR Geni profile geni:6000000004456080013
+1 NOTE card dates: born 1556-uu-uu, died 1611-uu-uu
 0 @I6000000013306287639@ INDI
 1 NAME Beata Knutsdotter Hård af Torestorp
 1 SEX F
 1 RFN geni:6000000013306287639
+1 SOUR Geni profile geni:6000000004456080013
+1 NOTE card dates: born 1568-uu-uu, died 1651-uu-uu
 0 @I6000000007511975199@ INDI
 1 NAME Claes Knutsson, till Mollungen (Hård af Torestorp)
 1 SEX M
 1 RFN geni:6000000007511975199
+1 SOUR Geni profile geni:6000000004456080013
+1 NOTE card dates: born ?, died 1629-uu-uu
 0 @I6000000005055045599@ INDI
 1 NAME Anders Bengtsson, till Aggarp (Hård af Torestorp)
 1 SEX M
 1 RFN geni:6000000005055045599
+1 SOUR Geni profile geni:6000000004456080013
+1 NOTE card dates: born 1524-uu-uu, died 1576-08-28
 0 @I6000000001307390120@ INDI
 1 NAME Peder Bengtsson (Hård af Torestorp)
 1 SEX M
 1 RFN geni:6000000001307390120
+1 SOUR Geni profile geni:6000000004456080013
+1 NOTE card dates: born 1526-uu-uu, died 1545-uu-uu
 0 @I6000000010889891104@ INDI
 1 NAME Karin Pedersdotter Hård av Segerstad
+1 SEX F
 1 RFN geni:6000000010889891104
+1 SOUR Geni profile geni:6000000004456080013
+1 NOTE stepdaughter of geni:6000000004456080013, as the page says
+1 NOTE card dates: born 1555-uu-uu, died 1613-uu-uu
 0 @F9990078479247698999@ FAM
 1 HUSB @I6000000005074489379@
 1 WIFE @I6000000005055147432@
 1 CHIL @I6000000004456080013@
-1 CHIL @I6000000001307390120@
 1 CHIL @I6000000005055045599@
+1 CHIL @I6000000001307390120@
 0 @F9990204821530278244@ FAM
 1 HUSB @I6000000004456080013@
 1 CHIL @I6000000006127322318@
-1 CHIL @I6000000006329399645@
-1 CHIL @I6000000007511975199@
-1 CHIL @I6000000013306287639@
 1 CHIL @I6000000031629513981@
+1 CHIL @I6000000006329399645@
+1 CHIL @I6000000013306287639@
+1 CHIL @I6000000007511975199@
 0 @F9990155972652795969@ FAM
 1 HUSB @I6000000004456080013@
 1 WIFE @I6000000006127322330@
+1 MARR
 0 TRLR

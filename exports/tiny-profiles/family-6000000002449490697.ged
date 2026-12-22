@@ -1,34 +1,44 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000002449490697
 0 @I6000000002449490697@ INDI
 1 NAME Christer Thorn
 1 SEX M
 1 RFN geni:6000000002449490697
+1 SOUR Geni profile geni:6000000002449490697
 0 @I6000000002321634904@ INDI
 1 NAME Anna Thorn
 1 SEX F
 1 RFN geni:6000000002321634904
+1 SOUR Geni profile geni:6000000002449490697
+1 NOTE card dates: born 1885-03-01, died 1969-02-12
 0 @I6000000002449504508@ INDI
 1 NAME Anne-Marie Thorn Alquist
 1 SEX F
 1 RFN geni:6000000002449504508
+1 SOUR Geni profile geni:6000000002449490697
+1 NOTE card dates: born 1916-05-06, died 2009-01-10
 0 @I6000000002449493858@ INDI
 1 NAME Kerstin Westerberg
 1 SEX F
 1 RFN geni:6000000002449493858
+1 SOUR Geni profile geni:6000000002449490697
+1 NOTE card dates: born 1921-12-18, died 1984-08-11
 0 @I6000000002449628559@ INDI
 1 NAME Anders Thorn
 1 SEX M
 1 RFN geni:6000000002449628559
+1 SOUR Geni profile geni:6000000002449490697
+1 NOTE card dates: born 1923-11-14, died 2002-02-08
 0 @F9990247778433014468@ FAM
 1 HUSB @I6000000002449490697@
-1 CHIL @I6000000002449493858@
 1 CHIL @I6000000002449504508@
+1 CHIL @I6000000002449493858@
 1 CHIL @I6000000002449628559@
 0 @F9990044594898900159@ FAM
 1 HUSB @I6000000002449490697@
 1 WIFE @I6000000002321634904@
+1 MARR
 0 TRLR

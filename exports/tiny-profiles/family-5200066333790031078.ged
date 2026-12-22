@@ -1,60 +1,85 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:5200066333790031078
 0 @I5200066333790031078@ INDI
 1 NAME Barbro Olofsdotter
 1 SEX F
 1 RFN geni:5200066333790031078
+1 SOUR Geni profile geni:5200066333790031078
 0 @I6000000021504595399@ INDI
 1 NAME Olof Larsson
 1 SEX M
 1 RFN geni:6000000021504595399
+1 SOUR Geni profile geni:5200066333790031078
+1 NOTE card dates: born ?, died 1700-12-02
 0 @I6000000021504704174@ INDI
 1 NAME Sigrid Tomasdotter
 1 SEX F
 1 RFN geni:6000000021504704174
+1 SOUR Geni profile geni:5200066333790031078
+1 NOTE card dates: born 1634-uu-uu, died 1704-uu-uu
 0 @I3870015@ INDI
 1 NAME Olof Andersson Fattenborg
 1 SEX M
 1 RFN geni:3870015
+1 SOUR Geni profile geni:5200066333790031078
+1 NOTE card dates: born 1652-uu-uu, died 1740-01-17
 0 @I4673784945170028283@ INDI
 1 NAME Cherstin (Kierstin) Olofsdotter Fattenborg
 1 SEX F
 1 RFN geni:4673784945170028283
+1 SOUR Geni profile geni:5200066333790031078
+1 NOTE card dates: born 1682-01-28, died 1766-12-20
 0 @I6000000015245604334@ INDI
 1 NAME Anders Olofsson Fattenborg
 1 SEX M
 1 RFN geni:6000000015245604334
+1 SOUR Geni profile geni:5200066333790031078
+1 NOTE card dates: born 1684-uu-uu, died 1763-01-17
 0 @I6000000002949785040@ INDI
 1 NAME Anna Olofsdotter Fattenborg
 1 SEX F
 1 RFN geni:6000000002949785040
+1 SOUR Geni profile geni:5200066333790031078
+1 NOTE card dates: born 1686-08-03, died 1732-03-uu
 0 @I6000000014649525712@ INDI
 1 NAME Barbro Olofsdotter Fattenborg
 1 SEX F
 1 RFN geni:6000000014649525712
+1 SOUR Geni profile geni:5200066333790031078
+1 NOTE card dates: born 1692-uu-uu, died 1766-08-30
 0 @I6000000210233321986@ INDI
 1 NAME Brita Olofsdotter Fattenborg
 1 SEX F
 1 RFN geni:6000000210233321986
+1 SOUR Geni profile geni:5200066333790031078
+1 NOTE card dates: born 1690-uu-uu, died ?
 0 @I6000000017394131513@ INDI
 1 NAME Tomas Olofsson
 1 SEX M
 1 RFN geni:6000000017394131513
+1 SOUR Geni profile geni:5200066333790031078
+1 NOTE card dates: born 1649-uu-uu, died 1740-02-14
 0 @I6000000190145078478@ INDI
 1 NAME Anna Olofsdotter
 1 SEX F
 1 RFN geni:6000000190145078478
+1 SOUR Geni profile geni:5200066333790031078
+1 NOTE card dates: born 1655-uu-uu, died 1745-03-03
 0 @I6000000190145078502@ INDI
 1 NAME Nils Olofsson
 1 SEX M
 1 RFN geni:6000000190145078502
+1 SOUR Geni profile geni:5200066333790031078
+1 NOTE card dates: born 1685-uu-uu, died 1714-01-24
 0 @I6000000190145078546@ INDI
 1 NAME Kierstin Olofsdotter
 1 SEX F
 1 RFN geni:6000000190145078546
+1 SOUR Geni profile geni:5200066333790031078
+1 NOTE card dates: born 1662-uu-uu, died 1704-uu-uu
 0 @F9990202378301202192@ FAM
 1 HUSB @I6000000021504595399@
 1 WIFE @I6000000021504704174@
@@ -66,11 +91,12 @@
 0 @F9990106936779318701@ FAM
 1 WIFE @I5200066333790031078@
 1 CHIL @I4673784945170028283@
+1 CHIL @I6000000015245604334@
 1 CHIL @I6000000002949785040@
 1 CHIL @I6000000014649525712@
-1 CHIL @I6000000015245604334@
 1 CHIL @I6000000210233321986@
 0 @F9990123965058673901@ FAM
 1 HUSB @I3870015@
 1 WIFE @I5200066333790031078@
+1 MARR
 0 TRLR

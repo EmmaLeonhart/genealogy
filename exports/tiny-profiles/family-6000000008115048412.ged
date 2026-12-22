@@ -1,60 +1,86 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000008115048412
 0 @I6000000008115048412@ INDI
 1 NAME Henrik Gjertsen Gjertsen Miltzow
 1 SEX M
 1 RFN geni:6000000008115048412
+1 SOUR Geni profile geni:6000000008115048412
 0 @I6000000002163543379@ INDI
 1 NAME Gjert Clausson Miltzow
 1 SEX M
 1 RFN geni:6000000002163543379
+1 SOUR Geni profile geni:6000000008115048412
+1 NOTE card dates: born 1565-08-31, died 1599-uu-uu
 0 @I6000000002163501132@ INDI
 1 NAME Margretha Mørch
 1 SEX F
 1 RFN geni:6000000002163501132
+1 SOUR Geni profile geni:6000000008115048412
+1 NOTE card dates: born 1577-uu-uu, died 1603-uu-uu
 0 @I6000000077762121855@ INDI
 1 NAME Kirsten Madsdatter Huus
 1 SEX F
 1 RFN geni:6000000077762121855
+1 SOUR Geni profile geni:6000000008115048412
+1 NOTE card dates: born 1595-uu-uu, died 1651-02-28
 0 @I6000000007635631030@ INDI
 1 NAME Kirsten Jakobsdatter Bolstad
 1 SEX F
 1 RFN geni:6000000007635631030
+1 SOUR Geni profile geni:6000000008115048412
+1 NOTE card dates: born 1600-uu-uu, died 1682-uu-uu
 0 @I6000000001827610153@ INDI
 1 NAME Gerdt Henrikson Miltzow
 1 SEX M
 1 RFN geni:6000000001827610153
+1 SOUR Geni profile geni:6000000008115048412
+1 NOTE card dates: born 1629-02-16, died 1688-12-06
 0 @I6000000002736882707@ INDI
 1 NAME Margareta Henriksdatter Miltzow
 1 SEX F
 1 RFN geni:6000000002736882707
+1 SOUR Geni profile geni:6000000008115048412
+1 NOTE card dates: born 1630-uu-uu, died 1660-uu-uu
 0 @I6000000008115020929@ INDI
 1 NAME Claus Henriksen Miltzow
 1 SEX M
 1 RFN geni:6000000008115020929
+1 SOUR Geni profile geni:6000000008115048412
+1 NOTE card dates: born 1632-uu-uu, died 1692-02-16
 0 @I6000000007635997480@ INDI
 1 NAME Mads Henrikson Miltzow
 1 SEX M
 1 RFN geni:6000000007635997480
+1 SOUR Geni profile geni:6000000008115048412
+1 NOTE card dates: born 1635-uu-uu, died ?
 0 @I6000000007635997491@ INDI
 1 NAME Hilda Henriksdatter Miltzow
 1 SEX F
 1 RFN geni:6000000007635997491
+1 SOUR Geni profile geni:6000000008115048412
+1 NOTE card dates: born 1653-uu-uu, died ?
 0 @I6000000094611898886@ INDI
 1 NAME Kristense J Lydva Miltzow
 1 SEX F
 1 RFN geni:6000000094611898886
+1 SOUR Geni profile geni:6000000008115048412
+1 NOTE card dates: born 1595-uu-uu, died 1651-uu-uu
 0 @I6000000094611898908@ INDI
 1 NAME Klaus Giertsen Miltzow
 1 SEX M
 1 RFN geni:6000000094611898908
+1 SOUR Geni profile geni:6000000008115048412
+1 NOTE card dates: born 1603-uu-uu, died ?
 0 @I6000000007371615242@ INDI
 1 NAME Margarethe Andersdatter Buch
 1 SEX F
 1 RFN geni:6000000007371615242
+1 SOUR Geni profile geni:6000000008115048412
+1 NOTE stepdaughter of geni:6000000008115048412, as the page says
+1 NOTE card dates: born 1618-09-16, died 1669-09-24
 0 @F9990075374208543195@ FAM
 1 HUSB @I6000000002163543379@
 1 WIFE @I6000000002163501132@
@@ -65,13 +91,15 @@
 1 HUSB @I6000000008115048412@
 1 CHIL @I6000000001827610153@
 1 CHIL @I6000000002736882707@
+1 CHIL @I6000000008115020929@
 1 CHIL @I6000000007635997480@
 1 CHIL @I6000000007635997491@
-1 CHIL @I6000000008115020929@
-0 @F9990148887555396336@ FAM
-1 HUSB @I6000000008115048412@
-1 WIFE @I6000000007635631030@
 0 @F9990059166352140756@ FAM
 1 HUSB @I6000000008115048412@
 1 WIFE @I6000000077762121855@
+1 MARR
+0 @F9990148887555396336@ FAM
+1 HUSB @I6000000008115048412@
+1 WIFE @I6000000007635631030@
+1 MARR
 0 TRLR

@@ -1,47 +1,62 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000009543700841
 0 @I6000000009543700841@ INDI
 1 NAME Harriet Randolph
 1 SEX F
 1 RFN geni:6000000009543700841
+1 SOUR Geni profile geni:6000000009543700841
 0 @I6000000009543598768@ INDI
 1 NAME Edward Taylor Randolph
 1 SEX M
 1 RFN geni:6000000009543598768
+1 SOUR Geni profile geni:6000000009543700841
+1 NOTE card dates: born 1815-02-19, died 1894-01-21
 0 @I6000000009543431782@ INDI
 1 NAME Mary Randolph
 1 SEX F
 1 RFN geni:6000000009543431782
+1 SOUR Geni profile geni:6000000009543700841
+1 NOTE card dates: born 1816-12-30, died 1907-10-28
 0 @I6000000009543833402@ INDI
 1 NAME Edward Randolph
 1 SEX M
 1 RFN geni:6000000009543833402
+1 SOUR Geni profile geni:6000000009543700841
+1 NOTE card dates: born 1861-03-06, died ?
 0 @I6000000009543677775@ INDI
 1 NAME Richard Wood Randolph
 1 SEX M
 1 RFN geni:6000000009543677775
+1 SOUR Geni profile geni:6000000009543700841
+1 NOTE card dates: born 1848-10-21, died 1894-01-21
 0 @I6000000009544173280@ INDI
 1 NAME Anna F Randolph
 1 SEX F
 1 RFN geni:6000000009544173280
+1 SOUR Geni profile geni:6000000009543700841
+1 NOTE card dates: born 1851-02-02, died 1916-11-18
 0 @I6000000009544335429@ INDI
 1 NAME Edward Randolph
 1 SEX M
 1 RFN geni:6000000009544335429
+1 SOUR Geni profile geni:6000000009543700841
+1 NOTE card dates: born 1853-04-29, died 1853-07-25
 0 @I6000000009543663640@ INDI
 1 NAME Robert Randolph
 1 SEX M
 1 RFN geni:6000000009543663640
+1 SOUR Geni profile geni:6000000009543700841
+1 NOTE card dates: born 1859-02-21, died 1859-02-21
 0 @F9990090903499138177@ FAM
 1 HUSB @I6000000009543598768@
 1 WIFE @I6000000009543431782@
 1 CHIL @I6000000009543700841@
-1 CHIL @I6000000009543663640@
-1 CHIL @I6000000009543677775@
 1 CHIL @I6000000009543833402@
+1 CHIL @I6000000009543677775@
 1 CHIL @I6000000009544173280@
 1 CHIL @I6000000009544335429@
+1 CHIL @I6000000009543663640@
 0 TRLR

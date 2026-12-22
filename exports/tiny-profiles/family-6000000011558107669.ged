@@ -1,32 +1,43 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000011558107669
 0 @I6000000011558107669@ INDI
 1 NAME Carsten Høeg
 1 SEX M
 1 RFN geni:6000000011558107669
+1 SOUR Geni profile geni:6000000011558107669
 0 @I6000000011557672219@ INDI
 1 NAME Niels Johannes Molt Høeg
 1 SEX M
 1 RFN geni:6000000011557672219
+1 SOUR Geni profile geni:6000000011558107669
+1 NOTE card dates: born 1853-11-19, died 1915-09-11
 0 @I6000000011557558402@ INDI
 1 NAME Laura Gilbertha Johanne Høeg (Schou)
 1 SEX F
 1 RFN geni:6000000011557558402
+1 SOUR Geni profile geni:6000000011558107669
+1 NOTE card dates: born 1854-06-24, died ?
 0 @I6000000011557980774@ INDI
 1 NAME Margrethe Høeg (Varming)
 1 SEX F
 1 RFN geni:6000000011557980774
+1 SOUR Geni profile geni:6000000011558107669
+1 NOTE card dates: born 1900-05-13, died ?
 0 @I6000000011558047631@ INDI
 1 NAME Karen Hanssen (Høeg)
 1 SEX F
 1 RFN geni:6000000011558047631
+1 SOUR Geni profile geni:6000000011558107669
+1 NOTE card dates: born 1893-02-27, died 1955-uu-uu
 0 @I6000000011558189382@ INDI
 1 NAME Astrid Thors (Høeg)
 1 SEX F
 1 RFN geni:6000000011558189382
+1 SOUR Geni profile geni:6000000011558107669
+1 NOTE card dates: born 1894-04-05, died ?
 0 @F9990091952060338017@ FAM
 1 HUSB @I6000000011557672219@
 1 WIFE @I6000000011557558402@
@@ -36,4 +47,5 @@
 0 @F9990052477787736460@ FAM
 1 HUSB @I6000000011558107669@
 1 WIFE @I6000000011557980774@
+1 MARR
 0 TRLR

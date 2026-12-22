@@ -1,64 +1,104 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000081531861332
 0 @I6000000081531861332@ INDI
 1 NAME Johann Christoph Mylius
 1 SEX M
 1 RFN geni:6000000081531861332
+1 SOUR Geni profile geni:6000000081531861332
 0 @I6000000078265671826@ INDI
 1 NAME Johann Anton Mylius
 1 SEX M
 1 RFN geni:6000000078265671826
+1 SOUR Geni profile geni:6000000081531861332
+1 NOTE card dates: born 1657-09-01, died 1724-05-04
 0 @I6000000081531550063@ INDI
 1 NAME Elisabeth Marie Mylius
 1 SEX F
 1 RFN geni:6000000081531550063
+1 SOUR Geni profile geni:6000000081531861332
+1 NOTE card dates: born 1670-10-23, died 1737-06-uu
 0 @I6000000081532355117@ INDI
 1 NAME Sophie Magdalene Mylius
 1 SEX F
 1 RFN geni:6000000081532355117
+1 SOUR Geni profile geni:6000000081531861332
 0 @I6000000081531960093@ INDI
 1 NAME Konrad August Mylius
+1 SEX M
 1 RFN geni:6000000081531960093
+1 SOUR Geni profile geni:6000000081531861332
+1 NOTE half brother of geni:6000000081531861332, as the page says
+1 NOTE card dates: born 1688-11-25, died 1756-08-27
 0 @I6000000081531854243@ INDI
 1 NAME Wilhelmine Christiane Mylius
+1 SEX F
 1 RFN geni:6000000081531854243
+1 SOUR Geni profile geni:6000000081531861332
+1 NOTE half sister of geni:6000000081531861332, as the page says
+1 NOTE card dates: born 1690-03-17, died 1708-02-22
 0 @I6000000081532056064@ INDI
 1 NAME Susanne Christiane Poppert
+1 SEX F
 1 RFN geni:6000000081532056064
+1 SOUR Geni profile geni:6000000081531861332
+1 NOTE half sister of geni:6000000081531861332, as the page says
+1 NOTE card dates: born 1691-07-03, died ?
 0 @I6000000081532344859@ INDI
 1 NAME Rosina Elisabeth Mylius
+1 SEX F
 1 RFN geni:6000000081532344859
+1 SOUR Geni profile geni:6000000081531861332
+1 NOTE half sister of geni:6000000081531861332, as the page says
+1 NOTE card dates: born 1693-05-20, died ?
 0 @I6000000078265414858@ INDI
 1 NAME Johann Gottfried Mylius
+1 SEX M
 1 RFN geni:6000000078265414858
+1 SOUR Geni profile geni:6000000081531861332
+1 NOTE half brother of geni:6000000081531861332, as the page says
+1 NOTE card dates: born 1695-03-09, died 1748-02-12
 0 @I6000000081531930236@ INDI
 1 NAME Katharina Viktoria Mylius
+1 SEX F
 1 RFN geni:6000000081531930236
+1 SOUR Geni profile geni:6000000081531861332
+1 NOTE half sister of geni:6000000081531861332, as the page says
+1 NOTE card dates: born 1697-07-17, died ?
 0 @I6000000081532006175@ INDI
 1 NAME Maria Magdalena Weihrauch
+1 SEX F
 1 RFN geni:6000000081532006175
+1 SOUR Geni profile geni:6000000081531861332
+1 NOTE half sister of geni:6000000081531861332, as the page says
+1 NOTE card dates: born 1699-09-02, died 1727-uu-uu
 0 @I6000000081531739931@ INDI
 1 NAME Kaspar David Bauer
 1 SEX M
 1 RFN geni:6000000081531739931
+1 SOUR Geni profile geni:6000000081531861332
+1 NOTE stepfather of geni:6000000081531861332, as the page says
 0 @I6000000081531205255@ INDI
 1 NAME Eleonore Sophie Mylius
 1 SEX F
 1 RFN geni:6000000081531205255
+1 SOUR Geni profile geni:6000000081531861332
+1 NOTE stepmother of geni:6000000081531861332, as the page says
+1 NOTE card dates: born 1672-uu-uu, died 1706-03-24
 0 @F9990150714504336545@ FAM
 1 HUSB @I6000000078265671826@
 1 WIFE @I6000000081531550063@
 1 CHIL @I6000000081531861332@
-0 @F9990026662264903859@ FAM
-1 HUSB @I6000000081531861332@
-1 WIFE @I6000000081532355117@
 0 @F9990069444475785153@ FAM
 1 HUSB @I6000000081531739931@
 1 WIFE @I6000000081531550063@
 0 @F9990157232825722320@ FAM
 1 HUSB @I6000000078265671826@
 1 WIFE @I6000000081531205255@
+0 @F9990026662264903859@ FAM
+1 HUSB @I6000000081531861332@
+1 WIFE @I6000000081532355117@
+1 MARR
 0 TRLR

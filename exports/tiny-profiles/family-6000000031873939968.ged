@@ -1,70 +1,104 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000031873939968
 0 @I6000000031873939968@ INDI
 1 NAME Knut Bengtsson Bengtsson Sparre över Blad
 1 SEX M
 1 RFN geni:6000000031873939968
+1 SOUR Geni profile geni:6000000031873939968
 0 @I6000000007089842705@ INDI
 1 NAME Bengt Lindormsson (Sparre över Blad)
 1 SEX M
 1 RFN geni:6000000007089842705
+1 SOUR Geni profile geni:6000000031873939968
+1 NOTE card dates: born 1320-uu-uu, died 1363-uu-uu
 0 @I6000000004139888268@ INDI
 1 NAME Märta Pedersdatter Budde
 1 SEX F
 1 RFN geni:6000000004139888268
+1 SOUR Geni profile geni:6000000031873939968
+1 NOTE card dates: born 1333-03-uu, died 1406-02-07
 0 @I6000000018448055702@ INDI
 1 NAME ukjent Knutsdatter
 1 SEX F
 1 RFN geni:6000000018448055702
+1 SOUR Geni profile geni:6000000031873939968
+1 NOTE card dates: born 1387-uu-uu, died ?
 0 @I6000000008416766818@ INDI
 1 NAME Lindorm Bengtsson
 1 SEX M
 1 RFN geni:6000000008416766818
+1 SOUR Geni profile geni:6000000031873939968
+1 NOTE card dates: born 1355-uu-uu, died ?
 0 @I6000000001614845637@ INDI
 1 NAME Ingeborg Bengtsdotter Sparre över blad
 1 SEX F
 1 RFN geni:6000000001614845637
+1 SOUR Geni profile geni:6000000031873939968
 0 @I4996799482870031733@ INDI
 1 NAME Erik Bengtsson Sparre över Blad
 1 SEX M
 1 RFN geni:4996799482870031733
+1 SOUR Geni profile geni:6000000031873939968
+1 NOTE card dates: born 1350-uu-uu, died 1400-uu-uu
 0 @I6000000001329622158@ INDI
 1 NAME Birgitta Abrahamsdotter Tjurhufvud
+1 SEX F
 1 RFN geni:6000000001329622158
+1 SOUR Geni profile geni:6000000031873939968
+1 NOTE half sister of geni:6000000031873939968, as the page says
+1 NOTE card dates: born 1382-uu-uu, died 1415-uu-uu
 0 @I6000000006727840212@ INDI
 1 NAME Bengt Ebbesson Piik
+1 SEX M
 1 RFN geni:6000000006727840212
+1 SOUR Geni profile geni:6000000031873939968
+1 NOTE half brother of geni:6000000031873939968, as the page says
+1 NOTE card dates: born ?, died 1415-11-05
 0 @I6000000004139873032@ INDI
 1 NAME Abraham Brodersson Tjurhuvud
 1 SEX M
 1 RFN geni:6000000004139873032
+1 SOUR Geni profile geni:6000000031873939968
+1 NOTE stepfather of geni:6000000031873939968, as the page says
+1 NOTE card dates: born 1350-uu-uu, died 1410-08-27
 0 @I6000000003645746233@ INDI
 1 NAME Ebbe Pik
 1 SEX M
 1 RFN geni:6000000003645746233
+1 SOUR Geni profile geni:6000000031873939968
+1 NOTE stepfather of geni:6000000031873939968, as the page says
+1 NOTE card dates: born 1300-uu-uu, died 1382-11-25
 0 @I6000000012212450003@ INDI
 1 NAME Älessewe Abrahamsdotter
+1 SEX F
 1 RFN geni:6000000012212450003
+1 SOUR Geni profile geni:6000000031873939968
+1 NOTE stepsister of geni:6000000031873939968, as the page says
+1 NOTE card dates: born 1381-uu-uu, died 1424-uu-uu
 0 @I6000000024986069279@ INDI
 1 NAME Cecilia Abrahamsdatter Bonde, Baad av Halland
+1 SEX F
 1 RFN geni:6000000024986069279
+1 SOUR Geni profile geni:6000000031873939968
+1 NOTE stepsister of geni:6000000031873939968, as the page says
+1 NOTE card dates: born 1407-uu-uu, died ?
 0 @F9990125997271506163@ FAM
 1 HUSB @I6000000007089842705@
 1 WIFE @I6000000004139888268@
 1 CHIL @I6000000031873939968@
-1 CHIL @I4996799482870031733@
-1 CHIL @I6000000001614845637@
 1 CHIL @I6000000008416766818@
-0 @F9990204769040180155@ FAM
-1 HUSB @I6000000031873939968@
-1 CHIL @I6000000018448055702@
+1 CHIL @I6000000001614845637@
+1 CHIL @I4996799482870031733@
 0 @F9990165493163675892@ FAM
 1 HUSB @I6000000004139873032@
 1 WIFE @I6000000004139888268@
 0 @F9990082574352559221@ FAM
 1 HUSB @I6000000003645746233@
 1 WIFE @I6000000004139888268@
+0 @F9990204769040180155@ FAM
+1 HUSB @I6000000031873939968@
+1 CHIL @I6000000018448055702@
 0 TRLR

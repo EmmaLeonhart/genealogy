@@ -1,84 +1,113 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000005598851255
 0 @I6000000005598851255@ INDI
 1 NAME Ximena Foix, comtesse d'Osona
 1 SEX F
 1 RFN geni:6000000005598851255
+1 SOUR Geni profile geni:6000000005598851255
 0 @I6000000000011075006@ INDI
 1 NAME Ramon Berenguer III "the Great" count of Barcelona
 1 SEX M
 1 RFN geni:6000000000011075006
+1 SOUR Geni profile geni:6000000005598851255
+1 NOTE card dates: born 1082-11-11, died 1131-07-19
 0 @I6000000000012602183@ INDI
 1 NAME Douce I de Gévaudan, comtesse de Provence
 1 SEX F
 1 RFN geni:6000000000012602183
+1 SOUR Geni profile geni:6000000005598851255
+1 NOTE card dates: born ?, died 1127-uu-uu
 0 @I6000000007190573413@ INDI
 1 NAME Roger III, comte de Foix
 1 SEX M
 1 RFN geni:6000000007190573413
+1 SOUR Geni profile geni:6000000005598851255
+1 NOTE card dates: born ?, died 1147-uu-uu
 0 @I6000000014846965873@ INDI
 1 NAME Brunichilde de Foix
 1 SEX F
 1 RFN geni:6000000014846965873
+1 SOUR Geni profile geni:6000000005598851255
+1 NOTE card dates: born 1120-uu-uu, died 1160-uu-uu
 0 @I6000000007159201467@ INDI
 1 NAME Roger-Bernard I le Gros, comte de Foix
 1 SEX M
 1 RFN geni:6000000007159201467
+1 SOUR Geni profile geni:6000000005598851255
+1 NOTE card dates: born 1120-uu-uu, died 1188-11-uu
 0 @I6000000007186404253@ INDI
 1 NAME Douce de Foix
 1 SEX F
 1 RFN geni:6000000007186404253
+1 SOUR Geni profile geni:6000000005598851255
+1 NOTE card dates: born 1130-uu-uu, died 1209-12-25
 0 @I6000000010463529059@ INDI
 1 NAME Ramon Berenguer IV "the Saint" count of Barcelona
 1 SEX M
 1 RFN geni:6000000010463529059
+1 SOUR Geni profile geni:6000000005598851255
+1 NOTE card dates: born 1114-02-uu, died 1162-08-06
 0 @I6000000010607133323@ INDI
 1 NAME Bérenger-Raimond I, comte de Provence
 1 SEX M
 1 RFN geni:6000000010607133323
+1 SOUR Geni profile geni:6000000005598851255
+1 NOTE card dates: born 1115-uu-uu, died 1144-03-uu
 0 @I6000000002187750363@ INDI
 1 NAME Bernat, Infant de Barcelona
 1 SEX M
 1 RFN geni:6000000002187750363
+1 SOUR Geni profile geni:6000000005598851255
+1 NOTE card dates: born 1116-uu-uu, died 1117-uu-uu
 0 @I5271608185130057937@ INDI
 1 NAME Berenguela de Barcelona, reina consorte de León y Castilla
 1 SEX F
 1 RFN geni:5271608185130057937
+1 SOUR Geni profile geni:6000000005598851255
+1 NOTE card dates: born 1116-uu-uu, died 1149-01-15
 0 @I6000000000898069208@ INDI
 1 NAME Estefania de Barcelona, vescomte consort de Dacs
 1 SEX F
 1 RFN geni:6000000000898069208
+1 SOUR Geni profile geni:6000000005598851255
+1 NOTE card dates: born 1118-uu-uu, died 1131-uu-uu
 0 @I6000000004533522361@ INDI
 1 NAME Almodis de Barcelona, vescomtessa de Bas
 1 SEX F
 1 RFN geni:6000000004533522361
+1 SOUR Geni profile geni:6000000005598851255
+1 NOTE card dates: born 1114-uu-uu, died 1171-uu-uu
 0 @I6000000001501000003@ INDI
 1 NAME Mafalda de Barcelona
 1 SEX F
 1 RFN geni:6000000001501000003
+1 SOUR Geni profile geni:6000000005598851255
 0 @I6000000004036410263@ INDI
 1 NAME Maria de Barcelona
 1 RFN geni:6000000004036410263
+1 SOUR Geni profile geni:6000000005598851255
+1 NOTE half sibling of geni:6000000005598851255, as the page says
 0 @F9990057020478795580@ FAM
 1 HUSB @I6000000000011075006@
 1 WIFE @I6000000000012602183@
 1 CHIL @I6000000005598851255@
-1 CHIL @I5271608185130057937@
-1 CHIL @I6000000000898069208@
-1 CHIL @I6000000001501000003@
-1 CHIL @I6000000002187750363@
-1 CHIL @I6000000004533522361@
 1 CHIL @I6000000010463529059@
 1 CHIL @I6000000010607133323@
+1 CHIL @I6000000002187750363@
+1 CHIL @I5271608185130057937@
+1 CHIL @I6000000000898069208@
+1 CHIL @I6000000004533522361@
+1 CHIL @I6000000001501000003@
 0 @F9990189394398944713@ FAM
 1 WIFE @I6000000005598851255@
+1 CHIL @I6000000014846965873@
 1 CHIL @I6000000007159201467@
 1 CHIL @I6000000007186404253@
-1 CHIL @I6000000014846965873@
 0 @F9990109936970357491@ FAM
 1 HUSB @I6000000007190573413@
 1 WIFE @I6000000005598851255@
+1 MARR
 0 TRLR

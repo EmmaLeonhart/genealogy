@@ -1,42 +1,55 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000179688632838
 0 @I6000000179688632838@ INDI
 1 NAME Pope Innocent XII
 1 SEX M
 1 RFN geni:6000000179688632838
+1 SOUR Geni profile geni:6000000179688632838
 0 @I6000000179688705822@ INDI
 1 NAME Francesco Pignatelli, IV marchese di Spinazzola
 1 SEX M
 1 RFN geni:6000000179688705822
+1 SOUR Geni profile geni:6000000179688632838
+1 NOTE card dates: born 1588-11-19, died 1620-06-18
 0 @I6000000179688915821@ INDI
 1 NAME Porzia Pignatelli, principessa di Minervino
 1 SEX F
 1 RFN geni:6000000179688915821
+1 SOUR Geni profile geni:6000000179688632838
+1 NOTE card dates: born 1589-10-02, died 1657-02-22
 0 @I6000000179689382821@ INDI
 1 NAME Paola Maria Pignatelli
 1 SEX F
 1 RFN geni:6000000179689382821
+1 SOUR Geni profile geni:6000000179688632838
+1 NOTE card dates: born 1606-08-29, died 1694-04-18
 0 @I6000000179689410821@ INDI
 1 NAME Marzio Pignatelli, II principe di Minervino
 1 SEX M
 1 RFN geni:6000000179689410821
+1 SOUR Geni profile geni:6000000179688632838
+1 NOTE card dates: born 1608-uu-uu, died 1679-10-15
 0 @I6000000179688689826@ INDI
 1 NAME Fabrizio Pignatelli, patrizio napoletano
 1 SEX M
 1 RFN geni:6000000179688689826
+1 SOUR Geni profile geni:6000000179688632838
+1 NOTE card dates: born 1612-10-14, died 1656-08-25
 0 @I6000000179689086829@ INDI
 1 NAME Luigi Pignatelli, patrizio napoletano
 1 SEX M
 1 RFN geni:6000000179689086829
+1 SOUR Geni profile geni:6000000179688632838
+1 NOTE card dates: born ?, died 1656-uu-uu
 0 @F9990077517365417944@ FAM
 1 HUSB @I6000000179688705822@
 1 WIFE @I6000000179688915821@
 1 CHIL @I6000000179688632838@
-1 CHIL @I6000000179688689826@
-1 CHIL @I6000000179689086829@
 1 CHIL @I6000000179689382821@
 1 CHIL @I6000000179689410821@
+1 CHIL @I6000000179688689826@
+1 CHIL @I6000000179689086829@
 0 TRLR

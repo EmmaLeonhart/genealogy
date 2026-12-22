@@ -1,36 +1,44 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000071638234914
 0 @I6000000071638234914@ INDI
 1 NAME Gardina Ghislieri
 1 SEX F
 1 RFN geni:6000000071638234914
+1 SOUR Geni profile geni:6000000071638234914
 0 @I6000000071638498897@ INDI
 1 NAME Paolo Ghislieri
 1 SEX M
 1 RFN geni:6000000071638498897
+1 SOUR Geni profile geni:6000000071638234914
 0 @I6000000071638272030@ INDI
 1 NAME Domenica Augeria (Angeleri di Sezzé)
 1 SEX F
 1 RFN geni:6000000071638272030
+1 SOUR Geni profile geni:6000000071638234914
 0 @I6000000071638133050@ INDI
 1 NAME Gerolamo de' Gibertis
 1 SEX M
 1 RFN geni:6000000071638133050
+1 SOUR Geni profile geni:6000000071638234914
 0 @I6000000071637497156@ INDI
 1 NAME Dominina de' Gibertis
 1 SEX F
 1 RFN geni:6000000071637497156
+1 SOUR Geni profile geni:6000000071638234914
 0 @I6000000071638439878@ INDI
 1 NAME Pope Saint Pius V
 1 SEX M
 1 RFN geni:6000000071638439878
+1 SOUR Geni profile geni:6000000071638234914
+1 NOTE card dates: born 1504-01-17, died 1572-05-01
 0 @I6000000175250621003@ INDI
 1 NAME Luciano Ghislieri
 1 SEX M
 1 RFN geni:6000000175250621003
+1 SOUR Geni profile geni:6000000071638234914
 0 @F9990234480644881048@ FAM
 1 HUSB @I6000000071638498897@
 1 WIFE @I6000000071638272030@
@@ -43,4 +51,5 @@
 0 @F9990222147901487998@ FAM
 1 HUSB @I6000000071638133050@
 1 WIFE @I6000000071638234914@
+1 MARR
 0 TRLR

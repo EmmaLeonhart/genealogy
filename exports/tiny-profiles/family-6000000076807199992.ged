@@ -1,24 +1,31 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000076807199992
 0 @I6000000076807199992@ INDI
 1 NAME Alexander Archibald Rhind of Carse
 1 SEX M
 1 RFN geni:6000000076807199992
+1 SOUR Geni profile geni:6000000076807199992
 0 @I6000000076805697475@ INDI
 1 NAME James Rhind of Carse
 1 SEX M
 1 RFN geni:6000000076805697475
+1 SOUR Geni profile geni:6000000076807199992
+1 NOTE card dates: born 1496-uu-uu, died ?
 0 @I6000000076733788713@ INDI
 1 NAME Janet Raitt of Hallgreen
 1 SEX F
 1 RFN geni:6000000076733788713
+1 SOUR Geni profile geni:6000000076807199992
+1 NOTE card dates: born 1508-uu-uu, died 1558-uu-uu
 0 @I6000000000497643885@ INDI
 1 NAME William Rhind of Carse
 1 SEX M
 1 RFN geni:6000000000497643885
+1 SOUR Geni profile geni:6000000076807199992
+1 NOTE card dates: born 1525-uu-uu, died 1575-uu-uu
 0 @F9990270623214669089@ FAM
 1 HUSB @I6000000076805697475@
 1 CHIL @I6000000076807199992@
@@ -28,4 +35,5 @@
 0 @F9990224618733457926@ FAM
 1 HUSB @I6000000076807199992@
 1 WIFE @I6000000076733788713@
+1 MARR
 0 TRLR

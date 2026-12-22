@@ -1,27 +1,35 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000167856262821
 0 @I6000000167856262821@ INDI
 1 NAME Astrid Monica Elisabet Eriksson
 1 SEX F
 1 RFN geni:6000000167856262821
+1 SOUR Geni profile geni:6000000167856262821
 0 @I6000000091348678897@ INDI
 1 NAME Karl Gustaf Isak Eriksson
 1 SEX M
 1 RFN geni:6000000091348678897
+1 SOUR Geni profile geni:6000000167856262821
+1 NOTE card dates: born 1912-04-14, died 1966-04-22
 0 @I6000000167852119822@ INDI
 1 NAME Ingrid Elvira Elisabet Eriksson
 1 SEX F
 1 RFN geni:6000000167852119822
+1 SOUR Geni profile geni:6000000167856262821
+1 NOTE card dates: born 1916-05-10, died 1998-11-23
 0 @I6000000167857079822@ INDI
 1 NAME Per Birger Rehnström
 1 SEX M
 1 RFN geni:6000000167857079822
+1 SOUR Geni profile geni:6000000167856262821
+1 NOTE card dates: born 1940-06-29, died 2015-08-20
 0 @I6000000167855775896@ INDI
 1 NAME <private> Rehnström
 1 RFN geni:6000000167855775896
+1 SOUR Geni profile geni:6000000167856262821
 0 @F9990030702003334422@ FAM
 1 HUSB @I6000000091348678897@
 1 WIFE @I6000000167852119822@
@@ -32,4 +40,5 @@
 0 @F9990047381607604791@ FAM
 1 HUSB @I6000000167857079822@
 1 WIFE @I6000000167856262821@
+1 MARR
 0 TRLR

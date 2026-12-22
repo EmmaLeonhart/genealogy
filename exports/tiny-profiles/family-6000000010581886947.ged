@@ -1,28 +1,36 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000010581886947
 0 @I6000000010581886947@ INDI
 1 NAME Erkki Kivalo
 1 SEX M
 1 RFN geni:6000000010581886947
+1 SOUR Geni profile geni:6000000010581886947
 0 @I6000000010581881619@ INDI
 1 NAME Pontus Rudolf Fredrik Kivalo
 1 SEX M
 1 RFN geni:6000000010581881619
+1 SOUR Geni profile geni:6000000010581886947
+1 NOTE card dates: born 1889-01-05, died 1953-07-04
 0 @I6000000010617296233@ INDI
 1 NAME Anna Maria Kivalo, Mittler, Helle
 1 SEX F
 1 RFN geni:6000000010617296233
+1 SOUR Geni profile geni:6000000010581886947
+1 NOTE card dates: born 1881-10-07, died 1966-06-18
 0 @I6000000081501298224@ INDI
 1 NAME Annikki Aino Marja Kivalo
 1 SEX F
 1 RFN geni:6000000081501298224
+1 SOUR Geni profile geni:6000000010581886947
 0 @I6000000081500235771@ INDI
 1 NAME Pekka Kivalo
 1 SEX M
 1 RFN geni:6000000081500235771
+1 SOUR Geni profile geni:6000000010581886947
+1 NOTE card dates: born 1919-01-06, died 2017-01-12
 0 @F9990025494572004919@ FAM
 1 HUSB @I6000000010581881619@
 1 WIFE @I6000000010617296233@
@@ -31,4 +39,5 @@
 0 @F9990166152388680720@ FAM
 1 HUSB @I6000000010581886947@
 1 WIFE @I6000000081501298224@
+1 MARR
 0 TRLR

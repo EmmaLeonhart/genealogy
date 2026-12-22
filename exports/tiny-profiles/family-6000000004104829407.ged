@@ -1,28 +1,36 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000004104829407
 0 @I6000000004104829407@ INDI
 1 NAME Olaf Pedersen
 1 SEX M
 1 RFN geni:6000000004104829407
+1 SOUR Geni profile geni:6000000004104829407
 0 @I6000000004104774460@ INDI
 1 NAME Hans Henrik Pedersen
 1 SEX M
 1 RFN geni:6000000004104774460
+1 SOUR Geni profile geni:6000000004104829407
+1 NOTE card dates: born 1893-03-28, died 1956-06-06
 0 @I6000000004104831194@ INDI
 1 NAME Jensine Larsen
 1 SEX F
 1 RFN geni:6000000004104831194
+1 SOUR Geni profile geni:6000000004104829407
+1 NOTE card dates: born 1888-09-10, died 1972-12-31
 0 @I6000000004104776583@ INDI
 1 NAME Anna Simone Pedersen
 1 SEX F
 1 RFN geni:6000000004104776583
+1 SOUR Geni profile geni:6000000004104829407
+1 NOTE card dates: born 1921-10-07, died 1992-05-11
 0 @I6000000004104675865@ INDI
 1 NAME Maria Pedersen
 1 SEX F
 1 RFN geni:6000000004104675865
+1 SOUR Geni profile geni:6000000004104829407
 0 @F9990166767579266534@ FAM
 1 HUSB @I6000000004104774460@
 1 WIFE @I6000000004104831194@
@@ -31,4 +39,5 @@
 0 @F9990202666839222124@ FAM
 1 HUSB @I6000000004104829407@
 1 WIFE @I6000000004104776583@
+1 MARR
 0 TRLR

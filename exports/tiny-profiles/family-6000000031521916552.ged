@@ -1,36 +1,45 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000031521916552
 0 @I6000000031521916552@ INDI
 1 NAME Guillaume II De Grimoard
 1 SEX M
 1 RFN geni:6000000031521916552
+1 SOUR Geni profile geni:6000000031521916552
 0 @I6000000031522314953@ INDI
 1 NAME Guillaume De Grimoard
 1 SEX M
 1 RFN geni:6000000031522314953
+1 SOUR Geni profile geni:6000000031521916552
+1 NOTE card dates: born 1250-uu-uu, died ?
 0 @I6000000031522057461@ INDI
 1 NAME ? De Mostuejouls
 1 SEX F
 1 RFN geni:6000000031522057461
+1 SOUR Geni profile geni:6000000031521916552
 0 @I6000000031521902773@ INDI
 1 NAME Amphélise De Montferrand
 1 SEX F
 1 RFN geni:6000000031521902773
+1 SOUR Geni profile geni:6000000031521916552
 0 @I6000000031522173042@ INDI
 1 NAME Isabelle De Grimoard
 1 SEX F
 1 RFN geni:6000000031522173042
+1 SOUR Geni profile geni:6000000031521916552
 0 @I6000000183986957910@ INDI
 1 NAME Pope Urban V
 1 SEX M
 1 RFN geni:6000000183986957910
+1 SOUR Geni profile geni:6000000031521916552
+1 NOTE card dates: born 1310-uu-uu, died 1370-12-19
 0 @I6000000183988046846@ INDI
 1 NAME Angel de Grimoard
 1 SEX M
 1 RFN geni:6000000183988046846
+1 SOUR Geni profile geni:6000000031521916552
 0 @F9990189354351513657@ FAM
 1 HUSB @I6000000031522314953@
 1 WIFE @I6000000031522057461@
@@ -43,4 +52,5 @@
 0 @F9990157667689900884@ FAM
 1 HUSB @I6000000031521916552@
 1 WIFE @I6000000031521902773@
+1 MARR
 0 TRLR

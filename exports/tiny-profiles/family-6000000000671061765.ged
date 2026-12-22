@@ -1,41 +1,53 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000000671061765
 0 @I6000000000671061765@ INDI
 1 NAME Sigvardt Amundsen Holck
 1 SEX M
 1 RFN geni:6000000000671061765
+1 SOUR Geni profile geni:6000000000671061765
 0 @I6000000001827531750@ INDI
 1 NAME Amund Gestson Kamp
 1 SEX M
 1 RFN geni:6000000001827531750
+1 SOUR Geni profile geni:6000000000671061765
+1 NOTE card dates: born 1460-uu-uu, died 1521-uu-uu
 0 @I6000000001827531760@ INDI
 1 NAME Anne Ottesdatter Rømer
 1 SEX F
 1 RFN geni:6000000001827531760
+1 SOUR Geni profile geni:6000000000671061765
+1 NOTE card dates: born 1470-uu-uu, died 1528-uu-uu
 0 @I6000000003645716125@ INDI
 1 NAME Margrethe Hansdatter Holck
 1 SEX F
 1 RFN geni:6000000003645716125
+1 SOUR Geni profile geni:6000000000671061765
+1 NOTE card dates: born 1501-uu-uu, died 1574-uu-uu
 0 @I6000000006976515164@ INDI
 1 NAME Hans Sigvardsen Holck
 1 SEX M
 1 RFN geni:6000000006976515164
+1 SOUR Geni profile geni:6000000000671061765
+1 NOTE card dates: born 1530-uu-uu, died 1593-uu-uu
 0 @I6000000001833628324@ INDI
 1 NAME Magdalene Sigvardsdatter Arctander
 1 SEX F
 1 RFN geni:6000000001833628324
+1 SOUR Geni profile geni:6000000000671061765
+1 NOTE card dates: born 1536-uu-uu, died 1595-11-19
 0 @F9990228046162584220@ FAM
 1 HUSB @I6000000001827531750@
 1 WIFE @I6000000001827531760@
 1 CHIL @I6000000000671061765@
 0 @F9990203122951330504@ FAM
 1 HUSB @I6000000000671061765@
-1 CHIL @I6000000001833628324@
 1 CHIL @I6000000006976515164@
+1 CHIL @I6000000001833628324@
 0 @F9990080810536374614@ FAM
 1 HUSB @I6000000000671061765@
 1 WIFE @I6000000003645716125@
+1 MARR
 0 TRLR

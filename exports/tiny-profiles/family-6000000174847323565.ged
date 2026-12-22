@@ -1,32 +1,42 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000174847323565
 0 @I6000000174847323565@ INDI
 1 NAME Giovanna Prignano
 1 SEX F
 1 RFN geni:6000000174847323565
+1 SOUR Geni profile geni:6000000174847323565
 0 @I6000000015319810478@ INDI
 1 NAME Antonio Ruffo, 4°conte di Montalto
 1 SEX M
 1 RFN geni:6000000015319810478
+1 SOUR Geni profile geni:6000000174847323565
+1 NOTE card dates: born ?, died 1383-uu-uu
 0 @I6000000015319836466@ INDI
 1 NAME Giovanella Sanseverino
 1 SEX F
 1 RFN geni:6000000015319836466
+1 SOUR Geni profile geni:6000000174847323565
 0 @I6000000174849656050@ INDI
 1 NAME Francesco Prignano, "Butillo" principe di Capua
 1 SEX M
 1 RFN geni:6000000174849656050
+1 SOUR Geni profile geni:6000000174847323565
+1 NOTE card dates: born 1355-uu-uu, died 1391-04-05
 0 @I6000000015352894495@ INDI
 1 NAME Covella Ruffo, contessa di Altomonte
 1 SEX F
 1 RFN geni:6000000015352894495
+1 SOUR Geni profile geni:6000000174847323565
+1 NOTE card dates: born 1378-uu-uu, died 1447-07-uu
 0 @I6000000020815000968@ INDI
 1 NAME Carlo Ruffo, 5°conte di Montalto
 1 SEX M
 1 RFN geni:6000000020815000968
+1 SOUR Geni profile geni:6000000174847323565
+1 NOTE card dates: born ?, died 1414-uu-uu
 0 @F9990175351238754251@ FAM
 1 HUSB @I6000000015319810478@
 1 WIFE @I6000000015319836466@
@@ -36,4 +46,5 @@
 0 @F9990269538383972493@ FAM
 1 HUSB @I6000000174849656050@
 1 WIFE @I6000000174847323565@
+1 MARR
 0 TRLR

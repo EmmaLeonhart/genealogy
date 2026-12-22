@@ -1,28 +1,37 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000002625917550
 0 @I6000000002625917550@ INDI
 1 NAME Kentucky Representative Andy Barr
 1 SEX M
 1 RFN geni:6000000002625917550
+1 SOUR Geni profile geni:6000000002625917550
 0 @I6000000002625917538@ INDI
 1 NAME <private> Barr
 1 RFN geni:6000000002625917538
+1 SOUR Geni profile geni:6000000002625917550
+1 NOTE parent of geni:6000000002625917550, as the page says
 0 @I6000000002625917533@ INDI
 1 NAME <private> Faulconer
 1 RFN geni:6000000002625917533
+1 SOUR Geni profile geni:6000000002625917550
+1 NOTE parent of geni:6000000002625917550, as the page says
 0 @I6000000040197388794@ INDI
 1 NAME Eleanor Carol Barr
 1 SEX F
 1 RFN geni:6000000040197388794
+1 SOUR Geni profile geni:6000000002625917550
+1 NOTE card dates: born 1981-uu-uu, died 2020-06-16
 0 @I6000000002625917545@ INDI
 1 NAME <private> Barr
 1 RFN geni:6000000002625917545
+1 SOUR Geni profile geni:6000000002625917550
 0 @I6000000002625917555@ INDI
 1 NAME <private> Barr
 1 RFN geni:6000000002625917555
+1 SOUR Geni profile geni:6000000002625917550
 0 @F9990003522793807270@ FAM
 1 CHIL @I6000000002625917550@
 1 CHIL @I6000000002625917545@
@@ -30,4 +39,5 @@
 0 @F9990066048228169593@ FAM
 1 HUSB @I6000000002625917550@
 1 WIFE @I6000000040197388794@
+1 MARR
 0 TRLR

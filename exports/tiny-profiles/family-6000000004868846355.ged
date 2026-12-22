@@ -1,59 +1,87 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000004868846355
 0 @I6000000004868846355@ INDI
 1 NAME Robert VIII, Dauphin d'Auvergne
 1 SEX M
 1 RFN geni:6000000004868846355
+1 SOUR Geni profile geni:6000000004868846355
 0 @I6000000003827599416@ INDI
 1 NAME Robert II, dauphin d'Auvergne
 1 SEX M
 1 RFN geni:6000000003827599416
+1 SOUR Geni profile geni:6000000004868846355
+1 NOTE card dates: born 1238-uu-uu, died 1281-03-21
 0 @I6000000003827599409@ INDI
 1 NAME Mahaut d'Auvergne
 1 SEX F
 1 RFN geni:6000000003827599409
+1 SOUR Geni profile geni:6000000004868846355
+1 NOTE card dates: born 1230-uu-uu, died 1280-08-21
 0 @I6000000001501057114@ INDI
 1 NAME Alixente de Mercoeur
 1 SEX F
 1 RFN geni:6000000001501057114
+1 SOUR Geni profile geni:6000000004868846355
+1 NOTE card dates: born 1245-uu-uu, died 1286-07-15
 0 @I6000000011285879194@ INDI
 1 NAME Isabeau de Châtillon-en-Bazois, dame de Jaligny
 1 SEX F
 1 RFN geni:6000000011285879194
+1 SOUR Geni profile geni:6000000004868846355
+1 NOTE card dates: born 1265-uu-uu, died 1297-09-01
 0 @I6000000002576749321@ INDI
 1 NAME Jean I d'Auvergne, comte de Clermont
 1 SEX M
 1 RFN geni:6000000002576749321
+1 SOUR Geni profile geni:6000000004868846355
+1 NOTE card dates: born 1286-uu-uu, died 1351-03-10
 0 @I6000000000571789704@ INDI
 1 NAME Robert IV d'Auvergne, seigneur de Saint-Ilpize
 1 SEX M
 1 RFN geni:6000000000571789704
+1 SOUR Geni profile geni:6000000004868846355
+1 NOTE card dates: born 1290-uu-uu, died 1330-10-19
 0 @I6000000175363106019@ INDI
 1 NAME Isabeau (Ysabelle) de Clermont (Dauphin, d'Auvergne), Dauphine d'Auvergne
 1 SEX F
 1 RFN geni:6000000175363106019
+1 SOUR Geni profile geni:6000000004868846355
+1 NOTE card dates: born 1294-uu-uu, died 1327-03-07
 0 @I6000000000172382092@ INDI
 1 NAME Mahaut d'Auvergne
 1 SEX F
 1 RFN geni:6000000000172382092
+1 SOUR Geni profile geni:6000000004868846355
+1 NOTE card dates: born 1270-uu-uu, died 1326-uu-uu
 0 @I6000000002188383250@ INDI
 1 NAME Beatrix d'Auvergne
 1 SEX F
 1 RFN geni:6000000002188383250
+1 SOUR Geni profile geni:6000000004868846355
+1 NOTE card dates: born 1268-uu-uu, died ?
 0 @I6000000002188383278@ INDI
 1 NAME Jeanne d'Auvergne
 1 SEX F
 1 RFN geni:6000000002188383278
+1 SOUR Geni profile geni:6000000004868846355
+1 NOTE card dates: born 1273-uu-uu, died ?
 0 @I6000000004868846022@ INDI
 1 NAME Guillaume de Poitiers-Valentinois, Seigneur de Saint-Vallier
 1 SEX M
 1 RFN geni:6000000004868846022
+1 SOUR Geni profile geni:6000000004868846355
+1 NOTE stepson of geni:6000000004868846355, as the page says
+1 NOTE card dates: born 1268-uu-uu, died 1315-uu-uu
 0 @I6000000003827791919@ INDI
 1 NAME Marie de Châteauvillain
+1 SEX F
 1 RFN geni:6000000003827791919
+1 SOUR Geni profile geni:6000000004868846355
+1 NOTE stepdaughter of geni:6000000004868846355, as the page says
+1 NOTE card dates: born 1288-uu-uu, died 1335-11-06
 0 @F9990211047033478353@ FAM
 1 HUSB @I6000000003827599416@
 1 WIFE @I6000000003827599409@
@@ -63,13 +91,15 @@
 1 CHIL @I6000000002188383278@
 0 @F9990113944206756473@ FAM
 1 HUSB @I6000000004868846355@
-1 CHIL @I6000000000571789704@
 1 CHIL @I6000000002576749321@
+1 CHIL @I6000000000571789704@
 1 CHIL @I6000000175363106019@
 0 @F9990239302720498772@ FAM
 1 HUSB @I6000000004868846355@
 1 WIFE @I6000000001501057114@
+1 MARR
 0 @F9990145977548188468@ FAM
 1 HUSB @I6000000004868846355@
 1 WIFE @I6000000011285879194@
+1 MARR
 0 TRLR

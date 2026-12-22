@@ -1,36 +1,49 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000216588272880
 0 @I6000000216588272880@ INDI
 1 NAME Torger Olsen Ålgård
 1 SEX M
 1 RFN geni:6000000216588272880
+1 SOUR Geni profile geni:6000000216588272880
 0 @I6000000116694298987@ INDI
 1 NAME Ola Helgeson Lima
 1 SEX M
 1 RFN geni:6000000116694298987
+1 SOUR Geni profile geni:6000000216588272880
+1 NOTE card dates: born 1796-uu-uu, died 1839-uu-uu
 0 @I6000000178280363847@ INDI
 1 NAME Anna Ådnesdatter Lima
 1 SEX F
 1 RFN geni:6000000178280363847
+1 SOUR Geni profile geni:6000000216588272880
+1 NOTE card dates: born 1802-uu-uu, died 1868-11-28
 0 @I6000000216588093869@ INDI
 1 NAME Gurine Kristoffersdatter
 1 SEX F
 1 RFN geni:6000000216588093869
+1 SOUR Geni profile geni:6000000216588272880
+1 NOTE card dates: born 1814-07-22, died 1887-08-30
 0 @I6000000169290620960@ INDI
 1 NAME Ole Andreas Torgersen Ålgård
 1 SEX M
 1 RFN geni:6000000169290620960
+1 SOUR Geni profile geni:6000000216588272880
+1 NOTE card dates: born 1854-09-06, died 1909-11-08
 0 @I6000000216589326831@ INDI
 1 NAME Ane Christine Torgersdatter
 1 SEX F
 1 RFN geni:6000000216589326831
+1 SOUR Geni profile geni:6000000216588272880
+1 NOTE card dates: born 1855-12-01, died 1915-01-22
 0 @I6000000182737012832@ INDI
 1 NAME Ådne Olsson Lima Kyllingstad. Lima
 1 SEX M
 1 RFN geni:6000000182737012832
+1 SOUR Geni profile geni:6000000216588272880
+1 NOTE card dates: born 1829-01-29, died ?
 0 @F9990181934920929954@ FAM
 1 HUSB @I6000000116694298987@
 1 WIFE @I6000000178280363847@
@@ -43,4 +56,5 @@
 0 @F9990270209533006440@ FAM
 1 HUSB @I6000000216588272880@
 1 WIFE @I6000000216588093869@
+1 MARR
 0 TRLR

@@ -1,61 +1,80 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000202543587856
 0 @I6000000202543587856@ INDI
 1 NAME Ola Marselius Eriksen Hogstad
 1 SEX M
 1 RFN geni:6000000202543587856
+1 SOUR Geni profile geni:6000000202543587856
 0 @I6000000023250386912@ INDI
 1 NAME Ola Erikson Hogstad
 1 SEX M
 1 RFN geni:6000000023250386912
+1 SOUR Geni profile geni:6000000202543587856
+1 NOTE card dates: born 1859-02-04, died 1915-uu-uu
 0 @I6000000023250155337@ INDI
 1 NAME Maria Toresdatter Hogstad
 1 SEX F
 1 RFN geni:6000000023250155337
+1 SOUR Geni profile geni:6000000202543587856
+1 NOTE card dates: born 1856-01-27, died ?
 0 @I6000000005606886827@ INDI
 1 NAME Anna Elisabet Martinsdatter Hogstad
 1 SEX F
 1 RFN geni:6000000005606886827
+1 SOUR Geni profile geni:6000000202543587856
+1 NOTE card dates: born 1894-03-12, died 1986-01-18
 0 @I6000000005607206537@ INDI
 1 NAME Helga Hogstad
 1 SEX F
 1 RFN geni:6000000005607206537
+1 SOUR Geni profile geni:6000000202543587856
 0 @I6000000202543852845@ INDI
 1 NAME Mathilde Maria Olsdatter Hogstad
 1 SEX F
 1 RFN geni:6000000202543852845
+1 SOUR Geni profile geni:6000000202543587856
+1 NOTE card dates: born 1886-uu-uu, died ?
 0 @I6000000202544080826@ INDI
 1 NAME Inga Maria Olsdatter Hogstad
 1 SEX F
 1 RFN geni:6000000202544080826
+1 SOUR Geni profile geni:6000000202543587856
+1 NOTE card dates: born 1888-uu-uu, died ?
 0 @I6000000202544193827@ INDI
 1 NAME Erik Olsen Hogstad
 1 SEX M
 1 RFN geni:6000000202544193827
+1 SOUR Geni profile geni:6000000202543587856
+1 NOTE card dates: born 1890-uu-uu, died ?
 0 @I6000000202543379841@ INDI
 1 NAME Torvald Olsen Hogstad
 1 SEX M
 1 RFN geni:6000000202543379841
+1 SOUR Geni profile geni:6000000202543587856
+1 NOTE card dates: born 1892-uu-uu, died ?
 0 @I6000000023249806593@ INDI
 1 NAME Malena Olsdatter Øksnevad
 1 SEX F
 1 RFN geni:6000000023249806593
+1 SOUR Geni profile geni:6000000202543587856
+1 NOTE card dates: born 1897-02-19, died ?
 0 @F9990135488049513915@ FAM
 1 HUSB @I6000000023250386912@
 1 WIFE @I6000000023250155337@
 1 CHIL @I6000000202543587856@
-1 CHIL @I6000000023249806593@
-1 CHIL @I6000000202543379841@
 1 CHIL @I6000000202543852845@
 1 CHIL @I6000000202544080826@
 1 CHIL @I6000000202544193827@
+1 CHIL @I6000000202543379841@
+1 CHIL @I6000000023249806593@
 0 @F9990102096515937214@ FAM
 1 HUSB @I6000000202543587856@
 1 CHIL @I6000000005607206537@
 0 @F9990071413889251504@ FAM
 1 HUSB @I6000000202543587856@
 1 WIFE @I6000000005606886827@
+1 MARR
 0 TRLR

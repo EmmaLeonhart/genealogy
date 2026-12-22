@@ -1,36 +1,47 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000002527461568
 0 @I6000000002527461568@ INDI
 1 NAME Thorgil Vikingsson Måge
 1 SEX M
 1 RFN geni:6000000002527461568
+1 SOUR Geni profile geni:6000000002527461568
 0 @I6000000002893299372@ INDI
 1 NAME Viking Finnson Aga
 1 SEX M
 1 RFN geni:6000000002893299372
+1 SOUR Geni profile geni:6000000002527461568
+1 NOTE card dates: born 1400-uu-uu, died 1469-uu-uu
 0 @I6000000007425999847@ INDI
 1 NAME NN
 1 SEX F
 1 RFN geni:6000000007425999847
+1 SOUR Geni profile geni:6000000002527461568
 0 @I6000000003043868925@ INDI
 1 NAME Gudrun Ormsdatter Lydvo
 1 SEX F
 1 RFN geni:6000000003043868925
+1 SOUR Geni profile geni:6000000002527461568
+1 NOTE card dates: born 1455-uu-uu, died 1538-uu-uu
 0 @I6000000002330980548@ INDI
 1 NAME Gyrild Torgilsdatter Galtung
 1 SEX F
 1 RFN geni:6000000002330980548
+1 SOUR Geni profile geni:6000000002527461568
+1 NOTE card dates: born 1470-uu-uu, died 1515-uu-uu
 0 @I6000000076850068547@ INDI
 1 NAME Marita Torgilsdatter Aga
 1 SEX F
 1 RFN geni:6000000076850068547
+1 SOUR Geni profile geni:6000000002527461568
+1 NOTE card dates: born 1497-uu-uu, died ?
 0 @I6000000007426143260@ INDI
 1 NAME N.N. Vikingsdatter Talgje
 1 SEX F
 1 RFN geni:6000000007426143260
+1 SOUR Geni profile geni:6000000002527461568
 0 @F9990188851091358872@ FAM
 1 HUSB @I6000000002893299372@
 1 WIFE @I6000000007425999847@
@@ -43,4 +54,5 @@
 0 @F9990119343091639966@ FAM
 1 HUSB @I6000000002527461568@
 1 WIFE @I6000000003043868925@
+1 MARR
 0 TRLR

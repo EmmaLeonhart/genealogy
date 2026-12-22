@@ -1,24 +1,31 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000121159833867
 0 @I6000000121159833867@ INDI
 1 NAME Gertrude Mary Cox
 1 SEX F
 1 RFN geni:6000000121159833867
+1 SOUR Geni profile geni:6000000121159833867
 0 @I6000000184462445839@ INDI
 1 NAME John William Allen Cox
 1 SEX M
 1 RFN geni:6000000184462445839
+1 SOUR Geni profile geni:6000000121159833867
+1 NOTE card dates: born 1865-07-27, died 1949-11-19
 0 @I6000000121159665821@ INDI
 1 NAME Emmaline Catherine "Emma" Cox
 1 SEX F
 1 RFN geni:6000000121159665821
+1 SOUR Geni profile geni:6000000121159833867
+1 NOTE card dates: born 1870-03-19, died 1956-04-06
 0 @I6000000184460755924@ INDI
 1 NAME Hazel Mateal Waterhouse
 1 SEX F
 1 RFN geni:6000000184460755924
+1 SOUR Geni profile geni:6000000121159833867
+1 NOTE card dates: born 1898-11-24, died 1958-uu-uu
 0 @F9990232783869388419@ FAM
 1 HUSB @I6000000184462445839@
 1 WIFE @I6000000121159665821@

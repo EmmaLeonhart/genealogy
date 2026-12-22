@@ -1,76 +1,113 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000012724604098
 0 @I6000000012724604098@ INDI
 1 NAME Cristina de Noruega, infanta consorte de Castilla
 1 SEX F
 1 RFN geni:6000000012724604098
+1 SOUR Geni profile geni:6000000012724604098
 0 @I6000000000351087701@ INDI
 1 NAME Håkon IV, king of Norway
 1 SEX M
 1 RFN geni:6000000000351087701
+1 SOUR Geni profile geni:6000000012724604098
+1 NOTE card dates: born 1204-06-uu, died 1263-12-16
 0 @I6000000007549309632@ INDI
 1 NAME Margrete Skulesdotter Rein
 1 SEX F
 1 RFN geni:6000000007549309632
+1 SOUR Geni profile geni:6000000012724604098
+1 NOTE card dates: born 1208-uu-uu, died 1270-uu-uu
 0 @I6000000003243441055@ INDI
 1 NAME Felipe de Castilla y León, señor de Valdecorneja
 1 SEX M
 1 RFN geni:6000000003243441055
+1 SOUR Geni profile geni:6000000012724604098
+1 NOTE card dates: born 1231-uu-uu, died 1274-11-28
 0 @I4924448917970137597@ INDI
 1 NAME James I the Conqueror, King of Aragon
 1 SEX M
 1 RFN geni:4924448917970137597
+1 SOUR Geni profile geni:6000000012724604098
+1 NOTE card dates: born 1208-02-02, died 1276-07-27
 0 @I6000000014571490084@ INDI
 1 NAME Olav Håkonsson av Norge
 1 SEX M
 1 RFN geni:6000000014571490084
+1 SOUR Geni profile geni:6000000012724604098
+1 NOTE card dates: born 1227-uu-uu, died 1240-uu-uu
 0 @I356575805210011493@ INDI
 1 NAME Haakon "The Young", King of Norway
 1 SEX M
 1 RFN geni:356575805210011493
+1 SOUR Geni profile geni:6000000012724604098
+1 NOTE card dates: born 1232-11-10, died 1257-04-30
 0 @I6000000000351087690@ INDI
 1 NAME Magnus VI Haakonsson, king of Norway
 1 SEX M
 1 RFN geni:6000000000351087690
+1 SOUR Geni profile geni:6000000012724604098
+1 NOTE card dates: born 1238-05-01, died 1280-05-09
 0 @I6000000007511733702@ INDI
 1 NAME Sigurd Haakonsson, av Norge
 1 SEX M
 1 RFN geni:6000000007511733702
+1 SOUR Geni profile geni:6000000012724604098
+1 NOTE half sibling of geni:6000000012724604098, as the page says
 0 @I6000000001198860794@ INDI
 1 NAME Cecilía Håkonsdotter, of Norway
 1 SEX F
 1 RFN geni:6000000001198860794
+1 SOUR Geni profile geni:6000000012724604098
+1 NOTE half sibling of geni:6000000012724604098, as the page says
 0 @I6000000037522317182@ INDI
 1 NAME Felipe de Castilla y Rodríguez de Castro, died young
+1 SEX M
 1 RFN geni:6000000037522317182
+1 SOUR Geni profile geni:6000000012724604098
+1 NOTE stepson of geni:6000000012724604098, as the page says
 0 @I6000000037522376123@ INDI
 1 NAME Beatriz Fernandez de Castilla
+1 SEX F
 1 RFN geni:6000000037522376123
+1 SOUR Geni profile geni:6000000012724604098
+1 NOTE stepdaughter of geni:6000000012724604098, as the page says
+1 NOTE card dates: born ?, died 1340-uu-uu
 0 @I6000000005749887194@ INDI
 1 NAME Alfonso de Aragón
+1 SEX M
 1 RFN geni:6000000005749887194
+1 SOUR Geni profile geni:6000000012724604098
+1 NOTE ex-partner's son of geni:6000000012724604098, as the page says
+1 NOTE card dates: born 1222-uu-uu, died 1260-03-26
 0 @I4924524160660049048@ INDI
 1 NAME Violante de Aragón, reina consorte de Castilla
 1 SEX F
 1 RFN geni:4924524160660049048
+1 SOUR Geni profile geni:6000000012724604098
+1 NOTE ex-partner's daughter of geni:6000000012724604098, as the page says
+1 NOTE card dates: born 1236-uu-uu, died 1301-uu-uu
 0 @I4876333121950131142@ INDI
 1 NAME Constanza de Aragón, señora consorte de Escalona
 1 SEX F
 1 RFN geni:4876333121950131142
+1 SOUR Geni profile geni:6000000012724604098
+1 NOTE ex-partner's daughter of geni:6000000012724604098, as the page says
+1 NOTE card dates: born 1238-uu-uu, died 1275-uu-uu
 0 @F9990136778035659757@ FAM
 1 HUSB @I6000000000351087701@
 1 WIFE @I6000000007549309632@
 1 CHIL @I6000000012724604098@
+1 CHIL @I6000000014571490084@
 1 CHIL @I356575805210011493@
 1 CHIL @I6000000000351087690@
-1 CHIL @I6000000014571490084@
-0 @F9990224837523300423@ FAM
-1 HUSB @I4924448917970137597@
-1 WIFE @I6000000012724604098@
 0 @F9990163063513729154@ FAM
 1 HUSB @I6000000003243441055@
+1 WIFE @I6000000012724604098@
+1 MARR
+0 @F9990224837523300423@ FAM
+1 HUSB @I4924448917970137597@
 1 WIFE @I6000000012724604098@
 0 TRLR

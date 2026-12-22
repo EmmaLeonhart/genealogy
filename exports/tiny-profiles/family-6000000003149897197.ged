@@ -1,46 +1,62 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000003149897197
 0 @I6000000003149897197@ INDI
 1 NAME Adolf Hoel
 1 SEX M
 1 RFN geni:6000000003149897197
+1 SOUR Geni profile geni:6000000003149897197
 0 @I6000000035303908447@ INDI
 1 NAME Martin Olsen Hoel
 1 SEX M
 1 RFN geni:6000000035303908447
+1 SOUR Geni profile geni:6000000003149897197
+1 NOTE card dates: born 1848-04-14, died 1914-uu-uu
 0 @I6000000011014714867@ INDI
 1 NAME Anne Hoel
 1 SEX F
 1 RFN geni:6000000011014714867
+1 SOUR Geni profile geni:6000000003149897197
+1 NOTE card dates: born 1851-11-13, died 1923-uu-uu
 0 @I6000000003149528685@ INDI
 1 NAME Elisabeth Birgitte Fredrikke Hoel
 1 SEX F
 1 RFN geni:6000000003149528685
+1 SOUR Geni profile geni:6000000003149897197
+1 NOTE card dates: born 1881-03-23, died 1964-02-14
 0 @I6000000121394013000@ INDI
 1 NAME <private> Hoel
 1 RFN geni:6000000121394013000
+1 SOUR Geni profile geni:6000000003149897197
+1 NOTE card dates: born 1883-uu-uu, died ?
 0 @I6000000121393870916@ INDI
 1 NAME Olga Marie Hoel
 1 SEX F
 1 RFN geni:6000000121393870916
+1 SOUR Geni profile geni:6000000003149897197
+1 NOTE card dates: born 1885-09-21, died ?
 0 @I6000000121393152122@ INDI
 1 NAME <private> Hoel
 1 RFN geni:6000000121393152122
+1 SOUR Geni profile geni:6000000003149897197
+1 NOTE card dates: born 1889-10-14, died ?
 0 @I6000000121393578029@ INDI
 1 NAME <private> (Hoel)
 1 RFN geni:6000000121393578029
+1 SOUR Geni profile geni:6000000003149897197
+1 NOTE card dates: born 1891-09-06, died ?
 0 @F9990098986022424753@ FAM
 1 HUSB @I6000000035303908447@
 1 WIFE @I6000000011014714867@
 1 CHIL @I6000000003149897197@
+1 CHIL @I6000000121394013000@
+1 CHIL @I6000000121393870916@
 1 CHIL @I6000000121393152122@
 1 CHIL @I6000000121393578029@
-1 CHIL @I6000000121393870916@
-1 CHIL @I6000000121394013000@
 0 @F9990199390133211520@ FAM
 1 HUSB @I6000000003149897197@
 1 WIFE @I6000000003149528685@
+1 MARR
 0 TRLR

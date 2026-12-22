@@ -1,35 +1,47 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000019519065150
 0 @I6000000019519065150@ INDI
 1 NAME Anton Johnson Fridrichsen
 1 SEX M
 1 RFN geni:6000000019519065150
+1 SOUR Geni profile geni:6000000019519065150
 0 @I6000000015190127614@ INDI
 1 NAME Jacob Skavland Fridrichsen
 1 SEX M
 1 RFN geni:6000000015190127614
+1 SOUR Geni profile geni:6000000019519065150
+1 NOTE card dates: born 1852-03-16, died 1915-06-29
 0 @I6000000015190192210@ INDI
 1 NAME Maria Fridrichsen
 1 SEX F
 1 RFN geni:6000000015190192210
+1 SOUR Geni profile geni:6000000019519065150
+1 NOTE card dates: born 1865-07-21, died 1941-01-09
 0 @I6000000019519080162@ INDI
 1 NAME Signe "Ninni" Ullman
 1 SEX F
 1 RFN geni:6000000019519080162
+1 SOUR Geni profile geni:6000000019519065150
+1 NOTE card dates: born 1891-07-23, died 1980-11-26
 0 @I6000000178513318889@ INDI
 1 NAME <private> Hedberg (Fridrichsen)
 1 RFN geni:6000000178513318889
+1 SOUR Geni profile geni:6000000019519065150
 0 @I6000000037882773182@ INDI
 1 NAME Kjeld Stub Fridrichsen
 1 SEX M
 1 RFN geni:6000000037882773182
+1 SOUR Geni profile geni:6000000019519065150
+1 NOTE card dates: born 1898-05-16, died 1967-10-11
 0 @I6000000178513328897@ INDI
 1 NAME Ellen Susanne Høeg
 1 SEX F
 1 RFN geni:6000000178513328897
+1 SOUR Geni profile geni:6000000019519065150
+1 NOTE card dates: born 1900-03-06, died 1955-04-13
 0 @F9990055623519927509@ FAM
 1 HUSB @I6000000015190127614@
 1 WIFE @I6000000015190192210@
@@ -42,4 +54,5 @@
 0 @F9990109378059659748@ FAM
 1 HUSB @I6000000019519065150@
 1 WIFE @I6000000019519080162@
+1 MARR
 0 TRLR

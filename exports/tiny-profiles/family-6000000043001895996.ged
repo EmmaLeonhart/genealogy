@@ -1,46 +1,60 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000043001895996
 0 @I6000000043001895996@ INDI
 1 NAME Arie Noordtzij
 1 SEX M
 1 RFN geni:6000000043001895996
+1 SOUR Geni profile geni:6000000043001895996
 0 @I6000000037668166291@ INDI
 1 NAME ds. Maarten Noordtzij
 1 SEX M
 1 RFN geni:6000000037668166291
+1 SOUR Geni profile geni:6000000043001895996
+1 NOTE card dates: born 1840-10-19, died 1915-02-09
 0 @I6000000037668077327@ INDI
 1 NAME Frouwina de Cock
 1 SEX F
 1 RFN geni:6000000037668077327
+1 SOUR Geni profile geni:6000000043001895996
+1 NOTE card dates: born 1847-10-02, died 1922-11-25
 0 @I6000000070199210013@ INDI
 1 NAME Louise Alice Aimée Pétôr
 1 SEX F
 1 RFN geni:6000000070199210013
+1 SOUR Geni profile geni:6000000043001895996
+1 NOTE card dates: born 1883-uu-uu, died 1963-uu-uu
 0 @I6000000070198664092@ INDI
 1 NAME Liliane Frouwina Louisa Noordtzij
 1 SEX F
 1 RFN geni:6000000070198664092
+1 SOUR Geni profile geni:6000000043001895996
+1 NOTE card dates: born 1904-07-17, died ?
 0 @I6000000063320963942@ INDI
 1 NAME Anna Helena Noordtzij
 1 SEX F
 1 RFN geni:6000000063320963942
+1 SOUR Geni profile geni:6000000043001895996
+1 NOTE card dates: born 1869-09-08, died 1942-03-18
 0 @I6000000030228782988@ INDI
 1 NAME Johannes Noordzij
 1 SEX M
 1 RFN geni:6000000030228782988
+1 SOUR Geni profile geni:6000000043001895996
+1 NOTE card dates: born 1875-uu-uu, died ?
 0 @F9990228465561946886@ FAM
 1 HUSB @I6000000037668166291@
 1 WIFE @I6000000037668077327@
 1 CHIL @I6000000043001895996@
-1 CHIL @I6000000030228782988@
 1 CHIL @I6000000063320963942@
+1 CHIL @I6000000030228782988@
 0 @F9990087298656612989@ FAM
 1 HUSB @I6000000043001895996@
 1 CHIL @I6000000070198664092@
 0 @F9990110980827289242@ FAM
 1 HUSB @I6000000043001895996@
 1 WIFE @I6000000070199210013@
+1 MARR
 0 TRLR

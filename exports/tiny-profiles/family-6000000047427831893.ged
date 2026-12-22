@@ -1,36 +1,47 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000047427831893
 0 @I6000000047427831893@ INDI
 1 NAME Moses Coit Tyler
 1 SEX M
 1 RFN geni:6000000047427831893
+1 SOUR Geni profile geni:6000000047427831893
 0 @I6000000047430544861@ INDI
 1 NAME Elisha Tyler
 1 SEX M
 1 RFN geni:6000000047430544861
+1 SOUR Geni profile geni:6000000047427831893
+1 NOTE card dates: born 1794-11-02, died 1857-02-05
 0 @I6000000007418255926@ INDI
 1 NAME Mary Tyler
 1 SEX F
 1 RFN geni:6000000007418255926
+1 SOUR Geni profile geni:6000000047427831893
+1 NOTE card dates: born 1807-08-18, died 1894-02-02
 0 @I6000000047429083986@ INDI
 1 NAME Jeannette Tyler
 1 SEX F
 1 RFN geni:6000000047429083986
+1 SOUR Geni profile geni:6000000047427831893
+1 NOTE card dates: born ?, died 1917-04-uu
 0 @I6000000047430357821@ INDI
 1 NAME Edward Tyler
 1 SEX M
 1 RFN geni:6000000047430357821
+1 SOUR Geni profile geni:6000000047427831893
 0 @I6000000047430033911@ INDI
 1 NAME Jessica Austin
 1 SEX F
 1 RFN geni:6000000047430033911
+1 SOUR Geni profile geni:6000000047427831893
 0 @I6000000221545432831@ INDI
 1 NAME Olive Coit Miller
 1 SEX F
 1 RFN geni:6000000221545432831
+1 SOUR Geni profile geni:6000000047427831893
+1 NOTE card dates: born 1837-07-03, died ?
 0 @F9990086971399345031@ FAM
 1 HUSB @I6000000047430544861@
 1 WIFE @I6000000007418255926@
@@ -38,9 +49,10 @@
 1 CHIL @I6000000221545432831@
 0 @F9990012252704971132@ FAM
 1 HUSB @I6000000047427831893@
-1 CHIL @I6000000047430033911@
 1 CHIL @I6000000047430357821@
+1 CHIL @I6000000047430033911@
 0 @F9990152250218537102@ FAM
 1 HUSB @I6000000047427831893@
 1 WIFE @I6000000047429083986@
+1 MARR
 0 TRLR

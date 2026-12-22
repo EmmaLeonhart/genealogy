@@ -1,44 +1,54 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000039737494589
 0 @I6000000039737494589@ INDI
 1 NAME Cristóbal Holzapfel Ossa
 1 SEX M
 1 RFN geni:6000000039737494589
+1 SOUR Geni profile geni:6000000039737494589
 0 @I6000000039737511710@ INDI
 1 NAME Humberto Joaquín Holzapfel Anwandter
 1 SEX M
 1 RFN geni:6000000039737511710
+1 SOUR Geni profile geni:6000000039737494589
+1 NOTE card dates: born 1922-09-16, died 2008-05-10
 0 @I6000000039736774784@ INDI
 1 NAME Cecilia Ossa Silva
 1 SEX F
 1 RFN geni:6000000039736774784
+1 SOUR Geni profile geni:6000000039737494589
+1 NOTE card dates: born 1927-04-14, died 2013-11-uu
 0 @I6000000206532421829@ INDI
 1 NAME <private> (Holzapfel Ossa)
 1 RFN geni:6000000206532421829
+1 SOUR Geni profile geni:6000000039737494589
 0 @I6000000206533190827@ INDI
 1 NAME <private> Holzapfel Ossa
 1 RFN geni:6000000206533190827
+1 SOUR Geni profile geni:6000000039737494589
 0 @I6000000039737940849@ INDI
 1 NAME Consuelo Holzapfel Ossa
 1 SEX F
 1 RFN geni:6000000039737940849
+1 SOUR Geni profile geni:6000000039737494589
 0 @I6000000206533258856@ INDI
 1 NAME Clemente Holzapfel Ossa
 1 SEX M
 1 RFN geni:6000000206533258856
+1 SOUR Geni profile geni:6000000039737494589
 0 @I6000000130189951099@ INDI
 1 NAME <private> Holzapfel Ossa
 1 RFN geni:6000000130189951099
+1 SOUR Geni profile geni:6000000039737494589
 0 @F9990079794254716286@ FAM
 1 HUSB @I6000000039737511710@
 1 WIFE @I6000000039736774784@
 1 CHIL @I6000000039737494589@
-1 CHIL @I6000000039737940849@
-1 CHIL @I6000000130189951099@
 1 CHIL @I6000000206532421829@
 1 CHIL @I6000000206533190827@
+1 CHIL @I6000000039737940849@
 1 CHIL @I6000000206533258856@
+1 CHIL @I6000000130189951099@
 0 TRLR

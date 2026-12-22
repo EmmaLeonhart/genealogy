@@ -1,36 +1,47 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000043290200075
 0 @I6000000043290200075@ INDI
 1 NAME Nicola Jaeger
 1 SEX M
 1 RFN geni:6000000043290200075
+1 SOUR Geni profile geni:6000000043290200075
 0 @I6000000043290341829@ INDI
 1 NAME Domenichino / Domenico Jaeger
 1 SEX M
 1 RFN geni:6000000043290341829
+1 SOUR Geni profile geni:6000000043290200075
+1 NOTE card dates: born 1878-uu-uu, died 1940-uu-uu
 0 @I6000000043290108348@ INDI
 1 NAME Dina Bardola Jaeger
 1 SEX F
 1 RFN geni:6000000043290108348
+1 SOUR Geni profile geni:6000000043290200075
 0 @I6000000043340018002@ INDI
 1 NAME Jole Maria Guadagni Jaeger
 1 SEX F
 1 RFN geni:6000000043340018002
+1 SOUR Geni profile geni:6000000043290200075
 0 @I6000000043340142932@ INDI
 1 NAME Pier Giusto Jaeger
 1 SEX M
 1 RFN geni:6000000043340142932
+1 SOUR Geni profile geni:6000000043290200075
+1 NOTE card dates: born 1936-08-25, died 2008-07-uu
 0 @I6000000043339578702@ INDI
 1 NAME Daniela Jaeger
 1 SEX F
 1 RFN geni:6000000043339578702
+1 SOUR Geni profile geni:6000000043290200075
+1 NOTE card dates: born ?, died 1970-uu-uu
 0 @I6000000058849393830@ INDI
 1 NAME Giovanna Jaeger Cassola
 1 SEX F
 1 RFN geni:6000000058849393830
+1 SOUR Geni profile geni:6000000043290200075
+1 NOTE card dates: born 1905-10-22, died 1994-04-28
 0 @F9990119145399702851@ FAM
 1 HUSB @I6000000043290341829@
 1 WIFE @I6000000043290108348@
@@ -38,9 +49,10 @@
 1 CHIL @I6000000058849393830@
 0 @F9990205881546003690@ FAM
 1 HUSB @I6000000043290200075@
-1 CHIL @I6000000043339578702@
 1 CHIL @I6000000043340142932@
+1 CHIL @I6000000043339578702@
 0 @F9990246731454276912@ FAM
 1 HUSB @I6000000043290200075@
 1 WIFE @I6000000043340018002@
+1 MARR
 0 TRLR

@@ -1,32 +1,42 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000031522057461
 0 @I6000000031522057461@ INDI
 1 NAME ? De Mostuejouls
 1 SEX F
 1 RFN geni:6000000031522057461
+1 SOUR Geni profile geni:6000000031522057461
 0 @I6000000015694585880@ INDI
 1 NAME Pèire seigneur de Mostuéjouls, seigneur de Liaucous
 1 SEX M
 1 RFN geni:6000000015694585880
+1 SOUR Geni profile geni:6000000031522057461
+1 NOTE card dates: born 1200-uu-uu, died 1254-06-uu
 0 @I6000000004868829839@ INDI
 1 NAME Laurette
 1 SEX F
 1 RFN geni:6000000004868829839
+1 SOUR Geni profile geni:6000000031522057461
 0 @I6000000031522314953@ INDI
 1 NAME Guillaume De Grimoard
 1 SEX M
 1 RFN geni:6000000031522314953
+1 SOUR Geni profile geni:6000000031522057461
+1 NOTE card dates: born 1250-uu-uu, died ?
 0 @I6000000031521916552@ INDI
 1 NAME Guillaume II De Grimoard
 1 SEX M
 1 RFN geni:6000000031521916552
+1 SOUR Geni profile geni:6000000031522057461
+1 NOTE card dates: born 1285-uu-uu, died 1366-10-16
 0 @I6000000015694583518@ INDI
 1 NAME Guy I de Mostuéjouls, seigneur de Liaucous
 1 SEX M
 1 RFN geni:6000000015694583518
+1 SOUR Geni profile geni:6000000031522057461
+1 NOTE card dates: born ?, died 1276-uu-uu
 0 @F9990047256421605633@ FAM
 1 HUSB @I6000000015694585880@
 1 WIFE @I6000000004868829839@
@@ -38,4 +48,5 @@
 0 @F9990222240370031802@ FAM
 1 HUSB @I6000000031522314953@
 1 WIFE @I6000000031522057461@
+1 MARR
 0 TRLR

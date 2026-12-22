@@ -1,82 +1,117 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:5447505087810135067
 0 @I5447505087810135067@ INDI
 1 NAME Elisabet Hansdatter store Vatne, MAEHV
 1 SEX F
 1 RFN geni:5447505087810135067
+1 SOUR Geni profile geni:5447505087810135067
 0 @I6000000003492072171@ INDI
 1 NAME Hans Kristoffersen Store Vatne
 1 SEX M
 1 RFN geni:6000000003492072171
+1 SOUR Geni profile geni:5447505087810135067
+1 NOTE card dates: born 1655-uu-uu, died 1688-uu-uu
 0 @I6000000003253601093@ INDI
 1 NAME Elisabeth Samuelsdatter Store Vatne
 1 SEX F
 1 RFN geni:6000000003253601093
+1 SOUR Geni profile geni:5447505087810135067
+1 NOTE card dates: born 1665-uu-uu, died 1738-05-23
 0 @I5447343319320063261@ INDI
 1 NAME Eivind Rasmussen Sør Braut
 1 SEX M
 1 RFN geni:5447343319320063261
+1 SOUR Geni profile geni:5447505087810135067
+1 NOTE card dates: born 1688-uu-uu, died 1750-uu-uu
 0 @I6000000005609581422@ INDI
 1 NAME Rasmus Eivindson Bore
 1 SEX M
 1 RFN geni:6000000005609581422
+1 SOUR Geni profile geni:5447505087810135067
+1 NOTE card dates: born 1708-uu-uu, died 1778-uu-uu
 0 @I6000000005607282941@ INDI
 1 NAME Elisabeth Eivindsdatter Sør-Braut
 1 SEX F
 1 RFN geni:6000000005607282941
+1 SOUR Geni profile geni:5447505087810135067
+1 NOTE card dates: born 1718-uu-uu, died 1758-uu-uu
 0 @I6000000008851411597@ INDI
 1 NAME Malena Eivindsdatter Braut
 1 SEX F
 1 RFN geni:6000000008851411597
+1 SOUR Geni profile geni:5447505087810135067
+1 NOTE card dates: born ?, died 1784-uu-uu
 0 @I6000000003095063253@ INDI
 1 NAME Christopher Hansson Vatne
 1 SEX M
 1 RFN geni:6000000003095063253
+1 SOUR Geni profile geni:5447505087810135067
+1 NOTE card dates: born 1687-uu-uu, died 1747-uu-uu
 0 @I6000000009243617031@ INDI
 1 NAME Hans Rasmussen Store Vatne
 1 SEX M
 1 RFN geni:6000000009243617031
+1 SOUR Geni profile geni:5447505087810135067
+1 NOTE half brother of geni:5447505087810135067, as the page says
+1 NOTE card dates: born 1691-uu-uu, died 1743-uu-uu
 0 @I6000000009243855508@ INDI
 1 NAME Anna Rasmusdatter Store Vatne
 1 SEX F
 1 RFN geni:6000000009243855508
+1 SOUR Geni profile geni:5447505087810135067
+1 NOTE half sister of geni:5447505087810135067, as the page says
+1 NOTE card dates: born 1693-05-10, died 1776-uu-uu
 0 @I6000000003253719915@ INDI
 1 NAME Kari Rasmusdatter Store Vatne
 1 SEX F
 1 RFN geni:6000000003253719915
+1 SOUR Geni profile geni:5447505087810135067
+1 NOTE half sister of geni:5447505087810135067, as the page says
+1 NOTE card dates: born 1696-10-29, died 1769-uu-uu
 0 @I6000000004856685256@ INDI
 1 NAME Gunnar Rasmussen Store Vatne
 1 SEX M
 1 RFN geni:6000000004856685256
+1 SOUR Geni profile geni:5447505087810135067
+1 NOTE half brother of geni:5447505087810135067, as the page says
+1 NOTE card dates: born 1699-uu-uu, died 1707-uu-uu
 0 @I6000000003253840296@ INDI
 1 NAME Samuel Rasmusson Bloch
 1 SEX M
 1 RFN geni:6000000003253840296
+1 SOUR Geni profile geni:5447505087810135067
+1 NOTE half sibling of geni:5447505087810135067, as the page says
 0 @I6000000009243647796@ INDI
 1 NAME Rasmus Rasmussen Store Vatne
 1 SEX M
 1 RFN geni:6000000009243647796
+1 SOUR Geni profile geni:5447505087810135067
+1 NOTE half sibling of geni:5447505087810135067, as the page says
 0 @I6000000003253438720@ INDI
 1 NAME Rasmus Gunnarsen Sveinsvoll
 1 SEX M
 1 RFN geni:6000000003253438720
+1 SOUR Geni profile geni:5447505087810135067
+1 NOTE stepfather of geni:5447505087810135067, as the page says
+1 NOTE card dates: born 1660-uu-uu, died 1725-09-24
 0 @F9990049670029507195@ FAM
 1 HUSB @I6000000003492072171@
 1 WIFE @I6000000003253601093@
 1 CHIL @I5447505087810135067@
 1 CHIL @I6000000003095063253@
+0 @F9990196396670250613@ FAM
+1 HUSB @I6000000003253438720@
+1 WIFE @I6000000003253601093@
 0 @F9990132329583582948@ FAM
 1 WIFE @I5447505087810135067@
-1 CHIL @I6000000005607282941@
 1 CHIL @I6000000005609581422@
+1 CHIL @I6000000005607282941@
 1 CHIL @I6000000008851411597@
 0 @F9990125073931181381@ FAM
 1 HUSB @I5447343319320063261@
 1 WIFE @I5447505087810135067@
-0 @F9990196396670250613@ FAM
-1 HUSB @I6000000003253438720@
-1 WIFE @I6000000003253601093@
+1 MARR
 0 TRLR

@@ -1,36 +1,49 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000023880019324
 0 @I6000000023880019324@ INDI
 1 NAME Carl Ferdinand Allen
 1 SEX M
 1 RFN geni:6000000023880019324
+1 SOUR Geni profile geni:6000000023880019324
 0 @I6000000031516423305@ INDI
 1 NAME Robert Allen
 1 SEX M
 1 RFN geni:6000000031516423305
+1 SOUR Geni profile geni:6000000023880019324
+1 NOTE card dates: born 1781-uu-uu, died 1846-uu-uu
 0 @I6000000031516197500@ INDI
 1 NAME Karen Larsdatter Olsen
 1 SEX F
 1 RFN geni:6000000031516197500
+1 SOUR Geni profile geni:6000000023880019324
+1 NOTE card dates: born 1778-uu-uu, died 1845-uu-uu
 0 @I6000000023880368835@ INDI
 1 NAME Ida Marie Dorph
 1 SEX F
 1 RFN geni:6000000023880368835
+1 SOUR Geni profile geni:6000000023880019324
+1 NOTE card dates: born 1812-07-25, died 1910-uu-uu
 0 @I6000000023879966270@ INDI
 1 NAME Karen Charlotte Allen
 1 SEX F
 1 RFN geni:6000000023879966270
+1 SOUR Geni profile geni:6000000023880019324
+1 NOTE card dates: born 1852-08-22, died 1934-08-15
 0 @I6000000024179431063@ INDI
 1 NAME Johanne Allen
 1 SEX F
 1 RFN geni:6000000024179431063
+1 SOUR Geni profile geni:6000000023880019324
+1 NOTE card dates: born 1857-02-23, died ?
 0 @I6000000031516467927@ INDI
 1 NAME Emilie Allen
 1 SEX F
 1 RFN geni:6000000031516467927
+1 SOUR Geni profile geni:6000000023880019324
+1 NOTE card dates: born 1817-uu-uu, died 1883-uu-uu
 0 @F9990001433787737026@ FAM
 1 HUSB @I6000000031516423305@
 1 WIFE @I6000000031516197500@
@@ -43,4 +56,5 @@
 0 @F9990164891970593948@ FAM
 1 HUSB @I6000000023880019324@
 1 WIFE @I6000000023880368835@
+1 MARR
 0 TRLR

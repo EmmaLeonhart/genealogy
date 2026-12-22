@@ -1,32 +1,43 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000177921516859
 0 @I6000000177921516859@ INDI
 1 NAME Cherstin Olofsdotter
 1 SEX F
 1 RFN geni:6000000177921516859
+1 SOUR Geni profile geni:6000000177921516859
 0 @I6000000073138617835@ INDI
 1 NAME Olof Jonsson
 1 SEX M
 1 RFN geni:6000000073138617835
+1 SOUR Geni profile geni:6000000177921516859
+1 NOTE card dates: born 1693-uu-uu, died 1760-08-03
 0 @I6000000073138691880@ INDI
 1 NAME Anna Hansdotter
 1 SEX F
 1 RFN geni:6000000073138691880
+1 SOUR Geni profile geni:6000000177921516859
+1 NOTE card dates: born 1689-uu-uu, died 1759-01-23
 0 @I6000000177921516854@ INDI
 1 NAME Anders Ericsson
 1 SEX M
 1 RFN geni:6000000177921516854
+1 SOUR Geni profile geni:6000000177921516859
+1 NOTE card dates: born 1728-08-11, died ?
 0 @I6000000177921516839@ INDI
 1 NAME Anna Andersdotter
 1 SEX F
 1 RFN geni:6000000177921516839
+1 SOUR Geni profile geni:6000000177921516859
+1 NOTE card dates: born 1758-09-18, died ?
 0 @I6000000073132490036@ INDI
 1 NAME Anna Olofsdotter
 1 SEX F
 1 RFN geni:6000000073132490036
+1 SOUR Geni profile geni:6000000177921516859
+1 NOTE card dates: born 1715-uu-uu, died ?
 0 @F9990000975001788742@ FAM
 1 HUSB @I6000000073138617835@
 1 WIFE @I6000000073138691880@
@@ -38,4 +49,5 @@
 0 @F9990030804325363535@ FAM
 1 HUSB @I6000000177921516854@
 1 WIFE @I6000000177921516859@
+1 MARR
 0 TRLR

@@ -1,40 +1,55 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000026051778638
 0 @I6000000026051778638@ INDI
 1 NAME Erling Christophersen
 1 SEX M
 1 RFN geni:6000000026051778638
+1 SOUR Geni profile geni:6000000026051778638
 0 @I6000000014587527371@ INDI
 1 NAME Mads Wiel Christophersen
 1 SEX M
 1 RFN geni:6000000014587527371
+1 SOUR Geni profile geni:6000000026051778638
+1 NOTE card dates: born 1871-05-20, died 1955-04-01
 0 @I6000000014587424415@ INDI
 1 NAME Kris (Christine) Christiansdatter Christophersen
 1 SEX F
 1 RFN geni:6000000014587424415
+1 SOUR Geni profile geni:6000000026051778638
+1 NOTE card dates: born 1876-08-14, died 1953-10-02
 0 @I6000000015096335591@ INDI
 1 NAME Divert Doris Bull
 1 SEX F
 1 RFN geni:6000000015096335591
+1 SOUR Geni profile geni:6000000026051778638
+1 NOTE card dates: born 1899-11-02, died 1993-11-30
 0 @I6000000191362137840@ INDI
 1 NAME Divert Bull Bjerke
 1 SEX F
 1 RFN geni:6000000191362137840
+1 SOUR Geni profile geni:6000000026051778638
+1 NOTE card dates: born 1927-02-04, died 2019-05-09
 0 @I6000000191309746848@ INDI
 1 NAME Erling Christian Bull Christophersen
 1 SEX M
 1 RFN geni:6000000191309746848
+1 SOUR Geni profile geni:6000000026051778638
+1 NOTE card dates: born 1929-01-02, died 2005-10-11
 0 @I6000000040611066479@ INDI
 1 NAME Agnes Wiel Stang
 1 SEX F
 1 RFN geni:6000000040611066479
+1 SOUR Geni profile geni:6000000026051778638
+1 NOTE card dates: born 1899-08-26, died 1953-09-23
 0 @I6000000040611456868@ INDI
 1 NAME Thea Schweigaard
 1 SEX F
 1 RFN geni:6000000040611456868
+1 SOUR Geni profile geni:6000000026051778638
+1 NOTE card dates: born 1903-04-29, died 1978-05-21
 0 @F9990179000571269256@ FAM
 1 HUSB @I6000000014587527371@
 1 WIFE @I6000000014587424415@
@@ -43,9 +58,10 @@
 1 CHIL @I6000000040611456868@
 0 @F9990029648197896718@ FAM
 1 HUSB @I6000000026051778638@
-1 CHIL @I6000000191309746848@
 1 CHIL @I6000000191362137840@
+1 CHIL @I6000000191309746848@
 0 @F9990200076345793158@ FAM
 1 HUSB @I6000000026051778638@
 1 WIFE @I6000000015096335591@
+1 MARR
 0 TRLR

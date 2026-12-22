@@ -1,36 +1,49 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000078378778833
 0 @I6000000078378778833@ INDI
 1 NAME Carl August Petersén
 1 SEX M
 1 RFN geni:6000000078378778833
+1 SOUR Geni profile geni:6000000078378778833
 0 @I6000000202417906828@ INDI
 1 NAME Jacob* Benzon Petersén
 1 SEX M
 1 RFN geni:6000000202417906828
+1 SOUR Geni profile geni:6000000078378778833
+1 NOTE card dates: born 1815-04-04, died 1895-06-29
 0 @I6000000202417724866@ INDI
 1 NAME Augusta* Severine Stenberg
 1 SEX F
 1 RFN geni:6000000202417724866
+1 SOUR Geni profile geni:6000000078378778833
+1 NOTE card dates: born 1818-09-09, died 1876-05-08
 0 @I6000000049134640939@ INDI
 1 NAME Ida Fredrica Petersén
 1 SEX F
 1 RFN geni:6000000049134640939
+1 SOUR Geni profile geni:6000000078378778833
+1 NOTE card dates: born 1856-uu-uu, died 1879-uu-uu
 0 @I6000000078379065845@ INDI
 1 NAME Ingeborg Petersén
 1 SEX F
 1 RFN geni:6000000078379065845
+1 SOUR Geni profile geni:6000000078378778833
+1 NOTE card dates: born 1856-03-25, died 1926-10-15
 0 @I6000000006127621001@ INDI
 1 NAME Ida Evelina Augusta Uggla
 1 SEX F
 1 RFN geni:6000000006127621001
+1 SOUR Geni profile geni:6000000078378778833
+1 NOTE card dates: born 1879-01-16, died 1967-08-24
 0 @I6000000078378459041@ INDI
 1 NAME Carö
 1 SEX M
 1 RFN geni:6000000078378459041
+1 SOUR Geni profile geni:6000000078378778833
+1 NOTE card dates: born 1883-04-18, died 1963-04-14
 0 @F9990106836536666254@ FAM
 1 HUSB @I6000000202417906828@
 1 WIFE @I6000000202417724866@
@@ -42,7 +55,9 @@
 0 @F9990245944374400484@ FAM
 1 HUSB @I6000000078378778833@
 1 WIFE @I6000000049134640939@
+1 MARR
 0 @F9990133247465125956@ FAM
 1 HUSB @I6000000078378778833@
 1 WIFE @I6000000078379065845@
+1 MARR
 0 TRLR

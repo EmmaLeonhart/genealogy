@@ -1,44 +1,61 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000002572701505
 0 @I6000000002572701505@ INDI
 1 NAME Knight Tore Gardsson
 1 SEX M
 1 RFN geni:6000000002572701505
+1 SOUR Geni profile geni:6000000002572701505
 0 @I6000000002572728015@ INDI
 1 NAME Alderman Gard Talgje
 1 SEX M
 1 RFN geni:6000000002572728015
+1 SOUR Geni profile geni:6000000002572701505
+1 NOTE card dates: born 1373-uu-uu, died 1427-uu-uu
 0 @I6000000004870648136@ INDI
 1 NAME Ramborg Knutsdotter Lejon
 1 SEX F
 1 RFN geni:6000000004870648136
+1 SOUR Geni profile geni:6000000002572701505
+1 NOTE card dates: born 1360-uu-uu, died 1408-uu-uu
 0 @I6000000008686109792@ INDI
 1 NAME Ragnhild Eyvindsdotter Byre
 1 SEX F
 1 RFN geni:6000000008686109792
+1 SOUR Geni profile geni:6000000002572701505
+1 NOTE card dates: born 1405-uu-uu, died 1450-uu-uu
 0 @I6000000002463510938@ INDI
 1 NAME Lagmann Gunnbjørn Toresson Tengs
 1 SEX M
 1 RFN geni:6000000002463510938
+1 SOUR Geni profile geni:6000000002572701505
+1 NOTE card dates: born 1420-uu-uu, died 1486-uu-uu
 0 @I6000000005607672589@ INDI
 1 NAME Tore Underberge, III
 1 SEX M
 1 RFN geni:6000000005607672589
+1 SOUR Geni profile geni:6000000002572701505
+1 NOTE card dates: born 1427-uu-uu, died 1480-uu-uu
 0 @I6000000002550225209@ INDI
 1 NAME Svein Toreson Bø
 1 SEX M
 1 RFN geni:6000000002550225209
+1 SOUR Geni profile geni:6000000002572701505
+1 NOTE card dates: born ?, died 1469-uu-uu
 0 @I6000000003820948401@ INDI
 1 NAME Gunnar Gardsson, I
 1 SEX M
 1 RFN geni:6000000003820948401
+1 SOUR Geni profile geni:6000000002572701505
+1 NOTE card dates: born 1403-uu-uu, died ?
 0 @I6000000005049046245@ INDI
 1 NAME Katarina Gardsdotter Garå
 1 SEX F
 1 RFN geni:6000000005049046245
+1 SOUR Geni profile geni:6000000002572701505
+1 NOTE card dates: born 1407-uu-uu, died ?
 0 @F9990151829828152152@ FAM
 1 HUSB @I6000000002572728015@
 1 WIFE @I6000000004870648136@
@@ -48,9 +65,10 @@
 0 @F9990084052345542969@ FAM
 1 HUSB @I6000000002572701505@
 1 CHIL @I6000000002463510938@
-1 CHIL @I6000000002550225209@
 1 CHIL @I6000000005607672589@
+1 CHIL @I6000000002550225209@
 0 @F9990097324038003275@ FAM
 1 HUSB @I6000000002572701505@
 1 WIFE @I6000000008686109792@
+1 MARR
 0 TRLR

@@ -1,40 +1,55 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000011970410034
 0 @I6000000011970410034@ INDI
 1 NAME Hedevig Eckhoff
 1 SEX F
 1 RFN geni:6000000011970410034
+1 SOUR Geni profile geni:6000000011970410034
 0 @I6000000014507656819@ INDI
 1 NAME Vicar Mathias Garmann Gundersen Bergh
 1 SEX M
 1 RFN geni:6000000014507656819
+1 SOUR Geni profile geni:6000000011970410034
+1 NOTE card dates: born 1726-03-07, died 1782-06-16
 0 @I6000000014507942064@ INDI
 1 NAME Elisabeth Gerhardsdatter Bergh
 1 SEX F
 1 RFN geni:6000000014507942064
+1 SOUR Geni profile geni:6000000011970410034
+1 NOTE card dates: born 1732-uu-uu, died 1808-10-17
 0 @I6000000006565992001@ INDI
 1 NAME Ernst Friedrich Eckhoff
 1 SEX M
 1 RFN geni:6000000006565992001
+1 SOUR Geni profile geni:6000000011970410034
+1 NOTE card dates: born 1745-03-03, died 1825-01-17
 0 @I6000000006565665048@ INDI
 1 NAME Oberstløitn Mathias Wilhelm Erntsen von Eckhoff
 1 SEX M
 1 RFN geni:6000000006565665048
+1 SOUR Geni profile geni:6000000011970410034
+1 NOTE card dates: born 1791-02-28, died 1871-01-27
 0 @I6000000006565930017@ INDI
 1 NAME Christian Martin Eckhoff
 1 SEX M
 1 RFN geni:6000000006565930017
+1 SOUR Geni profile geni:6000000011970410034
+1 NOTE card dates: born 1792-11-20, died 1846-05-16
 0 @I6000000014024186938@ INDI
 1 NAME Kapellan Gerhard Gunnerus Garman Bergh
 1 SEX M
 1 RFN geni:6000000014024186938
+1 SOUR Geni profile geni:6000000011970410034
+1 NOTE card dates: born 1755-02-23, died 1834-04-30
 0 @I6000000014767632385@ INDI
 1 NAME Cecilie Catharine Mathiasdatter Bergh
 1 SEX F
 1 RFN geni:6000000014767632385
+1 SOUR Geni profile geni:6000000011970410034
+1 NOTE card dates: born ?, died 1796-uu-uu
 0 @F9990208797679002501@ FAM
 1 HUSB @I6000000014507656819@
 1 WIFE @I6000000014507942064@
@@ -48,4 +63,5 @@
 0 @F9990194619611114960@ FAM
 1 HUSB @I6000000006565992001@
 1 WIFE @I6000000011970410034@
+1 MARR
 0 TRLR

@@ -1,40 +1,54 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000066264516851
 0 @I6000000066264516851@ INDI
 1 NAME Antonio Migliorati
 1 SEX M
 1 RFN geni:6000000066264516851
+1 SOUR Geni profile geni:6000000066264516851
 0 @I6000000066263901245@ INDI
 1 NAME Gentile Migliorati
 1 SEX M
 1 RFN geni:6000000066263901245
+1 SOUR Geni profile geni:6000000066264516851
+1 NOTE card dates: born ?, died 1376-uu-uu
 0 @I6000000066264217992@ INDI
 1 NAME Mascia Oderisi dei conti di Marsi e Valva
 1 SEX F
 1 RFN geni:6000000066264217992
+1 SOUR Geni profile geni:6000000066264516851
+1 NOTE card dates: born 1320-uu-uu, died ?
 0 @I6000000066264487877@ INDI
 1 NAME Antonella Migliorati
 1 SEX F
 1 RFN geni:6000000066264487877
+1 SOUR Geni profile geni:6000000066264516851
+1 NOTE card dates: born ?, died 1417-05-01
 0 @I6000000066264526835@ INDI
 1 NAME Ludovico Migliorati, conte di Manoppello
 1 SEX M
 1 RFN geni:6000000066264526835
+1 SOUR Geni profile geni:6000000066264516851
+1 NOTE card dates: born 1375-uu-uu, died 1428-07-28
 0 @I6000000017186014194@ INDI
 1 NAME Gentile Migliorati, signore di Fermo
 1 SEX M
 1 RFN geni:6000000017186014194
+1 SOUR Geni profile geni:6000000066264516851
+1 NOTE card dates: born ?, died 1433-uu-uu
 0 @I6000000067502220858@ INDI
 1 NAME Pope Innocent VII
 1 SEX M
 1 RFN geni:6000000067502220858
+1 SOUR Geni profile geni:6000000066264516851
+1 NOTE card dates: born 1336-uu-uu, died 1406-11-06
 0 @I6000000187932543821@ INDI
 1 NAME Niccolò Migliorati
 1 SEX M
 1 RFN geni:6000000187932543821
+1 SOUR Geni profile geni:6000000066264516851
 0 @F9990081498420436112@ FAM
 1 HUSB @I6000000066263901245@
 1 WIFE @I6000000066264217992@
@@ -43,9 +57,10 @@
 1 CHIL @I6000000187932543821@
 0 @F9990089619996989101@ FAM
 1 HUSB @I6000000066264516851@
-1 CHIL @I6000000017186014194@
 1 CHIL @I6000000066264526835@
+1 CHIL @I6000000017186014194@
 0 @F9990033520966114652@ FAM
 1 HUSB @I6000000066264516851@
 1 WIFE @I6000000066264487877@
+1 MARR
 0 TRLR

@@ -1,42 +1,56 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000184590962909
 0 @I6000000184590962909@ INDI
 1 NAME Rut Fredrika Kihlgren
 1 SEX F
 1 RFN geni:6000000184590962909
+1 SOUR Geni profile geni:6000000184590962909
 0 @I6000000026240702288@ INDI
 1 NAME Knut Robert Emanuel Sundberg
 1 SEX M
 1 RFN geni:6000000026240702288
+1 SOUR Geni profile geni:6000000184590962909
+1 NOTE card dates: born 1851-01-13, died 1949-03-19
 0 @I6000000026241080028@ INDI
 1 NAME Jenny Sofia Sundberg
 1 SEX F
 1 RFN geni:6000000026241080028
+1 SOUR Geni profile geni:6000000184590962909
+1 NOTE card dates: born 1856-10-02, died 1936-08-31
 0 @I6000000181166108829@ INDI
 1 NAME Emil Vilhelm Kihlgren
 1 SEX M
 1 RFN geni:6000000181166108829
+1 SOUR Geni profile geni:6000000184590962909
+1 NOTE card dates: born 1894-01-06, died 1974-04-20
 0 @I6000000006127067912@ INDI
 1 NAME Elsa Sofia Bratt
 1 SEX F
 1 RFN geni:6000000006127067912
+1 SOUR Geni profile geni:6000000184590962909
+1 NOTE card dates: born 1883-01-05, died 1982-01-12
 0 @I6000000185446410821@ INDI
 1 NAME <private> Sundberg
 1 RFN geni:6000000185446410821
+1 SOUR Geni profile geni:6000000184590962909
+1 NOTE card dates: born 1884-05-03, died 1932-12-26
 0 @I6000000185445761852@ INDI
 1 NAME <private> Gluyas (Sundberg)
 1 RFN geni:6000000185445761852
+1 SOUR Geni profile geni:6000000184590962909
+1 NOTE card dates: born 1894-03-13, died 1980-10-uu
 0 @F9990139305494884528@ FAM
 1 HUSB @I6000000026240702288@
 1 WIFE @I6000000026241080028@
 1 CHIL @I6000000184590962909@
 1 CHIL @I6000000006127067912@
-1 CHIL @I6000000185445761852@
 1 CHIL @I6000000185446410821@
+1 CHIL @I6000000185445761852@
 0 @F9990222644151264545@ FAM
 1 HUSB @I6000000181166108829@
 1 WIFE @I6000000184590962909@
+1 MARR
 0 TRLR

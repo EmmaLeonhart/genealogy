@@ -1,44 +1,59 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000004407798014
 0 @I6000000004407798014@ INDI
 1 NAME Jaakko Suolahti
 1 SEX M
 1 RFN geni:6000000004407798014
+1 SOUR Geni profile geni:6000000004407798014
 0 @I6000000004407573271@ INDI
 1 NAME Gunnar Wilhelm Suolahti
 1 SEX M
 1 RFN geni:6000000004407573271
+1 SOUR Geni profile geni:6000000004407798014
+1 NOTE card dates: born 1876-09-16, died 1933-12-26
 0 @I6000000004407252374@ INDI
 1 NAME Ilta Emilia Bonsdorff
 1 SEX F
 1 RFN geni:6000000004407252374
+1 SOUR Geni profile geni:6000000004407798014
+1 NOTE card dates: born 1881-06-23, died 1971-10-02
 0 @I6000000186005995948@ INDI
 1 NAME Eila Ainikki Alava-Suolahti
 1 SEX F
 1 RFN geni:6000000186005995948
+1 SOUR Geni profile geni:6000000004407798014
+1 NOTE card dates: born 1919-08-13, died 2010-09-13
 0 @I6000000010506458573@ INDI
 1 NAME Kerttu Kaarina Myllyniemi
 1 SEX F
 1 RFN geni:6000000010506458573
+1 SOUR Geni profile geni:6000000004407798014
+1 NOTE card dates: born 1913-12-14, died 1980-02-10
 0 @I6000000186006341833@ INDI
 1 NAME Anna-Liisa Suolahti
 1 SEX F
 1 RFN geni:6000000186006341833
+1 SOUR Geni profile geni:6000000004407798014
+1 NOTE card dates: born 1915-07-08, died 1991-06-22
 0 @I6000000010506491805@ INDI
 1 NAME Kaarle Edvard Ernesti Suolahti
 1 SEX M
 1 RFN geni:6000000010506491805
+1 SOUR Geni profile geni:6000000004407798014
+1 NOTE card dates: born 1919-uu-uu, died 1919-uu-uu
 0 @F9990164928470331219@ FAM
 1 HUSB @I6000000004407573271@
 1 WIFE @I6000000004407252374@
 1 CHIL @I6000000004407798014@
 1 CHIL @I6000000010506458573@
-1 CHIL @I6000000010506491805@
 1 CHIL @I6000000186006341833@
+1 CHIL @I6000000010506491805@
 0 @F9990277554016133592@ FAM
 1 HUSB @I6000000004407798014@
 1 WIFE @I6000000186005995948@
+1 MARR
+1 DIV
 0 TRLR

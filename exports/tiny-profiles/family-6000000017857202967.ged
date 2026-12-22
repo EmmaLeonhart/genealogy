@@ -1,36 +1,48 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000017857202967
 0 @I6000000017857202967@ INDI
 1 NAME Oscar Stig Wikander
 1 SEX M
 1 RFN geni:6000000017857202967
+1 SOUR Geni profile geni:6000000017857202967
 0 @I6000000017857166561@ INDI
 1 NAME Åke Wikander
 1 SEX M
 1 RFN geni:6000000017857166561
+1 SOUR Geni profile geni:6000000017857202967
+1 NOTE card dates: born 1875-07-17, died 1949-10-21
 0 @I6000000017857248170@ INDI
 1 NAME Gerda Eugenia Teresia Wikander
 1 SEX F
 1 RFN geni:6000000017857248170
+1 SOUR Geni profile geni:6000000017857202967
+1 NOTE card dates: born 1875-11-04, died 1953-07-10
 0 @I6000000076734311194@ INDI
 1 NAME Gunnel Tellervo Wikander
 1 SEX F
 1 RFN geni:6000000076734311194
+1 SOUR Geni profile geni:6000000017857202967
+1 NOTE card dates: born 1911-10-30, died 1973-05-26
 0 @I6000000018656467865@ INDI
 1 NAME professor Ulla Annikki Cecilia Wikander
 1 SEX F
 1 RFN geni:6000000018656467865
+1 SOUR Geni profile geni:6000000017857202967
 0 @I6000000017857227795@ INDI
 1 NAME Astrid Cecilia Wikander
 1 SEX F
 1 RFN geni:6000000017857227795
+1 SOUR Geni profile geni:6000000017857202967
+1 NOTE card dates: born 1909-09-25, died 1911-04-21
 0 @I6000000017857310446@ INDI
 1 NAME Ulla Marianne Gullstrand
 1 SEX F
 1 RFN geni:6000000017857310446
+1 SOUR Geni profile geni:6000000017857202967
+1 NOTE card dates: born 1912-06-11, died 1991-03-25
 0 @F9990019047799904405@ FAM
 1 HUSB @I6000000017857166561@
 1 WIFE @I6000000017857248170@
@@ -43,4 +55,5 @@
 0 @F9990180030261914709@ FAM
 1 HUSB @I6000000017857202967@
 1 WIFE @I6000000076734311194@
+1 MARR
 0 TRLR

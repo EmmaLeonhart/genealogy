@@ -1,81 +1,107 @@
 0 HEAD
 1 SOUR genimerge-tiny
 1 CHAR UTF-8
-1 NOTE one tiny GEDCOM per saved Geni profile page, read from the immediate-family TEXT VIEW table and the photo cards together. Built by scripts/build-tiny-gedcoms.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
+1 NOTE one tiny GEDCOM per saved Geni page, from its text list and photo cards together. Built by scripts/build-tiny-families.py. Invents nobody: every INDI is a real Geni profile and an unknown parent is an absent slot.
 1 NOTE subject geni:6000000021331531144
 0 @I6000000021331531144@ INDI
 1 NAME Mariana de Sousa Botelho Mourão e Vasconcelos
 1 SEX F
 1 RFN geni:6000000021331531144
+1 SOUR Geni profile geni:6000000021331531144
 0 @I6000000020329991339@ INDI
 1 NAME D. José Luís de Sousa Botelho Mourão e Vasconcelos, 1.° conde de Vila Real
 1 SEX M
 1 RFN geni:6000000020329991339
+1 SOUR Geni profile geni:6000000021331531144
+1 NOTE card dates: born 1785-02-09, died 1855-09-26
 0 @I6000000020329991334@ INDI
 1 NAME Maria Teresa Frederica de Sousa Holstein, 1ª condessa de Vila Real
 1 SEX F
 1 RFN geni:6000000020329991334
+1 SOUR Geni profile geni:6000000021331531144
+1 NOTE card dates: born 1786-09-19, died 1841-11-29
 0 @I6000000005250694460@ INDI
 1 NAME Salvador Correia de Sá, 7.º visconde de Asseca
 1 SEX M
 1 RFN geni:6000000005250694460
+1 SOUR Geni profile geni:6000000021331531144
+1 NOTE card dates: born 1825-08-02, died 1852-01-24
 0 @I6000000019941023277@ INDI
 1 NAME António Maria Correia de Sá e Benevides Velasco da Câmara 8.º visconde de Asseca
 1 SEX M
 1 RFN geni:6000000019941023277
+1 SOUR Geni profile geni:6000000021331531144
+1 NOTE card dates: born 1846-06-04, died 1910-05-15
 0 @I6000000005250738295@ INDI
 1 NAME Teresa Maria de Jesus Correia de Sá
 1 SEX F
 1 RFN geni:6000000005250738295
+1 SOUR Geni profile geni:6000000021331531144
+1 NOTE card dates: born 1848-10-28, died 1852-01-16
 0 @I6000000005250702825@ INDI
 1 NAME Maria Rita Correia de Sá
 1 SEX F
 1 RFN geni:6000000005250702825
+1 SOUR Geni profile geni:6000000021331531144
+1 NOTE card dates: born 1850-04-23, died 1940-02-17
 0 @I6000000020378809617@ INDI
 1 NAME Isabel Correia de Sá e Benevides
 1 SEX F
 1 RFN geni:6000000020378809617
+1 SOUR Geni profile geni:6000000021331531144
+1 NOTE card dates: born 1851-10-15, died 1882-10-19
 0 @I6000000020473563992@ INDI
 1 NAME Mariana Correia de Sá
 1 SEX F
 1 RFN geni:6000000020473563992
+1 SOUR Geni profile geni:6000000021331531144
 0 @I6000000026750160825@ INDI
 1 NAME Maria Teresa de Sousa Botelho Mourão e Vasconcelos, Condessa da Ponte
 1 SEX F
 1 RFN geni:6000000026750160825
+1 SOUR Geni profile geni:6000000021331531144
+1 NOTE card dates: born 1814-01-08, died 1900-11-21
 0 @I6000000021331531124@ INDI
 1 NAME Isabel Maria José de Sousa Botelho Mourão e Vasconcelos
 1 SEX F
 1 RFN geni:6000000021331531124
+1 SOUR Geni profile geni:6000000021331531144
+1 NOTE card dates: born 1812-06-12, died ?
 0 @I6000000021331531134@ INDI
 1 NAME Fernando de Sousa Botelho Mourão e Vasconcelos, 2.º conde de Vila Real
 1 SEX M
 1 RFN geni:6000000021331531134
+1 SOUR Geni profile geni:6000000021331531144
+1 NOTE card dates: born 1815-10-05, died ?
 0 @I6000000021331531149@ INDI
 1 NAME D. José Maria Gregório
 1 SEX M
 1 RFN geni:6000000021331531149
+1 SOUR Geni profile geni:6000000021331531144
+1 NOTE card dates: born 1819-04-24, died ?
 0 @I6000000021331531139@ INDI
 1 NAME Pedro de Sousa Botelho Mourão e Vasconcelos
 1 SEX M
 1 RFN geni:6000000021331531139
+1 SOUR Geni profile geni:6000000021331531144
 0 @F9990277181182253433@ FAM
 1 HUSB @I6000000020329991339@
 1 WIFE @I6000000020329991334@
 1 CHIL @I6000000021331531144@
+1 CHIL @I6000000026750160825@
 1 CHIL @I6000000021331531124@
 1 CHIL @I6000000021331531134@
-1 CHIL @I6000000021331531139@
 1 CHIL @I6000000021331531149@
-1 CHIL @I6000000026750160825@
+1 CHIL @I6000000021331531139@
 0 @F9990247653424246636@ FAM
 1 WIFE @I6000000021331531144@
-1 CHIL @I6000000005250702825@
-1 CHIL @I6000000005250738295@
 1 CHIL @I6000000019941023277@
+1 CHIL @I6000000005250738295@
+1 CHIL @I6000000005250702825@
 1 CHIL @I6000000020378809617@
 1 CHIL @I6000000020473563992@
 0 @F9990244177813802782@ FAM
 1 HUSB @I6000000005250694460@
 1 WIFE @I6000000021331531144@
+1 MARR
 0 TRLR
