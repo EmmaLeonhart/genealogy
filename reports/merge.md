@@ -20,7 +20,7 @@ Sources in merge order (later sources win value conflicts):
 | record | count |
 | --- | ---: |
 | FAM | 31568 |
-| INDI | 42383 |
+| INDI | 42369 |
 | SUBM | 119 |
 
 ## What each source contributed
@@ -28,15 +28,15 @@ Sources in merge order (later sources win value conflicts):
 | source | new FAM | new INDI | new SUBM | records merged | lines added |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | `export-Forest-6000000228516792080.ged` | 375 | 1496 | 118 | 0 | 0 |
-| `rootsmagic-PJ9Y-N11-GTX9-9RL-descendants-2026-11-28.ged` | 43 | 132 | 1 | 15 | 75 |
-| `rootsmagic-PJ9Y-N11-ancestors-2026-11-28.ged` | 18424 | 38132 | 0 | 180 | 594 |
+| `rootsmagic-PJ9Y-N11-GTX9-9RL-descendants-2026-11-28.ged` | 43 | 129 | 1 | 18 | 92 |
+| `rootsmagic-PJ9Y-N11-ancestors-2026-11-28.ged` | 18424 | 38128 | 0 | 184 | 609 |
 | `rootsmagic-PJ9Y-N11-eli-stringfellow-hourglass-2026-11-28.ged` | 5 | 0 | 0 | 27 | 30 |
 | `rootsmagic-PJ9Y-N11-fathers-side-more-2026-11-28.ged` | 8172 | 52 | 0 | 16813 | 25743 |
 | `rootsmagic-PJ9Y-N11-maternal-side-2026-11-28.ged` | 4449 | 8 | 0 | 9167 | 13848 |
 | `rootsmagic-PJ9Y-N11-paternal-side-2026-11-28.ged` | 100 | 0 | 0 | 257 | 355 |
-| `identifications-now.ged` | 0 | 478 | 0 | 24 | 0 |
+| `identifications-now.ged` | 0 | 477 | 0 | 25 | 0 |
 | `identifications-jan1.ged` | 0 | 445 | 0 | 0 | 0 |
-| `identifications-passive.ged` | 0 | 1640 | 0 | 46 | 0 |
+| `identifications-passive.ged` | 0 | 1634 | 0 | 52 | 0 |
 
 ## Pointers to records we do not have
 
@@ -44,14 +44,14 @@ None: every pointer in the merged file resolves.
 
 ## Conflicts
 
-**105** value disagreements on single-valued paths. The value from the later source was kept; the other is recorded here and is not in the merged file.
+**112** value disagreements on single-valued paths. The value from the later source was kept; the other is recorded here and is not in the merged file.
 
 By path:
 
 | path | conflicts |
 | --- | ---: |
-| `INDI.BIRT.DATE` | 67 |
-| `INDI.DEAT.DATE` | 34 |
+| `INDI.BIRT.DATE` | 72 |
+| `INDI.DEAT.DATE` | 36 |
 | `INDI.BURI.DATE` | 2 |
 | `INDI.REFN` | 2 |
 
