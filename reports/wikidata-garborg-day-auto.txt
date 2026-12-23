@@ -320,19 +320,9 @@ LAST	P1705	mul:"Baybut"
 LAST	P282	wd:Q8229
 #   Q142843989 Alice Baybut: P734 family name = the item just created
 
-# ▶ THE OTHER INDIVIDUALS, ONE AT A TIME: 0 people, each followed by up to 78 edits on items that already exist (4 relationship statements, 2 pairs sent both ways together; 76 properties)
-#   Q142613073 Ellen Brierley: P40 child = Q142865559 Thomas Woodruff
-wd:Q142843989	P734	LAST	S2600	"6000000148794345972"
-wd:Q142613073	P40	wd:Q142865559	S2600	"6000000148793289823"
-#   Q142865559 Thomas Woodruff: P25 mother = Q142613073 Ellen Brierley
-wd:Q142865559	P25	wd:Q142613073	S2600	"6000000148793289894"
-#   P40 child = Q142865560 Ellen Woodruffe
-wd:Q142613073	P40	wd:Q142865560	S2600	"6000000148793289823"
-#   Q142865560 Ellen Woodruffe: P25 mother = Q142613073 Ellen Brierley
-wd:Q142865560	P25	wd:Q142613073	S2600	"6000000148793289907"
-#   Q142647017 WILLIAM BALDWIN: add a mul alias "WILLIAM BALDWIN"
-wd:Q142647017	Amul	"WILLIAM BALDWIN"
+# ▶ THE OTHER INDIVIDUALS, ONE AT A TIME: 0 people, each followed by up to 74 edits on items that already exist (0 relationship statements, 0 pairs sent both ways together; 74 properties)
 #   Q142393249 Thomas Prescott: P735 given name = Q16428906
+wd:Q142843989	P734	LAST	S2600	"6000000148794345972"
 wd:Q142393249	P735	wd:Q16428906
 #   Q142402014 Beatrice Kerfoot: P735 given name = Q734292 Beatrice
 wd:Q142402014	P735	wd:Q734292
@@ -480,4 +470,3 @@ wd:Q142402047	P735	wd:Q394431
 wd:Q142642933	P735	wd:Q16290308
 #   P734 family name = Q12794688 Lee
 wd:Q142642933	P734	wd:Q12794688
-wd:Q142393249	P2889	"LTGQ-WB1"	P1810	"Thomas Prescott"
