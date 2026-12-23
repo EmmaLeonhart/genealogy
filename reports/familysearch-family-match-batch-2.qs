@@ -1,0 +1,6 @@
+wd:Q141570872	P2889	"KLGX-L6Z"	P1810	"Kristoffer Frafjord"
+wd:Q18223300	P2889	"LJYH-M8G"	P1810	"Ermengarde d'Auvergne"
+wd:Q2241510	P2889	"KJZ9-65G"	P1810	"Ryksa Boleslawowna Queen of Sweden and Princess of Minsk"
+wd:Q266765	P2889	"LDSS-HQZ"	P1810	"St. Begga, Äbtissin von Andenne"
+wd:Q5260727	P2889	"9H2F-HV5"	P1810	"Ogive de Luxembourg"
+wd:Q732678	P2889	"LYH3-ZXF"	P1810	"Aslaug Sigurðardóttir Queen of Norway and Sweden And Denmark"
