@@ -23,6 +23,10 @@ Q732678	P31	Q5	S2600	"3970714729430045179"
 # P31 disagrees with what the item already states, which STAYS. This goes in beside it.
 Q2256348	P31	Q5	S2600	"4620706600600089493"
 
+# Robert III  Q220994  <- geni:5364986739170034579
+# P569 disagrees with what the item already states, which STAYS. This goes in beside it.
+Q220994	P569	+1053-00-00T00:00:00Z/9	S2600	"5364986739170034579"
+
 # Guillaume De Normandie  Q37594  <- geni:5597380726000028489
 # P735 disagrees with what the item already states, which STAYS. This goes in beside it.
 Q37594	P735	Q18190448	S2600	"5597380726000028489"
@@ -31,13 +35,29 @@ Q37594	P735	Q18190448	S2600	"5597380726000028489"
 # P31 disagrees with what the item already states, which STAYS. This goes in beside it.
 Q2608009	P31	Q5	S2600	"5620645208310020106"
 
+# Joan  Q242287  <- geni:6000000000020542201
+# P735 disagrees with what the item already states, which STAYS. This goes in beside it.
+Q242287	P735	Q16652258	S2600	"6000000000020542201"
+
 # Q2448909  Q2448909  <- geni:6000000000172794330
 # P31 disagrees with what the item already states, which STAYS. This goes in beside it.
 Q2448909	P31	Q5	S2600	"6000000000172794330"
 
+# Margaret  Q2667593  <- geni:6000000000307258557
+# P569 disagrees with what the item already states, which STAYS. This goes in beside it.
+Q2667593	P569	+1275-03-15T00:00:00Z/11	S2600	"6000000000307258557"
+
+# Malcolm IV  Q122479  <- geni:6000000000307274628
+# P569 disagrees with what the item already states, which STAYS. This goes in beside it.
+Q122479	P569	+1141-03-20T00:00:00Z/11	S2600	"6000000000307274628"
+
 # Q204927  Q204927  <- geni:6000000000314924873
 # P31 disagrees with what the item already states, which STAYS. This goes in beside it.
 Q204927	P31	Q5	S2600	"6000000000314924873"
+
+# Urraca de Castilla, Reina consort de Portugal  Q236990  <- geni:6000000000374518482
+# P569 disagrees with what the item already states, which STAYS. This goes in beside it.
+Q236990	P569	+1187-05-28T00:00:00Z/11	S2600	"6000000000374518482"
 
 # Q2560871  Q2560871  <- geni:6000000000420209452
 # P31 disagrees with what the item already states, which STAYS. This goes in beside it.
@@ -51,6 +71,19 @@ Q141621989	P569	+1015-00-00T00:00:00Z/9	S2600	"6000000000424626222"
 # P31 disagrees with what the item already states, which STAYS. This goes in beside it.
 Q116923358	P31	Q5	S2600	"6000000000424707053"
 
+# Paul Thorfinnsson Joint  Q16726134  <- geni:6000000000424848932
+Q16726134	P5056	Q7796212	S2600	"6000000000424848932"
+# P569 disagrees with what the item already states, which STAYS. This goes in beside it.
+Q16726134	P569	+1044-00-00T00:00:00Z/9	S2600	"6000000000424848932"
+
+# William Marshall  Q731389  <- geni:6000000000424886987
+# P735 disagrees with what the item already states, which STAYS. This goes in beside it.
+Q731389	P735	Q12344159	S2600	"6000000000424886987"
+
+# William de Beaumont  Q4020195  <- geni:6000000000437633835
+# P569 disagrees with what the item already states, which STAYS. This goes in beside it.
+Q4020195	P569	+1137-00-00T00:00:00Z/9	S2600	"6000000000437633835"
+
 # Mathilde de Château-du-Loir  Q56285210  <- geni:6000000000579619347
 # P735 disagrees with what the item already states, which STAYS. This goes in beside it.
 Q56285210	P735	Q12326416	S2600	"6000000000579619347"
@@ -58,6 +91,13 @@ Q56285210	P735	Q12326416	S2600	"6000000000579619347"
 # Alfonso VI de León y Castilla, Galicia Asturias et Nájera, Imperator Totius Hispaniæ  Q235080  <- geni:6000000000665380375
 # P570 disagrees with what the item already states, which STAYS. This goes in beside it.
 Q235080	P570	+1109-01-07T00:00:00Z/11	S2600	"6000000000665380375"
+
+# Mafalda di Savoia  Q234234  <- geni:6000000000666780234
+# P570 disagrees with what the item already states, which STAYS. This goes in beside it.
+Q234234	P570	+1157-11-04T00:00:00Z/11	S2600	"6000000000666780234"
+Q234234	P734	Q114970715	S2600	"6000000000666780234"
+# P735 disagrees with what the item already states, which STAYS. This goes in beside it.
+Q234234	P735	Q21286214	S2600	"6000000000666780234"
 
 # Lescelina de Clinton  Q141628289  <- geni:6000000000700953201
 # P570 disagrees with what the item already states, which STAYS. This goes in beside it.
@@ -81,6 +121,27 @@ Q319625	P570	+1112-05-12T00:00:00Z/11	S2600	"6000000000717877042"
 # P31 disagrees with what the item already states, which STAYS. This goes in beside it.
 Q320139	P31	Q5	S2600	"6000000000961704850"
 
+# Eleanor  Q447129  <- geni:6000000001057847146
+# P735 disagrees with what the item already states, which STAYS. This goes in beside it.
+Q447129	P735	Q988818	S2600	"6000000001057847146"
+
+# Richard Marshal  Q966269  <- geni:6000000001126468892
+# P569 disagrees with what the item already states, which STAYS. This goes in beside it.
+Q966269	P569	+1194-00-00T00:00:00Z/9	S2600	"6000000001126468892"
+
+# Hugh Bigod  Q3142516  <- geni:6000000001126515902
+# P569 disagrees with what the item already states, which STAYS. This goes in beside it.
+Q3142516	P569	+1186-02-18T00:00:00Z/11	S2600	"6000000001126515902"
+# P570 disagrees with what the item already states, which STAYS. This goes in beside it.
+Q3142516	P570	+1225-02-11T00:00:00Z/11	S2600	"6000000001126515902"
+Q3142516	P734	Q4907006	S2600	"6000000001126515902"
+# P735 disagrees with what the item already states, which STAYS. This goes in beside it.
+Q3142516	P735	Q839387	S2600	"6000000001126515902"
+
+# Joan  Q234156  <- geni:6000000001140272001
+# P735 disagrees with what the item already states, which STAYS. This goes in beside it.
+Q234156	P735	Q16652258	S2600	"6000000001140272001"
+
 # Harold II Godwinson, Anglo-Saxon  Q159597  <- geni:6000000001156149953
 # P735 disagrees with what the item already states, which STAYS. This goes in beside it.
 Q159597	P735	Q14647205	S2600	"6000000001156149953"
@@ -93,9 +154,21 @@ Q141628412	P570	+1129-00-00T00:00:00Z/9	S2600	"6000000001210380997"
 # P31 disagrees with what the item already states, which STAYS. This goes in beside it.
 Q389673	P31	Q5	S2600	"6000000001233379149"
 
+# Joan  Q242322  <- geni:6000000001365258699
+# P735 disagrees with what the item already states, which STAYS. This goes in beside it.
+Q242322	P735	Q16652258	S2600	"6000000001365258699"
+
 # Q29201  Q29201  <- geni:6000000001381274001
 # P31 disagrees with what the item already states, which STAYS. This goes in beside it.
 Q29201	P31	Q5	S2600	"6000000001381274001"
+
+# Alfonso de Molina y Mesa, Infante de León, Señor de Cigales et cavallero de la orden de Calatrava.  Q2468428  <- geni:6000000001500870186
+# P570 disagrees with what the item already states, which STAYS. This goes in beside it.
+Q2468428	P570	+1272-09-06T00:00:00Z/11	S2600	"6000000001500870186"
+
+# John  Q561807  <- geni:6000000001500882984
+# P570 disagrees with what the item already states, which STAYS. This goes in beside it.
+Q561807	P570	+1336-09-14T00:00:00Z/11	S2600	"6000000001500882984"
 
 # Marie de Blois-Champagne  Q6715047  <- geni:6000000001501065025
 # P569 disagrees with what the item already states, which STAYS. This goes in beside it.
@@ -104,10 +177,26 @@ Q6715047	P569	+1126-11-15T00:00:00Z/11	S2600	"6000000001501065025"
 Q6715047	P735	Q106674406	S2600	"6000000001501065025"
 
 # Thomas Prescott  Q142393249  <- geni:6000000001508310935
+# P569 disagrees with what the item already states, which STAYS. This goes in beside it.
+Q142393249	P569	+1901-06-09T00:00:00Z/11	S2600	"6000000001508310935"
+# P570 disagrees with what the item already states, which STAYS. This goes in beside it.
+Q142393249	P570	+1974-07-28T00:00:00Z/11	S2600	"6000000001508310935"
 Q142393249	P735	Q16428906	S2600	"6000000001508310935"
 
 # Beatrice Kerfoot  Q142402014  <- geni:6000000001508589343
 Q142402014	P735	Q734292	S2600	"6000000001508589343"
+
+# Constanza de León y Castilla  Q5784547  <- geni:6000000001588526808
+# P569 disagrees with what the item already states, which STAYS. This goes in beside it.
+Q5784547	P569	+1200-05-01T00:00:00Z/11	S2600	"6000000001588526808"
+# P570 disagrees with what the item already states, which STAYS. This goes in beside it.
+Q5784547	P570	+1242-09-07T00:00:00Z/11	S2600	"6000000001588526808"
+
+# Alice de Namur  Q279770  <- geni:6000000001594086076
+# P569 disagrees with what the item already states, which STAYS. This goes in beside it.
+Q279770	P569	+1112-00-00T00:00:00Z/9	S2600	"6000000001594086076"
+# P570 disagrees with what the item already states, which STAYS. This goes in beside it.
+Q279770	P570	+1169-07-15T00:00:00Z/11	S2600	"6000000001594086076"
 
 # Q688566  Q688566  <- geni:6000000001669620081
 # P31 disagrees with what the item already states, which STAYS. This goes in beside it.
@@ -153,19 +242,37 @@ Q1441379	P31	Q5	S2600	"6000000002048439278"
 # P31 disagrees with what the item already states, which STAYS. This goes in beside it.
 Q1065492	P31	Q5	S2600	"6000000002122855531"
 
+# Margaret de Balliol  Q75385069  <- geni:6000000002173018447
+Q75385069	P569	+1255-00-00T00:00:00Z/9	S2600	"6000000002173018447"
+Q75385069	P570	+1279-00-00T00:00:00Z/9	S2600	"6000000002173018447"
+
 # Arnould de Guînes II  Q141628304  <- geni:6000000002187768276
 # P569 disagrees with what the item already states, which STAYS. This goes in beside it.
 Q141628304	P569	+1166-00-00T00:00:00Z/9	S2600	"6000000002187768276"
 # P570 disagrees with what the item already states, which STAYS. This goes in beside it.
 Q141628304	P570	+1220-00-00T00:00:00Z/9	S2600	"6000000002187768276"
 
+# John Baliol Scotland  Q310065  <- geni:6000000002188316509
+# P569 disagrees with what the item already states, which STAYS. This goes in beside it.
+Q310065	P569	+1251-00-00T00:00:00Z/9	S2600	"6000000002188316509"
+
 # Bethóc ingen Malcom  Q1779282  <- geni:6000000002236872569
 # P569 disagrees with what the item already states, which STAYS. This goes in beside it.
 Q1779282	P569	+0984-08-01T00:00:00Z/11	S2600	"6000000002236872569"
 
+# Robert I D'Artois  Q375325  <- geni:6000000002245794809
+# P570 disagrees with what the item already states, which STAYS. This goes in beside it.
+Q375325	P570	+1249-02-08T00:00:00Z/11	S2600	"6000000002245794809"
+# P734 disagrees with what the item already states, which STAYS. This goes in beside it.
+Q375325	P734	Q63439036	S2600	"6000000002245794809"
+
 # Emma de Normandie  Q40061  <- geni:6000000002274610910
 # P569 disagrees with what the item already states, which STAYS. This goes in beside it.
 Q40061	P569	+0985-06-23T00:00:00Z/11	S2600	"6000000002274610910"
+
+# George Neville, 1st Baron Latimer  Q5542842  <- geni:6000000002425153161
+# P569 disagrees with what the item already states, which STAYS. This goes in beside it.
+Q5542842	P569	+1409-00-00T00:00:00Z/9	S2600	"6000000002425153161"
 
 # Robert Ier  Q333346  <- geni:6000000002441720163
 # P569 disagrees with what the item already states, which STAYS. This goes in beside it.
@@ -178,6 +285,10 @@ Q721756	P31	Q5	S2600	"6000000002481253260"
 # Q1147250  Q1147250  <- geni:6000000002481254239
 # P31 disagrees with what the item already states, which STAYS. This goes in beside it.
 Q1147250	P31	Q5	S2600	"6000000002481254239"
+
+# Isabel Marshall  Q449884  <- geni:6000000002719833027
+# P734 disagrees with what the item already states, which STAYS. This goes in beside it.
+Q449884	P734	Q12795967	S2600	"6000000002719833027"
 
 # Humberge de Gévaudan-Brioude  Q141621967  <- geni:6000000002931154851
 # P569 disagrees with what the item already states, which STAYS. This goes in beside it.
@@ -217,6 +328,9 @@ Q141628265	P569	+1046-00-00T00:00:00Z/9	S2600	"6000000003098134905"
 # P570 disagrees with what the item already states, which STAYS. This goes in beside it.
 Q141628265	P570	+1076-00-00T00:00:00Z/9	S2600	"6000000003098134905"
 
+# Sancha de Castilla Plantagenet  Q6119814  <- geni:6000000003177844928
+Q6119814	P735	Q56071857	S2600	"6000000003177844928"
+
 # Q1035330  Q1035330  <- geni:6000000003230348505
 # P31 disagrees with what the item already states, which STAYS. This goes in beside it.
 Q1035330	P31	Q5	S2600	"6000000003230348505"
@@ -225,9 +339,16 @@ Q1035330	P31	Q5	S2600	"6000000003230348505"
 # P31 disagrees with what the item already states, which STAYS. This goes in beside it.
 Q1772594	P31	Q5	S2600	"6000000003341415472"
 
+# Robert de Normandie comte d'Évreux et archevêque de Rouen  Q36242  <- geni:6000000003346840239
+# P569 disagrees with what the item already states, which STAYS. This goes in beside it.
+Q36242	P569	+0964-00-00T00:00:00Z/9	S2600	"6000000003346840239"
+
 # Q1045160  Q1045160  <- geni:6000000003474166572
 # P31 disagrees with what the item already states, which STAYS. This goes in beside it.
 Q1045160	P31	Q5	S2600	"6000000003474166572"
+
+# Margaret Badlesmere  Q75320826  <- geni:6000000003483564390
+Q75320826	P570	+1344-12-03T00:00:00Z/11	S2600	"6000000003483564390"
 
 # Q819556  Q819556  <- geni:6000000003485847175
 # P31 disagrees with what the item already states, which STAYS. This goes in beside it.
@@ -257,6 +378,13 @@ Q141628459	P734	Q813422	S2600	"6000000003645977488"
 Q1379052	P569	+0985-00-00T00:00:00Z/9	S2600	"6000000003649663347"
 # P570 disagrees with what the item already states, which STAYS. This goes in beside it.
 Q1379052	P570	+1083-00-00T00:00:00Z/9	S2600	"6000000003649663347"
+
+# Margery Badlesmere  Q56372182  <- geni:6000000003649716312
+# P569 disagrees with what the item already states, which STAYS. This goes in beside it.
+Q56372182	P569	+1304-12-03T00:00:00Z/11	S2600	"6000000003649716312"
+# P570 disagrees with what the item already states, which STAYS. This goes in beside it.
+Q56372182	P570	+1363-10-18T00:00:00Z/11	S2600	"6000000003649716312"
+Q56372182	P735	Q1776470	S2600	"6000000003649716312"
 
 # Mathilde de Mousson  Q141626687  <- geni:6000000003827315938
 # P570 disagrees with what the item already states, which STAYS. This goes in beside it.
@@ -304,8 +432,15 @@ Q141632436	P569	+1070-00-00T00:00:00Z/9	S2600	"6000000004286819340"
 # P570 disagrees with what the item already states, which STAYS. This goes in beside it.
 Q141632436	P570	+1133-08-00T00:00:00Z/10	S2600	"6000000004286819340"
 
+# Isabella  Q237858  <- geni:6000000004303586351
+# P735 disagrees with what the item already states, which STAYS. This goes in beside it.
+Q237858	P735	Q16290308	S2600	"6000000004303586351"
+
 # Liutgard von Zähringen  Q1866153  <- geni:6000000004533709443
 Q1866153	P569	+1052-00-00T00:00:00Z/9	S2600	"6000000004533709443"
+
+# William de Warenne III  Q716129  <- geni:6000000004690032329
+Q716129	P734	Q141625878	S2600	"6000000004690032329"
 
 # Eleanor  Q59604  <- geni:6000000004838388133
 # P735 disagrees with what the item already states, which STAYS. This goes in beside it.
@@ -336,9 +471,17 @@ Q142613082	P569	+1556-01-03T00:00:00Z/11	S2600	"6000000006150455340"
 Q142613082	P570	+1614-12-27T00:00:00Z/11	S2600	"6000000006150455340"
 Q142613082	P735	Q4927937	S2600	"6000000006150455340"
 
+# William Longspée  Q1121970  <- geni:6000000006232319371
+# P735 disagrees with what the item already states, which STAYS. This goes in beside it.
+Q1121970	P735	Q12344159	S2600	"6000000006232319371"
+
 # Gherbod de Saint Omer  Q141633843  <- geni:6000000006417079440
 # P569 disagrees with what the item already states, which STAYS. This goes in beside it.
 Q141633843	P569	+1020-00-00T00:00:00Z/9	S2600	"6000000006417079440"
+
+# Beatrice  Q242344  <- geni:6000000006574729702
+# P735 disagrees with what the item already states, which STAYS. This goes in beside it.
+Q242344	P735	Q734292	S2600	"6000000006574729702"
 
 # Q2521540  Q2521540  <- geni:6000000006803712071
 # P31 disagrees with what the item already states, which STAYS. This goes in beside it.
@@ -384,6 +527,18 @@ Q115807184	P31	Q5	S2600	"6000000008636832831"
 # P569 disagrees with what the item already states, which STAYS. This goes in beside it.
 Q141626569	P569	+1002-00-00T00:00:00Z/9	S2600	"6000000009432056296"
 
+# Aelfgifu Sigurdsdottir  Q141621931  <- geni:6000000009437210646
+Q141621931	P5056	Q141612227	S2600	"6000000009437210646"
+Q141621931	P569	+0962-00-00T00:00:00Z/9	S2600	"6000000009437210646"
+Q141621931	P570	+0983-00-00T00:00:00Z/9	S2600	"6000000009437210646"
+
+# William d'Anjou  Q14806894  <- geni:6000000009437417609
+# P569 disagrees with what the item already states, which STAYS. This goes in beside it.
+Q14806894	P569	+1135-07-22T00:00:00Z/11	S2600	"6000000009437417609"
+# P570 disagrees with what the item already states, which STAYS. This goes in beside it.
+Q14806894	P570	+1162-01-30T00:00:00Z/11	S2600	"6000000009437417609"
+Q14806894	P734	Q63453818	S2600	"6000000009437417609"
+
 # Richard III  Q41381  <- geni:6000000009438007527
 # P735 disagrees with what the item already states, which STAYS. This goes in beside it.
 Q41381	P735	Q1249148	S2600	"6000000009438007527"
@@ -422,9 +577,29 @@ Q1394358	P569	+1093-00-00T00:00:00Z/9	S2600	"6000000011659683693"
 # P570 disagrees with what the item already states, which STAYS. This goes in beside it.
 Q1394358	P570	+1171-06-30T00:00:00Z/11	S2600	"6000000011659683693"
 
+# Ermengarde d'Auvergne  Q18223300  <- geni:6000000013451205956
+# P569 disagrees with what the item already states, which STAYS. This goes in beside it.
+Q18223300	P569	+0990-00-00T00:00:00Z/9	S2600	"6000000013451205956"
+# P570 disagrees with what the item already states, which STAYS. This goes in beside it.
+Q18223300	P570	+1040-10-03T00:00:00Z/11	S2600	"6000000013451205956"
+Q18223300	P734	Q93972551	S2600	"6000000013451205956"
+
+# Ragnhild Maria Haraldsdatter  Q3432384  <- geni:6000000016832130277
+Q3432384	P5056	Q141611167	S2600	"6000000016832130277"
+# P569 disagrees with what the item already states, which STAYS. This goes in beside it.
+Q3432384	P569	+1046-00-00T00:00:00Z/9	S2600	"6000000016832130277"
+# P570 disagrees with what the item already states, which STAYS. This goes in beside it.
+Q3432384	P570	+1086-09-25T00:00:00Z/11	S2600	"6000000016832130277"
+Q3432384	P735	Q1390292	S2600	"6000000016832130277"
+
 # Q4268330  Q4268330  <- geni:6000000020107122663
 # P31 disagrees with what the item already states, which STAYS. This goes in beside it.
 Q4268330	P31	Q5	S2600	"6000000020107122663"
+
+# Ralph de Warenne  Q7288325  <- geni:6000000020170789302
+Q7288325	P569	+1122-00-00T00:00:00Z/9	S2600	"6000000020170789302"
+Q7288325	P570	+1148-00-00T00:00:00Z/9	S2600	"6000000020170789302"
+Q7288325	P734	Q141625878	S2600	"6000000020170789302"
 
 # Q8262857  Q8262857  <- geni:6000000023167303575
 # P31 disagrees with what the item already states, which STAYS. This goes in beside it.
@@ -450,6 +625,12 @@ Q20653293	P31	Q5	S2600	"6000000045210582138"
 # Q3501613  Q3501613  <- geni:6000000045210778868
 # P31 disagrees with what the item already states, which STAYS. This goes in beside it.
 Q3501613	P31	Q5	S2600	"6000000045210778868"
+
+# Ebles de Roucy I  Q3024596  <- geni:6000000072076390977
+# P569 disagrees with what the item already states, which STAYS. This goes in beside it.
+Q3024596	P569	+0988-10-14T00:00:00Z/11	S2600	"6000000072076390977"
+# P735 disagrees with what the item already states, which STAYS. This goes in beside it.
+Q3024596	P735	Q141619369	S2600	"6000000072076390977"
 
 # Olof "Skötkonung (tributary  Q313436  <- geni:6000000095455778225
 Q313436	P5056	Q130232913	S2600	"6000000095455778225"
@@ -778,8 +959,6 @@ Q142642973	P734	Q2658216	S2600	"6000000148793289885"
 Q142642973	P735	Q2235472	S2600	"6000000148793289885"
 
 # Thomas Woodruff  Q142865559  <- geni:6000000148793289894
-# P569 disagrees with what the item already states, which STAYS. This goes in beside it.
-Q142865559	P569	+1858-00-00T00:00:00Z/9	S2600	"6000000148793289894"
 Q142865559	P735	Q16428906	S2600	"6000000148793289894"
 
 # Ellen Woodruffe  Q142865560  <- geni:6000000148793289907
