@@ -1,0 +1,49 @@
+wd:Q141621797	Lmul	"Magdalena Lauritsd Hogganvik"
+wd:Q141621797	Len	"Magdalena Lauritsd Hogganvik"
+wd:Q141216632	Amul	"Begga Lauritsdatter Hogganvik"
+MERGE	wd:Q141621797	wd:Q141216632
+wd:Q141593718	Len	"Steinvor, wife of Tord Benkestok"
+wd:Q141499582	Lmul	"Steinvor Eriksdotter"
+MERGE	wd:Q141593718	wd:Q141499582
+wd:Q141613901	Lmul	"Tore"
+wd:Q141613901	Len	"Tore"
+wd:Q141613901	Den	""
+wd:Q141512850	Amul	"Tord Trondsson"
+MERGE	wd:Q141613901	wd:Q141512850
+wd:Q141625619	Lmul	"Rannveig Thordsdotter I"
+wd:Q141625619	Len	"Rannveig Thordsdotter Sr."
+wd:Q141625619	Den	""
+MERGE	wd:Q141625619	wd:Q141560669
+wd:Q141612117	Lmul	"Gudrun Toresdatter Berge"
+wd:Q141612117	Len	"Gudrun Toresdatter Berge"
+wd:Q141612117	Den	""
+wd:Q141610323	Amul	"Gudrun Tordsdatter Toresdatter"
+MERGE	wd:Q141612117	wd:Q141610323
+wd:Q141621906	Len	"Berle-Kari"
+wd:Q141621906	Den	""
+wd:Q3638589	Amul	"Berdla-Kåre Vemundsson"
+MERGE	wd:Q141621906	wd:Q3638589
+wd:Q141639374	Lmul	"Fastre I de Oisy"
+wd:Q141639374	Den	""
+MERGE	wd:Q141639374	wd:Q3190659
+wd:Q141653781	Len	"Irmgard von Nellenburg"
+wd:Q141653781	Den	""
+MERGE	wd:Q141653781	wd:Q76300090
+wd:Q142642931	Den	""
+MERGE	wd:Q142642931	wd:Q142391993
+wd:Q142642933	Den	""
+MERGE	wd:Q142642933	wd:Q142391998
+wd:Q142613036	Den	""
+MERGE	wd:Q142613036	wd:Q142391999
+wd:Q142449301	Den	""
+MERGE	wd:Q142449301	wd:Q142393195
+wd:Q142567656	Den	""
+MERGE	wd:Q142567656	wd:Q142393249
+wd:Q142494732	Den	""
+MERGE	wd:Q142494732	wd:Q142494372
+wd:Q142884198	Den	""
+MERGE	wd:Q142884198	wd:Q142865559
+wd:Q142884190	Den	""
+MERGE	wd:Q142884190	wd:Q142865563
+wd:Q142884200	Den	""
+MERGE	wd:Q142884200	wd:Q142865571
