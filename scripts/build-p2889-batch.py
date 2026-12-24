@@ -59,12 +59,34 @@ def blocked_items() -> dict[str, str]:
     return out
 
 
+def read_and_held() -> dict[tuple[str, str], str]:
+    """Pairs held in familysearch-family-match.tsv with a birth or death more than 10 years apart.
+
+    Found 2026-12-24: wd:Q141442978 Karin Andersdotter (1730-1816) was proposed as LR8D-W6W, a sister
+    who was born and died in 1731. A child who died young often has a sibling of the same name.
+    """
+    out: dict[tuple[str, str], str] = {}
+    path = ROOT / "reports/familysearch-family-match.tsv"
+    if not path.exists():
+        return out
+    for line in open(path, encoding="utf-8"):
+        c = line.rstrip("\n").split("\t")
+        if c[0] != "hold" or len(c) < 13:
+            continue
+        for ours, theirs in ((c[6], c[11]), (c[7], c[12])):
+            years = [int(y) for y in ours.split(";") if y.strip().isdigit()]
+            if years and theirs.strip().isdigit() and min(abs(y - int(theirs)) for y in years) > 10:
+                out[(c[8], c[3].replace("wd:", ""))] = f"years more than 10 apart: {ours} against {theirs}"
+    return out
+
+
 def main() -> int:
     src = sys.argv[1] if len(sys.argv) > 1 else "reports/family-agreement-proposals.tsv"
     out_path = ROOT / (sys.argv[2] if len(sys.argv) > 2 else "reports/p2889-identifications.qs")
     rows = list(csv.DictReader(open(ROOT / src, encoding="utf-8"), delimiter="\t"))
     new = [r for r in rows if not r["known_qid"]]
     blocked, dropped, lines = blocked_items(), [], []
+    held = read_and_held() | HELD_BY_HAND
     for r in new:
         q = r["proposed_qid"].replace("wd:", "")
         if q in PROTECTED:
@@ -73,8 +95,8 @@ def main() -> int:
         if q in blocked:
             dropped.append((q, f"on the do-not-edit list until {blocked[q]}"))
             continue
-        if (r["fs_id"], q) in HELD_BY_HAND:
-            dropped.append((q, HELD_BY_HAND[(r["fs_id"], q)]))
+        if (r["fs_id"], q) in held:
+            dropped.append((q, held[(r["fs_id"], q)]))
             continue
         name = (r["name"] or "").strip().replace('"', "'")
         parts = [q, "P2889", f'"{r["fs_id"]}"']
