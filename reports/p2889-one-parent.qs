@@ -34,3 +34,28 @@ Q3035608	P2889	"K12D-R67"	P1810	"Domnall Dabaill macÁeda O'Neill, King of Ailec
 Q3577177	P2889	"9H25-V5K"	P1810	"Æthelswith of Wessex"	S3452	Q272326
 Q272157	P2889	"M9B3-7DY"	P1810	"Æthelbald of Wessex"	S3452	Q272326
 Q4368928	P2889	"PFYT-GZD"	P1810	"Edwin Prince Of England"	S3452	Q187114
+wd:Q6098269	P2889	"P4HS-KMZ"	P1810	"Ragnvald 'Rettilbeine - Straight-leg' Haraldsson"	S3452	wd:Q206123
+wd:Q9077273	P2889	"LBSJ-ZY8"	P1810	"Sigurd Hrise 'The Bushy - The Bristly' Haraldsson"	S3452	wd:Q206123
+wd:Q6128239	P2889	"PFJ3-2CS"	P1810	"Sigrød Haraldsson"	S3452	wd:Q206123
+wd:Q5621937	P2889	"GBFC-PQT"	P1810	"Guttorm Haraldsson"	S3452	wd:Q206123
+wd:Q213791	P2889	"GM46-33H"	P1810	"Erik Haraldsson"	S3452	wd:Q206123
+wd:Q314477	P2889	"LVH8-JKN"	P1810	"Haakon 'The Good' Haraldsson"	S3452	wd:Q206123
+wd:Q343101	P2889	"MKHF-9Y5"	P1810	"Magnus IV 'The Blind' Sigurdssson"	S3452	wd:Q313005
+wd:Q26972731	P2889	"P4ZS-ZB2"	P1810	"Ithel ap Gruffydd"	S3452	wd:Q727897
+wd:Q26972730	P2889	"GYZR-XJC"	P1810	"Maredudd ap Gruffydd"	S3452	wd:Q727897
+wd:Q888200	P2889	"LT81-58F"	P1810	"Inge Magnusson"	S3452	wd:Q350213
+wd:Q316398	P2889	"L6BB-4SM"	P1810	"Haakon II Herdebrei 'The Broadshouldered' Sigurdsson"	S3452	wd:Q350498
+wd:Q2621845	P2889	"PNYZ-HWY"	P1810	"Viacheslav Владимирович of Kiev, I"	S3452	wd:Q2995934
+wd:Q108319034	P2889	"LR85-9LW"	P1810	"Fleury de France Seigneur de Nangis"	S3452	wd:Q58907
+wd:Q663023	P2889	"KL62-4DB"	P1810	"Simon de Lorraine II"	S3452	wd:Q60650591
+wd:Q1364180	P2889	"LHRH-LVR"	P1810	"Robert de Beaumont II"	S3452	wd:Q204351
+wd:Q11837967	P2889	"MYHJ-2KD"	P1810	"Vratislav Přemyslovec"	S3452	wd:Q312938
+wd:Q523863	P2889	"2S3P-N69"	P1810	"Božislava Přemyslovna"	S3452	wd:Q312938
+wd:Q174598	P2889	"GN9V-1P6"	P1810	"Vidkun Erlingsson"	S3452	wd:Q56808255
+wd:Q380380	P2889	"GCT8-JS7"	P1810	"Adélaïde de Toulouse"	S3452	wd:Q1186147
+wd:Q2832063	P2889	"949N-C9S"	P1810	"Albéric Taillefer de Toulouse"	S3452	wd:Q1186147
+wd:Q135529234	P2889	"LHKN-YFZ"	P1810	"Þorgerður Þorvaldsdóttir"
+wd:Q141487978	P2889	"PNYR-14P"	P1810	"Malin Ersdotter"
+wd:Q141529842	P2889	"LT5Z-556"	P1810	"Malusha von Lübeck"
+wd:Q220806	P2889	"LRMQ-JWY"	P1810	"Boemondo I d'Altavilla Principe d'Antiochia e Taranto"
+wd:Q703389	P2889	"LB5Q-GYR"	P1810	"Baudouin IV de Hainaut"
