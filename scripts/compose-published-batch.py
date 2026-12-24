@@ -182,6 +182,13 @@ chain = pre + [l for b in kept for l in b]
 print(f"chain: {len(chain)} lines, {len(kept)} creations ({len(chain_blocks) - len(kept)} already in the day batch)")
 day = chain + day
 
+# ⛔ ONE OF EMMA'S ANCESTORS A RUN (Emma, 2026-12): "One of my ancestors gets created every single run ... we create them to
+# fill out fully, each generation as it goes up". scripts/build-ancestor-ring.py picks the person just before this step.
+ANCESTOR = read(ROOT / "reports" / "ancestor-ring-today.txt")
+if ANCESTOR and not (ids_of(ANCESTOR) & {i for b in blocks_of(day)[1] for i in ids_of(b)}):
+    day = ANCESTOR + day
+    print(f"ancestor ring: 1 creation, {sorted(ids_of(ANCESTOR))}")
+
 # ⛔ THE GOTHIC LABEL DRIP GOES INTO THIS BATCH (Emma, 2026-12-05, via pc-manager: "drip feed 10 edits from the labels
 # file every daily pipeline run"): reports/wikidata-gothic-labels.txt, written by build-gothic-labels-drip.py just before
 # this step: her own item's lines, then the next ten lines of the Gothic source batch as written. Appended last.

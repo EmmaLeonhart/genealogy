@@ -1,0 +1,11 @@
+-wd:Q141223849	P26	wd:Q141622009
+wd:Q141622009	Lmul	"Anna Ådnesdatter Kråkedal"
+wd:Q141622009	Len	"Anna Ådnesdatter Kråkedal"
+wd:Q141622009	Den	""
+MERGE	wd:Q141622009	wd:Q141223999
+-wd:Q141223972	P26	wd:Q141382087
+wd:Q141382087	P2889	"2Q1M-DPQ"
+wd:Q141382087	Lmul	"Dorte Sofie Nilsdatter"
+wd:Q141382087	Len	"Dorte Sofie Nilsdatter"
+wd:Q141382087	Den	""
+MERGE	wd:Q141382087	wd:Q141224136
