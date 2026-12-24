@@ -143,6 +143,11 @@ JAN1_DATE = datetime.date(2026, 9, 1)
 #: is the Moon items of reports/entry-points-moon.tsv (from the Cometan ledger and chains and the run of 2026-11-29
 #: 02:04 UTC) and build-garborg-day.py's `subgraph_roots()` roots the universe at them; the old rosters
 #: (entry-points-now/jan1/immediate, entry-points.tsv, blocs) are untouched and come back by setting it to None.
+#: **Five more since 2026-12-24 (`group` = world).** Emma, 2026-12-22: "adding Montezuma as being an entry point, and
+#: adding some random [Inca] monarch as being an entry point, and [Fornjot] as being an entry point, and the yellow
+#: emperor as being an entry point"; "make Confucius an entry point too". "All entry points obviously have this
+#: criteria where they need to have the family search ID for them": the file's `familysearch_id`. The Moon people's
+#: label and source backfill (scripts/cometan/chain_quickstatements.py) stays with `group` = moon.
 ONLY_ENTRY_POINTS: Path | None = Path(__file__).resolve().parents[1] / "reports" / "entry-points-moon.tsv"
 #: Robert Moone (1610-1691, FamilySearch 94WX-XF2): where the chain goes up to before it comes down to Cometan; the
 #: ring is ordered by closeness to him.

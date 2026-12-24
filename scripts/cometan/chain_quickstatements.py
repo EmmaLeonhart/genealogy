@@ -448,7 +448,7 @@ back = [l for l in back if cometan_ok(l)]
 anc_of = {q: a for a, q in qid_of.items()}
 moon = list(dict.fromkeys(list(qid_of.values()) + [
     r["qid"].removeprefix("wd:") for r in csv.DictReader(open("reports/entry-points-moon.tsv", encoding="utf-8"), delimiter="\t")
-    if r.get("qid", "").removeprefix("wd:").startswith("Q")]))  # stored wd:Qn (2026-11-29)
+    if r.get("qid", "").removeprefix("wd:").startswith("Q") and (r.get("group") or "moon") == "moon"]))  # stored wd:Qn (2026-11-29); not the "world" entry points (2026-12-24)
 CITED = ("P21", "P569", "P570", "P22", "P25", "P26", "P40", "P3373")
 
 def wd_value(dv):
