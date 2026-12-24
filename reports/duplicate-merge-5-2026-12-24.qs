@@ -7,8 +7,8 @@ wd:Q141499582	Lmul	"Steinvor Eriksdotter"
 MERGE	wd:Q141593718	wd:Q141499582
 wd:Q141613901	Lmul	"Tore"
 wd:Q141613901	Len	"Tore"
-wd:Q141613901	Den	""
 wd:Q141512850	Amul	"Tord Trondsson"
+wd:Q141613901	Den	""
 MERGE	wd:Q141613901	wd:Q141512850
 wd:Q141512850	Amul	"Trond Trondsson III"
 wd:Q141593713	Lmul	"Tore"
@@ -21,12 +21,12 @@ wd:Q141625619	Den	""
 MERGE	wd:Q141625619	wd:Q141560669
 wd:Q141612117	Lmul	"Gudrun Toresdatter Berge"
 wd:Q141612117	Len	"Gudrun Toresdatter Berge"
-wd:Q141612117	Den	""
 wd:Q141610323	Amul	"Gudrun Tordsdatter Toresdatter"
+wd:Q141612117	Den	""
 MERGE	wd:Q141612117	wd:Q141610323
 wd:Q141621906	Len	"Berle-Kari"
-wd:Q141621906	Den	""
 wd:Q3638589	Amul	"Berdla-Kåre Vemundsson"
+wd:Q141621906	Den	""
 MERGE	wd:Q141621906	wd:Q3638589
 wd:Q141639374	Lmul	"Fastre I de Oisy"
 wd:Q141639374	Den	""
