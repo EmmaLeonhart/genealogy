@@ -10,6 +10,11 @@ wd:Q141613901	Len	"Tore"
 wd:Q141613901	Den	""
 wd:Q141512850	Amul	"Tord Trondsson"
 MERGE	wd:Q141613901	wd:Q141512850
+wd:Q141512850	Amul	"Trond Trondsson III"
+wd:Q141593713	Lmul	"Tore"
+wd:Q141593713	Len	"Tore"
+wd:Q141593713	Den	""
+MERGE	wd:Q141593713	wd:Q141512850
 wd:Q141625619	Lmul	"Rannveig Thordsdotter I"
 wd:Q141625619	Len	"Rannveig Thordsdotter Sr."
 wd:Q141625619	Den	""
