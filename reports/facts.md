@@ -4,7 +4,7 @@ Plan items 3 and 4. Occupation is string work, and so are birthplace,
 birth date, death date, death place, burial date and burial place.
 
 One row per person in `reports/derived-facts.csv` — **42,369 people**, 
-of whom 2,870 carry a Wikidata item.
+of whom 2,871 carry a Wikidata item.
 
 ## What is actually present
 
@@ -48,20 +48,17 @@ this is ingestion.
 
 ## Dates the grammar could not read
 
-**13 date values**, 13 distinct, parsed to no year. They keep their raw
+**10 date values**, 10 distinct, parsed to no year. They keep their raw
 text in the CSV rather than being dropped — a date we cannot read must not
 become a date we guessed.
 
 | raw value | times |
 | --- | ---: |
 | `ABT 1054 B.C.` | 1 |
-| `ABT 1079 B.C.` | 1 |
 | `13 DEC 40 B.C.` | 1 |
 | `13 JUL 13 B.C.` | 1 |
 | `1280 B.C.` | 1 |
 | `BET 1272 B.C. AND 1216 B.C.` | 1 |
-| `ABT 1160 B.C.` | 1 |
-| `ABT 1140 B.C.` | 1 |
 | `1282 B.C.` | 1 |
 | `1274 B.C.` | 1 |
 | `1200 B.C.` | 1 |
