@@ -58,6 +58,8 @@ for line in open("reports/familysearch-family-match.tsv", encoding="utf-8"):
     row = line.rstrip("\n").split("\t")
     if len(row) > 8:
         name[bare(row[3])] = row[4]
+        if row[0] == "accept":
+            fsid.setdefault(bare(row[3]), row[8])  # people we never edited are not in a batch, but are stepping stones
         if row[0] == "hold":
             held[bare(row[3])].append(f"{row[8]}: {row[1]}")
 
