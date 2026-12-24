@@ -1,30 +1,31 @@
-0 people across 1 Garborg batches, 26936 already holding a QID
-63 token(s) are already pointed at by their own bearers
-196 tokens already have an item and are linked, not created
-46 need creating, 0 are ambiguous and are not
+0 people across 1 Garborg batches, 27038 already holding a QID
+91 token(s) are already pointed at by their own bearers
+241 tokens already have an item and are linked, not created
+59 need creating, 0 are ambiguous and are not
 2 token(s) held: never a first given name in the corpus but attested as a family name -- Ier (5), Airey (1)
-9 token(s) RESCUED by the bearers' own statements -- these would have been created a second time:
+17 token(s) RESCUED by the bearers' own statements -- these would have been created a second time:
    Adèla                given        Q2837257
    De Normandie         family       Q20996208
    Liutgard             given        Q19760516
+   d'Angiò              family       Q63453818
+   de Beaumont          family       Q813422
+   de Brus              family       Q16860571
    de Châtillon         family       Q104825290
    de Condé             family       Q104854489
    de Keith             family       Q14921544
    de Montaigu          family       Q141628569
+   de Normandie         family       Q57245419
    de Ponthieu          family       Q104832225
    von Zähringen        family       Q141625883
-44 token(s) RESCUED by the live check -- these would have been created a second time:
+41 token(s) RESCUED by the live check -- these would have been created a second time:
+   de Bourgogne         family       already Q104837093
    de Bourgogne         family       already Q104837093
    van Limburg          family       already Q138672468
    de Belleme           family       already Q105713198
-   de Normandie         family       already Q104594406
    de France            family       already Q55280644
    du Maine             family       already Q105305593
-   de Normandie         family       already Q104594406
    de Belleme           family       already Q105713198
    de Mons              family       already Q104802478
-   de Beaumont          family       already Q76417957
-   de Normandie         family       already Q104594406
    Warbrick             family       already Q112589569
    Warbrick             family       already Q112589569
    Warbrick             family       already Q112589569
@@ -58,20 +59,29 @@
    Lund                 family       already Q29599
    Kellett              family       already Q16871327
    de Valois            family       already Q105348467
-85 token(s) the ring is about to need are ranked first
+53 token(s) the ring is about to need are ranked first
 
-checking 17 existing name items for a missing description
-   0 of them have no English description; 17 already do
+checking 20 existing name items for a missing description
+   0 of them have no English description; 20 already do
 
-wrote reports/wikidata-garborg-name-items.txt: 40 name items (cap 40, 6 carried to a later run), 14 statements linking an EXISTING person to one, in the same run
+wrote reports/wikidata-garborg-name-items.txt: 40 name items (cap 40, 19 carried to a later run), 14 statements linking an EXISTING person to one, in the same run
 0 P144 based on statement(s) on the patronymics created, from 4,966 tokens with a resolved derivation
-   3 created WITHOUT a P144: Hodgkinson, Sargantson, Sarginson
+   4 created WITHOUT a P144: Hodgkinson, Mac Somerled, Sargantson, Sarginson
   create  McKerney             family       4
+  create  de Badlesmere        family       3
+  create  de Castilla Plantagenet family       3
+  create  Badlesmere           family       2
+  create  Normandie            family       2
   create  Osliff               family       2
   create  Sarginson            patronymic   2
+  create  de Braose            family       2
   create  de Clinton           family       2
+  create  de Portugal          family       2
+  create  Aelfgifu             given        1
   create  Anglo-Saxon King of England family       1
+  create  Antwerp              family       1
   create  Ardolf               given        1
+  create  Baliol               family       1
   create  Baybut               family       1
   create  Bethoc               given        1
   create  Bethóc               given        1
@@ -85,12 +95,16 @@ wrote reports/wikidata-garborg-name-items.txt: 40 name items (cap 40, 6 carried 
   create  Humberge             given        1
   create  King of England      family       1
   create  Lescelina            given        1
+  create  Longspée             family       1
+  create  Mac Somerled         patronymic   1
   create  Mackral              family       1
   create  Nd                   given        1
   create  Pilkington Haythorn  family       1
   create  Sargantson           patronymic   1
+  create  Sednor               given        1
   create  Taylorian            family       1
   create  Turchetil            given        1
+  create  de Balliol           family       1
   create  de Blois-Champagne   family       1
   create  de Castilla y León   family       1
   create  de Château-du-Loir   family       1
@@ -99,9 +113,9 @@ wrote reports/wikidata-garborg-name-items.txt: 40 name items (cap 40, 6 carried 
   create  de Flandre           family       1
   create  de Guines            family       1
   create  de Gévaudan-Brioude  family       1
+  create  de León y Castilla   family       1
   create  de Mousson           family       1
   create  de Poitou            family       1
-  create  de Portugal          family       1
   create  de Saint Omer        family       1
   create  de St Vaast          family       1
   create  de Valèntia de Barcelona et Urgell family       1

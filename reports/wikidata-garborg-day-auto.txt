@@ -1,4 +1,26 @@
-# ▶ NAME ITEMS: 13, each followed by the links to the people who bear it
+# ▶ NAME ITEMS: 14, each followed by the links to the people who bear it
+
+# Aelfgifu -- given, 1 bearer(s) in the batches
+# create a new item
+CREATE
+#   set the en label to "Aelfgifu"
+LAST	Len	"Aelfgifu"
+#   set the mul label to "Aelfgifu"
+LAST	Lmul	"Aelfgifu"
+#   set the ja label to "アエルフギフ"
+LAST	Lja	"アエルフギフ"
+#   set the zh label to "阿埃尔夫吉富"
+LAST	Lzh	"阿埃尔夫吉富"
+#   set the ko label to "앨프기푸"
+LAST	Lko	"앨프기푸"
+#   set the en description to "given name"
+LAST	Den	"given name"
+#   P31 instance of = Q202444 given name
+LAST	P31	wd:Q202444
+#   P1705 native label = mul:"Aelfgifu"
+LAST	P1705	mul:"Aelfgifu"
+#   P282 writing system = Q8229 Latin script
+LAST	P282	wd:Q8229
 
 # Ardolf -- given, 1 bearer(s) in the batches
 # create a new item
@@ -88,28 +110,6 @@ LAST	P1705	mul:"Crínán"
 #   P282 writing system = Q8229 Latin script
 LAST	P282	wd:Q8229
 
-# Gherbod -- given, 1 bearer(s) in the batches
-# create a new item
-CREATE
-#   set the en label to "Gherbod"
-LAST	Len	"Gherbod"
-#   set the mul label to "Gherbod"
-LAST	Lmul	"Gherbod"
-#   set the ja label to "グヘルボド"
-LAST	Lja	"グヘルボド"
-#   set the zh label to "格赫尔博德"
-LAST	Lzh	"格赫尔博德"
-#   set the ko label to "게르보드"
-LAST	Lko	"게르보드"
-#   set the en description to "given name"
-LAST	Den	"given name"
-#   P31 instance of = Q202444 given name
-LAST	P31	wd:Q202444
-#   P1705 native label = mul:"Gherbod"
-LAST	P1705	mul:"Gherbod"
-#   P282 writing system = Q8229 Latin script
-LAST	P282	wd:Q8229
-
 # Sarginson -- patronymic, 2 bearer(s) in the batches
 # create a new item
 CREATE
@@ -170,9 +170,25 @@ LAST	P1705	mul:"Hodgkinson"
 LAST	P282	wd:Q8229
 #   Q142618999 John Hodgkinson Lund: P5056 patronym or matronym = the item just created, qualified P144 based on Q142606902 John Lund
 
-# Sargantson -- patronymic, 1 bearer(s) in the batches
+# Mac Somerled -- patronymic, 1 bearer(s) in the batches
 # create a new item
 wd:Q142618999	P5056	LAST	P144	wd:Q142606902	S2600	"6000000148776618942"
+CREATE
+#   set the en label to "Mac Somerled"
+LAST	Len	"Mac Somerled"
+#   set the mul label to "Mac Somerled"
+LAST	Lmul	"Mac Somerled"
+#   set the en description to "patronymic"
+LAST	Den	"patronymic"
+#   P31 instance of = Q110874 patronymic
+LAST	P31	wd:Q110874
+#   P1705 native label = mul:"Mac Somerled"
+LAST	P1705	mul:"Mac Somerled"
+#   P282 writing system = Q8229 Latin script
+LAST	P282	wd:Q8229
+
+# Sargantson -- patronymic, 1 bearer(s) in the batches
+# create a new item
 CREATE
 #   the item just created: set the en label to "Sargantson"
 LAST	Len	"Sargantson"
@@ -227,102 +243,97 @@ LAST	P282	wd:Q8229
 #   Q142494414 Hugh McKerney: P734 family name = the item just created
 #   Q142494427 Margaret Sarginson McKerney: P734 family name = the item just created
 
-# Osliff -- family, 2 bearer(s) in the batches
+# de Badlesmere -- family, 3 bearer(s) in the batches
 # create a new item
 wd:Q142393104	P734	LAST	P3831	wd:Q2507958	S2600	"6000000135525638871"
 CREATE
-#   the item just created: set the en label to "Osliff"
-LAST	Len	"Osliff"
-#   set the mul label to "Osliff"
-LAST	Lmul	"Osliff"
-#   set the ja label to "オスリッフ"
-LAST	Lja	"オスリッフ"
-#   set the zh label to "奥斯利夫"
-LAST	Lzh	"奥斯利夫"
-#   set the ko label to "오스리프"
-LAST	Lko	"오스리프"
+#   the item just created: set the en label to "de Badlesmere"
+LAST	Len	"de Badlesmere"
+#   set the mul label to "de Badlesmere"
+LAST	Lmul	"de Badlesmere"
+#   set the ja label to "デ・バドレスメレ"
+LAST	Lja	"デ・バドレスメレ"
+#   set the zh label to "德·巴德莱斯梅雷"
+LAST	Lzh	"德·巴德莱斯梅雷"
+#   set the ko label to "데 바드레스메레"
+LAST	Lko	"데 바드레스메레"
 #   set the en description to "family name"
 LAST	Den	"family name"
 #   P31 instance of = Q101352
 LAST	P31	wd:Q101352
-#   P1705 native label = mul:"Osliff"
-LAST	P1705	mul:"Osliff"
-#   P282 writing system = Q8229 Latin script
-LAST	P282	wd:Q8229
-#   Q142449321 Alice Osliff: P734 family name = the item just created
-#   Q142619077 Allan Osliff: P734 family name = the item just created
-
-# de Clinton -- family, 2 bearer(s) in the batches
-# create a new item
-wd:Q142449321	P734	LAST	S2600	"6000000148794521980"
-CREATE
-#   the item just created: set the en label to "de Clinton"
-LAST	Len	"de Clinton"
-#   set the mul label to "de Clinton"
-LAST	Lmul	"de Clinton"
-#   set the ja label to "デ・クリントン"
-LAST	Lja	"デ・クリントン"
-#   set the zh label to "德·克林顿"
-LAST	Lzh	"德·克林顿"
-#   set the ko label to "데 크린톤"
-LAST	Lko	"데 크린톤"
-#   set the en description to "family name"
-LAST	Den	"family name"
-#   P31 instance of = Q101352
-LAST	P31	wd:Q101352
-#   P1705 native label = mul:"de Clinton"
-LAST	P1705	mul:"de Clinton"
+#   P1705 native label = mul:"de Badlesmere"
+LAST	P1705	mul:"de Badlesmere"
 #   P282 writing system = Q8229 Latin script
 LAST	P282	wd:Q8229
 
-# Anglo-Saxon King of England -- family, 1 bearer(s) in the batches
+# de Castilla Plantagenet -- family, 3 bearer(s) in the batches
 # create a new item
 CREATE
-#   set the en label to "Anglo-Saxon King of England"
-LAST	Len	"Anglo-Saxon King of England"
-#   set the mul label to "Anglo-Saxon King of England"
-LAST	Lmul	"Anglo-Saxon King of England"
-#   set the ja label to "イングランド王アングロサクスオン"
-LAST	Lja	"イングランド王アングロサクスオン"
-#   set the zh label to "英格兰国王安洛萨克斯翁"
-LAST	Lzh	"英格兰国王安洛萨克斯翁"
-#   set the ko label to "잉글랜드왕 앙로사그손"
-LAST	Lko	"잉글랜드왕 앙로사그손"
+#   set the en label to "de Castilla Plantagenet"
+LAST	Len	"de Castilla Plantagenet"
+#   set the mul label to "de Castilla Plantagenet"
+LAST	Lmul	"de Castilla Plantagenet"
+#   set the ja label to "デ・カスティーリャ・プランタジネット"
+LAST	Lja	"デ・カスティーリャ・プランタジネット"
+#   set the zh label to "德·卡斯蒂拉·普兰塔盖内特"
+LAST	Lzh	"德·卡斯蒂拉·普兰塔盖内特"
+#   set the ko label to "데 카스틸라 프란타게네트"
+LAST	Lko	"데 카스틸라 프란타게네트"
 #   set the en description to "family name"
 LAST	Den	"family name"
 #   P31 instance of = Q101352
 LAST	P31	wd:Q101352
-#   P1705 native label = mul:"Anglo-Saxon King of England"
-LAST	P1705	mul:"Anglo-Saxon King of England"
+#   P1705 native label = mul:"de Castilla Plantagenet"
+LAST	P1705	mul:"de Castilla Plantagenet"
 #   P282 writing system = Q8229 Latin script
 LAST	P282	wd:Q8229
 
-# Baybut -- family, 1 bearer(s) in the batches
+# Badlesmere -- family, 2 bearer(s) in the batches
 # create a new item
 CREATE
-#   set the en label to "Baybut"
-LAST	Len	"Baybut"
-#   set the mul label to "Baybut"
-LAST	Lmul	"Baybut"
-#   set the ja label to "バイブト"
-LAST	Lja	"バイブト"
-#   set the zh label to "巴伊布特"
-LAST	Lzh	"巴伊布特"
-#   set the ko label to "바이부트"
-LAST	Lko	"바이부트"
+#   set the en label to "Badlesmere"
+LAST	Len	"Badlesmere"
+#   set the mul label to "Badlesmere"
+LAST	Lmul	"Badlesmere"
+#   set the ja label to "バドレスメレ"
+LAST	Lja	"バドレスメレ"
+#   set the zh label to "巴德莱斯梅雷"
+LAST	Lzh	"巴德莱斯梅雷"
+#   set the ko label to "바드레스메레"
+LAST	Lko	"바드레스메레"
 #   set the en description to "family name"
 LAST	Den	"family name"
 #   P31 instance of = Q101352
 LAST	P31	wd:Q101352
-#   P1705 native label = mul:"Baybut"
-LAST	P1705	mul:"Baybut"
+#   P1705 native label = mul:"Badlesmere"
+LAST	P1705	mul:"Badlesmere"
 #   P282 writing system = Q8229 Latin script
 LAST	P282	wd:Q8229
-#   Q142843989 Alice Baybut: P734 family name = the item just created
+
+# Normandie -- family, 2 bearer(s) in the batches
+# create a new item
+CREATE
+#   set the en label to "Normandie"
+LAST	Len	"Normandie"
+#   set the mul label to "Normandie"
+LAST	Lmul	"Normandie"
+#   set the ja label to "ノルマンディエ"
+LAST	Lja	"ノルマンディエ"
+#   set the zh label to "诺尔曼迪埃"
+LAST	Lzh	"诺尔曼迪埃"
+#   set the ko label to "노르만디에"
+LAST	Lko	"노르만디에"
+#   set the en description to "family name"
+LAST	Den	"family name"
+#   P31 instance of = Q101352
+LAST	P31	wd:Q101352
+#   P1705 native label = mul:"Normandie"
+LAST	P1705	mul:"Normandie"
+#   P282 writing system = Q8229 Latin script
+LAST	P282	wd:Q8229
 
 # ▶ THE OTHER INDIVIDUALS, ONE AT A TIME: 0 people, each followed by up to 74 edits on items that already exist (0 relationship statements, 0 pairs sent both ways together; 74 properties)
 #   Q142393249 Thomas Prescott: P735 given name = Q16428906
-wd:Q142843989	P734	LAST	S2600	"6000000148794345972"
 wd:Q142393249	P735	wd:Q16428906
 #   Q142402014 Beatrice Kerfoot: P735 given name = Q734292 Beatrice
 wd:Q142402014	P735	wd:Q734292
