@@ -41,6 +41,10 @@ HELD_BY_HAND = {
     # Found 2026-12-21 when Emma asked about Charles's ids; scripts/check-p2889-dates.py compares the years.
     ("G6JF-SVL", "Q546611"): "another Charles: born 876, died 877, against 847 to 866 (a younger half-brother)",
     ("P9H2-V4X", "Q16573125"): "Gudrod Halfdansson born 555 against 738",
+    # Found 2026-12-24 by comparing the batch files: the item has another, better id in p2889-one-parent.qs.
+    ("G6N4-N96", "Q141497502"): "a sister of the same name, born 1833, died 1834, against 1843 to 1888 (LCWK-YGF)",
+    ("GRZY-DSM", "Q5854197"): "Herbrand Hildibrandsson, a brother; the item is Vigbrand (LTFX-V8V)",
+    ("2CY9-JD8", "Q141450280"): "born 1662: that is wd:Q141560090, not Lars Larsen Skartveit born 1659",
 }
 
 
