@@ -126,11 +126,15 @@ def creations(path):
 pytestmark = pytest.mark.skipif(not BATCHES, reason="no .qs batches in reports/")
 
 
+#: A QuickStatements merge: the item emptied, then the item kept (the merge batches of 2026-12-22).
+MERGE = re.compile(r"^MERGE\tQ[1-9][0-9]*\tQ[1-9][0-9]*$")
+
+
 @pytest.mark.parametrize("name", NAMES)
 def test_every_line_is_a_well_formed_quickstatements_line(name):
     path = REPORTS / name
     bad = [(i, ln) for i, ln in statements(path)
-           if ln != "CREATE" and not STATEMENT.match(ln)]
+           if ln != "CREATE" and not STATEMENT.match(ln) and not MERGE.match(ln)]
     assert not bad, f"{name}: malformed lines — " + "; ".join(
         f"line {i}: {ln!r}" for i, ln in bad[:5])
 

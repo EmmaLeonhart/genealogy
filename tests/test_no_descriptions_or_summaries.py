@@ -176,14 +176,31 @@ def occupation_descriptions():
 DESC_MAX = 240
 
 
+def clears_for_merge(line, following):
+    """An emptied description is allowed only when the very next line merges that same item away: a description
+    left on the emptied item stops the redirect (the merge batches of 2026-12-22)."""
+    m = re.match(r'^(Q[1-9][0-9]*)\tDen\t""$', line)
+    return bool(m) and following.startswith(f"MERGE\t{m.group(1)}\t")
+
+
+def test_a_blank_description_passes_only_before_its_own_merge():
+    assert clears_for_merge('Q5\tDen\t""', "MERGE\tQ5\tQ4")
+    assert not clears_for_merge('Q5\tDen\t""', "MERGE\tQ6\tQ4")
+    assert not clears_for_merge('Q5\tDen\t""', "")
+    assert not clears_for_merge('Q5\tDen\t"a man"', "MERGE\tQ5\tQ4")
+
+
 def test_no_batch_carries_a_description():
     offenders = []
     for path in sorted({p for pattern in BATCHES for p in REPO.glob(pattern)}):
-        for n, line in enumerate(path.read_text(encoding="utf-8").splitlines(), 1):
+        lines = path.read_text(encoding="utf-8").splitlines()
+        for n, line in enumerate(lines, 1):
             if line.lstrip().startswith("#"):
                 continue
             m = DESCRIPTION.match(line)
             if not m:
+                continue
+            if clears_for_merge(line, lines[n] if n < len(lines) else ""):
                 continue
             allowed = DEN.match(line)
             if allowed:
