@@ -5,4 +5,3 @@
 # per the 2026-08-30 ruling that neither form of private gets a qualifier.
 # Re-stating property+value attaches the qualifier; it does not add a second P2600.
 
-Q142402004	P2600	"6000000148777012822"	P1810	"James Massam"
