@@ -53,6 +53,7 @@ HELD_BY_HAND = {
     ("L1ZD-83W", "Q141633292"): "Kristoffer, 1628 to 1706, a brother; the item is Torstein, 1632 to 1688",
     ("LBX2-2RS", "Q329848"): "Torleiv Breidskjegg, a brother; the item is Eystein Meyla",
     ("LL47-WZ7", "Q141611069"): "Thorberg Flatabø, another husband of Sigrid; the item is Sigurd Guttormson Galte",
+    ("GK63-9B6", "Q141500677"): "Heinrich Stromer, son of Sebald and father of Beatrix; the item is Gerhard von Reichenbach",
 }
 
 
