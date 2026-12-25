@@ -9,7 +9,18 @@ import collections, csv, glob, gzip, json, os, re, sys
 
 sys.stdout.reconfigure(encoding="utf-8")
 BATCHES = ("reports/wikidata-corrections.txt", "reports/p2889-identifications.qs", "reports/p2889-one-parent.qs")
-bare = lambda x: x[3:] if x.startswith("wd:") else x
+MERGED = "reports/familysearch-merged-items.tsv"  # written by familysearch-merged-items.py
+merged = dict(l.rstrip("\n").split("\t") for l in open(MERGED, encoding="utf-8").readlines()[1:]) if os.path.exists(MERGED) else {}
+
+
+def bare(x):
+    """The number without its wd:, and a merged item as the item it was merged into."""
+    x = x[3:] if x.startswith("wd:") else x
+    while "wd:" + x in merged:
+        x = merged["wd:" + x][3:]
+    return x
+
+
 
 touched = {bare(q) for q in json.load(open(sys.argv[1], encoding="utf-8"))["touched"]}
 near = collections.defaultdict(set)
@@ -32,7 +43,7 @@ for path in BATCHES:
     for line in open(path, encoding="utf-8"):
         m = re.match(r'(?:wd:)?(Q\d+)\tP2889\t"([^"]+)"', line)
         if m:
-            fsid[m[1]] = m[2]
+            fsid[bare(m[1])] = m[2]
 exported, shown = set(), collections.defaultdict(set)  # shown: which kinds of relative the exports give somebody
 for path in glob.glob("gedcom/familysearch/*.ged"):
     ids, families = {}, []
