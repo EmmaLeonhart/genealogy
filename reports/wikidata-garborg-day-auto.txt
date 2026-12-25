@@ -332,7 +332,15 @@ LAST	P1705	mul:"Normandie"
 #   P282 writing system = Q8229 Latin script
 LAST	P282	wd:Q8229
 
-# ▶ THE OTHER INDIVIDUALS, ONE AT A TIME: 0 people, each followed by up to 74 edits on items that already exist (0 relationship statements, 0 pairs sent both ways together; 74 properties)
+# ▶ THE OTHER INDIVIDUALS, ONE AT A TIME: 0 people, each followed by up to 78 edits on items that already exist (4 relationship statements, 0 pairs sent both ways together; 74 properties)
+#   Q142647004 Elizabeth Holden: P40 child = Q142391993 Elizabeth Alice Farnworth
+wd:Q142647004	P40	wd:Q142391993	S2600	"6000000148776564710"
+#   Q142647003 Edward Farnworth: P40 child = Q142391993 Elizabeth Alice Farnworth
+wd:Q142647003	P40	wd:Q142391993	S2600	"6000000148776564740"
+#   Q142647007 Elizabeth Mackral: P40 child = Q142391998 Isabella Lee
+wd:Q142647007	P40	wd:Q142391998	S2600	"6000000148776919822"
+#   Q142647005 William Lee: P40 child = Q142391998 Isabella Lee
+wd:Q142647005	P40	wd:Q142391998	S2600	"6000000148776919848"
 #   Q142393249 Thomas Prescott: P735 given name = Q16428906
 wd:Q142393249	P735	wd:Q16428906
 #   Q142402014 Beatrice Kerfoot: P735 given name = Q734292 Beatrice
@@ -427,10 +435,10 @@ wd:Q142392424	P735	wd:Q605834	P1545	"2"	P3831	wd:Q245025
 wd:Q142386064	P735	wd:Q734578
 #   Q142338032 Nicholas Cottam: P735 given name = Q42771 Nicholas
 wd:Q142338032	P735	wd:Q42771
-#   Q142642931 Elizabeth Alice Farnworth: P735 given name = Q385468 Elizabeth, qualified P1545 series ordinal 1
-wd:Q142642931	P735	wd:Q385468	P1545	"1"
+#   Q142391993 Elizabeth Alice Farnworth: P735 given name = Q385468 Elizabeth, qualified P1545 series ordinal 1
+wd:Q142391993	P735	wd:Q385468	P1545	"1"
 #   P735 given name = Q650689 Alice, qualified P1545 series ordinal 2, P3831 object of statement has role Q245025 middle name
-wd:Q142642931	P735	wd:Q650689	P1545	"2"	P3831	wd:Q245025
+wd:Q142391993	P735	wd:Q650689	P1545	"2"	P3831	wd:Q245025
 #   Q142392421 Joseph Turner: P735 given name = Q471788
 wd:Q142392421	P735	wd:Q471788
 #   P734 family name = Q12804512 Turner
@@ -439,9 +447,9 @@ wd:Q142392421	P734	wd:Q12804512
 wd:Q142536972	P735	wd:Q629347
 #   Q142386021 Annie Cottam: P735 given name = Q566893 Annie
 wd:Q142386021	P735	wd:Q566893
-#   Q142647004 Elizabeth Holden: P735 given name = Q385468 Elizabeth
+#   P735 given name = Q385468 Elizabeth
 wd:Q142647004	P735	wd:Q385468
-#   Q142647003 Edward Farnworth: P735 given name = Q278835 Edward
+#   P735 given name = Q278835 Edward
 wd:Q142647003	P735	wd:Q278835
 #   Q142385000 Ellen Tootell: P735 given name = Q2235472 Ellen
 wd:Q142385000	P735	wd:Q2235472
@@ -477,7 +485,7 @@ wd:Q142386040	P735	wd:Q558067
 wd:Q142392000	P735	wd:Q4925477
 #   Q142402047 Agnes Prescott: P735 given name = Q394431 Agnes
 wd:Q142402047	P735	wd:Q394431
-#   Q142642933 Isabella Lee: P735 given name = Q16290308 Isabella
-wd:Q142642933	P735	wd:Q16290308
+#   Q142391998 Isabella Lee: P735 given name = Q16290308 Isabella
+wd:Q142391998	P735	wd:Q16290308
 #   P734 family name = Q12794688 Lee
-wd:Q142642933	P734	wd:Q12794688
+wd:Q142391998	P734	wd:Q12794688
