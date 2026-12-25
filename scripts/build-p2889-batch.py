@@ -52,6 +52,7 @@ HELD_BY_HAND = {
     ("PN9J-H8H", "Q141585233"): "Valdemar, a brother; the item is Bekka Lauritsdatter Erga, born 1894",
     ("L1ZD-83W", "Q141633292"): "Kristoffer, 1628 to 1706, a brother; the item is Torstein, 1632 to 1688",
     ("LBX2-2RS", "Q329848"): "Torleiv Breidskjegg, a brother; the item is Eystein Meyla",
+    ("LL47-WZ7", "Q141611069"): "Thorberg Flatabø, another husband of Sigrid; the item is Sigurd Guttormson Galte",
 }
 
 
