@@ -54,6 +54,7 @@ HELD_BY_HAND = {
     ("LBX2-2RS", "Q329848"): "Torleiv Breidskjegg, a brother; the item is Eystein Meyla",
     ("LL47-WZ7", "Q141611069"): "Thorberg Flatabø, another husband of Sigrid; the item is Sigurd Guttormson Galte",
     ("GK63-9B6", "Q141500677"): "Heinrich Stromer, son of Sebald and father of Beatrix; the item is Gerhard von Reichenbach",
+    ("P6MV-2JW", "Q141636870"): "merged on FamilySearch into Childebrand III, the father; the item is Thierry (PV9D-HQM)",
 }
 
 
