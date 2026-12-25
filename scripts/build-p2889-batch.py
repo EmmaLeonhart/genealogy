@@ -45,6 +45,13 @@ HELD_BY_HAND = {
     ("G6N4-N96", "Q141497502"): "a sister of the same name, born 1833, died 1834, against 1843 to 1888 (LCWK-YGF)",
     ("GRZY-DSM", "Q5854197"): "Herbrand Hildibrandsson, a brother; the item is Vigbrand (LTFX-V8V)",
     ("2CY9-JD8", "Q141450280"): "born 1662: that is wd:Q141560090, not Lars Larsen Skartveit born 1659",
+    # Found 2026-12-25 by comparing each id's recorded name with the item's (parents agree, the person does not).
+    ("GNXS-JPD", "Q141611143"): "Katarina, a sister; the item is Ogmund Sigurdsson",
+    ("P94B-PNW", "Q141532466"): "Torleif Benkestok, a brother; the item is Anders",
+    ("L3SC-2X6", "Q141655573"): "Per, born 1559; the item is Ommund Kristofferson, born 1624",
+    ("PN9J-H8H", "Q141585233"): "Valdemar, a brother; the item is Bekka Lauritsdatter Erga, born 1894",
+    ("L1ZD-83W", "Q141633292"): "Kristoffer, 1628 to 1706, a brother; the item is Torstein, 1632 to 1688",
+    ("LBX2-2RS", "Q329848"): "Torleiv Breidskjegg, a brother; the item is Eystein Meyla",
 }
 
 
