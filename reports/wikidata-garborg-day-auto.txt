@@ -332,7 +332,7 @@ LAST	P1705	mul:"Normandie"
 #   P282 writing system = Q8229 Latin script
 LAST	P282	wd:Q8229
 
-# ▶ THE OTHER INDIVIDUALS, ONE AT A TIME: 0 people, each followed by up to 78 edits on items that already exist (4 relationship statements, 0 pairs sent both ways together; 74 properties)
+# ▶ THE OTHER INDIVIDUALS, ONE AT A TIME: 0 people, each followed by up to 83 edits on items that already exist (8 relationship statements, 2 pairs sent both ways together; 77 properties)
 #   Q142647004 Elizabeth Holden: P40 child = Q142391993 Elizabeth Alice Farnworth
 wd:Q142647004	P40	wd:Q142391993	S2600	"6000000148776564710"
 #   Q142647003 Edward Farnworth: P40 child = Q142391993 Elizabeth Alice Farnworth
@@ -341,6 +341,20 @@ wd:Q142647003	P40	wd:Q142391993	S2600	"6000000148776564740"
 wd:Q142647007	P40	wd:Q142391998	S2600	"6000000148776919822"
 #   Q142647005 William Lee: P40 child = Q142391998 Isabella Lee
 wd:Q142647005	P40	wd:Q142391998	S2600	"6000000148776919848"
+#   Q142613073 Ellen Brierley: P40 child = Q143046688 Elizabeth Woodruff
+wd:Q142613073	P40	wd:Q143046688	S2600	"6000000148793289823"
+#   Q143046688 Elizabeth Woodruff: P25 mother = Q142613073 Ellen Brierley
+wd:Q143046688	P25	wd:Q142613073	S2600	"6000000148793289920"
+#   P40 child = Q143046680 John Woodruff
+wd:Q142613073	P40	wd:Q143046680	S2600	"6000000148793289823"
+#   Q143046680 John Woodruff: P25 mother = Q142613073 Ellen Brierley
+wd:Q143046680	P25	wd:Q142613073	S2600	"6000000148793289963"
+#   Q135916835: set the ja label to "クレオパトラ・ポヴハタン"
+wd:Q135916835	Lja	"クレオパトラ・ポヴハタン"
+#   set the zh label to "克莱奥帕特拉·波夫哈坦"
+wd:Q135916835	Lzh	"克莱奥帕特拉·波夫哈坦"
+#   set the ko label to "크레오파트라 포우하탄"
+wd:Q135916835	Lko	"크레오파트라 포우하탄"
 #   Q142393249 Thomas Prescott: P735 given name = Q16428906
 wd:Q142393249	P735	wd:Q16428906
 #   Q142402014 Beatrice Kerfoot: P735 given name = Q734292 Beatrice
