@@ -23,6 +23,8 @@ def bare(x):
 
 
 touched = {bare(q) for q in json.load(open(sys.argv[1], encoding="utf-8"))["touched"]}
+# Pages already read, when a list of them is given: a relative whose page is still unread is named first.
+read = set(open(sys.argv[2]).read().split()) if len(sys.argv) > 2 else set()
 near = collections.defaultdict(set)
 role = collections.defaultdict(set)  # (somebody, relative) -> what the relative is to them
 KIND = {1: "parent", 2: "parent", 3: "child", 4: "partner", 5: "sibling"}
@@ -119,7 +121,7 @@ for q in sorted(touched - set(fsid), key=lambda q: int(q[1:])):
     elif s is None:
         why = "nobody in the whole family has a FamilySearch id"
     elif steps[q] == 1:
-        doors = sorted(x for x in near[q] if x in fsid)
+        doors = sorted((x for x in near[q] if x in fsid), key=lambda x: (fsid[x] in read, x))
         s = next((x for x in doors if role[x, q] & shown[fsid[x]]), None)
         why = "FamilySearch gives that relative a family, and nobody in it fits"
         if s is None:
