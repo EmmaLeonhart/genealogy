@@ -9,6 +9,9 @@ like the geometric average of their descendants and ancestors".
 A and D are the person's ancestors and descendants with no FamilySearch id known to us, each counted once however many
 lines lead to them. After each pick, everyone the pick would cover stops counting, so the list is not one family.
 
+This finds people whose export would capture the Wikidata and Geni ids we lack on FamilySearch. It is not a judgment of
+the exports Emma chooses herself, which are qualitative (Emma, 2026-12-25; INTENT.md, "Two kinds of export choice").
+
 Counting is by sketch (Cohen's size estimator, about 13% error) to find each round's leaders, then exactly for those.
 Links inside a loop (someone their own ancestor) are dropped, and their number is printed.
 
