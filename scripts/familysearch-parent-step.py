@@ -294,18 +294,30 @@ def same_names(a: str, b: str) -> bool:
     return found(wa[1], wb) and found(wb[1], wa)
 
 
-def pick_child(c, cand_names, name):
+def years_apart(a, b) -> bool:
+    """Two birth years that cannot be one child's. From about 1690 parish books give the year, and a family gave
+    a dead child's name to the next one: more than two years apart is a brother or sister (2026-12-27: Anders
+    Pehrsson, born 1790, had gone onto Anders Persson, born 1798). Earlier years are estimates (Knut Helgesen Eik, 1565 and
+    1570): ten years there, 30 before 1550."""
+    if a is None or b is None:
+        return False
+    first = min(a, b)
+    return abs(a - b) > (2 if first >= 1690 else 10 if first >= 1550 else 30)
+
+
+def pick_child(c, cand_names, name, year, cand_year):
     """The one candidate child whose names match FamilySearch child c (same_names against one of its
     labels: the given name, and the second name word when both have one), or None. 2026-12-18: the
     given name alone took Carl Gustaf von Engestrom to his brother Carl August."""
     if unnamed(name.get(c, "")):
         return None
     hits = [x for x, ns in cand_names.items() if not all(unnamed(n) for n in ns)
+            and not years_apart(year.get(c), cand_year.get(x))
             and any(same_names(name.get(c, ""), n) for n in ns if not unnamed(n))]
     return hits[0] if len(hits) == 1 else None
 
 
-def wikidata_child_round(name, fs_children, fs_to_q, q_to_fs, kids_wd, done):
+def wikidata_child_round(name, year, fs_children, fs_to_q, q_to_fs, kids_wd, wd_year, done):
     """Down a generation (2026-12-18, for descendants exports such as the Adam one, whose matched
     people are at the top): FamilySearch child c of a matched parent -> the one Wikidata child of
     the parent's item whose name vaguely matches."""
@@ -323,7 +335,7 @@ def wikidata_child_round(name, fs_children, fs_to_q, q_to_fs, kids_wd, done):
     for c, lst in want.items():
         for p, qp in lst:
             cands = kids_wd.get(qp, set())
-            x = pick_child(c, {k: labels.get(k, [""]) for k in cands}, name)
+            x = pick_child(c, {k: labels.get(k, [""]) for k in cands}, name, year, wd_year)
             props[c].append((p, qp, "child", x, len(cands)))
 
     def extra(q):
@@ -333,7 +345,7 @@ def wikidata_child_round(name, fs_children, fs_to_q, q_to_fs, kids_wd, done):
     return props, extra
 
 
-def geni_child_round(name, fs_children, fs_geni, geni_fs, done):
+def geni_child_round(name, year, fs_children, fs_geni, geni_fs, done):
     """The same down step on the Geni side, through the synoptic tree's FAMS and CHIL."""
     want = collections.defaultdict(list)
     for p, cs in fs_children.items():
@@ -361,11 +373,11 @@ def geni_child_round(name, fs_children, fs_geni, geni_fs, done):
                 chil[cur].append(line.split()[2][2:-1])
     kids = {g: {k for fm in fams_of.get("@I" + g + "@", []) for k in chil.get(fm, [])}
             for g in {g for lst in want.values() for _, g in lst}}
-    g_name, _ = geni_names_years({k for v in kids.values() for k in v})
+    g_name, g_year = geni_names_years({k for v in kids.values() for k in v})
     props = collections.defaultdict(list)
     for c, lst in want.items():
         for p, g in lst:
-            x = pick_child(c, {k: [g_name.get(k, "")] for k in kids.get(g, set())}, name)
+            x = pick_child(c, {k: [g_name.get(k, "")] for k in kids.get(g, set())}, name, year, g_year)
             props[c].append((p, g, "child", x, len(kids.get(g, ()))))
 
     def extra(gid):
@@ -476,8 +488,8 @@ def main() -> None:
     for rnd in range(1, args.rounds + 1):
         pw, extra_w = wikidata_round(name, year, parents, fs_to_q, q_to_fs, rel, wd_year, done_wd)
         pg, extra_g = geni_round(parents, fs_geni, geni_fs, done_g)
-        cw, _ = wikidata_child_round(name, fs_children, fs_to_q, q_to_fs, kids_wd, done_wd | set(pw))
-        cg, _ = geni_child_round(name, fs_children, fs_geni, geni_fs, done_g | set(pg))
+        cw, _ = wikidata_child_round(name, year, fs_children, fs_to_q, q_to_fs, kids_wd, wd_year, done_wd | set(pw))
+        cg, _ = geni_child_round(name, year, fs_children, fs_geni, geni_fs, done_g | set(pg))
         up_w, up_g = set(pw), set(pg)
         pw.update(cw); pg.update(cg)
         # In the down step an item (profile) that already carries another FamilySearch id, or that two
@@ -488,7 +500,8 @@ def main() -> None:
         # it and has the same names (same_names) (2026-12-18: without this, Arpad, son of Geza II, went onto his
         # sister Elena's item through a Hungarian label written family name first).
         def dup_ok(p, others):
-            return bool(others) and all(o in name and same_names(name.get(p, ""), name[o]) for o in others)
+            return bool(others) and all(o in name and same_names(name.get(p, ""), name[o])
+                                        and not years_apart(year.get(p), year.get(o)) for o in others)
 
         dup_w, dup_g = set(), set()
         for props, up, held, dup in ((pw, up_w, q_to_fs, dup_w), (pg, up_g, geni_fs, dup_g)):
