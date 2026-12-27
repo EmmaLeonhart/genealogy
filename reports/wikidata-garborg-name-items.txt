@@ -16,6 +16,38 @@
 # can never resolve anybody. reports/patronymic-items-to-create.tsv resolves
 # them, and leaves out any given name whose label is ambiguous or has no item.
 
+# Lund -- family, 5 bearer(s) in the batches
+# create a new item
+CREATE
+#   the item just created: set the en label to "Lund"
+LAST	Len	"Lund"
+#   set the mul label to "Lund"
+LAST	Lmul	"Lund"
+#   set the ja label to "ルンド"
+LAST	Lja	"ルンド"
+#   set the zh label to "隆德"
+LAST	Lzh	"隆德"
+#   set the ko label to "룬드"
+LAST	Lko	"룬드"
+#   set the en description to "family name"
+LAST	Den	"family name"
+#   P31 instance of = Q101352
+LAST	P31	wd:Q101352
+#   P1705 native label = mul:"Lund"
+LAST	P1705	mul:"Lund"
+#   P282 writing system = Q8229 Latin script
+LAST	P282	wd:Q8229
+#   Q142577486 Mary Elizabeth Lund: P734 family name = the item just created
+wd:Q142577486	P734	LAST	S2600	"6000000148776564289"
+#   Q142606902 John Lund: P734 family name = the item just created
+wd:Q142606902	P734	LAST	S2600	"6000000148776618925"
+#   Q142619034 Thomas Richard Lund: P734 family name = the item just created
+wd:Q142619034	P734	LAST	S2600	"6000000148776618933"
+#   Q142618999 John Hodgkinson Lund: P734 family name = the item just created
+wd:Q142618999	P734	LAST	S2600	"6000000148776618942"
+#   Q142613062 Thomas Lund: P734 family name = the item just created
+wd:Q142613062	P734	LAST	S2600	"6000000148794873840"
+
 # McKerney -- family, 4 bearer(s) in the batches
 # create a new item
 CREATE
@@ -192,10 +224,32 @@ wd:Q142494427	P5056	LAST	P144	wd:Q142494414	S2600	"6000000148776619412"
 #   Q142536958 William Sarginson: P5056 patronym or matronym = the item just created, qualified P144 based on Q142619168 Timothy Sargantson
 wd:Q142536958	P5056	LAST	P144	wd:Q142619168	S2600	"6000000148794521909"
 
+# de Belleme -- family, 2 bearer(s) in the batches
+# create a new item
+CREATE
+#   the item just created: set the en label to "de Belleme"
+LAST	Len	"de Belleme"
+#   set the mul label to "de Belleme"
+LAST	Lmul	"de Belleme"
+#   set the ja label to "デ・ベレメ"
+LAST	Lja	"デ・ベレメ"
+#   set the zh label to "德·贝莱梅"
+LAST	Lzh	"德·贝莱梅"
+#   set the ko label to "데 벨레메"
+LAST	Lko	"데 벨레메"
+#   set the en description to "family name"
+LAST	Den	"family name"
+#   P31 instance of = Q101352
+LAST	P31	wd:Q101352
+#   P1705 native label = mul:"de Belleme"
+LAST	P1705	mul:"de Belleme"
+#   P282 writing system = Q8229 Latin script
+LAST	P282	wd:Q8229
+
 # de Braose -- family, 2 bearer(s) in the batches
 # create a new item
 CREATE
-#   the item just created: set the en label to "de Braose"
+#   set the en label to "de Braose"
 LAST	Len	"de Braose"
 #   set the mul label to "de Braose"
 LAST	Lmul	"de Braose"
@@ -346,10 +400,34 @@ LAST	P1705	mul:"Ardolf"
 #   P282 writing system = Q8229 Latin script
 LAST	P282	wd:Q8229
 
+# BALDWIN -- family, 1 bearer(s) in the batches
+# create a new item
+CREATE
+#   set the en label to "BALDWIN"
+LAST	Len	"BALDWIN"
+#   set the mul label to "BALDWIN"
+LAST	Lmul	"BALDWIN"
+#   set the ja label to "バルドヴィン"
+LAST	Lja	"バルドヴィン"
+#   set the zh label to "巴尔德文"
+LAST	Lzh	"巴尔德文"
+#   set the ko label to "발드윈"
+LAST	Lko	"발드윈"
+#   set the en description to "family name"
+LAST	Den	"family name"
+#   P31 instance of = Q101352
+LAST	P31	wd:Q101352
+#   P1705 native label = mul:"BALDWIN"
+LAST	P1705	mul:"BALDWIN"
+#   P282 writing system = Q8229 Latin script
+LAST	P282	wd:Q8229
+#   Q142647017 WILLIAM BALDWIN: P734 family name = the item just created
+wd:Q142647017	P734	LAST	S2600	"6000000148793290044"
+
 # Baliol -- family, 1 bearer(s) in the batches
 # create a new item
 CREATE
-#   set the en label to "Baliol"
+#   the item just created: set the en label to "Baliol"
 LAST	Len	"Baliol"
 #   set the mul label to "Baliol"
 LAST	Lmul	"Baliol"
@@ -870,74 +948,11 @@ LAST	P1705	mul:"Turchetil"
 #   P282 writing system = Q8229 Latin script
 LAST	P282	wd:Q8229
 
-# de Balliol -- family, 1 bearer(s) in the batches
-# create a new item
-CREATE
-#   set the en label to "de Balliol"
-LAST	Len	"de Balliol"
-#   set the mul label to "de Balliol"
-LAST	Lmul	"de Balliol"
-#   set the ja label to "デ・バリオル"
-LAST	Lja	"デ・バリオル"
-#   set the zh label to "德·巴利奥尔"
-LAST	Lzh	"德·巴利奥尔"
-#   set the ko label to "데 발리올"
-LAST	Lko	"데 발리올"
-#   set the en description to "family name"
-LAST	Den	"family name"
-#   P31 instance of = Q101352
-LAST	P31	wd:Q101352
-#   P1705 native label = mul:"de Balliol"
-LAST	P1705	mul:"de Balliol"
-#   P282 writing system = Q8229 Latin script
-LAST	P282	wd:Q8229
-
-# de Blois-Champagne -- family, 1 bearer(s) in the batches
-# create a new item
-CREATE
-#   set the en label to "de Blois-Champagne"
-LAST	Len	"de Blois-Champagne"
-#   set the mul label to "de Blois-Champagne"
-LAST	Lmul	"de Blois-Champagne"
-#   set the ja label to "デ・ブロイスカムパグネ"
-LAST	Lja	"デ・ブロイスカムパグネ"
-#   set the zh label to "德·布洛伊斯卡姆帕格内"
-LAST	Lzh	"德·布洛伊斯卡姆帕格内"
-#   set the ko label to "데 브로이삼팍네"
-LAST	Lko	"데 브로이삼팍네"
-#   set the en description to "family name"
-LAST	Den	"family name"
-#   P31 instance of = Q101352
-LAST	P31	wd:Q101352
-#   P1705 native label = mul:"de Blois-Champagne"
-LAST	P1705	mul:"de Blois-Champagne"
-#   P282 writing system = Q8229 Latin script
-LAST	P282	wd:Q8229
-
-# de Castilla y León -- family, 1 bearer(s) in the batches
-# create a new item
-CREATE
-#   set the en label to "de Castilla y León"
-LAST	Len	"de Castilla y León"
-#   set the mul label to "de Castilla y León"
-LAST	Lmul	"de Castilla y León"
-#   set the ja label to "デ・カスティーリャ・イ・レオン"
-LAST	Lja	"デ・カスティーリャ・イ・レオン"
-#   set the zh label to "德·卡斯蒂拉·伊·莱昂"
-LAST	Lzh	"德·卡斯蒂拉·伊·莱昂"
-#   set the ko label to "데 카스틸라 이 레온"
-LAST	Lko	"데 카스틸라 이 레온"
-#   set the en description to "family name"
-LAST	Den	"family name"
-#   P31 instance of = Q101352
-LAST	P31	wd:Q101352
-#   P1705 native label = mul:"de Castilla y León"
-LAST	P1705	mul:"de Castilla y León"
-#   P282 writing system = Q8229 Latin script
-LAST	P282	wd:Q8229
-
-# 19 more name items are needed and wait for a later
+# 22 more name items are needed and wait for a later
 # run -- 40 a day is the cap, not a limit of the data:
+#   de Balliol (family), 1 bearer(s)
+#   de Blois-Champagne (family), 1 bearer(s)
+#   de Castilla y León (family), 1 bearer(s)
 #   de Château-du-Loir (family), 1 bearer(s)
 #   de Conteville (family), 1 bearer(s)
 #   de Dunstanville (family), 1 bearer(s)
@@ -947,8 +962,5 @@ LAST	P282	wd:Q8229
 #   de León y Castilla (family), 1 bearer(s)
 #   de Mousson (family), 1 bearer(s)
 #   de Poitou (family), 1 bearer(s)
-#   de Saint Omer (family), 1 bearer(s)
-#   de St Vaast (family), 1 bearer(s)
-#   de Valèntia de Barcelona et Urgell (family), 1 bearer(s)
-#   ... and 7 more
+#   ... and 10 more
 
