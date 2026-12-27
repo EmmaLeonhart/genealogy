@@ -58,6 +58,7 @@ OUT = REP / "familysearch-parent-step.tsv"
 OUT_G = REP / "familysearch-parent-step-geni.tsv"
 LABELS = REP / "familysearch-parent-step-wd-labels.tsv"
 TREE = ROOT / "out" / "merged.ged"
+BY_DATES = REP / "familysearch-geni-by-dates.tsv"
 YEAR = re.compile(r"(\d{3,4})")
 
 # ---------------------------------------------------------------- names
@@ -448,6 +449,26 @@ def main() -> None:
     for fs, gs in fs_geni.items():
         for g in gs:
             geni_fs[g].add(fs)
+
+    # Pairs found by their own dates, name and relatives (familysearch-geni-by-dates.py) are anchors too, where
+    # neither side is joined already; a Geni profile that carries a Wikidata item gives the item as well.
+    q_of_geni = collections.defaultdict(set)
+    for q, gs in geni_of_q.items():
+        for g in gs:
+            q_of_geni[g].add(q)
+    seeded = 0
+    if BY_DATES.exists():
+        with open(BY_DATES, encoding="utf-8", newline="") as f:
+            for r in csv.DictReader(f, delimiter="\t"):
+                fs, g = r["fs_id"], r["geni_id"]
+                if fs_geni.get(fs) or geni_fs.get(g) or fs in fs_to_q:
+                    continue
+                fs_geni[fs].add(g); geni_fs[g].add(fs); seeded += 1
+                if len(q_of_geni.get(g, ())) == 1:
+                    (q,) = q_of_geni[g]
+                    if not q_to_fs.get(q):
+                        fs_to_q[fs].add(q); q_to_fs[q].add(fs)
+    print(f"{seeded:,} pairs taken from {BY_DATES.name} as anchors")
 
     kept_wd, kept_g, skip_wd, skip_g = [], [], [], []
     done_wd, done_g = set(), set()          # FS parents already decided on that side (kept or skipped)

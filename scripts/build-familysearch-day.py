@@ -122,6 +122,7 @@ CORRESPONDENCE = ROOT / "reports" / "synoptic-correspondence.tsv"
 #: The parent matching's kept pairs (scripts/familysearch-parent-step.py), read by `read_zipped_items`.
 PARENT_STEP = ROOT / "reports" / "familysearch-parent-step.tsv"
 PARENT_STEP_GENI = ROOT / "reports" / "familysearch-parent-step-geni.tsv"
+GENI_BY_DATES = ROOT / "reports" / "familysearch-geni-by-dates.tsv"
 
 #: ⛔ **A person the positional walk put on a Geni profile that ALREADY HAS AN ITEM is not created.**
 #: Decided when asked, 2026-09-24: *"Skip them; add P2889 instead"*. The intentional-duplicates
@@ -547,7 +548,9 @@ def read_zipped_items(G, geni_q=None):
     # like data that actually goes on Wikidata"). scripts/familysearch-parent-step.py: a FamilySearch parent
     # matched through an already matched child, kept only with no conflict, birth years within 30 and names
     # that at least vaguely match. The positional walk above stays off; this is its own tagged source.
-    for path, col in ((PARENT_STEP, "wd_item"), (PARENT_STEP_GENI, "geni_id")):
+    # scripts/familysearch-geni-by-dates.py is the same kind of source (2026-12-27, the Bure exports): the same full
+    # birth or death date, given name and relatives, one candidate on each side; every pair Wikidata already knew agreed.
+    for path, col in ((PARENT_STEP, "wd_item"), (PARENT_STEP_GENI, "geni_id"), (GENI_BY_DATES, "geni_id")):
         if not path.exists():
             continue
         with open(path, encoding="utf-8") as fh:
