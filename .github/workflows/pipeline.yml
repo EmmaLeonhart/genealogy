@@ -793,12 +793,9 @@ jobs:
           PYTHONPATH: src
         run: python scripts/build-name-item-cjk.py
 
-      # Emma, 2026-12-05: "From the same repo drip feed in 30 other underrepresented language labels": the same repo's
-      # Toki Pona people and its Old Church Slavonic and Tatar mass-copy repairs (data/other-labels/), 30 a run, into
-      # reports/wikidata-other-labels.txt, again a batch of its own.
-      - name: Thirty more labels in Toki Pona, Old Church Slavonic and Tatar
-        continue-on-error: true
-        run: python scripts/build-gothic-labels-drip.py other
+      # The Toki Pona, Old Church Slavonic and Tatar label drip (Emma, 2026-12-05) is off since 2026-12-27: "We do not do
+      # mass label edits anymore" (Emma, 2026-12-21), and a sample read against the live names was full of wrong
+      # spellings, as the Gothic labels were. None of its labels was ever sent.
 
       # Runs in a lean rebuild too: since the ring watcher chains `batch_only` runs, those are
       # the only pipeline runs that complete, and a batch file added between full runs left
