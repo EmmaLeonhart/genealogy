@@ -123,6 +123,7 @@ CORRESPONDENCE = ROOT / "reports" / "synoptic-correspondence.tsv"
 PARENT_STEP = ROOT / "reports" / "familysearch-parent-step.tsv"
 PARENT_STEP_GENI = ROOT / "reports" / "familysearch-parent-step-geni.tsv"
 GENI_BY_DATES = ROOT / "reports" / "familysearch-geni-by-dates.tsv"
+WD_BY_RELATIVES = ROOT / "reports" / "familysearch-wikidata-by-relatives.tsv"
 
 #: ⛔ **A person the positional walk put on a Geni profile that ALREADY HAS AN ITEM is not created.**
 #: Decided when asked, 2026-09-24: *"Skip them; add P2889 instead"*. The intentional-duplicates
@@ -550,7 +551,10 @@ def read_zipped_items(G, geni_q=None):
     # that at least vaguely match. The positional walk above stays off; this is its own tagged source.
     # scripts/familysearch-geni-by-dates.py is the same kind of source (2026-12-27, the Bure exports): the same full
     # birth or death date, given name and relatives, one candidate on each side; every pair Wikidata already knew agreed.
-    for path, col in ((PARENT_STEP, "wd_item"), (PARENT_STEP_GENI, "geni_id"), (GENI_BY_DATES, "geni_id")):
+    # scripts/familysearch-wikidata-by-relatives.py (2026-12-27, the Adam and Fornjot exports): name, years and at least
+    # two named relatives, or three relatives; one candidate on each side, on an item with no FamilySearch id.
+    for path, col in ((PARENT_STEP, "wd_item"), (PARENT_STEP_GENI, "geni_id"), (GENI_BY_DATES, "geni_id"),
+                      (WD_BY_RELATIVES, "wd_item")):
         if not path.exists():
             continue
         with open(path, encoding="utf-8") as fh:

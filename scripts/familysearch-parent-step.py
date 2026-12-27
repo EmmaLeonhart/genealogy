@@ -40,6 +40,7 @@ from __future__ import annotations
 import argparse
 import collections
 import csv
+import functools
 import json
 import re
 import sys
@@ -59,6 +60,7 @@ OUT_G = REP / "familysearch-parent-step-geni.tsv"
 LABELS = REP / "familysearch-parent-step-wd-labels.tsv"
 TREE = ROOT / "out" / "merged.ged"
 BY_DATES = REP / "familysearch-geni-by-dates.tsv"
+BY_RELATIVES = REP / "familysearch-wikidata-by-relatives.tsv"
 YEAR = re.compile(r"(\d{3,4})")
 
 # ---------------------------------------------------------------- names
@@ -75,17 +77,98 @@ def _fold(s: str) -> str:
     return s.replace("ø", "o").replace("æ", "ae").replace("ð", "d").replace("þ", "th").replace("ß", "ss")
 
 
+@functools.lru_cache(maxsize=None)          # never changed by a caller
 def name_words(s: str) -> list[str]:
     return [t for t in re.findall(r"[a-z]+", _fold(s)) if len(t) >= 2 and t not in STOP]
 
 
+@functools.lru_cache(maxsize=None)
 def unnamed(s: str) -> bool:
     raw = re.findall(r"[a-z]+", _fold(s))
     return not name_words(s) or (bool(raw) and raw[0] in EMPTY_MARK)
 
 
+# One given name in several languages or short forms. Each line is one name.
+SAME_GIVEN = """
+matilda mathilde mathilda maud maude mechthild mechtild machteld mahaut
+adelheid adelaide adelais adeliza alice alix aalis adele adela adelisa
+catharina katarina katharina catherine katherine karin caisa cajsa kajsa karen kari
+magdalena malin malene magdalene madeleine
+margaretha margareta margaret margarethe marguerite mette merete greta grete margrethe marged margred
+hedwig hedvig hedda jadwiga hawise
+ingrid ingred ingeborg ingeborga ingegerd
+elisabeth elizabeth isabel isabella isabelle isabeau elsa lisbet elspeth elzbieta
+eleanor eleanora eleonora eleonore alienor leonor helena helen ellen elin elena helene
+johannes john johan johann jean juan joan giovanni jens jon jan hans ivan ieuan evan ioannes janos
+laurentius lars lorenz lawrence laurence laurens lorenzo
+olaus olof olav olaf ole oluf olavus
+henricus henry heinrich henri henrik hendrik enrique enrico harry henryk
+wilhelm william guillaume willem guglielmo guillermo gwilym vilhelm guilhem
+humfrid humphrey honfroi onfroi humfridum humfrey unfrid
+albreda aubreye aubrey aubree alberada
+georg george jorgen jorg goran grels jerzy georgius
+petrus peter pierre per peder pedro pietro piers petter
+andreas andrew anders andre andrzej
+nicolaus nicholas niels nils nicolas claus klaus
+hugo hugh hugues huw
+ludwig louis ludvig lodewijk luis lewis ludovicus
+karl charles carl carlos karel carolus
+friedrich frederick fredrik frederic fryderyk
+stephan stephen steven etienne stefan istvan
+ryksa richeza rixa richenza
+sophia sofie sofia sophie
+jacob james jakob jacques jaime
+walter gautier gauthier
+godfrey gottfried geoffrey geoffroy
+gerbert gerhard gerard gerald
+mary maria marie marion mariam
+beatrix beatrice
+joyce jocosa
+cecilia cisely cecily cicely
+duncan donnchad donnchadh
+hawise avice
+aubrey alberic aubry
+hakan haqvin haakon hakon haquin
+kristian christian christer krister christen
+etiennette stephanie estefania stefania
+thierry theodoric dietrich diederik dirk
+eustace eustache eustachius
+agnes agnese ines
+"""
+GIVEN_OF = {}
+for _i, _line in enumerate(SAME_GIVEN.strip().splitlines()):
+    for _w in _line.split():
+        GIVEN_OF.setdefault(_w, set()).add(_i)
+ROMAN = set("""flavius gaius caius lucius marcus publius quintus titus tiberius gnaeus cnaeus aulus sextus decimus manius
+servius appius""".split())
+
+
+def alike(x: str, y: str) -> bool:
+    return SequenceMatcher(None, x, y).ratio() >= 0.6 or bool(GIVEN_OF.get(x, set()) & GIVEN_OF.get(y, set()))
+
+
+def only_family_name(a: str, others: list[str]) -> bool:
+    """The names agree in a family name or patronymic only (2026-12-27: Joreidur Hallsdottir had gone onto Rannveig
+    Hallsdottir, Henry de Atherton onto Hugh de Atherton): neither side's given name is found on the other side, in any
+    language. In a Roman name the first two words are shared by brothers, so where both sides have more, those must
+    agree too (Flavius Claudius Julianus is not Flavius Claudius Constantius)."""
+    wa = name_words(a)
+    for b in others:
+        wb = name_words(b)
+        if not wa or not wb:
+            continue
+        if not (any(alike(wa[0], y) for y in wb) or any(alike(wb[0], x) for x in wa)):
+            continue
+        if wa[0] in ROMAN and wb[0] in ROMAN and len(wa) > 2 and len(wb) > 2 \
+                and not any(SequenceMatcher(None, x, y).ratio() >= 0.75 for i, x in enumerate(wa) for j, y in enumerate(wb)
+                            if (i > 1 and j) or (i and j > 1)):
+            continue
+        return False
+    return True
+
+
 def names_verdict(a: str, others: list[str]) -> str:
-    """'match', 'unnamed' or 'mismatch' between a FamilySearch name and the other side's names."""
+    """'match', 'unnamed', 'mismatch' or 'family name only' between a FamilySearch name and the other side's names."""
     if unnamed(a) or not others or all(unnamed(b) for b in others):
         return "unnamed"
     wa = name_words(a)
@@ -93,7 +176,7 @@ def names_verdict(a: str, others: list[str]) -> str:
         for x in wa:
             for y in name_words(b):
                 if SequenceMatcher(None, x, y).ratio() >= 0.8:
-                    return "match"
+                    return "family name only" if only_family_name(a, others) else "match"
     return "mismatch"
 
 
@@ -207,6 +290,43 @@ def decide(props, why_extra):
     return x, cands, why_extra(x)
 
 
+_TREE = {}
+
+
+def tree():
+    """The synoptic tree, read once: first FAMC, every FAMS, each family's parents and children, name, birth year."""
+    if _TREE:
+        return _TREE
+    famc, fams, name, year = {}, collections.defaultdict(list), {}, {}
+    par, chil = collections.defaultdict(dict), collections.defaultdict(list)
+    cur, gid, inb = None, "", False
+    with open(TREE, encoding="utf-8", errors="replace") as f:
+        for line in f:
+            c = line[0]
+            if c == "0":
+                cur = line.split()[1]
+                gid, inb = cur[2:-1], False
+            elif c == "1":
+                tag = line[2:6]
+                inb = tag == "BIRT"
+                if tag == "NAME":
+                    name.setdefault(gid, line[7:].strip().replace("/", ""))
+                elif tag == "FAMC":
+                    famc.setdefault(cur, line.split()[2])
+                elif tag == "FAMS":
+                    fams[cur].append(line.split()[2])
+                elif tag in ("HUSB", "WIFE"):
+                    par[cur].setdefault(tag, []).append(line.split()[2])
+                elif tag == "CHIL":
+                    chil[cur].append(line.split()[2][2:-1])
+            elif inb and line.startswith("2 DATE") and gid not in year:
+                y = YEAR.search(line[7:])
+                if y:
+                    year[gid] = int(y.group(1))
+    _TREE.update(famc=famc, fams=fams, name=name, year=year, par=par, chil=chil)
+    return _TREE
+
+
 def wikidata_round(name, year, parents, fs_to_q, q_to_fs, rel, wd_year, done):
     proposals = collections.defaultdict(list)
     for child, ps in parents.items():
@@ -230,30 +350,15 @@ def wikidata_round(name, year, parents, fs_to_q, q_to_fs, rel, wd_year, done):
 
 def geni_round(parents, fs_geni, geni_fs, done):
     child_g = {c: next(iter(fs_geni[c])) for c in parents if len(fs_geni.get(c, ())) == 1}
-    want = {"@I" + g + "@" for g in child_g.values()}
-    famc, cur = {}, None
-    with open(TREE, encoding="utf-8", errors="replace") as f:     # pass 1: the children's FAMC
-        for line in f:
-            if line[0] == "0":
-                cur = line.split()[1] if line.split()[1] in want else None
-            elif cur and line.startswith("1 FAMC") and cur not in famc:
-                famc[cur] = line.split()[2]
-    fams = set(famc.values())
-    fam_par, cur = collections.defaultdict(dict), None
-    with open(TREE, encoding="utf-8", errors="replace") as f:     # pass 2: those families' parents
-        for line in f:
-            if line[0] == "0":
-                cur = line.split()[1] if line.split()[1] in fams else None
-            elif cur and line[:6] in ("1 HUSB", "1 WIFE"):
-                fam_par[cur].setdefault(line[2:6], []).append(line.split()[2])
+    t = tree()
     proposals = collections.defaultdict(list)
     for child, g in child_g.items():
-        fc = famc.get("@I" + g + "@")
+        fc = t["famc"].get("@I" + g + "@")
         for role, slot in (("HUSB", "father"), ("WIFE", "mother")):
             for p in parents[child][role]:
                 if fs_geni.get(p) or p in done:
                     continue
-                vals = fam_par.get(fc, {}).get(role, []) if fc else []
+                vals = t["par"].get(fc, {}).get(role, []) if fc else []
                 proposals[p].append((child, g, slot, vals[0][2:-1] if len(vals) == 1 else None, len(vals)))
 
     def extra(gid):
@@ -279,6 +384,7 @@ def given_match(a: str, others: list[str]) -> bool:
     return False
 
 
+@functools.lru_cache(maxsize=None)          # the same pairs come back every round
 def same_names(a: str, b: str) -> bool:
     """For two FamilySearch records taken as one person's duplicates: the given name matches, and when both
     have more than one name word, each side's second word is found among the other's words (2026-12-18: first name alone let Mael
@@ -355,23 +461,8 @@ def geni_child_round(name, year, fs_children, fs_geni, geni_fs, done):
         for c in cs:
             if not fs_geni.get(c) and c not in done:
                 want[c].append((p, g))
-    par = {"@I" + g + "@" for lst in want.values() for _, g in lst}
-    fams_of, cur = collections.defaultdict(list), None
-    with open(TREE, encoding="utf-8", errors="replace") as f:     # the parents' FAMS
-        for line in f:
-            if line[0] == "0":
-                cur = line.split()[1] if line.split()[1] in par else None
-            elif cur and line.startswith("1 FAMS"):
-                fams_of[cur].append(line.split()[2])
-    fams = {x for v in fams_of.values() for x in v}
-    chil, cur = collections.defaultdict(list), None
-    with open(TREE, encoding="utf-8", errors="replace") as f:     # those families' children
-        for line in f:
-            if line[0] == "0":
-                cur = line.split()[1] if line.split()[1] in fams else None
-            elif cur and line.startswith("1 CHIL"):
-                chil[cur].append(line.split()[2][2:-1])
-    kids = {g: {k for fm in fams_of.get("@I" + g + "@", []) for k in chil.get(fm, [])}
+    t = tree()
+    kids = {g: {k for fm in t["fams"].get("@I" + g + "@", []) for k in t["chil"].get(fm, [])}
             for g in {g for lst in want.values() for _, g in lst}}
     g_name, g_year = geni_names_years({k for v in kids.values() for k in v})
     props = collections.defaultdict(list)
@@ -390,26 +481,8 @@ def geni_child_round(name, year, fs_children, fs_geni, geni_fs, done):
 
 
 def geni_names_years(gids: set[str]):
-    want = {"@I" + g + "@" for g in gids}
-    g_year, g_name, cur, inb = {}, {}, None, False
-    with open(TREE, encoding="utf-8", errors="replace") as f:     # pass 3: the parents' name and birth year
-        for line in f:
-            if line[0] == "0":
-                x = line.split()[1]
-                cur = x[2:-1] if x in want else None
-                inb = False
-            elif cur:
-                if line.startswith("1 NAME") and cur not in g_name:
-                    g_name[cur] = line[7:].strip().replace("/", "")
-                elif line.startswith("1 BIRT"):
-                    inb = True
-                elif line.startswith("1 "):
-                    inb = False
-                elif inb and line.startswith("2 DATE") and cur not in g_year:
-                    y = YEAR.search(line[7:])
-                    if y:
-                        g_year[cur] = int(y.group(1))
-    return g_name, g_year
+    t = tree()
+    return ({g: t["name"][g] for g in gids if g in t["name"]}, {g: t["year"][g] for g in gids if g in t["year"]})
 
 
 # ---------------------------------------------------------------- main
@@ -481,6 +554,19 @@ def main() -> None:
                     if not q_to_fs.get(q):
                         fs_to_q[fs].add(q); q_to_fs[q].add(fs)
     print(f"{seeded:,} pairs taken from {BY_DATES.name} as anchors")
+    # The same for pairs found straight on Wikidata by name, years and relatives (familysearch-wikidata-by-relatives.py).
+    seeded = 0
+    if BY_RELATIVES.exists():
+        with open(BY_RELATIVES, encoding="utf-8", newline="") as f:
+            for r in csv.DictReader(f, delimiter="\t"):
+                fs, q = r["fs_id"], r["wd_item"]
+                if fs in fs_to_q or q_to_fs.get(q):
+                    continue
+                fs_to_q[fs].add(q); q_to_fs[q].add(fs); seeded += 1
+                for g in geni_of_q.get(q, ()):
+                    if not fs_geni.get(fs) and not geni_fs.get(g):
+                        fs_geni[fs].add(g); geni_fs[g].add(fs)
+    print(f"{seeded:,} pairs taken from {BY_RELATIVES.name} as anchors")
 
     kept_wd, kept_g, skip_wd, skip_g = [], [], [], []
     done_wd, done_g = set(), set()          # FS parents already decided on that side (kept or skipped)
@@ -539,6 +625,8 @@ def main() -> None:
                     v = names_verdict(name.get(p, ""), others)
                     if v == "mismatch":
                         why = "names do not match (" + "; ".join(others[:3]) + ")"
+                    elif v == "family name only":
+                        why = "only the family name matches (" + "; ".join(others[:3]) + ")"
                 if why:
                     skipped.append(base + [";".join(sorted(c for c in cands if c)), why])
                     continue
