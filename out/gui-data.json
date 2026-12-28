@@ -613,7 +613,7 @@
   "cand": "Grace Hodgkinson",
   "slot": "parent",
   "trigger_pre": "held because their child ",
-  "trigger_bold": "Richard Hardacre",
+  "trigger_bold": "Thomas Hardacre",
   "trigger_post": " already names a parent item on Wikidata",
   "our_fields": [
    [
@@ -665,7 +665,7 @@
     ]
    ]
   ],
-  "via": "Richard Hardacre",
+  "via": "Thomas Hardacre",
   "shared_kid_words": [
    "ann",
    "elizabeth",
@@ -702,7 +702,7 @@
    "thomas",
    "william"
   ],
-  "also_offered": "AGNES Parkinson, Grace Hardacre, Agnes Parkinson"
+  "also_offered": "Grace Hardacre, AGNES Parkinson, Agnes Parkinson"
  },
  {
   "our": "AGNES Parkinson",
@@ -897,7 +897,7 @@
    "thomas",
    "william"
   ],
-  "also_offered": "Grace Hodgkinson, AGNES Parkinson, Grace Hardacre"
+  "also_offered": "Grace Hodgkinson, Grace Hardacre, AGNES Parkinson"
  },
  {
   "our": "John Throckmorton",
@@ -999,7 +999,7 @@
   "cand": "Grace Hodgkinson",
   "slot": "parent",
   "trigger_pre": "held because their child ",
-  "trigger_bold": "Richard Hardacre",
+  "trigger_bold": "Thomas Hardacre",
   "trigger_post": " already names a parent item on Wikidata",
   "our_fields": [
    [
@@ -1047,7 +1047,7 @@
     ]
    ]
   ],
-  "via": "Richard Hardacre",
+  "via": "Thomas Hardacre",
   "shared_kid_words": [
    "ann",
    "elizabeth",
@@ -1574,6 +1574,84 @@
   ]
  },
  {
+  "our": "Sybil de Salisbury",
+  "geni": "FSL785BPL",
+  "qid": "wd:Q63183626",
+  "cand": "Sibyl of Salisbury",
+  "slot": "parent",
+  "trigger_pre": "held because their child ",
+  "trigger_bold": "William Marshal",
+  "trigger_post": " already names a parent item on Wikidata",
+  "our_fields": [
+   [
+    "Spouse",
+    [
+     "John Fitz Gilbert Marshall"
+    ]
+   ],
+   [
+    "Children",
+    [
+     "William Marshal",
+     "Margaret Marshal",
+     "Maud Marshal",
+     "Dau Marshal",
+     "Henry Marshal",
+     "John Marshal"
+    ]
+   ]
+  ],
+  "cand_fields": [
+   [
+    "Spouse",
+    [
+     "John Marshall"
+    ]
+   ],
+   [
+    "Children",
+    [
+     "William Marshal, 1st Earl of Pembroke",
+     "Henry Marshal",
+     "John II Marshall",
+     "unknown daughter Marshal",
+     "Maud Marshal"
+    ]
+   ]
+  ],
+  "via": "William Marshal",
+  "shared_kid_words": [
+   "henry",
+   "john",
+   "marshal",
+   "maud",
+   "william"
+  ],
+  "shared_spouse_words": [
+   "john",
+   "marshall"
+  ],
+  "our_sex": "F",
+  "cand_sex": "F",
+  "gone": false,
+  "our_life": [
+   "1126",
+   "1176"
+  ],
+  "cand_life": [
+   "",
+   ""
+  ],
+  "highlight": [
+   "henry",
+   "john",
+   "marshal",
+   "marshall",
+   "maud",
+   "william"
+  ]
+ },
+ {
   "our": "Thomas Hungerford Kt",
   "geni": "FSM92JB4N",
   "qid": "wd:Q7790902",
@@ -1651,84 +1729,6 @@
    "robert",
    "thomas",
    "walter"
-  ]
- },
- {
-  "our": "Sybil de Salisbury",
-  "geni": "FSL785BPL",
-  "qid": "wd:Q63183626",
-  "cand": "Sibyl of Salisbury",
-  "slot": "parent",
-  "trigger_pre": "held because their child ",
-  "trigger_bold": "William Marshal",
-  "trigger_post": " already names a parent item on Wikidata",
-  "our_fields": [
-   [
-    "Spouse",
-    [
-     "John Fitz Gilbert Marshall"
-    ]
-   ],
-   [
-    "Children",
-    [
-     "William Marshal",
-     "Margaret Marshal",
-     "Maud Marshal",
-     "Dau Marshal",
-     "Henry Marshal",
-     "John Marshal"
-    ]
-   ]
-  ],
-  "cand_fields": [
-   [
-    "Spouse",
-    [
-     "John Marshall"
-    ]
-   ],
-   [
-    "Children",
-    [
-     "William Marshal, 1st Earl of Pembroke",
-     "Henry Marshal",
-     "John II Marshall",
-     "unknown daughter Marshal",
-     "Maud Marshal"
-    ]
-   ]
-  ],
-  "via": "William Marshal",
-  "shared_kid_words": [
-   "henry",
-   "john",
-   "marshal",
-   "maud",
-   "william"
-  ],
-  "shared_spouse_words": [
-   "john",
-   "marshall"
-  ],
-  "our_sex": "F",
-  "cand_sex": "F",
-  "gone": false,
-  "our_life": [
-   "1126",
-   "1176"
-  ],
-  "cand_life": [
-   "",
-   ""
-  ],
-  "highlight": [
-   "henry",
-   "john",
-   "marshal",
-   "marshall",
-   "maud",
-   "william"
   ]
  },
  {
@@ -2036,75 +2036,6 @@
   ]
  },
  {
-  "our": "Ann Morecroft",
-  "geni": "FSLRK643R",
-  "qid": "wd:Q142449316",
-  "cand": "Ann Morecroft",
-  "slot": "parent",
-  "trigger_pre": "held because their child ",
-  "trigger_bold": "Robert Moone",
-  "trigger_post": " already names a parent item on Wikidata",
-  "our_fields": [
-   [
-    "Spouse",
-    [
-     "Henry Moone"
-    ]
-   ],
-   [
-    "Children",
-    [
-     "Robert Moone",
-     "Elizabeth Moone",
-     "Thomas Moone",
-     "Margaret Moone"
-    ]
-   ]
-  ],
-  "cand_fields": [
-   [
-    "Spouse",
-    []
-   ],
-   [
-    "Children",
-    [
-     "Robert Moone",
-     "Thomas Moone",
-     "Elizabeth Moone",
-     "Margaret Moone"
-    ]
-   ]
-  ],
-  "via": "Robert Moone",
-  "shared_kid_words": [
-   "elizabeth",
-   "margaret",
-   "moone",
-   "robert",
-   "thomas"
-  ],
-  "shared_spouse_words": [],
-  "our_sex": "F",
-  "cand_sex": "F",
-  "gone": false,
-  "our_life": [
-   "1584",
-   "1638"
-  ],
-  "cand_life": [
-   "1584",
-   "1638"
-  ],
-  "highlight": [
-   "elizabeth",
-   "margaret",
-   "moone",
-   "robert",
-   "thomas"
-  ]
- },
- {
   "our": "Elizabeth Orrell",
   "geni": "6000000148794345822",
   "qid": "wd:Q142613071",
@@ -2177,72 +2108,72 @@
   "also_offered": "Elizabeth Platt"
  },
  {
-  "our": "Agnes de Surdeval",
-  "geni": "FSLZXGVZR",
-  "qid": "wd:Q103564161",
-  "cand": "Agnes de Paganell",
+  "our": "Ann Morecroft",
+  "geni": "FSLRK643R",
+  "qid": "wd:Q142449316",
+  "cand": "Ann Morecroft",
   "slot": "parent",
   "trigger_pre": "held because their child ",
-  "trigger_bold": "Robert de Brus",
+  "trigger_bold": "Robert Moone",
   "trigger_post": " already names a parent item on Wikidata",
   "our_fields": [
    [
     "Spouse",
     [
-     "Robert de Brus"
+     "Henry Moone"
     ]
    ],
    [
     "Children",
     [
-     "Adam I Brus",
-     "Agatha de Brus",
-     "Pagan de Brus",
-     "Hugh de Brus",
-     "Robert de Brus"
+     "Robert Moone",
+     "Elizabeth Moone",
+     "Thomas Moone",
+     "Margaret Moone"
     ]
    ]
   ],
   "cand_fields": [
    [
     "Spouse",
-    [
-     "Robert de Brus, 1st Lord of Annandale"
-    ]
+    []
    ],
    [
     "Children",
     [
-     "Robert de Brus, 2nd Lord of Annandale",
-     "Adam I de Brus"
+     "Robert Moone",
+     "Thomas Moone",
+     "Elizabeth Moone",
+     "Margaret Moone"
     ]
    ]
   ],
-  "via": "Robert de Brus",
+  "via": "Robert Moone",
   "shared_kid_words": [
-   "adam",
-   "brus",
-   "robert"
+   "elizabeth",
+   "margaret",
+   "moone",
+   "robert",
+   "thomas"
   ],
-  "shared_spouse_words": [
-   "brus",
-   "robert"
-  ],
+  "shared_spouse_words": [],
   "our_sex": "F",
   "cand_sex": "F",
   "gone": false,
   "our_life": [
-   "1070",
-   "1170"
+   "1584",
+   "1638"
   ],
   "cand_life": [
-   "",
-   ""
+   "1584",
+   "1638"
   ],
   "highlight": [
-   "adam",
-   "brus",
-   "robert"
+   "elizabeth",
+   "margaret",
+   "moone",
+   "robert",
+   "thomas"
   ]
  },
  {
@@ -2315,6 +2246,75 @@
    "richard"
   ],
   "also_offered": "Elizabeth Orrell"
+ },
+ {
+  "our": "Agnes de Surdeval",
+  "geni": "FSLZXGVZR",
+  "qid": "wd:Q103564161",
+  "cand": "Agnes de Paganell",
+  "slot": "parent",
+  "trigger_pre": "held because their child ",
+  "trigger_bold": "Robert de Brus",
+  "trigger_post": " already names a parent item on Wikidata",
+  "our_fields": [
+   [
+    "Spouse",
+    [
+     "Robert de Brus"
+    ]
+   ],
+   [
+    "Children",
+    [
+     "Adam I Brus",
+     "Agatha de Brus",
+     "Pagan de Brus",
+     "Hugh de Brus",
+     "Robert de Brus"
+    ]
+   ]
+  ],
+  "cand_fields": [
+   [
+    "Spouse",
+    [
+     "Robert de Brus, 1st Lord of Annandale"
+    ]
+   ],
+   [
+    "Children",
+    [
+     "Robert de Brus, 2nd Lord of Annandale",
+     "Adam I de Brus"
+    ]
+   ]
+  ],
+  "via": "Robert de Brus",
+  "shared_kid_words": [
+   "adam",
+   "brus",
+   "robert"
+  ],
+  "shared_spouse_words": [
+   "brus",
+   "robert"
+  ],
+  "our_sex": "F",
+  "cand_sex": "F",
+  "gone": false,
+  "our_life": [
+   "1070",
+   "1170"
+  ],
+  "cand_life": [
+   "",
+   ""
+  ],
+  "highlight": [
+   "adam",
+   "brus",
+   "robert"
+  ]
  },
  {
   "our": "Hervé II de Donzy",
@@ -2746,220 +2746,6 @@
   "also_offered": "Ann Sisson"
  },
  {
-  "our": "Richard Barrow",
-  "geni": "FSK4R1QZ2",
-  "qid": "wd:Q142613039",
-  "cand": "Richard Barrow",
-  "slot": "parent",
-  "trigger_pre": "held because their child ",
-  "trigger_bold": "Ellen Barrow",
-  "trigger_post": " already names a parent item on Wikidata",
-  "our_fields": [
-   [
-    "Spouse",
-    [
-     "Mary Barns"
-    ]
-   ],
-   [
-    "Children",
-    [
-     "Ellen Barrow",
-     "William Barrow",
-     "Elizabeth Barrow",
-     "Henry Barrow",
-     "Robert Barrow",
-     "Mary Barrow",
-     "Margaret Barrow",
-     "Ann Barrow",
-     "Richard Barrow"
-    ]
-   ]
-  ],
-  "cand_fields": [
-   [
-    "Spouse",
-    [
-     "Mary Barns"
-    ]
-   ],
-   [
-    "Children",
-    [
-     "Ellen Barrow"
-    ]
-   ]
-  ],
-  "via": "Ellen Barrow",
-  "shared_kid_words": [
-   "barrow",
-   "ellen"
-  ],
-  "shared_spouse_words": [
-   "barns",
-   "mary"
-  ],
-  "our_sex": "M",
-  "cand_sex": "M",
-  "gone": false,
-  "our_life": [
-   "1787",
-   "1868"
-  ],
-  "cand_life": [
-   "1787",
-   "1868"
-  ],
-  "highlight": [
-   "barns",
-   "barrow",
-   "ellen",
-   "mary"
-  ]
- },
- {
-  "our": "Mary Barns",
-  "geni": "FSKH38SP7",
-  "qid": "wd:Q142613042",
-  "cand": "Mary Barns",
-  "slot": "parent",
-  "trigger_pre": "held because their child ",
-  "trigger_bold": "Ellen Barrow",
-  "trigger_post": " already names a parent item on Wikidata",
-  "our_fields": [
-   [
-    "Spouse",
-    [
-     "Richard Barrow"
-    ]
-   ],
-   [
-    "Children",
-    [
-     "Ellen Barrow",
-     "William Barrow",
-     "Elizabeth Barrow",
-     "Henry Barrow",
-     "Robert Barrow",
-     "Mary Barrow",
-     "Margaret Barrow",
-     "Ann Barrow",
-     "Richard Barrow"
-    ]
-   ]
-  ],
-  "cand_fields": [
-   [
-    "Spouse",
-    [
-     "Richard Barrow"
-    ]
-   ],
-   [
-    "Children",
-    [
-     "Ellen Barrow"
-    ]
-   ]
-  ],
-  "via": "Ellen Barrow",
-  "shared_kid_words": [
-   "barrow",
-   "ellen"
-  ],
-  "shared_spouse_words": [
-   "barrow",
-   "richard"
-  ],
-  "our_sex": "F",
-  "cand_sex": "F",
-  "gone": false,
-  "our_life": [
-   "1789",
-   ""
-  ],
-  "cand_life": [
-   "1789",
-   "1869"
-  ],
-  "highlight": [
-   "barrow",
-   "ellen",
-   "richard"
-  ]
- },
- {
-  "our": "Agnes Taylor",
-  "geni": "FSL7F9N4R",
-  "qid": "wd:Q142577539",
-  "cand": "Agnes Taylor",
-  "slot": "parent",
-  "trigger_pre": "held because their child ",
-  "trigger_bold": "John Moon",
-  "trigger_post": " already names a parent item on Wikidata",
-  "our_fields": [
-   [
-    "Spouse",
-    [
-     "Ralph Moon"
-    ]
-   ],
-   [
-    "Children",
-    [
-     "John Moon",
-     "Henry Moon",
-     "Alice Moon",
-     "Ralph Moon",
-     "Mary Ann Moon",
-     "William Moon",
-     "Frances Moon",
-     "Edward Moon",
-     "Thomas Moon"
-    ]
-   ]
-  ],
-  "cand_fields": [
-   [
-    "Spouse",
-    [
-     "Ralph Moon"
-    ]
-   ],
-   [
-    "Children",
-    [
-     "John Moon"
-    ]
-   ]
-  ],
-  "via": "John Moon",
-  "shared_kid_words": [
-   "john",
-   "moon"
-  ],
-  "shared_spouse_words": [
-   "moon",
-   "ralph"
-  ],
-  "our_sex": "F",
-  "cand_sex": "F",
-  "gone": false,
-  "our_life": [
-   "1781",
-   "1865"
-  ],
-  "cand_life": [
-   "1781",
-   "1865"
-  ],
-  "highlight": [
-   "john",
-   "moon",
-   "ralph"
-  ]
- },
- {
   "our": "Thomas Lund",
   "geni": "FSLBZWW2S",
   "qid": "wd:Q142643112",
@@ -3103,30 +2889,33 @@
   "also_offered": "Alice Lund"
  },
  {
-  "our": "Samuel Cottam",
-  "geni": "FSKHP5DZ1",
-  "qid": "wd:Q142642955",
-  "cand": "Samuel Cottam",
+  "our": "Agnes Taylor",
+  "geni": "FSL7F9N4R",
+  "qid": "wd:Q142577539",
+  "cand": "Agnes Taylor",
   "slot": "parent",
   "trigger_pre": "held because their child ",
-  "trigger_bold": "Samuel Cottam",
+  "trigger_bold": "John Moon",
   "trigger_post": " already names a parent item on Wikidata",
   "our_fields": [
    [
     "Spouse",
     [
-     "Ann Morris"
+     "Ralph Moon"
     ]
    ],
    [
     "Children",
     [
-     "Samuel Cottam",
-     "Mary Cottam",
-     "Richard Cottam",
-     "Jane Cottam",
-     "Alice Cottam",
-     "Richard Cottam"
+     "John Moon",
+     "Henry Moon",
+     "Alice Moon",
+     "Ralph Moon",
+     "Mary Ann Moon",
+     "William Moon",
+     "Frances Moon",
+     "Edward Moon",
+     "Thomas Moon"
     ]
    ]
   ],
@@ -3134,135 +2923,70 @@
    [
     "Spouse",
     [
-     "Ann Morris"
+     "Ralph Moon"
     ]
    ],
    [
     "Children",
     [
-     "Samuel Cottam"
+     "John Moon"
     ]
    ]
   ],
-  "via": "Samuel Cottam",
+  "via": "John Moon",
   "shared_kid_words": [
-   "cottam",
-   "samuel"
+   "john",
+   "moon"
   ],
   "shared_spouse_words": [
-   "ann",
-   "morris"
-  ],
-  "our_sex": "M",
-  "cand_sex": "M",
-  "gone": false,
-  "our_life": [
-   "1791",
-   ""
-  ],
-  "cand_life": [
-   "1801",
-   "1855"
-  ],
-  "highlight": [
-   "ann",
-   "cottam",
-   "morris",
-   "samuel"
-  ]
- },
- {
-  "our": "Ann Morris",
-  "geni": "FSKHCS5Y4",
-  "qid": "wd:Q142613060",
-  "cand": "Ann Morris",
-  "slot": "parent",
-  "trigger_pre": "held because their child ",
-  "trigger_bold": "Samuel Cottam",
-  "trigger_post": " already names a parent item on Wikidata",
-  "our_fields": [
-   [
-    "Spouse",
-    [
-     "Samuel Cottam"
-    ]
-   ],
-   [
-    "Children",
-    [
-     "Samuel Cottam",
-     "Mary Cottam",
-     "Richard Cottam",
-     "Jane Cottam",
-     "Alice Cottam",
-     "Richard Cottam"
-    ]
-   ]
-  ],
-  "cand_fields": [
-   [
-    "Spouse",
-    [
-     "Samuel Cottam"
-    ]
-   ],
-   [
-    "Children",
-    [
-     "Samuel Cottam"
-    ]
-   ]
-  ],
-  "via": "Samuel Cottam",
-  "shared_kid_words": [
-   "cottam",
-   "samuel"
-  ],
-  "shared_spouse_words": [
-   "cottam",
-   "samuel"
+   "moon",
+   "ralph"
   ],
   "our_sex": "F",
   "cand_sex": "F",
   "gone": false,
   "our_life": [
-   "1803",
-   ""
+   "1781",
+   "1865"
   ],
   "cand_life": [
-   "1800",
-   "1852"
+   "1781",
+   "1865"
   ],
   "highlight": [
-   "cottam",
-   "samuel"
+   "john",
+   "moon",
+   "ralph"
   ]
  },
  {
-  "our": "Nathan Whitehead",
-  "geni": "FSMK895BX",
-  "qid": "wd:Q142619023",
-  "cand": "Nathan Whitehead",
+  "our": "Richard Barrow",
+  "geni": "FSK4R1QZ2",
+  "qid": "wd:Q142613039",
+  "cand": "Richard Barrow",
   "slot": "parent",
   "trigger_pre": "held because their child ",
-  "trigger_bold": "NATHAN Whitehead",
+  "trigger_bold": "Ellen Barrow",
   "trigger_post": " already names a parent item on Wikidata",
   "our_fields": [
    [
     "Spouse",
     [
-     "Alice Moore"
+     "Mary Barns"
     ]
    ],
    [
     "Children",
     [
-     "NATHAN Whitehead",
-     "Jane Whitehead",
-     "John Whitehead",
-     "Richard Whitehead",
-     "Susannah Whitehead",
-     "James Whitehead"
+     "Ellen Barrow",
+     "William Barrow",
+     "Elizabeth Barrow",
+     "Henry Barrow",
+     "Robert Barrow",
+     "Mary Barrow",
+     "Margaret Barrow",
+     "Ann Barrow",
+     "Richard Barrow"
     ]
    ]
   ],
@@ -3270,68 +2994,71 @@
    [
     "Spouse",
     [
-     "Alice Moore"
+     "Mary Barns"
     ]
    ],
    [
     "Children",
     [
-     "Nathan Whitehead"
+     "Ellen Barrow"
     ]
    ]
   ],
-  "via": "NATHAN Whitehead",
+  "via": "Ellen Barrow",
   "shared_kid_words": [
-   "nathan",
-   "whitehead"
+   "barrow",
+   "ellen"
   ],
   "shared_spouse_words": [
-   "alice",
-   "moore"
+   "barns",
+   "mary"
   ],
   "our_sex": "M",
   "cand_sex": "M",
   "gone": false,
   "our_life": [
-   "1725",
-   ""
+   "1787",
+   "1868"
   ],
   "cand_life": [
-   "1725",
-   ""
+   "1787",
+   "1868"
   ],
   "highlight": [
-   "alice",
-   "moore",
-   "nathan",
-   "whitehead"
+   "barns",
+   "barrow",
+   "ellen",
+   "mary"
   ]
  },
  {
-  "our": "Alice Moore",
-  "geni": "FSL78HSH3",
-  "qid": "wd:Q142619187",
-  "cand": "Alice Moore",
+  "our": "Mary Barns",
+  "geni": "FSKH38SP7",
+  "qid": "wd:Q142613042",
+  "cand": "Mary Barns",
   "slot": "parent",
   "trigger_pre": "held because their child ",
-  "trigger_bold": "NATHAN Whitehead",
+  "trigger_bold": "Ellen Barrow",
   "trigger_post": " already names a parent item on Wikidata",
   "our_fields": [
    [
     "Spouse",
     [
-     "Nathan Whitehead"
+     "Richard Barrow"
     ]
    ],
    [
     "Children",
     [
-     "NATHAN Whitehead",
-     "Jane Whitehead",
-     "John Whitehead",
-     "Richard Whitehead",
-     "Susannah Whitehead",
-     "James Whitehead"
+     "Ellen Barrow",
+     "William Barrow",
+     "Elizabeth Barrow",
+     "Henry Barrow",
+     "Robert Barrow",
+     "Mary Barrow",
+     "Margaret Barrow",
+     "Ann Barrow",
+     "Richard Barrow"
     ]
    ]
   ],
@@ -3339,39 +3066,40 @@
    [
     "Spouse",
     [
-     "Nathan Whitehead"
+     "Richard Barrow"
     ]
    ],
    [
     "Children",
     [
-     "Nathan Whitehead"
+     "Ellen Barrow"
     ]
    ]
   ],
-  "via": "NATHAN Whitehead",
+  "via": "Ellen Barrow",
   "shared_kid_words": [
-   "nathan",
-   "whitehead"
+   "barrow",
+   "ellen"
   ],
   "shared_spouse_words": [
-   "nathan",
-   "whitehead"
+   "barrow",
+   "richard"
   ],
   "our_sex": "F",
   "cand_sex": "F",
   "gone": false,
   "our_life": [
-   "1730",
+   "1789",
    ""
   ],
   "cand_life": [
-   "1730",
-   ""
+   "1789",
+   "1869"
   ],
   "highlight": [
-   "nathan",
-   "whitehead"
+   "barrow",
+   "ellen",
+   "richard"
   ]
  },
  {
@@ -3513,6 +3241,278 @@
   "also_offered": "Mary"
  },
  {
+  "our": "Nathan Whitehead",
+  "geni": "FSMK895BX",
+  "qid": "wd:Q142619023",
+  "cand": "Nathan Whitehead",
+  "slot": "parent",
+  "trigger_pre": "held because their child ",
+  "trigger_bold": "NATHAN Whitehead",
+  "trigger_post": " already names a parent item on Wikidata",
+  "our_fields": [
+   [
+    "Spouse",
+    [
+     "Alice Moore"
+    ]
+   ],
+   [
+    "Children",
+    [
+     "NATHAN Whitehead",
+     "Jane Whitehead",
+     "John Whitehead",
+     "Richard Whitehead",
+     "Susannah Whitehead",
+     "James Whitehead"
+    ]
+   ]
+  ],
+  "cand_fields": [
+   [
+    "Spouse",
+    [
+     "Alice Moore"
+    ]
+   ],
+   [
+    "Children",
+    [
+     "Nathan Whitehead"
+    ]
+   ]
+  ],
+  "via": "NATHAN Whitehead",
+  "shared_kid_words": [
+   "nathan",
+   "whitehead"
+  ],
+  "shared_spouse_words": [
+   "alice",
+   "moore"
+  ],
+  "our_sex": "M",
+  "cand_sex": "M",
+  "gone": false,
+  "our_life": [
+   "1725",
+   ""
+  ],
+  "cand_life": [
+   "1725",
+   ""
+  ],
+  "highlight": [
+   "alice",
+   "moore",
+   "nathan",
+   "whitehead"
+  ]
+ },
+ {
+  "our": "Alice Moore",
+  "geni": "FSL78HSH3",
+  "qid": "wd:Q142619187",
+  "cand": "Alice Moore",
+  "slot": "parent",
+  "trigger_pre": "held because their child ",
+  "trigger_bold": "NATHAN Whitehead",
+  "trigger_post": " already names a parent item on Wikidata",
+  "our_fields": [
+   [
+    "Spouse",
+    [
+     "Nathan Whitehead"
+    ]
+   ],
+   [
+    "Children",
+    [
+     "NATHAN Whitehead",
+     "Jane Whitehead",
+     "John Whitehead",
+     "Richard Whitehead",
+     "Susannah Whitehead",
+     "James Whitehead"
+    ]
+   ]
+  ],
+  "cand_fields": [
+   [
+    "Spouse",
+    [
+     "Nathan Whitehead"
+    ]
+   ],
+   [
+    "Children",
+    [
+     "Nathan Whitehead"
+    ]
+   ]
+  ],
+  "via": "NATHAN Whitehead",
+  "shared_kid_words": [
+   "nathan",
+   "whitehead"
+  ],
+  "shared_spouse_words": [
+   "nathan",
+   "whitehead"
+  ],
+  "our_sex": "F",
+  "cand_sex": "F",
+  "gone": false,
+  "our_life": [
+   "1730",
+   ""
+  ],
+  "cand_life": [
+   "1730",
+   ""
+  ],
+  "highlight": [
+   "nathan",
+   "whitehead"
+  ]
+ },
+ {
+  "our": "Samuel Cottam",
+  "geni": "FSKHP5DZ1",
+  "qid": "wd:Q142642955",
+  "cand": "Samuel Cottam",
+  "slot": "parent",
+  "trigger_pre": "held because their child ",
+  "trigger_bold": "Samuel Cottam",
+  "trigger_post": " already names a parent item on Wikidata",
+  "our_fields": [
+   [
+    "Spouse",
+    [
+     "Ann Morris"
+    ]
+   ],
+   [
+    "Children",
+    [
+     "Samuel Cottam",
+     "Mary Cottam",
+     "Richard Cottam",
+     "Jane Cottam",
+     "Alice Cottam",
+     "Richard Cottam"
+    ]
+   ]
+  ],
+  "cand_fields": [
+   [
+    "Spouse",
+    [
+     "Ann Morris"
+    ]
+   ],
+   [
+    "Children",
+    [
+     "Samuel Cottam"
+    ]
+   ]
+  ],
+  "via": "Samuel Cottam",
+  "shared_kid_words": [
+   "cottam",
+   "samuel"
+  ],
+  "shared_spouse_words": [
+   "ann",
+   "morris"
+  ],
+  "our_sex": "M",
+  "cand_sex": "M",
+  "gone": false,
+  "our_life": [
+   "1791",
+   ""
+  ],
+  "cand_life": [
+   "1801",
+   "1855"
+  ],
+  "highlight": [
+   "ann",
+   "cottam",
+   "morris",
+   "samuel"
+  ]
+ },
+ {
+  "our": "Ann Morris",
+  "geni": "FSKHCS5Y4",
+  "qid": "wd:Q142613060",
+  "cand": "Ann Morris",
+  "slot": "parent",
+  "trigger_pre": "held because their child ",
+  "trigger_bold": "Samuel Cottam",
+  "trigger_post": " already names a parent item on Wikidata",
+  "our_fields": [
+   [
+    "Spouse",
+    [
+     "Samuel Cottam"
+    ]
+   ],
+   [
+    "Children",
+    [
+     "Samuel Cottam",
+     "Mary Cottam",
+     "Richard Cottam",
+     "Jane Cottam",
+     "Alice Cottam",
+     "Richard Cottam"
+    ]
+   ]
+  ],
+  "cand_fields": [
+   [
+    "Spouse",
+    [
+     "Samuel Cottam"
+    ]
+   ],
+   [
+    "Children",
+    [
+     "Samuel Cottam"
+    ]
+   ]
+  ],
+  "via": "Samuel Cottam",
+  "shared_kid_words": [
+   "cottam",
+   "samuel"
+  ],
+  "shared_spouse_words": [
+   "cottam",
+   "samuel"
+  ],
+  "our_sex": "F",
+  "cand_sex": "F",
+  "gone": false,
+  "our_life": [
+   "1803",
+   ""
+  ],
+  "cand_life": [
+   "1800",
+   "1852"
+  ],
+  "highlight": [
+   "cottam",
+   "samuel"
+  ]
+ },
+ {
   "our": "Thomas I de Berkeley 4th feudal",
   "geni": "FSLTSZBSC",
   "qid": "wd:Q75418773",
@@ -3577,6 +3577,71 @@
    "joan",
    "maurice",
    "somery"
+  ]
+ },
+ {
+  "our": "Eleanor Clinton",
+  "geni": "FSLCJC654",
+  "qid": "wd:Q61896210",
+  "cand": "Eleanor de Clinton",
+  "slot": "parent",
+  "trigger_pre": "held because their child ",
+  "trigger_bold": "Edmund Stafford",
+  "trigger_post": " already names a parent item on Wikidata",
+  "our_fields": [
+   [
+    "Spouse",
+    [
+     "Nicholas de Stafford"
+    ]
+   ],
+   [
+    "Children",
+    [
+     "Edmund Stafford",
+     "Richard de Stafford",
+     "William de Stafford"
+    ]
+   ]
+  ],
+  "cand_fields": [
+   [
+    "Spouse",
+    [
+     "Nicholas de Stafford"
+    ]
+   ],
+   [
+    "Children",
+    [
+     "Edmund de Stafford, 1st Baron Stafford"
+    ]
+   ]
+  ],
+  "via": "Edmund Stafford",
+  "shared_kid_words": [
+   "edmund",
+   "stafford"
+  ],
+  "shared_spouse_words": [
+   "nicholas",
+   "stafford"
+  ],
+  "our_sex": "F",
+  "cand_sex": "F",
+  "gone": false,
+  "our_life": [
+   "1255",
+   "1287"
+  ],
+  "cand_life": [
+   "",
+   ""
+  ],
+  "highlight": [
+   "edmund",
+   "nicholas",
+   "stafford"
   ]
  },
  {
@@ -3645,27 +3710,25 @@
   ]
  },
  {
-  "our": "Eleanor Clinton",
-  "geni": "FSLCJC654",
-  "qid": "wd:Q61896210",
-  "cand": "Eleanor de Clinton",
+  "our": "Mary",
+  "geni": "FSGRJ84Z9",
+  "qid": "wd:Q142619056",
+  "cand": "Mary",
   "slot": "parent",
   "trigger_pre": "held because their child ",
-  "trigger_bold": "Edmund Stafford",
+  "trigger_bold": "Hugh McKerney",
   "trigger_post": " already names a parent item on Wikidata",
   "our_fields": [
    [
     "Spouse",
     [
-     "Nicholas de Stafford"
+     "Hugh McKerney"
     ]
    ],
    [
     "Children",
     [
-     "Edmund Stafford",
-     "Richard de Stafford",
-     "William de Stafford"
+     "Hugh McKerney"
     ]
    ]
   ],
@@ -3673,41 +3736,42 @@
    [
     "Spouse",
     [
-     "Nicholas de Stafford"
+     "Hugh McKerney"
     ]
    ],
    [
     "Children",
     [
-     "Edmund de Stafford, 1st Baron Stafford"
+     "Hugh McKerney",
+     "Mary McKerney"
     ]
    ]
   ],
-  "via": "Edmund Stafford",
+  "via": "Hugh McKerney",
   "shared_kid_words": [
-   "edmund",
-   "stafford"
+   "hugh",
+   "mckerney"
   ],
   "shared_spouse_words": [
-   "nicholas",
-   "stafford"
+   "hugh",
+   "mckerney"
   ],
   "our_sex": "F",
   "cand_sex": "F",
   "gone": false,
   "our_life": [
-   "1255",
-   "1287"
+   "1809",
+   "1872"
   ],
   "cand_life": [
-   "",
-   ""
+   "1809",
+   "1872"
   ],
   "highlight": [
-   "edmund",
-   "nicholas",
-   "stafford"
-  ]
+   "hugh",
+   "mckerney"
+  ],
+  "also_offered": "Mary McKearney"
  },
  {
   "our": "Margaret",
@@ -3837,70 +3901,6 @@
    "thomas"
   ],
   "also_offered": "Mary Hodkinson"
- },
- {
-  "our": "Mary",
-  "geni": "FSGRJ84Z9",
-  "qid": "wd:Q142619056",
-  "cand": "Mary",
-  "slot": "parent",
-  "trigger_pre": "held because their child ",
-  "trigger_bold": "Hugh McKerney",
-  "trigger_post": " already names a parent item on Wikidata",
-  "our_fields": [
-   [
-    "Spouse",
-    [
-     "Hugh McKerney"
-    ]
-   ],
-   [
-    "Children",
-    [
-     "Hugh McKerney"
-    ]
-   ]
-  ],
-  "cand_fields": [
-   [
-    "Spouse",
-    [
-     "Hugh McKerney"
-    ]
-   ],
-   [
-    "Children",
-    [
-     "Hugh McKerney",
-     "Mary McKerney"
-    ]
-   ]
-  ],
-  "via": "Hugh McKerney",
-  "shared_kid_words": [
-   "hugh",
-   "mckerney"
-  ],
-  "shared_spouse_words": [
-   "hugh",
-   "mckerney"
-  ],
-  "our_sex": "F",
-  "cand_sex": "F",
-  "gone": false,
-  "our_life": [
-   "1809",
-   "1872"
-  ],
-  "cand_life": [
-   "1809",
-   "1872"
-  ],
-  "highlight": [
-   "hugh",
-   "mckerney"
-  ],
-  "also_offered": "Mary McKearney"
  },
  {
   "our": "Richard Hardiker",
@@ -4300,6 +4300,70 @@
   ]
  },
  {
+  "our": "Mary de Brus",
+  "geni": "FSLHKWZZ2",
+  "qid": "wd:Q69789168",
+  "cand": "Mary",
+  "slot": "parent",
+  "trigger_pre": "held because their child ",
+  "trigger_bold": "Alice de Tosny",
+  "trigger_post": " already names a parent item on Wikidata",
+  "our_fields": [
+   [
+    "Spouse",
+    [
+     "Ralph de Tosny"
+    ]
+   ],
+   [
+    "Children",
+    [
+     "Alice de Tosny",
+     "Robert de Tosny"
+    ]
+   ]
+  ],
+  "cand_fields": [
+   [
+    "Spouse",
+    [
+     "Raoul VII de Tosny"
+    ]
+   ],
+   [
+    "Children",
+    [
+     "Alice de Toeni, Countess of Warwick",
+     "Robert de Toni, 1st Baron Toni"
+    ]
+   ]
+  ],
+  "via": "Alice de Tosny",
+  "shared_kid_words": [
+   "alice",
+   "robert"
+  ],
+  "shared_spouse_words": [
+   "tosny"
+  ],
+  "our_sex": "F",
+  "cand_sex": "F",
+  "gone": false,
+  "our_life": [
+   "1257",
+   "1284"
+  ],
+  "cand_life": [
+   "1260",
+   ""
+  ],
+  "highlight": [
+   "alice",
+   "robert",
+   "tosny"
+  ]
+ },
+ {
   "our": "Ellen Roeper",
   "geni": "6000000149459576125",
   "qid": "wd:Q142713688",
@@ -4364,26 +4428,25 @@
   "also_offered": "Elizabeth Goodham"
  },
  {
-  "our": "Mary de Brus",
-  "geni": "FSLHKWZZ2",
-  "qid": "wd:Q69789168",
-  "cand": "Mary",
+  "our": "Hugh McKerney",
+  "geni": "FSGJB3M6Q",
+  "qid": "wd:Q142619011",
+  "cand": "Hugh McKerney",
   "slot": "parent",
   "trigger_pre": "held because their child ",
-  "trigger_bold": "Alice de Tosny",
+  "trigger_bold": "Hugh McKerney",
   "trigger_post": " already names a parent item on Wikidata",
   "our_fields": [
    [
     "Spouse",
     [
-     "Ralph de Tosny"
+     "Mary"
     ]
    ],
    [
     "Children",
     [
-     "Alice de Tosny",
-     "Robert de Tosny"
+     "Hugh McKerney"
     ]
    ]
   ],
@@ -4391,41 +4454,42 @@
    [
     "Spouse",
     [
-     "Raoul VII de Tosny"
+     "Mary"
     ]
    ],
    [
     "Children",
     [
-     "Alice de Toeni, Countess of Warwick",
-     "Robert de Toni, 1st Baron Toni"
+     "Hugh McKerney",
+     "Mary McKerney"
     ]
    ]
   ],
-  "via": "Alice de Tosny",
+  "via": "Hugh McKerney",
   "shared_kid_words": [
-   "alice",
-   "robert"
+   "hugh",
+   "mckerney"
   ],
   "shared_spouse_words": [
-   "tosny"
+   "mary"
   ],
-  "our_sex": "F",
-  "cand_sex": "F",
+  "our_sex": "M",
+  "cand_sex": "M",
   "gone": false,
   "our_life": [
-   "1257",
-   "1284"
+   "1789",
+   "1863"
   ],
   "cand_life": [
-   "1260",
-   ""
+   "1789",
+   "1863"
   ],
   "highlight": [
-   "alice",
-   "robert",
-   "tosny"
-  ]
+   "hugh",
+   "mary",
+   "mckerney"
+  ],
+  "also_offered": "Hugh McKEARNEY"
  },
  {
   "our": "Joseph Sarginson",
@@ -4555,132 +4619,6 @@
   ]
  },
  {
-  "our": "Hugh McKerney",
-  "geni": "FSGJB3M6Q",
-  "qid": "wd:Q142619011",
-  "cand": "Hugh McKerney",
-  "slot": "parent",
-  "trigger_pre": "held because their child ",
-  "trigger_bold": "Hugh McKerney",
-  "trigger_post": " already names a parent item on Wikidata",
-  "our_fields": [
-   [
-    "Spouse",
-    [
-     "Mary"
-    ]
-   ],
-   [
-    "Children",
-    [
-     "Hugh McKerney"
-    ]
-   ]
-  ],
-  "cand_fields": [
-   [
-    "Spouse",
-    [
-     "Mary"
-    ]
-   ],
-   [
-    "Children",
-    [
-     "Hugh McKerney",
-     "Mary McKerney"
-    ]
-   ]
-  ],
-  "via": "Hugh McKerney",
-  "shared_kid_words": [
-   "hugh",
-   "mckerney"
-  ],
-  "shared_spouse_words": [
-   "mary"
-  ],
-  "our_sex": "M",
-  "cand_sex": "M",
-  "gone": false,
-  "our_life": [
-   "1789",
-   "1863"
-  ],
-  "cand_life": [
-   "1789",
-   "1863"
-  ],
-  "highlight": [
-   "hugh",
-   "mary",
-   "mckerney"
-  ],
-  "also_offered": "Hugh McKEARNEY"
- },
- {
-  "our": "Alice Porter",
-  "geni": "FSLX28M63",
-  "qid": "wd:Q142449314",
-  "cand": "Alice Porter",
-  "slot": "parent",
-  "trigger_pre": "held because their child ",
-  "trigger_bold": "Henry Moone",
-  "trigger_post": " already names a parent item on Wikidata",
-  "our_fields": [
-   [
-    "Spouse",
-    [
-     "Robert Moone"
-    ]
-   ],
-   [
-    "Children",
-    [
-     "Henry Moone"
-    ]
-   ]
-  ],
-  "cand_fields": [
-   [
-    "Spouse",
-    [
-     "Robert Moone"
-    ]
-   ],
-   [
-    "Children",
-    [
-     "Henry Moon"
-    ]
-   ]
-  ],
-  "via": "Henry Moone",
-  "shared_kid_words": [
-   "henry"
-  ],
-  "shared_spouse_words": [
-   "moone",
-   "robert"
-  ],
-  "our_sex": "F",
-  "cand_sex": "F",
-  "gone": false,
-  "our_life": [
-   "1606",
-   "1660"
-  ],
-  "cand_life": [
-   "1606",
-   "1660"
-  ],
-  "highlight": [
-   "henry",
-   "moone",
-   "robert"
-  ]
- },
- {
   "our": "John Woodruff",
   "geni": "6000000148793289870",
   "qid": "wd:Q142642971",
@@ -4801,6 +4739,68 @@
   "highlight": [
    "hardacre",
    "richard"
+  ]
+ },
+ {
+  "our": "Alice Porter",
+  "geni": "FSLX28M63",
+  "qid": "wd:Q142449314",
+  "cand": "Alice Porter",
+  "slot": "parent",
+  "trigger_pre": "held because their child ",
+  "trigger_bold": "Henry Moone",
+  "trigger_post": " already names a parent item on Wikidata",
+  "our_fields": [
+   [
+    "Spouse",
+    [
+     "Robert Moone"
+    ]
+   ],
+   [
+    "Children",
+    [
+     "Henry Moone"
+    ]
+   ]
+  ],
+  "cand_fields": [
+   [
+    "Spouse",
+    [
+     "Robert Moone"
+    ]
+   ],
+   [
+    "Children",
+    [
+     "Henry Moon"
+    ]
+   ]
+  ],
+  "via": "Henry Moone",
+  "shared_kid_words": [
+   "henry"
+  ],
+  "shared_spouse_words": [
+   "moone",
+   "robert"
+  ],
+  "our_sex": "F",
+  "cand_sex": "F",
+  "gone": false,
+  "our_life": [
+   "1606",
+   "1660"
+  ],
+  "cand_life": [
+   "1606",
+   "1660"
+  ],
+  "highlight": [
+   "henry",
+   "moone",
+   "robert"
   ]
  },
  {
@@ -5057,61 +5057,6 @@
   "also_offered": "William Stringfellow"
  },
  {
-  "our": "James Kirkham",
-  "geni": "FSP4WD19B",
-  "qid": "wd:Q142619156",
-  "cand": "James Kirkham",
-  "slot": "parent",
-  "trigger_pre": "held because their child ",
-  "trigger_bold": "Ann Kirkham",
-  "trigger_post": " already names a parent item on Wikidata",
-  "our_fields": [
-   [
-    "Spouse",
-    []
-   ],
-   [
-    "Children",
-    [
-     "Ann Kirkham"
-    ]
-   ]
-  ],
-  "cand_fields": [
-   [
-    "Spouse",
-    []
-   ],
-   [
-    "Children",
-    [
-     "Ann Kirkham"
-    ]
-   ]
-  ],
-  "via": "Ann Kirkham",
-  "shared_kid_words": [
-   "ann",
-   "kirkham"
-  ],
-  "shared_spouse_words": [],
-  "our_sex": "M",
-  "cand_sex": "M",
-  "gone": false,
-  "our_life": [
-   "1799",
-   "1866"
-  ],
-  "cand_life": [
-   "1799",
-   "1866"
-  ],
-  "highlight": [
-   "ann",
-   "kirkham"
-  ]
- },
- {
   "our": "Henry Moon",
   "geni": "FSPNZLQQ4",
   "qid": "wd:Q142647043",
@@ -5164,63 +5109,6 @@
   "highlight": [
    "henry",
    "moone"
-  ]
- },
- {
-  "our": "William Eccles",
-  "geni": "FSP6473MN",
-  "qid": "wd:Q142618970",
-  "cand": "William Eccles",
-  "slot": "parent",
-  "trigger_pre": "held because their child ",
-  "trigger_bold": "William Eccles",
-  "trigger_post": " already names a parent item on Wikidata",
-  "our_fields": [
-   [
-    "Spouse",
-    []
-   ],
-   [
-    "Children",
-    [
-     "William Eccles"
-    ]
-   ]
-  ],
-  "cand_fields": [
-   [
-    "Spouse",
-    [
-     "Elizabeth Taylor"
-    ]
-   ],
-   [
-    "Children",
-    [
-     "William Eccles"
-    ]
-   ]
-  ],
-  "via": "William Eccles",
-  "shared_kid_words": [
-   "eccles",
-   "william"
-  ],
-  "shared_spouse_words": [],
-  "our_sex": "M",
-  "cand_sex": "M",
-  "gone": false,
-  "our_life": [
-   "",
-   ""
-  ],
-  "cand_life": [
-   "",
-   ""
-  ],
-  "highlight": [
-   "eccles",
-   "william"
   ]
  },
  {
@@ -5396,6 +5284,118 @@
    "thomas"
   ],
   "also_offered": "Rachel Butler"
+ },
+ {
+  "our": "William Eccles",
+  "geni": "FSP6473MN",
+  "qid": "wd:Q142618970",
+  "cand": "William Eccles",
+  "slot": "parent",
+  "trigger_pre": "held because their child ",
+  "trigger_bold": "William Eccles",
+  "trigger_post": " already names a parent item on Wikidata",
+  "our_fields": [
+   [
+    "Spouse",
+    []
+   ],
+   [
+    "Children",
+    [
+     "William Eccles"
+    ]
+   ]
+  ],
+  "cand_fields": [
+   [
+    "Spouse",
+    [
+     "Elizabeth Taylor"
+    ]
+   ],
+   [
+    "Children",
+    [
+     "William Eccles"
+    ]
+   ]
+  ],
+  "via": "William Eccles",
+  "shared_kid_words": [
+   "eccles",
+   "william"
+  ],
+  "shared_spouse_words": [],
+  "our_sex": "M",
+  "cand_sex": "M",
+  "gone": false,
+  "our_life": [
+   "",
+   ""
+  ],
+  "cand_life": [
+   "",
+   ""
+  ],
+  "highlight": [
+   "eccles",
+   "william"
+  ]
+ },
+ {
+  "our": "James Kirkham",
+  "geni": "FSP4WD19B",
+  "qid": "wd:Q142619156",
+  "cand": "James Kirkham",
+  "slot": "parent",
+  "trigger_pre": "held because their child ",
+  "trigger_bold": "Ann Kirkham",
+  "trigger_post": " already names a parent item on Wikidata",
+  "our_fields": [
+   [
+    "Spouse",
+    []
+   ],
+   [
+    "Children",
+    [
+     "Ann Kirkham"
+    ]
+   ]
+  ],
+  "cand_fields": [
+   [
+    "Spouse",
+    []
+   ],
+   [
+    "Children",
+    [
+     "Ann Kirkham"
+    ]
+   ]
+  ],
+  "via": "Ann Kirkham",
+  "shared_kid_words": [
+   "ann",
+   "kirkham"
+  ],
+  "shared_spouse_words": [],
+  "our_sex": "M",
+  "cand_sex": "M",
+  "gone": false,
+  "our_life": [
+   "1799",
+   "1866"
+  ],
+  "cand_life": [
+   "1799",
+   "1866"
+  ],
+  "highlight": [
+   "ann",
+   "kirkham"
+  ]
  },
  {
   "our": "Malcolm ll Mac Duncan",

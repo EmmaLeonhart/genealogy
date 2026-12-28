@@ -216,37 +216,9 @@ LAST	P1705	mul:"Sargantson"
 LAST	P282	wd:Q8229
 #   Q142619168 Timothy Sargantson: P5056 patronym or matronym = the item just created
 
-# Lund -- family, 5 bearer(s) in the batches
-# create a new item
-wd:Q142619168	P5056	LAST	S2600	"6000000148794522209"
-CREATE
-#   the item just created: set the en label to "Lund"
-LAST	Len	"Lund"
-#   set the mul label to "Lund"
-LAST	Lmul	"Lund"
-#   set the ja label to "ルンド"
-LAST	Lja	"ルンド"
-#   set the zh label to "隆德"
-LAST	Lzh	"隆德"
-#   set the ko label to "룬드"
-LAST	Lko	"룬드"
-#   set the en description to "family name"
-LAST	Den	"family name"
-#   P31 instance of = Q101352
-LAST	P31	wd:Q101352
-#   P1705 native label = mul:"Lund"
-LAST	P1705	mul:"Lund"
-#   P282 writing system = Q8229 Latin script
-LAST	P282	wd:Q8229
-#   Q142577486 Mary Elizabeth Lund: P734 family name = the item just created
-#   Q142606902 John Lund: P734 family name = the item just created
-#   Q142619034 Thomas Richard Lund: P734 family name = the item just created
-#   Q142618999 John Hodgkinson Lund: P734 family name = the item just created
-#   Q142613062 Thomas Lund: P734 family name = the item just created
-
 # McKerney -- family, 4 bearer(s) in the batches
 # create a new item
-wd:Q142577486	P734	LAST	S2600	"6000000148776564289"
+wd:Q142619168	P5056	LAST	S2600	"6000000148794522209"
 CREATE
 #   the item just created: set the en label to "McKerney"
 LAST	Len	"McKerney"
@@ -338,7 +310,29 @@ LAST	P1705	mul:"Badlesmere"
 #   P282 writing system = Q8229 Latin script
 LAST	P282	wd:Q8229
 
-# ▶ THE OTHER INDIVIDUALS, ONE AT A TIME: 0 people, each followed by up to 84 edits on items that already exist (12 relationship statements, 2 pairs sent both ways together; 74 properties)
+# Normandie -- family, 2 bearer(s) in the batches
+# create a new item
+CREATE
+#   set the en label to "Normandie"
+LAST	Len	"Normandie"
+#   set the mul label to "Normandie"
+LAST	Lmul	"Normandie"
+#   set the ja label to "ノルマンディエ"
+LAST	Lja	"ノルマンディエ"
+#   set the zh label to "诺尔曼迪埃"
+LAST	Lzh	"诺尔曼迪埃"
+#   set the ko label to "노르만디에"
+LAST	Lko	"노르만디에"
+#   set the en description to "family name"
+LAST	Den	"family name"
+#   P31 instance of = Q101352
+LAST	P31	wd:Q101352
+#   P1705 native label = mul:"Normandie"
+LAST	P1705	mul:"Normandie"
+#   P282 writing system = Q8229 Latin script
+LAST	P282	wd:Q8229
+
+# ▶ THE OTHER INDIVIDUALS, ONE AT A TIME: 0 people, each followed by up to 83 edits on items that already exist (8 relationship statements, 2 pairs sent both ways together; 77 properties)
 #   Q142647004 Elizabeth Holden: P40 child = Q142391993 Elizabeth Alice Farnworth
 wd:Q142647004	P40	wd:Q142391993	S2600	"6000000148776564710"
 #   Q142647003 Edward Farnworth: P40 child = Q142391993 Elizabeth Alice Farnworth
@@ -355,14 +349,12 @@ wd:Q143046688	P25	wd:Q142613073	S2600	"6000000148793289920"
 wd:Q142613073	P40	wd:Q143046680	S2600	"6000000148793289823"
 #   Q143046680 John Woodruff: P25 mother = Q142613073 Ellen Brierley
 wd:Q143046680	P25	wd:Q142613073	S2600	"6000000148793289963"
-#   Q142392384: P3373 sibling = Q142094657 Brandon Reece Taylor, qualified P1039 kinship to subject Q19595227 maternal half-brother
-wd:Q142392384	P3373	wd:Q142094657	P1039	wd:Q19595227	S2600	"6000000142105151867"
-#   P3373 sibling = Q142392381, qualified P1039 kinship to subject Q19595229 maternal half-sister
-wd:Q142392384	P3373	wd:Q142392381	P1039	wd:Q19595229	S2600	"6000000142105151867"
-#   Q142392385: P3373 sibling = Q142094657 Brandon Reece Taylor, qualified P1039 kinship to subject Q19595226 paternal half-brother
-wd:Q142392385	P3373	wd:Q142094657	P1039	wd:Q19595226	S2600	"6000000135524673050"
-#   Q142392386: P3373 sibling = Q142094657 Brandon Reece Taylor, qualified P1039 kinship to subject Q19595226 paternal half-brother
-wd:Q142392386	P3373	wd:Q142094657	P1039	wd:Q19595226	S2600	"6000000135525304051"
+#   Q135916835: set the ja label to "クレオパトラ・ポヴハタン"
+wd:Q135916835	Lja	"クレオパトラ・ポヴハタン"
+#   set the zh label to "克莱奥帕特拉·波夫哈坦"
+wd:Q135916835	Lzh	"克莱奥帕特拉·波夫哈坦"
+#   set the ko label to "크레오파트라 포우하탄"
+wd:Q135916835	Lko	"크레오파트라 포우하탄"
 #   Q142393249 Thomas Prescott: P735 given name = Q16428906
 wd:Q142393249	P735	wd:Q16428906
 #   Q142402014 Beatrice Kerfoot: P735 given name = Q734292 Beatrice

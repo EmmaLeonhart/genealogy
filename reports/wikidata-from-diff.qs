@@ -416,6 +416,9 @@ Q141632330	P569	+1108-00-00T00:00:00Z/9	S2600	"6000000003828421633"
 # P31 disagrees with what the item already states, which STAYS. This goes in beside it.
 Q16474622	P31	Q5	S2600	"6000000003858466398"
 
+# William de la Pole II  Q2581176  <- geni:6000000003878059458
+Q2581176	P569	+1302-00-00T00:00:00Z/9	S2600	"6000000003878059458"
+
 # Baudouin de Guines  Q141632305  <- geni:6000000003949760042
 # P569 disagrees with what the item already states, which STAYS. This goes in beside it.
 Q141632305	P569	+1135-00-00T00:00:00Z/9	S2600	"6000000003949760042"
