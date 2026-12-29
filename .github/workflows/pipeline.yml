@@ -21,11 +21,16 @@ name: Pipeline when the account has been editing
 # with `The runner has received a shutdown signal` and nobody knowing why.
 
 on:
-  # ⛔ NO `push:` TRIGGER, AND ONE SCHEDULED RUN A DAY, AT 03:00 PACIFIC (Emma, 2026-11-29, the inochi-no-michikyo
-  # rework item, step 5): "one run every day at 3 a.m. Pacific, plus a run triggered at the end of every session,
-  # NEVER watched". The push trigger is dropped (the session's call, which she left to it): every push cancelled the
-  # pending run, so the 06:00/18:00 runs of 2026-09-26 rarely reached the front. The end-of-session run is a
-  # `workflow_dispatch`.
+  # ⛔ A PUSH TO MAIN RUNS THE PIPELINE (Emma, 2026-12-29, to the fixing-everything session, which restored the
+  # trigger at her word): "bring back the push trigger"; "once a push triggers a run, the run is going to go to
+  # completion"; "If two pushes occur during a run, then the run will go to completion, and then it will, at the
+  # end, trigger the most recent run only." That is what the `concurrency` block below does: `cancel-in-progress:
+  # false` lets the running one finish, GitHub keeps ONE waiting run per group, and a newer push replaces the
+  # waiting one. A waiting run shown as cancelled is that replacement, not a failure. This replaces the 2026-11-29
+  # removal ("every push cancelled the pending run"). The pipeline's own commit is pushed with GITHUB_TOKEN, which
+  # starts no workflow, so a run does not start another. The daily run stays: one every day at 03:00 Pacific.
+  push:
+    branches: [main]
   schedule:
     # 03:00 Pacific. GitHub cron is UTC and ignores daylight saving, so both UTC hours are scheduled --
     # 10:00 under PDT, 11:00 under PST -- and a scheduled run whose cron is the other daylight-saving slot
@@ -121,7 +126,7 @@ jobs:
           fi
           # The 03:00 Pacific run is the day's one run (Emma, 2026-11-29), so it is not gated on the account having
           # edited Wikidata in six hours; only the noticeboard hold above can stop it.
-          if [ "${{ inputs.force }}" = "true" ] || [ "${{ github.event_name }}" = "schedule" ]; then
+          if [ "${{ inputs.force }}" = "true" ] || [ "${{ github.event_name }}" = "schedule" ] || [ "${{ github.event_name }}" = "push" ]; then
             echo "forced: event=${{ github.event_name }} force=${{ inputs.force }}"
             echo "run=true" >> "$GITHUB_OUTPUT"
             exit 0
