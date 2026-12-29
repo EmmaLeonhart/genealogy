@@ -50,7 +50,6 @@ sys.stdout.reconfigure(encoding="utf-8")
 from datequals import date_quals  # noqa: E402
 import descriptions  # noqa: E402 -- the one description rule, shared with the FamilySearch batch
 import qs_v1  # noqa: E402 -- the one module that knows what a CREATE block is
-from tanba_batch_block import tanba_blocked_qids  # noqa: E402 — day batch must never edit Tanba
 from namemodel import (  # noqa: E402
     qualifier_value,
     aliases_for, classify, classify_fields, load_plan,
@@ -10246,13 +10245,9 @@ def main():
     # labelling probably changes in September, but universe membership does not happen until
     # October. They are blocked from the universe and their labels still
     # go out; excluding them here would silently drop the 15-a-day label drip.
-    excluded = (set(KLUGE_UNIVERSE_BLOCK) | set(KLUGE_ENTITY_RESOLUTION_ASIA)
-                | tanba_blocked_qids())
+    excluded = set(KLUGE_UNIVERSE_BLOCK) | set(KLUGE_ENTITY_RESOLUTION_ASIA)
 
     def names_excluded(line):
-        # QIDs, and the clan surname itself in annotations ("Yorikiyo Tanba").
-        if "tanba" in line.lower():
-            return True
         return any(tok in line for tok in excluded)
 
     kept, dropped = [], 0
@@ -10268,8 +10263,7 @@ def main():
             continue
         kept.append(ln)
     if dropped:
-        print(f"excluded ids: {dropped} line(s) dropped incl. Tanba "
-              f"({len(tanba_blocked_qids())} Tanba QIDs on disk) — never emitted")
+        print(f"excluded ids: {dropped} line(s) dropped — never emitted")
 
     # ---- ⛔ A LABEL SLOT A HUMAN HAS RULED ON IS NEVER RE-ASSERTED ----------------------
     #
