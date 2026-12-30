@@ -961,6 +961,13 @@ def _cmd_wikidata_download(args: argparse.Namespace) -> int:
     retried = index.requeue_errors()
     if retried:
         print(f"re-queued {retried:,} QIDs that failed on an earlier run")
+    # --refetch is the other job entirely: refreshing the copy rather than extending it.
+    # It comes after seeding and after requeue_errors so that one pass puts back
+    # everything -- held, missing and failed alike -- and nothing is left behind.
+    if args.refetch:
+        requeued = index.requeue_all()
+        index.commit()
+        print(f"--refetch: re-queued {requeued:,} items already held, to fetch them again")
     counts = index.counts()
     print(
         f"seed file {seed_file.name}: {seeded:,} QIDs added to the fetch queue; "
@@ -1667,6 +1674,12 @@ def build_parser() -> argparse.ArgumentParser:
     p_dl.add_argument(
         "--rebuild-index", action="store_true",
         help="re-derive the index from the shards first; the shards are the truth"
+    )
+    p_dl.add_argument(
+        "--refetch", action="store_true",
+        help="re-fetch every item already held, to bring the whole copy up to date rather than "
+             "extend it; ~2.8M items, hours of downloading, and the store roughly doubles on disk "
+             "because it is append-only (Emma, 2026-12-30: \"I wanted B\")"
     )
     p_dl.add_argument(
         "--delay", type=float, default=1.0,

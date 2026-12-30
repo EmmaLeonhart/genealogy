@@ -412,6 +412,30 @@ class StateIndex:
         self._conn.commit()
         return cursor.rowcount
 
+    def requeue_all(self) -> int:
+        """Put every QID back on the queue, so a run re-fetches what it already holds.
+
+        **This is the only way to refresh the copy itself, as opposed to extending it.**
+        The ordinary run "never asks for the same item twice", which is right for growing
+        the store and useless for the other job: the 2.8 million items mostly date from
+        14 November, and nothing in the tool could bring them up to date. Emma asked for
+        exactly that on 2026-12-30 ("I wanted B", against an option that spelled out all
+        2.46 million again, ~22 hours and ~26 GB).
+
+        ``error`` rows are left to ``requeue_errors`` and its attempt counter, so a QID
+        that fails for its own reasons is not retried forever by this.
+
+        **What it costs, which is not obvious:** the store is append-only, so re-fetching
+        writes fresh copies into NEW shards and the stale copies stay in the old ones. The
+        index points each QID at the newest shard it was written to, so reads stay correct,
+        but the store roughly doubles on disk and the old bytes stay in git history.
+        """
+        cursor = self._conn.execute(
+            "UPDATE items SET status = 'queued' WHERE status IN ('done', 'missing')"
+        )
+        self._conn.commit()
+        return cursor.rowcount
+
     def record(self, qid: str, status: str, *, shard: str = "", error: str = "") -> None:
         self._conn.execute(
             "INSERT INTO items (qid, status, shard, seq, attempts, error)"
