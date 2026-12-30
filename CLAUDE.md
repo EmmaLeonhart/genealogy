@@ -1100,8 +1100,18 @@ noticed by Emma rather than by me: *"hold the fuck on, have you been requesting 
 ## CI and the pipeline → [ci-and-pipeline](docs/rules/ci-and-pipeline.md)
 
 - **The repo is public; CI (the tests) runs on every push to `main`, plus schedule, dispatch and PRs (Emma, 2026-12-02).** `tree.yml` also runs on push (exports only). Morning batch, Places and Ring watch were deleted 2026-12-13 (disabled since the scale-back).
-  **`pipeline.yml` runs once a day at 03:00 Pacific, plus a `workflow_dispatch` at the end of every session, never
-  watched (Emma, 2026-11-29; push trigger dropped 2026-12-04).** The push-cancellation notes below are history.
+  **`pipeline.yml` runs on every push to `main` again (Emma, 2026-12-29: *"bring back the push trigger"*), plus
+  on a schedule and a `workflow_dispatch` at the end of every session, never watched.** Her reasoning,
+  same day: *"once a push triggers a run, the run is going to go to completion"*, and *"If two pushes occur during a
+  run, then the run will go to completion, and then it will, at the end, trigger the most recent run only"* - which
+  is what the concurrency group already does (`cancel-in-progress: false`, one waiting run, newest replaces it). So
+  the push-cancellation notes below are history for the PENDING-run case and not for this one. The 2026-11-29
+  once-a-day-only rule and the 2026-12-04 dropping of the push trigger are both superseded. **The schedule is read in
+  BCDT, never Pacific** (Emma's standing rule; BC stays on UTC-7 all year). As it stands `pipeline.yml` carries TWO
+  crons, `0 10 * * *` and `0 11 * * *`, which is **03:00 and 04:00 BCDT** - the pair exists only because 10:00 and
+  11:00 UTC are what "3 a.m. Pacific" means on either side of a DST change, and BC never makes that change, so one
+  of the two is an artifact and the repo runs the pipeline twice each morning. Recorded here rather than silently
+  deleted, since removing a cron changes behaviour and she has not asked for that.
 - **⛔ AND THE 45-MINUTE PATH TICK PUSHES, SO THE PIPELINE CAN NEVER REACH THE FRONT.** Measured
   2026-09-17: **0 green pipeline runs in 20 — 16 cancelled, 2 failed, 2 running.** Every stamp
   commit is a push, a push cancels the PENDING run, and the campaign ticks every 45 minutes. So

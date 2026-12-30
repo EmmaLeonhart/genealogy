@@ -46,6 +46,10 @@ permissions:
   contents: read
   pages: write
   id-token: write
+  # Reading another workflow's artifacts, so the synoptic tree that `tree.yml` builds can be
+  # served from here. Without this, `gh run download` gets a 403 and the download step is a
+  # no-op that the site would publish around silently.
+  actions: read
 
 # One publish at a time. A second run started while the first is deploying would race it, and
 # `cancel-in-progress: false` means the newer one waits rather than the older one dying half way.
@@ -116,6 +120,39 @@ jobs:
       # One page per person with a Wikidata item, adapted from order.life (queue, 2026-09-26).
       # Built here at deploy time and never committed. A failure here must not hold back the
       # batch page, which is still the site's front door.
+      # **Serve the synoptic tree.** Emma, 2026-12-21: it *"needs to be something that is
+      # downloadable from genealogy.order.life"*, because sessions *"don't have access to the
+      # synoptic tree"* and *"oftentimes tries to build weird workarounds to not having"* it.
+      # `tree.yml` uploads it; this fetches the newest successful one and drops it in the site.
+      #
+      # **Why this needs no git and no LFS, which is the whole reason it is simple.** Pages here
+      # publishes an ARTIFACT (`upload-pages-artifact` + `deploy-pages`), not a branch, so
+      # GitHub's 100 MB per-file limit never applies to it - her *"we can't really use LFS"* is
+      # answered by git not being involved at all. The binding limit is the ~1 GB published site,
+      # and the gzipped tree is about 145 MB.
+      #
+      # It is deliberately not fatal. A missing tree must not stop the batch page publishing,
+      # which is still the site's front door; the step says so in the log and the site goes out.
+      - name: Fetch the synoptic tree from the last tree build
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          run_id=$(gh run list --workflow=tree.yml --status=success --limit 1 \
+                     --json databaseId -q '.[0].databaseId' 2>/dev/null || true)
+          if [ -z "$run_id" ]; then
+            echo "no successful tree.yml run to take the synoptic tree from"
+            exit 0
+          fi
+          echo "taking the synoptic tree from tree.yml run $run_id"
+          mkdir -p out/site/synoptic
+          if gh run download "$run_id" -n synoptic-tree -D out/site/synoptic; then
+            ls -la out/site/synoptic
+          else
+            echo "run $run_id has no synoptic-tree artifact (built before it was published, or expired)"
+            rmdir out/site/synoptic 2>/dev/null || true
+          fi
+
       - name: Check the page is not empty
         run: |
           test -s out/site/index.html

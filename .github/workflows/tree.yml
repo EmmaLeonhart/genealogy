@@ -169,6 +169,42 @@ jobs:
           echo "peak-rss-note: see the MEM lines above for the high-water mark"
           exit $STATUS
 
+      # **Hand the synoptic tree out, because otherwise this job throws it away.** Emma,
+      # 2026-12-21: the sessions *"don't have access to the synoptic tree ... and it oftentimes
+      # tries to build weird workarounds to not having the synoptic tree"*, and the fix is that
+      # it *"needs to be something that is downloadable from genealogy.order.life"*. `out/
+      # merged.ged` is gitignored and has never been committed, so every rebuild until now ended
+      # with the tree being deleted along with the runner. This uploads it instead, and
+      # `pages.yml` picks the artifact up and serves it.
+      #
+      # **gzip, not xz, and not raw.** gzip of the tree is 145 MB against 721 MB raw (measured
+      # 2026-12-29 and verified with `gzip -t`); anything can open it, and this repo already
+      # depends on concatenated gzip members elsewhere. An xz measurement the same day was
+      # retracted: the figure came from a truncated file.
+      #
+      # **The rosters go with it on purpose.** Her description of the synoptic tree includes "the
+      # entity resolution across Jenny and Family Search and Wikidata", and that correspondence is
+      # NOT inside the GEDCOM - it lives in these two TSVs. Shipping the GEDCOM alone would be
+      # handing over something narrower than what she asked for while calling it the same thing.
+      - name: Publish the synoptic tree as an artifact
+        if: ${{ hashFiles('out/merged.ged') != '' }}
+        run: |
+          mkdir -p out/download
+          gzip -6 -c out/merged.ged > out/download/merged.ged.gz
+          cp out/wikidata/p2600-all.tsv out/download/ 2>/dev/null || echo "no p2600-all.tsv"
+          cp out/wikidata/p2889-all.tsv out/download/ 2>/dev/null || echo "no p2889-all.tsv"
+          printf 'synoptic tree built %s from commit %s\n' "$(date -u +%FT%TZ)" "$GITHUB_SHA" \
+            > out/download/BUILT.txt
+          ls -la out/download
+
+      - uses: actions/upload-artifact@v4
+        if: ${{ hashFiles('out/download/merged.ged.gz') != '' }}
+        with:
+          name: synoptic-tree
+          path: out/download
+          retention-days: 90
+          compression-level: 0  # already gzipped; zipping it again only costs time
+
       - name: What the rebuild produced
         run: |
           ls -la out/merged.ged 2>/dev/null || echo "no merged.ged"

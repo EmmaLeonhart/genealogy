@@ -66,11 +66,15 @@ AUTOMATIC_TRIGGERS = {"push", "pull_request_target"}
 #
 # It is a NAMED exemption rather than a relaxed rule: every other workflow still fails this test
 # if it gains `push:`, which is what stops the ban eroding one file at a time.
-# `pipeline.yml` left this set on 2026-12-04: its push trigger is dropped for one 03:00 Pacific run a day (Emma,
-# 2026-11-29), so the ban covers it again.
+# `pipeline.yml` left this set on 2026-12-04: its push trigger was dropped for one 03:00 run a day (Emma,
+# 2026-11-29), so the ban covered it again.
 # `ci.yml` joined it on 2026-12-13: the tests run on every commit (Emma, 2026-12-02: "all the tests run as soon as
 # any commit has ever goes through").
-RUNS_ON_PUSH = {"tree.yml", "ci.yml"}
+# `pipeline.yml` CAME BACK on 2026-12-29, at Emma's word: "bring back the push trigger"; "once a push triggers a
+# run, the run is going to go to completion"; "If two pushes occur during a run, then the run will go to completion,
+# and then it will, at the end, trigger the most recent run only." The trigger was restored in 9d28e61fb98 and this
+# set was not updated with it, so this test was red from 2026-12-29 13:52 BCDT until it was.
+RUNS_ON_PUSH = {"tree.yml", "ci.yml", "pipeline.yml"}
 
 
 def _triggers(text: str) -> set[str]:
