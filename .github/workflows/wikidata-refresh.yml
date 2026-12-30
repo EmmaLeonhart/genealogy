@@ -76,6 +76,14 @@ jobs:
       # its summary line and fail on it. Measured on run 52662589525 (2026-12-29): the fetch
       # reported "0 stored, 0 missing, 1 errored in 1 requests over 2s" and the job went GREEN.
       # A weekly job that reports success having fetched nothing is worse than one that fails.
+      #
+      # ⛔ BUT FAILING ON THE ERROR COUNT ALONE IS WRONG, and the first version of this check did.
+      # The count is cumulative request failures, not lost work: a transient failure re-queues its
+      # QIDs and a later batch gets them. The 2026-12-29 CBDB run ended "344,138 stored, 43
+      # missing, 50 errored in 6,890 requests over 9,104s", and the index afterwards held
+      # 2,822,947 done, 58 missing and NOT ONE error row - every one of those 50 was recovered.
+      # Failing on `errored > 0` would therefore have failed a refresh that did its whole job.
+      # So the condition is: errors AND nothing stored. That is the hollow run, and nothing else.
       - name: Rebuild the derived index, then fetch what the store does not hold
         run: |
           start=$(date +%s)
@@ -85,12 +93,18 @@ jobs:
             PYTHONPATH=src python -m genimerge wikidata-download --rebuild-index 2>&1 | tee run.log
           fi
           echo "rebuild and fetch took $(( $(date +%s) - start ))s"
-          errored=$(grep -oE '[0-9,]+ errored in' run.log | tail -1 | tr -d ', ' | sed 's/erroredin//')
-          errored=${errored:-0}
-          echo "errored requests: $errored"
-          if [ "$errored" -gt 0 ]; then
-            echo "::error::$errored request(s) failed. The store was not refreshed." >&2
+          summary=$(grep -E '[0-9,]+ stored, [0-9,]+ missing, [0-9,]+ errored in' run.log | tail -1)
+          errored=$(printf '%s' "$summary" | grep -oE '[0-9,]+ errored in' | tr -d ', ' | sed 's/erroredin//')
+          stored=$(printf '%s' "$summary" | grep -oE '^[0-9,]+ stored' | tr -d ', ' | sed 's/stored//')
+          errored=${errored:-0}; stored=${stored:-0}
+          echo "summary line: ${summary:-<none>}"
+          echo "stored=$stored errored=$errored"
+          if [ "$errored" -gt 0 ] && [ "$stored" -eq 0 ]; then
+            echo "::error::every request failed ($errored) and nothing was stored. The store was not refreshed." >&2
             exit 1
+          fi
+          if [ "$errored" -gt 0 ]; then
+            echo "::warning::$errored request(s) failed but $stored item(s) were stored; transient failures re-queue, so this is not a failed refresh."
           fi
 
       - name: Commit the new shards
