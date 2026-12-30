@@ -1,14 +1,14 @@
 # Elizabeth ancestors
 
-Reading of 2026-12-30 15:50 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
+Reading of 2026-12-30 16:05 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
 
-- People: 11,162 (440 new, 0 gone since the previous version)
-- Families: 5,205
-- Direct ancestors: 3,411, 13 generations up
+- People: 12,067 (905 new, 0 gone since the previous version)
+- Families: 5,619
+- Direct ancestors: 3,656, 13 generations up
 - Descendants: 0, 0 generations down
-- Everyone else: 7,750
-- With no parent or child in the file: 2,394
-- Without a birth year: 1,324
+- Everyone else: 8,410
+- With no parent or child in the file: 2,614
+- Without a birth year: 1,371
 
 ## Ancestors by generation
 
@@ -25,17 +25,17 @@ Reading of 2026-12-30 15:50 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 8 | 171 | 17 |
 | 9 | 286 | 40 |
 | 10 | 435 | 59 |
-| 11 | 647 | 112 |
-| 12 | 888 | 460 |
-| 13 | 762 | 758 |
+| 11 | 647 | 105 |
+| 12 | 897 | 316 |
+| 13 | 998 | 992 |
 
 ## Births by century
 
 | years | people |
 | --- | ---: |
-| 1400s | 224 |
-| 1500s | 3,902 |
-| 1600s | 4,401 |
+| 1400s | 307 |
+| 1500s | 4,510 |
+| 1600s | 4,568 |
 | 1700s | 1,082 |
 | 1800s | 217 |
 | 1900s | 12 |
@@ -44,43 +44,43 @@ Reading of 2026-12-30 15:50 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 
 | last part of the place | people |
 | --- | ---: |
-| England | 2,923 |
-| United Kingdom | 892 |
-| Germany | 720 |
-| Ireland | 714 |
-| Heiliges Römisches Reich | 552 |
+| England | 3,216 |
+| United Kingdom | 936 |
+| Germany | 818 |
+| Ireland | 715 |
+| Heiliges Römisches Reich | 581 |
 | Hungary | 461 |
-| Scotland | 424 |
-| Deutschland | 254 |
-| Prussia | 232 |
-| Netherlands | 142 |
-| France | 121 |
+| Scotland | 447 |
+| Deutschland | 295 |
+| Prussia | 250 |
+| Netherlands | 194 |
+| France | 154 |
 | Eng. | 114 |
 
 ## Birthplaces of the new people, top 8
 
 | last part of the place | people |
 | --- | ---: |
-| England | 196 |
-| United Kingdom | 47 |
-| Wales | 21 |
-| Hungary | 20 |
-| Ireland | 10 |
-| Scotland | 8 |
-| Hungary> | 5 |
-| Magyarország | 5 |
+| England | 293 |
+| Germany | 98 |
+| Netherlands | 52 |
+| United Kingdom | 44 |
+| Deutschland | 41 |
+| France | 33 |
+| Heiliges Römisches Reich | 29 |
+| Scotland | 23 |
 
 ## A sample of the new people
 
-- Henry Keighley, born 1522, ancestor 13 generations up
-- Mary Carus, born 1530, ancestor 13 generations up
-- Mildred Cooke, born 1526, ancestor 13 generations up
-- Frances Newton, born 1539, ancestor 13 generations up
-- William Cecil, born 1520, ancestor 13 generations up
-- Zsigmond Sarmasághy, born 1548, ancestor 13 generations up
-- William Brooke, born 1527, ancestor 13 generations up
-- Borbála Füzy, born 1575, ancestor 13 generations up
-- Tamás Lipcsey, born 1571, ancestor 13 generations up
-- Gergely Bilkey, born 1573, ancestor 13 generations up
-- Anna Thétey, born 1575, ancestor 13 generations up
-- János Dolhay, born 1573, ancestor 13 generations up
+- William Jefferay, born 1525, ancestor 13 generations up
+- Henry Grey, Duke of Suffolk, born 1517, ancestor 13 generations up
+- Frances Brandon Grey, Dushess of Suffolk, born 1517, ancestor 13 generations up
+- Joyce Ashfield, born 1543, ancestor 13 generations up
+- John Spencer Baron, born 1538, ancestor 13 generations up
+- Robert Atkinson, born 1535, ancestor 13 generations up
+- Thomas Wentworth III, Esq. of Scrooby, born 1522, ancestor 13 generations up
+- Grace Gascoigne, born 1532, ancestor 13 generations up
+- Anne Stanhope, born 1510, ancestor 13 generations up
+- Edward Seymour, born 1500, ancestor 13 generations up
+- Joan Jane Vernon, born 1523, ancestor 13 generations up
+- Henry Savile High Sheriff of Yorkshire, born 1518, ancestor 13 generations up
