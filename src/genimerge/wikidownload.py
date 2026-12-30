@@ -58,6 +58,7 @@ from __future__ import annotations
 import gzip
 import json
 import sqlite3
+import sys
 import time
 import zlib
 from dataclasses import dataclass, field
@@ -590,6 +591,14 @@ def fetch_step(
         entities = client.full_entities(batch)
     except Exception as error:  # noqa: BLE001 - the QIDs must be marked, whatever failed
         stats.errors += len(batch)
+        # ⛔ SAY WHAT FAILED, not just that something did. The error is recorded against each
+        # QID in the index, but the index is derived and a CI runner throws it away with the
+        # workspace, so there it was the only copy and it went with it: run 52662589525
+        # (2026-12-29) reported "0 stored, 0 missing, 1 errored in 1 requests" and nothing
+        # anywhere said why. One line to stderr is the difference between a diagnosable
+        # weekly job and a guess about User-Agents.
+        print(f"  batch of {len(batch)} failed: {type(error).__name__}: {error}",
+              file=sys.stderr, flush=True)
         for qid in batch:
             index.record(qid, "error", error=f"{type(error).__name__}: {error}")
         index.commit()
