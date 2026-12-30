@@ -56,6 +56,9 @@ permissions:
   issues: write     # pipeline.yml opens an issue when a step it tolerates fails
   pages: write      # the site job deploys
   id-token: write   # ...and Pages deployment is OIDC-authenticated
+  actions: read     # pipeline.yml's `site` job passes this down to pages.yml, which downloads
+                    # tree.yml's artifact; a caller must grant whatever the chain below it asks
+                    # for, or GitHub refuses the run before any job starts.
 
 # Never two of these at once: they both push to `main` and both take over an hour.
 concurrency:

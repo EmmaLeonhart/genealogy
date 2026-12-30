@@ -1094,6 +1094,14 @@ jobs:
       contents: read
       pages: write
       id-token: write
+      # **`actions: read` is here because the CALLER must grant whatever the called workflow asks
+      # for.** `pages.yml` added `actions: read` to its own top-level permissions in 4649ad54df3
+      # (2026-12-29 21:19 BCDT) so it could download the synoptic tree that `tree.yml` builds. A
+      # reusable workflow may not request more than its caller grants, and GitHub rejects that as a
+      # workflow file issue BEFORE any job starts -- so every pipeline run from 21:20 BCDT that day
+      # ended in `startup_failure`, 26 of them, with no job log to say why. Keep this list a
+      # superset of `pages.yml`'s top-level `permissions:` block.
+      actions: read
     uses: ./.github/workflows/pages.yml
     # `needs:` orders the jobs; it does NOT move github.sha, which stays the commit that
     # triggered the run. Passing the pushed sha explicitly is what makes the published page
