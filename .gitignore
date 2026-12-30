@@ -667,3 +667,10 @@ gedcom/familysearch/MBW7-P7H.log
 # Session transcripts: local only, never pushed (public repo; Emma, 2026-10-06)
 sessions/
 out/familysearch-exports-cache.pickle
+
+# The artifact staging directory for the synoptic-tree download (2026-12-30). The step that
+# writes it uploads it with actions/upload-artifact, so nothing here needs committing - and the
+# tree rebuild commits whatever it finds, which put a 2.8 MB tree and two rosters into the history
+# on run 52710252975 before this line existed. The whole point of publishing as an artifact was
+# that the 94 GB history does not grow.
+out/download/
