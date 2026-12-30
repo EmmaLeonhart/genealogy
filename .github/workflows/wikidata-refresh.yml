@@ -1,0 +1,100 @@
+# **Refresh the Wikidata item store, every Tuesday at 15:00 BCDT.**
+#
+# Emma, 2026-12-21: run the refresh once by hand, "then put it in genealogy.order.life's CI/CD
+# for every Tuesday at 15:00" -- her least active hours. **15:00 BCDT is 22:00 UTC**: British
+# Columbia stays on UTC-7 all year, so this is `0 22 * * 2` and NOT the 23:00 a "Pacific"
+# reading would give. Never write this schedule as Pacific.
+#
+# **The clone must be shallow, and that is measured, not assumed.** `genealogy/.git` is 94 GB
+# locally -- `git count-objects -vH` on 2026-12-29 gave 2,831,808 objects in 841 packs,
+# `size-pack` 83.23 GiB, 47,716 prune-packable, plus 9.15 GiB of garbage. The full history does
+# not fit on an ubuntu-latest runner, so `fetch-depth: 1` is the only form this workflow can
+# take. The working tree's own share is the 4.4 GB item store, which does fit.
+#
+# **The index is derived and is rebuilt here.** `src/genimerge/wikidownload.py`: "Shards are the
+# truth; the index is derived ... A binary index committed alongside would be a second copy of
+# the truth that can disagree with it." So the QID-to-status index and the cursor live in `out/`,
+# are gitignored, and have to be rebuilt from the 2,464 shards before anything can be fetched.
+# **How long that rebuild takes over 2.46 million items has not been measured**; the timeout
+# below is deliberately generous and the step prints its own timing so the first run answers it.
+# `--rebuild-index` re-derives and then carries on with the fetch in the same invocation, so it
+# is one step: running a bare `--rebuild-index` first and the fetch after would fetch twice.
+#
+# **What it fetches is the incremental queue, not the world.** The command requests QIDs the
+# store does not already hold and re-fetches nothing. A full re-fetch of all 2,464,438 known
+# QIDs is projected at 49,289 requests, 21.8 hours and 26.1 GB, and is NOT what this runs --
+# `CLAUDE.md` § *Not yet - the Wikidata update* is about that larger job.
+#
+#     gh workflow run wikidata-refresh.yml
+#     gh run watch $(gh run list --workflow=wikidata-refresh.yml --limit 1 --json databaseId -q '.[0].databaseId')
+name: Refresh the Wikidata item store
+
+on:
+  schedule:
+    # 22:00 UTC = 15:00 BCDT (UTC-7 all year). Tuesday.
+    - cron: "0 22 * * 2"
+  workflow_dispatch:
+    inputs:
+      limit:
+        description: "Cap how many NEW items the run attempts. Empty means no cap."
+        required: false
+        type: string
+
+concurrency:
+  group: wikidata-refresh
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          # ⛔ Not negotiable: see the header. The history is 83 GiB of packs.
+          fetch-depth: 1
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+
+      - name: Disk and store before
+        run: |
+          df -h . | tail -1
+          echo "shards: $(ls wikidata/items | wc -l)"
+          du -sh wikidata/items
+
+      # `--rebuild-index` re-derives the index from the shards and then carries straight on with
+      # the fetch, so this is ONE step. Splitting it in two would run the fetch twice.
+      - name: Rebuild the derived index, then fetch what the store does not hold
+        run: |
+          start=$(date +%s)
+          if [ -n "${{ inputs.limit }}" ]; then
+            PYTHONPATH=src python -m genimerge wikidata-download --rebuild-index --limit "${{ inputs.limit }}"
+          else
+            PYTHONPATH=src python -m genimerge wikidata-download --rebuild-index
+          fi
+          echo "rebuild and fetch took $(( $(date +%s) - start ))s"
+
+      - name: Commit the new shards
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add wikidata/items
+          if git diff --cached --quiet; then
+            echo "no new or changed shards; nothing to commit"
+            exit 0
+          fi
+          git commit \
+            -m "Wikidata store: the weekly refresh" \
+            -m "Ran by .github/workflows/wikidata-refresh.yml, the Tuesday 15:00 BCDT refresh. Fetches QIDs the store does not already hold and re-fetches nothing."
+          git push
+
+      - name: Store after
+        if: always()
+        run: |
+          df -h . | tail -1
+          du -sh wikidata/items
