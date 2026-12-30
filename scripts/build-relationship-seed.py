@@ -58,7 +58,13 @@ def ask(query: str, timeout: int = 240) -> dict:
     url = f"{ENDPOINT}?format=json&query={urllib.parse.quote(query)}"
     req = urllib.request.Request(url, headers={"User-Agent": UA})
     with urllib.request.urlopen(req, timeout=timeout) as resp:
-        return json.load(resp)
+        body = resp.read().decode("utf-8", errors="replace")
+    # `strict=False` because the service really does serve a raw control character sometimes.
+    # The 22:45 run died on `JSONDecodeError: Invalid control character at: line 28153 column 137`
+    # - an HTTP 200 whose body Python's strict parser refuses. Tolerating it costs nothing here:
+    # the only field read is ?s, a QID IRI, which cannot legitimately contain one, so a stray
+    # character can corrupt no value this script keeps.
+    return json.loads(body, strict=False)
 
 
 def count(props: list[str]) -> int:
