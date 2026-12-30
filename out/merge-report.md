@@ -20,7 +20,7 @@ Sources in merge order (later sources win value conflicts):
 | record | count |
 | --- | ---: |
 | FAM | 31568 |
-| INDI | 42369 |
+| INDI | 42348 |
 | SUBM | 119 |
 
 ## What each source contributed
@@ -34,9 +34,9 @@ Sources in merge order (later sources win value conflicts):
 | `rootsmagic-PJ9Y-N11-fathers-side-more-2026-11-28.ged` | 8172 | 52 | 0 | 16813 | 25743 |
 | `rootsmagic-PJ9Y-N11-maternal-side-2026-11-28.ged` | 4449 | 8 | 0 | 9167 | 13848 |
 | `rootsmagic-PJ9Y-N11-paternal-side-2026-11-28.ged` | 100 | 0 | 0 | 257 | 355 |
-| `identifications-now.ged` | 0 | 477 | 0 | 25 | 0 |
+| `identifications-now.ged` | 0 | 473 | 0 | 29 | 0 |
 | `identifications-jan1.ged` | 0 | 445 | 0 | 0 | 0 |
-| `identifications-passive.ged` | 0 | 1634 | 0 | 52 | 0 |
+| `identifications-passive.ged` | 0 | 1617 | 0 | 69 | 0 |
 
 ## Pointers to records we do not have
 

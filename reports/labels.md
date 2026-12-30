@@ -53,8 +53,8 @@ them.
 
 ## Against Wikidata, where both exist
 
-337 people have both a derived Latin label and a Wikidata English
-label. **47 match exactly (13.9%).**
+568 people have both a derived Latin label and a Wikidata English
+label. **197 match exactly (34.7%).**
 
 `reports/display-names.md` has the breakdown of the rest: the failures
 concentrate in royalty, where Geni holds the native birth name and Wikidata the
