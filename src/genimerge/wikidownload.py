@@ -284,6 +284,21 @@ class StateIndex:
     by re-reading them. It also carries what the shards cannot — attempt counts
     and the last error for a QID that failed — which is why a run that hits a bad
     patch does not retry it forever.
+
+    ⛔ **DO NOT OPEN THIS FILE WHILE A RUN IS GOING, NOT EVEN READ-ONLY. IT KILLS THE RUN.**
+    A `mode=ro` connection still takes SQLite read locks, and this database is in rollback-journal
+    mode, where a reader blocks a writer outright. On 2026-12-30 at 03:49 a session ran three
+    read-only queries over `items` to answer a question about 1,104 QIDs, and the relationship-seeded
+    fetch died mid-`commit()` with `sqlite3.OperationalError: database is locked` at 447,986 of
+    530,684 — 82,698 items short, after three hours of running. The queries were harmless in
+    themselves and took seconds; that is exactly why the trap is worth a warning here. Nothing in
+    the error names the reader, so the next session will blame the writer.
+
+    **How to answer a question about the store while a run is going, instead:** read the run's own
+    log for progress, and count or stat the shard files under ``wikidata/items`` for what has
+    landed. The shards are the truth and this index is derived, so anything the index can say about
+    which QIDs are held can be had from them — slower, and without stopping anybody's work. If a
+    question really does need this index, wait for the run to finish.
     """
 
     path: Path
