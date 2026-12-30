@@ -1,14 +1,14 @@
 # Elizabeth ancestors
 
-Reading of 2026-12-30 16:05 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
+Reading of 2026-12-30 16:23 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
 
-- People: 12,067 (905 new, 0 gone since the previous version)
-- Families: 5,619
-- Direct ancestors: 3,656, 13 generations up
+- People: 13,012 (945 new, 0 gone since the previous version)
+- Families: 6,049
+- Direct ancestors: 3,898, 14 generations up
 - Descendants: 0, 0 generations down
-- Everyone else: 8,410
-- With no parent or child in the file: 2,614
-- Without a birth year: 1,371
+- Everyone else: 9,113
+- With no parent or child in the file: 2,842
+- Without a birth year: 1,456
 
 ## Ancestors by generation
 
@@ -25,17 +25,18 @@ Reading of 2026-12-30 16:05 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 8 | 171 | 17 |
 | 9 | 286 | 40 |
 | 10 | 435 | 59 |
-| 11 | 647 | 105 |
-| 12 | 897 | 316 |
-| 13 | 998 | 992 |
+| 11 | 647 | 103 |
+| 12 | 899 | 224 |
+| 13 | 1,144 | 1,084 |
+| 14 | 94 | 94 |
 
 ## Births by century
 
 | years | people |
 | --- | ---: |
-| 1400s | 307 |
-| 1500s | 4,510 |
-| 1600s | 4,568 |
+| 1400s | 413 |
+| 1500s | 5,171 |
+| 1600s | 4,661 |
 | 1700s | 1,082 |
 | 1800s | 217 |
 | 1900s | 12 |
@@ -44,43 +45,43 @@ Reading of 2026-12-30 16:05 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 
 | last part of the place | people |
 | --- | ---: |
-| England | 3,216 |
-| United Kingdom | 936 |
-| Germany | 818 |
-| Ireland | 715 |
-| Heiliges Römisches Reich | 581 |
+| England | 3,484 |
+| United Kingdom | 986 |
+| Germany | 930 |
+| Ireland | 782 |
+| Heiliges Römisches Reich | 611 |
 | Hungary | 461 |
 | Scotland | 447 |
-| Deutschland | 295 |
-| Prussia | 250 |
-| Netherlands | 194 |
-| France | 154 |
-| Eng. | 114 |
+| Deutschland | 318 |
+| Prussia | 306 |
+| Netherlands | 196 |
+| France | 185 |
+| Eng. | 136 |
 
 ## Birthplaces of the new people, top 8
 
 | last part of the place | people |
 | --- | ---: |
-| England | 293 |
-| Germany | 98 |
-| Netherlands | 52 |
-| United Kingdom | 44 |
-| Deutschland | 41 |
-| France | 33 |
-| Heiliges Römisches Reich | 29 |
-| Scotland | 23 |
+| England | 268 |
+| Germany | 112 |
+| Ireland | 67 |
+| Prussia | 56 |
+| United Kingdom | 50 |
+| France | 31 |
+| Heiliges Römisches Reich | 30 |
+| Deutschland | 23 |
 
 ## A sample of the new people
 
-- William Jefferay, born 1525, ancestor 13 generations up
-- Henry Grey, Duke of Suffolk, born 1517, ancestor 13 generations up
-- Frances Brandon Grey, Dushess of Suffolk, born 1517, ancestor 13 generations up
-- Joyce Ashfield, born 1543, ancestor 13 generations up
-- John Spencer Baron, born 1538, ancestor 13 generations up
-- Robert Atkinson, born 1535, ancestor 13 generations up
-- Thomas Wentworth III, Esq. of Scrooby, born 1522, ancestor 13 generations up
-- Grace Gascoigne, born 1532, ancestor 13 generations up
-- Anne Stanhope, born 1510, ancestor 13 generations up
-- Edward Seymour, born 1500, ancestor 13 generations up
-- Joan Jane Vernon, born 1523, ancestor 13 generations up
-- Henry Savile High Sheriff of Yorkshire, born 1518, ancestor 13 generations up
+- Bean Risdeárd de Búrca, born 1501, ancestor 14 generations up
+- Risdeárd de Búrca, born 1501, ancestor 14 generations up
+- John Deyman, born 1515, ancestor 14 generations up
+- Joan Butler, born 1513, ancestor 14 generations up
+- Tadgh Aibhle O'Carroll, born 1500, ancestor 14 generations up
+- Brian MacCathaoir O'Connor Faly, King of Ui Failghe, born 1500, ancestor 14 generations up
+- Mary Fitzgerald, born 1513, ancestor 14 generations up
+- Maryon or Margaret Colles, born 1460, ancestor 14 generations up
+- Hugh Warham, born 1456, ancestor 14 generations up
+- Ralph St. Leger, born 1472, ancestor 14 generations up
+- Elizabeth Haute, born 1469, ancestor 14 generations up
+- Lady Grania Grace O' Carroll O' Cearbhaill, born 1470, ancestor 14 generations up
