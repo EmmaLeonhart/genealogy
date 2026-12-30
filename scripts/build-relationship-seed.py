@@ -86,6 +86,8 @@ def main() -> int:
     ap.add_argument("--limit", type=int, default=25_000, help="page size (default: 25000)")
     ap.add_argument("--delay", type=float, default=1.5, help="seconds between requests")
     ap.add_argument("--out", default=str(ROOT / "out" / "wikidata" / "relationship-seed.tsv"))
+    ap.add_argument("--resume-from", type=int, default=0,
+                    help="offset to start at; the .partial file says which, after a failure")
     args = ap.parse_args()
 
     props = [p.strip() for p in args.props.split(",") if p.strip()]
@@ -95,41 +97,72 @@ def main() -> int:
     total = count(props)
     print(f"{total:,} items carry {' or '.join(props)}", file=sys.stderr, flush=True)
 
-    seen: set[str] = set()
-    ordered: list[str] = []
-    offset = 0
-    while offset < total:
-        for attempt in (1, 2):
-            try:
-                qids = page(props, args.limit, offset)
-                break
-            except Exception as exc:  # noqa: BLE001 - the error is reported, not swallowed
-                if attempt == 2:
-                    sys.exit(f"page at offset {offset:,} failed twice: "
-                             f"{type(exc).__name__} {exc}. Stopping rather than writing a seed "
-                             f"file with a silent gap in it.")
-                print(f"  offset {offset:,} failed ({type(exc).__name__}), retrying once",
-                      file=sys.stderr, flush=True)
-                time.sleep(15)
-        if not qids:
-            print(f"  offset {offset:,} returned nothing; stopping", file=sys.stderr, flush=True)
-            break
-        for qid in qids:
-            if qid not in seen:
-                seen.add(qid)
-                ordered.append(qid)
-        offset += args.limit
-        print(f"  {len(seen):,} distinct of {total:,} (offset {offset:,})",
-              file=sys.stderr, flush=True)
-        time.sleep(args.delay)
-
     out = pathlib.Path(args.out)
     out.parent.mkdir(parents=True, exist_ok=True)
+    partial = out.with_suffix(out.suffix + ".partial")
     tag = "+".join(props)
-    with out.open("w", encoding="utf-8", newline="\n") as fh:
-        for qid in ordered:
-            fh.write(f"wd:{qid}\t{tag}\n")
-    print(f"wrote {out} with {len(ordered):,} QIDs")
+
+    # **Written as it goes, not at the end.** The 22:19 run died at offset 1,525,000 on an
+    # HTTP 500 - 72% of the way through 2,109,368 items - and wrote nothing at all, because the
+    # whole file was buffered in memory until the last line. The guard against a silently gapped
+    # file is right; throwing away an hour of correct pages to honour it is not. So pages land in
+    # `.partial` immediately, a failure leaves them there with the offset to resume from, and only
+    # a completed run promotes `.partial` to the real name. A gapped file still cannot appear
+    # under the real name, which is the property that mattered.
+    seen: set[str] = set()
+    if args.resume_from and partial.exists():
+        with partial.open("r", encoding="utf-8") as fh:
+            for line in fh:
+                q = line.split("\t", 1)[0].removeprefix("wd:").strip()
+                if q:
+                    seen.add(q)
+        print(f"resuming at offset {args.resume_from:,} with {len(seen):,} QIDs already written",
+              file=sys.stderr, flush=True)
+
+    offset = args.resume_from
+    mode = "a" if (args.resume_from and partial.exists()) else "w"
+    failed_at: int | None = None
+    with partial.open(mode, encoding="utf-8", newline="\n") as fh:
+        while offset < total:
+            qids = None
+            for attempt in (1, 2):
+                try:
+                    qids = page(props, args.limit, offset)
+                    break
+                except Exception as exc:  # noqa: BLE001 - the error is reported, not swallowed
+                    if attempt == 2:
+                        print(f"page at offset {offset:,} failed twice: "
+                              f"{type(exc).__name__} {exc}", file=sys.stderr, flush=True)
+                        failed_at = offset
+                        break
+                    print(f"  offset {offset:,} failed ({type(exc).__name__}), retrying once",
+                          file=sys.stderr, flush=True)
+                    time.sleep(15)
+            if failed_at is not None:
+                break
+            if not qids:
+                print(f"  offset {offset:,} returned nothing; stopping",
+                      file=sys.stderr, flush=True)
+                break
+            for qid in qids:
+                if qid not in seen:
+                    seen.add(qid)
+                    fh.write(f"wd:{qid}\t{tag}\n")
+            fh.flush()
+            offset += args.limit
+            print(f"  {len(seen):,} distinct of {total:,} (offset {offset:,})",
+                  file=sys.stderr, flush=True)
+            time.sleep(args.delay)
+
+    if failed_at is not None:
+        sys.exit(
+            f"stopped at offset {failed_at:,}. {len(seen):,} QIDs are in {partial}, which is NOT "
+            f"promoted to {out.name} because it has a hole in it from here on. Resume with "
+            f"--resume-from {failed_at}, and the already-written QIDs are kept."
+        )
+
+    partial.replace(out)
+    print(f"wrote {out} with {len(seen):,} QIDs")
     if len(seen) < total:
         print(f"NOTE: {total - len(seen):,} fewer than the count query said. Paging a changing "
               f"service does not give a stable snapshot; re-run to pick up the remainder.",

@@ -85,6 +85,14 @@ jobs:
       # Failing on `errored > 0` would therefore have failed a refresh that did its whole job.
       # So the condition is: errors AND nothing stored. That is the hollow run, and nothing else.
       - name: Rebuild the derived index, then fetch what the store does not hold
+        env:
+          # ⛔ Without this every request dies before it is sent. `genimerge.wikidata` refuses to
+          # fetch with an empty User-Agent, because that is what Wikimedia answers with 403:
+          # "BOT_CONTACT is not set, so the User-Agent would be empty". Run 52685183284 failed on
+          # exactly that, and it took adding a print to the downloader's error branch to find out
+          # - the error had been recorded only into the derived index, which the runner deletes.
+          # Same value as ci.yml and pipeline.yml; this workflow simply left it out.
+          BOT_CONTACT: emma@order.life
         run: |
           start=$(date +%s)
           if [ -n "${{ inputs.limit }}" ]; then
