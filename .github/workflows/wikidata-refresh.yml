@@ -15,8 +15,11 @@
 # truth; the index is derived ... A binary index committed alongside would be a second copy of
 # the truth that can disagree with it." So the QID-to-status index and the cursor live in `out/`,
 # are gitignored, and have to be rebuilt from the 2,464 shards before anything can be fetched.
-# **How long that rebuild takes over 2.46 million items has not been measured**; the timeout
-# below is deliberately generous and the step prints its own timing so the first run answers it.
+# **Measured on run 52662589525, 2026-12-29.** The shallow checkout of 2,465 shards took about 8
+# minutes; `--rebuild-index` plus the fetch took 519s, of which the fetch was 2s, so the index
+# rebuild over 2.46 million items is about **8 and a half minutes**. Disk was never the
+# constraint it was feared to be: the runner had 145 GB with 63 GB free against a 4.4 GB store.
+# So a weekly run costs roughly 20 minutes, and the 240-minute timeout is slack, not an estimate.
 # `--rebuild-index` re-derives and then carries on with the fetch in the same invocation, so it
 # is one step: running a bare `--rebuild-index` first and the fetch after would fetch twice.
 #
@@ -69,15 +72,26 @@ jobs:
 
       # `--rebuild-index` re-derives the index from the shards and then carries straight on with
       # the fetch, so this is ONE step. Splitting it in two would run the fetch twice.
+      # ⛔ The downloader exits 0 even when every request it made failed, so the step has to read
+      # its summary line and fail on it. Measured on run 52662589525 (2026-12-29): the fetch
+      # reported "0 stored, 0 missing, 1 errored in 1 requests over 2s" and the job went GREEN.
+      # A weekly job that reports success having fetched nothing is worse than one that fails.
       - name: Rebuild the derived index, then fetch what the store does not hold
         run: |
           start=$(date +%s)
           if [ -n "${{ inputs.limit }}" ]; then
-            PYTHONPATH=src python -m genimerge wikidata-download --rebuild-index --limit "${{ inputs.limit }}"
+            PYTHONPATH=src python -m genimerge wikidata-download --rebuild-index --limit "${{ inputs.limit }}" 2>&1 | tee run.log
           else
-            PYTHONPATH=src python -m genimerge wikidata-download --rebuild-index
+            PYTHONPATH=src python -m genimerge wikidata-download --rebuild-index 2>&1 | tee run.log
           fi
           echo "rebuild and fetch took $(( $(date +%s) - start ))s"
+          errored=$(grep -oE '[0-9,]+ errored in' run.log | tail -1 | tr -d ', ' | sed 's/erroredin//')
+          errored=${errored:-0}
+          echo "errored requests: $errored"
+          if [ "$errored" -gt 0 ]; then
+            echo "::error::$errored request(s) failed. The store was not refreshed." >&2
+            exit 1
+          fi
 
       - name: Commit the new shards
         run: |
