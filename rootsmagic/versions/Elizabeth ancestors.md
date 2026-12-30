@@ -1,14 +1,14 @@
 # Elizabeth ancestors
 
-Reading of 2026-12-30 13:30 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
+Reading of 2026-12-30 13:46 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
 
-- People: 1,298 (1,215 new, 0 gone since the previous version)
-- Families: 605
-- Direct ancestors: 435, 9 generations up
+- People: 2,503 (1,205 new, 0 gone since the previous version)
+- Families: 1,160
+- Direct ancestors: 861, 10 generations up
 - Descendants: 0, 0 generations down
-- Everyone else: 862
-- With no parent or child in the file: 272
-- Without a birth year: 117
+- Everyone else: 1,641
+- With no parent or child in the file: 521
+- Without a birth year: 280
 
 ## Ancestors by generation
 
@@ -21,61 +21,62 @@ Reading of 2026-12-30 13:30 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 4 | 16 | 0 |
 | 5 | 32 | 0 |
 | 6 | 58 | 3 |
-| 7 | 102 | 23 |
-| 8 | 153 | 122 |
-| 9 | 60 | 60 |
+| 7 | 102 | 10 |
+| 8 | 171 | 31 |
+| 9 | 258 | 147 |
+| 10 | 210 | 210 |
 
 ## Births by century
 
 | years | people |
 | --- | ---: |
-| 1500s | 1 |
-| 1600s | 271 |
-| 1700s | 687 |
-| 1800s | 210 |
+| 1500s | 66 |
+| 1600s | 1,019 |
+| 1700s | 910 |
+| 1800s | 216 |
 | 1900s | 12 |
 
 ## Birthplaces, as written, top 12
 
 | last part of the place | people |
 | --- | ---: |
-| England | 260 |
-| United Kingdom | 235 |
-| Ireland | 102 |
-| Heiliges Römisches Reich | 95 |
-| Germany | 83 |
-| Hungary | 47 |
-| Deutschland | 27 |
-| Scotland | 20 |
-| Netherlands | 10 |
-| British Colonial America | 10 |
-| Prussia | 9 |
-| Danmark | 9 |
+| England | 516 |
+| United Kingdom | 309 |
+| Ireland | 216 |
+| Heiliges Römisches Reich | 179 |
+| Hungary | 139 |
+| Germany | 135 |
+| Deutschland | 57 |
+| Scotland | 46 |
+| Prussia | 35 |
+| British Colonial America | 23 |
+| Netherlands | 19 |
+| Holy Roman Empire | 15 |
 
 ## Birthplaces of the new people, top 8
 
 | last part of the place | people |
 | --- | ---: |
-| England | 253 |
-| United Kingdom | 174 |
-| Ireland | 101 |
-| Heiliges Römisches Reich | 95 |
-| Germany | 83 |
-| Hungary | 46 |
-| Deutschland | 27 |
-| Scotland | 18 |
+| England | 256 |
+| Ireland | 114 |
+| Hungary | 92 |
+| Heiliges Römisches Reich | 84 |
+| United Kingdom | 74 |
+| Germany | 52 |
+| Deutschland | 30 |
+| Scotland | 26 |
 
 ## A sample of the new people
 
-- Mariabella Avery, born 1630, ancestor 9 generations up
-- Thomas Tucker, born 1631, ancestor 9 generations up
-- Francis Babe, born 1630, ancestor 9 generations up
-- Francis Babe, born 1630, ancestor 9 generations up
-- Ulysses Burgh, born 1632, ancestor 9 generations up
-- Mary Kingsmill, born 1634, ancestor 9 generations up
-- Christopher Martin, born unknown, ancestor 9 generations up
-- Eleanor Lowther, born unknown, ancestor 9 generations up
-- Mary Dowdall, born 1634, ancestor 9 generations up
-- William Smyth, born 1628, ancestor 9 generations up
-- Eleanor Wandesford, born 1656, ancestor 9 generations up
-- Amyas Bushe, born 1658, ancestor 9 generations up
+- John Avery, born 1604, ancestor 10 generations up
+- John Avery, born 1604, ancestor 10 generations up
+- Wyllmott Cleverdon, born 1601, ancestor 10 generations up
+- Richard Burgh, born 1612, ancestor 10 generations up
+- John Tucker, born 1603, ancestor 10 generations up
+- Elizabeth Butler, born 1595, ancestor 10 generations up
+- Dorothy Jane St Leger, born 1598, ancestor 10 generations up
+- William Kingsmill M.P., born 1596, ancestor 10 generations up
+- John Dowdall, born 1608, ancestor 10 generations up
+- Anne Cusack, born 1602, ancestor 10 generations up
+- Christofer Wandesford, born 1617, ancestor 10 generations up
+- Mary Grey, born 1627, ancestor 10 generations up
