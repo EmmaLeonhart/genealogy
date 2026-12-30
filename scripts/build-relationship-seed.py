@@ -14,8 +14,15 @@ identifiers: `out/wikidata/p2600-all.tsv` (Geni), `p2889-all.tsv` (FamilySearch)
 `p497-all.tsv` (CBDB). **Nothing on disk covers "has a family-relationship property"**, which is
 the other half of her sentence, so this builds it and the downloader consumes it with `--seeds`.
 
-**Why it pages rather than asking once.** 1,352,445 items carry `P22` or `P25` (measured
-2026-12-29). WDQS will not return that in one response, but it pages: measured the same day,
+**All four properties, not just the parents, and that was measured rather than assumed.** Counted
+2026-12-29: `P22|P25` alone is 1,352,469 items, while `P22|P25|P40|P26` is **2,109,368** - so child
+and spouse links add **756,899 people who have no parent link at all**. The guess that P40 would be
+redundant, because Wikidata usually states both directions, is wrong by three quarters of a million
+people. Her sentence says "every item that has a family-relationship property", and P40 and P26 are
+family-relationship properties, so they are in.
+
+**Why it pages rather than asking once.** 2,109,368 items match the default set (1,352,469 for the
+parents alone, measured 2026-12-29). WDQS will not return that in one response, but it pages: measured the same day,
 `LIMIT 50000 OFFSET 0` came back in 1.6s and `OFFSET 600000` in 19.6s. Deep offsets get slower,
 so the page is kept at 25,000 rather than 50,000 to stay clear of the service's timeout, and a
 page that fails is retried once after a pause before the run stops -- stopping is correct, since
@@ -74,8 +81,8 @@ def page(props: list[str], limit: int, offset: int) -> list[str]:
 
 def main() -> int:
     ap = argparse.ArgumentParser()
-    ap.add_argument("--props", default="P22,P25",
-                    help="comma-separated relationship properties (default: P22,P25)")
+    ap.add_argument("--props", default="P22,P25,P40,P26",
+                    help="comma-separated relationship properties (default: P22,P25,P40,P26)")
     ap.add_argument("--limit", type=int, default=25_000, help="page size (default: 25000)")
     ap.add_argument("--delay", type=float, default=1.5, help="seconds between requests")
     ap.add_argument("--out", default=str(ROOT / "out" / "wikidata" / "relationship-seed.tsv"))
