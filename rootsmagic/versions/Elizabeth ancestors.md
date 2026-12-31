@@ -1,14 +1,14 @@
 # Elizabeth ancestors
 
-Reading of 2026-12-30 23:17 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
+Reading of 2026-12-30 23:32 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
 
-- People: 36,394 (928 new, 0 gone since the previous version)
-- Families: 17,543
-- Direct ancestors: 11,331, 16 generations up
+- People: 37,069 (675 new, 0 gone since the previous version)
+- Families: 17,871
+- Direct ancestors: 11,559, 17 generations up
 - Descendants: 0, 0 generations down
-- Everyone else: 25,062
-- With no parent or child in the file: 8,850
-- Without a birth year: 3,253
+- Everyone else: 25,509
+- With no parent or child in the file: 9,015
+- Without a birth year: 3,317
 
 ## Ancestors by generation
 
@@ -28,9 +28,10 @@ Reading of 2026-12-30 23:17 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 11 | 647 | 82 |
 | 12 | 939 | 149 |
 | 13 | 1,343 | 215 |
-| 14 | 1,989 | 465 |
-| 15 | 2,559 | 925 |
-| 16 | 2,740 | 2,692 |
+| 14 | 1,989 | 464 |
+| 15 | 2,561 | 828 |
+| 16 | 2,898 | 2,804 |
+| 17 | 68 | 68 |
 
 ## Births by century
 
@@ -38,55 +39,56 @@ Reading of 2026-12-30 23:17 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | --- | ---: |
 | 1100s | 1 |
 | 1200s | 4 |
-| 1300s | 1,026 |
-| 1400s | 9,918 |
-| 1500s | 15,758 |
-| 1600s | 5,112 |
+| 1300s | 1,132 |
+| 1400s | 10,235 |
+| 1500s | 15,944 |
+| 1600s | 5,113 |
 | 1700s | 1,085 |
 | 1800s | 225 |
 | 1900s | 12 |
+| 2000s | 1 |
 
 ## Birthplaces, as written, top 12
 
 | last part of the place | people |
 | --- | ---: |
-| England | 13,081 |
-| United Kingdom | 2,746 |
-| Scotland | 2,408 |
-| Germany | 1,928 |
-| Ireland | 1,488 |
+| England | 13,346 |
+| United Kingdom | 2,801 |
+| Scotland | 2,419 |
+| Germany | 1,997 |
+| Ireland | 1,548 |
+| France | 843 |
 | Hungary | 842 |
-| France | 824 |
-| Heiliges Römisches Reich | 724 |
-| Prussia | 704 |
-| Deutschland | 617 |
-| Wales | 514 |
-| Netherlands | 481 |
+| Heiliges Römisches Reich | 727 |
+| Prussia | 719 |
+| Deutschland | 627 |
+| Wales | 523 |
+| Netherlands | 487 |
 
 ## Birthplaces of the new people, top 8
 
 | last part of the place | people |
 | --- | ---: |
-| France | 119 |
-| Germany | 86 |
-| Netherlands | 81 |
-| Czechoslovakia | 67 |
-| Deutschland | 35 |
-| Belgium | 29 |
-| Nederland | 24 |
-| Prussia | 17 |
+| England | 265 |
+| Germany | 69 |
+| Ireland | 60 |
+| United Kingdom | 55 |
+| France | 19 |
+| Prussia | 15 |
+| Scotland | 11 |
+| Bavaria | 10 |
 
 ## A sample of the new people
 
-- Robert Whitney I Sheriff of Herefordshire, born 1426, ancestor 16 generations up
-- Louis de Beauvau, born 1409, ancestor 16 generations up
-- Marguerite de Chambley, born 1410, ancestor 16 generations up
-- Jeanne de Vienne, born 1420, ancestor 16 generations up
-- Jean II de Longwy, born 1400, ancestor 16 generations up
-- Foucaud de Polignac Seigneur des Fontaines, born 1412, ancestor 16 generations up
-- Gabrielle de La Tour d'Auvergne, born 1422, ancestor 16 generations up
-- Jeanne-Agnès de Chabannais, born 1420, ancestor 16 generations up
-- Louis de Bourbon Comte d'Montpensier, born 1405, ancestor 16 generations up
-- Jeanne de Laval de Montfort, born 1407, ancestor 16 generations up
-- Louis de Bourbon-Vendôme I, born 1376, ancestor 16 generations up
-- Federico I Gonzaga machese di Mantova, born 1441, ancestor 16 generations up
+- John Bourke, born 1400, ancestor 17 generations up
+- Iníon Ní Bhriain, born 1410, ancestor 17 generations up
+- de Robert Warham, born 1360, ancestor 17 generations up
+- Robert Warham, born 1360, ancestor 17 generations up
+- Richard Cely, born 1364, ancestor 17 generations up
+- Anne Rawson, born 1368, ancestor 17 generations up
+- John La'Zouche, born 1403, ancestor 17 generations up
+- Elizabeth Grey, born 1409, ancestor 17 generations up
+- Edward Tyrrell of Downham, born 1400, ancestor 17 generations up
+- Anne Pashley, born 1399, ancestor 17 generations up
+- Flann Florence II Mac Giolla Padraic FitzPatrick 15th PGGF, born 1375, ancestor 17 generations up
+- Margery Donnet, born 1408, ancestor 17 generations up
