@@ -1,14 +1,14 @@
 # Elizabeth ancestors
 
-Reading of 2026-12-31 04:32 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
+Reading of 2026-12-31 04:47 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
 
-- People: 51,850 (938 new, 0 gone since the previous version)
-- Families: 25,083
-- Direct ancestors: 16,903, 18 generations up
+- People: 52,185 (335 new, 0 gone since the previous version)
+- Families: 25,231
+- Direct ancestors: 17,041, 18 generations up
 - Descendants: 0, 0 generations down
-- Everyone else: 34,946
-- With no parent or child in the file: 12,782
-- Without a birth year: 4,598
+- Everyone else: 35,143
+- With no parent or child in the file: 12,828
+- Without a birth year: 4,621
 
 ## Ancestors by generation
 
@@ -29,20 +29,20 @@ Reading of 2026-12-31 04:32 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 12 | 939 | 149 |
 | 13 | 1,343 | 215 |
 | 14 | 1,989 | 398 |
-| 15 | 2,686 | 522 |
-| 16 | 3,639 | 1,078 |
-| 17 | 4,084 | 3,676 |
-| 18 | 462 | 454 |
+| 15 | 2,686 | 520 |
+| 16 | 3,643 | 1,000 |
+| 17 | 4,212 | 3,793 |
+| 18 | 468 | 460 |
 
 ## Births by century
 
 | years | people |
 | --- | ---: |
 | 1100s | 3 |
-| 1200s | 80 |
-| 1300s | 4,554 |
-| 1400s | 18,426 |
-| 1500s | 17,735 |
+| 1200s | 146 |
+| 1300s | 4,725 |
+| 1400s | 18,499 |
+| 1500s | 17,737 |
 | 1600s | 5,125 |
 | 1700s | 1,086 |
 | 1800s | 230 |
@@ -53,43 +53,43 @@ Reading of 2026-12-31 04:32 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 
 | last part of the place | people |
 | --- | ---: |
-| England | 19,621 |
-| United Kingdom | 3,667 |
+| England | 19,633 |
+| United Kingdom | 3,668 |
 | Scotland | 3,326 |
-| Germany | 2,572 |
+| Germany | 2,669 |
 | Ireland | 1,898 |
-| France | 1,503 |
-| Prussia | 979 |
+| France | 1,506 |
+| Prussia | 1,023 |
 | Hungary | 967 |
 | Wales | 870 |
-| Deutschland | 772 |
-| Heiliges Römisches Reich | 756 |
-| Netherlands | 694 |
+| Deutschland | 791 |
+| Heiliges Römisches Reich | 757 |
+| Netherlands | 699 |
 
 ## Birthplaces of the new people, top 8
 
 | last part of the place | people |
 | --- | ---: |
-| England | 472 |
-| Austria | 82 |
-| Österreich | 67 |
-| United Kingdom | 40 |
-| Germany | 32 |
-| Bavaria | 12 |
-| France | 9 |
-| Switzerland | 7 |
+| Germany | 97 |
+| Prussia | 44 |
+| Thuringia | 27 |
+| Deutschland | 19 |
+| England | 12 |
+| Europe | 12 |
+| Bavaria | 8 |
+| Oldenburg | 7 |
 
 ## A sample of the new people
 
-- John Asplion, born 1380, ancestor 18 generations up
-- Katherine Brown, born 1380, ancestor 18 generations up
-- Joan Engaine, born 1358, ancestor 18 generations up
-- Baldwin St George Jr, born 1358, ancestor 18 generations up
-- Peter Docwra, born 1330, ancestor 18 generations up
-- William del Greene, born 1350, ancestor 18 generations up
-- Richard Hudleston, born 1345, ancestor 18 generations up
-- Edward Brocket, born 1330, ancestor 18 generations up
-- John Daneys, born 1344, ancestor 18 generations up
-- Agnes Wroth, born 1360, ancestor 18 generations up
-- Roger Haselden, born 1331, ancestor 18 generations up
-- Alice Bunny, born 1333, ancestor 18 generations up
+- Christopher Curwen I, born 1382, ancestor 18 generations up
+- Robert IV Lowther MP, born 1360, ancestor 18 generations up
+- Margaret Strickland, born 1360, ancestor 18 generations up
+- William Canham, born 1390, ancestor 18 generations up
+- Francis Salmon, born 1385, ancestor 18 generations up
+- Francis Salmon, born 1385, ancestor 18 generations up
+- Jutta von Anhalt-Zerbst, born 1261, ancestor 17 generations up
+- Albrecht IV. von Barby-Mühlingen, born 1255, ancestor 17 generations up
+- Christine Von Gleichen, born 1272, ancestor 17 generations up
+- Heinrich VII. von Schwarzburg-Blankenburg, born 1260, ancestor 17 generations up
+- Heinrich III Von Gleichen-Tonna, born 1231, ancestor 17 generations up
+- Lucia Svantepolksdotter Skarsholm, born 1241, ancestor 17 generations up
