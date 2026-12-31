@@ -1,14 +1,14 @@
 # Elizabeth ancestors
 
-Reading of 2026-12-31 00:32 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
+Reading of 2026-12-31 00:47 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
 
-- People: 39,733 (380 new, 0 gone since the previous version)
-- Families: 19,135
-- Direct ancestors: 12,553, 17 generations up
+- People: 40,255 (522 new, 0 gone since the previous version)
+- Families: 19,405
+- Direct ancestors: 12,724, 17 generations up
 - Descendants: 0, 0 generations down
-- Everyone else: 27,179
-- With no parent or child in the file: 9,691
-- Without a birth year: 3,513
+- Everyone else: 27,530
+- With no parent or child in the file: 9,824
+- Without a birth year: 3,542
 
 ## Ancestors by generation
 
@@ -29,19 +29,19 @@ Reading of 2026-12-31 00:32 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 12 | 939 | 149 |
 | 13 | 1,343 | 215 |
 | 14 | 1,989 | 398 |
-| 15 | 2,684 | 631 |
-| 16 | 3,438 | 3,128 |
-| 17 | 399 | 393 |
+| 15 | 2,684 | 604 |
+| 16 | 3,481 | 3,086 |
+| 17 | 527 | 519 |
 
 ## Births by century
 
 | years | people |
 | --- | ---: |
 | 1100s | 2 |
-| 1200s | 15 |
-| 1300s | 1,614 |
-| 1400s | 11,645 |
-| 1500s | 16,501 |
+| 1200s | 19 |
+| 1300s | 1,738 |
+| 1400s | 11,963 |
+| 1500s | 16,548 |
 | 1600s | 5,118 |
 | 1700s | 1,085 |
 | 1800s | 227 |
@@ -52,43 +52,43 @@ Reading of 2026-12-31 00:32 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 
 | last part of the place | people |
 | --- | ---: |
-| England | 14,290 |
-| United Kingdom | 2,932 |
-| Scotland | 2,424 |
-| Germany | 2,221 |
-| Ireland | 1,593 |
-| France | 997 |
-| Hungary | 845 |
-| Prussia | 840 |
-| Heiliges Römisches Reich | 737 |
-| Deutschland | 677 |
-| Wales | 529 |
-| Netherlands | 524 |
+| England | 14,480 |
+| United Kingdom | 2,985 |
+| Scotland | 2,523 |
+| Germany | 2,251 |
+| Ireland | 1,595 |
+| France | 1,001 |
+| Hungary | 846 |
+| Prussia | 846 |
+| Heiliges Römisches Reich | 738 |
+| Deutschland | 682 |
+| Wales | 532 |
+| Netherlands | 525 |
 
 ## Birthplaces of the new people, top 8
 
 | last part of the place | people |
 | --- | ---: |
-| Germany | 52 |
-| Sweden | 51 |
-| Prussia | 31 |
-| France | 21 |
-| Netherlands | 15 |
-| Europe | 11 |
-| Sverige | 11 |
-| Deutschland | 9 |
+| England | 190 |
+| Scotland | 99 |
+| United Kingdom | 53 |
+| Germany | 30 |
+| Lithuania | 9 |
+| Grand Duchy of Lithuania | 7 |
+| Prussia | 6 |
+| Deutschland | 5 |
 
 ## A sample of the new people
 
-- Sophie von Werle-Goldberg, born 1333, ancestor 16 generations up
-- Albrecht III von Lindow-Ruppin, born 1330, ancestor 16 generations up
-- Konrad Graf Von Wernigerode VI, born 1340, ancestor 16 generations up
-- Heilwig von der Lippe, born 1364, ancestor 16 generations up
-- Gumprecht von Neuenahr-Limburg II, born 1403, ancestor 16 generations up
-- Margarethe von Limburg-Broich, born 1406, ancestor 16 generations up
-- Wilhelm II von Sombreffe, born 1399, ancestor 16 generations up
-- Gertrud von Saffenberch, born 1405, ancestor 16 generations up
-- Friedrich von Meißen III, born 1332, ancestor 16 generations up
-- Katharina von Henneberg, born 1334, ancestor 16 generations up
-- Erich II von Sachsen-Lauenburg, born 1318, ancestor 16 generations up
-- Agnes von Holstein-Plön, born 1328, ancestor 16 generations up
+- Edmund Walsh of Shanganagh, born 1415, ancestor 17 generations up
+- Johanna Butler, born 1400, ancestor 17 generations up
+- Janet Maxwell, Lady Cathcart, born 1403, ancestor 17 generations up
+- Alan Cathcart, born 1394, ancestor 17 generations up
+- Elizabeth Saint Clair, born 1410, ancestor 17 generations up
+- Willem Lord Wallace Van Craigie, born 1408, ancestor 17 generations up
+- George Campbell 6th of Loudon Sheriff of Ayrshire, born 1430, ancestor 17 generations up
+- Christian Lindsay, born 1410, ancestor 17 generations up
+- John Auchinleck, born 1425, ancestor 17 generations up
+- Malcolm Drummond, 11th of Cargill and Stobhall, born 1410, ancestor 17 generations up
+- Marion Murray, born 1411, ancestor 17 generations up
+- Catherine Seton, born 1410, ancestor 17 generations up
