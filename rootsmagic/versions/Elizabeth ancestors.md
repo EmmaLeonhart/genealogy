@@ -1,14 +1,14 @@
 # Elizabeth ancestors
 
-Reading of 2026-12-30 23:47 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
+Reading of 2026-12-31 00:02 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
 
-- People: 37,994 (925 new, 0 gone since the previous version)
-- Families: 18,296
-- Direct ancestors: 11,876, 17 generations up
+- People: 38,333 (339 new, 0 gone since the previous version)
+- Families: 18,464
+- Direct ancestors: 12,038, 17 generations up
 - Descendants: 0, 0 generations down
-- Everyone else: 26,117
-- With no parent or child in the file: 9,262
-- Without a birth year: 3,374
+- Everyone else: 26,294
+- With no parent or child in the file: 9,328
+- Without a birth year: 3,416
 
 ## Ancestors by generation
 
@@ -28,9 +28,9 @@ Reading of 2026-12-30 23:47 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 11 | 647 | 82 |
 | 12 | 939 | 149 |
 | 13 | 1,343 | 215 |
-| 14 | 1,989 | 464 |
-| 15 | 2,562 | 728 |
-| 16 | 3,074 | 2,887 |
+| 14 | 1,989 | 454 |
+| 15 | 2,580 | 671 |
+| 16 | 3,218 | 3,030 |
 | 17 | 208 | 206 |
 
 ## Births by century
@@ -39,9 +39,9 @@ Reading of 2026-12-30 23:47 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | --- | ---: |
 | 1100s | 1 |
 | 1200s | 4 |
-| 1300s | 1,229 |
-| 1400s | 10,816 |
-| 1500s | 16,133 |
+| 1300s | 1,283 |
+| 1400s | 11,011 |
+| 1500s | 16,181 |
 | 1600s | 5,113 |
 | 1700s | 1,085 |
 | 1800s | 226 |
@@ -52,43 +52,43 @@ Reading of 2026-12-30 23:47 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 
 | last part of the place | people |
 | --- | ---: |
-| England | 13,744 |
-| United Kingdom | 2,867 |
+| England | 13,833 |
+| United Kingdom | 2,882 |
 | Scotland | 2,420 |
-| Germany | 2,064 |
+| Germany | 2,078 |
 | Ireland | 1,588 |
-| France | 889 |
-| Hungary | 842 |
-| Prussia | 786 |
-| Heiliges Römisches Reich | 728 |
-| Deutschland | 646 |
+| France | 949 |
+| Hungary | 844 |
+| Prussia | 792 |
+| Heiliges Römisches Reich | 732 |
+| Deutschland | 654 |
 | Wales | 524 |
-| Netherlands | 494 |
+| Netherlands | 506 |
 
 ## Birthplaces of the new people, top 8
 
 | last part of the place | people |
 | --- | ---: |
-| England | 398 |
-| Germany | 67 |
-| Prussia | 67 |
-| United Kingdom | 66 |
-| France | 46 |
-| Ireland | 40 |
-| Denmark | 25 |
-| Deutschland | 19 |
+| England | 89 |
+| France | 60 |
+| United Kingdom | 15 |
+| Germany | 14 |
+| Netherlands | 12 |
+| Österreich | 10 |
+| Deutschland | 8 |
+| Austria | 7 |
 
 ## A sample of the new people
 
-- Agnes Crophull, born 1371, ancestor 17 generations up
-- Richard Chamberlain, born 1356, ancestor 17 generations up
-- Waldyff Waldiffe, born 1380, ancestor 17 generations up
-- Margaret de Louvaine, born 1372, ancestor 17 generations up
-- Elizabeth de Clifton, born 1397, ancestor 17 generations up
-- John Knyvett, born 1379, ancestor 17 generations up
-- John Whethill, born 1378, ancestor 17 generations up
-- Elizabeth Jamison, born 1373, ancestor 17 generations up
-- Blanch Hawcliffe, born 1372, ancestor 17 generations up
-- Thomas Coningsby, born 1362, ancestor 17 generations up
-- John Raleigh Esquire of Farnborough, born 1379, ancestor 17 generations up
-- Indonea de Cotesford, born 1380, ancestor 17 generations up
+- Gerard van Culemborg II, born 1410, ancestor 16 generations up
+- Elisabeth van Buren, born 1422, ancestor 16 generations up
+- Otto von Wijlich, born 1410, ancestor 16 generations up
+- Elbert Jan Arnoud von Alphen, born 1390, ancestor 16 generations up
+- Mechtild van Culemborg Werth, born 1418, ancestor 16 generations up
+- David de Fromessant, born 1400, ancestor 16 generations up
+- Mahaut de Courteville, born 1410, ancestor 16 generations up
+- Guillaume " Le Bon" De Cresecques, born 1350, ancestor 16 generations up
+- Marie van Nieuwkercke, born 1410, ancestor 16 generations up
+- Jean de Thiennes, born 1405, ancestor 16 generations up
+- Marie d'Harcourt, born 1392, ancestor 16 generations up
+- Antoine DE HAVESKERCKE, born 1442, ancestor 16 generations up
