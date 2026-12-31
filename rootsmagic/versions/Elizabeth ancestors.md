@@ -1,14 +1,14 @@
 # Elizabeth ancestors
 
-Reading of 2026-12-31 02:32 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
+Reading of 2026-12-31 02:47 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
 
-- People: 45,955 (678 new, 0 gone since the previous version)
-- Families: 22,252
-- Direct ancestors: 14,721, 17 generations up
+- People: 46,735 (780 new, 0 gone since the previous version)
+- Families: 22,661
+- Direct ancestors: 14,989, 17 generations up
 - Descendants: 0, 0 generations down
-- Everyone else: 31,233
-- With no parent or child in the file: 11,418
-- Without a birth year: 4,082
+- Everyone else: 31,745
+- With no parent or child in the file: 11,579
+- Without a birth year: 4,112
 
 ## Ancestors by generation
 
@@ -30,8 +30,8 @@ Reading of 2026-12-31 02:32 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 13 | 1,343 | 215 |
 | 14 | 1,989 | 398 |
 | 15 | 2,684 | 604 |
-| 16 | 3,484 | 1,865 |
-| 17 | 2,521 | 2,458 |
+| 16 | 3,485 | 1,703 |
+| 17 | 2,788 | 2,709 |
 
 ## Births by century
 
@@ -39,9 +39,9 @@ Reading of 2026-12-31 02:32 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | --- | ---: |
 | 1100s | 2 |
 | 1200s | 41 |
-| 1300s | 2,855 |
-| 1400s | 15,240 |
-| 1500s | 17,286 |
+| 1300s | 3,032 |
+| 1400s | 15,761 |
+| 1500s | 17,338 |
 | 1600s | 5,122 |
 | 1700s | 1,086 |
 | 1800s | 228 |
@@ -52,15 +52,15 @@ Reading of 2026-12-31 02:32 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 
 | last part of the place | people |
 | --- | ---: |
-| England | 17,459 |
-| United Kingdom | 3,369 |
+| England | 18,010 |
+| United Kingdom | 3,463 |
 | Scotland | 3,213 |
 | Germany | 2,253 |
 | Ireland | 1,789 |
 | France | 1,042 |
 | Hungary | 960 |
 | Prussia | 846 |
-| Wales | 765 |
+| Wales | 838 |
 | Heiliges Römisches Reich | 738 |
 | Deutschland | 682 |
 | Netherlands | 532 |
@@ -69,26 +69,26 @@ Reading of 2026-12-31 02:32 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 
 | last part of the place | people |
 | --- | ---: |
-| England | 523 |
-| United Kingdom | 63 |
-| Wales | 26 |
-| Eng. | 7 |
-| France | 4 |
-| England> | 3 |
-| UK | 3 |
-| Engl | 2 |
+| England | 551 |
+| United Kingdom | 94 |
+| Wales | 73 |
+| Europe | 4 |
+| Eng. | 2 |
+| England> | 2 |
+| Türkiye | 2 |
+| Reino Unido | 2 |
 
 ## A sample of the new people
 
-- Alice de Odyngseles, born 1347, ancestor 17 generations up
-- William Clopton, born 1327, ancestor 17 generations up
-- John Cavendish Lord of Cavendish Overhall, born 1340, ancestor 17 generations up
-- Clarice de lacy, born 1323, ancestor 17 generations up
-- Thomas Scudamore, born 1319, ancestor 17 generations up
-- John Burghill, born 1365, ancestor 17 generations up
-- Christiana Huntercombe, born 1324, ancestor 17 generations up
-- Thomas Hill, born unknown, ancestor 17 generations up
-- Thomas Hill, born unknown, ancestor 17 generations up
-- Ann Bulfynche, born 1379, ancestor 17 generations up
-- John Huntercombe, born 1324, ancestor 17 generations up
-- Cecily de Umfraville, born 1375, ancestor 17 generations up
+- Lady Elizabeth COURTENAY, born 1447, ancestor 17 generations up
+- Thomas Kytson, born 1425, ancestor 17 generations up
+- Elizabeth Stoneham, born 1425, ancestor 17 generations up
+- Elizabeth Whitney, born 1447, ancestor 17 generations up
+- Sir Henry Donington, born 1445, ancestor 17 generations up
+- Sir John Pye of Lansreath, born 1444, ancestor 17 generations up
+- Elizabeth Rudinge, born 1445, ancestor 17 generations up
+- Walter de Graunt, born 1445, ancestor 17 generations up
+- Elizabeth Anne Empson, born 1430, ancestor 17 generations up
+- Adam Beckwith de Clint, born 1401, ancestor 17 generations up
+- Elizabeth de Malebisse, born 1406, ancestor 17 generations up
+- Lady Joan Leigh, born 1433, ancestor 17 generations up
