@@ -1,14 +1,14 @@
 # Elizabeth ancestors
 
-Reading of 2026-12-31 02:02 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
+Reading of 2026-12-31 02:17 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
 
-- People: 44,600 (917 new, 0 gone since the previous version)
-- Families: 21,576
-- Direct ancestors: 14,224, 17 generations up
+- People: 45,277 (677 new, 0 gone since the previous version)
+- Families: 21,909
+- Direct ancestors: 14,481, 17 generations up
 - Descendants: 0, 0 generations down
-- Everyone else: 30,375
-- With no parent or child in the file: 11,041
-- Without a birth year: 3,995
+- Everyone else: 30,795
+- With no parent or child in the file: 11,247
+- Without a birth year: 4,057
 
 ## Ancestors by generation
 
@@ -30,18 +30,18 @@ Reading of 2026-12-31 02:02 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 13 | 1,343 | 215 |
 | 14 | 1,989 | 398 |
 | 15 | 2,684 | 604 |
-| 16 | 3,482 | 2,164 |
-| 17 | 2,026 | 1,977 |
+| 16 | 3,483 | 2,012 |
+| 17 | 2,282 | 2,229 |
 
 ## Births by century
 
 | years | people |
 | --- | ---: |
 | 1100s | 2 |
-| 1200s | 38 |
-| 1300s | 2,588 |
-| 1400s | 14,368 |
-| 1500s | 17,162 |
+| 1200s | 41 |
+| 1300s | 2,699 |
+| 1400s | 14,801 |
+| 1500s | 17,230 |
 | 1600s | 5,121 |
 | 1700s | 1,086 |
 | 1800s | 227 |
@@ -52,43 +52,43 @@ Reading of 2026-12-31 02:02 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 
 | last part of the place | people |
 | --- | ---: |
-| England | 16,553 |
-| United Kingdom | 3,258 |
-| Scotland | 3,161 |
+| England | 16,936 |
+| United Kingdom | 3,306 |
+| Scotland | 3,213 |
 | Germany | 2,253 |
-| Ireland | 1,786 |
-| France | 1,037 |
-| Hungary | 945 |
+| Ireland | 1,789 |
+| France | 1,038 |
+| Hungary | 960 |
 | Prussia | 846 |
+| Wales | 739 |
 | Heiliges Römisches Reich | 738 |
 | Deutschland | 682 |
-| Wales | 682 |
-| Netherlands | 529 |
+| Netherlands | 532 |
 
 ## Birthplaces of the new people, top 8
 
 | last part of the place | people |
 | --- | ---: |
-| England | 562 |
-| United Kingdom | 66 |
-| Scotland | 62 |
-| Wales | 47 |
-| France | 34 |
-| Ireland | 14 |
-| Holland | 8 |
-| Engl | 5 |
+| England | 383 |
+| Wales | 57 |
+| Scotland | 52 |
+| United Kingdom | 48 |
+| Hungary | 15 |
+| Romania | 12 |
+| Netherlands | 3 |
+| Ireland | 3 |
 
 ## A sample of the new people
 
-- William Bulkeley, born 1420, ancestor 17 generations up
-- Jenet Mathew, born 1455, ancestor 17 generations up
-- Thomas Stradling, born 1454, ancestor 17 generations up
-- Joan Manlegh, born 1416, ancestor 17 generations up
-- Gwerful Ferch Madog Ap Maredudd Ap Jenkin "Deca" Ap Madog "Ddû", born 1385, ancestor 17 generations up
-- Gruffudd ap Ieuan Fychan ap Ieuan Gethin, born 1390, ancestor 17 generations up
-- Lady Philippa Toulouse of Brereton, Cheshire Hulse, born 1414, ancestor 17 generations up
-- William de Brereton VII, born 1414, ancestor 17 generations up
-- Elizabeth Done, born 1437, ancestor 17 generations up
-- Oliver Hyde, born 1461, ancestor 17 generations up
-- Sybillia Ann Fettiplace, born 1435, ancestor 17 generations up
-- Thomas Salusbury of Lleweny, born 1409, ancestor 17 generations up
+- Alice Douglas, born 1385, ancestor 17 generations up
+- Joan Morris, born 1421, ancestor 17 generations up
+- John Walsh of Purbeck, born 1421, ancestor 17 generations up
+- David Home, 1st Laird of Wedderburn, born 1382, ancestor 17 generations up
+- John Bramshot, born 1395, ancestor 17 generations up
+- Katherine Pelham, born 1429, ancestor 17 generations up
+- Mary Towers of Inverleith, born 1377, ancestor 17 generations up
+- Ralph Kerr 6th Laird of Kershaugh, born 1375, ancestor 17 generations up
+- Joan Dacre, born 1430, ancestor 17 generations up
+- Margery Wadham, born unknown, ancestor 17 generations up
+- Richard Fiennes, born 1415, ancestor 17 generations up
+- Joan Ferrers, born 1410, ancestor 17 generations up
