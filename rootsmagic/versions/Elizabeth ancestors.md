@@ -1,14 +1,14 @@
 # Elizabeth ancestors
 
-Reading of 2026-12-31 06:17 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
+Reading of 2026-12-31 06:32 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
 
-- People: 56,399 (1,249 new, 0 gone since the previous version)
-- Families: 27,309
-- Direct ancestors: 18,594, 18 generations up
+- People: 57,357 (958 new, 0 gone since the previous version)
+- Families: 27,772
+- Direct ancestors: 18,933, 18 generations up
 - Descendants: 0, 0 generations down
-- Everyone else: 37,804
-- With no parent or child in the file: 13,880
-- Without a birth year: 5,102
+- Everyone else: 38,423
+- With no parent or child in the file: 14,140
+- Without a birth year: 5,166
 
 ## Ancestors by generation
 
@@ -31,8 +31,8 @@ Reading of 2026-12-31 06:17 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 14 | 1,989 | 398 |
 | 15 | 2,686 | 520 |
 | 16 | 3,643 | 856 |
-| 17 | 4,453 | 3,186 |
-| 18 | 1,780 | 1,741 |
+| 17 | 4,452 | 2,990 |
+| 18 | 2,120 | 2,069 |
 
 ## Births by century
 
@@ -40,10 +40,10 @@ Reading of 2026-12-31 06:17 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | --- | ---: |
 | 100s | 1 |
 | 1100s | 4 |
-| 1200s | 259 |
-| 1300s | 6,428 |
-| 1400s | 20,294 |
-| 1500s | 17,853 |
+| 1200s | 274 |
+| 1300s | 6,739 |
+| 1400s | 20,792 |
+| 1500s | 17,923 |
 | 1600s | 5,126 |
 | 1700s | 1,088 |
 | 1800s | 230 |
@@ -54,15 +54,15 @@ Reading of 2026-12-31 06:17 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 
 | last part of the place | people |
 | --- | ---: |
-| England | 21,355 |
-| United Kingdom | 3,920 |
-| Scotland | 3,916 |
+| England | 21,821 |
+| Scotland | 4,032 |
+| United Kingdom | 3,974 |
 | Germany | 2,728 |
-| Ireland | 1,956 |
-| France | 1,541 |
-| Hungary | 1,043 |
+| Ireland | 2,064 |
+| France | 1,544 |
+| Hungary | 1,047 |
+| Wales | 1,046 |
 | Prussia | 1,032 |
-| Wales | 939 |
 | Deutschland | 801 |
 | Heiliges Römisches Reich | 760 |
 | Netherlands | 712 |
@@ -71,26 +71,26 @@ Reading of 2026-12-31 06:17 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 
 | last part of the place | people |
 | --- | ---: |
-| England | 522 |
-| Hungary | 75 |
-| United Kingdom | 40 |
-| Wales | 39 |
-| Russia | 34 |
-| Magyarország | 20 |
-| Italy | 14 |
-| Europe | 10 |
+| England | 466 |
+| Scotland | 116 |
+| Ireland | 108 |
+| Wales | 107 |
+| United Kingdom | 54 |
+| Irlanda | 7 |
+| Hungary | 4 |
+| Europe | 3 |
 
 ## A sample of the new people
 
-- John Wiltshire , Citizen, grocer, pepperer-spice merchant of London, of Heydon, Tenant to Richard II, born 1330, ancestor 18 generations up
-- Joan Kelleshull, born 1356, ancestor 18 generations up
-- Anabella, born 1318, ancestor 18 generations up
-- William Tunstall IV, born 1307, ancestor 18 generations up
-- Robert de Bellingham, born 1360, ancestor 18 generations up
-- Margaret Salkeld, born 1363, ancestor 18 generations up
-- John Vl de Erleigh, born 1334, ancestor 18 generations up
-- Agnes de la Mare, born 1317, ancestor 18 generations up
-- John de Paveley, born 1305, ancestor 18 generations up
-- Margaret, born 1320, ancestor 18 generations up
-- Thomas Fifhide, born 1325, ancestor 18 generations up
-- Agnes Cowdray, born 1330, ancestor 18 generations up
+- Margit Pósa Pósafi, born unknown, ancestor 18 generations up
+- Máttyus vagyis Máté Palóczy, born 1333, ancestor 18 generations up
+- Simon de Holt, born 1302, ancestor 18 generations up
+- Albreda de Birmingham, born 1304, ancestor 18 generations up
+- Nicholas Durvassal, born 1303, ancestor 18 generations up
+- William de la Spine, born 1262, ancestor 18 generations up
+- Rose de Montfort, born 1303, ancestor 18 generations up
+- Nicholas de Thorndon, born 1300, ancestor 18 generations up
+- Beatrice de Beauchamp, born 1274, ancestor 18 generations up
+- Margery de Durvassal, born 1280, ancestor 18 generations up
+- William Bruley Esquire, born 1270, ancestor 18 generations up
+- Bodon alias Vejteh, Vejtih, vagy Vojchich Comes, born unknown, ancestor 18 generations up
