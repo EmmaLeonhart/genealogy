@@ -1,14 +1,14 @@
 # Elizabeth ancestors
 
-Reading of 2026-12-31 11:02 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
+Reading of 2026-12-31 11:17 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
 
-- People: 67,563 (294 new, 0 gone since the previous version)
-- Families: 32,755
-- Direct ancestors: 23,065, 19 generations up
+- People: 67,823 (260 new, 0 gone since the previous version)
+- Families: 32,887
+- Direct ancestors: 23,169, 19 generations up
 - Descendants: 0, 0 generations down
-- Everyone else: 44,497
-- With no parent or child in the file: 16,546
-- Without a birth year: 6,145
+- Everyone else: 44,653
+- With no parent or child in the file: 16,616
+- Without a birth year: 6,154
 
 ## Ancestors by generation
 
@@ -32,8 +32,8 @@ Reading of 2026-12-31 11:02 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 15 | 2,686 | 520 |
 | 16 | 3,643 | 755 |
 | 17 | 4,637 | 1,140 |
-| 18 | 5,450 | 4,904 |
-| 19 | 617 | 608 |
+| 18 | 5,450 | 4,838 |
+| 19 | 721 | 712 |
 
 ## Births by century
 
@@ -42,13 +42,13 @@ Reading of 2026-12-31 11:02 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 100s | 2 |
 | 800s | 2 |
 | 1100s | 11 |
-| 1200s | 989 |
-| 1300s | 11,445 |
-| 1400s | 24,405 |
-| 1500s | 18,100 |
+| 1200s | 991 |
+| 1300s | 11,561 |
+| 1400s | 24,535 |
+| 1500s | 18,101 |
 | 1600s | 5,127 |
 | 1700s | 1,089 |
-| 1800s | 234 |
+| 1800s | 236 |
 | 1900s | 13 |
 | 2000s | 1 |
 
@@ -56,14 +56,14 @@ Reading of 2026-12-31 11:02 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 
 | last part of the place | people |
 | --- | ---: |
-| England | 25,442 |
-| United Kingdom | 4,475 |
+| England | 25,651 |
+| United Kingdom | 4,499 |
 | Scotland | 4,324 |
 | Germany | 3,232 |
-| France | 2,326 |
+| France | 2,328 |
 | Ireland | 2,141 |
 | Prussia | 1,289 |
-| Wales | 1,283 |
+| Wales | 1,289 |
 | Hungary | 1,064 |
 | Deutschland | 949 |
 | Netherlands | 893 |
@@ -73,26 +73,26 @@ Reading of 2026-12-31 11:02 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 
 | last part of the place | people |
 | --- | ---: |
-| Scotland | 97 |
-| England | 29 |
-| Germany | 10 |
-| Bavaria | 9 |
-| Switzerland | 9 |
-| Russia | 8 |
-| Lithuania | 7 |
-| France | 6 |
+| England | 209 |
+| United Kingdom | 24 |
+| Wales | 6 |
+| France | 2 |
+| Eng. | 2 |
+| ENGLAND | 1 |
+| Eng | 1 |
+| England. | 1 |
 
 ## A sample of the new people
 
-- NN, born 1335, ancestor 19 generations up
-- Robert Danielston, born 1351, ancestor 19 generations up
-- Margaret Montfichet, born 1345, ancestor 19 generations up
-- Alan De Cathcart I, born 1331, ancestor 19 generations up
-- John Maxwell 4th of Pollok, born 1337, ancestor 19 generations up
-- Willem Wallace Lord Wallace van Craigie en Riccarton, born 1390, ancestor 19 generations up
-- Margaretha Douglas, born 1372, ancestor 19 generations up
-- Hugh Campbell 4th of Loudoun, Sheriff of Ayrshire, born 1383, ancestor 19 generations up
-- Isabel de Lindsay, born 1338, ancestor 19 generations up
-- Boswell, born unknown, ancestor 19 generations up
-- John Auchinleck of that Ilk, born unknown, ancestor 19 generations up
-- Helena Campbell, born 1348, ancestor 19 generations up
+- Robert Gould, born 1342, ancestor 19 generations up
+- Elizabeth Le Boteler of England, born 1346, ancestor 19 generations up
+- verch Thomas Grant, born 1450, ancestor 19 generations up
+- John ‘Gywn’ ap Gwilym, born 1400, ancestor 19 generations up
+- Agnes Wycliff, born 1360, ancestor 19 generations up
+- Thomas atte Mead Sr, born 1350, ancestor 19 generations up
+- Maurice Berkeley 4th Baron Berkeley, born 1330, ancestor 19 generations up
+- Katherine Wogan, born 1337, ancestor 19 generations up
+- John Bluet, born 1332, ancestor 19 generations up
+- Elizabeth Despenser, born 1322, ancestor 19 generations up
+- John ap Gruffydd of Carmarthen, born 1390, ancestor 19 generations up
+- John Vaughan, born 1845, ancestor 19 generations up
