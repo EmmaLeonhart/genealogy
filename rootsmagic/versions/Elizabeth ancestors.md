@@ -1,14 +1,14 @@
 # Elizabeth ancestors
 
-Reading of 2026-12-31 12:47 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
+Reading of 2026-12-31 13:02 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
 
-- People: 72,512 (982 new, 0 gone since the previous version)
-- Families: 35,117
-- Direct ancestors: 25,178, 19 generations up
+- People: 72,570 (58 new, 0 gone since the previous version)
+- Families: 35,142
+- Direct ancestors: 25,205, 19 generations up
 - Descendants: 0, 0 generations down
-- Everyone else: 47,333
-- With no parent or child in the file: 17,704
-- Without a birth year: 6,601
+- Everyone else: 47,364
+- With no parent or child in the file: 17,721
+- Without a birth year: 6,610
 
 ## Ancestors by generation
 
@@ -32,8 +32,8 @@ Reading of 2026-12-31 12:47 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 15 | 2,686 | 520 |
 | 16 | 3,643 | 755 |
 | 17 | 4,637 | 1,139 |
-| 18 | 5,457 | 3,585 |
-| 19 | 2,723 | 2,658 |
+| 18 | 5,457 | 3,568 |
+| 19 | 2,750 | 2,683 |
 
 ## Births by century
 
@@ -43,8 +43,8 @@ Reading of 2026-12-31 12:47 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 800s | 2 |
 | 1100s | 15 |
 | 1200s | 1,467 |
-| 1300s | 13,966 |
-| 1400s | 25,862 |
+| 1300s | 13,995 |
+| 1400s | 25,882 |
 | 1500s | 18,128 |
 | 1600s | 5,127 |
 | 1700s | 1,090 |
@@ -56,13 +56,13 @@ Reading of 2026-12-31 12:47 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 
 | last part of the place | people |
 | --- | ---: |
-| England | 28,022 |
-| Scotland | 4,920 |
-| United Kingdom | 4,818 |
+| England | 28,049 |
+| Scotland | 4,933 |
+| United Kingdom | 4,827 |
 | Germany | 3,232 |
 | France | 2,403 |
 | Ireland | 2,253 |
-| Wales | 1,496 |
+| Wales | 1,497 |
 | Prussia | 1,289 |
 | Hungary | 1,116 |
 | Deutschland | 949 |
@@ -73,26 +73,24 @@ Reading of 2026-12-31 12:47 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 
 | last part of the place | people |
 | --- | ---: |
-| England | 558 |
-| Wales | 116 |
-| France | 66 |
-| United Kingdom | 65 |
-| Scotland | 49 |
-| Netherlands | 9 |
-| Europe | 6 |
-| Eng. | 2 |
+| England | 27 |
+| Scotland | 13 |
+| United Kingdom | 9 |
+| Italy | 1 |
+| Wales | 1 |
+| Eng. | 1 |
 
 ## A sample of the new people
 
-- Elizabeth Douglas, born 1330, ancestor 19 generations up
-- Joanna Baird, born 1322, ancestor 19 generations up
-- Alexander Stewart of Darnley and Crookston, born 1320, ancestor 19 generations up
-- Elizabeth Douglas, born 1305, ancestor 19 generations up
-- Aonghus Og MacDonald Lord of the Isles, born 1272, ancestor 19 generations up
-- Thomas Somerville 6th of Linton, born 1290, ancestor 19 generations up
-- Mariot Margaret de Dundee, born 1290, ancestor 19 generations up
-- Mariata MacGregor, born 1306, ancestor 19 generations up
-- Iain Campbell Of Ardscotinish, born 1285, ancestor 19 generations up
-- Dougal Campbell of Auchinbreck, born 1312, ancestor 19 generations up
-- Elizabeth de Shareshull, born 1318, ancestor 19 generations up
-- Henry de La Poyle, born 1310, ancestor 19 generations up
+- Wilkinson, born unknown, ancestor 19 generations up
+- Emma de Bradbourne, born 1342, ancestor 19 generations up
+- Michael Scott, born 1335, ancestor 19 generations up
+- Mariota Veteri, born 1312, ancestor 19 generations up
+- Alexander Cockburn, born 1310, ancestor 19 generations up
+- Isabel Scott, born 1330, ancestor 19 generations up
+- Robert Scott, 3rd Lord of Rankilburn-Murthockston, born 1326, ancestor 19 generations up
+- Agnes Charlton, born 1362, ancestor 19 generations up
+- Roger Cheney, born 1362, ancestor 19 generations up
+- Alice Pembridge, born 1349, ancestor 19 generations up
+- Thomas Oldcastle, born 1340, ancestor 19 generations up
+- Robert Whitney II, born 1345, ancestor 19 generations up
