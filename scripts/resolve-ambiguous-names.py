@@ -42,6 +42,27 @@ FEMALE_GIVEN = "Q11879590"   # female given name
 UNISEX_GIVEN = "Q3409032"    # unisex given name
 
 
+#: The census is sixteen shards -- `measure-name-item-languages.py` says why, and the short version is
+#: that one tracked file over 100 MB refuses EVERY push to the repo. Every reader scans the whole
+#: census, so it needs the concatenation and not the shard rule.
+#:
+#: This function was CALLED here (twice) and defined nowhere, so the script could not run at all:
+#: `NameError: name '_language_rows' is not defined`, 2026-12-30, found by re-running every report
+#: generator against the new tree. It is the same helper `build-name-label-gaps.py` carries at its
+#: line 47, copied rather than imported because these scripts are standalone and import nothing from
+#: each other. The docstring above says `reports/name-item-languages.csv`, singular; no such file
+#: exists and none ever did under that name -- the shards are `name-item-languages-NN.csv`.
+def _language_rows(folder):
+    for path in sorted(folder.glob("name-item-languages-*.csv")):
+        with path.open(encoding="utf-8", newline="") as fh:
+            # the shards store wd:Qn (2026-11-29); every consumer here works in bare Qn
+            fh = ((ln[3:] if ln.startswith("wd:Q") else ln)
+                  .replace("\twd:Q", "\tQ").replace(",wd:Q", ",Q")
+                  .replace(";wd:Q", ";Q").replace("|wd:Q", "|Q")
+                  .replace(',"wd:Q', ',"Q') for ln in fh)
+            yield from csv.DictReader(fh)
+
+
 def load_classes():
     out = {}
     path = ROOT / "reports" / "name-item-qids.tsv"
