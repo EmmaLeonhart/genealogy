@@ -1,14 +1,14 @@
 # Elizabeth ancestors
 
-Reading of 2026-12-31 08:47 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
+Reading of 2026-12-31 09:02 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
 
-- People: 63,289 (479 new, 0 gone since the previous version)
-- Families: 30,684
-- Direct ancestors: 21,326, 18 generations up
+- People: 63,897 (608 new, 0 gone since the previous version)
+- Families: 30,978
+- Direct ancestors: 21,571, 19 generations up
 - Descendants: 0, 0 generations down
-- Everyone else: 41,962
-- With no parent or child in the file: 15,563
-- Without a birth year: 5,706
+- Everyone else: 42,325
+- With no parent or child in the file: 15,732
+- Without a birth year: 5,747
 
 ## Ancestors by generation
 
@@ -31,8 +31,9 @@ Reading of 2026-12-31 08:47 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 14 | 1,989 | 398 |
 | 15 | 2,686 | 520 |
 | 16 | 3,643 | 839 |
-| 17 | 4,485 | 1,576 |
-| 18 | 4,480 | 4,357 |
+| 17 | 4,485 | 1,531 |
+| 18 | 4,552 | 4,323 |
+| 19 | 173 | 173 |
 
 ## Births by century
 
@@ -40,13 +41,13 @@ Reading of 2026-12-31 08:47 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | --- | ---: |
 | 100s | 2 |
 | 1100s | 4 |
-| 1200s | 518 |
-| 1300s | 9,513 |
-| 1400s | 23,082 |
-| 1500s | 18,004 |
+| 1200s | 536 |
+| 1300s | 9,816 |
+| 1400s | 23,307 |
+| 1500s | 18,022 |
 | 1600s | 5,126 |
-| 1700s | 1,088 |
-| 1800s | 232 |
+| 1700s | 1,089 |
+| 1800s | 234 |
 | 1900s | 13 |
 | 2000s | 1 |
 
@@ -54,43 +55,43 @@ Reading of 2026-12-31 08:47 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 
 | last part of the place | people |
 | --- | ---: |
-| England | 24,221 |
-| United Kingdom | 4,307 |
+| England | 24,572 |
+| United Kingdom | 4,352 |
 | Scotland | 4,226 |
-| Germany | 2,947 |
-| Ireland | 2,074 |
-| France | 2,048 |
-| Wales | 1,272 |
-| Prussia | 1,131 |
+| Germany | 2,955 |
+| Ireland | 2,136 |
+| France | 2,061 |
+| Wales | 1,280 |
+| Prussia | 1,145 |
 | Hungary | 1,061 |
-| Deutschland | 872 |
-| Netherlands | 833 |
+| Deutschland | 875 |
+| Netherlands | 834 |
 | Heiliges Römisches Reich | 774 |
 
 ## Birthplaces of the new people, top 8
 
 | last part of the place | people |
 | --- | ---: |
-| France | 65 |
-| Germany | 60 |
-| Prussia | 27 |
-| Deutschland | 24 |
-| England | 22 |
-| Netherlands | 16 |
-| Belgium | 14 |
-| Europe | 14 |
+| England | 351 |
+| Ireland | 62 |
+| United Kingdom | 45 |
+| Portugal | 15 |
+| Prussia | 14 |
+| France | 13 |
+| Germany | 8 |
+| Wales | 8 |
 
 ## A sample of the new people
 
-- Hendrik II van Vianen, born 1357, ancestor 18 generations up
-- Heylwich van Herlaer, Vrouwe van Ameide, born 1358, ancestor 18 generations up
-- Johanna or Jolanda van Gennep van Der Eem, born 1350, ancestor 18 generations up
-- Reinoud I van Brederode, born 1340, ancestor 18 generations up
-- Marija Kotromanić, born 1333, ancestor 18 generations up
-- Ulrich von Helfenstein-Wiesensteig V, born 1314, ancestor 18 generations up
-- Hendrick II Heer van Beersele, born 1385, ancestor 18 generations up
-- Marguerite d'Enghien, born 1385, ancestor 18 generations up
-- Rogier VAN DER HEETVELDE, born 1365, ancestor 18 generations up
-- Marguerite FRYBAERT, born 1370, ancestor 18 generations up
-- Gauthier DE COECKELBERGHE, born 1365, ancestor 18 generations up
-- Thierry DE MOL, born 1360, ancestor 18 generations up
+- Conchobhair Ua Briain, born 1320, ancestor 19 generations up
+- Iníon Ní Chonchobhair, born 1325, ancestor 19 generations up
+- Thomas MacEdmond Albanach de Burca, 2nd MacWilliam Íochtar, born 1316, ancestor 19 generations up
+- Thomas Tyrrell the elder, born 1290, ancestor 19 generations up
+- Alice Blaund, born 1290, ancestor 19 generations up
+- John Flambard of Avene, born 1324, ancestor 19 generations up
+- Elizabeth FitzRalph, born 1328, ancestor 19 generations up
+- John Donnet, born 1357, ancestor 19 generations up
+- Margaret Elizabeth de Cheney, born 1360, ancestor 19 generations up
+- Giles de Luxembourg, Seigneur de la Tour-devant-Virton, born 1355, ancestor 19 generations up
+- Clémence de La Tour de Woevre, born 1359, ancestor 19 generations up
+- Joan De Cherleton, born 1352, ancestor 19 generations up
