@@ -1,14 +1,14 @@
 # Elizabeth ancestors
 
-Reading of 2026-12-31 10:17 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
+Reading of 2026-12-31 10:32 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
 
-- People: 66,643 (423 new, 0 gone since the previous version)
-- Families: 32,315
-- Direct ancestors: 22,684, 19 generations up
+- People: 66,769 (126 new, 0 gone since the previous version)
+- Families: 32,368
+- Direct ancestors: 22,741, 19 generations up
 - Descendants: 0, 0 generations down
-- Everyone else: 43,958
-- With no parent or child in the file: 16,335
-- Without a birth year: 6,033
+- Everyone else: 44,027
+- With no parent or child in the file: 16,364
+- Without a birth year: 6,054
 
 ## Ancestors by generation
 
@@ -31,8 +31,8 @@ Reading of 2026-12-31 10:17 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 14 | 1,989 | 398 |
 | 15 | 2,686 | 520 |
 | 16 | 3,643 | 755 |
-| 17 | 4,636 | 1,323 |
-| 18 | 5,128 | 4,636 |
+| 17 | 4,636 | 1,288 |
+| 18 | 5,185 | 4,688 |
 | 19 | 559 | 550 |
 
 ## Births by century
@@ -42,9 +42,9 @@ Reading of 2026-12-31 10:17 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 100s | 2 |
 | 800s | 2 |
 | 1100s | 9 |
-| 1200s | 786 |
-| 1300s | 10,927 |
-| 1400s | 24,320 |
+| 1200s | 817 |
+| 1300s | 10,991 |
+| 1400s | 24,330 |
 | 1500s | 18,100 |
 | 1600s | 5,127 |
 | 1700s | 1,089 |
@@ -59,40 +59,40 @@ Reading of 2026-12-31 10:17 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | England | 25,413 |
 | United Kingdom | 4,468 |
 | Scotland | 4,227 |
-| Germany | 3,168 |
-| France | 2,274 |
+| Germany | 3,179 |
+| France | 2,278 |
 | Ireland | 2,141 |
 | Wales | 1,283 |
-| Prussia | 1,267 |
+| Prussia | 1,280 |
 | Hungary | 1,063 |
-| Deutschland | 942 |
-| Netherlands | 879 |
+| Deutschland | 945 |
+| Netherlands | 891 |
 | Heiliges Römisches Reich | 782 |
 
 ## Birthplaces of the new people, top 8
 
 | last part of the place | people |
 | --- | ---: |
-| Germany | 113 |
-| Prussia | 66 |
-| Thuringia | 16 |
-| Deutschland | 16 |
-| Europe | 16 |
-| Holy Roman Empire | 10 |
-| Duitsland | 9 |
-| Saxony | 8 |
+| Italy | 15 |
+| Prussia | 13 |
+| Netherlands | 12 |
+| Germany | 11 |
+| Europe | 8 |
+| Itália | 5 |
+| France | 4 |
+| Italia | 4 |
 
 ## A sample of the new people
 
-- John Salmons, born 1359, ancestor 19 generations up
-- Walter von Barby, born 1231, ancestor 18 generations up
-- Luitgard von Warberg, born 1239, ancestor 18 generations up
-- Albrecht III von Gleichen, born 1235, ancestor 18 generations up
-- Cecilie Margrethe Ebensdatter, born 1230, ancestor 18 generations up
-- Siegfried I von Anhalt, born 1230, ancestor 18 generations up
-- Kristina Birgersdotter, born 1245, ancestor 18 generations up
-- Ingeborg Pedersdatter Strange, born 1210, ancestor 18 generations up
-- Sofiya Daniilovna of Galicia, born 1244, ancestor 18 generations up
-- Heinrich V. von Schwarzburg-Blankenburg, born 1235, ancestor 18 generations up
-- Svantepolk Knutsson, born 1227, ancestor 18 generations up
-- Benedicta Sunesdotter, born 1220, ancestor 18 generations up
+- Johann von Leiningen-Rixingen, born unknown, ancestor 18 generations up
+- Elisabeth von Lützelstein, born unknown, ancestor 18 generations up
+- Elisabeth Countess Of Sponheim, born 1333, ancestor 18 generations up
+- Johann IV VON SPONHEIM-STARKENBURG, born 1334, ancestor 18 generations up
+- Jan van Arkel V, born 1362, ancestor 18 generations up
+- Johanna von Jülich, born 1365, ancestor 18 generations up
+- Arnoud van Egmond, born 1346, ancestor 18 generations up
+- Jolanda von Leiningen, born 1353, ancestor 18 generations up
+- Adelheid v. Rheineck-Looz, born 1289, ancestor 18 generations up
+- Philipp IV von Falkenstein-Münzenberg, born 1288, ancestor 18 generations up
+- Kunigunda Von Kobern, born 1275, ancestor 18 generations up
+- Siegfried VI. von Westerburg, born 1268, ancestor 18 generations up
