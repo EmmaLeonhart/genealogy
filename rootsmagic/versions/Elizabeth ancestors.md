@@ -1,14 +1,14 @@
 # Elizabeth ancestors
 
-Reading of 2026-12-31 10:32 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
+Reading of 2026-12-31 10:47 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
 
-- People: 66,769 (126 new, 0 gone since the previous version)
-- Families: 32,368
-- Direct ancestors: 22,741, 19 generations up
+- People: 67,269 (500 new, 0 gone since the previous version)
+- Families: 32,621
+- Direct ancestors: 22,971, 19 generations up
 - Descendants: 0, 0 generations down
-- Everyone else: 44,027
-- With no parent or child in the file: 16,364
-- Without a birth year: 6,054
+- Everyone else: 44,297
+- With no parent or child in the file: 16,482
+- Without a birth year: 6,121
 
 ## Ancestors by generation
 
@@ -31,8 +31,8 @@ Reading of 2026-12-31 10:32 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 14 | 1,989 | 398 |
 | 15 | 2,686 | 520 |
 | 16 | 3,643 | 755 |
-| 17 | 4,636 | 1,288 |
-| 18 | 5,185 | 4,688 |
+| 17 | 4,637 | 1,162 |
+| 18 | 5,414 | 4,911 |
 | 19 | 559 | 550 |
 
 ## Births by century
@@ -42,9 +42,9 @@ Reading of 2026-12-31 10:32 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 100s | 2 |
 | 800s | 2 |
 | 1100s | 9 |
-| 1200s | 817 |
-| 1300s | 10,991 |
-| 1400s | 24,330 |
+| 1200s | 945 |
+| 1300s | 11,285 |
+| 1400s | 24,341 |
 | 1500s | 18,100 |
 | 1600s | 5,127 |
 | 1700s | 1,089 |
@@ -57,42 +57,42 @@ Reading of 2026-12-31 10:32 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | last part of the place | people |
 | --- | ---: |
 | England | 25,413 |
-| United Kingdom | 4,468 |
+| United Kingdom | 4,469 |
 | Scotland | 4,227 |
-| Germany | 3,179 |
-| France | 2,278 |
+| Germany | 3,222 |
+| France | 2,320 |
 | Ireland | 2,141 |
+| Prussia | 1,283 |
 | Wales | 1,283 |
-| Prussia | 1,280 |
 | Hungary | 1,063 |
-| Deutschland | 945 |
-| Netherlands | 891 |
-| Heiliges Römisches Reich | 782 |
+| Deutschland | 946 |
+| Netherlands | 893 |
+| Heiliges Römisches Reich | 789 |
 
 ## Birthplaces of the new people, top 8
 
 | last part of the place | people |
 | --- | ---: |
-| Italy | 15 |
-| Prussia | 13 |
-| Netherlands | 12 |
-| Germany | 11 |
-| Europe | 8 |
-| Itália | 5 |
-| France | 4 |
-| Italia | 4 |
+| Sweden | 99 |
+| Germany | 43 |
+| France | 42 |
+| Portugal | 26 |
+| Sverige | 20 |
+| Europe | 13 |
+| Denmark | 11 |
+| Poland | 11 |
 
 ## A sample of the new people
 
-- Johann von Leiningen-Rixingen, born unknown, ancestor 18 generations up
-- Elisabeth von Lützelstein, born unknown, ancestor 18 generations up
-- Elisabeth Countess Of Sponheim, born 1333, ancestor 18 generations up
-- Johann IV VON SPONHEIM-STARKENBURG, born 1334, ancestor 18 generations up
-- Jan van Arkel V, born 1362, ancestor 18 generations up
-- Johanna von Jülich, born 1365, ancestor 18 generations up
-- Arnoud van Egmond, born 1346, ancestor 18 generations up
-- Jolanda von Leiningen, born 1353, ancestor 18 generations up
-- Adelheid v. Rheineck-Looz, born 1289, ancestor 18 generations up
-- Philipp IV von Falkenstein-Münzenberg, born 1288, ancestor 18 generations up
-- Kunigunda Von Kobern, born 1275, ancestor 18 generations up
-- Siegfried VI. von Westerburg, born 1268, ancestor 18 generations up
+- Erik Turesson Bielke af Åkerö, born unknown, ancestor 18 generations up
+- Margareta Bengtsdotter, born 1310, ancestor 18 generations up
+- Ragvaldsdotter, born 1270, ancestor 18 generations up
+- Henrik Glysing, born 1256, ancestor 18 generations up
+- Ingvar Aagesen Baad, born 1225, ancestor 18 generations up
+- Peder Torbernsen Galen, born 1289, ancestor 18 generations up
+- Gyde Lagensen, born 1310, ancestor 18 generations up
+- Ingegerd Magnusdotter Sture, born 1310, ancestor 18 generations up
+- Gerhard Alveriksson Snakenborg, born 1297, ancestor 18 generations up
+- Kristina Knutsdotter, born 1290, ancestor 18 generations up
+- Staffan Röriksson, born 1309, ancestor 18 generations up
+- Karlsdotter, born 1265, ancestor 18 generations up
