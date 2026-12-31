@@ -1,14 +1,14 @@
 # Elizabeth ancestors
 
-Reading of 2026-12-31 01:47 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
+Reading of 2026-12-31 02:02 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
 
-- People: 43,683 (1,213 new, 0 gone since the previous version)
-- Families: 21,111
-- Direct ancestors: 13,917, 17 generations up
+- People: 44,600 (917 new, 0 gone since the previous version)
+- Families: 21,576
+- Direct ancestors: 14,224, 17 generations up
 - Descendants: 0, 0 generations down
-- Everyone else: 29,765
-- With no parent or child in the file: 10,784
-- Without a birth year: 3,936
+- Everyone else: 30,375
+- With no parent or child in the file: 11,041
+- Without a birth year: 3,995
 
 ## Ancestors by generation
 
@@ -30,18 +30,18 @@ Reading of 2026-12-31 01:47 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 13 | 1,343 | 215 |
 | 14 | 1,989 | 398 |
 | 15 | 2,684 | 604 |
-| 16 | 3,482 | 2,351 |
-| 17 | 1,719 | 1,679 |
+| 16 | 3,482 | 2,164 |
+| 17 | 2,026 | 1,977 |
 
 ## Births by century
 
 | years | people |
 | --- | ---: |
 | 1100s | 2 |
-| 1200s | 36 |
-| 1300s | 2,401 |
-| 1400s | 13,799 |
-| 1500s | 17,062 |
+| 1200s | 38 |
+| 1300s | 2,588 |
+| 1400s | 14,368 |
+| 1500s | 17,162 |
 | 1600s | 5,121 |
 | 1700s | 1,086 |
 | 1800s | 227 |
@@ -52,43 +52,43 @@ Reading of 2026-12-31 01:47 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 
 | last part of the place | people |
 | --- | ---: |
-| England | 15,991 |
-| United Kingdom | 3,192 |
-| Scotland | 3,099 |
+| England | 16,553 |
+| United Kingdom | 3,258 |
+| Scotland | 3,161 |
 | Germany | 2,253 |
-| Ireland | 1,772 |
-| France | 1,003 |
+| Ireland | 1,786 |
+| France | 1,037 |
 | Hungary | 945 |
 | Prussia | 846 |
 | Heiliges Römisches Reich | 738 |
 | Deutschland | 682 |
-| Wales | 635 |
-| Netherlands | 527 |
+| Wales | 682 |
+| Netherlands | 529 |
 
 ## Birthplaces of the new people, top 8
 
 | last part of the place | people |
 | --- | ---: |
-| England | 287 |
-| Ireland | 122 |
-| Scotland | 109 |
-| Hungary | 73 |
-| Wales | 72 |
-| United Kingdom | 39 |
-| Magyarország | 24 |
-| Russia | 15 |
+| England | 562 |
+| United Kingdom | 66 |
+| Scotland | 62 |
+| Wales | 47 |
+| France | 34 |
+| Ireland | 14 |
+| Holland | 8 |
+| Engl | 5 |
 
 ## A sample of the new people
 
-- Biruta, born 1325, ancestor 17 generations up
-- Mihály Apaffy apa-nagyfalvi, born 1447, ancestor 17 generations up
-- Klára Maczedóniai, born unknown, ancestor 17 generations up
-- Mikhail II Aleksandrovich Grand Duke of Tver, born 1333, ancestor 17 generations up
-- Kęstutis Gediminas of Lithuania, born 1297, ancestor 17 generations up
-- Evdokia Konstantinovna Rurikid, born 1336, ancestor 17 generations up
-- Emme Bourchier of Essex, born 1440, ancestor 17 generations up
-- x Sylvester csíkszenttamási, born unknown, ancestor 17 generations up
-- Bálint Nagy Lázár, born unknown, ancestor 17 generations up
-- István Toroczkay, born 1321, ancestor 17 generations up
-- Peter Osborne, born 1440, ancestor 17 generations up
-- János Felpestesi, born 1309, ancestor 17 generations up
+- William Bulkeley, born 1420, ancestor 17 generations up
+- Jenet Mathew, born 1455, ancestor 17 generations up
+- Thomas Stradling, born 1454, ancestor 17 generations up
+- Joan Manlegh, born 1416, ancestor 17 generations up
+- Gwerful Ferch Madog Ap Maredudd Ap Jenkin "Deca" Ap Madog "Ddû", born 1385, ancestor 17 generations up
+- Gruffudd ap Ieuan Fychan ap Ieuan Gethin, born 1390, ancestor 17 generations up
+- Lady Philippa Toulouse of Brereton, Cheshire Hulse, born 1414, ancestor 17 generations up
+- William de Brereton VII, born 1414, ancestor 17 generations up
+- Elizabeth Done, born 1437, ancestor 17 generations up
+- Oliver Hyde, born 1461, ancestor 17 generations up
+- Sybillia Ann Fettiplace, born 1435, ancestor 17 generations up
+- Thomas Salusbury of Lleweny, born 1409, ancestor 17 generations up
