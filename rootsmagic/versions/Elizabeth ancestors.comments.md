@@ -86,3 +86,7 @@ On the 12:17 BCDT version, 70,519 people, up 2,696 from 67,823 at 11:17, against
 
 The export has stopped but has not finished. At 13:17 BCDT there were 72,570 people, the same as at 13:02, and RootsMagic was showing a window titled 'FamilySearch Sign In Required' over its import window. The tree file was last written at 12:50:27, so the download probably stopped at about then, roughly 24 hours after RootsMagic was started (2026-12-30 12:49). Generation 18 still has 3,568 people with no parents in the file, so this version should not be treated as the finished export. Since 12:17: up 2,051 from 70,519; direct ancestors from 24,309 to 25,205; generation 19 from 1,854 to 2,750; births in the 1300s from 13,013 to 13,995. The watch log still says 'downloading' because it goes by processor use, which had fallen from about 20 seconds to about 4 in the 40-second sample.
 
+## 2026-12-31 15:34 BCDT
+
+The export has resumed. On the 15:32 BCDT version there are 72,878 people, 308 more than the 72,570 it held from 13:02 to 15:17, and nobody was lost. The 'FamilySearch Sign In Required' window seen from 13:18 to 15:18 is closed. Direct ancestors rose from 25,205 to 25,337 and generation 19 from 2,750 to 2,883; generation 18 people with no parents in the file fell from 3,568 to 3,487. The new people were born mostly in England (209), then Scotland (32), as written. So the same export carried on from where it stopped. It lost about two and a half hours, from about 12:50.
+
