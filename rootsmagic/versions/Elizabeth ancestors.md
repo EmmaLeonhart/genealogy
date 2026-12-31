@@ -1,14 +1,14 @@
 # Elizabeth ancestors
 
-Reading of 2026-12-31 10:47 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
+Reading of 2026-12-31 11:02 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
 
-- People: 67,269 (500 new, 0 gone since the previous version)
-- Families: 32,621
-- Direct ancestors: 22,971, 19 generations up
+- People: 67,563 (294 new, 0 gone since the previous version)
+- Families: 32,755
+- Direct ancestors: 23,065, 19 generations up
 - Descendants: 0, 0 generations down
-- Everyone else: 44,297
-- With no parent or child in the file: 16,482
-- Without a birth year: 6,121
+- Everyone else: 44,497
+- With no parent or child in the file: 16,546
+- Without a birth year: 6,145
 
 ## Ancestors by generation
 
@@ -31,9 +31,9 @@ Reading of 2026-12-31 10:47 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 14 | 1,989 | 398 |
 | 15 | 2,686 | 520 |
 | 16 | 3,643 | 755 |
-| 17 | 4,637 | 1,162 |
-| 18 | 5,414 | 4,911 |
-| 19 | 559 | 550 |
+| 17 | 4,637 | 1,140 |
+| 18 | 5,450 | 4,904 |
+| 19 | 617 | 608 |
 
 ## Births by century
 
@@ -41,10 +41,10 @@ Reading of 2026-12-31 10:47 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | --- | ---: |
 | 100s | 2 |
 | 800s | 2 |
-| 1100s | 9 |
-| 1200s | 945 |
-| 1300s | 11,285 |
-| 1400s | 24,341 |
+| 1100s | 11 |
+| 1200s | 989 |
+| 1300s | 11,445 |
+| 1400s | 24,405 |
 | 1500s | 18,100 |
 | 1600s | 5,127 |
 | 1700s | 1,089 |
@@ -56,43 +56,43 @@ Reading of 2026-12-31 10:47 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 
 | last part of the place | people |
 | --- | ---: |
-| England | 25,413 |
-| United Kingdom | 4,469 |
-| Scotland | 4,227 |
-| Germany | 3,222 |
-| France | 2,320 |
+| England | 25,442 |
+| United Kingdom | 4,475 |
+| Scotland | 4,324 |
+| Germany | 3,232 |
+| France | 2,326 |
 | Ireland | 2,141 |
-| Prussia | 1,283 |
+| Prussia | 1,289 |
 | Wales | 1,283 |
-| Hungary | 1,063 |
-| Deutschland | 946 |
+| Hungary | 1,064 |
+| Deutschland | 949 |
 | Netherlands | 893 |
-| Heiliges Römisches Reich | 789 |
+| Heiliges Römisches Reich | 791 |
 
 ## Birthplaces of the new people, top 8
 
 | last part of the place | people |
 | --- | ---: |
-| Sweden | 99 |
-| Germany | 43 |
-| France | 42 |
-| Portugal | 26 |
-| Sverige | 20 |
-| Europe | 13 |
-| Denmark | 11 |
-| Poland | 11 |
+| Scotland | 97 |
+| England | 29 |
+| Germany | 10 |
+| Bavaria | 9 |
+| Switzerland | 9 |
+| Russia | 8 |
+| Lithuania | 7 |
+| France | 6 |
 
 ## A sample of the new people
 
-- Erik Turesson Bielke af Åkerö, born unknown, ancestor 18 generations up
-- Margareta Bengtsdotter, born 1310, ancestor 18 generations up
-- Ragvaldsdotter, born 1270, ancestor 18 generations up
-- Henrik Glysing, born 1256, ancestor 18 generations up
-- Ingvar Aagesen Baad, born 1225, ancestor 18 generations up
-- Peder Torbernsen Galen, born 1289, ancestor 18 generations up
-- Gyde Lagensen, born 1310, ancestor 18 generations up
-- Ingegerd Magnusdotter Sture, born 1310, ancestor 18 generations up
-- Gerhard Alveriksson Snakenborg, born 1297, ancestor 18 generations up
-- Kristina Knutsdotter, born 1290, ancestor 18 generations up
-- Staffan Röriksson, born 1309, ancestor 18 generations up
-- Karlsdotter, born 1265, ancestor 18 generations up
+- NN, born 1335, ancestor 19 generations up
+- Robert Danielston, born 1351, ancestor 19 generations up
+- Margaret Montfichet, born 1345, ancestor 19 generations up
+- Alan De Cathcart I, born 1331, ancestor 19 generations up
+- John Maxwell 4th of Pollok, born 1337, ancestor 19 generations up
+- Willem Wallace Lord Wallace van Craigie en Riccarton, born 1390, ancestor 19 generations up
+- Margaretha Douglas, born 1372, ancestor 19 generations up
+- Hugh Campbell 4th of Loudoun, Sheriff of Ayrshire, born 1383, ancestor 19 generations up
+- Isabel de Lindsay, born 1338, ancestor 19 generations up
+- Boswell, born unknown, ancestor 19 generations up
+- John Auchinleck of that Ilk, born unknown, ancestor 19 generations up
+- Helena Campbell, born 1348, ancestor 19 generations up
