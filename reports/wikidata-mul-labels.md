@@ -4,8 +4,8 @@ Built by `scripts/build-mul-label-batch.py`. **Emits nothing to Wikidata.**
 
 `mul` is made for every individual, almost always derived from `en`.
 
-- step 1 `en` edits: **191771**
-- `mul` mirrored from them: **22625**
+- step 1 `en` edits: **191780**
+- `mul` mirrored from them: **22634**
 - deliberately not mirrored: **169146**
 
 ## Why 169146 are left alone
@@ -14,6 +14,6 @@ Built by `scripts/build-mul-label-batch.py`. **Emits nothing to Wikidata.**
 
 | mirrored from | people |
 | --- | ---: |
-| en, which came from romanised from zh | 17196 |
+| en, which came from romanised from zh | 17199 |
 | en, which came from wikidata's own English label | 5198 |
-| en, which came from romanised from ja | 231 |
+| en, which came from romanised from ja | 237 |

@@ -4,7 +4,7 @@ Built by `scripts/build-cjk-romanisation.py`. **Nothing is transliterated** — 
 
 - people with a CJK name and no Latin label: **49,667**
 - culture settled: **47,919**
-- romanised: **20,575** — zh **20,344**, ko **0**, ja **231**
+- romanised: **20,584** — zh **20,347**, ko **0**, ja **237**
 
 ## How culture was settled, in the specified order of evidence
 
