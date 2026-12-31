@@ -1,14 +1,14 @@
 # Elizabeth ancestors
 
-Reading of 2026-12-31 05:32 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
+Reading of 2026-12-31 05:47 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
 
-- People: 53,793 (810 new, 0 gone since the previous version)
-- Families: 26,026
-- Direct ancestors: 17,625, 18 generations up
+- People: 54,412 (619 new, 0 gone since the previous version)
+- Families: 26,334
+- Direct ancestors: 17,847, 18 generations up
 - Descendants: 0, 0 generations down
-- Everyone else: 36,167
-- With no parent or child in the file: 13,228
-- Without a birth year: 4,738
+- Everyone else: 36,564
+- With no parent or child in the file: 13,390
+- Without a birth year: 4,779
 
 ## Ancestors by generation
 
@@ -31,19 +31,19 @@ Reading of 2026-12-31 05:32 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 14 | 1,989 | 398 |
 | 15 | 2,686 | 520 |
 | 16 | 3,643 | 856 |
-| 17 | 4,450 | 3,805 |
-| 18 | 814 | 801 |
+| 17 | 4,450 | 3,660 |
+| 18 | 1,036 | 1,017 |
 
 ## Births by century
 
 | years | people |
 | --- | ---: |
-| 1100s | 3 |
-| 1200s | 197 |
-| 1300s | 5,415 |
-| 1400s | 19,199 |
-| 1500s | 17,787 |
-| 1600s | 5,125 |
+| 1100s | 4 |
+| 1200s | 198 |
+| 1300s | 5,617 |
+| 1400s | 19,542 |
+| 1500s | 17,817 |
+| 1600s | 5,126 |
 | 1700s | 1,086 |
 | 1800s | 230 |
 | 1900s | 12 |
@@ -53,43 +53,43 @@ Reading of 2026-12-31 05:32 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 
 | last part of the place | people |
 | --- | ---: |
-| England | 20,158 |
-| United Kingdom | 3,754 |
-| Scotland | 3,592 |
+| England | 20,384 |
+| Scotland | 3,816 |
+| United Kingdom | 3,808 |
 | Germany | 2,727 |
-| Ireland | 1,899 |
-| France | 1,538 |
+| Ireland | 1,947 |
+| France | 1,539 |
 | Prussia | 1,032 |
 | Hungary | 968 |
-| Wales | 879 |
+| Wales | 888 |
 | Deutschland | 801 |
 | Heiliges Römisches Reich | 760 |
-| Netherlands | 711 |
+| Netherlands | 712 |
 
 ## Birthplaces of the new people, top 8
 
 | last part of the place | people |
 | --- | ---: |
-| England | 480 |
-| Scotland | 174 |
-| United Kingdom | 69 |
-| Eng. | 11 |
-| Wales | 6 |
-| Engl | 5 |
-| Europe | 4 |
-| England> | 3 |
+| England | 226 |
+| Scotland | 224 |
+| United Kingdom | 54 |
+| Ireland | 48 |
+| Wales | 9 |
+| Eng. | 2 |
+| France | 1 |
+| England. | 1 |
 
 ## A sample of the new people
 
-- Joan Daylwyn, born unknown, ancestor 18 generations up
-- Dafdd Daylwyn, born 1395, ancestor 18 generations up
-- Thomas Ryde, born 1405, ancestor 18 generations up
-- Cicely Vaughan, born 1409, ancestor 18 generations up
-- Whitton, born 1369, ancestor 18 generations up
-- Robtus Whitton, born 1341, ancestor 18 generations up
-- John Cheney, born 1425, ancestor 18 generations up
-- John Cheney, born 1425, ancestor 18 generations up
-- William Strode, born 1420, ancestor 18 generations up
-- Alice De Ledred, born 1425, ancestor 18 generations up
-- Radigund FitzWalter, born 1391, ancestor 18 generations up
-- James Chudleigh II, born 1387, ancestor 18 generations up
+- Richard Berners, born 1381, ancestor 18 generations up
+- Margery, born 1354, ancestor 18 generations up
+- Robert Oxenbridge, born 1354, ancestor 18 generations up
+- Richard DE St Remy, born 1385, ancestor 18 generations up
+- Richard De St Remy, born 1380, ancestor 18 generations up
+- Adam Lavelode, born 1382, ancestor 18 generations up
+- Elizabeth Derwentwater, born 1398, ancestor 18 generations up
+- Nicholas Radcliffe, Knt., born 1365, ancestor 18 generations up
+- Nicholas de Couch, born 1374, ancestor 18 generations up
+- Bowett, born 1380, ancestor 18 generations up
+- John Oliff Alphew Alfegh, born 1376, ancestor 18 generations up
+- John Oliff Alphew Alfegh, born 1375, ancestor 18 generations up
