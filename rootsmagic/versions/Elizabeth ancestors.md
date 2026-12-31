@@ -1,14 +1,14 @@
 # Elizabeth ancestors
 
-Reading of 2026-12-31 08:02 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
+Reading of 2026-12-31 08:17 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
 
-- People: 61,237 (491 new, 0 gone since the previous version)
-- Families: 29,698
-- Direct ancestors: 20,484, 18 generations up
+- People: 61,941 (704 new, 0 gone since the previous version)
+- Families: 30,028
+- Direct ancestors: 20,784, 18 generations up
 - Descendants: 0, 0 generations down
-- Everyone else: 40,752
-- With no parent or child in the file: 15,121
-- Without a birth year: 5,427
+- Everyone else: 41,156
+- With no parent or child in the file: 15,243
+- Without a birth year: 5,500
 
 ## Ancestors by generation
 
@@ -30,19 +30,19 @@ Reading of 2026-12-31 08:02 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 13 | 1,343 | 215 |
 | 14 | 1,989 | 398 |
 | 15 | 2,686 | 520 |
-| 16 | 3,643 | 856 |
-| 17 | 4,456 | 2,048 |
-| 18 | 3,667 | 3,563 |
+| 16 | 3,643 | 853 |
+| 17 | 4,460 | 1,872 |
+| 18 | 3,963 | 3,852 |
 
 ## Births by century
 
 | years | people |
 | --- | ---: |
-| 100s | 1 |
+| 100s | 2 |
 | 1100s | 4 |
-| 1200s | 349 |
-| 1300s | 8,482 |
-| 1400s | 22,533 |
+| 1200s | 439 |
+| 1300s | 8,865 |
+| 1400s | 22,690 |
 | 1500s | 17,981 |
 | 1600s | 5,126 |
 | 1700s | 1,088 |
@@ -54,43 +54,43 @@ Reading of 2026-12-31 08:02 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 
 | last part of the place | people |
 | --- | ---: |
-| England | 24,137 |
-| United Kingdom | 4,299 |
+| England | 24,198 |
+| United Kingdom | 4,303 |
 | Scotland | 4,226 |
-| Germany | 2,744 |
+| Germany | 2,824 |
 | Ireland | 2,074 |
-| France | 1,738 |
-| Wales | 1,269 |
+| France | 1,811 |
+| Wales | 1,272 |
+| Prussia | 1,081 |
 | Hungary | 1,061 |
-| Prussia | 1,041 |
-| Deutschland | 805 |
-| Heiliges Römisches Reich | 760 |
-| Netherlands | 717 |
+| Deutschland | 830 |
+| Netherlands | 792 |
+| Heiliges Römisches Reich | 765 |
 
 ## Birthplaces of the new people, top 8
 
 | last part of the place | people |
 | --- | ---: |
-| France | 146 |
-| Scotland | 91 |
-| England | 73 |
-| United Kingdom | 20 |
-| Germany | 14 |
-| Europe | 9 |
-| Prussia | 9 |
-| ? | 8 |
+| Germany | 80 |
+| Netherlands | 75 |
+| France | 73 |
+| England | 61 |
+| Prussia | 40 |
+| Nederland | 32 |
+| Deutschland | 25 |
+| Europe | 20 |
 
 ## A sample of the new people
 
-- Agnes Ratcliffe, born 1400, ancestor 18 generations up
-- Richard Conway, born 1395, ancestor 18 generations up
-- Harry Torbox or Torbois, born 1390, ancestor 18 generations up
-- Harry Torbox or Torbois, born 1387, ancestor 18 generations up
-- Margaret Cameron, born 1320, ancestor 18 generations up
-- John Halyburton, born 1314, ancestor 18 generations up
-- William Douglas 1st of Drumlanrig, born 1372, ancestor 18 generations up
-- Alexander Innes 9th of Innes - of that Ilk, born 1364, ancestor 18 generations up
-- Janet de Aberchirder, born 1365, ancestor 18 generations up
-- Hugh Fraser 1st Laird Lovat, born 1341, ancestor 18 generations up
-- Isobel Wemyss, born 1342, ancestor 18 generations up
-- John Drummond I, born 1318, ancestor 18 generations up
+- Oda van Putten en Strijen, born 1296, ancestor 18 generations up
+- Johann von Westerburg I, born 1332, ancestor 18 generations up
+- Kunigunde von Sayn, born 1334, ancestor 18 generations up
+- Willem IV van Horne, born 1294, ancestor 18 generations up
+- Jan I van Polanen, born 1282, ancestor 18 generations up
+- Katharina van Brederode, born 1297, ancestor 18 generations up
+- Jeanne de Vouziers, born 1335, ancestor 18 generations up
+- Jean II de Saulx, born 1330, ancestor 18 generations up
+- Isabelle de Joinville, born unknown, ancestor 18 generations up
+- Gobert D'ASPREMONT VII L’infortuné, born unknown, ancestor 18 generations up
+- Margarethe Von Kleve van Guelders, born 1290, ancestor 18 generations up
+- Jeanne de Valois Comtesse de Hainaut, born 1295, ancestor 18 generations up
