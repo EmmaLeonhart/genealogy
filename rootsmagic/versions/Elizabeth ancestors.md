@@ -1,14 +1,14 @@
 # Elizabeth ancestors
 
-Reading of 2026-12-30 22:32 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
+Reading of 2026-12-30 22:47 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
 
-- People: 34,189 (757 new, 0 gone since the previous version)
-- Families: 16,469
-- Direct ancestors: 10,569, 16 generations up
+- People: 34,898 (709 new, 0 gone since the previous version)
+- Families: 16,817
+- Direct ancestors: 10,798, 16 generations up
 - Descendants: 0, 0 generations down
-- Everyone else: 23,619
-- With no parent or child in the file: 8,252
-- Without a birth year: 3,102
+- Everyone else: 24,099
+- With no parent or child in the file: 8,481
+- Without a birth year: 3,129
 
 ## Ancestors by generation
 
@@ -29,8 +29,8 @@ Reading of 2026-12-30 22:32 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 12 | 939 | 149 |
 | 13 | 1,343 | 215 |
 | 14 | 1,989 | 470 |
-| 15 | 2,547 | 1,354 |
-| 16 | 1,990 | 1,959 |
+| 15 | 2,547 | 1,222 |
+| 16 | 2,219 | 2,183 |
 
 ## Births by century
 
@@ -38,9 +38,9 @@ Reading of 2026-12-30 22:32 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | --- | ---: |
 | 1100s | 1 |
 | 1200s | 4 |
-| 1300s | 724 |
-| 1400s | 8,608 |
-| 1500s | 15,317 |
+| 1300s | 783 |
+| 1400s | 9,029 |
+| 1500s | 15,519 |
 | 1600s | 5,112 |
 | 1700s | 1,085 |
 | 1800s | 224 |
@@ -50,43 +50,43 @@ Reading of 2026-12-30 22:32 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 
 | last part of the place | people |
 | --- | ---: |
-| England | 12,357 |
-| United Kingdom | 2,647 |
-| Scotland | 2,312 |
+| England | 12,875 |
+| United Kingdom | 2,717 |
+| Scotland | 2,313 |
 | Germany | 1,809 |
-| Ireland | 1,486 |
+| Ireland | 1,487 |
 | Hungary | 840 |
 | Heiliges Römisches Reich | 719 |
 | Prussia | 667 |
-| France | 650 |
+| France | 652 |
 | Deutschland | 578 |
-| Wales | 455 |
+| Wales | 500 |
 | Netherlands | 384 |
 
 ## Birthplaces of the new people, top 8
 
 | last part of the place | people |
 | --- | ---: |
-| England | 544 |
-| United Kingdom | 83 |
-| Wales | 44 |
-| Eng. | 7 |
-| Europe | 3 |
+| England | 518 |
+| United Kingdom | 70 |
+| Wales | 45 |
+| Eng | 5 |
+| Eng. | 5 |
 | England> | 3 |
-| England. | 2 |
+| Europe | 3 |
 | France | 2 |
 
 ## A sample of the new people
 
-- Joanna Knyvett, born 1428, ancestor 16 generations up
-- John Lynne, born 1418, ancestor 16 generations up
-- Bigge, born 1450, ancestor 16 generations up
-- John Thwayts, born 1457, ancestor 16 generations up
-- Anne Knyvett, born 1468, ancestor 16 generations up
-- Thomas Garneys, born 1422, ancestor 16 generations up
-- Margaret Fraunceys, born 1427, ancestor 16 generations up
-- Agnes Hungate, born 1430, ancestor 16 generations up
-- John Sulyard, born 1428, ancestor 16 generations up
-- Thomas St. Leger, born 1442, ancestor 16 generations up
-- Catherine Stafford, born 1445, ancestor 16 generations up
-- Anne Duchess of Exeter (Plantagenet) (Anne of York), born 1439, ancestor 16 generations up
+- Edward IV of England, born 1442, ancestor 16 generations up
+- Humphrey Seymour, born 1453, ancestor 16 generations up
+- Elizabeth Wynslow, born 1445, ancestor 16 generations up
+- Margaret de Forde, born 1460, ancestor 16 generations up
+- John Ashfield, born 1450, ancestor 16 generations up
+- Elizabeth Cornwallis, born 1460, ancestor 16 generations up
+- Robert Kytson, born 1460, ancestor 16 generations up
+- Elizabeth Courtenay Pye Donnington Countess of Bath, born 1487, ancestor 16 generations up
+- John Donington, born 1483, ancestor 16 generations up
+- Isabella Graunt, born 1462, ancestor 16 generations up
+- John Spencer, born 1455, ancestor 16 generations up
+- Jane Beckwith, born 1428, ancestor 16 generations up
