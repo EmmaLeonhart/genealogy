@@ -10,84 +10,37 @@ purely by having fewer blanks.
 
 | | Wikidata (Geni-linked) | Geni (merged tree) |
 | --- | ---: | ---: |
-| people | 514,903 | 298,591 |
-| with a birth date | 398,799 (77.5%) | 150,198 (50.3%) |
-| undated | 116,104 | 148,393 |
+| people | 1,084,197 | 2,484,546 |
+| with a birth date | 839,549 (77.4%) | 1,528,457 (61.5%) |
+| undated | 244,648 | 956,089 |
 
 ## The distribution
 
 | century | Wikidata | share | Geni | share |
 | --- | ---: | ---: | ---: | ---: |
-| BCE | 404 | 0.1% | 2,256 | 1.5% |
-| 0s | 78 | 0.0% | 637 | 0.4% |
-| 100s | 95 | 0.0% | 662 | 0.4% |
-| 200s | 106 | 0.0% | 502 | 0.3% |
-| 300s | 123 | 0.0% | 666 | 0.4% |
-| 400s | 158 | 0.0% | 1,059 | 0.7% |
-| 500s | 274 | 0.1% | 1,226 | 0.8% |
-| 600s | 336 | 0.1% | 1,277 | 0.9% |
-| 700s | 497 | 0.1% | 1,320 | 0.9% |
-| 800s | 475 | 0.1% | 1,677 | 1.1% |
-| 900s | 1,366 | 0.3% | 2,777 | 1.8% |
-| 1000s | 2,752 | 0.7% | 4,825 | 3.2% |
-| 1100s | 2,814 | 0.7% | 7,536 | 5.0% |
-| 1200s | 2,201 | 0.6% | 7,364 | 4.9% |
-| 1300s | 1,523 | 0.4% | 7,923 | 5.3% |
-| 1400s | 2,546 | 0.6% | 8,206 | 5.5% |
-| 1500s | 7,444 | 1.9% | 12,026 | 8.0% |
-| 1600s | 24,683 | 6.2% | 22,513 | 15.0% |
-| 1700s | 59,394 | 14.9% | 27,466 | 18.3% |
-| 1800s | 195,144 | 48.9% | 31,609 | 21.0% |
-| 1900s | 96,120 | 24.1% | 6,654 | 4.4% |
-| 2000s | 266 | 0.1% | 13 | 0.0% |
+| BCE | 858 | 0.1% | 2,284 | 0.1% |
+| 0s | 160 | 0.0% | 2,112 | 0.1% |
+| 100s | 199 | 0.0% | 1,885 | 0.1% |
+| 200s | 233 | 0.0% | 2,180 | 0.1% |
+| 300s | 313 | 0.0% | 2,432 | 0.2% |
+| 400s | 356 | 0.0% | 3,316 | 0.2% |
+| 500s | 633 | 0.1% | 3,894 | 0.3% |
+| 600s | 761 | 0.1% | 3,980 | 0.3% |
+| 700s | 1,249 | 0.1% | 4,640 | 0.3% |
+| 800s | 1,543 | 0.2% | 7,398 | 0.5% |
+| 900s | 3,539 | 0.4% | 11,149 | 0.7% |
+| 1000s | 6,172 | 0.7% | 17,224 | 1.1% |
+| 1100s | 6,221 | 0.7% | 27,998 | 1.8% |
+| 1200s | 5,294 | 0.6% | 30,695 | 2.0% |
+| 1300s | 3,950 | 0.5% | 29,333 | 1.9% |
+| 1400s | 6,339 | 0.8% | 33,062 | 2.2% |
+| 1500s | 19,148 | 2.3% | 56,517 | 3.7% |
+| 1600s | 59,102 | 7.0% | 165,115 | 10.8% |
+| 1700s | 129,439 | 15.4% | 393,553 | 25.7% |
+| 1800s | 399,132 | 47.5% | 583,924 | 38.2% |
+| 1900s | 194,370 | 23.2% | 145,653 | 9.5% |
+| 2000s | 538 | 0.1% | 107 | 0.0% |
 | 2100s | 0 | 0.0% | 3 | 0.0% |
 | 2200s | 0 | 0.0% | 1 | 0.0% |
-
-## Scoring the prediction
-
-Recorded in `todo.md` 8b on 2026-08-07, before the store existed: the Geni-linked
-items on Wikidata *"skew heavily to the 20th and 21st centuries much as the Geni
-profiles do, with the 19th ambiguous"*.
-
-**Wrong in its specifics, right in its instinct.**
-
-| the claim | verdict | |
-| --- | --- | --- |
-| Wikidata skews to the 20th/21st | **wrong** | the 1900s and 2000s together are **24.2%** |
-| …*much as Geni does* | **wrong**, differently | Geni is **4.4%** there |
-| the 19th is where it gets interesting | **right** | the 1800s is the largest bucket on *both* sides |
-
-Wikidata's Geni-linked population peaks hard in the **1800s — 48.9%**, with 24.1%
-in the 1900s: 87.9% of it falls in the 1700s–1900s. Ours is flatter and older —
-21.0% in the 1800s, 18.3% in the 1700s, 15.0% in the 1600s, with a long tail the
-other side barely has. We hold **7,923** people born in the 1300s against
-Wikidata's **1,523**, in a tree half the size, and **2,256** BCE people against
-their 404.
-
-**The lead changes hands at the 1700s/1800s boundary.** Geni leads every century
-up to and including the 1700s; Wikidata leads the 1800s onward. The intuition
-underneath the prediction holds — the Wikidata side is the more modern of the
-two, 73.0% at 1800s-or-later against our 25.4% — but the centuries named were a
-hundred years early.
-
-## A note on the BCE row, because it was wrong twice
-
-**Geni: 2,256 BCE people, 1.5% of our dated population.** Two earlier versions of
-this report said **0**, and both were bugs in this script rather than facts about
-the tree.
-
-Geni writes BC years as a **minus**, not `B.C.` — `-73`, `ABT -95`, `BEF -1310` —
-and `out/merged.ged` carries **4,750** such `DATE` lines. The first parser here
-took the last integer token, and `"-73".isdigit()` is `False`, so every one of
-them was dropped in silence. `genimerge.dates` has handled this correctly since
-2026-08-05, and its own docstring records the identical bug being found and fixed
-once already: 4,459 events parsed to `year=None` and nothing complained, because
-an unreadable date is discarded by design.
-
-This script now calls `parse_date` rather than parsing dates itself, which is
-what it should have done from the start.
-
-**Five records genuinely do have the sign missing** — all Egyptian pharaohs,
-carrying positive years above 2026 (Merenre Nemtyemsaf II 2216, Hetep 2191,
-Intef I 2166, Mentuhotep II 2111, Sesostris 2060). Those are real data errors,
-and they are five, not a systemic gap. See `reports/bce.md`.
+| 2900s | 0 | 0.0% | 1 | 0.0% |
+| 9500s | 0 | 0.0% | 1 | 0.0% |
