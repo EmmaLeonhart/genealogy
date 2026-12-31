@@ -1,14 +1,14 @@
 # Elizabeth ancestors
 
-Reading of 2026-12-30 18:17 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
+Reading of 2026-12-30 18:32 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
 
-- People: 19,492 (525 new, 0 gone since the previous version)
-- Families: 9,171
-- Direct ancestors: 5,896, 15 generations up
+- People: 20,320 (828 new, 0 gone since the previous version)
+- Families: 9,524
+- Direct ancestors: 6,128, 15 generations up
 - Descendants: 0, 0 generations down
-- Everyone else: 13,595
-- With no parent or child in the file: 4,413
-- Without a birth year: 1,999
+- Everyone else: 14,191
+- With no parent or child in the file: 4,607
+- Without a birth year: 2,041
 
 ## Ancestors by generation
 
@@ -26,19 +26,19 @@ Reading of 2026-12-30 18:17 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 9 | 286 | 40 |
 | 10 | 435 | 59 |
 | 11 | 647 | 82 |
-| 12 | 938 | 174 |
-| 13 | 1,294 | 305 |
-| 14 | 1,765 | 1,680 |
-| 15 | 138 | 138 |
+| 12 | 939 | 149 |
+| 13 | 1,343 | 297 |
+| 14 | 1,844 | 1,699 |
+| 15 | 241 | 240 |
 
 ## Births by century
 
 | years | people |
 | --- | ---: |
-| 1300s | 9 |
-| 1400s | 1,941 |
-| 1500s | 9,282 |
-| 1600s | 4,948 |
+| 1300s | 33 |
+| 1400s | 2,222 |
+| 1500s | 9,673 |
+| 1600s | 5,038 |
 | 1700s | 1,083 |
 | 1800s | 218 |
 | 1900s | 12 |
@@ -47,43 +47,43 @@ Reading of 2026-12-30 18:17 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 
 | last part of the place | people |
 | --- | ---: |
-| England | 5,955 |
-| United Kingdom | 1,522 |
-| Germany | 1,277 |
+| England | 6,231 |
+| United Kingdom | 1,552 |
+| Germany | 1,398 |
 | Ireland | 1,009 |
-| Scotland | 896 |
-| Heiliges Römisches Reich | 673 |
+| Scotland | 906 |
+| Heiliges Römisches Reich | 693 |
 | Hungary | 593 |
-| Prussia | 456 |
-| Deutschland | 427 |
-| France | 342 |
-| Netherlands | 275 |
-| Eng. | 172 |
+| Prussia | 518 |
+| Deutschland | 455 |
+| France | 353 |
+| Netherlands | 279 |
+| Eng. | 176 |
 
 ## Birthplaces of the new people, top 8
 
 | last part of the place | people |
 | --- | ---: |
-| England | 143 |
-| Prussia | 55 |
-| France | 53 |
-| Germany | 38 |
-| United Kingdom | 36 |
-| Denmark | 19 |
-| Deutschland | 14 |
-| Holy Roman Empire | 9 |
+| England | 276 |
+| Germany | 121 |
+| Prussia | 62 |
+| United Kingdom | 30 |
+| Deutschland | 28 |
+| Austria | 25 |
+| Heiliges Römisches Reich | 20 |
+| Österreich | 18 |
 
 ## A sample of the new people
 
-- Joane Huddleston, born 1480, ancestor 15 generations up
-- Sir Hugh le Fleming, born 1480, ancestor 15 generations up
-- William Byndlose II, born 1500, ancestor 15 generations up
-- Eleanor Berners Palmer, born 1492, ancestor 15 generations up
-- William Pickering, born 1496, ancestor 15 generations up
-- Thomas Blenkinsop, born 1498, ancestor 15 generations up
-- Margaret Salkeld, born 1502, ancestor 15 generations up
-- Ellen Fairfax, born 1495, ancestor 15 generations up
-- James Martindale, born 1490, ancestor 15 generations up
-- Anne Clifford, born 1487, ancestor 15 generations up
-- Robert Clifton IV Lord Clifton, born 1485, ancestor 15 generations up
-- Anne Tunstall, born 1510, ancestor 15 generations up
+- Robert Buller, born 1390, ancestor 15 generations up
+- John Pell, born 1385, ancestor 15 generations up
+- Joane Wyther, born 1395, ancestor 15 generations up
+- Alice Wynter, born 1440, ancestor 15 generations up
+- John Rotherham, born 1432, ancestor 15 generations up
+- Richard St George, born 1450, ancestor 15 generations up
+- Anne Burgoyne, born 1456, ancestor 15 generations up
+- Richard Docwra, born 1422, ancestor 15 generations up
+- Alice Greene, born 1426, ancestor 15 generations up
+- John Haselden, born 1448, ancestor 15 generations up
+- Elizabeth Cheney, born 1448, ancestor 15 generations up
+- James Hale, born unknown, ancestor 15 generations up
