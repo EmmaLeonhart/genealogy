@@ -1,14 +1,14 @@
 # Elizabeth ancestors
 
-Reading of 2026-12-31 12:02 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
+Reading of 2026-12-31 12:17 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
 
-- People: 69,521 (549 new, 0 gone since the previous version)
-- Families: 33,668
-- Direct ancestors: 23,875, 19 generations up
+- People: 70,519 (998 new, 0 gone since the previous version)
+- Families: 34,144
+- Direct ancestors: 24,309, 19 generations up
 - Descendants: 0, 0 generations down
-- Everyone else: 45,645
-- With no parent or child in the file: 17,019
-- Without a birth year: 6,246
+- Everyone else: 46,209
+- With no parent or child in the file: 17,248
+- Without a birth year: 6,320
 
 ## Ancestors by generation
 
@@ -32,8 +32,8 @@ Reading of 2026-12-31 12:02 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 15 | 2,686 | 520 |
 | 16 | 3,643 | 755 |
 | 17 | 4,637 | 1,139 |
-| 18 | 5,456 | 4,389 |
-| 19 | 1,421 | 1,398 |
+| 18 | 5,457 | 4,123 |
+| 19 | 1,854 | 1,817 |
 
 ## Births by century
 
@@ -41,14 +41,14 @@ Reading of 2026-12-31 12:02 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | --- | ---: |
 | 100s | 2 |
 | 800s | 2 |
-| 1100s | 11 |
-| 1200s | 1,064 |
-| 1300s | 12,445 |
-| 1400s | 25,170 |
-| 1500s | 18,115 |
+| 1100s | 13 |
+| 1200s | 1,249 |
+| 1300s | 13,013 |
+| 1400s | 25,335 |
+| 1500s | 18,117 |
 | 1600s | 5,127 |
-| 1700s | 1,089 |
-| 1800s | 236 |
+| 1700s | 1,090 |
+| 1800s | 237 |
 | 1900s | 13 |
 | 2000s | 1 |
 
@@ -56,15 +56,15 @@ Reading of 2026-12-31 12:02 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 
 | last part of the place | people |
 | --- | ---: |
-| England | 26,520 |
-| Scotland | 4,792 |
-| United Kingdom | 4,646 |
+| England | 27,223 |
+| Scotland | 4,797 |
+| United Kingdom | 4,717 |
 | Germany | 3,232 |
-| France | 2,332 |
-| Ireland | 2,177 |
-| Wales | 1,305 |
+| France | 2,334 |
+| Ireland | 2,183 |
+| Wales | 1,315 |
 | Prussia | 1,289 |
-| Hungary | 1,064 |
+| Hungary | 1,077 |
 | Deutschland | 949 |
 | Netherlands | 895 |
 | Heiliges Römisches Reich | 791 |
@@ -73,26 +73,26 @@ Reading of 2026-12-31 12:02 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 
 | last part of the place | people |
 | --- | ---: |
-| England | 362 |
-| Scotland | 92 |
-| United Kingdom | 44 |
-| Wales | 5 |
-| England. | 3 |
-| Eng. | 2 |
-| Engl. | 1 |
-| ENGLAND | 1 |
+| England | 703 |
+| United Kingdom | 71 |
+| Hungary | 13 |
+| Russia | 11 |
+| Wales | 10 |
+| Ireland | 6 |
+| Scotland | 5 |
+| Engl | 4 |
 
 ## A sample of the new people
 
-- Alice Legh, born 1400, ancestor 19 generations up
-- John Rigmaiden, born 1400, ancestor 19 generations up
-- William Walker alias Walter, born 1360, ancestor 19 generations up
-- Alice, born unknown, ancestor 19 generations up
-- John Colins or Colynes, born 1380, ancestor 19 generations up
-- Emmotte de Kynton, born 1370, ancestor 19 generations up
-- Elizabeth Scaresbrick, born 1375, ancestor 19 generations up
-- Gilbert Barton, born 1366, ancestor 19 generations up
-- Jeanette Radcliffe, born 1367, ancestor 19 generations up
-- Smilston, born 1375, ancestor 19 generations up
-- John Carew Sr, born 1361, ancestor 19 generations up
-- John Carew Sr., born unknown, ancestor 19 generations up
+- Alice Salcock, born 1369, ancestor 19 generations up
+- William de Lambton, born 1364, ancestor 19 generations up
+- DeLambton, born 1370, ancestor 19 generations up
+- DeLambton, born 1370, ancestor 19 generations up
+- Thomas de Carthorpe, born 1370, ancestor 19 generations up
+- Dama Carthorpe, born 1371, ancestor 19 generations up
+- John de Arncliffe, born 1376, ancestor 19 generations up
+- Lucy le Strange Baroness Willoughby and Eresby, born 1380, ancestor 19 generations up
+- Joan de Bassingbourne, born 1348, ancestor 19 generations up
+- Richard Ayscough, born 1337, ancestor 19 generations up
+- Alexander Parkinson, born 1368, ancestor 19 generations up
+- John Kelynghall, born 1395, ancestor 19 generations up
