@@ -1,14 +1,14 @@
 # Elizabeth ancestors
 
-Reading of 2026-12-31 08:17 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
+Reading of 2026-12-31 08:32 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
 
-- People: 61,941 (704 new, 0 gone since the previous version)
-- Families: 30,028
-- Direct ancestors: 20,784, 18 generations up
+- People: 62,810 (869 new, 0 gone since the previous version)
+- Families: 30,451
+- Direct ancestors: 21,112, 18 generations up
 - Descendants: 0, 0 generations down
-- Everyone else: 41,156
-- With no parent or child in the file: 15,243
-- Without a birth year: 5,500
+- Everyone else: 41,697
+- With no parent or child in the file: 15,467
+- Without a birth year: 5,635
 
 ## Ancestors by generation
 
@@ -30,9 +30,9 @@ Reading of 2026-12-31 08:17 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 13 | 1,343 | 215 |
 | 14 | 1,989 | 398 |
 | 15 | 2,686 | 520 |
-| 16 | 3,643 | 853 |
-| 17 | 4,460 | 1,872 |
-| 18 | 3,963 | 3,852 |
+| 16 | 3,643 | 843 |
+| 17 | 4,477 | 1,700 |
+| 18 | 4,274 | 4,159 |
 
 ## Births by century
 
@@ -40,10 +40,10 @@ Reading of 2026-12-31 08:17 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | --- | ---: |
 | 100s | 2 |
 | 1100s | 4 |
-| 1200s | 439 |
-| 1300s | 8,865 |
-| 1400s | 22,690 |
-| 1500s | 17,981 |
+| 1200s | 477 |
+| 1300s | 9,272 |
+| 1400s | 22,970 |
+| 1500s | 17,990 |
 | 1600s | 5,126 |
 | 1700s | 1,088 |
 | 1800s | 232 |
@@ -54,43 +54,43 @@ Reading of 2026-12-31 08:17 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 
 | last part of the place | people |
 | --- | ---: |
-| England | 24,198 |
+| England | 24,199 |
 | United Kingdom | 4,303 |
 | Scotland | 4,226 |
-| Germany | 2,824 |
+| Germany | 2,887 |
 | Ireland | 2,074 |
-| France | 1,811 |
+| France | 1,983 |
 | Wales | 1,272 |
-| Prussia | 1,081 |
+| Prussia | 1,104 |
 | Hungary | 1,061 |
-| Deutschland | 830 |
-| Netherlands | 792 |
-| Heiliges Römisches Reich | 765 |
+| Deutschland | 848 |
+| Netherlands | 817 |
+| Heiliges Römisches Reich | 768 |
 
 ## Birthplaces of the new people, top 8
 
 | last part of the place | people |
 | --- | ---: |
-| Germany | 80 |
-| Netherlands | 75 |
-| France | 73 |
-| England | 61 |
-| Prussia | 40 |
-| Nederland | 32 |
-| Deutschland | 25 |
-| Europe | 20 |
+| France | 172 |
+| Germany | 63 |
+| Czechoslovakia | 55 |
+| Netherlands | 25 |
+| España | 25 |
+| Prussia | 23 |
+| Poland | 22 |
+| Deutschland | 18 |
 
 ## A sample of the new people
 
-- Oda van Putten en Strijen, born 1296, ancestor 18 generations up
-- Johann von Westerburg I, born 1332, ancestor 18 generations up
-- Kunigunde von Sayn, born 1334, ancestor 18 generations up
-- Willem IV van Horne, born 1294, ancestor 18 generations up
-- Jan I van Polanen, born 1282, ancestor 18 generations up
-- Katharina van Brederode, born 1297, ancestor 18 generations up
-- Jeanne de Vouziers, born 1335, ancestor 18 generations up
-- Jean II de Saulx, born 1330, ancestor 18 generations up
-- Isabelle de Joinville, born unknown, ancestor 18 generations up
-- Gobert D'ASPREMONT VII L’infortuné, born unknown, ancestor 18 generations up
-- Margarethe Von Kleve van Guelders, born 1290, ancestor 18 generations up
-- Jeanne de Valois Comtesse de Hainaut, born 1295, ancestor 18 generations up
+- Heinrich VI von Rottenburg, born 1380, ancestor 18 generations up
+- Heinrich II von Isenburg-Budingen, born 1302, ancestor 18 generations up
+- Adelheid Gräfin von Hanau, born 1307, ancestor 18 generations up
+- Elisabetha von Breuberg, born 1298, ancestor 18 generations up
+- Rudolf von Wertheim IV, born 1290, ancestor 18 generations up
+- Katharina, born unknown, ancestor 18 generations up
+- Ulrich IV von Abensberg, born 1335, ancestor 18 generations up
+- Verena von Waldburg-Sonnenberg, born 1401, ancestor 18 generations up
+- Agnes von Teck, born 1323, ancestor 18 generations up
+- Eberhard von Waldburg III, born 1328, ancestor 18 generations up
+- Ulrich Of Hanau Muenzenberg III., born 1308, ancestor 18 generations up
+- Adelheid von Hanau von Nassau-Weiburg, born 1311, ancestor 18 generations up
