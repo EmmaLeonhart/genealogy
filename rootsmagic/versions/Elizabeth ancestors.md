@@ -1,14 +1,14 @@
 # Elizabeth ancestors
 
-Reading of 2026-12-30 17:32 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
+Reading of 2026-12-30 17:47 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
 
-- People: 17,114 (722 new, 0 gone since the previous version)
-- Families: 8,074
-- Direct ancestors: 5,144, 14 generations up
+- People: 18,008 (894 new, 0 gone since the previous version)
+- Families: 8,493
+- Direct ancestors: 5,413, 14 generations up
 - Descendants: 0, 0 generations down
-- Everyone else: 11,969
-- With no parent or child in the file: 3,849
-- Without a birth year: 1,848
+- Everyone else: 12,594
+- With no parent or child in the file: 4,051
+- Without a birth year: 1,897
 
 ## Ancestors by generation
 
@@ -26,18 +26,18 @@ Reading of 2026-12-30 17:32 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 9 | 286 | 40 |
 | 10 | 435 | 59 |
 | 11 | 647 | 82 |
-| 12 | 938 | 184 |
-| 13 | 1,273 | 622 |
-| 14 | 1,172 | 1,167 |
+| 12 | 938 | 182 |
+| 13 | 1,276 | 473 |
+| 14 | 1,438 | 1,432 |
 
 ## Births by century
 
 | years | people |
 | --- | ---: |
-| 1300s | 4 |
-| 1400s | 1,226 |
-| 1500s | 7,856 |
-| 1600s | 4,867 |
+| 1300s | 6 |
+| 1400s | 1,496 |
+| 1500s | 8,413 |
+| 1600s | 4,883 |
 | 1700s | 1,083 |
 | 1800s | 218 |
 | 1900s | 12 |
@@ -46,43 +46,43 @@ Reading of 2026-12-30 17:32 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 
 | last part of the place | people |
 | --- | ---: |
-| England | 5,184 |
-| United Kingdom | 1,391 |
-| Germany | 1,067 |
-| Ireland | 917 |
-| Scotland | 857 |
-| Heiliges Römisches Reich | 656 |
+| England | 5,486 |
+| United Kingdom | 1,442 |
+| Germany | 1,166 |
+| Ireland | 918 |
+| Scotland | 895 |
+| Heiliges Römisches Reich | 662 |
 | Hungary | 593 |
-| Deutschland | 347 |
-| Prussia | 346 |
-| France | 228 |
-| Netherlands | 206 |
-| Eng. | 162 |
+| Deutschland | 377 |
+| Prussia | 367 |
+| France | 274 |
+| Netherlands | 251 |
+| Eng. | 163 |
 
 ## Birthplaces of the new people, top 8
 
 | last part of the place | people |
 | --- | ---: |
-| England | 438 |
-| United Kingdom | 82 |
-| Wales | 35 |
-| Hungary | 11 |
-| Romania | 6 |
-| Scotland | 5 |
-| Magyarország | 4 |
-| Eng. | 4 |
+| England | 302 |
+| Germany | 99 |
+| United Kingdom | 51 |
+| France | 46 |
+| Netherlands | 45 |
+| Scotland | 38 |
+| Deutschland | 30 |
+| Prussia | 21 |
 
 ## A sample of the new people
 
-- Péter Kálnoky, born unknown, ancestor 14 generations up
-- Klára Apor, born unknown, ancestor 14 generations up
-- János Petky, born 1528, ancestor 14 generations up
-- Orsolya Lázár szárhegyi, born 1530, ancestor 14 generations up
-- Dorottya, born unknown, ancestor 14 generations up
-- Péter Dolhay, born unknown, ancestor 14 generations up
-- Miklos Sztojka, born 1505, ancestor 14 generations up
-- Krisztina Kricsfalussy, born 1505, ancestor 14 generations up
-- Ágnes N., born unknown, ancestor 14 generations up
-- András Weér kőröstarcsai, born 1463, ancestor 14 generations up
-- ., born 1504, ancestor 14 generations up
-- Laszlo Barcsay, born 1500, ancestor 14 generations up
+- William Tracy, born 1501, ancestor 14 generations up
+- John de Vere, born 1452, ancestor 14 generations up
+- Alice Colbrooke Kilrington, born 1462, ancestor 14 generations up
+- Agnes Digby, born 1495, ancestor 14 generations up
+- Margaret Donne, born 1472, ancestor 14 generations up
+- Edward Trussel, born 1468, ancestor 14 generations up
+- Margery Needham, born 1501, ancestor 14 generations up
+- Mary verch Hywel Fychan, born 1482, ancestor 14 generations up
+- Thomas Whittington, born 1480, ancestor 14 generations up
+- Margaret Mathew, born 1486, ancestor 14 generations up
+- Hugh Evan Llewelyn Llyod, born 1480, ancestor 14 generations up
+- William Throckmorton V, born 1486, ancestor 14 generations up
