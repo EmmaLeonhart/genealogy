@@ -1,14 +1,14 @@
 # Elizabeth ancestors
 
-Reading of 2026-12-31 11:47 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
+Reading of 2026-12-31 12:02 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
 
-- People: 68,972 (527 new, 0 gone since the previous version)
-- Families: 33,410
-- Direct ancestors: 23,634, 19 generations up
+- People: 69,521 (549 new, 0 gone since the previous version)
+- Families: 33,668
+- Direct ancestors: 23,875, 19 generations up
 - Descendants: 0, 0 generations down
-- Everyone else: 45,337
-- With no parent or child in the file: 16,898
-- Without a birth year: 6,216
+- Everyone else: 45,645
+- With no parent or child in the file: 17,019
+- Without a birth year: 6,246
 
 ## Ancestors by generation
 
@@ -32,8 +32,8 @@ Reading of 2026-12-31 11:47 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 15 | 2,686 | 520 |
 | 16 | 3,643 | 755 |
 | 17 | 4,637 | 1,139 |
-| 18 | 5,454 | 4,531 |
-| 19 | 1,182 | 1,163 |
+| 18 | 5,456 | 4,389 |
+| 19 | 1,421 | 1,398 |
 
 ## Births by century
 
@@ -42,9 +42,9 @@ Reading of 2026-12-31 11:47 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 100s | 2 |
 | 800s | 2 |
 | 1100s | 11 |
-| 1200s | 1,038 |
-| 1300s | 12,136 |
-| 1400s | 24,986 |
+| 1200s | 1,064 |
+| 1300s | 12,445 |
+| 1400s | 25,170 |
 | 1500s | 18,115 |
 | 1600s | 5,127 |
 | 1700s | 1,089 |
@@ -56,13 +56,13 @@ Reading of 2026-12-31 11:47 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 
 | last part of the place | people |
 | --- | ---: |
-| England | 26,158 |
-| Scotland | 4,700 |
-| United Kingdom | 4,602 |
+| England | 26,520 |
+| Scotland | 4,792 |
+| United Kingdom | 4,646 |
 | Germany | 3,232 |
-| France | 2,331 |
+| France | 2,332 |
 | Ireland | 2,177 |
-| Wales | 1,300 |
+| Wales | 1,305 |
 | Prussia | 1,289 |
 | Hungary | 1,064 |
 | Deutschland | 949 |
@@ -73,26 +73,26 @@ Reading of 2026-12-31 11:47 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 
 | last part of the place | people |
 | --- | ---: |
-| Scotland | 227 |
-| England | 155 |
-| Ireland | 36 |
-| United Kingdom | 35 |
-| Wales | 8 |
-| Europe | 5 |
-| Irln | 3 |
-| France | 3 |
+| England | 362 |
+| Scotland | 92 |
+| United Kingdom | 44 |
+| Wales | 5 |
+| England. | 3 |
+| Eng. | 2 |
+| Engl. | 1 |
+| ENGLAND | 1 |
 
 ## A sample of the new people
 
-- Richard de Heiton, born 1341, ancestor 19 generations up
-- John Rudston, born 1346, ancestor 19 generations up
-- Barwick, born 1353, ancestor 19 generations up
-- EDWARD Ripplingham, born 1353, ancestor 19 generations up
-- Edward Ripplingham, born 1350, ancestor 19 generations up
-- John Rambo, born unknown, ancestor 19 generations up
-- Walter De Durham, born 1270, ancestor 19 generations up
-- Walter De Durham, born 1250, ancestor 19 generations up
-- Rowland FitzEustace, born 1270, ancestor 19 generations up
-- Hugh MacCanna, born unknown, ancestor 19 generations up
-- Margaret de Angulo, born 1300, ancestor 19 generations up
-- Margaret de Lacy, born 1281, ancestor 19 generations up
+- Alice Legh, born 1400, ancestor 19 generations up
+- John Rigmaiden, born 1400, ancestor 19 generations up
+- William Walker alias Walter, born 1360, ancestor 19 generations up
+- Alice, born unknown, ancestor 19 generations up
+- John Colins or Colynes, born 1380, ancestor 19 generations up
+- Emmotte de Kynton, born 1370, ancestor 19 generations up
+- Elizabeth Scaresbrick, born 1375, ancestor 19 generations up
+- Gilbert Barton, born 1366, ancestor 19 generations up
+- Jeanette Radcliffe, born 1367, ancestor 19 generations up
+- Smilston, born 1375, ancestor 19 generations up
+- John Carew Sr, born 1361, ancestor 19 generations up
+- John Carew Sr., born unknown, ancestor 19 generations up
