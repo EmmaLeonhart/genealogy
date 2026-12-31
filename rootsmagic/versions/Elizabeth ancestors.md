@@ -1,14 +1,14 @@
 # Elizabeth ancestors
 
-Reading of 2026-12-31 01:03 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
+Reading of 2026-12-31 01:17 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
 
-- People: 40,896 (641 new, 0 gone since the previous version)
-- Families: 19,707
-- Direct ancestors: 12,921, 17 generations up
+- People: 41,675 (779 new, 0 gone since the previous version)
+- Families: 20,106
+- Direct ancestors: 13,171, 17 generations up
 - Descendants: 0, 0 generations down
-- Everyone else: 27,974
-- With no parent or child in the file: 10,002
-- Without a birth year: 3,558
+- Everyone else: 28,503
+- With no parent or child in the file: 10,221
+- Without a birth year: 3,592
 
 ## Ancestors by generation
 
@@ -30,8 +30,8 @@ Reading of 2026-12-31 01:03 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 13 | 1,343 | 215 |
 | 14 | 1,989 | 398 |
 | 15 | 2,684 | 604 |
-| 16 | 3,481 | 2,967 |
-| 17 | 724 | 712 |
+| 16 | 3,481 | 2,811 |
+| 17 | 974 | 954 |
 
 ## Births by century
 
@@ -39,9 +39,9 @@ Reading of 2026-12-31 01:03 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | --- | ---: |
 | 1100s | 2 |
 | 1200s | 19 |
-| 1300s | 1,802 |
-| 1400s | 12,376 |
-| 1500s | 16,694 |
+| 1300s | 1,905 |
+| 1400s | 12,884 |
+| 1500s | 16,828 |
 | 1600s | 5,120 |
 | 1700s | 1,085 |
 | 1800s | 227 |
@@ -52,43 +52,43 @@ Reading of 2026-12-31 01:03 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 
 | last part of the place | people |
 | --- | ---: |
-| England | 14,834 |
-| United Kingdom | 3,047 |
-| Scotland | 2,690 |
+| England | 15,156 |
+| United Kingdom | 3,095 |
+| Scotland | 2,962 |
 | Germany | 2,251 |
-| Ireland | 1,596 |
+| Ireland | 1,642 |
 | France | 1,003 |
 | Hungary | 846 |
 | Prussia | 846 |
 | Heiliges Römisches Reich | 738 |
 | Deutschland | 682 |
-| Wales | 535 |
-| Netherlands | 525 |
+| Wales | 559 |
+| Netherlands | 527 |
 
 ## Birthplaces of the new people, top 8
 
 | last part of the place | people |
 | --- | ---: |
-| England | 354 |
-| Scotland | 167 |
-| United Kingdom | 62 |
-| Eng. | 4 |
-| Wales | 3 |
-| Inglaterra | 3 |
-| Eng> | 2 |
-| Scotland> | 2 |
+| England | 322 |
+| Scotland | 272 |
+| United Kingdom | 48 |
+| Ireland | 46 |
+| Wales | 24 |
+| Schotland | 4 |
+| Eng. | 2 |
+| Netherlands | 2 |
 
 ## A sample of the new people
 
-- Roger Swynshed, born 1405, ancestor 17 generations up
-- Geoffrey Skrymshire Knight, born 1400, ancestor 17 generations up
-- Roger Swynshed, born 1395, ancestor 17 generations up
-- Margaret de Muschamp, born 1410, ancestor 17 generations up
-- Edward de Muschamp, born 1404, ancestor 17 generations up
-- Margaret Grey, born 1408, ancestor 17 generations up
-- Eleanor Lucy, born 1397, ancestor 17 generations up
-- Thomas de Hopton, born 1399, ancestor 17 generations up
-- Elizabeth Grey, born 1408, ancestor 17 generations up
-- Roger de Widdrington, born 1404, ancestor 17 generations up
-- John Chetwynd, born 1401, ancestor 17 generations up
-- John Chetwynd, born 1393, ancestor 17 generations up
+- Roland FitzOliver, born 1330, ancestor 17 generations up
+- Eleanora Tuite, born 1343, ancestor 17 generations up
+- Hugh Fagan, born 1339, ancestor 17 generations up
+- James White, born 1348, ancestor 17 generations up
+- Margaret O'Neill, born 1350, ancestor 17 generations up
+- John de Naungle,, born 1350, ancestor 17 generations up
+- Lord John Drake, born 1366, ancestor 17 generations up
+- John Drake, born 1362, ancestor 17 generations up
+- Eleanor Rochford, born 1370, ancestor 17 generations up
+- John de Welles Baron of Gainsby, born 1352, ancestor 17 generations up
+- Christopher Berneval, born 1370, ancestor 17 generations up
+- Katherine Kennedy, born 1400, ancestor 17 generations up
