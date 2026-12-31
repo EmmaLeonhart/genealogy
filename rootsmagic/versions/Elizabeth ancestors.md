@@ -1,14 +1,14 @@
 # Elizabeth ancestors
 
-Reading of 2026-12-30 21:02 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
+Reading of 2026-12-30 21:10 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
 
-- People: 28,852 (770 new, 0 gone since the previous version)
-- Families: 13,805
-- Direct ancestors: 8,824, 16 generations up
+- People: 29,128 (276 new, 0 gone since the previous version)
+- Families: 13,943
+- Direct ancestors: 8,932, 16 generations up
 - Descendants: 0, 0 generations down
-- Everyone else: 20,027
-- With no parent or child in the file: 6,787
-- Without a birth year: 2,673
+- Everyone else: 20,195
+- With no parent or child in the file: 6,845
+- Without a birth year: 2,691
 
 ## Ancestors by generation
 
@@ -28,17 +28,18 @@ Reading of 2026-12-30 21:02 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 11 | 647 | 82 |
 | 12 | 939 | 149 |
 | 13 | 1,343 | 215 |
-| 14 | 1,989 | 517 |
-| 15 | 2,471 | 2,253 |
-| 16 | 321 | 320 |
+| 14 | 1,989 | 470 |
+| 15 | 2,546 | 2,303 |
+| 16 | 354 | 353 |
 
 ## Births by century
 
 | years | people |
 | --- | ---: |
-| 1300s | 299 |
-| 1400s | 5,757 |
-| 1500s | 13,696 |
+| 1200s | 1 |
+| 1300s | 368 |
+| 1400s | 5,915 |
+| 1500s | 13,726 |
 | 1600s | 5,111 |
 | 1700s | 1,084 |
 | 1800s | 220 |
@@ -48,43 +49,43 @@ Reading of 2026-12-30 21:02 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 
 | last part of the place | people |
 | --- | ---: |
-| England | 9,759 |
-| United Kingdom | 2,243 |
-| Germany | 1,781 |
-| Scotland | 1,598 |
-| Ireland | 1,291 |
-| Heiliges Römisches Reich | 718 |
-| Hungary | 713 |
-| Prussia | 664 |
-| France | 594 |
-| Deutschland | 573 |
-| Netherlands | 381 |
+| England | 9,768 |
+| United Kingdom | 2,248 |
+| Germany | 1,806 |
+| Scotland | 1,668 |
+| Ireland | 1,292 |
+| Heiliges Römisches Reich | 719 |
+| Hungary | 714 |
+| Prussia | 667 |
+| France | 611 |
+| Deutschland | 578 |
+| Netherlands | 382 |
 | Wales | 303 |
 
 ## Birthplaces of the new people, top 8
 
 | last part of the place | people |
 | --- | ---: |
-| England | 248 |
-| Germany | 115 |
-| United Kingdom | 62 |
-| Austria | 46 |
-| Prussia | 42 |
-| Deutschland | 19 |
-| Österreich | 18 |
-| Bavaria | 14 |
+| Scotland | 70 |
+| Sweden | 29 |
+| Germany | 25 |
+| France | 17 |
+| England | 9 |
+| Deutschland | 5 |
+| United Kingdom | 5 |
+| Sverige | 3 |
 
 ## A sample of the new people
 
-- Grace de Leigh, born 1493, ancestor 16 generations up
-- Anne Hoo I, born 1424, ancestor 16 generations up
-- James Schofield, born 1490, ancestor 16 generations up
-- Geoffrey Boleyn II, born 1406, ancestor 16 generations up
-- Thomas Langley, born 1495, ancestor 16 generations up
-- Cicely Davenport, born 1491, ancestor 16 generations up
-- Alianore Ferrers, born 1450, ancestor 16 generations up
-- Nicholas de Lathom, born 1425, ancestor 16 generations up
-- Elizabeth Heron, born 1449, ancestor 16 generations up
-- Robert Tailboys, born 1451, ancestor 16 generations up
-- Cecily Radclyffe, born 1430, ancestor 16 generations up
-- Alexander Cresnore, born 1431, ancestor 16 generations up
+- Charles Walsh of Shanganagh, born unknown, ancestor 16 generations up
+- Elizabeth Cathcart, born 1442, ancestor 16 generations up
+- Sir Adam Thomas Hugh Wallace of Craigie, born 1442, ancestor 16 generations up
+- George Campbell, born 1449, ancestor 16 generations up
+- Marion Auchinleck, born 1450, ancestor 16 generations up
+- James Drummond Of Goldoch And Ballorchord, born 1444, ancestor 16 generations up
+- Margaret Montgomerie, Countess of Lennox, born 1421, ancestor 16 generations up
+- John Stewart, 1st Earl of Lennox, born 1429, ancestor 16 generations up
+- Janet Graham, born 1430, ancestor 16 generations up
+- Elizabeth Lindsay, born 1445, ancestor 16 generations up
+- John Drummond, 1st Lord Drummond, born 1438, ancestor 16 generations up
+- Euphemia Wallace, born 1440, ancestor 16 generations up
