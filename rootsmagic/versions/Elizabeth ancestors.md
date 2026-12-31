@@ -1,14 +1,14 @@
 # Elizabeth ancestors
 
-Reading of 2026-12-30 19:32 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
+Reading of 2026-12-30 19:47 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
 
-- People: 24,226 (812 new, 0 gone since the previous version)
-- Families: 11,508
-- Direct ancestors: 7,343, 15 generations up
+- People: 25,104 (878 new, 0 gone since the previous version)
+- Families: 11,980
+- Direct ancestors: 7,585, 15 generations up
 - Descendants: 0, 0 generations down
-- Everyone else: 16,882
-- With no parent or child in the file: 5,665
-- Without a birth year: 2,415
+- Everyone else: 17,518
+- With no parent or child in the file: 5,916
+- Without a birth year: 2,454
 
 ## Ancestors by generation
 
@@ -28,18 +28,18 @@ Reading of 2026-12-30 19:32 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 11 | 647 | 82 |
 | 12 | 939 | 149 |
 | 13 | 1,343 | 272 |
-| 14 | 1,891 | 1,067 |
-| 15 | 1,409 | 1,394 |
+| 14 | 1,891 | 930 |
+| 15 | 1,651 | 1,636 |
 
 ## Births by century
 
 | years | people |
 | --- | ---: |
-| 1300s | 109 |
-| 1400s | 3,661 |
-| 1500s | 11,661 |
-| 1600s | 5,066 |
-| 1700s | 1,083 |
+| 1300s | 112 |
+| 1400s | 4,025 |
+| 1500s | 12,129 |
+| 1600s | 5,069 |
+| 1700s | 1,084 |
 | 1800s | 219 |
 | 1900s | 12 |
 
@@ -47,43 +47,43 @@ Reading of 2026-12-30 19:32 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 
 | last part of the place | people |
 | --- | ---: |
-| England | 7,880 |
-| United Kingdom | 1,930 |
-| Scotland | 1,507 |
-| Germany | 1,423 |
+| England | 8,549 |
+| United Kingdom | 2,024 |
+| Scotland | 1,511 |
+| Germany | 1,424 |
 | Ireland | 1,179 |
 | Hungary | 712 |
 | Heiliges Römisches Reich | 708 |
 | Prussia | 520 |
 | Deutschland | 455 |
-| France | 392 |
-| Netherlands | 280 |
-| Wales | 257 |
+| France | 394 |
+| Wales | 283 |
+| Netherlands | 282 |
 
 ## Birthplaces of the new people, top 8
 
 | last part of the place | people |
 | --- | ---: |
-| England | 419 |
-| United Kingdom | 87 |
-| Scotland | 79 |
-| Wales | 41 |
-| France | 28 |
-| Hungary | 13 |
-| Romania | 10 |
-| Eng. | 4 |
+| England | 669 |
+| United Kingdom | 94 |
+| Wales | 26 |
+| Europe | 8 |
+| Scotland | 4 |
+| Eng. | 3 |
+| Netherlands | 2 |
+| England> | 2 |
 
 ## A sample of the new people
 
-- Agnes Wentworth, born 1424, ancestor 15 generations up
-- Robert Constable VII, born 1423, ancestor 15 generations up
-- Sir Ralph de Eure, born 1412, ancestor 15 generations up
-- Lady Eleanor Greystoke, born 1416, ancestor 15 generations up
-- Joan Smyth, born 1442, ancestor 15 generations up
-- John Cromwell, born 1430, ancestor 15 generations up
-- Sarah Ann Whitford, born 1425, ancestor 15 generations up
-- John Petit III, born 1427, ancestor 15 generations up
-- Draper, born unknown, ancestor 15 generations up
-- Draper, born unknown, ancestor 15 generations up
-- Christopher Gonson, born 1446, ancestor 15 generations up
-- Elizabeth Trussell, born 1449, ancestor 15 generations up
+- Thomas Cobb, born 1450, ancestor 15 generations up
+- Alice Bigg, born 1457, ancestor 15 generations up
+- Lady Joan Selwood, born 1463, ancestor 15 generations up
+- Ralph Buckton, born 1469, ancestor 15 generations up
+- Anne Heslarton, born 1473, ancestor 15 generations up
+- John Edward Heneage Esquire, born 1452, ancestor 15 generations up
+- Katherine Wymbish, born 1451, ancestor 15 generations up
+- Johne Inkpen Lewes, born 1500, ancestor 15 generations up
+- Mary Elizabeth Anderson, born 1500, ancestor 15 generations up
+- Robert Blyth, born 1470, ancestor 15 generations up
+- Elisabeth Flydene, born 1492, ancestor 15 generations up
+- Ann Woodhouse, born 1495, ancestor 15 generations up
