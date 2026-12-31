@@ -1,14 +1,14 @@
 # Elizabeth ancestors
 
-Reading of 2026-12-31 05:02 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
+Reading of 2026-12-31 05:17 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
 
-- People: 52,751 (566 new, 0 gone since the previous version)
-- Families: 25,539
-- Direct ancestors: 17,263, 18 generations up
+- People: 52,983 (232 new, 0 gone since the previous version)
+- Families: 25,653
+- Direct ancestors: 17,341, 18 generations up
 - Descendants: 0, 0 generations down
-- Everyone else: 35,487
-- With no parent or child in the file: 12,959
-- Without a birth year: 4,704
+- Everyone else: 35,641
+- With no parent or child in the file: 13,011
+- Without a birth year: 4,709
 
 ## Ancestors by generation
 
@@ -30,19 +30,19 @@ Reading of 2026-12-31 05:02 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 13 | 1,343 | 215 |
 | 14 | 1,989 | 398 |
 | 15 | 2,686 | 520 |
-| 16 | 3,643 | 863 |
-| 17 | 4,434 | 4,007 |
-| 18 | 468 | 460 |
+| 16 | 3,643 | 856 |
+| 17 | 4,449 | 3,976 |
+| 18 | 531 | 522 |
 
 ## Births by century
 
 | years | people |
 | --- | ---: |
 | 1100s | 3 |
-| 1200s | 184 |
-| 1300s | 5,099 |
-| 1400s | 18,569 |
-| 1500s | 17,738 |
+| 1200s | 197 |
+| 1300s | 5,184 |
+| 1400s | 18,694 |
+| 1500s | 17,742 |
 | 1600s | 5,125 |
 | 1700s | 1,086 |
 | 1800s | 230 |
@@ -53,43 +53,43 @@ Reading of 2026-12-31 05:02 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 
 | last part of the place | people |
 | --- | ---: |
-| England | 19,634 |
-| United Kingdom | 3,668 |
-| Scotland | 3,326 |
+| England | 19,678 |
+| United Kingdom | 3,685 |
+| Scotland | 3,418 |
 | Germany | 2,726 |
 | Ireland | 1,899 |
-| France | 1,535 |
-| Prussia | 1,030 |
+| France | 1,536 |
+| Prussia | 1,032 |
 | Hungary | 968 |
-| Wales | 870 |
-| Deutschland | 800 |
+| Wales | 873 |
+| Deutschland | 801 |
 | Heiliges Römisches Reich | 760 |
-| Netherlands | 710 |
+| Netherlands | 711 |
 
 ## Birthplaces of the new people, top 8
 
 | last part of the place | people |
 | --- | ---: |
-| Sweden | 109 |
-| Germany | 57 |
-| France | 29 |
-| Italy | 24 |
-| Sverige | 15 |
-| Portugal | 14 |
-| Netherlands | 11 |
-| Deutschland | 9 |
+| Scotland | 92 |
+| England | 44 |
+| United Kingdom | 17 |
+| Lithuania | 10 |
+| Italy | 4 |
+| Europa | 3 |
+| Wales | 3 |
+| Russia | 2 |
 
 ## A sample of the new people
 
-- Bertha von Falkenstein, born 1308, ancestor 17 generations up
-- Elisabeth von Jülich, born 1311, ancestor 17 generations up
-- Johann II. von Sayn, born 1313, ancestor 17 generations up
-- Reinhard I. von Westerburg, born 1308, ancestor 17 generations up
-- Nicolò de Pellegrini, born 1384, ancestor 17 generations up
-- Angelica Maria Di Nagarola, born 1388, ancestor 17 generations up
-- Francesca Caruli, born unknown, ancestor 17 generations up
-- Antonio Di Arco II, born 1381, ancestor 17 generations up
-- Caterina Benzoni, born 1390, ancestor 17 generations up
-- Marco Antonio Martinengo, born 1370, ancestor 17 generations up
-- Bartolomeo Colleoni, born 1395, ancestor 17 generations up
-- Tisbe Martinengo da Barco, born unknown, ancestor 17 generations up
+- Elizabeth Danielston, born 1387, ancestor 18 generations up
+- Alan Cathcart 8th Laird Carthcart, born 1362, ancestor 18 generations up
+- Janet Maxwell of Carthcart, born 1374, ancestor 18 generations up
+- Robert Maxwell 1st of Calderwood, born 1373, ancestor 18 generations up
+- George Campbell 5th of Loudoun, Sheriff of Ayr, born 1405, ancestor 18 generations up
+- Adam Wallace, born 1410, ancestor 18 generations up
+- Elisabeth Douglas, born 1415, ancestor 18 generations up
+- James Auchinleck of that Ilk, born 1395, ancestor 18 generations up
+- Elizabeth Lennox, born 1380, ancestor 18 generations up
+- Thomas Boyd, 4th Laird Kilmarnock, born 1370, ancestor 18 generations up
+- John Stewart, 1st Seigneur d'Aubigny, born 1381, ancestor 18 generations up
+- Joanna Montgomery, born 1380, ancestor 18 generations up
