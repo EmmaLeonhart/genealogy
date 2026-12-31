@@ -1,14 +1,14 @@
 # Elizabeth ancestors
 
-Reading of 2026-12-30 23:32 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
+Reading of 2026-12-30 23:47 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
 
-- People: 37,069 (675 new, 0 gone since the previous version)
-- Families: 17,871
-- Direct ancestors: 11,559, 17 generations up
+- People: 37,994 (925 new, 0 gone since the previous version)
+- Families: 18,296
+- Direct ancestors: 11,876, 17 generations up
 - Descendants: 0, 0 generations down
-- Everyone else: 25,509
-- With no parent or child in the file: 9,015
-- Without a birth year: 3,317
+- Everyone else: 26,117
+- With no parent or child in the file: 9,262
+- Without a birth year: 3,374
 
 ## Ancestors by generation
 
@@ -29,9 +29,9 @@ Reading of 2026-12-30 23:32 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 12 | 939 | 149 |
 | 13 | 1,343 | 215 |
 | 14 | 1,989 | 464 |
-| 15 | 2,561 | 828 |
-| 16 | 2,898 | 2,804 |
-| 17 | 68 | 68 |
+| 15 | 2,562 | 728 |
+| 16 | 3,074 | 2,887 |
+| 17 | 208 | 206 |
 
 ## Births by century
 
@@ -39,12 +39,12 @@ Reading of 2026-12-30 23:32 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | --- | ---: |
 | 1100s | 1 |
 | 1200s | 4 |
-| 1300s | 1,132 |
-| 1400s | 10,235 |
-| 1500s | 15,944 |
+| 1300s | 1,229 |
+| 1400s | 10,816 |
+| 1500s | 16,133 |
 | 1600s | 5,113 |
 | 1700s | 1,085 |
-| 1800s | 225 |
+| 1800s | 226 |
 | 1900s | 12 |
 | 2000s | 1 |
 
@@ -52,43 +52,43 @@ Reading of 2026-12-30 23:32 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 
 | last part of the place | people |
 | --- | ---: |
-| England | 13,346 |
-| United Kingdom | 2,801 |
-| Scotland | 2,419 |
-| Germany | 1,997 |
-| Ireland | 1,548 |
-| France | 843 |
+| England | 13,744 |
+| United Kingdom | 2,867 |
+| Scotland | 2,420 |
+| Germany | 2,064 |
+| Ireland | 1,588 |
+| France | 889 |
 | Hungary | 842 |
-| Heiliges Römisches Reich | 727 |
-| Prussia | 719 |
-| Deutschland | 627 |
-| Wales | 523 |
-| Netherlands | 487 |
+| Prussia | 786 |
+| Heiliges Römisches Reich | 728 |
+| Deutschland | 646 |
+| Wales | 524 |
+| Netherlands | 494 |
 
 ## Birthplaces of the new people, top 8
 
 | last part of the place | people |
 | --- | ---: |
-| England | 265 |
-| Germany | 69 |
-| Ireland | 60 |
-| United Kingdom | 55 |
-| France | 19 |
-| Prussia | 15 |
-| Scotland | 11 |
-| Bavaria | 10 |
+| England | 398 |
+| Germany | 67 |
+| Prussia | 67 |
+| United Kingdom | 66 |
+| France | 46 |
+| Ireland | 40 |
+| Denmark | 25 |
+| Deutschland | 19 |
 
 ## A sample of the new people
 
-- John Bourke, born 1400, ancestor 17 generations up
-- Iníon Ní Bhriain, born 1410, ancestor 17 generations up
-- de Robert Warham, born 1360, ancestor 17 generations up
-- Robert Warham, born 1360, ancestor 17 generations up
-- Richard Cely, born 1364, ancestor 17 generations up
-- Anne Rawson, born 1368, ancestor 17 generations up
-- John La'Zouche, born 1403, ancestor 17 generations up
-- Elizabeth Grey, born 1409, ancestor 17 generations up
-- Edward Tyrrell of Downham, born 1400, ancestor 17 generations up
-- Anne Pashley, born 1399, ancestor 17 generations up
-- Flann Florence II Mac Giolla Padraic FitzPatrick 15th PGGF, born 1375, ancestor 17 generations up
-- Margery Donnet, born 1408, ancestor 17 generations up
+- Agnes Crophull, born 1371, ancestor 17 generations up
+- Richard Chamberlain, born 1356, ancestor 17 generations up
+- Waldyff Waldiffe, born 1380, ancestor 17 generations up
+- Margaret de Louvaine, born 1372, ancestor 17 generations up
+- Elizabeth de Clifton, born 1397, ancestor 17 generations up
+- John Knyvett, born 1379, ancestor 17 generations up
+- John Whethill, born 1378, ancestor 17 generations up
+- Elizabeth Jamison, born 1373, ancestor 17 generations up
+- Blanch Hawcliffe, born 1372, ancestor 17 generations up
+- Thomas Coningsby, born 1362, ancestor 17 generations up
+- John Raleigh Esquire of Farnborough, born 1379, ancestor 17 generations up
+- Indonea de Cotesford, born 1380, ancestor 17 generations up
