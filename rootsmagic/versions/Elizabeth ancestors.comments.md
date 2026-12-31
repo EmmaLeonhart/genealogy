@@ -82,3 +82,7 @@ On the 11:17 BCDT version, 67,823 people, up 1,180 from 66,643 at 10:17, against
 
 On the 12:17 BCDT version, 70,519 people, up 2,696 from 67,823 at 11:17, against 1,180 the hour before. Direct ancestors rose from 23,169 to 24,309. Nearly all of that is generation 19, which went from 721 to 1,854 people; generation 18 went only from 5,450 to 5,457, and its people with no parents in the file fell from 4,838 to 4,123. Generations 6 to 17 did not change in size in the hour. Births in the 1300s rose from 11,561 to 13,013, in the 1400s from 24,535 to 25,335 and in the 1200s from 991 to 1,249. The newest 998 people were born mostly in England (703), as written, with 13 in Hungary and 11 in Russia.
 
+## 2026-12-31 13:19 BCDT
+
+The export has stopped but has not finished. At 13:17 BCDT there were 72,570 people, the same as at 13:02, and RootsMagic was showing a window titled 'FamilySearch Sign In Required' over its import window. The tree file was last written at 12:50:27, so the download probably stopped at about then, roughly 24 hours after RootsMagic was started (2026-12-30 12:49). Generation 18 still has 3,568 people with no parents in the file, so this version should not be treated as the finished export. Since 12:17: up 2,051 from 70,519; direct ancestors from 24,309 to 25,205; generation 19 from 1,854 to 2,750; births in the 1300s from 13,013 to 13,995. The watch log still says 'downloading' because it goes by processor use, which had fallen from about 20 seconds to about 4 in the 40-second sample.
+
