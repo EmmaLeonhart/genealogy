@@ -1,14 +1,14 @@
 # Elizabeth ancestors
 
-Reading of 2026-12-31 16:32 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
+Reading of 2026-12-31 16:47 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
 
-- People: 75,115 (706 new, 0 gone since the previous version)
-- Families: 36,379
-- Direct ancestors: 26,325, 19 generations up
+- People: 75,806 (691 new, 0 gone since the previous version)
+- Families: 36,688
+- Direct ancestors: 26,617, 19 generations up
 - Descendants: 0, 0 generations down
-- Everyone else: 48,789
-- With no parent or child in the file: 18,298
-- Without a birth year: 6,806
+- Everyone else: 49,188
+- With no parent or child in the file: 18,482
+- Without a birth year: 6,836
 
 ## Ancestors by generation
 
@@ -32,8 +32,8 @@ Reading of 2026-12-31 16:32 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 15 | 2,686 | 520 |
 | 16 | 3,643 | 755 |
 | 17 | 4,637 | 1,139 |
-| 18 | 5,459 | 2,916 |
-| 19 | 3,868 | 3,753 |
+| 18 | 5,461 | 2,747 |
+| 19 | 4,158 | 4,030 |
 
 ## Births by century
 
@@ -42,30 +42,30 @@ Reading of 2026-12-31 16:32 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 100s | 2 |
 | 800s | 2 |
 | 1100s | 15 |
-| 1200s | 1,641 |
-| 1300s | 15,473 |
-| 1400s | 26,564 |
+| 1200s | 1,739 |
+| 1300s | 15,928 |
+| 1400s | 26,671 |
 | 1500s | 18,142 |
 | 1600s | 5,127 |
 | 1700s | 1,091 |
 | 1800s | 237 |
-| 1900s | 14 |
+| 1900s | 15 |
 | 2000s | 1 |
 
 ## Birthplaces, as written, top 12
 
 | last part of the place | people |
 | --- | ---: |
-| England | 29,613 |
-| United Kingdom | 5,118 |
-| Scotland | 4,998 |
-| Germany | 3,234 |
-| France | 2,418 |
-| Ireland | 2,259 |
-| Wales | 1,751 |
-| Prussia | 1,289 |
+| England | 29,996 |
+| United Kingdom | 5,171 |
+| Scotland | 5,099 |
+| Germany | 3,249 |
+| France | 2,430 |
+| Ireland | 2,261 |
+| Wales | 1,764 |
+| Prussia | 1,300 |
 | Hungary | 1,129 |
-| Deutschland | 949 |
+| Deutschland | 951 |
 | Netherlands | 904 |
 | Heiliges Römisches Reich | 791 |
 
@@ -73,26 +73,26 @@ Reading of 2026-12-31 16:32 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 
 | last part of the place | people |
 | --- | ---: |
-| England | 428 |
-| Wales | 111 |
-| United Kingdom | 101 |
-| Of England | 5 |
-| France | 4 |
-| Switzerland | 4 |
-| Eng. | 3 |
-| Ireland | 2 |
+| England | 383 |
+| Scotland | 101 |
+| United Kingdom | 53 |
+| Germany | 15 |
+| Wales | 13 |
+| France | 12 |
+| Prussia | 11 |
+| Eng. | 5 |
 
 ## A sample of the new people
 
-- Emma Bradley, born 1343, ancestor 19 generations up
-- Thomas Peck, born 1345, ancestor 19 generations up
-- Thomas Carminow of Boconnoc, born 1396, ancestor 19 generations up
-- Jane Hill, born 1402, ancestor 19 generations up
-- John Chidderlegh, born 1380, ancestor 19 generations up
-- Margaret Burton, born 1384, ancestor 19 generations up
-- De Wonwell, born 1390, ancestor 19 generations up
-- Nicholas de la Moor, born 1360, ancestor 19 generations up
-- De Wonwell, born 1390, ancestor 19 generations up
-- Hill, born 1365, ancestor 19 generations up
-- Agnes Browne, born 1400, ancestor 19 generations up
-- John Bois, born 1394, ancestor 19 generations up
+- Catherine Summerville, born 1375, ancestor 19 generations up
+- Roger Leeds III, born 1370, ancestor 19 generations up
+- Alexander Cave, born 1335, ancestor 19 generations up
+- Catherine de Grindell, born 1339, ancestor 19 generations up
+- Gerard de Lound, born 1350, ancestor 19 generations up
+- Mary Mussell, born 1354, ancestor 19 generations up
+- Alianor Grene of Exton and Conyngton, born 1358, ancestor 19 generations up
+- Thomas Culpeper of Bayhall, born 1355, ancestor 19 generations up
+- Henry Leftwich, born 1330, ancestor 19 generations up
+- Joan de Burghersh, born 1320, ancestor 19 generations up
+- Margaret Bulkeley, born 1330, ancestor 19 generations up
+- John de Mohun V, born 1320, ancestor 19 generations up
