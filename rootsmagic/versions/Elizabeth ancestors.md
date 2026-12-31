@@ -1,14 +1,14 @@
 # Elizabeth ancestors
 
-Reading of 2026-12-31 05:47 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
+Reading of 2026-12-31 06:02 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
 
-- People: 54,412 (619 new, 0 gone since the previous version)
-- Families: 26,334
-- Direct ancestors: 17,847, 18 generations up
+- People: 55,150 (738 new, 0 gone since the previous version)
+- Families: 26,695
+- Direct ancestors: 18,092, 18 generations up
 - Descendants: 0, 0 generations down
-- Everyone else: 36,564
-- With no parent or child in the file: 13,390
-- Without a birth year: 4,779
+- Everyone else: 37,057
+- With no parent or child in the file: 13,609
+- Without a birth year: 4,834
 
 ## Ancestors by generation
 
@@ -31,20 +31,20 @@ Reading of 2026-12-31 05:47 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 14 | 1,989 | 398 |
 | 15 | 2,686 | 520 |
 | 16 | 3,643 | 856 |
-| 17 | 4,450 | 3,660 |
-| 18 | 1,036 | 1,017 |
+| 17 | 4,450 | 3,499 |
+| 18 | 1,281 | 1,252 |
 
 ## Births by century
 
 | years | people |
 | --- | ---: |
 | 1100s | 4 |
-| 1200s | 198 |
-| 1300s | 5,617 |
-| 1400s | 19,542 |
-| 1500s | 17,817 |
+| 1200s | 201 |
+| 1300s | 5,844 |
+| 1400s | 19,970 |
+| 1500s | 17,841 |
 | 1600s | 5,126 |
-| 1700s | 1,086 |
+| 1700s | 1,087 |
 | 1800s | 230 |
 | 1900s | 12 |
 | 2000s | 1 |
@@ -53,15 +53,15 @@ Reading of 2026-12-31 05:47 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 
 | last part of the place | people |
 | --- | ---: |
-| England | 20,384 |
-| Scotland | 3,816 |
-| United Kingdom | 3,808 |
+| England | 20,833 |
+| Scotland | 3,914 |
+| United Kingdom | 3,880 |
 | Germany | 2,727 |
 | Ireland | 1,947 |
-| France | 1,539 |
+| France | 1,540 |
 | Prussia | 1,032 |
 | Hungary | 968 |
-| Wales | 888 |
+| Wales | 900 |
 | Deutschland | 801 |
 | Heiliges Römisches Reich | 760 |
 | Netherlands | 712 |
@@ -70,26 +70,26 @@ Reading of 2026-12-31 05:47 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 
 | last part of the place | people |
 | --- | ---: |
-| England | 226 |
-| Scotland | 224 |
-| United Kingdom | 54 |
-| Ireland | 48 |
-| Wales | 9 |
-| Eng. | 2 |
-| France | 1 |
-| England. | 1 |
+| England | 449 |
+| Scotland | 98 |
+| United Kingdom | 72 |
+| Wales | 12 |
+| Engl | 6 |
+| Europe | 5 |
+| England> | 3 |
+| Eng | 2 |
 
 ## A sample of the new people
 
-- Richard Berners, born 1381, ancestor 18 generations up
-- Margery, born 1354, ancestor 18 generations up
-- Robert Oxenbridge, born 1354, ancestor 18 generations up
-- Richard DE St Remy, born 1385, ancestor 18 generations up
-- Richard De St Remy, born 1380, ancestor 18 generations up
-- Adam Lavelode, born 1382, ancestor 18 generations up
-- Elizabeth Derwentwater, born 1398, ancestor 18 generations up
-- Nicholas Radcliffe, Knt., born 1365, ancestor 18 generations up
-- Nicholas de Couch, born 1374, ancestor 18 generations up
-- Bowett, born 1380, ancestor 18 generations up
-- John Oliff Alphew Alfegh, born 1376, ancestor 18 generations up
-- John Oliff Alphew Alfegh, born 1375, ancestor 18 generations up
+- Elizabeth Kennedy, born 1349, ancestor 18 generations up
+- John Forbes 'of the Black Lip', 6th Baron of Forbes, born 1332, ancestor 18 generations up
+- Gwilym Morgan, born 1428, ancestor 18 generations up
+- Lucy Llewelyn, born 1430, ancestor 18 generations up
+- Radcliffe, born 1425, ancestor 18 generations up
+- John Rigmaiden, born 1425, ancestor 18 generations up
+- Elizabeth Stoneham, born 1425, ancestor 18 generations up
+- Elizabeth Radcliffe, born 1412, ancestor 18 generations up
+- Thomas Walker, born 1383, ancestor 18 generations up
+- Isabella Colins, born 1398, ancestor 18 generations up
+- Thomas Barton, born 1398, ancestor 18 generations up
+- Agnes Houghton, born 1410, ancestor 18 generations up
