@@ -1,14 +1,14 @@
 # Elizabeth ancestors
 
-Reading of 2026-12-31 04:02 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
+Reading of 2026-12-31 04:17 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
 
-- People: 50,568 (845 new, 0 gone since the previous version)
-- Families: 24,473
-- Direct ancestors: 16,379, 18 generations up
+- People: 50,912 (344 new, 0 gone since the previous version)
+- Families: 24,638
+- Direct ancestors: 16,525, 18 generations up
 - Descendants: 0, 0 generations down
-- Everyone else: 34,188
-- With no parent or child in the file: 12,445
-- Without a birth year: 4,454
+- Everyone else: 34,386
+- With no parent or child in the file: 12,532
+- Without a birth year: 4,499
 
 ## Ancestors by generation
 
@@ -30,8 +30,8 @@ Reading of 2026-12-31 04:02 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 13 | 1,343 | 215 |
 | 14 | 1,989 | 398 |
 | 15 | 2,684 | 593 |
-| 16 | 3,502 | 1,031 |
-| 17 | 3,935 | 3,680 |
+| 16 | 3,502 | 948 |
+| 17 | 4,081 | 3,825 |
 | 18 | 226 | 223 |
 
 ## Births by century
@@ -39,10 +39,10 @@ Reading of 2026-12-31 04:02 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | years | people |
 | --- | ---: |
 | 1100s | 3 |
-| 1200s | 72 |
-| 1300s | 4,234 |
-| 1400s | 17,800 |
-| 1500s | 17,553 |
+| 1200s | 80 |
+| 1300s | 4,354 |
+| 1400s | 17,967 |
+| 1500s | 17,557 |
 | 1600s | 5,123 |
 | 1700s | 1,086 |
 | 1800s | 230 |
@@ -53,43 +53,43 @@ Reading of 2026-12-31 04:02 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 
 | last part of the place | people |
 | --- | ---: |
-| England | 19,032 |
-| United Kingdom | 3,612 |
-| Scotland | 3,322 |
-| Germany | 2,516 |
+| England | 19,149 |
+| United Kingdom | 3,627 |
+| Scotland | 3,323 |
+| Germany | 2,540 |
 | Ireland | 1,892 |
-| France | 1,444 |
-| Prussia | 966 |
+| France | 1,494 |
+| Prussia | 973 |
 | Hungary | 963 |
 | Wales | 868 |
-| Deutschland | 759 |
-| Heiliges Römisches Reich | 754 |
-| Netherlands | 685 |
+| Deutschland | 766 |
+| Heiliges Römisches Reich | 755 |
+| Netherlands | 693 |
 
 ## Birthplaces of the new people, top 8
 
 | last part of the place | people |
 | --- | ---: |
-| England | 280 |
-| France | 78 |
-| Germany | 66 |
-| Prussia | 61 |
-| United Kingdom | 44 |
-| Denmark | 25 |
-| Deutschland | 19 |
-| Holy Roman Empire | 16 |
+| England | 117 |
+| France | 50 |
+| Germany | 24 |
+| United Kingdom | 15 |
+| Europe | 13 |
+| Netherlands | 8 |
+| Prussia | 7 |
+| Deutschland | 7 |
 
 ## A sample of the new people
 
-- Agnes Singleton, born 1410, ancestor 18 generations up
-- Robert Crane I, born 1412, ancestor 18 generations up
-- Alice Lovel, born 1413, ancestor 18 generations up
-- Anders Pedersen Gyldenstierne, born 1409, ancestor 18 generations up
-- Sophia Williams, born 1386, ancestor 18 generations up
-- Robert or Richard Wellinge, born 1387, ancestor 18 generations up
-- Elizabeth Lavenham, born 1392, ancestor 18 generations up
-- John Appleton II, born 1380, ancestor 18 generations up
-- William Skipwith, born 1415, ancestor 18 generations up
-- Agnes Constable, born 1433, ancestor 18 generations up
-- Rhys Griffith, born 1441, ancestor 18 generations up
-- Isabelle Stackpole, born 1443, ancestor 18 generations up
+- Jeanne D'OLHAIN, born unknown, ancestor 17 generations up
+- Jean V de Cunchy, born 1442, ancestor 17 generations up
+- Marguerite DE HAVESKERCKE, born 1442, ancestor 17 generations up
+- Henri DE NEDONCHEL, born 1437, ancestor 17 generations up
+- Nikolaus von Tecklenburg II., born 1365, ancestor 17 generations up
+- Anna Elisabeth of Moers, born unknown, ancestor 17 generations up
+- Jacqueline de BÉTHUNE, born 1396, ancestor 17 generations up
+- Raoul d'Ailly III, born 1385, ancestor 17 generations up
+- Philippe de Bourgogne II Comte de Nevers, born 1389, ancestor 17 generations up
+- Bonne d'Artois Comtesse de Nevers, born 1396, ancestor 17 generations up
+- Agnès de Bourgogne Duchesse d'Bourbon, born 1407, ancestor 17 generations up
+- Charles de Bourbon I, born 1401, ancestor 17 generations up
