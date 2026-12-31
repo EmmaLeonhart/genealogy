@@ -1,14 +1,14 @@
 # Elizabeth ancestors
 
-Reading of 2026-12-31 04:17 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
+Reading of 2026-12-31 04:32 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
 
-- People: 50,912 (344 new, 0 gone since the previous version)
-- Families: 24,638
-- Direct ancestors: 16,525, 18 generations up
+- People: 51,850 (938 new, 0 gone since the previous version)
+- Families: 25,083
+- Direct ancestors: 16,903, 18 generations up
 - Descendants: 0, 0 generations down
-- Everyone else: 34,386
-- With no parent or child in the file: 12,532
-- Without a birth year: 4,499
+- Everyone else: 34,946
+- With no parent or child in the file: 12,782
+- Without a birth year: 4,598
 
 ## Ancestors by generation
 
@@ -29,10 +29,10 @@ Reading of 2026-12-31 04:17 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 12 | 939 | 149 |
 | 13 | 1,343 | 215 |
 | 14 | 1,989 | 398 |
-| 15 | 2,684 | 593 |
-| 16 | 3,502 | 948 |
-| 17 | 4,081 | 3,825 |
-| 18 | 226 | 223 |
+| 15 | 2,686 | 522 |
+| 16 | 3,639 | 1,078 |
+| 17 | 4,084 | 3,676 |
+| 18 | 462 | 454 |
 
 ## Births by century
 
@@ -40,10 +40,10 @@ Reading of 2026-12-31 04:17 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | --- | ---: |
 | 1100s | 3 |
 | 1200s | 80 |
-| 1300s | 4,354 |
-| 1400s | 17,967 |
-| 1500s | 17,557 |
-| 1600s | 5,123 |
+| 1300s | 4,554 |
+| 1400s | 18,426 |
+| 1500s | 17,735 |
+| 1600s | 5,125 |
 | 1700s | 1,086 |
 | 1800s | 230 |
 | 1900s | 12 |
@@ -53,43 +53,43 @@ Reading of 2026-12-31 04:17 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 
 | last part of the place | people |
 | --- | ---: |
-| England | 19,149 |
-| United Kingdom | 3,627 |
-| Scotland | 3,323 |
-| Germany | 2,540 |
-| Ireland | 1,892 |
-| France | 1,494 |
-| Prussia | 973 |
-| Hungary | 963 |
-| Wales | 868 |
-| Deutschland | 766 |
-| Heiliges Römisches Reich | 755 |
-| Netherlands | 693 |
+| England | 19,621 |
+| United Kingdom | 3,667 |
+| Scotland | 3,326 |
+| Germany | 2,572 |
+| Ireland | 1,898 |
+| France | 1,503 |
+| Prussia | 979 |
+| Hungary | 967 |
+| Wales | 870 |
+| Deutschland | 772 |
+| Heiliges Römisches Reich | 756 |
+| Netherlands | 694 |
 
 ## Birthplaces of the new people, top 8
 
 | last part of the place | people |
 | --- | ---: |
-| England | 117 |
-| France | 50 |
-| Germany | 24 |
-| United Kingdom | 15 |
-| Europe | 13 |
-| Netherlands | 8 |
-| Prussia | 7 |
-| Deutschland | 7 |
+| England | 472 |
+| Austria | 82 |
+| Österreich | 67 |
+| United Kingdom | 40 |
+| Germany | 32 |
+| Bavaria | 12 |
+| France | 9 |
+| Switzerland | 7 |
 
 ## A sample of the new people
 
-- Jeanne D'OLHAIN, born unknown, ancestor 17 generations up
-- Jean V de Cunchy, born 1442, ancestor 17 generations up
-- Marguerite DE HAVESKERCKE, born 1442, ancestor 17 generations up
-- Henri DE NEDONCHEL, born 1437, ancestor 17 generations up
-- Nikolaus von Tecklenburg II., born 1365, ancestor 17 generations up
-- Anna Elisabeth of Moers, born unknown, ancestor 17 generations up
-- Jacqueline de BÉTHUNE, born 1396, ancestor 17 generations up
-- Raoul d'Ailly III, born 1385, ancestor 17 generations up
-- Philippe de Bourgogne II Comte de Nevers, born 1389, ancestor 17 generations up
-- Bonne d'Artois Comtesse de Nevers, born 1396, ancestor 17 generations up
-- Agnès de Bourgogne Duchesse d'Bourbon, born 1407, ancestor 17 generations up
-- Charles de Bourbon I, born 1401, ancestor 17 generations up
+- John Asplion, born 1380, ancestor 18 generations up
+- Katherine Brown, born 1380, ancestor 18 generations up
+- Joan Engaine, born 1358, ancestor 18 generations up
+- Baldwin St George Jr, born 1358, ancestor 18 generations up
+- Peter Docwra, born 1330, ancestor 18 generations up
+- William del Greene, born 1350, ancestor 18 generations up
+- Richard Hudleston, born 1345, ancestor 18 generations up
+- Edward Brocket, born 1330, ancestor 18 generations up
+- John Daneys, born 1344, ancestor 18 generations up
+- Agnes Wroth, born 1360, ancestor 18 generations up
+- Roger Haselden, born 1331, ancestor 18 generations up
+- Alice Bunny, born 1333, ancestor 18 generations up
