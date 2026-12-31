@@ -1,14 +1,14 @@
 # Elizabeth ancestors
 
-Reading of 2026-12-30 19:02 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
+Reading of 2026-12-30 19:17 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
 
-- People: 21,965 (979 new, 0 gone since the previous version)
-- Families: 10,350
-- Direct ancestors: 6,582, 15 generations up
+- People: 23,414 (1,449 new, 0 gone since the previous version)
+- Families: 11,074
+- Direct ancestors: 7,087, 15 generations up
 - Descendants: 0, 0 generations down
-- Everyone else: 15,382
-- With no parent or child in the file: 5,089
-- Without a birth year: 2,121
+- Everyone else: 16,326
+- With no parent or child in the file: 5,450
+- Without a birth year: 2,336
 
 ## Ancestors by generation
 
@@ -28,17 +28,17 @@ Reading of 2026-12-30 19:02 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 11 | 647 | 82 |
 | 12 | 939 | 149 |
 | 13 | 1,343 | 272 |
-| 14 | 1,888 | 1,501 |
-| 15 | 651 | 646 |
+| 14 | 1,890 | 1,212 |
+| 15 | 1,154 | 1,142 |
 
 ## Births by century
 
 | years | people |
 | --- | ---: |
-| 1300s | 48 |
-| 1400s | 2,775 |
-| 1500s | 10,651 |
-| 1600s | 5,056 |
+| 1300s | 102 |
+| 1400s | 3,358 |
+| 1500s | 11,243 |
+| 1600s | 5,061 |
 | 1700s | 1,083 |
 | 1800s | 219 |
 | 1900s | 12 |
@@ -47,43 +47,43 @@ Reading of 2026-12-30 19:02 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 
 | last part of the place | people |
 | --- | ---: |
-| England | 6,970 |
-| United Kingdom | 1,729 |
+| England | 7,461 |
+| United Kingdom | 1,843 |
+| Scotland | 1,428 |
 | Germany | 1,423 |
-| Scotland | 1,304 |
-| Ireland | 1,030 |
+| Ireland | 1,178 |
 | Heiliges Römisches Reich | 708 |
-| Hungary | 594 |
-| Prussia | 519 |
+| Hungary | 699 |
+| Prussia | 520 |
 | Deutschland | 455 |
 | France | 364 |
 | Netherlands | 280 |
-| Eng. | 181 |
+| Wales | 216 |
 
 ## Birthplaces of the new people, top 8
 
 | last part of the place | people |
 | --- | ---: |
-| England | 478 |
-| Scotland | 277 |
-| United Kingdom | 102 |
-| Ireland | 20 |
-| Wales | 6 |
-| Ire.> | 4 |
-| England) | 2 |
-| Kingdom of Scotland | 2 |
+| England | 491 |
+| Ireland | 148 |
+| Scotland | 124 |
+| United Kingdom | 114 |
+| Hungary | 105 |
+| Magyarország | 49 |
+| Wales | 39 |
+| Eng. | 14 |
 
 ## A sample of the new people
 
-- Marjory Stewart Dowhill, born 1524, ancestor 15 generations up
-- John Lyndsay 6th of Dowhill, born 1520, ancestor 15 generations up
-- Katherine Erskine of Renfrewshire, born 1510, ancestor 15 generations up
-- Alexander Elphinstone 2nd Lord Elphinstone, born 1510, ancestor 15 generations up
-- Elizabeth Hepburn of Craggis, born 1483, ancestor 15 generations up
-- Alexander Livingston 2nd of Dunipace, born 1488, ancestor 15 generations up
-- Mariota Scrymgeour, born 1453, ancestor 15 generations up
-- James Rhynd, born 1468, ancestor 15 generations up
-- CECILIA WILSON, born 1455, ancestor 15 generations up
-- Robert Arbuthnot 12th Laird of Arbuthnot, born 1454, ancestor 15 generations up
-- Maroun Campbell, born 1456, ancestor 15 generations up
-- Sir Thomas Otterburn, born 1465, ancestor 15 generations up
+- Ann Massey, born 1455, ancestor 15 generations up
+- John Dod of Edge, born 1470, ancestor 15 generations up
+- Ellen Stanley, born 1470, ancestor 15 generations up
+- Cicely Dutton, born 1434, ancestor 15 generations up
+- Sir Nicholas Manley Knight of Poulton, born 1475, ancestor 15 generations up
+- Alice Verney, born unknown, ancestor 15 generations up
+- Isabel Wawne, born 1410, ancestor 15 generations up
+- John Pury, born 1408, ancestor 15 generations up
+- John Greville, born 1399, ancestor 15 generations up
+- Margaret, born 1402, ancestor 15 generations up
+- John Danvers, born 1382, ancestor 15 generations up
+- Alice Aston, born 1433, ancestor 15 generations up
