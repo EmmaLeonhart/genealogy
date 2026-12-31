@@ -1,14 +1,14 @@
 # Elizabeth ancestors
 
-Reading of 2026-12-31 06:32 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
+Reading of 2026-12-31 06:47 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
 
-- People: 57,357 (958 new, 0 gone since the previous version)
-- Families: 27,772
-- Direct ancestors: 18,933, 18 generations up
+- People: 58,124 (767 new, 0 gone since the previous version)
+- Families: 28,139
+- Direct ancestors: 19,258, 18 generations up
 - Descendants: 0, 0 generations down
-- Everyone else: 38,423
-- With no parent or child in the file: 14,140
-- Without a birth year: 5,166
+- Everyone else: 38,865
+- With no parent or child in the file: 14,335
+- Without a birth year: 5,219
 
 ## Ancestors by generation
 
@@ -31,8 +31,8 @@ Reading of 2026-12-31 06:32 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 14 | 1,989 | 398 |
 | 15 | 2,686 | 520 |
 | 16 | 3,643 | 856 |
-| 17 | 4,452 | 2,990 |
-| 18 | 2,120 | 2,069 |
+| 17 | 4,452 | 2,793 |
+| 18 | 2,445 | 2,383 |
 
 ## Births by century
 
@@ -40,13 +40,13 @@ Reading of 2026-12-31 06:32 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | --- | ---: |
 | 100s | 1 |
 | 1100s | 4 |
-| 1200s | 274 |
-| 1300s | 6,739 |
-| 1400s | 20,792 |
-| 1500s | 17,923 |
+| 1200s | 286 |
+| 1300s | 7,099 |
+| 1400s | 21,129 |
+| 1500s | 17,927 |
 | 1600s | 5,126 |
 | 1700s | 1,088 |
-| 1800s | 230 |
+| 1800s | 231 |
 | 1900s | 13 |
 | 2000s | 1 |
 
@@ -54,43 +54,43 @@ Reading of 2026-12-31 06:32 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 
 | last part of the place | people |
 | --- | ---: |
-| England | 21,821 |
-| Scotland | 4,032 |
-| United Kingdom | 3,974 |
-| Germany | 2,728 |
-| Ireland | 2,064 |
-| France | 1,544 |
+| England | 22,317 |
+| Scotland | 4,068 |
+| United Kingdom | 4,024 |
+| Germany | 2,729 |
+| Ireland | 2,070 |
+| France | 1,587 |
+| Wales | 1,053 |
 | Hungary | 1,047 |
-| Wales | 1,046 |
 | Prussia | 1,032 |
 | Deutschland | 801 |
 | Heiliges Römisches Reich | 760 |
-| Netherlands | 712 |
+| Netherlands | 716 |
 
 ## Birthplaces of the new people, top 8
 
 | last part of the place | people |
 | --- | ---: |
-| England | 466 |
-| Scotland | 116 |
-| Ireland | 108 |
-| Wales | 107 |
-| United Kingdom | 54 |
-| Irlanda | 7 |
-| Hungary | 4 |
-| Europe | 3 |
+| England | 496 |
+| United Kingdom | 50 |
+| France | 43 |
+| Scotland | 36 |
+| Wales | 7 |
+| Ireland | 6 |
+| England. | 5 |
+| Holland | 5 |
 
 ## A sample of the new people
 
-- Margit Pósa Pósafi, born unknown, ancestor 18 generations up
-- Máttyus vagyis Máté Palóczy, born 1333, ancestor 18 generations up
-- Simon de Holt, born 1302, ancestor 18 generations up
-- Albreda de Birmingham, born 1304, ancestor 18 generations up
-- Nicholas Durvassal, born 1303, ancestor 18 generations up
-- William de la Spine, born 1262, ancestor 18 generations up
-- Rose de Montfort, born 1303, ancestor 18 generations up
-- Nicholas de Thorndon, born 1300, ancestor 18 generations up
-- Beatrice de Beauchamp, born 1274, ancestor 18 generations up
-- Margery de Durvassal, born 1280, ancestor 18 generations up
-- William Bruley Esquire, born 1270, ancestor 18 generations up
-- Bodon alias Vejteh, Vejtih, vagy Vojchich Comes, born unknown, ancestor 18 generations up
+- Hugh LE BIRD, born 1310, ancestor 18 generations up
+- Lucy LEEKE, born 1310, ancestor 18 generations up
+- David de Wevers, born 1335, ancestor 18 generations up
+- David de Wevers, born 1340, ancestor 18 generations up
+- Matilda, born 1323, ancestor 18 generations up
+- John Mablethorpe of Mablethorpe, born 1319, ancestor 18 generations up
+- Amabel Casse of Tansor and Cotterstock, born 1315, ancestor 18 generations up
+- Margery Whorwood, born 1350, ancestor 18 generations up
+- William Barker De Hallon, born 1349, ancestor 18 generations up
+- Hugh Bickerton, born 1294, ancestor 18 generations up
+- Catherine Egerton, born 1299, ancestor 18 generations up
+- David de Malpas, born 1310, ancestor 18 generations up
