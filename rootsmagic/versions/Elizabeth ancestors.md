@@ -1,14 +1,14 @@
 # Elizabeth ancestors
 
-Reading of 2026-12-31 07:32 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
+Reading of 2026-12-31 07:47 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
 
-- People: 59,803 (532 new, 0 gone since the previous version)
-- Families: 28,958
-- Direct ancestors: 19,924, 18 generations up
+- People: 60,746 (943 new, 0 gone since the previous version)
+- Families: 29,446
+- Direct ancestors: 20,293, 18 generations up
 - Descendants: 0, 0 generations down
-- Everyone else: 39,878
-- With no parent or child in the file: 14,779
-- Without a birth year: 5,337
+- Everyone else: 40,452
+- With no parent or child in the file: 15,013
+- Without a birth year: 5,380
 
 ## Ancestors by generation
 
@@ -31,8 +31,8 @@ Reading of 2026-12-31 07:32 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 14 | 1,989 | 398 |
 | 15 | 2,686 | 520 |
 | 16 | 3,643 | 856 |
-| 17 | 4,454 | 2,387 |
-| 18 | 3,109 | 3,026 |
+| 17 | 4,456 | 2,160 |
+| 18 | 3,476 | 3,378 |
 
 ## Births by century
 
@@ -40,10 +40,10 @@ Reading of 2026-12-31 07:32 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | --- | ---: |
 | 100s | 1 |
 | 1100s | 4 |
-| 1200s | 301 |
-| 1300s | 7,716 |
-| 1400s | 22,012 |
-| 1500s | 17,972 |
+| 1200s | 324 |
+| 1300s | 8,234 |
+| 1400s | 22,363 |
+| 1500s | 17,980 |
 | 1600s | 5,126 |
 | 1700s | 1,088 |
 | 1800s | 232 |
@@ -54,13 +54,13 @@ Reading of 2026-12-31 07:32 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 
 | last part of the place | people |
 | --- | ---: |
-| England | 23,402 |
-| United Kingdom | 4,191 |
-| Scotland | 4,106 |
+| England | 24,064 |
+| United Kingdom | 4,279 |
+| Scotland | 4,135 |
 | Germany | 2,730 |
 | Ireland | 2,073 |
 | France | 1,592 |
-| Wales | 1,182 |
+| Wales | 1,267 |
 | Hungary | 1,061 |
 | Prussia | 1,032 |
 | Deutschland | 801 |
@@ -71,26 +71,26 @@ Reading of 2026-12-31 07:32 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 
 | last part of the place | people |
 | --- | ---: |
-| England | 405 |
-| United Kingdom | 53 |
-| Wales | 34 |
-| England. | 4 |
-| France | 2 |
-| Hampshire | 1 |
-| Eng. | 1 |
-| Northamptonshire | 1 |
+| England | 662 |
+| United Kingdom | 88 |
+| Wales | 85 |
+| Scotland | 29 |
+| Europe | 5 |
+| England> | 3 |
+| Eng | 2 |
+| England. | 2 |
 
 ## A sample of the new people
 
-- Agnes Of Nothingham, born 1357, ancestor 18 generations up
-- John Salerne, born 1353, ancestor 18 generations up
-- Gilbert Shottisbroke Jr, born 1350, ancestor 18 generations up
-- Elizabeth Standon, born 1355, ancestor 18 generations up
-- Robert De Weston, born 1323, ancestor 18 generations up
-- Robert de Weston, born 1318, ancestor 18 generations up
-- THOMAS GYON, born unknown, ancestor 18 generations up
-- MRS. THOMAS GYON, born unknown, ancestor 18 generations up
-- Richard De Havering, born 1300, ancestor 18 generations up
-- Robert De Plecy, born 1310, ancestor 18 generations up
-- Richard de Havering, born 1312, ancestor 18 generations up
-- Robert De Plecy, born 1305, ancestor 18 generations up
+- Boswell, born unknown, ancestor 18 generations up
+- William Stoke, born 1371, ancestor 18 generations up
+- Hugh Bostock, born 1367, ancestor 18 generations up
+- Joan de Heath, born 1432, ancestor 18 generations up
+- James Le Boteler V, born 1410, ancestor 18 generations up
+- Elizabeth, born 1405, ancestor 18 generations up
+- John Pyel, born 1405, ancestor 18 generations up
+- Johanna de Hungerford II, born 1359, ancestor 18 generations up
+- Robert Hussey, born 1354, ancestor 18 generations up
+- Margaret Whitton, born 1364, ancestor 18 generations up
+- Henry De Sydenham, born 1363, ancestor 18 generations up
+- Margaret Holden, born 1422, ancestor 18 generations up
