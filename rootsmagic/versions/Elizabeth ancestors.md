@@ -1,14 +1,14 @@
 # Elizabeth ancestors
 
-Reading of 2026-12-31 10:02 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
+Reading of 2026-12-31 10:17 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
 
-- People: 66,220 (862 new, 0 gone since the previous version)
-- Families: 32,134
-- Direct ancestors: 22,519, 19 generations up
+- People: 66,643 (423 new, 0 gone since the previous version)
+- Families: 32,315
+- Direct ancestors: 22,684, 19 generations up
 - Descendants: 0, 0 generations down
-- Everyone else: 43,700
-- With no parent or child in the file: 16,277
-- Without a birth year: 6,012
+- Everyone else: 43,958
+- With no parent or child in the file: 16,335
+- Without a birth year: 6,033
 
 ## Ancestors by generation
 
@@ -30,10 +30,10 @@ Reading of 2026-12-31 10:02 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 13 | 1,343 | 215 |
 | 14 | 1,989 | 398 |
 | 15 | 2,686 | 520 |
-| 16 | 3,643 | 757 |
-| 17 | 4,634 | 1,429 |
-| 18 | 4,966 | 4,484 |
-| 19 | 558 | 549 |
+| 16 | 3,643 | 755 |
+| 17 | 4,636 | 1,323 |
+| 18 | 5,128 | 4,636 |
+| 19 | 559 | 550 |
 
 ## Births by century
 
@@ -41,10 +41,10 @@ Reading of 2026-12-31 10:02 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | --- | ---: |
 | 100s | 2 |
 | 800s | 2 |
-| 1100s | 7 |
-| 1200s | 624 |
-| 1300s | 10,718 |
-| 1400s | 24,291 |
+| 1100s | 9 |
+| 1200s | 786 |
+| 1300s | 10,927 |
+| 1400s | 24,320 |
 | 1500s | 18,100 |
 | 1600s | 5,127 |
 | 1700s | 1,089 |
@@ -56,43 +56,43 @@ Reading of 2026-12-31 10:02 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 
 | last part of the place | people |
 | --- | ---: |
-| England | 25,410 |
+| England | 25,413 |
 | United Kingdom | 4,468 |
 | Scotland | 4,227 |
-| Germany | 3,055 |
-| France | 2,271 |
+| Germany | 3,168 |
+| France | 2,274 |
 | Ireland | 2,141 |
 | Wales | 1,283 |
-| Prussia | 1,201 |
+| Prussia | 1,267 |
 | Hungary | 1,063 |
-| Deutschland | 926 |
-| Netherlands | 875 |
-| Heiliges Römisches Reich | 777 |
+| Deutschland | 942 |
+| Netherlands | 879 |
+| Heiliges Römisches Reich | 782 |
 
 ## Birthplaces of the new people, top 8
 
 | last part of the place | people |
 | --- | ---: |
-| England | 445 |
-| Österreich | 61 |
-| United Kingdom | 57 |
-| Austria | 52 |
-| France | 17 |
-| Bavaria | 17 |
-| Germany | 15 |
-| Czechoslovakia | 14 |
+| Germany | 113 |
+| Prussia | 66 |
+| Thuringia | 16 |
+| Deutschland | 16 |
+| Europe | 16 |
+| Holy Roman Empire | 10 |
+| Duitsland | 9 |
+| Saxony | 8 |
 
 ## A sample of the new people
 
-- Joan Staveley, born 1310, ancestor 19 generations up
-- Thomas Towers, born 1305, ancestor 19 generations up
-- Joan Issabella, born 1312, ancestor 19 generations up
-- Robert de Stavelegh, born 1311, ancestor 19 generations up
-- Sybil de Longchamps, born 1212, ancestor 19 generations up
-- John IV Leeke, born 1308, ancestor 19 generations up
-- John de Vaux, born 1220, ancestor 19 generations up
-- Joan de Grey, born 1306, ancestor 19 generations up
-- Philip Calcroft, born 1309, ancestor 19 generations up
-- John le Brett, born 1290, ancestor 19 generations up
-- Alice Kirketon, born 1304, ancestor 19 generations up
-- Thomas de Chaworth, born unknown, ancestor 19 generations up
+- John Salmons, born 1359, ancestor 19 generations up
+- Walter von Barby, born 1231, ancestor 18 generations up
+- Luitgard von Warberg, born 1239, ancestor 18 generations up
+- Albrecht III von Gleichen, born 1235, ancestor 18 generations up
+- Cecilie Margrethe Ebensdatter, born 1230, ancestor 18 generations up
+- Siegfried I von Anhalt, born 1230, ancestor 18 generations up
+- Kristina Birgersdotter, born 1245, ancestor 18 generations up
+- Ingeborg Pedersdatter Strange, born 1210, ancestor 18 generations up
+- Sofiya Daniilovna of Galicia, born 1244, ancestor 18 generations up
+- Heinrich V. von Schwarzburg-Blankenburg, born 1235, ancestor 18 generations up
+- Svantepolk Knutsson, born 1227, ancestor 18 generations up
+- Benedicta Sunesdotter, born 1220, ancestor 18 generations up
