@@ -90,3 +90,7 @@ The export has stopped but has not finished. At 13:17 BCDT there were 72,570 peo
 
 The export has resumed. On the 15:32 BCDT version there are 72,878 people, 308 more than the 72,570 it held from 13:02 to 15:17, and nobody was lost. The 'FamilySearch Sign In Required' window seen from 13:18 to 15:18 is closed. Direct ancestors rose from 25,205 to 25,337 and generation 19 from 2,750 to 2,883; generation 18 people with no parents in the file fell from 3,568 to 3,487. The new people were born mostly in England (209), then Scotland (32), as written. So the same export carried on from where it stopped. It lost about two and a half hours, from about 12:50.
 
+## 2026-12-31 16:34 BCDT
+
+On the 16:32 BCDT version, 75,115 people, up 2,237 from 72,878 at 15:32, the first full hour since the export resumed. Direct ancestors rose from 25,337 to 26,325. Nearly all of that is generation 19, which went from 2,883 to 3,868 people; generation 18 people with no parents in the file fell from 3,487 to 2,916. Generations 6 to 17 did not change in the hour. Births in the 1300s rose from 14,151 to 15,473, in the 1400s from 26,005 to 26,564 and in the 1200s from 1,468 to 1,641. The newest 706 people were born mostly in England (428), Wales (111) and places giving only United Kingdom (101), as written.
+
