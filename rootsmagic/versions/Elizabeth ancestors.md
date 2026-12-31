@@ -1,14 +1,14 @@
 # Elizabeth ancestors
 
-Reading of 2026-12-31 12:32 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
+Reading of 2026-12-31 12:47 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
 
-- People: 71,530 (1,011 new, 0 gone since the previous version)
-- Families: 34,639
-- Direct ancestors: 24,767, 19 generations up
+- People: 72,512 (982 new, 0 gone since the previous version)
+- Families: 35,117
+- Direct ancestors: 25,178, 19 generations up
 - Descendants: 0, 0 generations down
-- Everyone else: 46,762
-- With no parent or child in the file: 17,455
-- Without a birth year: 6,543
+- Everyone else: 47,333
+- With no parent or child in the file: 17,704
+- Without a birth year: 6,601
 
 ## Ancestors by generation
 
@@ -32,8 +32,8 @@ Reading of 2026-12-31 12:32 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 15 | 2,686 | 520 |
 | 16 | 3,643 | 755 |
 | 17 | 4,637 | 1,139 |
-| 18 | 5,456 | 3,837 |
-| 19 | 2,313 | 2,263 |
+| 18 | 5,457 | 3,585 |
+| 19 | 2,723 | 2,658 |
 
 ## Births by century
 
@@ -41,11 +41,11 @@ Reading of 2026-12-31 12:32 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | --- | ---: |
 | 100s | 2 |
 | 800s | 2 |
-| 1100s | 13 |
-| 1200s | 1,374 |
-| 1300s | 13,478 |
-| 1400s | 25,527 |
-| 1500s | 18,122 |
+| 1100s | 15 |
+| 1200s | 1,467 |
+| 1300s | 13,966 |
+| 1400s | 25,862 |
+| 1500s | 18,128 |
 | 1600s | 5,127 |
 | 1700s | 1,090 |
 | 1800s | 237 |
@@ -56,43 +56,43 @@ Reading of 2026-12-31 12:32 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 
 | last part of the place | people |
 | --- | ---: |
-| England | 27,464 |
-| Scotland | 4,871 |
-| United Kingdom | 4,753 |
+| England | 28,022 |
+| Scotland | 4,920 |
+| United Kingdom | 4,818 |
 | Germany | 3,232 |
-| France | 2,337 |
-| Ireland | 2,252 |
-| Wales | 1,380 |
+| France | 2,403 |
+| Ireland | 2,253 |
+| Wales | 1,496 |
 | Prussia | 1,289 |
 | Hungary | 1,116 |
 | Deutschland | 949 |
-| Netherlands | 895 |
+| Netherlands | 904 |
 | Heiliges Römisches Reich | 791 |
 
 ## Birthplaces of the new people, top 8
 
 | last part of the place | people |
 | --- | ---: |
-| England | 241 |
-| Scotland | 74 |
-| Ireland | 69 |
-| Wales | 65 |
-| Hungary | 39 |
-| United Kingdom | 36 |
-| Italy | 12 |
-| Irlanda | 12 |
+| England | 558 |
+| Wales | 116 |
+| France | 66 |
+| United Kingdom | 65 |
+| Scotland | 49 |
+| Netherlands | 9 |
+| Europe | 6 |
+| Eng. | 2 |
 
 ## A sample of the new people
 
-- William Osborne of Kent, born 1390, ancestor 19 generations up
-- Glanda Kambilla Kiev Russia, born 1286, ancestor 19 generations up
-- Glanda Kambilla GRAND PRINCE Of KIEV Of ALL RUSSIAS, born 1280, ancestor 19 generations up
-- Vladimir Rostov, born 1331, ancestor 19 generations up
-- Владимир Константинович Ростовский, born 1330, ancestor 19 generations up
-- Vasili Konstantinovich of Rostov, born 1291, ancestor 19 generations up
-- Андрей Фёдорович Ростовский, born 1330, ancestor 19 generations up
-- Demeter, born unknown, ancestor 19 generations up
-- János Mikola, born unknown, ancestor 19 generations up
-- Mihály, born unknown, ancestor 19 generations up
-- N, born unknown, ancestor 19 generations up
-- Balázs Széchy, born unknown, ancestor 19 generations up
+- Elizabeth Douglas, born 1330, ancestor 19 generations up
+- Joanna Baird, born 1322, ancestor 19 generations up
+- Alexander Stewart of Darnley and Crookston, born 1320, ancestor 19 generations up
+- Elizabeth Douglas, born 1305, ancestor 19 generations up
+- Aonghus Og MacDonald Lord of the Isles, born 1272, ancestor 19 generations up
+- Thomas Somerville 6th of Linton, born 1290, ancestor 19 generations up
+- Mariot Margaret de Dundee, born 1290, ancestor 19 generations up
+- Mariata MacGregor, born 1306, ancestor 19 generations up
+- Iain Campbell Of Ardscotinish, born 1285, ancestor 19 generations up
+- Dougal Campbell of Auchinbreck, born 1312, ancestor 19 generations up
+- Elizabeth de Shareshull, born 1318, ancestor 19 generations up
+- Henry de La Poyle, born 1310, ancestor 19 generations up
