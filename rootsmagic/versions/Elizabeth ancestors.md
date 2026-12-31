@@ -1,14 +1,14 @@
 # Elizabeth ancestors
 
-Reading of 2026-12-31 00:02 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
+Reading of 2026-12-31 00:17 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
 
-- People: 38,333 (339 new, 0 gone since the previous version)
-- Families: 18,464
-- Direct ancestors: 12,038, 17 generations up
+- People: 39,353 (1,020 new, 0 gone since the previous version)
+- Families: 18,940
+- Direct ancestors: 12,389, 17 generations up
 - Descendants: 0, 0 generations down
-- Everyone else: 26,294
-- With no parent or child in the file: 9,328
-- Without a birth year: 3,416
+- Everyone else: 26,963
+- With no parent or child in the file: 9,608
+- Without a birth year: 3,476
 
 ## Ancestors by generation
 
@@ -28,23 +28,23 @@ Reading of 2026-12-31 00:02 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 11 | 647 | 82 |
 | 12 | 939 | 149 |
 | 13 | 1,343 | 215 |
-| 14 | 1,989 | 454 |
-| 15 | 2,580 | 671 |
-| 16 | 3,218 | 3,030 |
-| 17 | 208 | 206 |
+| 14 | 1,989 | 398 |
+| 15 | 2,684 | 731 |
+| 16 | 3,274 | 2,969 |
+| 17 | 399 | 393 |
 
 ## Births by century
 
 | years | people |
 | --- | ---: |
-| 1100s | 1 |
-| 1200s | 4 |
-| 1300s | 1,283 |
-| 1400s | 11,011 |
-| 1500s | 16,181 |
-| 1600s | 5,113 |
+| 1100s | 2 |
+| 1200s | 13 |
+| 1300s | 1,424 |
+| 1400s | 11,501 |
+| 1500s | 16,494 |
+| 1600s | 5,118 |
 | 1700s | 1,085 |
-| 1800s | 226 |
+| 1800s | 227 |
 | 1900s | 12 |
 | 2000s | 1 |
 
@@ -52,43 +52,43 @@ Reading of 2026-12-31 00:02 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 
 | last part of the place | people |
 | --- | ---: |
-| England | 13,833 |
-| United Kingdom | 2,882 |
-| Scotland | 2,420 |
-| Germany | 2,078 |
-| Ireland | 1,588 |
-| France | 949 |
+| England | 14,290 |
+| United Kingdom | 2,932 |
+| Scotland | 2,423 |
+| Germany | 2,169 |
+| Ireland | 1,593 |
+| France | 976 |
 | Hungary | 844 |
-| Prussia | 792 |
-| Heiliges Römisches Reich | 732 |
-| Deutschland | 654 |
-| Wales | 524 |
-| Netherlands | 506 |
+| Prussia | 809 |
+| Heiliges Römisches Reich | 733 |
+| Deutschland | 668 |
+| Wales | 529 |
+| Netherlands | 509 |
 
 ## Birthplaces of the new people, top 8
 
 | last part of the place | people |
 | --- | ---: |
-| England | 89 |
-| France | 60 |
-| United Kingdom | 15 |
-| Germany | 14 |
-| Netherlands | 12 |
-| Österreich | 10 |
-| Deutschland | 8 |
-| Austria | 7 |
+| England | 457 |
+| Germany | 91 |
+| Österreich | 51 |
+| United Kingdom | 50 |
+| Austria | 48 |
+| France | 27 |
+| Bavaria | 20 |
+| Prussia | 17 |
 
 ## A sample of the new people
 
-- Gerard van Culemborg II, born 1410, ancestor 16 generations up
-- Elisabeth van Buren, born 1422, ancestor 16 generations up
-- Otto von Wijlich, born 1410, ancestor 16 generations up
-- Elbert Jan Arnoud von Alphen, born 1390, ancestor 16 generations up
-- Mechtild van Culemborg Werth, born 1418, ancestor 16 generations up
-- David de Fromessant, born 1400, ancestor 16 generations up
-- Mahaut de Courteville, born 1410, ancestor 16 generations up
-- Guillaume " Le Bon" De Cresecques, born 1350, ancestor 16 generations up
-- Marie van Nieuwkercke, born 1410, ancestor 16 generations up
-- Jean de Thiennes, born 1405, ancestor 16 generations up
-- Marie d'Harcourt, born 1392, ancestor 16 generations up
-- Antoine DE HAVESKERCKE, born 1442, ancestor 16 generations up
+- Wyther, born unknown, ancestor 17 generations up
+- Katherine Asplion, born 1395, ancestor 17 generations up
+- Thomas Manningham ,County escheator, J.P. M.P., born 1399, ancestor 17 generations up
+- John St George, born 1380, ancestor 17 generations up
+- Matilda Coggeshall of Codham Hall, born 1388, ancestor 17 generations up
+- Roger Docwra, born 1370, ancestor 17 generations up
+- William Grene, born 1386, ancestor 17 generations up
+- Agnes Hudleston, born 1386, ancestor 17 generations up
+- Elizabeth Brocket, born 1370, ancestor 17 generations up
+- John Daneys, born 1370, ancestor 17 generations up
+- Elizabeth Tiptoft, born 1385, ancestor 17 generations up
+- Thomas Haselden, born 1354, ancestor 17 generations up
