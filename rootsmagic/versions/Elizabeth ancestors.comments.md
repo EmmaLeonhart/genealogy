@@ -78,3 +78,7 @@ On the 10:17 BCDT version, 66,643 people, up 2,065 from 64,578 at 09:17, against
 
 On the 11:17 BCDT version, 67,823 people, up 1,180 from 66,643 at 10:17, against 2,065 the hour before. Direct ancestors rose from 22,684 to 23,169. Generation 19 went from 559 to 721 people and generation 18 from 5,128 to 5,450; generation 17 people with no parents in the file fell from 1,323 to 1,140. Generations 6 to 16 did not change in the hour. Births in the 1200s rose from 786 to 991, in the 1300s from 10,927 to 11,561 and in the 1400s from 24,320 to 24,535. The newest 260 people were born mostly in England (209), as written. Out-of-place birth year: John Vaughan (1845) is placed 19 generations up, where most of the others sampled were born in the 1300s, so either the date or a link looks wrong; not checked.
 
+## 2026-12-31 12:18 BCDT
+
+On the 12:17 BCDT version, 70,519 people, up 2,696 from 67,823 at 11:17, against 1,180 the hour before. Direct ancestors rose from 23,169 to 24,309. Nearly all of that is generation 19, which went from 721 to 1,854 people; generation 18 went only from 5,450 to 5,457, and its people with no parents in the file fell from 4,838 to 4,123. Generations 6 to 17 did not change in size in the hour. Births in the 1300s rose from 11,561 to 13,013, in the 1400s from 24,535 to 25,335 and in the 1200s from 991 to 1,249. The newest 998 people were born mostly in England (703), as written, with 13 in Hungary and 11 in Russia.
+
