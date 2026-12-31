@@ -121,8 +121,16 @@ def main():
         f = (( ln[3:] if ln.startswith("wd:Q") else ln).replace("\twd:Q", "\tQ").replace(",wd:Q", ",Q").replace(";wd:Q", ";Q").replace("|wd:Q", "|Q") for ln in f)  # name-ambiguity-resolved.csv stores wd:Qn (2026-11-29)
         for row in csv.DictReader(f):
             if row["kind"] == "given" and row["name"] in needed:
-                found[row["name"]] = [q.strip() for q in row["qid"].split("|")
-                                      if q.strip()]
+                # ⛔ Strip the namespace PER CANDIDATE, not by rewriting the line.
+                # The line rewrite above replaces "|wd:Q", and this column separates with " | " --
+                # a pipe, a SPACE, then wd:Q -- so it never matched the second candidate onwards.
+                # "wd:Q118322765 | wd:Q18002399" came through as
+                # ["Q118322765", "wd:Q18002399"], and the second, still carrying its prefix, matched
+                # nothing in `classes` (whose keys are bare). `exact` then held ONE candidate and the
+                # sex rule fired on it, which is how Martin resolved to Мартин -- the exact outcome
+                # this script's own docstring says would be wrong. Found 2026-12-30.
+                found[row["name"]] = [q.strip().removeprefix("wd:")
+                                      for q in row["qid"].split("|") if q.strip()]
 
     out = []
     for token, sex in sorted(needed.items()):
