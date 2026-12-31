@@ -1,14 +1,14 @@
 # Elizabeth ancestors
 
-Reading of 2026-12-30 20:02 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
+Reading of 2026-12-30 20:17 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
 
-- People: 25,827 (723 new, 0 gone since the previous version)
-- Families: 12,327
-- Direct ancestors: 7,822, 15 generations up
+- People: 26,603 (776 new, 0 gone since the previous version)
+- Families: 12,689
+- Direct ancestors: 8,063, 15 generations up
 - Descendants: 0, 0 generations down
-- Everyone else: 18,004
-- With no parent or child in the file: 6,087
-- Without a birth year: 2,505
+- Everyone else: 18,539
+- With no parent or child in the file: 6,251
+- Without a birth year: 2,573
 
 ## Ancestors by generation
 
@@ -27,18 +27,18 @@ Reading of 2026-12-30 20:02 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 10 | 435 | 59 |
 | 11 | 647 | 82 |
 | 12 | 939 | 149 |
-| 13 | 1,343 | 269 |
-| 14 | 1,890 | 788 |
-| 15 | 1,889 | 1,873 |
+| 13 | 1,343 | 264 |
+| 14 | 1,899 | 655 |
+| 15 | 2,121 | 2,100 |
 
 ## Births by century
 
 | years | people |
 | --- | ---: |
-| 1300s | 148 |
-| 1400s | 4,450 |
-| 1500s | 12,340 |
-| 1600s | 5,069 |
+| 1300s | 182 |
+| 1400s | 4,720 |
+| 1500s | 12,742 |
+| 1600s | 5,071 |
 | 1700s | 1,084 |
 | 1800s | 219 |
 | 1900s | 12 |
@@ -47,43 +47,43 @@ Reading of 2026-12-30 20:02 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 
 | last part of the place | people |
 | --- | ---: |
-| England | 8,747 |
-| United Kingdom | 2,049 |
+| England | 8,879 |
+| United Kingdom | 2,077 |
+| Germany | 1,591 |
 | Scotland | 1,584 |
-| Germany | 1,518 |
-| Ireland | 1,179 |
-| Heiliges Römisches Reich | 714 |
+| Ireland | 1,181 |
+| Heiliges Römisches Reich | 716 |
 | Hungary | 713 |
-| Prussia | 545 |
-| Deutschland | 475 |
-| France | 435 |
-| Netherlands | 332 |
-| Wales | 293 |
+| Prussia | 568 |
+| Deutschland | 504 |
+| France | 503 |
+| Netherlands | 365 |
+| Wales | 295 |
 
 ## Birthplaces of the new people, top 8
 
 | last part of the place | people |
 | --- | ---: |
-| England | 198 |
-| Germany | 94 |
-| Scotland | 73 |
-| Netherlands | 50 |
-| France | 41 |
-| United Kingdom | 25 |
-| Prussia | 25 |
-| Deutschland | 20 |
+| England | 132 |
+| Germany | 73 |
+| France | 68 |
+| Czechoslovakia | 48 |
+| Netherlands | 33 |
+| Belgium | 31 |
+| Deutschland | 29 |
+| United Kingdom | 28 |
 
 ## A sample of the new people
 
-- Joan de Arches, born 1412, ancestor 15 generations up
-- John Dinham IV, born 1405, ancestor 15 generations up
-- Walter Skull, born 1438, ancestor 15 generations up
-- Frances Winchcombe, born 1423, ancestor 15 generations up
-- John Harley, born 1439, ancestor 15 generations up
-- Eleanor de Cornwall, born 1430, ancestor 15 generations up
-- Richard Croft, born 1430, ancestor 15 generations up
-- John Sothill Esquire, born 1405, ancestor 15 generations up
-- Joan Poucher, born 1371, ancestor 15 generations up
-- William de Villiers Knt, born 1397, ancestor 15 generations up
-- Johanna Hackluyt, born 1435, ancestor 15 generations up
-- Joan de Bellers, born 1396, ancestor 15 generations up
+- Kraft V. von Hohenstaufen-Waldenburg, born 1412, ancestor 15 generations up
+- Johann I. "Major von Koblenz" von der Leyen, born 1398, ancestor 15 generations up
+- Kunigunde von und zu Eltz, born 1408, ancestor 15 generations up
+- Johanna Gräfin von Salm, born 1461, ancestor 15 generations up
+- Arnold VII von Sierck, Herr von Frauenberg, Graf von Montcler, born 1403, ancestor 15 generations up
+- Eva von Dhaun-Kyrburg, born 1412, ancestor 15 generations up
+- Jeanne de Joinville, born 1394, ancestor 15 generations up
+- Johann von SALM III, born 1364, ancestor 15 generations up
+- Margaretha von Habsburg Österreich, born 1395, ancestor 15 generations up
+- Henry XVI von Bayern-Landschut, born 1386, ancestor 15 generations up
+- Eberhard IV von Württemberg, born 1388, ancestor 15 generations up
+- Henriette de Montbéliard, born 1387, ancestor 15 generations up
