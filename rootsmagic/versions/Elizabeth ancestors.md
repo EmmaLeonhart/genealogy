@@ -1,14 +1,14 @@
 # Elizabeth ancestors
 
-Reading of 2026-12-31 03:02 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
+Reading of 2026-12-31 03:17 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
 
-- People: 47,378 (643 new, 0 gone since the previous version)
-- Families: 22,971
-- Direct ancestors: 15,209, 17 generations up
+- People: 48,061 (683 new, 0 gone since the previous version)
+- Families: 23,291
+- Direct ancestors: 15,505, 17 generations up
 - Descendants: 0, 0 generations down
-- Everyone else: 32,168
-- With no parent or child in the file: 11,734
-- Without a birth year: 4,150
+- Everyone else: 32,555
+- With no parent or child in the file: 11,866
+- Without a birth year: 4,220
 
 ## Ancestors by generation
 
@@ -29,19 +29,19 @@ Reading of 2026-12-31 03:02 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 12 | 939 | 149 |
 | 13 | 1,343 | 215 |
 | 14 | 1,989 | 398 |
-| 15 | 2,684 | 604 |
-| 16 | 3,484 | 1,571 |
-| 17 | 3,009 | 2,922 |
+| 15 | 2,684 | 603 |
+| 16 | 3,485 | 1,398 |
+| 17 | 3,304 | 3,213 |
 
 ## Births by century
 
 | years | people |
 | --- | ---: |
 | 1100s | 2 |
-| 1200s | 41 |
-| 1300s | 3,233 |
-| 1400s | 16,156 |
-| 1500s | 17,347 |
+| 1200s | 58 |
+| 1300s | 3,560 |
+| 1400s | 16,415 |
+| 1500s | 17,357 |
 | 1600s | 5,122 |
 | 1700s | 1,086 |
 | 1800s | 228 |
@@ -52,43 +52,43 @@ Reading of 2026-12-31 03:02 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 
 | last part of the place | people |
 | --- | ---: |
-| England | 18,297 |
-| United Kingdom | 3,500 |
+| England | 18,363 |
+| United Kingdom | 3,504 |
 | Scotland | 3,315 |
-| Germany | 2,261 |
+| Germany | 2,370 |
 | Ireland | 1,790 |
-| France | 1,130 |
-| Hungary | 960 |
-| Prussia | 853 |
-| Wales | 851 |
-| Heiliges Römisches Reich | 738 |
-| Deutschland | 684 |
-| Netherlands | 536 |
+| France | 1,195 |
+| Hungary | 961 |
+| Prussia | 877 |
+| Wales | 852 |
+| Heiliges Römisches Reich | 744 |
+| Deutschland | 714 |
+| Netherlands | 611 |
 
 ## Birthplaces of the new people, top 8
 
 | last part of the place | people |
 | --- | ---: |
-| England | 287 |
-| Scotland | 102 |
-| France | 88 |
-| United Kingdom | 37 |
-| Wales | 13 |
-| Germany | 8 |
-| Prussia | 7 |
-| ? | 6 |
+| Germany | 109 |
+| Netherlands | 75 |
+| England | 66 |
+| France | 65 |
+| Nederland | 37 |
+| Deutschland | 30 |
+| Prussia | 24 |
+| Neth. | 11 |
 
 ## A sample of the new people
 
-- Joan Beauchamp, born 1365, ancestor 17 generations up
-- Ralph Bracebridge III, born 1340, ancestor 17 generations up
-- William Brokesby, born 1376, ancestor 17 generations up
-- Joan Alderwich, born 1375, ancestor 17 generations up
-- Margaret Tempest, born 1382, ancestor 17 generations up
-- Richard Radcliffe, born 1357, ancestor 17 generations up
-- Joan Warren, born 1379, ancestor 17 generations up
-- Nicholas de Warren, born 1370, ancestor 17 generations up
-- Nicholas de Longford IV, born 1378, ancestor 17 generations up
-- Agnes Wynnington, born 1375, ancestor 17 generations up
-- Richard de Bulkeley, born 1369, ancestor 17 generations up
-- John de Ludlow, born 1360, ancestor 17 generations up
+- Agnes Gräfin von Dietz, born 1346, ancestor 17 generations up
+- Eberhard V von Katzenelnbogen, born 1322, ancestor 17 generations up
+- Elisabeth von Nassau-Wiesbaden-Idstein, born 1343, ancestor 17 generations up
+- Diether VIII von Katzenelnbogen, born 1342, ancestor 17 generations up
+- Bernhard I. von Solms-Braunfels, born 1328, ancestor 17 generations up
+- Agnes Gräfin von Falkenstein-Münzenberg, born 1335, ancestor 17 generations up
+- Philipp VI von Falkenstein-Münzenberg, born 1320, ancestor 17 generations up
+- Gostya von Ahaus, born 1326, ancestor 17 generations up
+- Oda van Horne, born 1325, ancestor 17 generations up
+- Berthe von Westerburg, born 1356, ancestor 17 generations up
+- Walram Graf von Nassau-Wiesbaden-Idstein IV, born 1354, ancestor 17 generations up
+- Jan II van Polanen Wassenaar, born 1318, ancestor 17 generations up
