@@ -1,14 +1,14 @@
 # Elizabeth ancestors
 
-Reading of 2026-12-31 08:32 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
+Reading of 2026-12-31 08:47 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
 
-- People: 62,810 (869 new, 0 gone since the previous version)
-- Families: 30,451
-- Direct ancestors: 21,112, 18 generations up
+- People: 63,289 (479 new, 0 gone since the previous version)
+- Families: 30,684
+- Direct ancestors: 21,326, 18 generations up
 - Descendants: 0, 0 generations down
-- Everyone else: 41,697
-- With no parent or child in the file: 15,467
-- Without a birth year: 5,635
+- Everyone else: 41,962
+- With no parent or child in the file: 15,563
+- Without a birth year: 5,706
 
 ## Ancestors by generation
 
@@ -30,9 +30,9 @@ Reading of 2026-12-31 08:32 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 13 | 1,343 | 215 |
 | 14 | 1,989 | 398 |
 | 15 | 2,686 | 520 |
-| 16 | 3,643 | 843 |
-| 17 | 4,477 | 1,700 |
-| 18 | 4,274 | 4,159 |
+| 16 | 3,643 | 839 |
+| 17 | 4,485 | 1,576 |
+| 18 | 4,480 | 4,357 |
 
 ## Births by century
 
@@ -40,10 +40,10 @@ Reading of 2026-12-31 08:32 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | --- | ---: |
 | 100s | 2 |
 | 1100s | 4 |
-| 1200s | 477 |
-| 1300s | 9,272 |
-| 1400s | 22,970 |
-| 1500s | 17,990 |
+| 1200s | 518 |
+| 1300s | 9,513 |
+| 1400s | 23,082 |
+| 1500s | 18,004 |
 | 1600s | 5,126 |
 | 1700s | 1,088 |
 | 1800s | 232 |
@@ -54,43 +54,43 @@ Reading of 2026-12-31 08:32 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 
 | last part of the place | people |
 | --- | ---: |
-| England | 24,199 |
-| United Kingdom | 4,303 |
+| England | 24,221 |
+| United Kingdom | 4,307 |
 | Scotland | 4,226 |
-| Germany | 2,887 |
+| Germany | 2,947 |
 | Ireland | 2,074 |
-| France | 1,983 |
+| France | 2,048 |
 | Wales | 1,272 |
-| Prussia | 1,104 |
+| Prussia | 1,131 |
 | Hungary | 1,061 |
-| Deutschland | 848 |
-| Netherlands | 817 |
-| Heiliges Römisches Reich | 768 |
+| Deutschland | 872 |
+| Netherlands | 833 |
+| Heiliges Römisches Reich | 774 |
 
 ## Birthplaces of the new people, top 8
 
 | last part of the place | people |
 | --- | ---: |
-| France | 172 |
-| Germany | 63 |
-| Czechoslovakia | 55 |
-| Netherlands | 25 |
-| España | 25 |
-| Prussia | 23 |
-| Poland | 22 |
-| Deutschland | 18 |
+| France | 65 |
+| Germany | 60 |
+| Prussia | 27 |
+| Deutschland | 24 |
+| England | 22 |
+| Netherlands | 16 |
+| Belgium | 14 |
+| Europe | 14 |
 
 ## A sample of the new people
 
-- Heinrich VI von Rottenburg, born 1380, ancestor 18 generations up
-- Heinrich II von Isenburg-Budingen, born 1302, ancestor 18 generations up
-- Adelheid Gräfin von Hanau, born 1307, ancestor 18 generations up
-- Elisabetha von Breuberg, born 1298, ancestor 18 generations up
-- Rudolf von Wertheim IV, born 1290, ancestor 18 generations up
-- Katharina, born unknown, ancestor 18 generations up
-- Ulrich IV von Abensberg, born 1335, ancestor 18 generations up
-- Verena von Waldburg-Sonnenberg, born 1401, ancestor 18 generations up
-- Agnes von Teck, born 1323, ancestor 18 generations up
-- Eberhard von Waldburg III, born 1328, ancestor 18 generations up
-- Ulrich Of Hanau Muenzenberg III., born 1308, ancestor 18 generations up
-- Adelheid von Hanau von Nassau-Weiburg, born 1311, ancestor 18 generations up
+- Hendrik II van Vianen, born 1357, ancestor 18 generations up
+- Heylwich van Herlaer, Vrouwe van Ameide, born 1358, ancestor 18 generations up
+- Johanna or Jolanda van Gennep van Der Eem, born 1350, ancestor 18 generations up
+- Reinoud I van Brederode, born 1340, ancestor 18 generations up
+- Marija Kotromanić, born 1333, ancestor 18 generations up
+- Ulrich von Helfenstein-Wiesensteig V, born 1314, ancestor 18 generations up
+- Hendrick II Heer van Beersele, born 1385, ancestor 18 generations up
+- Marguerite d'Enghien, born 1385, ancestor 18 generations up
+- Rogier VAN DER HEETVELDE, born 1365, ancestor 18 generations up
+- Marguerite FRYBAERT, born 1370, ancestor 18 generations up
+- Gauthier DE COECKELBERGHE, born 1365, ancestor 18 generations up
+- Thierry DE MOL, born 1360, ancestor 18 generations up
