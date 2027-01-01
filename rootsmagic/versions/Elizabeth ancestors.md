@@ -1,14 +1,14 @@
 # Elizabeth ancestors
 
-Reading of 2026-12-31 23:32 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
+Reading of 2026-12-31 23:47 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
 
-- People: 89,832 (571 new, 0 gone since the previous version)
-- Families: 43,508
-- Direct ancestors: 32,943, 20 generations up
+- People: 90,287 (455 new, 0 gone since the previous version)
+- Families: 43,727
+- Direct ancestors: 33,180, 20 generations up
 - Descendants: 0, 0 generations down
-- Everyone else: 56,888
-- With no parent or child in the file: 21,461
-- Without a birth year: 8,426
+- Everyone else: 57,106
+- With no parent or child in the file: 21,550
+- Without a birth year: 8,450
 
 ## Ancestors by generation
 
@@ -32,9 +32,9 @@ Reading of 2026-12-31 23:32 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 15 | 2,686 | 520 |
 | 16 | 3,643 | 755 |
 | 17 | 4,636 | 1,037 |
-| 18 | 5,641 | 1,488 |
-| 19 | 6,520 | 3,953 |
-| 20 | 3,785 | 3,676 |
+| 18 | 5,641 | 1,487 |
+| 19 | 6,521 | 3,816 |
+| 20 | 4,021 | 3,904 |
 
 ## Births by century
 
@@ -44,13 +44,13 @@ Reading of 2026-12-31 23:32 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 800s | 3 |
 | 1000s | 2 |
 | 1100s | 103 |
-| 1200s | 5,330 |
-| 1300s | 22,713 |
-| 1400s | 28,550 |
-| 1500s | 18,209 |
+| 1200s | 5,430 |
+| 1300s | 23,002 |
+| 1400s | 28,588 |
+| 1500s | 18,210 |
 | 1600s | 5,138 |
-| 1700s | 1,094 |
-| 1800s | 244 |
+| 1700s | 1,096 |
+| 1800s | 245 |
 | 1900s | 16 |
 | 2000s | 1 |
 
@@ -58,13 +58,13 @@ Reading of 2026-12-31 23:32 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 
 | last part of the place | people |
 | --- | ---: |
-| England | 34,727 |
-| United Kingdom | 5,819 |
-| Scotland | 5,792 |
+| England | 35,048 |
+| United Kingdom | 5,872 |
+| Scotland | 5,793 |
 | Germany | 3,769 |
-| France | 3,446 |
+| France | 3,452 |
 | Ireland | 2,433 |
-| Wales | 2,252 |
+| Wales | 2,264 |
 | Prussia | 1,521 |
 | Hungary | 1,200 |
 | Netherlands | 1,141 |
@@ -75,26 +75,26 @@ Reading of 2026-12-31 23:32 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 
 | last part of the place | people |
 | --- | ---: |
-| England | 290 |
-| Wales | 151 |
-| United Kingdom | 62 |
-| Scotland | 10 |
-| Eng. | 4 |
-| Italy | 2 |
-| Royaume-Uni | 1 |
-| Great Britian | 1 |
+| England | 321 |
+| United Kingdom | 53 |
+| Wales | 12 |
+| Europe | 7 |
+| Eng. | 6 |
+| France | 6 |
+| Italy | 3 |
+| Eng | 2 |
 
 ## A sample of the new people
 
-- William de Hervey, born 1315, ancestor 20 generations up
-- Mary Foliot, born 1318, ancestor 20 generations up
-- John Nayrenoyt, born 1320, ancestor 20 generations up
-- John de Helyon, born 1330, ancestor 20 generations up
-- De Helyon, born 1343, ancestor 20 generations up
-- Edmund Nortoft, born 1334, ancestor 20 generations up
-- Edmund Nortoft, born 1330, ancestor 20 generations up
-- Donnina Visconti of Milan, Italy, born 1360, ancestor 20 generations up
-- John Hawkwood I, born 1320, ancestor 20 generations up
-- Hugh Higgins, born 1352, ancestor 20 generations up
-- Roger Cambrae, born 1330, ancestor 20 generations up
-- Margaret Golding, born 1322, ancestor 20 generations up
+- Christina, born 1260, ancestor 20 generations up
+- Robert d'Oyly, born 1251, ancestor 20 generations up
+- Mary de Fauconberge, born 1315, ancestor 20 generations up
+- John Sampson, born 1320, ancestor 20 generations up
+- Margaret Montfort, born 1310, ancestor 20 generations up
+- Geoffrey Thorne, born unknown, ancestor 20 generations up
+- John Boulstrode II, born 1310, ancestor 20 generations up
+- William Harpenden, born unknown, ancestor 20 generations up
+- Walter de Penniston, born 1300, ancestor 20 generations up
+- Dorothy de Ingleby, born 1299, ancestor 20 generations up
+- Elizabeth Hosterly, born 1320, ancestor 20 generations up
+- Margaret of Devonshire, born 1330, ancestor 20 generations up
