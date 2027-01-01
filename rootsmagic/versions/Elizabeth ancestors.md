@@ -1,14 +1,14 @@
 # Elizabeth ancestors
 
-Reading of 2027-01-01 00:17 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
+Reading of 2027-01-01 00:32 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
 
-- People: 91,608 (621 new, 0 gone since the previous version)
-- Families: 44,365
-- Direct ancestors: 33,796, 20 generations up
+- People: 92,198 (590 new, 0 gone since the previous version)
+- Families: 44,673
+- Direct ancestors: 34,071, 20 generations up
 - Descendants: 0, 0 generations down
-- Everyone else: 57,811
-- With no parent or child in the file: 21,823
-- Without a birth year: 8,516
+- Everyone else: 58,126
+- With no parent or child in the file: 21,944
+- Without a birth year: 8,594
 
 ## Ancestors by generation
 
@@ -32,9 +32,9 @@ Reading of 2027-01-01 00:17 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 15 | 2,686 | 520 |
 | 16 | 3,643 | 755 |
 | 17 | 4,636 | 1,037 |
-| 18 | 5,641 | 1,487 |
-| 19 | 6,523 | 3,430 |
-| 20 | 4,635 | 4,490 |
+| 18 | 5,641 | 1,486 |
+| 19 | 6,524 | 3,262 |
+| 20 | 4,909 | 4,762 |
 
 ## Births by century
 
@@ -43,10 +43,10 @@ Reading of 2027-01-01 00:17 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 100s | 3 |
 | 800s | 3 |
 | 1000s | 2 |
-| 1100s | 106 |
-| 1200s | 5,938 |
-| 1300s | 23,692 |
-| 1400s | 28,638 |
+| 1100s | 110 |
+| 1200s | 6,222 |
+| 1300s | 23,914 |
+| 1400s | 28,640 |
 | 1500s | 18,214 |
 | 1600s | 5,138 |
 | 1700s | 1,096 |
@@ -58,43 +58,43 @@ Reading of 2027-01-01 00:17 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 
 | last part of the place | people |
 | --- | ---: |
-| England | 35,887 |
-| United Kingdom | 5,999 |
+| England | 35,908 |
+| United Kingdom | 6,000 |
 | Scotland | 5,876 |
-| Germany | 3,777 |
-| France | 3,455 |
+| Germany | 3,800 |
+| France | 3,759 |
 | Ireland | 2,433 |
-| Wales | 2,401 |
-| Prussia | 1,524 |
+| Wales | 2,403 |
+| Prussia | 1,542 |
 | Hungary | 1,200 |
-| Netherlands | 1,141 |
-| Deutschland | 1,125 |
-| Heiliges Römisches Reich | 822 |
+| Netherlands | 1,146 |
+| Deutschland | 1,130 |
+| Heiliges Römisches Reich | 824 |
 
 ## Birthplaces of the new people, top 8
 
 | last part of the place | people |
 | --- | ---: |
-| England | 408 |
-| Scotland | 83 |
-| United Kingdom | 46 |
-| Germany | 8 |
-| Eng. | 7 |
-| Wales | 6 |
-| Deutschland | 5 |
-| Europe | 4 |
+| France | 304 |
+| Germany | 23 |
+| England | 21 |
+| Prussia | 18 |
+| Europe | 11 |
+| Italy | 10 |
+| Belgique | 8 |
+| Belgium | 7 |
 
 ## A sample of the new people
 
-- Roger de Grindell, born 1299, ancestor 20 generations up
-- Roger de Grindell, born 1305, ancestor 20 generations up
-- Johan Brus of Conyngton and Exton, born 1338, ancestor 20 generations up
-- Nicholas Grene Esquire of Exton and Conyngton, born 1332, ancestor 20 generations up
-- Elizabeth de Hardreshull, born 1320, ancestor 20 generations up
-- John Colepepper, born 1305, ancestor 20 generations up
-- Agnes de Merton, born 1300, ancestor 20 generations up
-- Richard Leftewyk II, born 1298, ancestor 20 generations up
-- John de Mohun IV, born 1299, ancestor 20 generations up
-- Christiane de Segrave, born 1288, ancestor 20 generations up
-- William de Hoton, born 1287, ancestor 20 generations up
-- William Hooten, born 1270, ancestor 20 generations up
+- Miles de Noyers, born 1271, ancestor 20 generations up
+- Isabelle de Til-Châtel, born 1240, ancestor 20 generations up
+- Guillaume de Grancey Seigneur de Grancey., born 1235, ancestor 20 generations up
+- Marguerite de Dampierre, born 1287, ancestor 20 generations up
+- Érard de Bar, born 1262, ancestor 20 generations up
+- Isabelle de Lorraine, born 1280, ancestor 20 generations up
+- Gilles Von Rodemachern, born 1275, ancestor 20 generations up
+- Margarethe von Joinville, born 1275, ancestor 20 generations up
+- Bernard de Campremy, born unknown, ancestor 20 generations up
+- Agnès, born unknown, ancestor 20 generations up
+- Jean de Démuin, born 1250, ancestor 20 generations up
+- Marie d'Artois, born 1292, ancestor 20 generations up
