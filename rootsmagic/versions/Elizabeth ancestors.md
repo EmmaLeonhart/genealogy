@@ -1,14 +1,14 @@
 # Elizabeth ancestors
 
-Reading of 2027-01-01 13:32 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
+Reading of 2027-01-01 13:47 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
 
-- People: 116,221 (436 new, 0 gone since the previous version)
-- Families: 56,419
-- Direct ancestors: 45,049, 22 generations up
+- People: 116,413 (192 new, 0 gone since the previous version)
+- Families: 56,504
+- Direct ancestors: 45,124, 22 generations up
 - Descendants: 0, 0 generations down
-- Everyone else: 71,171
-- With no parent or child in the file: 26,637
-- Without a birth year: 11,402
+- Everyone else: 71,288
+- With no parent or child in the file: 26,668
+- Without a birth year: 11,417
 
 ## Ancestors by generation
 
@@ -34,8 +34,8 @@ Reading of 2027-01-01 13:32 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 17 | 4,636 | 1,037 |
 | 18 | 5,643 | 1,380 |
 | 19 | 6,702 | 1,730 |
-| 20 | 7,645 | 2,712 |
-| 21 | 7,363 | 6,706 |
+| 20 | 7,645 | 2,655 |
+| 21 | 7,438 | 6,774 |
 | 22 | 699 | 683 |
 
 ## Births by century
@@ -45,12 +45,12 @@ Reading of 2027-01-01 13:32 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 100s | 4 |
 | 300s | 1 |
 | 800s | 5 |
-| 1000s | 34 |
-| 1100s | 1,320 |
-| 1200s | 17,099 |
-| 1300s | 31,932 |
+| 1000s | 38 |
+| 1100s | 1,374 |
+| 1200s | 17,211 |
+| 1300s | 31,938 |
 | 1400s | 29,509 |
-| 1500s | 18,358 |
+| 1500s | 18,359 |
 | 1600s | 5,166 |
 | 1700s | 1,105 |
 | 1800s | 268 |
@@ -64,40 +64,40 @@ Reading of 2027-01-01 13:32 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | England | 42,838 |
 | United Kingdom | 6,907 |
 | Scotland | 6,575 |
-| France | 6,565 |
-| Germany | 4,852 |
+| France | 6,569 |
+| Germany | 4,885 |
 | Wales | 3,277 |
 | Ireland | 2,649 |
-| Prussia | 1,940 |
-| Netherlands | 1,593 |
-| Deutschland | 1,413 |
+| Prussia | 1,963 |
+| Netherlands | 1,600 |
+| Deutschland | 1,437 |
 | Hungary | 1,270 |
-| Europe | 1,217 |
+| Europe | 1,223 |
 
 ## Birthplaces of the new people, top 8
 
 | last part of the place | people |
 | --- | ---: |
-| Germany | 84 |
+| Germany | 33 |
+| Deutschland | 24 |
 | Prussia | 23 |
-| Deutschland | 22 |
-| Poland | 21 |
-| Sweden | 20 |
-| Denmark | 19 |
-| Europe | 17 |
-| Danmark | 12 |
+| Bavaria | 10 |
+| Holy Roman Empire | 8 |
+| Netherlands | 7 |
+| Europe | 6 |
+| Duitsland | 6 |
 
 ## A sample of the new people
 
-- Maud de Lucy, born 1247, ancestor 22 generations up
-- Thomas de Helbeck II, born 1262, ancestor 22 generations up
-- Eda Harrington, born 1279, ancestor 22 generations up
-- Gilbert Curwen II of Workington, born 1260, ancestor 22 generations up
-- Amelia St. Clair, born 1277, ancestor 22 generations up
-- Alan Salmons Sr, born 1272, ancestor 22 generations up
-- Adelheid Von Dorstadt, born 1157, ancestor 21 generations up
-- Bia von Wölpe, born 1135, ancestor 21 generations up
-- Arnold Von Dorstadt Herr von Dorstadt, born 1135, ancestor 21 generations up
-- Konrad I Capellen von dem Dike, born 1155, ancestor 21 generations up
-- Cecilie Sverkersdatter, born 1125, ancestor 21 generations up
-- Herluf Herlogssen, born 1140, ancestor 21 generations up
+- Walther von Arnstein, born 1062, ancestor 21 generations up
+- Walther von Arnstedt, born 1070, ancestor 21 generations up
+- Adelheid von Northeim, born 1080, ancestor 21 generations up
+- Helperich von Plötzkau of Nordmark, born 1080, ancestor 21 generations up
+- Otto I Valkenstein Countess, born 1143, ancestor 21 generations up
+- Otto I Count Of Valkenstein, born 1144, ancestor 21 generations up
+- Gemahlin Heinrich von Ampfurth, born unknown, ancestor 21 generations up
+- Heinrich von Ampfurth, born 1140, ancestor 21 generations up
+- Mechtilde von Ahr, born 1122, ancestor 21 generations up
+- Lambert I von Gleichen Tonna, born 1110, ancestor 21 generations up
+- Luitgarde von Querfurt, born 1164, ancestor 21 generations up
+- Burchard II. von Querfurt-Magdeburg, born 1100, ancestor 21 generations up
