@@ -1,14 +1,14 @@
 # Elizabeth ancestors
 
-Reading of 2027-01-01 10:02 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
+Reading of 2027-01-01 10:17 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
 
-- People: 110,758 (485 new, 0 gone since the previous version)
-- Families: 53,749
-- Direct ancestors: 42,507, 21 generations up
+- People: 111,340 (582 new, 0 gone since the previous version)
+- Families: 54,028
+- Direct ancestors: 42,764, 21 generations up
 - Descendants: 0, 0 generations down
-- Everyone else: 68,250
-- With no parent or child in the file: 25,496
-- Without a birth year: 10,729
+- Everyone else: 68,575
+- With no parent or child in the file: 25,627
+- Without a birth year: 10,808
 
 ## Ancestors by generation
 
@@ -34,8 +34,8 @@ Reading of 2027-01-01 10:02 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 17 | 4,636 | 1,037 |
 | 18 | 5,643 | 1,380 |
 | 19 | 6,701 | 1,811 |
-| 20 | 7,500 | 3,616 |
-| 21 | 5,666 | 5,505 |
+| 20 | 7,501 | 3,466 |
+| 21 | 5,922 | 5,755 |
 
 ## Births by century
 
@@ -44,10 +44,10 @@ Reading of 2027-01-01 10:02 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 100s | 4 |
 | 800s | 4 |
 | 1000s | 11 |
-| 1100s | 847 |
-| 1200s | 14,472 |
-| 1300s | 30,429 |
-| 1400s | 29,348 |
+| 1100s | 889 |
+| 1200s | 14,767 |
+| 1300s | 30,576 |
+| 1400s | 29,367 |
 | 1500s | 18,357 |
 | 1600s | 5,166 |
 | 1700s | 1,105 |
@@ -59,43 +59,43 @@ Reading of 2027-01-01 10:02 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 
 | last part of the place | people |
 | --- | ---: |
-| England | 41,687 |
+| England | 41,689 |
 | United Kingdom | 6,797 |
 | Scotland | 6,567 |
-| France | 5,556 |
-| Germany | 4,525 |
+| France | 5,834 |
+| Germany | 4,554 |
 | Wales | 3,249 |
-| Ireland | 2,600 |
-| Prussia | 1,843 |
-| Netherlands | 1,465 |
-| Deutschland | 1,333 |
+| Ireland | 2,604 |
+| Prussia | 1,856 |
+| Netherlands | 1,467 |
+| Deutschland | 1,337 |
 | Hungary | 1,264 |
-| Europe | 1,053 |
+| Europe | 1,087 |
 
 ## Birthplaces of the new people, top 8
 
 | last part of the place | people |
 | --- | ---: |
-| Germany | 82 |
-| Prussia | 47 |
-| Deutschland | 33 |
-| Europe | 25 |
-| Holy Roman Empire | 16 |
-| Netherlands | 15 |
-| Switzerland | 15 |
-| France | 12 |
+| France | 278 |
+| Europe | 34 |
+| Germany | 29 |
+| Italia | 18 |
+| Prussia | 13 |
+| Czechoslovakia | 10 |
+| França | 8 |
+| Frnc | 6 |
 
 ## A sample of the new people
 
-- Steven IV van Zuylen van Beverwaard, born 1225, ancestor 21 generations up
-- Jutta Van Borculo, born 1255, ancestor 21 generations up
-- Hadewich van Wittenburg, born 1230, ancestor 21 generations up
-- Stephan III Von Wisch, born 1252, ancestor 21 generations up
-- Mechtold van Hoeckelum, born 1230, ancestor 21 generations up
-- Wilhelmus Doys van Bylant, born 1230, ancestor 21 generations up
-- Sophia von Maessenhausen, born 1305, ancestor 21 generations up
-- Siegfried von Fraunberg, born unknown, ancestor 21 generations up
-- Dietrich I von Guttenstein, born 1232, ancestor 21 generations up
-- Kunigunde von Hals, born 1260, ancestor 21 generations up
-- Rapoto IV. von Ortenburg, born 1240, ancestor 21 generations up
-- Flora, born unknown, ancestor 21 generations up
+- Johann III VON HEINZENBERG, born unknown, ancestor 21 generations up
+- Nikolaus von Hunolstein, born 1210, ancestor 21 generations up
+- Nikolaus von Hunolstein, born 1209, ancestor 21 generations up
+- Adelheid von Nidda, born 1207, ancestor 21 generations up
+- Embricho III von Stein, born 1200, ancestor 21 generations up
+- Elisabeth Gräfin von Montfort, born 1205, ancestor 21 generations up
+- Emich II, Wildgraf von Kyrburg-Schmidtburg, born 1205, ancestor 21 generations up
+- Jutta von Blankenheim, born 1249, ancestor 21 generations up
+- Heinrich von Vianden, born 1248, ancestor 21 generations up
+- Reine de Tilleux, born 1215, ancestor 21 generations up
+- André d'Amance, born 1210, ancestor 21 generations up
+- Simon III. de Parroye, born 1190, ancestor 21 generations up
