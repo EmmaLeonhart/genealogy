@@ -94,3 +94,7 @@ The export has resumed. On the 15:32 BCDT version there are 72,878 people, 308 m
 
 On the 16:32 BCDT version, 75,115 people, up 2,237 from 72,878 at 15:32, the first full hour since the export resumed. Direct ancestors rose from 25,337 to 26,325. Nearly all of that is generation 19, which went from 2,883 to 3,868 people; generation 18 people with no parents in the file fell from 3,487 to 2,916. Generations 6 to 17 did not change in the hour. Births in the 1300s rose from 14,151 to 15,473, in the 1400s from 26,005 to 26,564 and in the 1200s from 1,468 to 1,641. The newest 706 people were born mostly in England (428), Wales (111) and places giving only United Kingdom (101), as written.
 
+## 2026-12-31 17:33 BCDT
+
+On the 17:32 BCDT version, 77,497 people, up 2,382 from 75,115 at 16:32, against 2,237 the hour before. Direct ancestors rose from 26,325 to 27,376. Nearly all of that is generation 19, which went from 3,868 to 4,893 people; generation 18 people with no parents in the file fell from 2,916 to 2,327. Generations 6 to 17 did not change in size in the hour. Births in the 1300s rose from 15,473 to 16,842, in the 1200s from 1,641 to 2,166 and in the 1400s from 26,564 to 26,821. The new people turned continental at about 17:00: over the hour, people with a birthplace in France rose from 2,418 to 2,847 as written. The sample of the newest people is Swiss, south German and Italian nobility, including Katharina von Habsburg-Kybourg (born 1313) and Filippino Gonzaga (1305).
+
