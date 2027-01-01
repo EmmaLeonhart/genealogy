@@ -1,14 +1,14 @@
 # Elizabeth ancestors
 
-Reading of 2027-01-01 01:02 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
+Reading of 2027-01-01 01:17 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
 
-- People: 93,279 (633 new, 0 gone since the previous version)
-- Families: 45,207
-- Direct ancestors: 34,555, 20 generations up
+- People: 94,234 (955 new, 0 gone since the previous version)
+- Families: 45,720
+- Direct ancestors: 34,957, 20 generations up
 - Descendants: 0, 0 generations down
-- Everyone else: 58,723
-- With no parent or child in the file: 22,116
-- Without a birth year: 8,728
+- Everyone else: 59,276
+- With no parent or child in the file: 22,333
+- Without a birth year: 8,885
 
 ## Ancestors by generation
 
@@ -32,9 +32,9 @@ Reading of 2027-01-01 01:02 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 15 | 2,686 | 520 |
 | 16 | 3,643 | 755 |
 | 17 | 4,636 | 1,037 |
-| 18 | 5,641 | 1,479 |
-| 19 | 6,534 | 2,951 |
-| 20 | 5,383 | 5,217 |
+| 18 | 5,641 | 1,463 |
+| 19 | 6,555 | 2,750 |
+| 20 | 5,764 | 5,591 |
 
 ## Births by century
 
@@ -43,10 +43,10 @@ Reading of 2027-01-01 01:02 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 100s | 3 |
 | 800s | 3 |
 | 1000s | 2 |
-| 1100s | 146 |
-| 1200s | 6,763 |
-| 1300s | 24,274 |
-| 1400s | 28,650 |
+| 1100s | 167 |
+| 1200s | 7,056 |
+| 1300s | 24,694 |
+| 1400s | 28,714 |
 | 1500s | 18,214 |
 | 1600s | 5,138 |
 | 1700s | 1,096 |
@@ -58,43 +58,43 @@ Reading of 2027-01-01 01:02 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 
 | last part of the place | people |
 | --- | ---: |
-| England | 35,945 |
+| England | 35,946 |
 | United Kingdom | 6,004 |
-| Scotland | 5,878 |
-| Germany | 3,927 |
-| France | 3,880 |
-| Ireland | 2,433 |
+| Scotland | 5,879 |
+| France | 4,138 |
+| Germany | 3,948 |
+| Ireland | 2,436 |
 | Wales | 2,404 |
-| Prussia | 1,584 |
-| Netherlands | 1,228 |
-| Hungary | 1,200 |
-| Deutschland | 1,158 |
-| Heiliges Römisches Reich | 834 |
+| Prussia | 1,588 |
+| Netherlands | 1,258 |
+| Hungary | 1,201 |
+| Deutschland | 1,167 |
+| Heiliges Römisches Reich | 842 |
 
 ## Birthplaces of the new people, top 8
 
 | last part of the place | people |
 | --- | ---: |
-| Germany | 100 |
-| Nederland | 56 |
-| Netherlands | 53 |
-| Europe | 25 |
-| Prussia | 25 |
-| Holy Roman Empire | 24 |
-| Deutschland | 24 |
-| Neth. | 19 |
+| France | 258 |
+| España | 61 |
+| Czechoslovakia | 46 |
+| Netherlands | 30 |
+| Spain | 29 |
+| Europe | 28 |
+| Austria | 27 |
+| Germany | 21 |
 
 ## A sample of the new people
 
-- Van Coeverden, born 1250, ancestor 20 generations up
-- van Coeverden, born 1252, ancestor 20 generations up
-- Henricus Van Ansen, born 1248, ancestor 20 generations up
-- Heino Or Henricus Van Ansen, born 1248, ancestor 20 generations up
-- Ermgard van Ijselmuiden, born 1210, ancestor 20 generations up
-- Hendrik Count Van Kuinre, born 1208, ancestor 20 generations up
-- Sophia van Ansen, born 1198, ancestor 20 generations up
-- Rudolf II van Coevorden Burggraaf van Coevorden, heer van Drenthe, born 1172, ancestor 20 generations up
-- Everhardus von Middachten, born 1240, ancestor 20 generations up
-- Macharius van Dungelen, born 1212, ancestor 20 generations up
-- Ebbele, born unknown, ancestor 20 generations up
-- Jan van Bermentvelde, born 1285, ancestor 20 generations up
+- Isenbart VON HENTZENBERG, born unknown, ancestor 20 generations up
+- Johanna VON ROLLINGEN-PÜTTLINGEN, born 1280, ancestor 20 generations up
+- Gottfried II von Kyrburg, born 1244, ancestor 20 generations up
+- Ormunda von Vinstingen, born 1258, ancestor 20 generations up
+- Gerhard Graf von Schönecken-Vianden, born 1268, ancestor 20 generations up
+- Wilchard 1er d'AMANCE, born 1250, ancestor 20 generations up
+- Albert I. de Parroye, born 1254, ancestor 20 generations up
+- Jean 1er de BAYON, born 1280, ancestor 20 generations up
+- Jeanne de Riste, born 1270, ancestor 20 generations up
+- Theodoric III Von Bruch, born 1250, ancestor 20 generations up
+- Guy DE CLEMFORT MONTCLAIR, born unknown, ancestor 20 generations up
+- Hermann von Lösnich, born 1240, ancestor 20 generations up
