@@ -1,14 +1,14 @@
 # Elizabeth ancestors
 
-Reading of 2027-01-01 02:47 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
+Reading of 2027-01-01 03:02 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
 
-- People: 96,750 (31 new, 0 gone since the previous version)
-- Families: 46,951
-- Direct ancestors: 36,115, 21 generations up
+- People: 97,030 (280 new, 0 gone since the previous version)
+- Families: 47,099
+- Direct ancestors: 36,247, 21 generations up
 - Descendants: 0, 0 generations down
-- Everyone else: 60,634
-- With no parent or child in the file: 22,848
-- Without a birth year: 9,162
+- Everyone else: 60,782
+- With no parent or child in the file: 22,904
+- Without a birth year: 9,202
 
 ## Ancestors by generation
 
@@ -33,8 +33,8 @@ Reading of 2027-01-01 02:47 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 16 | 3,643 | 755 |
 | 17 | 4,636 | 1,037 |
 | 18 | 5,641 | 1,461 |
-| 19 | 6,559 | 2,272 |
-| 20 | 6,547 | 6,119 |
+| 19 | 6,559 | 2,181 |
+| 20 | 6,679 | 6,242 |
 | 21 | 371 | 365 |
 
 ## Births by century
@@ -44,10 +44,10 @@ Reading of 2027-01-01 02:47 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 100s | 3 |
 | 800s | 4 |
 | 1000s | 6 |
-| 1100s | 197 |
-| 1200s | 7,878 |
-| 1300s | 25,910 |
-| 1400s | 28,879 |
+| 1100s | 214 |
+| 1200s | 8,000 |
+| 1300s | 25,995 |
+| 1400s | 28,895 |
 | 1500s | 18,215 |
 | 1600s | 5,138 |
 | 1700s | 1,096 |
@@ -59,38 +59,43 @@ Reading of 2027-01-01 02:47 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 
 | last part of the place | people |
 | --- | ---: |
-| England | 36,642 |
-| United Kingdom | 6,070 |
-| Scotland | 5,880 |
-| France | 4,548 |
-| Germany | 4,111 |
+| England | 36,703 |
+| United Kingdom | 6,077 |
+| Scotland | 5,881 |
+| France | 4,572 |
+| Germany | 4,139 |
 | Ireland | 2,480 |
-| Wales | 2,414 |
-| Prussia | 1,648 |
-| Netherlands | 1,336 |
-| Deutschland | 1,204 |
+| Wales | 2,415 |
+| Prussia | 1,659 |
+| Netherlands | 1,343 |
+| Deutschland | 1,215 |
 | Hungary | 1,203 |
-| Heiliges Römisches Reich | 844 |
+| Heiliges Römisches Reich | 847 |
 
 ## Birthplaces of the new people, top 8
 
 | last part of the place | people |
 | --- | ---: |
-| France | 20 |
-| Germany | 4 |
-| Europe | 2 |
+| England | 61 |
+| Germany | 28 |
+| France | 24 |
+| Deutschland | 11 |
+| Prussia | 11 |
+| Holy Roman Empire | 7 |
+| Netherlands | 7 |
+| Allemagne | 7 |
 
 ## A sample of the new people
 
-- Oda, born 1290, ancestor 20 generations up
-- Otto von Oldenburg, born 1286, ancestor 20 generations up
-- Richardis von Tecklenburg, born unknown, ancestor 20 generations up
-- Isabelle de Walincourt, born 1326, ancestor 20 generations up
-- Jean V de Varennes, born 1322, ancestor 20 generations up
-- Richeza von Tecklenburg, born 1356
-- Heilwig zur Lippe, born 1348
-- Simon zur Lippe, born unknown
-- Raoul Seigneur de Reyneval, born 1380
-- Thérèse de Raineval, born 1369
-- Wauthier d'Ailly dit Tristan, born 1342
-- Anne d'Ailly, born 1345
+- Kunegund NN, born 1205, ancestor 20 generations up
+- Gerlach II. von Biedenfeld, born 1180, ancestor 20 generations up
+- Eva Von Walpot, born 1222, ancestor 20 generations up
+- Ludwig Wouter Von Laer Laar Ler Drost Menden, born 1220, ancestor 20 generations up
+- Bruno von Heimbach, born 1216, ancestor 20 generations up
+- Adelheid von Ehrenbreitstein, born 1221, ancestor 20 generations up
+- Gottfried III. von Hatzfeld, born 1210, ancestor 20 generations up
+- Jutta von Itter, born 1214, ancestor 20 generations up
+- von Erfurtshausen Volknand, born unknown, ancestor 20 generations up
+- Helvide DE HERYPONT EN HAINAUT, born unknown, ancestor 20 generations up
+- N N, born 1202, ancestor 20 generations up
+- Rasso Ier de Dammartin-Warfusée-Waroux, born 1150, ancestor 20 generations up
