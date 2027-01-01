@@ -1,14 +1,14 @@
 # Elizabeth ancestors
 
-Reading of 2027-01-01 01:32 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
+Reading of 2027-01-01 01:47 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
 
-- People: 94,615 (381 new, 0 gone since the previous version)
-- Families: 45,912
-- Direct ancestors: 35,126, 20 generations up
+- People: 95,076 (461 new, 0 gone since the previous version)
+- Families: 46,136
+- Direct ancestors: 35,330, 20 generations up
 - Descendants: 0, 0 generations down
-- Everyone else: 59,488
-- With no parent or child in the file: 22,433
-- Without a birth year: 8,935
+- Everyone else: 59,745
+- With no parent or child in the file: 22,514
+- Without a birth year: 8,993
 
 ## Ancestors by generation
 
@@ -33,8 +33,8 @@ Reading of 2027-01-01 01:32 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 16 | 3,643 | 755 |
 | 17 | 4,636 | 1,037 |
 | 18 | 5,641 | 1,461 |
-| 19 | 6,557 | 2,653 |
-| 20 | 5,931 | 5,750 |
+| 19 | 6,558 | 2,517 |
+| 20 | 6,134 | 5,944 |
 
 ## Births by century
 
@@ -43,11 +43,11 @@ Reading of 2027-01-01 01:32 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 100s | 3 |
 | 800s | 3 |
 | 1000s | 2 |
-| 1100s | 167 |
-| 1200s | 7,156 |
-| 1300s | 24,902 |
-| 1400s | 28,737 |
-| 1500s | 18,214 |
+| 1100s | 179 |
+| 1200s | 7,366 |
+| 1300s | 25,059 |
+| 1400s | 28,760 |
+| 1500s | 18,215 |
 | 1600s | 5,138 |
 | 1700s | 1,096 |
 | 1800s | 245 |
@@ -58,43 +58,43 @@ Reading of 2027-01-01 01:32 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 
 | last part of the place | people |
 | --- | ---: |
-| England | 35,950 |
-| United Kingdom | 6,004 |
+| England | 35,975 |
+| United Kingdom | 6,007 |
 | Scotland | 5,879 |
-| France | 4,241 |
-| Germany | 3,957 |
+| France | 4,311 |
+| Germany | 4,025 |
 | Ireland | 2,436 |
 | Wales | 2,404 |
-| Prussia | 1,588 |
+| Prussia | 1,619 |
 | Netherlands | 1,294 |
 | Hungary | 1,201 |
-| Deutschland | 1,169 |
-| Heiliges Römisches Reich | 842 |
+| Deutschland | 1,187 |
+| Heiliges Römisches Reich | 843 |
 
 ## Birthplaces of the new people, top 8
 
 | last part of the place | people |
 | --- | ---: |
-| France | 103 |
-| Netherlands | 36 |
-| Belgium | 27 |
-| Europe | 16 |
-| België | 11 |
-| Germany | 9 |
-| Nederland | 8 |
-| Niederlande | 7 |
+| France | 70 |
+| Germany | 68 |
+| Prussia | 31 |
+| England | 25 |
+| Switzerland | 19 |
+| Deutschland | 18 |
+| Europe | 18 |
+| Bavaria | 14 |
 
 ## A sample of the new people
 
-- Rasse IX de Gavre, born unknown, ancestor 20 generations up
-- Marie d'Antoing, born 1240, ancestor 20 generations up
-- Jean Barbançon I, born 1248, ancestor 20 generations up
-- Catherine DE RODES BERTHOUT DE MALINES-DE RODES, born 1285, ancestor 20 generations up
-- Ide Jeanne De Nesle Soissons-De Montfort, born 1265, ancestor 20 generations up
-- Gaubert d'Argies, born 1249, ancestor 20 generations up
-- Ghislain DE CROISILLES, born 1290, ancestor 20 generations up
-- Marie Marthe d’Amiens, born 1278, ancestor 20 generations up
-- Marguerite de Beauvais, born 1269, ancestor 20 generations up
-- Jean II de Piquigny Seigneur de Saint Ouen Vidame d’Amiens, born 1277, ancestor 20 generations up
-- Jean de Créquy I, dit L'étandard, born 1265, ancestor 20 generations up
-- Beatrix DE ROCQUIGNY, born 1320, ancestor 20 generations up
+- von Bürglen, born unknown, ancestor 20 generations up
+- Konrad von Tengen IV., born unknown, ancestor 20 generations up
+- Wittilo zu Fraunberg, born unknown, ancestor 20 generations up
+- Diethelm von Krenkingen, born unknown, ancestor 20 generations up
+- Hugo von Üsenberg, born unknown, ancestor 20 generations up
+- Sophie von Vinstingen, born 1276, ancestor 20 generations up
+- Egino I. Graf von Fürstenberg, born 1250, ancestor 20 generations up
+- Verena von Baden-Hachberg, born unknown, ancestor 20 generations up
+- Adelheid von Tubingen, born 1275, ancestor 20 generations up
+- Luitgard von Tübingen, born 1245, ancestor 20 generations up
+- Burkhard VI von Hohenberg Graf von Nagold-Wildberg, born 1231, ancestor 20 generations up
+- Konrad von Calw Vahingen IV, born 1270, ancestor 20 generations up
