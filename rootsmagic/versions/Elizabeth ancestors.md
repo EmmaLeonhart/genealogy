@@ -1,14 +1,14 @@
 # Elizabeth ancestors
 
-Reading of 2026-12-31 22:17 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
+Reading of 2026-12-31 22:32 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
 
-- People: 85,823 (803 new, 0 gone since the previous version)
-- Families: 41,536
-- Direct ancestors: 31,040, 20 generations up
+- People: 86,954 (1,131 new, 0 gone since the previous version)
+- Families: 42,102
+- Direct ancestors: 31,548, 20 generations up
 - Descendants: 0, 0 generations down
-- Everyone else: 54,782
-- With no parent or child in the file: 20,612
-- Without a birth year: 7,823
+- Everyone else: 55,405
+- With no parent or child in the file: 20,828
+- Without a birth year: 8,153
 
 ## Ancestors by generation
 
@@ -32,9 +32,9 @@ Reading of 2026-12-31 22:17 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 15 | 2,686 | 520 |
 | 16 | 3,643 | 755 |
 | 17 | 4,636 | 1,037 |
-| 18 | 5,641 | 1,492 |
-| 19 | 6,513 | 5,119 |
-| 20 | 1,889 | 1,850 |
+| 18 | 5,641 | 1,488 |
+| 19 | 6,519 | 4,789 |
+| 20 | 2,391 | 2,338 |
 
 ## Births by century
 
@@ -43,30 +43,30 @@ Reading of 2026-12-31 22:17 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 100s | 3 |
 | 800s | 3 |
 | 1000s | 2 |
-| 1100s | 77 |
-| 1200s | 4,285 |
-| 1300s | 20,838 |
-| 1400s | 28,123 |
-| 1500s | 18,187 |
+| 1100s | 82 |
+| 1200s | 4,625 |
+| 1300s | 21,229 |
+| 1400s | 28,185 |
+| 1500s | 18,189 |
 | 1600s | 5,130 |
 | 1700s | 1,093 |
 | 1800s | 243 |
-| 1900s | 15 |
+| 1900s | 16 |
 | 2000s | 1 |
 
 ## Birthplaces, as written, top 12
 
 | last part of the place | people |
 | --- | ---: |
-| England | 32,961 |
+| England | 33,276 |
 | Scotland | 5,581 |
-| United Kingdom | 5,549 |
-| Germany | 3,767 |
-| France | 3,361 |
-| Ireland | 2,368 |
-| Wales | 1,815 |
+| United Kingdom | 5,578 |
+| Germany | 3,769 |
+| France | 3,366 |
+| Ireland | 2,370 |
+| Wales | 1,882 |
 | Prussia | 1,521 |
-| Hungary | 1,141 |
+| Hungary | 1,196 |
 | Netherlands | 1,127 |
 | Deutschland | 1,120 |
 | Heiliges Römisches Reich | 820 |
@@ -75,26 +75,26 @@ Reading of 2026-12-31 22:17 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 
 | last part of the place | people |
 | --- | ---: |
-| England | 617 |
-| United Kingdom | 63 |
-| Europe | 11 |
-| Spain | 9 |
-| Wales | 9 |
-| España | 7 |
-| Ireland | 7 |
-| France | 6 |
+| England | 315 |
+| Wales | 67 |
+| Hungary | 55 |
+| United Kingdom | 29 |
+| Russia | 19 |
+| Italia | 19 |
+| Italy | 18 |
+| Europe | 14 |
 
 ## A sample of the new people
 
-- Joan de Hepple, born 1310, ancestor 20 generations up
-- Robert d'Ogle, born 1306, ancestor 20 generations up
-- Margaret de Felton, born 1308, ancestor 20 generations up
-- Robert Bertram Baron of Bothal, born 1307, ancestor 20 generations up
-- Margaret Greystoke, born 1300, ancestor 20 generations up
-- Robert Hilton, born 1248, ancestor 20 generations up
-- Hugo de Campania, born 1300, ancestor 20 generations up
-- Alice, born 1301, ancestor 20 generations up
-- William de Percy, born 1303, ancestor 20 generations up
-- Eleanor Felton, born 1315, ancestor 20 generations up
-- John de Veteripont, born unknown, ancestor 20 generations up
-- Alexander de Hilton, 2nd Baron Hylton, born 1315, ancestor 20 generations up
+- Hawise de Muscegros, born 1276, ancestor 20 generations up
+- John de Ferrers I, born 1271, ancestor 20 generations up
+- Eleanor of Avenbury, born 1241, ancestor 20 generations up
+- Roger le Rous, born 1237, ancestor 20 generations up
+- William Inge, born 1267, ancestor 20 generations up
+- Isolda de Stratford, born 1259, ancestor 20 generations up
+- John de Walton II, born 1262, ancestor 20 generations up
+- Alianora de Mont, born 1260, ancestor 20 generations up
+- John le Strange V, 1st Lord Strange of Knockin, born 1253, ancestor 20 generations up
+- Alice de Lusignan, born 1224, ancestor 20 generations up
+- Blanche d'Artois, born 1248, ancestor 20 generations up
+- Edmund Earl of Lancaster, born 1245, ancestor 20 generations up
