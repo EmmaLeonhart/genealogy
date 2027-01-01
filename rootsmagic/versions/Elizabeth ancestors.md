@@ -1,14 +1,14 @@
 # Elizabeth ancestors
 
-Reading of 2027-01-01 11:17 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
+Reading of 2027-01-01 11:32 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
 
-- People: 112,888 (180 new, 0 gone since the previous version)
-- Families: 54,783
-- Direct ancestors: 43,451, 21 generations up
+- People: 113,271 (383 new, 0 gone since the previous version)
+- Families: 54,972
+- Direct ancestors: 43,646, 22 generations up
 - Descendants: 0, 0 generations down
-- Everyone else: 69,436
-- With no parent or child in the file: 25,939
-- Without a birth year: 11,018
+- Everyone else: 69,624
+- With no parent or child in the file: 26,002
+- Without a birth year: 11,051
 
 ## Ancestors by generation
 
@@ -34,8 +34,9 @@ Reading of 2027-01-01 11:17 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 17 | 4,636 | 1,037 |
 | 18 | 5,643 | 1,380 |
 | 19 | 6,700 | 1,796 |
-| 20 | 7,526 | 3,072 |
-| 21 | 6,585 | 6,387 |
+| 20 | 7,526 | 3,046 |
+| 21 | 6,631 | 6,340 |
+| 22 | 149 | 148 |
 
 ## Births by century
 
@@ -44,10 +45,10 @@ Reading of 2027-01-01 11:17 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 100s | 4 |
 | 800s | 4 |
 | 1000s | 12 |
-| 1100s | 986 |
-| 1200s | 15,530 |
-| 1300s | 31,012 |
-| 1400s | 29,408 |
+| 1100s | 999 |
+| 1200s | 15,755 |
+| 1300s | 31,114 |
+| 1400s | 29,418 |
 | 1500s | 18,357 |
 | 1600s | 5,166 |
 | 1700s | 1,105 |
@@ -59,43 +60,43 @@ Reading of 2027-01-01 11:17 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 
 | last part of the place | people |
 | --- | ---: |
-| England | 41,730 |
-| United Kingdom | 6,804 |
+| England | 41,960 |
+| United Kingdom | 6,832 |
 | Scotland | 6,567 |
-| France | 6,174 |
+| France | 6,187 |
 | Germany | 4,643 |
-| Wales | 3,249 |
-| Ireland | 2,604 |
+| Wales | 3,255 |
+| Ireland | 2,638 |
 | Prussia | 1,884 |
 | Netherlands | 1,527 |
 | Deutschland | 1,362 |
 | Hungary | 1,266 |
-| Europe | 1,140 |
+| Europe | 1,150 |
 
 ## Birthplaces of the new people, top 8
 
 | last part of the place | people |
 | --- | ---: |
-| France | 41 |
-| Germany | 11 |
-| Spain | 10 |
-| Portugal | 10 |
-| Europe | 7 |
-| Switzerland | 7 |
-| Prussia | 7 |
-| Luxembourg | 6 |
+| England | 230 |
+| Ireland | 34 |
+| United Kingdom | 28 |
+| France | 13 |
+| Europe | 10 |
+| Engl. | 7 |
+| Wales | 6 |
+| England. | 3 |
 
 ## A sample of the new people
 
-- Elisabeth, born 1211, ancestor 21 generations up
-- Werner Vi Von Bolanden, born 1228, ancestor 21 generations up
-- Elisabeth von Hadeln, born 1230, ancestor 21 generations up
-- Ludwig I. von Lichtenberg, born 1190, ancestor 21 generations up
-- Adelheid von Ettendorf-Zinsweiler, born 1190, ancestor 21 generations up
-- Hugues de Chalon de Bourgogne, born 1220, ancestor 21 generations up
-- Adelheid von Meranien-Burgund, born 1220, ancestor 21 generations up
-- Friedrich IV. von Zollern, als Friedrich II. Burggraf von Nürnberg, genannt der mit dem Löwen, born 1188, ancestor 21 generations up
-- Arnold von Buchegg, born 1180, ancestor 21 generations up
-- Elisabeth von Abensberg, born 1211, ancestor 21 generations up
-- Arnold von Buchegg, born 1175, ancestor 21 generations up
-- Berta de Neuchatel, born 1176, ancestor 21 generations up
+- Roe O'Brien, born 1245, ancestor 22 generations up
+- Roe O'Brien, born unknown, ancestor 22 generations up
+- Frances de Lamond, born 1230, ancestor 22 generations up
+- William de Burgh, born 1230, ancestor 22 generations up
+- Edmond Tyrell, born 1232, ancestor 22 generations up
+- James de Flambert I, born 1240, ancestor 22 generations up
+- Anne Maud Burgate, born 1235, ancestor 22 generations up
+- Catherine de Bernard, born 1240, ancestor 22 generations up
+- Joan Debeaumont, born 1275, ancestor 22 generations up
+- Agnes, born 1230, ancestor 22 generations up
+- John de Wygeton Knight, born unknown, ancestor 22 generations up
+- Marney, born unknown, ancestor 22 generations up
