@@ -1,14 +1,14 @@
 # Elizabeth ancestors
 
-Reading of 2027-01-01 12:02 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
+Reading of 2027-01-01 12:17 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
 
-- People: 114,421 (597 new, 0 gone since the previous version)
-- Families: 55,546
-- Direct ancestors: 44,199, 22 generations up
+- People: 114,500 (79 new, 0 gone since the previous version)
+- Families: 55,588
+- Direct ancestors: 44,244, 22 generations up
 - Descendants: 0, 0 generations down
-- Everyone else: 70,221
-- With no parent or child in the file: 26,249
-- Without a birth year: 11,183
+- Everyone else: 70,255
+- With no parent or child in the file: 26,263
+- Without a birth year: 11,197
 
 ## Ancestors by generation
 
@@ -33,9 +33,9 @@ Reading of 2027-01-01 12:02 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 16 | 3,643 | 755 |
 | 17 | 4,636 | 1,037 |
 | 18 | 5,643 | 1,380 |
-| 19 | 6,700 | 1,796 |
-| 20 | 7,526 | 2,852 |
-| 21 | 6,958 | 6,518 |
+| 19 | 6,700 | 1,795 |
+| 20 | 7,530 | 2,833 |
+| 21 | 6,999 | 6,557 |
 | 22 | 375 | 367 |
 
 ## Births by century
@@ -46,9 +46,9 @@ Reading of 2027-01-01 12:02 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 800s | 5 |
 | 1000s | 18 |
 | 1100s | 1,019 |
-| 1200s | 16,304 |
-| 1300s | 31,530 |
-| 1400s | 29,443 |
+| 1200s | 16,319 |
+| 1300s | 31,575 |
+| 1400s | 29,448 |
 | 1500s | 18,358 |
 | 1600s | 5,166 |
 | 1700s | 1,105 |
@@ -63,40 +63,40 @@ Reading of 2027-01-01 12:02 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | England | 42,328 |
 | United Kingdom | 6,869 |
 | Scotland | 6,568 |
-| France | 6,387 |
-| Germany | 4,720 |
+| France | 6,427 |
+| Germany | 4,723 |
 | Wales | 3,270 |
 | Ireland | 2,647 |
-| Prussia | 1,907 |
-| Netherlands | 1,578 |
+| Prussia | 1,909 |
+| Netherlands | 1,579 |
 | Deutschland | 1,381 |
 | Hungary | 1,267 |
-| Europe | 1,175 |
+| Europe | 1,180 |
 
 ## Birthplaces of the new people, top 8
 
 | last part of the place | people |
 | --- | ---: |
-| France | 154 |
-| England | 75 |
-| Germany | 69 |
-| Netherlands | 41 |
-| Prussia | 23 |
-| Europe | 19 |
-| Holy Roman Empire | 16 |
-| Deutschland | 10 |
+| France | 40 |
+| Europe | 5 |
+| Germany | 3 |
+| Prussia | 2 |
+| Frankrike | 1 |
+| Netherlands | 1 |
+| Frankreich | 1 |
+| Duitsland | 1 |
 
 ## A sample of the new people
 
-- Margaret de Hoton, born 1337, ancestor 22 generations up
-- Gilbert Lancaster, born 1335, ancestor 22 generations up
-- Joan Smardale, born unknown, ancestor 22 generations up
-- Thomas de Warcop, born 1330, ancestor 22 generations up
-- Thomas de Latham, born 1314, ancestor 22 generations up
-- Christiana Derwentwater, born 1342, ancestor 22 generations up
-- John Tymparon, born 1330, ancestor 22 generations up
-- Katherine Wigglesworth, born 1312, ancestor 22 generations up
-- John Pudsay, born 1308, ancestor 22 generations up
-- Christian Sheffield, born unknown, ancestor 22 generations up
-- John Layton, born 1314, ancestor 22 generations up
-- Mathé de Bordeaux, born 1237, ancestor 21 generations up
+- Marie DE BEUGNIES, born 1332, ancestor 21 generations up
+- Hugues de Thiant, born 1327, ancestor 21 generations up
+- Jean D'AUTRICHE, born 1332, ancestor 21 generations up
+- Nicaise de La Croix, born unknown, ancestor 21 generations up
+- Agnès de Le Sauche, born 1332, ancestor 21 generations up
+- Andrieu de Monchy, born 1339, ancestor 21 generations up
+- Simon d'Ongnies, born 1275, ancestor 21 generations up
+- Sainte De Saint- Esprit, born 1340, ancestor 21 generations up
+- Havoise DE NOYELLES, born 1280, ancestor 21 generations up
+- Jean De GREBERT, born unknown, ancestor 21 generations up
+- Marie DE SAINT-AMANT, born 1350, ancestor 21 generations up
+- Simon DU GARDIN, born 1340, ancestor 21 generations up
