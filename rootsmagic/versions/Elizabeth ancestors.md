@@ -1,14 +1,14 @@
 # Elizabeth ancestors
 
-Reading of 2026-12-31 20:17 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
+Reading of 2026-12-31 20:32 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
 
-- People: 82,243 (130 new, 0 gone since the previous version)
-- Families: 39,799
-- Direct ancestors: 29,431, 20 generations up
+- People: 82,605 (362 new, 0 gone since the previous version)
+- Families: 39,989
+- Direct ancestors: 29,597, 20 generations up
 - Descendants: 0, 0 generations down
-- Everyone else: 52,811
-- With no parent or child in the file: 19,848
-- Without a birth year: 7,573
+- Everyone else: 53,007
+- With no parent or child in the file: 19,921
+- Without a birth year: 7,632
 
 ## Ancestors by generation
 
@@ -32,8 +32,8 @@ Reading of 2026-12-31 20:17 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 15 | 2,686 | 520 |
 | 16 | 3,643 | 755 |
 | 17 | 4,636 | 1,037 |
-| 18 | 5,641 | 1,696 |
-| 19 | 6,172 | 5,586 |
+| 18 | 5,641 | 1,590 |
+| 19 | 6,338 | 5,749 |
 | 20 | 621 | 611 |
 
 ## Births by century
@@ -43,10 +43,10 @@ Reading of 2026-12-31 20:17 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 100s | 3 |
 | 800s | 3 |
 | 1000s | 2 |
-| 1100s | 54 |
-| 1200s | 3,261 |
-| 1300s | 18,996 |
-| 1400s | 27,699 |
+| 1100s | 57 |
+| 1200s | 3,424 |
+| 1300s | 19,130 |
+| 1400s | 27,702 |
 | 1500s | 18,178 |
 | 1600s | 5,130 |
 | 1700s | 1,091 |
@@ -61,40 +61,40 @@ Reading of 2026-12-31 20:17 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | England | 31,276 |
 | United Kingdom | 5,323 |
 | Scotland | 5,105 |
-| Germany | 3,713 |
-| France | 3,265 |
+| Germany | 3,736 |
+| France | 3,283 |
 | Ireland | 2,322 |
 | Wales | 1,776 |
-| Prussia | 1,509 |
+| Prussia | 1,511 |
 | Hungary | 1,135 |
 | Netherlands | 1,126 |
-| Deutschland | 1,108 |
+| Deutschland | 1,110 |
 | Heiliges Römisches Reich | 820 |
 
 ## Birthplaces of the new people, top 8
 
 | last part of the place | people |
 | --- | ---: |
-| Italy | 17 |
-| Prussia | 16 |
-| Germany | 12 |
-| Europe | 10 |
-| Itália | 10 |
-| Sweden | 9 |
-| Italia | 5 |
-| Deutschland | 4 |
+| Sweden | 125 |
+| Sverige | 26 |
+| Germany | 23 |
+| France | 18 |
+| Denmark | 13 |
+| Norway | 10 |
+| Europe | 8 |
+| Poland | 6 |
 
 ## A sample of the new people
 
-- Thomas von Rieneck -Looz, born 1271, ancestor 19 generations up
-- Bertha von Katzenelnbogen, born 1270, ancestor 19 generations up
-- Else von Ziegenhain, born 1265, ancestor 19 generations up
-- Philipp III von Falkenstein, Herr von Münzenberg, born 1261, ancestor 19 generations up
-- Elisabeth von Eppstein, born 1252, ancestor 19 generations up
-- Robin "Herr zu Kobern" von der Neuerburg, born 1255, ancestor 19 generations up
-- Agnes von Isenburg-Limburg, born 1245, ancestor 19 generations up
-- Henry II Graf von Solm-Braunfels, born 1231, ancestor 19 generations up
-- Heinrich von Runkel-Westerburg, born 1240, ancestor 19 generations up
-- Adelheid von Runkel-Westerburg, born 1246, ancestor 19 generations up
-- Gottfried I. von Sponheim-Sayn, born 1247, ancestor 19 generations up
-- Jutta von Isenburg-Grenzau, born 1234, ancestor 19 generations up
+- Georg von Schnakenburg, born unknown, ancestor 19 generations up
+- Rörik Staffansson, born 1280, ancestor 19 generations up
+- Christine Jensdatter Sjaellandsfar, born 1258, ancestor 19 generations up
+- Rörik Staffansson, born unknown, ancestor 19 generations up
+- Torbern Jonsen Litle Galen, born 1253, ancestor 19 generations up
+- Knut Gregersson, born 1259, ancestor 19 generations up
+- Knut Gregersson, born unknown, ancestor 19 generations up
+- Karl Gustavsson, born 1243, ancestor 19 generations up
+- Ingeborg, born unknown, ancestor 19 generations up
+- Karl Gustavsson, born 1243, ancestor 19 generations up
+- Unknown, born 1260, ancestor 19 generations up
+- Towa Jarnkulla Towasdotter, born unknown, ancestor 19 generations up
