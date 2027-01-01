@@ -1,14 +1,14 @@
 # Elizabeth ancestors
 
-Reading of 2027-01-01 14:47 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
+Reading of 2027-01-01 15:02 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
 
-- People: 117,007 (286 new, 0 gone since the previous version)
-- Families: 56,774
-- Direct ancestors: 45,366, 22 generations up
+- People: 117,069 (62 new, 0 gone since the previous version)
+- Families: 56,803
+- Direct ancestors: 45,386, 22 generations up
 - Descendants: 0, 0 generations down
-- Everyone else: 71,640
-- With no parent or child in the file: 26,802
-- Without a birth year: 11,499
+- Everyone else: 71,682
+- With no parent or child in the file: 26,816
+- Without a birth year: 11,510
 
 ## Ancestors by generation
 
@@ -34,8 +34,8 @@ Reading of 2027-01-01 14:47 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 17 | 4,636 | 1,037 |
 | 18 | 5,643 | 1,380 |
 | 19 | 6,702 | 1,730 |
-| 20 | 7,645 | 2,505 |
-| 21 | 7,680 | 6,996 |
+| 20 | 7,645 | 2,491 |
+| 21 | 7,700 | 7,015 |
 | 22 | 699 | 683 |
 
 ## Births by century
@@ -46,9 +46,9 @@ Reading of 2027-01-01 14:47 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 300s | 1 |
 | 800s | 5 |
 | 1000s | 39 |
-| 1100s | 1,490 |
-| 1200s | 17,532 |
-| 1300s | 32,011 |
+| 1100s | 1,499 |
+| 1200s | 17,568 |
+| 1300s | 32,017 |
 | 1400s | 29,510 |
 | 1500s | 18,359 |
 | 1600s | 5,166 |
@@ -61,43 +61,43 @@ Reading of 2027-01-01 14:47 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 
 | last part of the place | people |
 | --- | ---: |
-| England | 42,838 |
+| England | 42,839 |
 | United Kingdom | 6,907 |
-| France | 6,609 |
-| Scotland | 6,576 |
-| Germany | 4,924 |
+| France | 6,632 |
+| Scotland | 6,577 |
+| Germany | 4,925 |
 | Wales | 3,277 |
 | Ireland | 2,649 |
 | Prussia | 1,978 |
 | Netherlands | 1,603 |
-| Deutschland | 1,454 |
+| Deutschland | 1,456 |
 | Hungary | 1,270 |
-| Europe | 1,249 |
+| Europe | 1,253 |
 
 ## Birthplaces of the new people, top 8
 
 | last part of the place | people |
 | --- | ---: |
-| Sweden | 115 |
-| Sverige | 16 |
-| Norway | 16 |
-| Italy | 12 |
-| Italia | 9 |
-| Denmark | 8 |
-| Germany | 7 |
-| Itália | 4 |
+| France | 23 |
+| Norway | 6 |
+| Denmark | 4 |
+| Europe | 4 |
+| Deutschland | 2 |
+| England | 1 |
+| Scotland | 1 |
+| Warsberg Saarland Deutschland | 1 |
 
 ## A sample of the new people
 
-- Tommaso Spinola, born 1190, ancestor 21 generations up
-- Tommaso Spinola, born unknown, ancestor 21 generations up
-- Elsie Bouve, born 1192, ancestor 21 generations up
-- Lanzo Borri, born 1190, ancestor 21 generations up
-- Dietrich Kleve, born 1190, ancestor 21 generations up
-- Mathilde Dyuslechen, born unknown, ancestor 21 generations up
-- Ottobono Camilla, born 1170, ancestor 21 generations up
-- Ragnina Avvocati, born 1170, ancestor 21 generations up
-- Beatrice Grillo, born 1160, ancestor 21 generations up
-- Ugo I Fieschi Conte di Lavagna, born 1153, ancestor 21 generations up
-- Aldesia Pietrasanta, born 1172, ancestor 21 generations up
-- Ruffino Mandelli, born 1175, ancestor 21 generations up
+- Giligin Grand Prince of Lithuenia, born 1186, ancestor 21 generations up
+- Ragnhild Jonsdatter, born 1179, ancestor 21 generations up
+- Skule Bårdsson House of Godwin, born 1177, ancestor 21 generations up
+- Haakon Sverresson III, born 1182, ancestor 21 generations up
+- Inga Olavsdatter Smorkull from Varteig, born 1182, ancestor 21 generations up
+- Walter von Horburg I, born 1210, ancestor 21 generations up
+- Elisa von Geroldseck, born 1210, ancestor 21 generations up
+- Clementia von Rosieres, born 1169, ancestor 21 generations up
+- Robert III Rollingen - Warsberg, born 1170, ancestor 21 generations up
+- Jean Perrot de Bellevesvre, born 1220, ancestor 21 generations up
+- Alix, born unknown, ancestor 21 generations up
+- Jean II de Chaussin-Longwy, born 1207, ancestor 21 generations up
