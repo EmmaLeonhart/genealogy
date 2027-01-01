@@ -1,14 +1,14 @@
 # Elizabeth ancestors
 
-Reading of 2027-01-01 02:32 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
+Reading of 2027-01-01 02:47 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
 
-- People: 96,719 (576 new, 0 gone since the previous version)
-- Families: 46,932
-- Direct ancestors: 36,108, 21 generations up
+- People: 96,750 (31 new, 0 gone since the previous version)
+- Families: 46,951
+- Direct ancestors: 36,115, 21 generations up
 - Descendants: 0, 0 generations down
-- Everyone else: 60,610
-- With no parent or child in the file: 22,847
-- Without a birth year: 9,158
+- Everyone else: 60,634
+- With no parent or child in the file: 22,848
+- Without a birth year: 9,162
 
 ## Ancestors by generation
 
@@ -33,8 +33,8 @@ Reading of 2027-01-01 02:32 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 16 | 3,643 | 755 |
 | 17 | 4,636 | 1,037 |
 | 18 | 5,641 | 1,461 |
-| 19 | 6,559 | 2,278 |
-| 20 | 6,540 | 6,113 |
+| 19 | 6,559 | 2,272 |
+| 20 | 6,547 | 6,119 |
 | 21 | 371 | 365 |
 
 ## Births by century
@@ -45,9 +45,9 @@ Reading of 2027-01-01 02:32 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 800s | 4 |
 | 1000s | 6 |
 | 1100s | 197 |
-| 1200s | 7,876 |
-| 1300s | 25,886 |
-| 1400s | 28,878 |
+| 1200s | 7,878 |
+| 1300s | 25,910 |
+| 1400s | 28,879 |
 | 1500s | 18,215 |
 | 1600s | 5,138 |
 | 1700s | 1,096 |
@@ -62,8 +62,8 @@ Reading of 2027-01-01 02:32 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | England | 36,642 |
 | United Kingdom | 6,070 |
 | Scotland | 5,880 |
-| France | 4,528 |
-| Germany | 4,107 |
+| France | 4,548 |
+| Germany | 4,111 |
 | Ireland | 2,480 |
 | Wales | 2,414 |
 | Prussia | 1,648 |
@@ -76,26 +76,21 @@ Reading of 2027-01-01 02:32 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 
 | last part of the place | people |
 | --- | ---: |
-| France | 127 |
-| England | 79 |
-| Germany | 65 |
-| Netherlands | 39 |
-| Holy Roman Empire | 17 |
-| Prussia | 15 |
-| Denmark | 12 |
-| Deutschland | 10 |
+| France | 20 |
+| Germany | 4 |
+| Europe | 2 |
 
 ## A sample of the new people
 
-- William de Lancaster, born 1356, ancestor 21 generations up
-- Margaret de Warcop, born 1356, ancestor 21 generations up
-- Margaret Lathom, born 1348, ancestor 21 generations up
-- Margaret Tymparon, born 1366, ancestor 21 generations up
-- Henry Pudsay, born 1339, ancestor 21 generations up
-- Elizabeth Layton, born 1339, ancestor 21 generations up
-- Jeanne de Saint-Vérain, born 1285, ancestor 20 generations up
-- Hugues I d'Amboise-Chaumont, born 1286, ancestor 20 generations up
-- Marguerite de Thouars, born unknown, ancestor 20 generations up
-- Guillaume VI de Parthenay, born 1240, ancestor 20 generations up
-- Pierre de BEAUMONT-BRESSUIRE I, born 1290, ancestor 20 generations up
-- Margot Martel, born 1300, ancestor 20 generations up
+- Oda, born 1290, ancestor 20 generations up
+- Otto von Oldenburg, born 1286, ancestor 20 generations up
+- Richardis von Tecklenburg, born unknown, ancestor 20 generations up
+- Isabelle de Walincourt, born 1326, ancestor 20 generations up
+- Jean V de Varennes, born 1322, ancestor 20 generations up
+- Richeza von Tecklenburg, born 1356
+- Heilwig zur Lippe, born 1348
+- Simon zur Lippe, born unknown
+- Raoul Seigneur de Reyneval, born 1380
+- Thérèse de Raineval, born 1369
+- Wauthier d'Ailly dit Tristan, born 1342
+- Anne d'Ailly, born 1345
