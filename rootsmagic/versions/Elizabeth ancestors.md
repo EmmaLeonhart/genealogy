@@ -1,14 +1,14 @@
 # Elizabeth ancestors
 
-Reading of 2026-12-31 20:02 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
+Reading of 2026-12-31 20:17 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
 
-- People: 82,113 (181 new, 0 gone since the previous version)
-- Families: 39,730
-- Direct ancestors: 29,367, 20 generations up
+- People: 82,243 (130 new, 0 gone since the previous version)
+- Families: 39,799
+- Direct ancestors: 29,431, 20 generations up
 - Descendants: 0, 0 generations down
-- Everyone else: 52,745
-- With no parent or child in the file: 19,829
-- Without a birth year: 7,559
+- Everyone else: 52,811
+- With no parent or child in the file: 19,848
+- Without a birth year: 7,573
 
 ## Ancestors by generation
 
@@ -32,8 +32,8 @@ Reading of 2026-12-31 20:02 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 15 | 2,686 | 520 |
 | 16 | 3,643 | 755 |
 | 17 | 4,636 | 1,037 |
-| 18 | 5,641 | 1,732 |
-| 19 | 6,108 | 5,524 |
+| 18 | 5,641 | 1,696 |
+| 19 | 6,172 | 5,586 |
 | 20 | 621 | 611 |
 
 ## Births by century
@@ -44,9 +44,9 @@ Reading of 2026-12-31 20:02 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 800s | 3 |
 | 1000s | 2 |
 | 1100s | 54 |
-| 1200s | 3,188 |
-| 1300s | 18,955 |
-| 1400s | 27,697 |
+| 1200s | 3,261 |
+| 1300s | 18,996 |
+| 1400s | 27,699 |
 | 1500s | 18,178 |
 | 1600s | 5,130 |
 | 1700s | 1,091 |
@@ -58,43 +58,43 @@ Reading of 2026-12-31 20:02 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 
 | last part of the place | people |
 | --- | ---: |
-| England | 31,275 |
+| England | 31,276 |
 | United Kingdom | 5,323 |
 | Scotland | 5,105 |
-| Germany | 3,701 |
+| Germany | 3,713 |
 | France | 3,265 |
 | Ireland | 2,322 |
 | Wales | 1,776 |
-| Prussia | 1,493 |
+| Prussia | 1,509 |
 | Hungary | 1,135 |
-| Netherlands | 1,123 |
-| Deutschland | 1,104 |
+| Netherlands | 1,126 |
+| Deutschland | 1,108 |
 | Heiliges Römisches Reich | 820 |
 
 ## Birthplaces of the new people, top 8
 
 | last part of the place | people |
 | --- | ---: |
-| Germany | 40 |
-| France | 16 |
-| Netherlands | 13 |
-| Belgium | 11 |
-| Deutschland | 8 |
-| Prussia | 8 |
-| Prss | 7 |
-| Bavaria | 6 |
+| Italy | 17 |
+| Prussia | 16 |
+| Germany | 12 |
+| Europe | 10 |
+| Itália | 10 |
+| Sweden | 9 |
+| Italia | 5 |
+| Deutschland | 4 |
 
 ## A sample of the new people
 
-- Hermann I. von Henneberg-Coburg, born 1224, ancestor 19 generations up
-- Margaret Holland of Henneberg, born 1225, ancestor 19 generations up
-- Daniel Conrad von Bachem von Ippelendorf, born 1280, ancestor 19 generations up
-- Clarissima Sophia von Hochsteden Scheiffahrt van Merode-Kerpen Millen, born 1290, ancestor 19 generations up
-- Heinrich von Henneberg, born 1216, ancestor 19 generations up
-- Sophia von Meißen, born 1214, ancestor 19 generations up
-- Gerhard Gryn von Bergerhausen, born 1275, ancestor 19 generations up
-- Gertrude von Binsfeld, born unknown, ancestor 19 generations up
-- Elisabeth Sophia von MERODE, born 1270, ancestor 19 generations up
-- Arnoldus Parvus von BREITENBEND und PALANT, born 1270, ancestor 19 generations up
-- Lukardis Roilmann von Sinzig , Frau zu Haus Thurn, born 1290, ancestor 19 generations up
-- Tilman von der Vorst, born 1290, ancestor 19 generations up
+- Thomas von Rieneck -Looz, born 1271, ancestor 19 generations up
+- Bertha von Katzenelnbogen, born 1270, ancestor 19 generations up
+- Else von Ziegenhain, born 1265, ancestor 19 generations up
+- Philipp III von Falkenstein, Herr von Münzenberg, born 1261, ancestor 19 generations up
+- Elisabeth von Eppstein, born 1252, ancestor 19 generations up
+- Robin "Herr zu Kobern" von der Neuerburg, born 1255, ancestor 19 generations up
+- Agnes von Isenburg-Limburg, born 1245, ancestor 19 generations up
+- Henry II Graf von Solm-Braunfels, born 1231, ancestor 19 generations up
+- Heinrich von Runkel-Westerburg, born 1240, ancestor 19 generations up
+- Adelheid von Runkel-Westerburg, born 1246, ancestor 19 generations up
+- Gottfried I. von Sponheim-Sayn, born 1247, ancestor 19 generations up
+- Jutta von Isenburg-Grenzau, born 1234, ancestor 19 generations up
