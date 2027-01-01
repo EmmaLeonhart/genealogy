@@ -1,14 +1,14 @@
 # Elizabeth ancestors
 
-Reading of 2027-01-01 07:17 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
+Reading of 2027-01-01 07:32 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
 
-- People: 104,939 (1,136 new, 0 gone since the previous version)
-- Families: 50,874
-- Direct ancestors: 39,800, 21 generations up
+- People: 105,876 (937 new, 0 gone since the previous version)
+- Families: 51,378
+- Direct ancestors: 40,220, 21 generations up
 - Descendants: 0, 0 generations down
-- Everyone else: 65,138
-- With no parent or child in the file: 24,421
-- Without a birth year: 10,192
+- Everyone else: 65,655
+- With no parent or child in the file: 24,576
+- Without a birth year: 10,302
 
 ## Ancestors by generation
 
@@ -34,8 +34,8 @@ Reading of 2027-01-01 07:17 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 17 | 4,636 | 1,037 |
 | 18 | 5,643 | 1,380 |
 | 19 | 6,701 | 1,817 |
-| 20 | 7,474 | 5,314 |
-| 21 | 2,985 | 2,910 |
+| 20 | 7,479 | 5,068 |
+| 21 | 3,400 | 3,318 |
 
 ## Births by century
 
@@ -44,12 +44,12 @@ Reading of 2027-01-01 07:17 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 100s | 4 |
 | 800s | 4 |
 | 1000s | 10 |
-| 1100s | 550 |
-| 1200s | 11,582 |
-| 1300s | 28,563 |
-| 1400s | 29,240 |
-| 1500s | 18,264 |
-| 1600s | 5,146 |
+| 1100s | 580 |
+| 1200s | 11,946 |
+| 1300s | 28,860 |
+| 1400s | 29,270 |
+| 1500s | 18,351 |
+| 1600s | 5,165 |
 | 1700s | 1,101 |
 | 1800s | 265 |
 | 1900s | 17 |
@@ -59,43 +59,43 @@ Reading of 2027-01-01 07:17 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 
 | last part of the place | people |
 | --- | ---: |
-| England | 39,532 |
-| United Kingdom | 6,469 |
-| Scotland | 6,418 |
-| France | 4,859 |
+| England | 39,964 |
+| United Kingdom | 6,532 |
+| Scotland | 6,435 |
+| France | 4,958 |
 | Germany | 4,372 |
-| Wales | 2,754 |
-| Ireland | 2,593 |
+| Wales | 2,884 |
+| Ireland | 2,595 |
 | Prussia | 1,762 |
-| Netherlands | 1,360 |
+| Netherlands | 1,373 |
 | Deutschland | 1,273 |
 | Hungary | 1,259 |
-| Europe | 933 |
+| Europe | 945 |
 
 ## Birthplaces of the new people, top 8
 
 | last part of the place | people |
 | --- | ---: |
-| England | 406 |
-| Wales | 250 |
-| Scotland | 108 |
-| United Kingdom | 86 |
-| Ireland | 59 |
-| Hungary | 10 |
-| Europe | 8 |
-| England. | 7 |
+| England | 432 |
+| Wales | 130 |
+| France | 99 |
+| United Kingdom | 63 |
+| Scotland | 17 |
+| Netherlands | 13 |
+| Europe | 12 |
+| Nederland | 6 |
 
 ## A sample of the new people
 
-- Adony Gutkeled, born unknown, ancestor 21 generations up
-- Hywel ap Gwgon "Fychan", born 1230, ancestor 21 generations up
-- Robert I de Lavenham, born 1226, ancestor 21 generations up
-- Robert I de Lavenham, born unknown, ancestor 21 generations up
-- Humphrey Solers II, born 1245, ancestor 21 generations up
-- Ralph Middleton, born 1233, ancestor 21 generations up
-- Jane Pitcher, born 1264, ancestor 21 generations up
-- Ralf Middelton, born 1164, ancestor 21 generations up
-- William Walbieffe, born 1251, ancestor 21 generations up
-- Pál Gutkeled bán, born 1263, ancestor 21 generations up
-- Ugod, born unknown, ancestor 21 generations up
-- László polyánkai Chapy, born unknown, ancestor 21 generations up
+- Ieuan Fychan Ap Ieuan, born 1342, ancestor 21 generations up
+- Madog "Ddu" ap Gruffudd, born 1105, ancestor 21 generations up
+- Hywel ap Maredudd, born 1275, ancestor 21 generations up
+- Hywel ap Maredudd, born 1270, ancestor 21 generations up
+- Madog ap Gruffudd, born 1100, ancestor 21 generations up
+- Joan of England, born 1328, ancestor 21 generations up
+- Richard Eaton, born 1341, ancestor 21 generations up
+- John Courtois, born 1297, ancestor 21 generations up
+- Gwenllian Verch GWILYM, born 1255, ancestor 21 generations up
+- Dafydd ap Cynwrig, born 1250, ancestor 21 generations up
+- John atte Hyde, born 1355, ancestor 21 generations up
+- Katherine St. Maur, born 1265, ancestor 21 generations up
