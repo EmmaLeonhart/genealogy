@@ -1,14 +1,14 @@
 # Elizabeth ancestors
 
-Reading of 2027-01-01 03:47 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
+Reading of 2027-01-01 04:02 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
 
-- People: 98,636 (325 new, 0 gone since the previous version)
-- Families: 47,865
-- Direct ancestors: 36,954, 21 generations up
+- People: 98,851 (215 new, 0 gone since the previous version)
+- Families: 47,960
+- Direct ancestors: 37,028, 21 generations up
 - Descendants: 0, 0 generations down
-- Everyone else: 61,681
-- With no parent or child in the file: 23,216
-- Without a birth year: 9,414
+- Everyone else: 61,822
+- With no parent or child in the file: 23,254
+- Without a birth year: 9,437
 
 ## Ancestors by generation
 
@@ -33,8 +33,8 @@ Reading of 2027-01-01 03:47 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 16 | 3,643 | 755 |
 | 17 | 4,636 | 1,037 |
 | 18 | 5,643 | 1,380 |
-| 19 | 6,701 | 2,153 |
-| 20 | 6,919 | 6,276 |
+| 19 | 6,701 | 2,109 |
+| 20 | 6,993 | 6,347 |
 | 21 | 694 | 684 |
 
 ## Births by century
@@ -44,10 +44,10 @@ Reading of 2027-01-01 03:47 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 100s | 3 |
 | 800s | 4 |
 | 1000s | 7 |
-| 1100s | 324 |
-| 1200s | 8,629 |
-| 1300s | 26,467 |
-| 1400s | 29,069 |
+| 1100s | 347 |
+| 1200s | 8,732 |
+| 1300s | 26,530 |
+| 1400s | 29,072 |
 | 1500s | 18,222 |
 | 1600s | 5,138 |
 | 1700s | 1,096 |
@@ -61,41 +61,41 @@ Reading of 2027-01-01 03:47 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | --- | ---: |
 | England | 37,178 |
 | United Kingdom | 6,136 |
-| Scotland | 5,885 |
-| France | 4,652 |
-| Germany | 4,274 |
+| Scotland | 5,886 |
+| France | 4,680 |
+| Germany | 4,311 |
 | Ireland | 2,482 |
 | Wales | 2,421 |
-| Prussia | 1,727 |
-| Netherlands | 1,345 |
-| Deutschland | 1,243 |
-| Hungary | 1,203 |
-| Europe | 856 |
+| Prussia | 1,745 |
+| Netherlands | 1,351 |
+| Deutschland | 1,254 |
+| Hungary | 1,204 |
+| Europe | 862 |
 
 ## Birthplaces of the new people, top 8
 
 | last part of the place | people |
 | --- | ---: |
-| Germany | 64 |
-| Prussia | 44 |
-| Deutschland | 20 |
-| Europe | 13 |
-| Italia | 10 |
-| Sweden | 7 |
-| Poland | 7 |
-| Bavaria | 7 |
+| Germany | 37 |
+| France | 28 |
+| Prussia | 18 |
+| Deutschland | 11 |
+| Bavaria | 11 |
+| Holy Roman Empire | 9 |
+| Belgium | 7 |
+| Netherlands | 6 |
 
 ## A sample of the new people
 
-- Mathilde von der Lausitz, born 1185, ancestor 20 generations up
-- Albrecht II. von Brandenburg, born 1174, ancestor 20 generations up
-- Mściwoj Mestwin I Gdański, born 1160, ancestor 20 generations up
-- Anastazja Piastówna Mieszkówna, born 1164, ancestor 20 generations up
-- Zwinisława Zvenislava Přemyslovna, born 1160, ancestor 20 generations up
-- Bogislaw I von Pommern-Wolgast, born 1130, ancestor 20 generations up
-- Sophia, born 1200, ancestor 20 generations up
-- Adolf von Waldeck, born 1205, ancestor 20 generations up
-- Hedwig von Meißen, born 1205, ancestor 20 generations up
-- Burchard VI. Von Magdeburg, born 1221, ancestor 20 generations up
-- Gisele Von Käfernburg Wiehe, born 1236, ancestor 20 generations up
-- Mechthild von Schwerin, born 1237, ancestor 20 generations up
+- Kunigonde von Oldenburg, born 1182, ancestor 20 generations up
+- Gijsbert II van Bronchorst, born 1183, ancestor 20 generations up
+- Lodewijk I van Randerode Heer van Boxtel, born 1208, ancestor 20 generations up
+- Jutta, born 1189, ancestor 20 generations up
+- Poppo von Henneberg VII, born 1183, ancestor 20 generations up
+- Jutta von Thüringen, born 1184, ancestor 20 generations up
+- Mechteld van Brabant, born 1197, ancestor 20 generations up
+- Christina, born 1259, ancestor 20 generations up
+- Floris IV van Holland, born 1210, ancestor 20 generations up
+- Cuno von Baggenheim von Bachem, born 1260, ancestor 20 generations up
+- Elisabeth von Wildberg, born 1170, ancestor 20 generations up
+- Amelius Siger von Breitenbend, born 1235, ancestor 20 generations up
