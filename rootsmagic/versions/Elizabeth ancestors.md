@@ -1,14 +1,14 @@
 # Elizabeth ancestors
 
-Reading of 2027-01-01 08:47 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
+Reading of 2027-01-01 09:02 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
 
-- People: 108,251 (667 new, 0 gone since the previous version)
-- Families: 52,519
-- Direct ancestors: 41,418, 21 generations up
+- People: 108,721 (470 new, 0 gone since the previous version)
+- Families: 52,715
+- Direct ancestors: 41,643, 21 generations up
 - Descendants: 0, 0 generations down
-- Everyone else: 66,832
-- With no parent or child in the file: 25,011
-- Without a birth year: 10,496
+- Everyone else: 67,077
+- With no parent or child in the file: 25,096
+- Without a birth year: 10,511
 
 ## Ancestors by generation
 
@@ -34,8 +34,8 @@ Reading of 2027-01-01 08:47 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 17 | 4,636 | 1,037 |
 | 18 | 5,643 | 1,380 |
 | 19 | 6,701 | 1,816 |
-| 20 | 7,485 | 4,347 |
-| 21 | 4,592 | 4,463 |
+| 20 | 7,486 | 4,200 |
+| 21 | 4,816 | 4,678 |
 
 ## Births by century
 
@@ -44,10 +44,10 @@ Reading of 2027-01-01 08:47 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 100s | 4 |
 | 800s | 4 |
 | 1000s | 11 |
-| 1100s | 634 |
-| 1200s | 12,986 |
-| 1300s | 29,859 |
-| 1400s | 29,343 |
+| 1100s | 640 |
+| 1200s | 13,249 |
+| 1300s | 30,041 |
+| 1400s | 29,347 |
 | 1500s | 18,357 |
 | 1600s | 5,166 |
 | 1700s | 1,105 |
@@ -59,43 +59,43 @@ Reading of 2027-01-01 08:47 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 
 | last part of the place | people |
 | --- | ---: |
-| England | 41,324 |
-| United Kingdom | 6,758 |
-| Scotland | 6,487 |
-| France | 4,980 |
+| England | 41,621 |
+| United Kingdom | 6,789 |
+| Scotland | 6,567 |
+| France | 4,982 |
 | Germany | 4,372 |
-| Wales | 3,233 |
-| Ireland | 2,599 |
+| Wales | 3,247 |
+| Ireland | 2,600 |
 | Prussia | 1,762 |
 | Netherlands | 1,373 |
 | Deutschland | 1,274 |
 | Hungary | 1,264 |
-| Europe | 968 |
+| Europe | 971 |
 
 ## Birthplaces of the new people, top 8
 
 | last part of the place | people |
 | --- | ---: |
-| England | 371 |
-| Wales | 168 |
-| United Kingdom | 72 |
-| England. | 4 |
-| Eng | 4 |
+| England | 297 |
+| Scotland | 80 |
+| United Kingdom | 31 |
+| Wales | 14 |
+| England. | 3 |
+| Eng. | 3 |
 | Europe | 3 |
-| Rhiwabon Denbighshire Wales | 2 |
-| Ireland. | 1 |
+| Spain | 3 |
 
 ## A sample of the new people
 
-- Ada de Huntingdon, born 1200, ancestor 21 generations up
-- Agnes, born 1228, ancestor 21 generations up
-- Nicholas Malmains, born 1228, ancestor 21 generations up
-- Petronilla de Lacy, born 1198, ancestor 21 generations up
-- Guillaume de St. Omer, born 1190, ancestor 21 generations up
-- Constance de Tosny, born 1215, ancestor 21 generations up
-- Geoffrey de Saint-Leger, born 1235, ancestor 21 generations up
-- Agnes de Warbleton, born 1250, ancestor 21 generations up
-- Fulk FitzWarin IV, born 1210, ancestor 21 generations up
-- Hawise le Strange, born 1220, ancestor 21 generations up
-- John de Morieux I, born 1231, ancestor 21 generations up
-- John de Morieux I, born 1231, ancestor 21 generations up
+- John Cantilupe Lord Snitterfield, born 1247, ancestor 21 generations up
+- Margaret Mohun, born 1250, ancestor 21 generations up
+- Herbert FitzReynold, born 1293, ancestor 21 generations up
+- Lucy de Peverel, born 1290, ancestor 21 generations up
+- Charlotte Louisa Browne De West, born 1232, ancestor 21 generations up
+- Galiena of Rutland, born 1280, ancestor 21 generations up
+- Ralph Normanville, born 1259, ancestor 21 generations up
+- Thomas Tolethorpe, born 1247, ancestor 21 generations up
+- Maud de Daneys, born 1250, ancestor 21 generations up
+- Thomas Fulco De Waste, born 1227, ancestor 21 generations up
+- Henry de Erdington, born 1240, ancestor 21 generations up
+- Maud de Somery, born 1238, ancestor 21 generations up
