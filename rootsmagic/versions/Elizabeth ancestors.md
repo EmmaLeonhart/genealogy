@@ -1,14 +1,14 @@
 # Elizabeth ancestors
 
-Reading of 2026-12-31 18:17 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
+Reading of 2026-12-31 18:32 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
 
-- People: 79,034 (455 new, 0 gone since the previous version)
-- Families: 38,274
-- Direct ancestors: 28,083, 20 generations up
+- People: 79,767 (733 new, 0 gone since the previous version)
+- Families: 38,627
+- Direct ancestors: 28,386, 20 generations up
 - Descendants: 0, 0 generations down
-- Everyone else: 50,950
-- With no parent or child in the file: 19,127
-- Without a birth year: 7,224
+- Everyone else: 51,380
+- With no parent or child in the file: 19,301
+- Without a birth year: 7,281
 
 ## Ancestors by generation
 
@@ -32,21 +32,22 @@ Reading of 2026-12-31 18:17 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 15 | 2,686 | 520 |
 | 16 | 3,643 | 755 |
 | 17 | 4,637 | 1,118 |
-| 18 | 5,493 | 2,013 |
-| 19 | 5,436 | 5,177 |
-| 20 | 156 | 155 |
+| 18 | 5,493 | 1,928 |
+| 19 | 5,575 | 5,213 |
+| 20 | 320 | 313 |
 
 ## Births by century
 
 | years | people |
 | --- | ---: |
 | 100s | 3 |
-| 800s | 2 |
-| 1100s | 17 |
-| 1200s | 2,515 |
-| 1300s | 17,600 |
-| 1400s | 27,046 |
-| 1500s | 18,153 |
+| 800s | 3 |
+| 1000s | 2 |
+| 1100s | 21 |
+| 1200s | 2,564 |
+| 1300s | 18,022 |
+| 1400s | 27,243 |
+| 1500s | 18,154 |
 | 1600s | 5,130 |
 | 1700s | 1,091 |
 | 1800s | 237 |
@@ -57,43 +58,43 @@ Reading of 2026-12-31 18:17 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 
 | last part of the place | people |
 | --- | ---: |
-| England | 30,361 |
-| United Kingdom | 5,223 |
-| Scotland | 5,101 |
-| Germany | 3,452 |
-| France | 3,023 |
-| Ireland | 2,304 |
-| Wales | 1,768 |
-| Prussia | 1,395 |
+| England | 30,700 |
+| United Kingdom | 5,255 |
+| Scotland | 5,102 |
+| Germany | 3,481 |
+| France | 3,118 |
+| Ireland | 2,320 |
+| Wales | 1,772 |
+| Prussia | 1,404 |
 | Hungary | 1,129 |
-| Netherlands | 1,053 |
-| Deutschland | 1,043 |
+| Netherlands | 1,059 |
+| Deutschland | 1,046 |
 | Heiliges Römisches Reich | 808 |
 
 ## Birthplaces of the new people, top 8
 
 | last part of the place | people |
 | --- | ---: |
-| England | 282 |
-| Ireland | 42 |
-| United Kingdom | 33 |
-| France | 19 |
-| España | 5 |
-| Spain | 4 |
-| Portugal | 4 |
-| England> | 4 |
+| England | 339 |
+| France | 95 |
+| United Kingdom | 32 |
+| Germany | 29 |
+| Ireland | 16 |
+| Denmark | 11 |
+| Europe | 10 |
+| Prussia | 9 |
 
 ## A sample of the new people
 
-- Edmond Albanach de Burgh, 1st MacWilliam Íochtar, born 1294, ancestor 20 generations up
-- Sadhbh Ní Mháille, born 1292, ancestor 20 generations up
-- Agnes Blaund, born 1270, ancestor 20 generations up
-- Thomas Blaund, born 1270, ancestor 20 generations up
-- Alice Tyrell, born 1280, ancestor 20 generations up
-- James Tyrrell, born 1270, ancestor 20 generations up
-- Audrey de Essex, born 1305, ancestor 20 generations up
-- Richard FitzRalph Archbishop Of Armagh, born 1305, ancestor 20 generations up
-- John Donnett, born 1331, ancestor 20 generations up
-- John De Cherleton, born 1326, ancestor 20 generations up
-- Joan Stafford, born 1336, ancestor 20 generations up
-- Ralph de St Leger, born 1326, ancestor 20 generations up
+- John Pakenham, born 1315, ancestor 20 generations up
+- Edward de Saint John I, born 1277, ancestor 20 generations up
+- Margery Northwold, born 1320, ancestor 20 generations up
+- Robert de Goring, born unknown, ancestor 20 generations up
+- Robert de Goring, born 1320, ancestor 20 generations up
+- Eve de Hauterive, born 1285, ancestor 20 generations up
+- Julia Lynch, born 1244, ancestor 20 generations up
+- Donal Oge MacCarthy Mor, born 1239, ancestor 20 generations up
+- Maurice FitzJohn FitzMaurice VIth Lord Kerry and Lixnaw, born 1255, ancestor 20 generations up
+- Baroness Elizabeth de Canton, born 1260, ancestor 20 generations up
+- Elizabeth of Barkham, born 1309, ancestor 20 generations up
+- Sybil Harley, born 1300, ancestor 20 generations up
