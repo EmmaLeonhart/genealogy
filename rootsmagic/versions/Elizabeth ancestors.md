@@ -1,14 +1,14 @@
 # Elizabeth ancestors
 
-Reading of 2026-12-31 19:17 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
+Reading of 2026-12-31 19:32 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
 
-- People: 80,666 (407 new, 0 gone since the previous version)
-- Families: 39,056
-- Direct ancestors: 28,782, 20 generations up
+- People: 81,514 (848 new, 0 gone since the previous version)
+- Families: 39,462
+- Direct ancestors: 29,136, 20 generations up
 - Descendants: 0, 0 generations down
-- Everyone else: 51,883
-- With no parent or child in the file: 19,527
-- Without a birth year: 7,404
+- Everyone else: 52,377
+- With no parent or child in the file: 19,731
+- Without a birth year: 7,509
 
 ## Ancestors by generation
 
@@ -31,10 +31,10 @@ Reading of 2026-12-31 19:17 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 14 | 1,989 | 398 |
 | 15 | 2,686 | 520 |
 | 16 | 3,643 | 755 |
-| 17 | 4,637 | 1,091 |
-| 18 | 5,543 | 1,791 |
-| 19 | 5,890 | 5,498 |
-| 20 | 351 | 344 |
+| 17 | 4,636 | 1,039 |
+| 18 | 5,637 | 1,882 |
+| 19 | 5,888 | 5,330 |
+| 20 | 614 | 604 |
 
 ## Births by century
 
@@ -43,11 +43,11 @@ Reading of 2026-12-31 19:17 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 100s | 3 |
 | 800s | 3 |
 | 1000s | 2 |
-| 1100s | 23 |
-| 1200s | 2,732 |
-| 1300s | 18,422 |
-| 1400s | 27,436 |
-| 1500s | 18,167 |
+| 1100s | 26 |
+| 1200s | 2,849 |
+| 1300s | 18,792 |
+| 1400s | 27,678 |
+| 1500s | 18,178 |
 | 1600s | 5,130 |
 | 1700s | 1,091 |
 | 1800s | 237 |
@@ -58,43 +58,43 @@ Reading of 2026-12-31 19:17 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 
 | last part of the place | people |
 | --- | ---: |
-| England | 30,838 |
-| United Kingdom | 5,267 |
-| Scotland | 5,103 |
-| Germany | 3,548 |
-| France | 3,242 |
-| Ireland | 2,321 |
-| Wales | 1,772 |
-| Prussia | 1,425 |
-| Hungary | 1,134 |
+| England | 31,265 |
+| United Kingdom | 5,323 |
+| Scotland | 5,105 |
+| Germany | 3,565 |
+| France | 3,249 |
+| Ireland | 2,322 |
+| Wales | 1,776 |
+| Prussia | 1,427 |
+| Hungary | 1,135 |
 | Netherlands | 1,109 |
-| Deutschland | 1,071 |
+| Deutschland | 1,074 |
 | Heiliges Römisches Reich | 810 |
 
 ## Birthplaces of the new people, top 8
 
 | last part of the place | people |
 | --- | ---: |
-| England | 123 |
-| France | 78 |
-| Österreich | 37 |
-| Austria | 27 |
-| United Kingdom | 11 |
-| Europe | 9 |
-| Belgique | 8 |
-| Germany | 7 |
+| England | 427 |
+| Austria | 64 |
+| United Kingdom | 56 |
+| Österreich | 56 |
+| Czechoslovakia | 24 |
+| Germany | 17 |
+| Europe | 11 |
+| Bavaria | 10 |
 
 ## A sample of the new people
 
-- Alice de Tykesore, born 1317, ancestor 20 generations up
-- John Argentine Of Hooke And Crowell, born 1319, ancestor 20 generations up
-- William del Greene, born 1300, ancestor 20 generations up
-- John de Hereford, born 1313, ancestor 20 generations up
-- Thomas de Dokwra, born 1265, ancestor 20 generations up
-- Bertha de Docwra, born unknown, ancestor 20 generations up
-- Maude deGouer, born 1264, ancestor 20 generations up
-- Margaret Darcy, born 1312, ancestor 20 generations up
-- Edward I Broket of Steton, born 1220, ancestor 20 generations up
-- Thomas Buckland, born 1305, ancestor 20 generations up
-- Matilda Buckland, born 1305, ancestor 20 generations up
-- Christopher de Haselden, born 1296, ancestor 20 generations up
+- Robert John Ii Staveley, born 1280, ancestor 20 generations up
+- Thomas Tower, born 1290, ancestor 20 generations up
+- Robert John Staveley, born unknown, ancestor 20 generations up
+- Thomas Tower, born 1280, ancestor 20 generations up
+- Matilda, born 1259, ancestor 20 generations up
+- Robert de Stavelegh, born 1255, ancestor 20 generations up
+- Roger de Longchamps II, born 1175, ancestor 20 generations up
+- John Leake III, born 1280, ancestor 20 generations up
+- John de Calcroft, born 1280, ancestor 20 generations up
+- Oliver de Vaux, born 1170, ancestor 20 generations up
+- Petronilla de Craon, born 1190, ancestor 20 generations up
+- Agnes Bisset, born 1280, ancestor 20 generations up
