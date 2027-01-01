@@ -1,14 +1,14 @@
 # Elizabeth ancestors
 
-Reading of 2026-12-31 21:47 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
+Reading of 2026-12-31 22:02 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
 
-- People: 84,502 (443 new, 0 gone since the previous version)
-- Families: 40,930
-- Direct ancestors: 30,474, 20 generations up
+- People: 85,020 (518 new, 0 gone since the previous version)
+- Families: 41,147
+- Direct ancestors: 30,705, 20 generations up
 - Descendants: 0, 0 generations down
-- Everyone else: 54,027
-- With no parent or child in the file: 20,345
-- Without a birth year: 7,762
+- Everyone else: 54,314
+- With no parent or child in the file: 20,445
+- Without a birth year: 7,787
 
 ## Ancestors by generation
 
@@ -33,8 +33,8 @@ Reading of 2026-12-31 21:47 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 16 | 3,643 | 755 |
 | 17 | 4,636 | 1,037 |
 | 18 | 5,641 | 1,493 |
-| 19 | 6,510 | 5,467 |
-| 20 | 1,326 | 1,303 |
+| 19 | 6,511 | 5,328 |
+| 20 | 1,556 | 1,528 |
 
 ## Births by century
 
@@ -44,10 +44,10 @@ Reading of 2026-12-31 21:47 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 800s | 3 |
 | 1000s | 2 |
 | 1100s | 70 |
-| 1200s | 3,895 |
-| 1300s | 20,125 |
-| 1400s | 27,982 |
-| 1500s | 18,184 |
+| 1200s | 4,014 |
+| 1300s | 20,435 |
+| 1400s | 28,044 |
+| 1500s | 18,186 |
 | 1600s | 5,130 |
 | 1700s | 1,091 |
 | 1800s | 239 |
@@ -58,13 +58,13 @@ Reading of 2026-12-31 21:47 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 
 | last part of the place | people |
 | --- | ---: |
-| England | 32,025 |
-| Scotland | 5,475 |
-| United Kingdom | 5,436 |
+| England | 32,344 |
+| Scotland | 5,577 |
+| United Kingdom | 5,486 |
 | Germany | 3,767 |
-| France | 3,353 |
+| France | 3,355 |
 | Ireland | 2,361 |
-| Wales | 1,802 |
+| Wales | 1,806 |
 | Prussia | 1,521 |
 | Hungary | 1,141 |
 | Netherlands | 1,127 |
@@ -75,26 +75,26 @@ Reading of 2026-12-31 21:47 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 
 | last part of the place | people |
 | --- | ---: |
-| Scotland | 159 |
-| England | 159 |
-| Ireland | 38 |
-| United Kingdom | 26 |
-| Wales | 8 |
-| France | 5 |
-| Belgium | 4 |
-| Europe | 2 |
+| England | 319 |
+| Scotland | 102 |
+| United Kingdom | 50 |
+| Wales | 4 |
+| Kingdom of Scotland | 2 |
+| Portugal | 2 |
+| France | 2 |
+| Great Britain | 1 |
 
 ## A sample of the new people
 
-- Hugo de Lacy, born 1233, ancestor 20 generations up
-- Susanna Barnewell, born 1250, ancestor 20 generations up
-- MATILDA DE KILBIXIE, born unknown, ancestor 20 generations up
-- Patrick Fagan, born 1246, ancestor 20 generations up
-- Jordan de Angulo, seventh Baron Navan, born 1240, ancestor 20 generations up
-- John Cusack, born 1295, ancestor 20 generations up
-- Catherine Folville, born 1273, ancestor 20 generations up
-- Sarah de Bedford, born 1280, ancestor 20 generations up
-- Ulphram Wolfram II Berneval, born 1280, ancestor 20 generations up
-- Hugh de Berkeley, born 1305, ancestor 20 generations up
-- Andrew Campbell, born 1320, ancestor 20 generations up
-- Andrew Campbell 2nd of Loudon, Sheriff of Ayrshire, born 1315, ancestor 20 generations up
+- Margaret Drumry - Heiress of Lochore, born 1300, ancestor 20 generations up
+- Michael Wemyss, born 1295, ancestor 20 generations up
+- Catherine de Grandison, born 1302, ancestor 20 generations up
+- William Montagu 1st Earl of Salisbury, born 1301, ancestor 20 generations up
+- Elizabeth Cunningham, born 1292, ancestor 20 generations up
+- Neil Montgomery, born 1276, ancestor 20 generations up
+- Edmund de Mortimer, born 1306, ancestor 20 generations up
+- Agnes Maxwell of Pollok, born 1291, ancestor 20 generations up
+- Gilbert fitz Gilbert of Carrick, born 1290, ancestor 20 generations up
+- Lady Margaret de Forbes, born 1290, ancestor 20 generations up
+- Alexander De Forbes, born 1286, ancestor 20 generations up
+- William Walker, born 1330, ancestor 20 generations up
