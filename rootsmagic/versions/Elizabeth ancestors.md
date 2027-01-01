@@ -1,14 +1,14 @@
 # Elizabeth ancestors
 
-Reading of 2027-01-01 03:32 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
+Reading of 2027-01-01 03:47 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
 
-- People: 98,311 (866 new, 0 gone since the previous version)
-- Families: 47,731
-- Direct ancestors: 36,833, 21 generations up
+- People: 98,636 (325 new, 0 gone since the previous version)
+- Families: 47,865
+- Direct ancestors: 36,954, 21 generations up
 - Descendants: 0, 0 generations down
-- Everyone else: 61,477
-- With no parent or child in the file: 23,163
-- Without a birth year: 9,378
+- Everyone else: 61,681
+- With no parent or child in the file: 23,216
+- Without a birth year: 9,414
 
 ## Ancestors by generation
 
@@ -33,8 +33,8 @@ Reading of 2027-01-01 03:32 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 16 | 3,643 | 755 |
 | 17 | 4,636 | 1,037 |
 | 18 | 5,643 | 1,380 |
-| 19 | 6,701 | 2,241 |
-| 20 | 6,798 | 6,161 |
+| 19 | 6,701 | 2,153 |
+| 20 | 6,919 | 6,276 |
 | 21 | 694 | 684 |
 
 ## Births by century
@@ -43,15 +43,15 @@ Reading of 2027-01-01 03:32 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | --- | ---: |
 | 100s | 3 |
 | 800s | 4 |
-| 1000s | 6 |
-| 1100s | 265 |
-| 1200s | 8,433 |
-| 1300s | 26,435 |
+| 1000s | 7 |
+| 1100s | 324 |
+| 1200s | 8,629 |
+| 1300s | 26,467 |
 | 1400s | 29,069 |
 | 1500s | 18,222 |
 | 1600s | 5,138 |
 | 1700s | 1,096 |
-| 1800s | 245 |
+| 1800s | 246 |
 | 1900s | 16 |
 | 2000s | 1 |
 
@@ -59,43 +59,43 @@ Reading of 2027-01-01 03:32 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 
 | last part of the place | people |
 | --- | ---: |
-| England | 37,177 |
+| England | 37,178 |
 | United Kingdom | 6,136 |
 | Scotland | 5,885 |
 | France | 4,652 |
-| Germany | 4,210 |
+| Germany | 4,274 |
 | Ireland | 2,482 |
 | Wales | 2,421 |
-| Prussia | 1,683 |
-| Netherlands | 1,343 |
-| Deutschland | 1,223 |
+| Prussia | 1,727 |
+| Netherlands | 1,345 |
+| Deutschland | 1,243 |
 | Hungary | 1,203 |
-| Heiliges Römisches Reich | 850 |
+| Europe | 856 |
 
 ## Birthplaces of the new people, top 8
 
 | last part of the place | people |
 | --- | ---: |
-| England | 344 |
-| Germany | 65 |
-| Austria | 51 |
-| United Kingdom | 41 |
-| Österreich | 40 |
-| Prussia | 24 |
-| Sweden | 15 |
-| Czechoslovakia | 11 |
+| Germany | 64 |
+| Prussia | 44 |
+| Deutschland | 20 |
+| Europe | 13 |
+| Italia | 10 |
+| Sweden | 7 |
+| Poland | 7 |
+| Bavaria | 7 |
 
 ## A sample of the new people
 
-- Matilda, born 1255, ancestor 21 generations up
-- Richard Echingham, born 1265, ancestor 21 generations up
-- Robert de Alderstede de Passele, born 1242, ancestor 21 generations up
-- Sarah De Passeleigh, born 1247, ancestor 21 generations up
-- Thomas de Normanville, born 1256, ancestor 21 generations up
-- Dionisia Denise Lovetot, born 1260, ancestor 21 generations up
-- Robert de Bois, born 1230, ancestor 21 generations up
-- William III le Latimer, born 1242, ancestor 21 generations up
-- Amicia de Hastings, born 1240, ancestor 21 generations up
-- Alice de Ledet, born 1252, ancestor 21 generations up
-- Alice Fitton, born 1246, ancestor 21 generations up
-- William D Howard, born 1242, ancestor 21 generations up
+- Mathilde von der Lausitz, born 1185, ancestor 20 generations up
+- Albrecht II. von Brandenburg, born 1174, ancestor 20 generations up
+- Mściwoj Mestwin I Gdański, born 1160, ancestor 20 generations up
+- Anastazja Piastówna Mieszkówna, born 1164, ancestor 20 generations up
+- Zwinisława Zvenislava Přemyslovna, born 1160, ancestor 20 generations up
+- Bogislaw I von Pommern-Wolgast, born 1130, ancestor 20 generations up
+- Sophia, born 1200, ancestor 20 generations up
+- Adolf von Waldeck, born 1205, ancestor 20 generations up
+- Hedwig von Meißen, born 1205, ancestor 20 generations up
+- Burchard VI. Von Magdeburg, born 1221, ancestor 20 generations up
+- Gisele Von Käfernburg Wiehe, born 1236, ancestor 20 generations up
+- Mechthild von Schwerin, born 1237, ancestor 20 generations up
