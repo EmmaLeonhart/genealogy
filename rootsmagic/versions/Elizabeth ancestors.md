@@ -1,14 +1,14 @@
 # Elizabeth ancestors
 
-Reading of 2027-01-01 16:17 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
+Reading of 2027-01-01 16:32 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
 
-- People: 118,697 (482 new, 0 gone since the previous version)
-- Families: 57,589
-- Direct ancestors: 46,188, 22 generations up
+- People: 118,977 (280 new, 0 gone since the previous version)
+- Families: 57,708
+- Direct ancestors: 46,325, 22 generations up
 - Descendants: 0, 0 generations down
-- Everyone else: 72,508
-- With no parent or child in the file: 27,080
-- Without a birth year: 11,654
+- Everyone else: 72,651
+- With no parent or child in the file: 27,131
+- Without a birth year: 11,674
 
 ## Ancestors by generation
 
@@ -35,8 +35,8 @@ Reading of 2027-01-01 16:17 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 18 | 5,643 | 1,380 |
 | 19 | 6,702 | 1,730 |
 | 20 | 7,645 | 2,294 |
-| 21 | 8,021 | 7,022 |
-| 22 | 1,180 | 1,152 |
+| 21 | 8,022 | 6,940 |
+| 22 | 1,316 | 1,288 |
 
 ## Births by century
 
@@ -46,12 +46,12 @@ Reading of 2027-01-01 16:17 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 300s | 1 |
 | 800s | 5 |
 | 1000s | 41 |
-| 1100s | 1,705 |
-| 1200s | 18,462 |
-| 1300s | 32,378 |
+| 1100s | 1,729 |
+| 1200s | 18,626 |
+| 1300s | 32,448 |
 | 1400s | 29,529 |
 | 1500s | 18,359 |
-| 1600s | 5,166 |
+| 1600s | 5,168 |
 | 1700s | 1,105 |
 | 1800s | 270 |
 | 1900s | 17 |
@@ -61,43 +61,43 @@ Reading of 2027-01-01 16:17 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 
 | last part of the place | people |
 | --- | ---: |
-| England | 43,317 |
-| United Kingdom | 6,959 |
-| France | 6,794 |
-| Scotland | 6,784 |
+| England | 43,446 |
+| United Kingdom | 6,979 |
+| Scotland | 6,834 |
+| France | 6,796 |
 | Germany | 4,970 |
-| Wales | 3,292 |
-| Ireland | 2,652 |
+| Wales | 3,297 |
+| Ireland | 2,678 |
 | Prussia | 1,987 |
 | Netherlands | 1,605 |
 | Deutschland | 1,474 |
-| Europe | 1,293 |
+| Europe | 1,296 |
 | Hungary | 1,274 |
 
 ## Birthplaces of the new people, top 8
 
 | last part of the place | people |
 | --- | ---: |
-| England | 258 |
-| Scotland | 114 |
-| United Kingdom | 30 |
-| Europe | 6 |
-| France | 3 |
-| Engl. | 3 |
-| Engl | 3 |
-| Eng. | 2 |
+| England | 129 |
+| Scotland | 50 |
+| Ireland | 26 |
+| United Kingdom | 20 |
+| Eng. | 6 |
+| Wales | 5 |
+| Europe | 3 |
+| England. | 3 |
 
 ## A sample of the new people
 
-- Henry Donne, born 1250, ancestor 22 generations up
-- Mary Thornton, born 1252, ancestor 22 generations up
-- Margaret Warburton, born 1255, ancestor 22 generations up
-- Geoffrey de Warburton I, born 1252, ancestor 22 generations up
-- Cecily, born 1240, ancestor 22 generations up
-- Robert de Swynshed, born 1240, ancestor 22 generations up
-- Joan Cures, born 1217, ancestor 22 generations up
-- Walter De Hopton, born 1235, ancestor 22 generations up
-- Unknown, born unknown, ancestor 22 generations up
-- Roger Sibton, born 1250, ancestor 22 generations up
-- Simon Hauberk II Lord of Scaldford, born 1250, ancestor 22 generations up
-- Unknown, born unknown, ancestor 22 generations up
+- William de Strother, born 1250, ancestor 22 generations up
+- Joan de Wallington, born 1257, ancestor 22 generations up
+- Amauri de Saint-Amand, born 1235, ancestor 22 generations up
+- Baxter, born unknown, ancestor 22 generations up
+- John Anesty, born 1267, ancestor 22 generations up
+- Anestry, born 1270, ancestor 22 generations up
+- Isabella Ferquisia, born 1233, ancestor 22 generations up
+- Lord Robert de Manners, born unknown, ancestor 22 generations up
+- Helen de Heaton, born 1251, ancestor 22 generations up
+- Clementia de Napton, born 1280, ancestor 22 generations up
+- Arthur James, born 1280, ancestor 22 generations up
+- Robert De Keverell, born 1275, ancestor 22 generations up
