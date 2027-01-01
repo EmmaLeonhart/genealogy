@@ -1,14 +1,14 @@
 # Elizabeth ancestors
 
-Reading of 2027-01-01 01:17 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
+Reading of 2027-01-01 01:32 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
 
-- People: 94,234 (955 new, 0 gone since the previous version)
-- Families: 45,720
-- Direct ancestors: 34,957, 20 generations up
+- People: 94,615 (381 new, 0 gone since the previous version)
+- Families: 45,912
+- Direct ancestors: 35,126, 20 generations up
 - Descendants: 0, 0 generations down
-- Everyone else: 59,276
-- With no parent or child in the file: 22,333
-- Without a birth year: 8,885
+- Everyone else: 59,488
+- With no parent or child in the file: 22,433
+- Without a birth year: 8,935
 
 ## Ancestors by generation
 
@@ -32,9 +32,9 @@ Reading of 2027-01-01 01:17 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 15 | 2,686 | 520 |
 | 16 | 3,643 | 755 |
 | 17 | 4,636 | 1,037 |
-| 18 | 5,641 | 1,463 |
-| 19 | 6,555 | 2,750 |
-| 20 | 5,764 | 5,591 |
+| 18 | 5,641 | 1,461 |
+| 19 | 6,557 | 2,653 |
+| 20 | 5,931 | 5,750 |
 
 ## Births by century
 
@@ -44,9 +44,9 @@ Reading of 2027-01-01 01:17 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 800s | 3 |
 | 1000s | 2 |
 | 1100s | 167 |
-| 1200s | 7,056 |
-| 1300s | 24,694 |
-| 1400s | 28,714 |
+| 1200s | 7,156 |
+| 1300s | 24,902 |
+| 1400s | 28,737 |
 | 1500s | 18,214 |
 | 1600s | 5,138 |
 | 1700s | 1,096 |
@@ -58,43 +58,43 @@ Reading of 2027-01-01 01:17 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 
 | last part of the place | people |
 | --- | ---: |
-| England | 35,946 |
+| England | 35,950 |
 | United Kingdom | 6,004 |
 | Scotland | 5,879 |
-| France | 4,138 |
-| Germany | 3,948 |
+| France | 4,241 |
+| Germany | 3,957 |
 | Ireland | 2,436 |
 | Wales | 2,404 |
 | Prussia | 1,588 |
-| Netherlands | 1,258 |
+| Netherlands | 1,294 |
 | Hungary | 1,201 |
-| Deutschland | 1,167 |
+| Deutschland | 1,169 |
 | Heiliges Römisches Reich | 842 |
 
 ## Birthplaces of the new people, top 8
 
 | last part of the place | people |
 | --- | ---: |
-| France | 258 |
-| España | 61 |
-| Czechoslovakia | 46 |
-| Netherlands | 30 |
-| Spain | 29 |
-| Europe | 28 |
-| Austria | 27 |
-| Germany | 21 |
+| France | 103 |
+| Netherlands | 36 |
+| Belgium | 27 |
+| Europe | 16 |
+| België | 11 |
+| Germany | 9 |
+| Nederland | 8 |
+| Niederlande | 7 |
 
 ## A sample of the new people
 
-- Isenbart VON HENTZENBERG, born unknown, ancestor 20 generations up
-- Johanna VON ROLLINGEN-PÜTTLINGEN, born 1280, ancestor 20 generations up
-- Gottfried II von Kyrburg, born 1244, ancestor 20 generations up
-- Ormunda von Vinstingen, born 1258, ancestor 20 generations up
-- Gerhard Graf von Schönecken-Vianden, born 1268, ancestor 20 generations up
-- Wilchard 1er d'AMANCE, born 1250, ancestor 20 generations up
-- Albert I. de Parroye, born 1254, ancestor 20 generations up
-- Jean 1er de BAYON, born 1280, ancestor 20 generations up
-- Jeanne de Riste, born 1270, ancestor 20 generations up
-- Theodoric III Von Bruch, born 1250, ancestor 20 generations up
-- Guy DE CLEMFORT MONTCLAIR, born unknown, ancestor 20 generations up
-- Hermann von Lösnich, born 1240, ancestor 20 generations up
+- Rasse IX de Gavre, born unknown, ancestor 20 generations up
+- Marie d'Antoing, born 1240, ancestor 20 generations up
+- Jean Barbançon I, born 1248, ancestor 20 generations up
+- Catherine DE RODES BERTHOUT DE MALINES-DE RODES, born 1285, ancestor 20 generations up
+- Ide Jeanne De Nesle Soissons-De Montfort, born 1265, ancestor 20 generations up
+- Gaubert d'Argies, born 1249, ancestor 20 generations up
+- Ghislain DE CROISILLES, born 1290, ancestor 20 generations up
+- Marie Marthe d’Amiens, born 1278, ancestor 20 generations up
+- Marguerite de Beauvais, born 1269, ancestor 20 generations up
+- Jean II de Piquigny Seigneur de Saint Ouen Vidame d’Amiens, born 1277, ancestor 20 generations up
+- Jean de Créquy I, dit L'étandard, born 1265, ancestor 20 generations up
+- Beatrix DE ROCQUIGNY, born 1320, ancestor 20 generations up
