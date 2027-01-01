@@ -1,14 +1,14 @@
 # Elizabeth ancestors
 
-Reading of 2026-12-31 17:32 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
+Reading of 2026-12-31 17:47 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
 
-- People: 77,497 (595 new, 0 gone since the previous version)
-- Families: 37,502
-- Direct ancestors: 27,376, 19 generations up
+- People: 78,132 (635 new, 0 gone since the previous version)
+- Families: 37,836
+- Direct ancestors: 27,651, 19 generations up
 - Descendants: 0, 0 generations down
-- Everyone else: 50,120
-- With no parent or child in the file: 18,788
-- Without a birth year: 7,031
+- Everyone else: 50,480
+- With no parent or child in the file: 18,967
+- Without a birth year: 7,120
 
 ## Ancestors by generation
 
@@ -31,9 +31,9 @@ Reading of 2026-12-31 17:32 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 14 | 1,989 | 398 |
 | 15 | 2,686 | 520 |
 | 16 | 3,643 | 755 |
-| 17 | 4,637 | 1,125 |
-| 18 | 5,485 | 2,327 |
-| 19 | 4,893 | 4,747 |
+| 17 | 4,637 | 1,118 |
+| 18 | 5,494 | 2,181 |
+| 19 | 5,159 | 5,002 |
 
 ## Births by century
 
@@ -42,11 +42,11 @@ Reading of 2026-12-31 17:32 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 100s | 3 |
 | 800s | 2 |
 | 1100s | 17 |
-| 1200s | 2,166 |
-| 1300s | 16,842 |
-| 1400s | 26,821 |
-| 1500s | 18,144 |
-| 1600s | 5,127 |
+| 1200s | 2,256 |
+| 1300s | 17,189 |
+| 1400s | 26,928 |
+| 1500s | 18,145 |
+| 1600s | 5,128 |
 | 1700s | 1,091 |
 | 1800s | 237 |
 | 1900s | 15 |
@@ -56,43 +56,43 @@ Reading of 2026-12-31 17:32 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 
 | last part of the place | people |
 | --- | ---: |
-| England | 30,056 |
+| England | 30,060 |
 | United Kingdom | 5,187 |
 | Scotland | 5,100 |
-| Germany | 3,373 |
-| France | 2,847 |
+| Germany | 3,391 |
+| France | 2,948 |
 | Ireland | 2,262 |
 | Wales | 1,765 |
-| Prussia | 1,355 |
+| Prussia | 1,362 |
 | Hungary | 1,129 |
-| Deutschland | 1,008 |
-| Netherlands | 998 |
-| Heiliges Römisches Reich | 804 |
+| Netherlands | 1,047 |
+| Deutschland | 1,014 |
+| Heiliges Römisches Reich | 806 |
 
 ## Birthplaces of the new people, top 8
 
 | last part of the place | people |
 | --- | ---: |
-| France | 150 |
-| Germany | 50 |
-| Deutschland | 27 |
-| Europe | 23 |
-| Czechoslovakia | 23 |
-| Baden | 11 |
-| Switzerland | 11 |
-| Prussia | 11 |
+| France | 101 |
+| Netherlands | 49 |
+| Belgium | 38 |
+| Czechoslovakia | 36 |
+| España | 35 |
+| Austria | 25 |
+| Germany | 18 |
+| Spain | 18 |
 
 ## A sample of the new people
 
-- Wolfhart von Brandis, born 1304, ancestor 19 generations up
-- Agnes von Montfort, born 1331, ancestor 19 generations up
-- Albrecht I von Werdenberg - Heiligenberg, born 1283, ancestor 19 generations up
-- Katharina von Habsburg-Kybourg, born 1313, ancestor 19 generations up
-- Donat von Toggenburg, born 1345, ancestor 19 generations up
-- Anna da Dovara, born 1305, ancestor 19 generations up
-- Katharina Von Seedorf, born 1295, ancestor 19 generations up
-- Filippino Gonzaga, born 1305, ancestor 19 generations up
-- Johannes Tschudi, born 1290, ancestor 19 generations up
-- Eberhard von Lupfen, born unknown, ancestor 19 generations up
-- Agnes Gräfin von Werd, born 1301, ancestor 19 generations up
-- Ursula Gräfin von Pfirt, born 1320, ancestor 19 generations up
+- Georg Von Dachsberg, born 1304, ancestor 19 generations up
+- Waldburge Von Kapell, born 1308, ancestor 19 generations up
+- Anna von Kuenring, born unknown, ancestor 19 generations up
+- Heinrich von Meissau, born unknown, ancestor 19 generations up
+- Agnes von Rauhenstein, born unknown, ancestor 19 generations up
+- Albrecht III von Puchheim, born 1315, ancestor 19 generations up
+- Margit, born unknown, ancestor 19 generations up
+- Anna von Mattersdorf, born 1325, ancestor 19 generations up
+- János Szentgyörgyi, born unknown, ancestor 19 generations up
+- Gundakar von Starhemberg, born 1283, ancestor 19 generations up
+- Adelheid von Winden, born 1285, ancestor 19 generations up
+- Katharine, born 1255, ancestor 19 generations up
