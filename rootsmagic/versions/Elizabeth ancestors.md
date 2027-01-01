@@ -1,14 +1,14 @@
 # Elizabeth ancestors
 
-Reading of 2026-12-31 18:02 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
+Reading of 2026-12-31 18:17 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
 
-- People: 78,579 (447 new, 0 gone since the previous version)
-- Families: 38,046
-- Direct ancestors: 27,867, 19 generations up
+- People: 79,034 (455 new, 0 gone since the previous version)
+- Families: 38,274
+- Direct ancestors: 28,083, 20 generations up
 - Descendants: 0, 0 generations down
-- Everyone else: 50,711
-- With no parent or child in the file: 19,027
-- Without a birth year: 7,189
+- Everyone else: 50,950
+- With no parent or child in the file: 19,127
+- Without a birth year: 7,224
 
 ## Ancestors by generation
 
@@ -32,8 +32,9 @@ Reading of 2026-12-31 18:02 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 15 | 2,686 | 520 |
 | 16 | 3,643 | 755 |
 | 17 | 4,637 | 1,118 |
-| 18 | 5,493 | 2,049 |
-| 19 | 5,376 | 5,211 |
+| 18 | 5,493 | 2,013 |
+| 19 | 5,436 | 5,177 |
+| 20 | 156 | 155 |
 
 ## Births by century
 
@@ -42,11 +43,11 @@ Reading of 2026-12-31 18:02 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 100s | 3 |
 | 800s | 2 |
 | 1100s | 17 |
-| 1200s | 2,415 |
-| 1300s | 17,375 |
-| 1400s | 26,955 |
-| 1500s | 18,150 |
-| 1600s | 5,129 |
+| 1200s | 2,515 |
+| 1300s | 17,600 |
+| 1400s | 27,046 |
+| 1500s | 18,153 |
+| 1600s | 5,130 |
 | 1700s | 1,091 |
 | 1800s | 237 |
 | 1900s | 15 |
@@ -56,43 +57,43 @@ Reading of 2026-12-31 18:02 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 
 | last part of the place | people |
 | --- | ---: |
-| England | 30,079 |
-| United Kingdom | 5,190 |
-| Scotland | 5,100 |
+| England | 30,361 |
+| United Kingdom | 5,223 |
+| Scotland | 5,101 |
 | Germany | 3,452 |
-| France | 3,004 |
-| Ireland | 2,262 |
-| Wales | 1,765 |
+| France | 3,023 |
+| Ireland | 2,304 |
+| Wales | 1,768 |
 | Prussia | 1,395 |
 | Hungary | 1,129 |
 | Netherlands | 1,053 |
-| Deutschland | 1,041 |
+| Deutschland | 1,043 |
 | Heiliges Römisches Reich | 808 |
 
 ## Birthplaces of the new people, top 8
 
 | last part of the place | people |
 | --- | ---: |
-| Germany | 61 |
-| France | 56 |
-| Prussia | 33 |
-| Deutschland | 27 |
-| England | 19 |
-| Switzerland | 15 |
-| Italy | 11 |
-| Europe | 8 |
+| England | 282 |
+| Ireland | 42 |
+| United Kingdom | 33 |
+| France | 19 |
+| España | 5 |
+| Spain | 4 |
+| Portugal | 4 |
+| England> | 4 |
 
 ## A sample of the new people
 
-- Anna Von Thierstein, born unknown, ancestor 19 generations up
-- Eberhard von Nellenburg, born unknown, ancestor 19 generations up
-- Anna von Wartenfels, born unknown, ancestor 19 generations up
-- Johan von Tengen I., born unknown, ancestor 19 generations up
-- Gertrud von Rottenstein, born unknown, ancestor 19 generations up
-- Georg von Waldeck, born unknown, ancestor 19 generations up
-- Sofie von Maessenhausen, born unknown, ancestor 19 generations up
-- Seyfried IV zu Fraunberg, born unknown, ancestor 19 generations up
-- Lütold II von Krenkingen, born unknown, ancestor 19 generations up
-- Adelheid von Üsenberg, born unknown, ancestor 19 generations up
-- Gottfried Graf von Fürstenberg zu Haslach, born 1298, ancestor 19 generations up
-- Adelheid von Calw - Vaihingen, born 1292, ancestor 19 generations up
+- Edmond Albanach de Burgh, 1st MacWilliam Íochtar, born 1294, ancestor 20 generations up
+- Sadhbh Ní Mháille, born 1292, ancestor 20 generations up
+- Agnes Blaund, born 1270, ancestor 20 generations up
+- Thomas Blaund, born 1270, ancestor 20 generations up
+- Alice Tyrell, born 1280, ancestor 20 generations up
+- James Tyrrell, born 1270, ancestor 20 generations up
+- Audrey de Essex, born 1305, ancestor 20 generations up
+- Richard FitzRalph Archbishop Of Armagh, born 1305, ancestor 20 generations up
+- John Donnett, born 1331, ancestor 20 generations up
+- John De Cherleton, born 1326, ancestor 20 generations up
+- Joan Stafford, born 1336, ancestor 20 generations up
+- Ralph de St Leger, born 1326, ancestor 20 generations up
