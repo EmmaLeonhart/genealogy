@@ -1,14 +1,14 @@
 # Elizabeth ancestors
 
-Reading of 2027-01-01 00:32 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
+Reading of 2027-01-01 00:47 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
 
-- People: 92,198 (590 new, 0 gone since the previous version)
-- Families: 44,673
-- Direct ancestors: 34,071, 20 generations up
+- People: 92,646 (448 new, 0 gone since the previous version)
+- Families: 44,899
+- Direct ancestors: 34,256, 20 generations up
 - Descendants: 0, 0 generations down
-- Everyone else: 58,126
-- With no parent or child in the file: 21,944
-- Without a birth year: 8,594
+- Everyone else: 58,389
+- With no parent or child in the file: 22,030
+- Without a birth year: 8,639
 
 ## Ancestors by generation
 
@@ -32,9 +32,9 @@ Reading of 2027-01-01 00:32 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 15 | 2,686 | 520 |
 | 16 | 3,643 | 755 |
 | 17 | 4,636 | 1,037 |
-| 18 | 5,641 | 1,486 |
-| 19 | 6,524 | 3,262 |
-| 20 | 4,909 | 4,762 |
+| 18 | 5,641 | 1,485 |
+| 19 | 6,525 | 3,143 |
+| 20 | 5,093 | 4,934 |
 
 ## Births by century
 
@@ -43,10 +43,10 @@ Reading of 2027-01-01 00:32 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 100s | 3 |
 | 800s | 3 |
 | 1000s | 2 |
-| 1100s | 110 |
-| 1200s | 6,222 |
-| 1300s | 23,914 |
-| 1400s | 28,640 |
+| 1100s | 118 |
+| 1200s | 6,442 |
+| 1300s | 24,079 |
+| 1400s | 28,650 |
 | 1500s | 18,214 |
 | 1600s | 5,138 |
 | 1700s | 1,096 |
@@ -58,43 +58,43 @@ Reading of 2027-01-01 00:32 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 
 | last part of the place | people |
 | --- | ---: |
-| England | 35,908 |
-| United Kingdom | 6,000 |
-| Scotland | 5,876 |
-| Germany | 3,800 |
-| France | 3,759 |
+| England | 35,945 |
+| United Kingdom | 6,004 |
+| Scotland | 5,878 |
+| France | 3,864 |
+| Germany | 3,827 |
 | Ireland | 2,433 |
-| Wales | 2,403 |
-| Prussia | 1,542 |
+| Wales | 2,404 |
+| Prussia | 1,559 |
 | Hungary | 1,200 |
-| Netherlands | 1,146 |
-| Deutschland | 1,130 |
-| Heiliges Römisches Reich | 824 |
+| Netherlands | 1,175 |
+| Deutschland | 1,134 |
+| Heiliges Römisches Reich | 828 |
 
 ## Birthplaces of the new people, top 8
 
 | last part of the place | people |
 | --- | ---: |
-| France | 304 |
-| Germany | 23 |
-| England | 21 |
-| Prussia | 18 |
-| Europe | 11 |
-| Italy | 10 |
-| Belgique | 8 |
-| Belgium | 7 |
+| France | 105 |
+| England | 37 |
+| Netherlands | 29 |
+| Germany | 27 |
+| Holy Roman Empire | 18 |
+| Prussia | 17 |
+| Belgium | 15 |
+| Poland | 11 |
 
 ## A sample of the new people
 
-- Miles de Noyers, born 1271, ancestor 20 generations up
-- Isabelle de Til-Châtel, born 1240, ancestor 20 generations up
-- Guillaume de Grancey Seigneur de Grancey., born 1235, ancestor 20 generations up
-- Marguerite de Dampierre, born 1287, ancestor 20 generations up
-- Érard de Bar, born 1262, ancestor 20 generations up
-- Isabelle de Lorraine, born 1280, ancestor 20 generations up
-- Gilles Von Rodemachern, born 1275, ancestor 20 generations up
-- Margarethe von Joinville, born 1275, ancestor 20 generations up
-- Bernard de Campremy, born unknown, ancestor 20 generations up
-- Agnès, born unknown, ancestor 20 generations up
-- Jean de Démuin, born 1250, ancestor 20 generations up
-- Marie d'Artois, born 1292, ancestor 20 generations up
+- Isabelle van Beveren, born 1240, ancestor 20 generations up
+- Hendrik van Leuven-Gaasbeek, born 1243, ancestor 20 generations up
+- Margaretha Jacobsdr van Vlotstale-Lichtenberg, born 1220, ancestor 20 generations up
+- Elisabeth Ghisekyn uter Lyeresdr., born 1210, ancestor 20 generations up
+- Johann I van Duvenvoorde Strijen en Polanen, born 1230, ancestor 20 generations up
+- Zweder I van Bosinchem en Vianen, born 1218, ancestor 20 generations up
+- Agnes Margriet van Perwijs van Leuven, born 1237, ancestor 20 generations up
+- Willem II van Horne en Altena, born 1240, ancestor 20 generations up
+- Beatrice du Meux de Toignel, born unknown, ancestor 20 generations up
+- Jeanne d'Epense, born 1260, ancestor 20 generations up
+- Gérard Toignel, born 1260, ancestor 20 generations up
+- Nicolas de Saulx-Courtivron, born unknown, ancestor 20 generations up
