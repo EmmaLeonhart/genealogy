@@ -1,14 +1,14 @@
 # Elizabeth ancestors
 
-Reading of 2027-01-01 07:47 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
+Reading of 2027-01-01 08:02 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
 
-- People: 106,352 (476 new, 0 gone since the previous version)
-- Families: 51,598
-- Direct ancestors: 40,479, 21 generations up
+- People: 106,843 (491 new, 0 gone since the previous version)
+- Families: 51,840
+- Direct ancestors: 40,713, 21 generations up
 - Descendants: 0, 0 generations down
-- Everyone else: 65,872
-- With no parent or child in the file: 24,664
-- Without a birth year: 10,370
+- Everyone else: 66,129
+- With no parent or child in the file: 24,781
+- Without a birth year: 10,413
 
 ## Ancestors by generation
 
@@ -33,9 +33,9 @@ Reading of 2027-01-01 07:47 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 16 | 3,643 | 755 |
 | 17 | 4,636 | 1,037 |
 | 18 | 5,643 | 1,380 |
-| 19 | 6,701 | 1,817 |
-| 20 | 7,481 | 4,916 |
-| 21 | 3,657 | 3,558 |
+| 19 | 6,701 | 1,816 |
+| 20 | 7,484 | 4,772 |
+| 21 | 3,888 | 3,783 |
 
 ## Births by century
 
@@ -44,14 +44,14 @@ Reading of 2027-01-01 07:47 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 100s | 4 |
 | 800s | 4 |
 | 1000s | 10 |
-| 1100s | 581 |
-| 1200s | 12,063 |
-| 1300s | 29,121 |
-| 1400s | 29,297 |
-| 1500s | 18,353 |
-| 1600s | 5,165 |
+| 1100s | 603 |
+| 1200s | 12,251 |
+| 1300s | 29,337 |
+| 1400s | 29,314 |
+| 1500s | 18,355 |
+| 1600s | 5,166 |
 | 1700s | 1,101 |
-| 1800s | 265 |
+| 1800s | 267 |
 | 1900s | 17 |
 | 2000s | 1 |
 
@@ -59,43 +59,43 @@ Reading of 2027-01-01 07:47 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 
 | last part of the place | people |
 | --- | ---: |
-| England | 40,185 |
-| United Kingdom | 6,567 |
-| Scotland | 6,467 |
-| France | 4,970 |
+| England | 40,437 |
+| United Kingdom | 6,618 |
+| Scotland | 6,475 |
+| France | 4,972 |
 | Germany | 4,372 |
-| Wales | 2,917 |
-| Ireland | 2,595 |
+| Wales | 3,030 |
+| Ireland | 2,596 |
 | Prussia | 1,762 |
 | Netherlands | 1,373 |
 | Deutschland | 1,273 |
 | Hungary | 1,264 |
-| Europe | 955 |
+| Europe | 961 |
 
 ## Birthplaces of the new people, top 8
 
 | last part of the place | people |
 | --- | ---: |
-| England | 221 |
-| United Kingdom | 35 |
-| Wales | 33 |
-| Scotland | 32 |
-| France | 12 |
-| Europe | 10 |
-| Italia | 6 |
-| Italy | 5 |
+| England | 252 |
+| Wales | 113 |
+| United Kingdom | 51 |
+| Scotland | 8 |
+| Italy | 7 |
+| Europe | 6 |
+| of Wales | 3 |
+| Great Britain | 2 |
 
 ## A sample of the new people
 
-- Margery Gatton, born 1285, ancestor 21 generations up
-- William de Dene, born 1286, ancestor 21 generations up
-- Lucy Gerveys, born 1285, ancestor 21 generations up
-- John Chideock AKA Chideocke AKA Chydiok, born 1280, ancestor 21 generations up
-- Majorie Badlesmere, born 1305, ancestor 21 generations up
-- Robert FitzPayne, born 1300, ancestor 21 generations up
-- Henry Haddon, born 1281, ancestor 21 generations up
-- FitzWarin FitzWarin V, 1st Baron, born 1277, ancestor 21 generations up
-- Roger de Gaugy, born unknown, ancestor 21 generations up
-- William de Halden, born 1293, ancestor 21 generations up
-- William De Halden, born 1288, ancestor 21 generations up
-- William Sambourne, born unknown, ancestor 21 generations up
+- David II de Strathbogie 10th Earl of Atholl, born 1288, ancestor 21 generations up
+- William Wyncelowe, born 1250, ancestor 21 generations up
+- Margeria Chasteleyne, born 1250, ancestor 21 generations up
+- de Verney, born 1240, ancestor 21 generations up
+- Ralph DeVerney, born 1225, ancestor 21 generations up
+- Ellen Stewart, born 1275, ancestor 21 generations up
+- Hugh de TEDMARSH, born unknown, ancestor 21 generations up
+- Hugh de Stratele, born 1264, ancestor 21 generations up
+- Agnes de Neyrnuit, born 1268, ancestor 21 generations up
+- Arnald de Brocas, born 1266, ancestor 21 generations up
+- Margaret Campaine, born 1272, ancestor 21 generations up
+- Nicholas De Kirkham, born 1282, ancestor 21 generations up
