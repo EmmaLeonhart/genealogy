@@ -1,14 +1,14 @@
 # Elizabeth ancestors
 
-Reading of 2027-01-01 04:17 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
+Reading of 2027-01-01 04:32 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
 
-- People: 98,919 (68 new, 0 gone since the previous version)
-- Families: 47,985
-- Direct ancestors: 37,048, 21 generations up
+- People: 99,321 (402 new, 0 gone since the previous version)
+- Families: 48,174
+- Direct ancestors: 37,224, 21 generations up
 - Descendants: 0, 0 generations down
-- Everyone else: 61,870
-- With no parent or child in the file: 23,266
-- Without a birth year: 9,455
+- Everyone else: 62,096
+- With no parent or child in the file: 23,337
+- Without a birth year: 9,515
 
 ## Ancestors by generation
 
@@ -33,8 +33,8 @@ Reading of 2027-01-01 04:17 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 16 | 3,643 | 755 |
 | 17 | 4,636 | 1,037 |
 | 18 | 5,643 | 1,380 |
-| 19 | 6,701 | 2,093 |
-| 20 | 7,013 | 6,364 |
+| 19 | 6,701 | 1,990 |
+| 20 | 7,189 | 6,536 |
 | 21 | 694 | 684 |
 
 ## Births by century
@@ -44,9 +44,9 @@ Reading of 2027-01-01 04:17 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 100s | 3 |
 | 800s | 4 |
 | 1000s | 7 |
-| 1100s | 347 |
-| 1200s | 8,763 |
-| 1300s | 26,548 |
+| 1100s | 370 |
+| 1200s | 9,010 |
+| 1300s | 26,620 |
 | 1400s | 29,073 |
 | 1500s | 18,222 |
 | 1600s | 5,138 |
@@ -62,40 +62,40 @@ Reading of 2027-01-01 04:17 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | England | 37,178 |
 | United Kingdom | 6,136 |
 | Scotland | 5,886 |
-| France | 4,680 |
-| Germany | 4,323 |
+| France | 4,681 |
+| Germany | 4,335 |
 | Ireland | 2,482 |
 | Wales | 2,421 |
 | Prussia | 1,758 |
 | Netherlands | 1,354 |
-| Deutschland | 1,256 |
+| Deutschland | 1,261 |
 | Hungary | 1,204 |
-| Europe | 866 |
+| Europe | 877 |
 
 ## Birthplaces of the new people, top 8
 
 | last part of the place | people |
 | --- | ---: |
-| Prussia | 13 |
+| Sweden | 144 |
+| Italy | 36 |
+| Sverige | 25 |
 | Germany | 12 |
-| Europe | 4 |
-| Netherlands | 3 |
-| Itália | 3 |
-| Deutschland | 2 |
-| Duitsland | 2 |
-| Prusssia | 1 |
+| Europe | 11 |
+| Italia | 11 |
+| Denmark | 10 |
+| Norway | 7 |
 
 ## A sample of the new people
 
-- Ludwig von Homberg I, born 1232, ancestor 20 generations up
-- Adelheid van Grumbach, born 1240, ancestor 20 generations up
-- Ludwig II Graf von Ziegenhain-Nidda, born 1242, ancestor 20 generations up
-- Sophie von der Mark, born 1245, ancestor 20 generations up
-- von Diez, born 1228, ancestor 20 generations up
-- Siegfried IV. von Runkel-Westerburg, born 1206, ancestor 20 generations up
-- Binia di Lavellolungo, born 1310, ancestor 20 generations up
-- Odorico D' Arco, born 1313, ancestor 20 generations up
-- Prevosto III Martinengo, born 1350, ancestor 20 generations up
-- Aldrighetto di Castelbarco, born unknown, ancestor 20 generations up
-- Elsbet von Eschenloch, born 1308, ancestor 20 generations up
-- Caterina da Camino, born 1270, ancestor 20 generations up
+- Adelheid von Alpeck-teck, born 1237, ancestor 20 generations up
+- Heinrich von Burgau IV, born 1233, ancestor 20 generations up
+- Agnes von Plain, born 1223, ancestor 20 generations up
+- Heinrich von Pfannberg Herr von Pfannberg, born 1191, ancestor 20 generations up
+- Hartmann von Werdenberg-Sargans I, Count Werdenberg-Sargans, born 1241, ancestor 20 generations up
+- Elizabeth von Ortenburg Gräfin von Werdenberg-Sargans, born 1242, ancestor 20 generations up
+- Agnes von Baden Duchess of Carinthia, born 1250, ancestor 20 generations up
+- Ulrich von Heunburg III, Count of Heunburg, born 1244, ancestor 20 generations up
+- Albero von Mätsch Vogt von Matsch, born 1242, ancestor 20 generations up
+- Walther von Vaz IV, Lord of Vaz, born 1222, ancestor 20 generations up
+- Sophia von Feldthurns genannt von Stain Vogtin von Matsch (by marriage), born 1244, ancestor 20 generations up
+- Liukard von Tübingen Lady of Vaz, born 1222, ancestor 20 generations up
