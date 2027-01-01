@@ -1,14 +1,14 @@
 # Elizabeth ancestors
 
-Reading of 2026-12-31 21:32 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
+Reading of 2026-12-31 21:47 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
 
-- People: 84,059 (388 new, 0 gone since the previous version)
-- Families: 40,713
-- Direct ancestors: 30,268, 20 generations up
+- People: 84,502 (443 new, 0 gone since the previous version)
+- Families: 40,930
+- Direct ancestors: 30,474, 20 generations up
 - Descendants: 0, 0 generations down
-- Everyone else: 53,790
-- With no parent or child in the file: 20,230
-- Without a birth year: 7,734
+- Everyone else: 54,027
+- With no parent or child in the file: 20,345
+- Without a birth year: 7,762
 
 ## Ancestors by generation
 
@@ -33,8 +33,8 @@ Reading of 2026-12-31 21:32 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 16 | 3,643 | 755 |
 | 17 | 4,636 | 1,037 |
 | 18 | 5,641 | 1,493 |
-| 19 | 6,510 | 5,602 |
-| 20 | 1,120 | 1,100 |
+| 19 | 6,510 | 5,467 |
+| 20 | 1,326 | 1,303 |
 
 ## Births by century
 
@@ -43,10 +43,10 @@ Reading of 2026-12-31 21:32 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 100s | 3 |
 | 800s | 3 |
 | 1000s | 2 |
-| 1100s | 68 |
-| 1200s | 3,787 |
-| 1300s | 19,901 |
-| 1400s | 27,901 |
+| 1100s | 70 |
+| 1200s | 3,895 |
+| 1300s | 20,125 |
+| 1400s | 27,982 |
 | 1500s | 18,184 |
 | 1600s | 5,130 |
 | 1700s | 1,091 |
@@ -58,13 +58,13 @@ Reading of 2026-12-31 21:32 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 
 | last part of the place | people |
 | --- | ---: |
-| England | 31,866 |
-| United Kingdom | 5,410 |
-| Scotland | 5,316 |
+| England | 32,025 |
+| Scotland | 5,475 |
+| United Kingdom | 5,436 |
 | Germany | 3,767 |
-| France | 3,348 |
-| Ireland | 2,323 |
-| Wales | 1,794 |
+| France | 3,353 |
+| Ireland | 2,361 |
+| Wales | 1,802 |
 | Prussia | 1,521 |
 | Hungary | 1,141 |
 | Netherlands | 1,127 |
@@ -75,26 +75,26 @@ Reading of 2026-12-31 21:32 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 
 | last part of the place | people |
 | --- | ---: |
-| England | 181 |
-| Scotland | 117 |
-| United Kingdom | 33 |
-| Wales | 6 |
-| Engl. | 4 |
+| Scotland | 159 |
+| England | 159 |
+| Ireland | 38 |
+| United Kingdom | 26 |
+| Wales | 8 |
+| France | 5 |
+| Belgium | 4 |
 | Europe | 2 |
-| norfolk england | 2 |
-| Italy | 2 |
 
 ## A sample of the new people
 
-- Robert Schalcrosse of Shalcross, born 1337, ancestor 20 generations up
-- Margery de Langsdon, born 1341, ancestor 20 generations up
-- John Elyot, born 1340, ancestor 20 generations up
-- Catherine Campbell, born 1395, ancestor 20 generations up
-- Hugh Ross 4th of Balnagown, Chief of Clan Ross, born 1390, ancestor 20 generations up
-- Torquil MacLeod 6th Baron of the Lewes, born 1365, ancestor 20 generations up
-- Catherine MacPhee of Glen Spean, born 1395, ancestor 20 generations up
-- Lady Matilda Gillebrand of Glencarnie, born 1385, ancestor 20 generations up
-- John - Iain Ruadh Grant of Freuchie Sheriff of Inverness, born 1383, ancestor 20 generations up
-- Isabel Stewart of Lorn, born 1350, ancestor 20 generations up
-- Allan MacDonald 2nd of Clanranald, born 1386, ancestor 20 generations up
-- Margaret MacLeod of the Lewes, born 1340, ancestor 20 generations up
+- Hugo de Lacy, born 1233, ancestor 20 generations up
+- Susanna Barnewell, born 1250, ancestor 20 generations up
+- MATILDA DE KILBIXIE, born unknown, ancestor 20 generations up
+- Patrick Fagan, born 1246, ancestor 20 generations up
+- Jordan de Angulo, seventh Baron Navan, born 1240, ancestor 20 generations up
+- John Cusack, born 1295, ancestor 20 generations up
+- Catherine Folville, born 1273, ancestor 20 generations up
+- Sarah de Bedford, born 1280, ancestor 20 generations up
+- Ulphram Wolfram II Berneval, born 1280, ancestor 20 generations up
+- Hugh de Berkeley, born 1305, ancestor 20 generations up
+- Andrew Campbell, born 1320, ancestor 20 generations up
+- Andrew Campbell 2nd of Loudon, Sheriff of Ayrshire, born 1315, ancestor 20 generations up
