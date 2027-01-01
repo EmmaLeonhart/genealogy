@@ -1,14 +1,14 @@
 # Elizabeth ancestors
 
-Reading of 2026-12-31 20:32 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
+Reading of 2026-12-31 20:47 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
 
-- People: 82,605 (362 new, 0 gone since the previous version)
-- Families: 39,989
-- Direct ancestors: 29,597, 20 generations up
+- People: 83,056 (451 new, 0 gone since the previous version)
+- Families: 40,211
+- Direct ancestors: 29,778, 20 generations up
 - Descendants: 0, 0 generations down
-- Everyone else: 53,007
-- With no parent or child in the file: 19,921
-- Without a birth year: 7,632
+- Everyone else: 53,277
+- With no parent or child in the file: 20,026
+- Without a birth year: 7,675
 
 ## Ancestors by generation
 
@@ -32,9 +32,9 @@ Reading of 2026-12-31 20:32 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 15 | 2,686 | 520 |
 | 16 | 3,643 | 755 |
 | 17 | 4,636 | 1,037 |
-| 18 | 5,641 | 1,590 |
-| 19 | 6,338 | 5,749 |
-| 20 | 621 | 611 |
+| 18 | 5,641 | 1,493 |
+| 19 | 6,506 | 5,895 |
+| 20 | 634 | 624 |
 
 ## Births by century
 
@@ -43,10 +43,10 @@ Reading of 2026-12-31 20:32 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 100s | 3 |
 | 800s | 3 |
 | 1000s | 2 |
-| 1100s | 57 |
-| 1200s | 3,424 |
-| 1300s | 19,130 |
-| 1400s | 27,702 |
+| 1100s | 68 |
+| 1200s | 3,648 |
+| 1300s | 19,299 |
+| 1400s | 27,706 |
 | 1500s | 18,178 |
 | 1600s | 5,130 |
 | 1700s | 1,091 |
@@ -58,43 +58,43 @@ Reading of 2026-12-31 20:32 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 
 | last part of the place | people |
 | --- | ---: |
-| England | 31,276 |
-| United Kingdom | 5,323 |
-| Scotland | 5,105 |
-| Germany | 3,736 |
-| France | 3,283 |
+| England | 31,277 |
+| United Kingdom | 5,325 |
+| Scotland | 5,130 |
+| Germany | 3,766 |
+| France | 3,346 |
 | Ireland | 2,322 |
 | Wales | 1,776 |
-| Prussia | 1,511 |
-| Hungary | 1,135 |
-| Netherlands | 1,126 |
-| Deutschland | 1,110 |
+| Prussia | 1,521 |
+| Hungary | 1,141 |
+| Netherlands | 1,127 |
+| Deutschland | 1,120 |
 | Heiliges Römisches Reich | 820 |
 
 ## Birthplaces of the new people, top 8
 
 | last part of the place | people |
 | --- | ---: |
-| Sweden | 125 |
-| Sverige | 26 |
-| Germany | 23 |
-| France | 18 |
-| Denmark | 13 |
-| Norway | 10 |
-| Europe | 8 |
-| Poland | 6 |
+| France | 63 |
+| Germany | 30 |
+| Scotland | 25 |
+| Portugal | 22 |
+| Europe | 17 |
+| Poland | 15 |
+| Deutschland | 10 |
+| Prussia | 10 |
 
 ## A sample of the new people
 
-- Georg von Schnakenburg, born unknown, ancestor 19 generations up
-- Rörik Staffansson, born 1280, ancestor 19 generations up
-- Christine Jensdatter Sjaellandsfar, born 1258, ancestor 19 generations up
-- Rörik Staffansson, born unknown, ancestor 19 generations up
-- Torbern Jonsen Litle Galen, born 1253, ancestor 19 generations up
-- Knut Gregersson, born 1259, ancestor 19 generations up
-- Knut Gregersson, born unknown, ancestor 19 generations up
-- Karl Gustavsson, born 1243, ancestor 19 generations up
-- Ingeborg, born unknown, ancestor 19 generations up
-- Karl Gustavsson, born 1243, ancestor 19 generations up
-- Unknown, born 1260, ancestor 19 generations up
-- Towa Jarnkulla Towasdotter, born unknown, ancestor 19 generations up
+- John Danielstoun, born 1320, ancestor 20 generations up
+- Mary Fleming, born 1310, ancestor 20 generations up
+- Alan de Cathcart, born 1287, ancestor 20 generations up
+- Elizabeth Wallace, born 1312, ancestor 20 generations up
+- William de Montefichet, born 1300, ancestor 20 generations up
+- John Maxwell 3rd of Pollok, born 1298, ancestor 20 generations up
+- Elizabeth Lindsay, born 1298, ancestor 20 generations up
+- Egidia Stewart, born 1320, ancestor 20 generations up
+- James Lindsay Of Crawford, born 1323, ancestor 20 generations up
+- Margaret Countess of Lennox, born 1322, ancestor 20 generations up
+- Margaret Douglas, born 1320, ancestor 20 generations up
+- Baltar Mac Amlaimh, born 1320, ancestor 20 generations up
