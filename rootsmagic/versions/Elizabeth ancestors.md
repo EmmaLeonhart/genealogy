@@ -1,14 +1,14 @@
 # Elizabeth ancestors
 
-Reading of 2027-01-01 13:17 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
+Reading of 2027-01-01 13:32 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
 
-- People: 115,785 (680 new, 0 gone since the previous version)
-- Families: 56,218
-- Direct ancestors: 44,885, 22 generations up
+- People: 116,221 (436 new, 0 gone since the previous version)
+- Families: 56,419
+- Direct ancestors: 45,049, 22 generations up
 - Descendants: 0, 0 generations down
-- Everyone else: 70,899
-- With no parent or child in the file: 26,547
-- Without a birth year: 11,357
+- Everyone else: 71,171
+- With no parent or child in the file: 26,637
+- Without a birth year: 11,402
 
 ## Ancestors by generation
 
@@ -33,10 +33,10 @@ Reading of 2027-01-01 13:17 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 16 | 3,643 | 755 |
 | 17 | 4,636 | 1,037 |
 | 18 | 5,643 | 1,380 |
-| 19 | 6,701 | 1,731 |
-| 20 | 7,641 | 2,819 |
-| 21 | 7,210 | 6,572 |
-| 22 | 693 | 677 |
+| 19 | 6,702 | 1,730 |
+| 20 | 7,645 | 2,712 |
+| 21 | 7,363 | 6,706 |
+| 22 | 699 | 683 |
 
 ## Births by century
 
@@ -45,11 +45,11 @@ Reading of 2027-01-01 13:17 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 100s | 4 |
 | 300s | 1 |
 | 800s | 5 |
-| 1000s | 21 |
-| 1100s | 1,120 |
-| 1200s | 16,935 |
-| 1300s | 31,919 |
-| 1400s | 29,508 |
+| 1000s | 34 |
+| 1100s | 1,320 |
+| 1200s | 17,099 |
+| 1300s | 31,932 |
+| 1400s | 29,509 |
 | 1500s | 18,358 |
 | 1600s | 5,166 |
 | 1700s | 1,105 |
@@ -61,43 +61,43 @@ Reading of 2027-01-01 13:17 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 
 | last part of the place | people |
 | --- | ---: |
-| England | 42,829 |
+| England | 42,838 |
 | United Kingdom | 6,907 |
 | Scotland | 6,575 |
 | France | 6,565 |
-| Germany | 4,768 |
+| Germany | 4,852 |
 | Wales | 3,277 |
 | Ireland | 2,649 |
-| Prussia | 1,917 |
-| Netherlands | 1,592 |
-| Deutschland | 1,391 |
-| Hungary | 1,267 |
-| Europe | 1,200 |
+| Prussia | 1,940 |
+| Netherlands | 1,593 |
+| Deutschland | 1,413 |
+| Hungary | 1,270 |
+| Europe | 1,217 |
 
 ## Birthplaces of the new people, top 8
 
 | last part of the place | people |
 | --- | ---: |
-| England | 353 |
-| Austria | 56 |
-| Österreich | 30 |
-| United Kingdom | 24 |
-| Germany | 20 |
-| Bavaria | 9 |
-| Czechoslovakia | 8 |
-| Wales | 7 |
+| Germany | 84 |
+| Prussia | 23 |
+| Deutschland | 22 |
+| Poland | 21 |
+| Sweden | 20 |
+| Denmark | 19 |
+| Europe | 17 |
+| Danmark | 12 |
 
 ## A sample of the new people
 
-- Kniveton, born unknown, ancestor 22 generations up
-- Joan Kniveton, born 1240, ancestor 22 generations up
-- Thomas Wyther, born 1240, ancestor 22 generations up
-- Ursula Cotgreave, born 1245, ancestor 22 generations up
-- Elena De Maubanc, born 1240, ancestor 22 generations up
-- Elizabeth Ashbourne, born 1224, ancestor 22 generations up
-- Robert de Stockport, born 1227, ancestor 22 generations up
-- Robert de Coleville, born 1201, ancestor 22 generations up
-- Robert De Coleville, born 1250, ancestor 22 generations up
-- Roger Cokayne, born 1220, ancestor 22 generations up
-- Dyonise de Glynde, born 1260, ancestor 22 generations up
-- Richard Walleys Knight, born 1250, ancestor 22 generations up
+- Maud de Lucy, born 1247, ancestor 22 generations up
+- Thomas de Helbeck II, born 1262, ancestor 22 generations up
+- Eda Harrington, born 1279, ancestor 22 generations up
+- Gilbert Curwen II of Workington, born 1260, ancestor 22 generations up
+- Amelia St. Clair, born 1277, ancestor 22 generations up
+- Alan Salmons Sr, born 1272, ancestor 22 generations up
+- Adelheid Von Dorstadt, born 1157, ancestor 21 generations up
+- Bia von Wölpe, born 1135, ancestor 21 generations up
+- Arnold Von Dorstadt Herr von Dorstadt, born 1135, ancestor 21 generations up
+- Konrad I Capellen von dem Dike, born 1155, ancestor 21 generations up
+- Cecilie Sverkersdatter, born 1125, ancestor 21 generations up
+- Herluf Herlogssen, born 1140, ancestor 21 generations up
