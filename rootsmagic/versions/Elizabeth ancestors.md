@@ -1,14 +1,14 @@
 # Elizabeth ancestors
 
-Reading of 2027-01-01 07:02 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
+Reading of 2027-01-01 07:17 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
 
-- People: 103,803 (1,073 new, 0 gone since the previous version)
-- Families: 50,326
-- Direct ancestors: 39,296, 21 generations up
+- People: 104,939 (1,136 new, 0 gone since the previous version)
+- Families: 50,874
+- Direct ancestors: 39,800, 21 generations up
 - Descendants: 0, 0 generations down
-- Everyone else: 64,506
-- With no parent or child in the file: 24,176
-- Without a birth year: 10,044
+- Everyone else: 65,138
+- With no parent or child in the file: 24,421
+- Without a birth year: 10,192
 
 ## Ancestors by generation
 
@@ -33,9 +33,9 @@ Reading of 2027-01-01 07:02 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 16 | 3,643 | 755 |
 | 17 | 4,636 | 1,037 |
 | 18 | 5,643 | 1,380 |
-| 19 | 6,701 | 1,818 |
-| 20 | 7,468 | 5,635 |
-| 21 | 2,487 | 2,431 |
+| 19 | 6,701 | 1,817 |
+| 20 | 7,474 | 5,314 |
+| 21 | 2,985 | 2,910 |
 
 ## Births by century
 
@@ -44,12 +44,12 @@ Reading of 2027-01-01 07:02 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 100s | 4 |
 | 800s | 4 |
 | 1000s | 10 |
-| 1100s | 503 |
-| 1200s | 11,108 |
-| 1300s | 28,154 |
-| 1400s | 29,218 |
-| 1500s | 18,235 |
-| 1600s | 5,139 |
+| 1100s | 550 |
+| 1200s | 11,582 |
+| 1300s | 28,563 |
+| 1400s | 29,240 |
+| 1500s | 18,264 |
+| 1600s | 5,146 |
 | 1700s | 1,101 |
 | 1800s | 265 |
 | 1900s | 17 |
@@ -59,43 +59,43 @@ Reading of 2027-01-01 07:02 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 
 | last part of the place | people |
 | --- | ---: |
-| England | 39,126 |
-| United Kingdom | 6,383 |
-| Scotland | 6,310 |
-| France | 4,857 |
+| England | 39,532 |
+| United Kingdom | 6,469 |
+| Scotland | 6,418 |
+| France | 4,859 |
 | Germany | 4,372 |
-| Ireland | 2,534 |
-| Wales | 2,504 |
+| Wales | 2,754 |
+| Ireland | 2,593 |
 | Prussia | 1,762 |
 | Netherlands | 1,360 |
 | Deutschland | 1,273 |
-| Hungary | 1,249 |
-| Europe | 925 |
+| Hungary | 1,259 |
+| Europe | 933 |
 
 ## Birthplaces of the new people, top 8
 
 | last part of the place | people |
 | --- | ---: |
-| England | 339 |
-| Hungary | 37 |
-| United Kingdom | 23 |
-| Italia | 23 |
-| Russia | 18 |
-| Austria | 18 |
-| Serbia | 17 |
-| Italy | 16 |
+| England | 406 |
+| Wales | 250 |
+| Scotland | 108 |
+| United Kingdom | 86 |
+| Ireland | 59 |
+| Hungary | 10 |
+| Europe | 8 |
+| England. | 7 |
 
 ## A sample of the new people
 
-- Idoine de Camville, born 1205, ancestor 21 generations up
-- Bertrade Mainwaring, born 1181, ancestor 21 generations up
-- Henry of Aldithley, born 1175, ancestor 21 generations up
-- William LONGSPEÉLE Earl of Salisbury, born 1207, ancestor 21 generations up
-- Alice de Beke, born 1241, ancestor 21 generations up
-- William Willoughby, born 1230, ancestor 21 generations up
-- Agnes de Ferrers, born 1244, ancestor 21 generations up
-- Robert de Muscegros, born 1252, ancestor 21 generations up
-- Osbert de Avenbury, born 1220, ancestor 21 generations up
-- Henry le Rous, born 1195, ancestor 21 generations up
-- Agnes Denton, born 1211, ancestor 21 generations up
-- Osbert de Avenbury, born 1215, ancestor 21 generations up
+- Adony Gutkeled, born unknown, ancestor 21 generations up
+- Hywel ap Gwgon "Fychan", born 1230, ancestor 21 generations up
+- Robert I de Lavenham, born 1226, ancestor 21 generations up
+- Robert I de Lavenham, born unknown, ancestor 21 generations up
+- Humphrey Solers II, born 1245, ancestor 21 generations up
+- Ralph Middleton, born 1233, ancestor 21 generations up
+- Jane Pitcher, born 1264, ancestor 21 generations up
+- Ralf Middelton, born 1164, ancestor 21 generations up
+- William Walbieffe, born 1251, ancestor 21 generations up
+- Pál Gutkeled bán, born 1263, ancestor 21 generations up
+- Ugod, born unknown, ancestor 21 generations up
+- László polyánkai Chapy, born unknown, ancestor 21 generations up
