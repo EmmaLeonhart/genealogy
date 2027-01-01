@@ -1,14 +1,14 @@
 # Elizabeth ancestors
 
-Reading of 2026-12-31 17:47 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
+Reading of 2026-12-31 18:02 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
 
-- People: 78,132 (635 new, 0 gone since the previous version)
-- Families: 37,836
-- Direct ancestors: 27,651, 19 generations up
+- People: 78,579 (447 new, 0 gone since the previous version)
+- Families: 38,046
+- Direct ancestors: 27,867, 19 generations up
 - Descendants: 0, 0 generations down
-- Everyone else: 50,480
-- With no parent or child in the file: 18,967
-- Without a birth year: 7,120
+- Everyone else: 50,711
+- With no parent or child in the file: 19,027
+- Without a birth year: 7,189
 
 ## Ancestors by generation
 
@@ -32,8 +32,8 @@ Reading of 2026-12-31 17:47 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 15 | 2,686 | 520 |
 | 16 | 3,643 | 755 |
 | 17 | 4,637 | 1,118 |
-| 18 | 5,494 | 2,181 |
-| 19 | 5,159 | 5,002 |
+| 18 | 5,493 | 2,049 |
+| 19 | 5,376 | 5,211 |
 
 ## Births by century
 
@@ -42,11 +42,11 @@ Reading of 2026-12-31 17:47 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 100s | 3 |
 | 800s | 2 |
 | 1100s | 17 |
-| 1200s | 2,256 |
-| 1300s | 17,189 |
-| 1400s | 26,928 |
-| 1500s | 18,145 |
-| 1600s | 5,128 |
+| 1200s | 2,415 |
+| 1300s | 17,375 |
+| 1400s | 26,955 |
+| 1500s | 18,150 |
+| 1600s | 5,129 |
 | 1700s | 1,091 |
 | 1800s | 237 |
 | 1900s | 15 |
@@ -56,43 +56,43 @@ Reading of 2026-12-31 17:47 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 
 | last part of the place | people |
 | --- | ---: |
-| England | 30,060 |
-| United Kingdom | 5,187 |
+| England | 30,079 |
+| United Kingdom | 5,190 |
 | Scotland | 5,100 |
-| Germany | 3,391 |
-| France | 2,948 |
+| Germany | 3,452 |
+| France | 3,004 |
 | Ireland | 2,262 |
 | Wales | 1,765 |
-| Prussia | 1,362 |
+| Prussia | 1,395 |
 | Hungary | 1,129 |
-| Netherlands | 1,047 |
-| Deutschland | 1,014 |
-| Heiliges Römisches Reich | 806 |
+| Netherlands | 1,053 |
+| Deutschland | 1,041 |
+| Heiliges Römisches Reich | 808 |
 
 ## Birthplaces of the new people, top 8
 
 | last part of the place | people |
 | --- | ---: |
-| France | 101 |
-| Netherlands | 49 |
-| Belgium | 38 |
-| Czechoslovakia | 36 |
-| España | 35 |
-| Austria | 25 |
-| Germany | 18 |
-| Spain | 18 |
+| Germany | 61 |
+| France | 56 |
+| Prussia | 33 |
+| Deutschland | 27 |
+| England | 19 |
+| Switzerland | 15 |
+| Italy | 11 |
+| Europe | 8 |
 
 ## A sample of the new people
 
-- Georg Von Dachsberg, born 1304, ancestor 19 generations up
-- Waldburge Von Kapell, born 1308, ancestor 19 generations up
-- Anna von Kuenring, born unknown, ancestor 19 generations up
-- Heinrich von Meissau, born unknown, ancestor 19 generations up
-- Agnes von Rauhenstein, born unknown, ancestor 19 generations up
-- Albrecht III von Puchheim, born 1315, ancestor 19 generations up
-- Margit, born unknown, ancestor 19 generations up
-- Anna von Mattersdorf, born 1325, ancestor 19 generations up
-- János Szentgyörgyi, born unknown, ancestor 19 generations up
-- Gundakar von Starhemberg, born 1283, ancestor 19 generations up
-- Adelheid von Winden, born 1285, ancestor 19 generations up
-- Katharine, born 1255, ancestor 19 generations up
+- Anna Von Thierstein, born unknown, ancestor 19 generations up
+- Eberhard von Nellenburg, born unknown, ancestor 19 generations up
+- Anna von Wartenfels, born unknown, ancestor 19 generations up
+- Johan von Tengen I., born unknown, ancestor 19 generations up
+- Gertrud von Rottenstein, born unknown, ancestor 19 generations up
+- Georg von Waldeck, born unknown, ancestor 19 generations up
+- Sofie von Maessenhausen, born unknown, ancestor 19 generations up
+- Seyfried IV zu Fraunberg, born unknown, ancestor 19 generations up
+- Lütold II von Krenkingen, born unknown, ancestor 19 generations up
+- Adelheid von Üsenberg, born unknown, ancestor 19 generations up
+- Gottfried Graf von Fürstenberg zu Haslach, born 1298, ancestor 19 generations up
+- Adelheid von Calw - Vaihingen, born 1292, ancestor 19 generations up
