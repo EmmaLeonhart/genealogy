@@ -164,10 +164,17 @@ def main():
     #
     # It is not only a CJK problem: `Tachibana ×8`, children of Yasunaga Tachibana, sat at
     # rank 7 of this report for the same reason.
+    # ⛔ AND A PLACEHOLDER GIVEN NAME IS NOT A GIVEN NAME. `? /Gallizia/` parses to `givn = "?"`, which is
+    # not empty, so nine children of Carlo Gallizia -- every one of them `? Gallizia` -- passed this guard
+    # and came out as nine duplicates of each other, with six children of Harder Vake behind them. They are
+    # the same population the guard above exists for, one layer in: `is_placeholder` already returns True
+    # for `?`, `NN` and the rest of `WORDS_MEANING_UNKNOWN`; this check simply never asked it.
+    # `tests/test_join_sanity.py::test_no_candidate_group_is_a_shared_surname_with_no_given_name` caught it.
     named = set()
     with open(ROOT / "reports" / "display-names.csv", encoding="utf-8") as f:
         for row in csv.DictReader(f):
-            if (row.get("givn") or "").strip():
+            givn = (row.get("givn") or "").strip()
+            if givn and not is_placeholder(givn):
                 named.add(row["geni_id"])
     print(f"{len(named):,} people have a given name recorded; a group is only a candidate "
           f"if EVERY member does")

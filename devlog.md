@@ -55124,3 +55124,27 @@ Today's file is `reports/daily-batch-2027-01-01.txt`, 285 lines: `CREATE`, `Lmul
 `P31 Q5`, `P2889`, `P2600` where there is one, and a parent link only where that parent already has an item
 and is not banned. `Lmul ""` is never emitted: a person with no Latin label is dropped instead, per her
 2026-12-20 ruling.
+
+## 2027-01-01 20:44 BCST — CI was red: a question mark counted as a given name
+
+CI failed on `df7987a97` and `d952221f9`, both Python versions, at
+`tests/test_join_sanity.py::test_no_candidate_group_is_a_shared_surname_with_no_given_name`:
+
+    AssertionError: groups that are one shared surname across a whole sibship: Galliziax9; Vakex6
+
+The test is right and the report was wrong. Those two groups are **nine children of Carlo Gallizia, every
+one of them recorded `? /Gallizia/`**, and six children of Harder Vake recorded `? /Vake/` -- sibships
+sharing a surname, offered as duplicates of each other. It is the population the guard above that code
+exists for, one layer in, and the same shape as the 22 children of Emperor Xuanzong and the eight
+`NN Steele` children already written up there.
+
+**The cause, in one line:** the guard tested `if (row.get("givn") or "").strip()`, and `? /Gallizia/` parses
+to `givn = "?"`, which is not empty. `is_placeholder` in the same file already returns True for `?`, `NN`
+and the rest of `WORDS_MEANING_UNKNOWN`; this check never asked it. It does now.
+
+**Measured:** 2,210,483 people counted as having a given name before, 2,188,886 after -- **21,597 were
+carrying a placeholder**. All three sampled members of the two groups are now correctly excluded, so the
+groups cannot be emitted.
+
+Pushed for the pipeline to rebuild the report rather than rebuilt here: `CLAUDE.md` says not to do CI's work
+by hand, and a defect is the named exception -- fix the generator, push, let the pipeline run it.
