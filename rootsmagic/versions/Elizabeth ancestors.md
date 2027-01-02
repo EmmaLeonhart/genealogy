@@ -1,14 +1,14 @@
 # Elizabeth ancestors
 
-Reading of 2027-01-02 03:32 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
+Reading of 2027-01-02 03:47 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
 
-- People: 135,933 (103 new, 0 gone since the previous version)
-- Families: 65,775
-- Direct ancestors: 54,358, 23 generations up
+- People: 136,467 (534 new, 0 gone since the previous version)
+- Families: 66,032
+- Direct ancestors: 54,657, 23 generations up
 - Descendants: 0, 0 generations down
-- Everyone else: 81,574
-- With no parent or child in the file: 30,536
-- Without a birth year: 13,666
+- Everyone else: 81,809
+- With no parent or child in the file: 30,626
+- Without a birth year: 13,728
 
 ## Ancestors by generation
 
@@ -36,8 +36,8 @@ Reading of 2027-01-02 03:32 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 19 | 6,702 | 1,730 |
 | 20 | 7,644 | 2,187 |
 | 21 | 8,215 | 2,603 |
-| 22 | 8,346 | 7,547 |
-| 23 | 811 | 800 |
+| 22 | 8,346 | 7,370 |
+| 23 | 1,110 | 1,096 |
 
 ## Births by century
 
@@ -48,15 +48,15 @@ Reading of 2027-01-02 03:32 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 700s | 1 |
 | 800s | 7 |
 | 900s | 2 |
-| 1000s | 204 |
-| 1100s | 5,128 |
-| 1200s | 27,283 |
-| 1300s | 34,871 |
-| 1400s | 29,646 |
+| 1000s | 205 |
+| 1100s | 5,194 |
+| 1200s | 27,572 |
+| 1300s | 34,981 |
+| 1400s | 29,651 |
 | 1500s | 18,479 |
 | 1600s | 5,201 |
 | 1700s | 1,144 |
-| 1800s | 278 |
+| 1800s | 279 |
 | 1900s | 17 |
 | 2000s | 1 |
 
@@ -64,16 +64,16 @@ Reading of 2027-01-02 03:32 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 
 | last part of the place | people |
 | --- | ---: |
-| England | 48,177 |
-| France | 9,234 |
-| United Kingdom | 7,594 |
-| Scotland | 7,334 |
+| England | 48,481 |
+| France | 9,240 |
+| United Kingdom | 7,637 |
+| Scotland | 7,424 |
 | Germany | 5,523 |
-| Wales | 4,175 |
-| Ireland | 2,799 |
+| Wales | 4,178 |
+| Ireland | 2,800 |
 | Prussia | 2,131 |
-| Netherlands | 1,831 |
-| Europe | 1,764 |
+| Netherlands | 1,832 |
+| Europe | 1,767 |
 | Deutschland | 1,663 |
 | Hungary | 1,318 |
 
@@ -81,24 +81,26 @@ Reading of 2027-01-02 03:32 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 
 | last part of the place | people |
 | --- | ---: |
-| England | 86 |
-| United Kingdom | 5 |
-| Wales | 2 |
-| Europe | 1 |
-| Devon England | 1 |
-| Mollington Banastre Cheshire England | 1 |
+| England | 304 |
+| Scotland | 90 |
+| United Kingdom | 43 |
+| Eng. | 6 |
+| France | 6 |
+| England. | 5 |
+| Eng | 5 |
+| Europe | 3 |
 
 ## A sample of the new people
 
-- Adam De la Mede, born 1230, ancestor 23 generations up
-- Adam de la Mede, born 1230, ancestor 23 generations up
-- Isabella Baywn, born 1230, ancestor 23 generations up
-- Edward Bluet, born 1226, ancestor 23 generations up
-- Cadwgan Fychan ap Cadwgan Fawr, born 1240, ancestor 23 generations up
-- Thomas De Whedon I, born 1220, ancestor 23 generations up
-- Unknown, born 1221, ancestor 23 generations up
-- De Parnham of England, born 1307, ancestor 23 generations up
-- Thomasia De Perham, born 1295, ancestor 23 generations up
-- John de PARNHAM, born 1300, ancestor 23 generations up
-- William De Paulet, born 1295, ancestor 23 generations up
-- Walter Tinsley, born 1315, ancestor 23 generations up
+- Robert de Reddish, born unknown, ancestor 23 generations up
+- Richard Denton, born 1200, ancestor 23 generations up
+- Robert de de Reddish, born 1170, ancestor 23 generations up
+- Richard Denton Rector of Stockport, born 1199, ancestor 23 generations up
+- John Ferrers of Tothill, born 1250, ancestor 23 generations up
+- John Ferre, born 1260, ancestor 23 generations up
+- Thomas De Aston, born 1266, ancestor 23 generations up
+- Thomas de Ashton, born 1262, ancestor 23 generations up
+- John Byron, born 1248, ancestor 23 generations up
+- William De Heronville, born 1200, ancestor 23 generations up
+- James De Sherburne, born 1210, ancestor 23 generations up
+- James De Sherburne, born 1219, ancestor 23 generations up
