@@ -55208,3 +55208,31 @@ Also checked: the emitted batch parses with this repo's own `qs_v1.parse` -- 285
 
 **Push held again.** CI is in progress on `7fdbcccfc` and a push cancels it. That run carries the rebuilt
 report, which is what should finally turn the suite green, so cancelling it would throw away the answer.
+
+## 2027-01-01 22:45 BCST — ten Genealogics people a run, and two things the first run found
+
+`scripts/genealogics_ten.py` (new) hands over ten Genealogics people a run, each person's block of lines
+whole, separate from the regular label edits. Emma, 2026-12-22: "10 individuals a day as its own
+independent thing is the best way to do it ... because each one involves a relatively large amount of edits
+to each individual." It is her own batch, rationed: she stopped QuickStatements 301862 at 01:52 on
+2026-12-22 for its size, not because she disliked it -- "I like the batch, it's just that way too much of it
+is running." That is not the banned mass label pass of 2026-12-21, which is a sweep deriving label edits
+from the whole ledger; this is her batch at a rate she chose.
+
+Today: **10 people, 44 lines**, `reports/genealogics-ten-2027-01-01.txt`. Everyone handed over is recorded
+in `reports/genealogics-done.tsv` so runs do not repeat each other. Nothing is sent.
+
+⛔ **The first done-test was wrong and said the work was finished.** I tested for `P1819`, and these items
+mostly carried the Genealogics id before her batch ever ran: `Q100152983` holds `I00669707` with **no
+qualifiers**, and its labels are still `John 'the Elder' Billing, of Heigham Ferrers` rather than the
+`John Billing` the batch writes. On that test 6,490 of 6,491 people read as done when almost none were. What
+the batch changes is the label, so the label is the test: a person is done when their `mul` label is already
+the short form. The frontier search that walks to where her run stopped is an approximation -- 14 of the 30
+people after the frontier were also done, so the pattern is patchy rather than a clean prefix -- and the
+per-person live read is what actually decides.
+
+⛔ **Her batch writes Dutch labels: 2,422 `Lnl` lines** (against 6,050 `Len`, 5,870 `Lmul`, 6,490 `Aen`).
+This repo's rule is labels only in English, Japanese, Chinese, Korean, `mul` and `en-us`, with Gothic the
+one addition, and one gate on the written batch drops any other -- except that her own hand labels pass,
+and this is her batch. So the lines are kept exactly as she wrote them and the fact is reported here rather
+than decided quietly. If the `nl` labels should go, that is one line in this script.
