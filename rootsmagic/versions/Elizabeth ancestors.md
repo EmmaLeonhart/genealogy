@@ -1,14 +1,14 @@
 # Elizabeth ancestors
 
-Reading of 2027-01-02 00:17 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
+Reading of 2027-01-02 00:32 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
 
-- People: 132,805 (323 new, 0 gone since the previous version)
-- Families: 64,287
-- Direct ancestors: 52,940, 23 generations up
+- People: 133,471 (666 new, 0 gone since the previous version)
+- Families: 64,597
+- Direct ancestors: 53,291, 23 generations up
 - Descendants: 0, 0 generations down
-- Everyone else: 79,864
-- With no parent or child in the file: 29,929
-- Without a birth year: 13,325
+- Everyone else: 80,179
+- With no parent or child in the file: 30,060
+- Without a birth year: 13,409
 
 ## Ancestors by generation
 
@@ -34,10 +34,10 @@ Reading of 2027-01-02 00:17 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 17 | 4,636 | 1,037 |
 | 18 | 5,643 | 1,380 |
 | 19 | 6,702 | 1,730 |
-| 20 | 7,645 | 2,229 |
-| 21 | 8,140 | 3,118 |
-| 22 | 7,462 | 6,998 |
-| 23 | 351 | 344 |
+| 20 | 7,645 | 2,205 |
+| 21 | 8,182 | 3,154 |
+| 22 | 7,470 | 6,837 |
+| 23 | 652 | 641 |
 
 ## Births by century
 
@@ -48,13 +48,13 @@ Reading of 2027-01-02 00:17 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 700s | 1 |
 | 800s | 7 |
 | 900s | 2 |
-| 1000s | 84 |
-| 1100s | 3,955 |
-| 1200s | 26,013 |
-| 1300s | 34,663 |
-| 1400s | 29,634 |
+| 1000s | 86 |
+| 1100s | 4,108 |
+| 1200s | 26,353 |
+| 1300s | 34,741 |
+| 1400s | 29,642 |
 | 1500s | 18,477 |
-| 1600s | 5,200 |
+| 1600s | 5,201 |
 | 1700s | 1,144 |
 | 1800s | 277 |
 | 1900s | 17 |
@@ -64,43 +64,43 @@ Reading of 2027-01-02 00:17 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 
 | last part of the place | people |
 | --- | ---: |
-| England | 47,624 |
-| France | 8,963 |
-| United Kingdom | 7,546 |
-| Scotland | 7,224 |
-| Germany | 5,326 |
-| Wales | 4,164 |
-| Ireland | 2,797 |
+| England | 48,028 |
+| France | 8,973 |
+| United Kingdom | 7,578 |
+| Scotland | 7,229 |
+| Germany | 5,339 |
+| Wales | 4,169 |
+| Ireland | 2,798 |
 | Prussia | 2,098 |
 | Netherlands | 1,815 |
-| Europe | 1,659 |
-| Deutschland | 1,594 |
+| Europe | 1,668 |
+| Deutschland | 1,603 |
 | Hungary | 1,311 |
 
 ## Birthplaces of the new people, top 8
 
 | last part of the place | people |
 | --- | ---: |
-| France | 140 |
-| England | 44 |
-| Österreich | 25 |
-| Europe | 14 |
+| England | 404 |
+| United Kingdom | 32 |
+| Österreich | 15 |
+| Germany | 13 |
+| France | 10 |
 | Austria | 10 |
-| United Kingdom | 4 |
-| Kingdom of France | 3 |
-| Belgium | 3 |
+| Bavaria | 10 |
+| Europe | 9 |
 
 ## A sample of the new people
 
-- Johanna la Colvyle, born 1230, ancestor 23 generations up
-- Eustace FitzThomas, born 1225, ancestor 23 generations up
-- Margery d'Aguillon, born 1222, ancestor 23 generations up
-- Giles de Argentine, born 1210, ancestor 23 generations up
-- Walter De Bereford, born 1239, ancestor 23 generations up
-- Walter De Bereford, born 1236, ancestor 23 generations up
-- Joan de Lacy, born 1177, ancestor 23 generations up
-- Matilda Peche, born 1190, ancestor 23 generations up
-- Hawise de Lancaster, born 1174, ancestor 23 generations up
-- Idonia Hertford, born 1281, ancestor 22 generations up
-- Robert Bannister, born 1241, ancestor 22 generations up
-- Robert Bannister, born unknown, ancestor 22 generations up
+- Gilbert fitz Roger fitz Reinfred, born 1162, ancestor 23 generations up
+- Beatrix de Warenne, Lady of Wormegay, born 1175, ancestor 23 generations up
+- Peter I de Brus, born 1170, ancestor 23 generations up
+- Margaret, born 1205, ancestor 23 generations up
+- Berenger le Romeyn, born 1200, ancestor 23 generations up
+- Hugh de Plessitis of Wrotham, born 1200, ancestor 23 generations up
+- Hubert I de Burgh, born 1160, ancestor 23 generations up
+- Muriel de Wrotham, born 1200, ancestor 23 generations up
+- William III de Lanvallei Lord of Walkern, born 1190, ancestor 23 generations up
+- Stephen de Meinill, born 1205, ancestor 23 generations up
+- Geoffrey De Aspall, born 1193, ancestor 23 generations up
+- Geoffrey de Aspall, born 1195, ancestor 23 generations up
