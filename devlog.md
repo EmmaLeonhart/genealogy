@@ -55588,3 +55588,35 @@ and `batch_bans.py` fails closed rather than routing around it.
 One rule is out of date because the private repo overrode it: § *WHEN THE TOP ITEM IS WAITING, TAKE THE NEXT
 ONE THAT ISN'T*. Marking an item waiting and moving on is now a violation, and the hour rule is the only rule
 (2026-12-26 and 2026-12-30).
+
+## 2027-01-02 03:42 BCST — the rule audit is finished: 175 of 175
+
+The pipeline reform's first step, in her words: "genealogy's CLAUDE.md and docs/rules, rule by rule, each
+marked enforced, only written down or out of date, with counts and an example of each." Done.
+`reports/rule-audit-summary.md` is the taxonomy; `reports/rule-audit.tsv` is every row with its evidence;
+`scripts/rule_audit.py` finds the rules so the list cannot quietly lose one.
+
+    page                                  rules  enforced  written down only  out of date
+    CLAUDE.md                               107        42                 25           40
+    docs/rules/names.md                      24         8                 15            1
+    docs/rules/wikidata-editing.md           18         4                  8            6
+    docs/rules/collector-and-browser.md      13         1                  3            9
+    docs/rules/working-here.md                7         0                  6            1
+    docs/rules/ci-and-pipeline.md             3         0                  2            1
+    docs/rules/corpus-and-tree.md             3         2                  1            0
+    all                                     175        57                 60           58
+
+**A third of the rules in this repo are out of date**, and they are out of date in four distinguishable ways:
+19 govern Geni work that no session does, 6 depend on the decks while the pipeline still builds three, 8
+govern machinery that has been deleted, and the rest are marked superseded in their own text, which is the
+only one of the four that is working as intended.
+
+**The sharpest of them, because it looks live from the outside:** every script the Geni rules name is still in
+`scripts/`. A session that checks whether the machinery exists finds `pathrun.js`, `daily-audit-sample.py`,
+`qs-loop-status.py` and `hold-live-creations.py`, and concludes the rule is in force.
+
+**`docs/rules/names.md` is the page that works**: 8 of 24 enforced, 1 out of date, and the enforcement is in
+the single place the page itself names. `collector-and-browser.md` is the opposite: 9 of 13 out of date.
+
+Now the rewrite has what it needs: the 57 enforced rules are the ones whose code carries a rule, so deleting
+that code deletes the rule, and they are the list to carry over deliberately.
