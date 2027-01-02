@@ -1,14 +1,14 @@
 # Elizabeth ancestors
 
-Reading of 2027-01-01 21:17 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
+Reading of 2027-01-01 21:32 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
 
-- People: 128,902 (454 new, 0 gone since the previous version)
-- Families: 62,381
-- Direct ancestors: 51,096, 22 generations up
+- People: 129,962 (1,060 new, 0 gone since the previous version)
+- Families: 62,906
+- Direct ancestors: 51,574, 22 generations up
 - Descendants: 0, 0 generations down
-- Everyone else: 77,805
-- With no parent or child in the file: 29,127
-- Without a birth year: 12,821
+- Everyone else: 78,387
+- With no parent or child in the file: 29,350
+- Without a birth year: 12,975
 
 ## Ancestors by generation
 
@@ -34,9 +34,9 @@ Reading of 2027-01-01 21:17 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 17 | 4,636 | 1,037 |
 | 18 | 5,643 | 1,380 |
 | 19 | 6,702 | 1,730 |
-| 20 | 7,645 | 2,271 |
-| 21 | 8,066 | 3,947 |
-| 22 | 6,043 | 5,876 |
+| 20 | 7,645 | 2,260 |
+| 21 | 8,084 | 3,681 |
+| 22 | 6,503 | 6,313 |
 
 ## Births by century
 
@@ -46,11 +46,11 @@ Reading of 2027-01-01 21:17 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 300s | 1 |
 | 800s | 7 |
 | 900s | 2 |
-| 1000s | 63 |
-| 1100s | 3,355 |
-| 1200s | 23,901 |
-| 1300s | 34,042 |
-| 1400s | 29,592 |
+| 1000s | 66 |
+| 1100s | 3,479 |
+| 1200s | 24,479 |
+| 1300s | 34,236 |
+| 1400s | 29,599 |
 | 1500s | 18,476 |
 | 1600s | 5,199 |
 | 1700s | 1,144 |
@@ -62,43 +62,43 @@ Reading of 2027-01-01 21:17 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 
 | last part of the place | people |
 | --- | ---: |
-| England | 47,044 |
-| France | 7,970 |
+| England | 47,052 |
+| France | 8,350 |
 | United Kingdom | 7,490 |
 | Scotland | 7,216 |
-| Germany | 5,153 |
+| Germany | 5,161 |
 | Wales | 4,143 |
 | Ireland | 2,748 |
-| Prussia | 2,057 |
-| Netherlands | 1,707 |
-| Deutschland | 1,550 |
-| Europe | 1,516 |
-| Hungary | 1,308 |
+| Prussia | 2,059 |
+| Netherlands | 1,745 |
+| Europe | 1,566 |
+| Deutschland | 1,553 |
+| Hungary | 1,309 |
 
 ## Birthplaces of the new people, top 8
 
 | last part of the place | people |
 | --- | ---: |
-| France | 185 |
-| Europe | 43 |
-| Germany | 28 |
-| Deutschland | 10 |
-| Italia | 10 |
-| Prussia | 8 |
-| Holy Roman Empire | 7 |
-| Belgium | 6 |
+| France | 380 |
+| España | 70 |
+| Europe | 50 |
+| Netherlands | 38 |
+| Spain | 35 |
+| Portugal | 15 |
+| Austria | 14 |
+| Nederland | 14 |
 
 ## A sample of the new people
 
-- Johann II VON HEINZENBERG, born unknown, ancestor 22 generations up
-- Hugo von Hunolstein, born 1180, ancestor 22 generations up
-- Hugo Count von Salm Hunolstein, born 1177, ancestor 22 generations up
-- Berthold Von Nidda II, born 1182, ancestor 22 generations up
-- von Nidda, born 1280, ancestor 22 generations up
-- Wolfram von Stein, born 1179, ancestor 22 generations up
-- Guda von Bolanden, born 1180, ancestor 22 generations up
-- Philippe de Tilleux, born 1180, ancestor 22 generations up
-- Hersende de Beauffremont, born 1180, ancestor 22 generations up
-- Baudoin dit Taillerfer d'AMANCE, born 1170, ancestor 22 generations up
-- Clémence la Rousse de CIREY, born 1168, ancestor 22 generations up
-- Petronille de Amance, born 1140, ancestor 22 generations up
+- Guillaume d'Apchon I, born unknown, ancestor 22 generations up
+- Carbonnel de LUPPÉ, born 1270, ancestor 22 generations up
+- Archambaud de Comborn VII, born 1220, ancestor 22 generations up
+- Elisabeth De Noyers, born 1220, ancestor 22 generations up
+- Hugues DE SAINT VERAIN II, born 1228, ancestor 22 generations up
+- Isabeau de Crux, born 1230, ancestor 22 generations up
+- Guiburge Palesteau de Saint-Sévère, born 1215, ancestor 22 generations up
+- Hugues I de Brosse Vizconde de Brosse, born 1205, ancestor 22 generations up
+- Marguerite d’Huriel, born 1205, ancestor 22 generations up
+- Ebles de Déols III, born 1210, ancestor 22 generations up
+- Bertrand de Bruniquel, born 1230, ancestor 22 generations up
+- Guy V de Sévérac Chevalier Croisé, born 1210, ancestor 22 generations up
