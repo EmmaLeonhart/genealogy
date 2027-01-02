@@ -1,14 +1,14 @@
 # Elizabeth ancestors
 
-Reading of 2027-01-02 04:47 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
+Reading of 2027-01-02 05:02 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
 
-- People: 138,060 (537 new, 0 gone since the previous version)
-- Families: 66,780
-- Direct ancestors: 55,529, 23 generations up
+- People: 138,526 (466 new, 0 gone since the previous version)
+- Families: 66,996
+- Direct ancestors: 55,760, 23 generations up
 - Descendants: 0, 0 generations down
-- Everyone else: 82,530
-- With no parent or child in the file: 30,896
-- Without a birth year: 13,871
+- Everyone else: 82,765
+- With no parent or child in the file: 30,966
+- Without a birth year: 13,888
 
 ## Ancestors by generation
 
@@ -36,8 +36,8 @@ Reading of 2027-01-02 04:47 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 19 | 6,702 | 1,730 |
 | 20 | 7,644 | 2,187 |
 | 21 | 8,215 | 2,601 |
-| 22 | 8,352 | 6,834 |
-| 23 | 1,976 | 1,942 |
+| 22 | 8,353 | 6,683 |
+| 23 | 2,206 | 2,166 |
 
 ## Births by century
 
@@ -48,10 +48,10 @@ Reading of 2027-01-02 04:47 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 700s | 1 |
 | 800s | 7 |
 | 900s | 2 |
-| 1000s | 211 |
-| 1100s | 5,653 |
-| 1200s | 28,394 |
-| 1300s | 35,101 |
+| 1000s | 212 |
+| 1100s | 5,906 |
+| 1200s | 28,588 |
+| 1300s | 35,102 |
 | 1400s | 29,659 |
 | 1500s | 18,489 |
 | 1600s | 5,209 |
@@ -64,16 +64,16 @@ Reading of 2027-01-02 04:47 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 
 | last part of the place | people |
 | --- | ---: |
-| England | 49,397 |
-| France | 9,295 |
-| United Kingdom | 7,755 |
-| Scotland | 7,609 |
+| England | 49,705 |
+| France | 9,328 |
+| United Kingdom | 7,776 |
+| Scotland | 7,623 |
 | Germany | 5,523 |
-| Wales | 4,208 |
-| Ireland | 2,831 |
+| Wales | 4,217 |
+| Ireland | 2,839 |
 | Prussia | 2,131 |
 | Netherlands | 1,832 |
-| Europe | 1,781 |
+| Europe | 1,787 |
 | Deutschland | 1,663 |
 | Hungary | 1,318 |
 
@@ -81,26 +81,26 @@ Reading of 2027-01-02 04:47 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 
 | last part of the place | people |
 | --- | ---: |
-| England | 368 |
-| United Kingdom | 37 |
-| Wales | 15 |
-| France | 15 |
-| Ireland | 9 |
-| España | 5 |
-| Scotland | 5 |
-| Spain | 4 |
+| England | 308 |
+| France | 33 |
+| United Kingdom | 21 |
+| Scotland | 14 |
+| Wales | 9 |
+| Ireland | 8 |
+| England. | 8 |
+| Italy | 8 |
 
 ## A sample of the new people
 
-- Sewallis de Eatington, born 1128, ancestor 23 generations up
-- Martha de Ridel, born 1132, ancestor 23 generations up
-- Idonea de Saye, born 1150, ancestor 23 generations up
-- Roger de Tenbury, born 1177, ancestor 23 generations up
-- John de Clinton, born 1149, ancestor 23 generations up
-- Margaret de Swynnerton, born 1153, ancestor 23 generations up
-- John De Botterell, born 1153, ancestor 23 generations up
-- Amice of Gloucester, born 1160, ancestor 23 generations up
-- Richard de Clare, 3rd Earl of Hertford, born 1153, ancestor 23 generations up
-- Nicholas de Morton, born 1195, ancestor 23 generations up
-- Agnes of Derbyshire, born 1212, ancestor 23 generations up
-- Elizabeth de Bakepuiz, born 1212, ancestor 23 generations up
+- Adam de La Roche, born unknown, ancestor 23 generations up
+- Mor O’Brien, born 1160, ancestor 23 generations up
+- Isabel de Massey, born 1155, ancestor 23 generations up
+- William de Burgh, born 1160, ancestor 23 generations up
+- William d'Auberville, born 1196, ancestor 23 generations up
+- William Bertram de Mitford, born 1188, ancestor 23 generations up
+- Sibel de Kyme, born 1185, ancestor 23 generations up
+- Baltredus Walter de Vere, born 1189, ancestor 23 generations up
+- Agnes, born 1199, ancestor 23 generations up
+- Roger Bertram II Lord of Mitford, born 1182, ancestor 23 generations up
+- Mathilde De Porhoët, born 1183, ancestor 23 generations up
+- Geoffroy de Fougeres I, born 1175, ancestor 23 generations up
