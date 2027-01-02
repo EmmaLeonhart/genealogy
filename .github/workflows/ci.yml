@@ -18,8 +18,15 @@ on:
   pull_request:
 
 concurrency:
+  # ⛔ A RUN COMPLETES; THE NEWEST PUSH RUNS AFTER IT. Emma, 2027-01-01: "The tool is not supposed to kill
+  # every single run before it. The run is supposed to complete, and then the most recent version that was
+  # pushed then runs." This was the only workflow of the eleven set to cancel, and it cost 12 cancelled runs
+  # on 2027-01-01 alone: a suite that takes about fifty minutes cannot survive a push, so every commit
+  # during the work threw away the answer and two pushes had to be held half an hour each to get one green
+  # result. With false, GitHub queues one waiting run per group and a newer push replaces the waiting one,
+  # which is exactly what she describes.
   group: ci-${{ github.ref }}
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
   test:

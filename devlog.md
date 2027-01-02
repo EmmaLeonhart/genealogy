@@ -55261,3 +55261,24 @@ load-bearing: `pipeline.yml` has `cancel-in-progress: false`, so its runs queue 
 **`ci.yml` has `cancel-in-progress: true`**, so every push kills the test suite in progress. That is why 12
 CI runs were cancelled on 2027-01-01, and why two pushes had to be held about thirty minutes each to get one
 green result out of a suite that takes fifty.
+
+## 2027-01-01 23:15 BCST — CI no longer kills the run before it
+
+Emma, 2027-01-01, relayed word for word: "The tool is not supposed to kill every single run before it. The
+run is supposed to complete, and then the most recent version that was pushed then runs." And: "The ENOC
+session has to fucking fix this."
+
+Fixed: `.github/workflows/ci.yml` now has `cancel-in-progress: false`.
+
+**Why it went like this.** `ci.yml` was **the only one of the eleven workflows set to cancel** -- every other
+one, `pipeline.yml` included, already completes and lets the newest push queue behind it. It was set that way
+in `73837073b1f`, "CI: sparse blobless checkout, daily schedule, and a separate slow lane", the commit that
+split the suite into a fast lane and a slow lane; cancelling was presumably meant to stop a queue of slow
+lanes piling up. Nobody seems to have asked what it does to a suite that takes fifty minutes while a session
+commits every few minutes: every push threw away the run in progress. 12 runs were cancelled on 2027-01-01
+alone, and I held two pushes about half an hour each to get one green answer out of it.
+
+What `false` does, which is what she describes: GitHub keeps ONE waiting run per group, a newer push replaces
+the waiting one, and the run in flight finishes. Her own words in the inochi CLAUDE.md for `pipeline.yml`
+say the same thing -- "once a push triggers a run, the run is going to go to completion", and "if two pushes
+occur during a run ... it will, at the end, trigger the most recent run only."
