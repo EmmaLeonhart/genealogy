@@ -1,14 +1,14 @@
 # Elizabeth ancestors
 
-Reading of 2027-01-01 23:47 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
+Reading of 2027-01-02 00:02 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
 
-- People: 132,470 (164 new, 0 gone since the previous version)
-- Families: 64,112
-- Direct ancestors: 52,754, 23 generations up
+- People: 132,482 (12 new, 0 gone since the previous version)
+- Families: 64,122
+- Direct ancestors: 52,762, 23 generations up
 - Descendants: 0, 0 generations down
-- Everyone else: 79,715
-- With no parent or child in the file: 29,862
-- Without a birth year: 13,268
+- Everyone else: 79,719
+- With no parent or child in the file: 29,868
+- Without a birth year: 13,269
 
 ## Ancestors by generation
 
@@ -35,8 +35,8 @@ Reading of 2027-01-01 23:47 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 18 | 5,643 | 1,380 |
 | 19 | 6,702 | 1,730 |
 | 20 | 7,645 | 2,256 |
-| 21 | 8,092 | 3,151 |
-| 22 | 7,333 | 6,883 |
+| 21 | 8,092 | 3,144 |
+| 22 | 7,341 | 6,889 |
 | 23 | 342 | 335 |
 
 ## Births by century
@@ -49,10 +49,10 @@ Reading of 2027-01-01 23:47 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 800s | 7 |
 | 900s | 2 |
 | 1000s | 84 |
-| 1100s | 3,902 |
-| 1200s | 25,846 |
+| 1100s | 3,907 |
+| 1200s | 25,850 |
 | 1300s | 34,616 |
-| 1400s | 29,623 |
+| 1400s | 29,625 |
 | 1500s | 18,477 |
 | 1600s | 5,200 |
 | 1700s | 1,144 |
@@ -64,15 +64,15 @@ Reading of 2027-01-01 23:47 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 
 | last part of the place | people |
 | --- | ---: |
-| England | 47,577 |
+| England | 47,580 |
 | France | 8,823 |
 | United Kingdom | 7,542 |
 | Scotland | 7,223 |
-| Germany | 5,324 |
+| Germany | 5,325 |
 | Wales | 4,164 |
 | Ireland | 2,794 |
-| Prussia | 2,097 |
-| Netherlands | 1,814 |
+| Prussia | 2,098 |
+| Netherlands | 1,815 |
 | Europe | 1,645 |
 | Deutschland | 1,594 |
 | Hungary | 1,311 |
@@ -81,26 +81,26 @@ Reading of 2027-01-01 23:47 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 
 | last part of the place | people |
 | --- | ---: |
-| Germany | 15 |
-| Europe | 13 |
-| Nederland | 13 |
-| België | 12 |
-| Holy Roman Empire | 11 |
-| Deutschland | 10 |
-| France | 9 |
-| Netherlands | 8 |
+| England | 3 |
+| Holy Roman Empire | 2 |
+| Lindenhorst Dortmund Westfalen | 1 |
+| Prussia | 1 |
+| Belgium | 1 |
+| Netherlands | 1 |
+| België | 1 |
+| Germany | 1 |
 
 ## A sample of the new people
 
-- Jean de Bourg, born 1210, ancestor 22 generations up
-- Rose de Vertheuil, born 1215, ancestor 22 generations up
-- Nn von Biedenfeld, born unknown, ancestor 22 generations up
-- Gela, born unknown, ancestor 22 generations up
-- Charles Carl Von De Laer Laar Ler, born 1109, ancestor 22 generations up
-- Gottfried I von Hatzfeld, born 1157, ancestor 22 generations up
-- Gottfried I. von Hatzfeld, born 1155, ancestor 22 generations up
-- Von Hatzfeldt, born unknown, ancestor 22 generations up
-- Eckart I Von Hatzfeldt, born 1182, ancestor 22 generations up
-- Elisabeth von Wittgenstein, born 1194, ancestor 22 generations up
-- Rembold von Grafschaft, born 1160, ancestor 22 generations up
-- Jutta von Padberg, born 1160, ancestor 22 generations up
+- Hermann V von Dortmund, born unknown, ancestor 22 generations up
+- Herbert von Lindenhorst, born 1135, ancestor 22 generations up
+- Judith von Hörde, born 1145, ancestor 22 generations up
+- Elisabeth de Salm, born 1135, ancestor 22 generations up
+- Jutta von Heimbach, born 1162, ancestor 22 generations up
+- Simon De Skfyington, born 1180, ancestor 22 generations up
+- Yda van Andel, born 1225
+- Bertha van Witthem, born 1220
+- Volpert I. von Hohenfels, born 1248
+- VON MERENBERG, born 1202
+- John Snow, born 1405
+- Sir Thomas Mercer, born 1420
