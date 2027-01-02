@@ -1,14 +1,14 @@
 # Elizabeth ancestors
 
-Reading of 2027-01-02 02:32 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
+Reading of 2027-01-02 02:47 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
 
-- People: 135,043 (314 new, 0 gone since the previous version)
-- Families: 65,329
-- Direct ancestors: 53,963, 23 generations up
+- People: 135,464 (421 new, 0 gone since the previous version)
+- Families: 65,542
+- Direct ancestors: 54,136, 23 generations up
 - Descendants: 0, 0 generations down
-- Everyone else: 81,079
-- With no parent or child in the file: 30,366
-- Without a birth year: 13,603
+- Everyone else: 81,327
+- With no parent or child in the file: 30,452
+- Without a birth year: 13,645
 
 ## Ancestors by generation
 
@@ -35,8 +35,8 @@ Reading of 2027-01-02 02:32 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 18 | 5,643 | 1,380 |
 | 19 | 6,702 | 1,730 |
 | 20 | 7,644 | 2,187 |
-| 21 | 8,215 | 2,776 |
-| 22 | 8,089 | 7,400 |
+| 21 | 8,215 | 2,660 |
+| 22 | 8,262 | 7,560 |
 | 23 | 673 | 662 |
 
 ## Births by century
@@ -48,11 +48,11 @@ Reading of 2027-01-02 02:32 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 700s | 1 |
 | 800s | 7 |
 | 900s | 2 |
-| 1000s | 182 |
-| 1100s | 4,778 |
-| 1200s | 26,872 |
-| 1300s | 34,831 |
-| 1400s | 29,643 |
+| 1000s | 186 |
+| 1100s | 4,968 |
+| 1200s | 27,042 |
+| 1300s | 34,844 |
+| 1400s | 29,645 |
 | 1500s | 18,478 |
 | 1600s | 5,201 |
 | 1700s | 1,144 |
@@ -65,42 +65,42 @@ Reading of 2027-01-02 02:32 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | last part of the place | people |
 | --- | ---: |
 | England | 48,065 |
-| France | 9,145 |
+| France | 9,170 |
 | United Kingdom | 7,579 |
 | Scotland | 7,235 |
-| Germany | 5,493 |
+| Germany | 5,515 |
 | Wales | 4,170 |
 | Ireland | 2,798 |
-| Prussia | 2,130 |
+| Prussia | 2,131 |
 | Netherlands | 1,830 |
-| Europe | 1,741 |
-| Deutschland | 1,649 |
-| Hungary | 1,315 |
+| Europe | 1,754 |
+| Deutschland | 1,658 |
+| Hungary | 1,316 |
 
 ## Birthplaces of the new people, top 8
 
 | last part of the place | people |
 | --- | ---: |
-| France | 121 |
-| Portugal | 20 |
-| Europe | 18 |
-| Norway | 12 |
-| België | 11 |
-| Switzerland | 9 |
-| Belgium | 8 |
-| Spain | 4 |
+| Portugal | 90 |
+| Spain | 38 |
+| España | 27 |
+| France | 25 |
+| Germany | 22 |
+| Europe | 13 |
+| Bavaria | 10 |
+| Deutschland | 9 |
 
 ## A sample of the new people
 
-- Jon Thorbergsen, born 1153, ancestor 22 generations up
-- Astri Roesdatter Hróadóttir, born 1156, ancestor 22 generations up
-- Olav 'Smorkull' Håvardsen, born 1150, ancestor 22 generations up
-- Sverre Sigurdsson av Norge, born 1149, ancestor 22 generations up
-- Margarethe Bjørnsdatter, born 1162, ancestor 22 generations up
-- Burkard IV von Geroldseck, born 1170, ancestor 22 generations up
-- von Wildgrafin, born 1170, ancestor 22 generations up
-- Aubry de Rosieres, born 1145, ancestor 22 generations up
-- Anna von Pallant, born 1142, ancestor 22 generations up
-- Robert II VON ROLLIGNEN, born 1150, ancestor 22 generations up
-- Gaucher De Joigny, born 1161, ancestor 22 generations up
-- Amicie de Montfort, born 1200, ancestor 22 generations up
+- Elvira Gonçalves de Toronho, born 1160, ancestor 22 generations up
+- Garcia Mendes de Sousa, born 1175, ancestor 22 generations up
+- Teresa Rodrigues Ribeiro, born 1295, ancestor 22 generations up
+- Joana Martins de Parada, born 1285, ancestor 22 generations up
+- Martim Pires Botelho, born 1290, ancestor 22 generations up
+- Vasco Martins de Resende, born 1285, ancestor 22 generations up
+- Maria Rodrigues de Chacim, born 1250, ancestor 22 generations up
+- Aldara Gomes Frade, born 1243, ancestor 22 generations up
+- Martim Fernandes Barreto, born 1240, ancestor 22 generations up
+- Afonso Pires Alcoforado, born 1212, ancestor 22 generations up
+- Maria Vicente de Urgueses, born 1220, ancestor 22 generations up
+- Martim Peres Zote, born 1218, ancestor 22 generations up
