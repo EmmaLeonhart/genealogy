@@ -1,14 +1,14 @@
 # Elizabeth ancestors
 
-Reading of 2027-01-02 00:47 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
+Reading of 2027-01-02 01:02 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
 
-- People: 134,018 (547 new, 0 gone since the previous version)
-- Families: 64,828
-- Direct ancestors: 53,496, 23 generations up
+- People: 134,196 (178 new, 0 gone since the previous version)
+- Families: 64,917
+- Direct ancestors: 53,576, 23 generations up
 - Descendants: 0, 0 generations down
-- Everyone else: 80,521
-- With no parent or child in the file: 30,162
-- Without a birth year: 13,468
+- Everyone else: 80,619
+- With no parent or child in the file: 30,197
+- Without a birth year: 13,485
 
 ## Ancestors by generation
 
@@ -35,8 +35,8 @@ Reading of 2027-01-02 00:47 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 18 | 5,643 | 1,380 |
 | 19 | 6,702 | 1,730 |
 | 20 | 7,644 | 2,187 |
-| 21 | 8,214 | 3,072 |
-| 22 | 7,623 | 6,968 |
+| 21 | 8,214 | 3,022 |
+| 22 | 7,703 | 7,044 |
 | 23 | 673 | 662 |
 
 ## Births by century
@@ -48,12 +48,12 @@ Reading of 2027-01-02 00:47 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 700s | 1 |
 | 800s | 7 |
 | 900s | 2 |
-| 1000s | 137 |
-| 1100s | 4,391 |
-| 1200s | 26,457 |
-| 1300s | 34,790 |
+| 1000s | 172 |
+| 1100s | 4,469 |
+| 1200s | 26,500 |
+| 1300s | 34,794 |
 | 1400s | 29,643 |
-| 1500s | 18,477 |
+| 1500s | 18,478 |
 | 1600s | 5,201 |
 | 1700s | 1,144 |
 | 1800s | 277 |
@@ -64,43 +64,43 @@ Reading of 2027-01-02 00:47 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 
 | last part of the place | people |
 | --- | ---: |
-| England | 48,058 |
-| France | 8,976 |
-| United Kingdom | 7,578 |
+| England | 48,062 |
+| France | 8,981 |
+| United Kingdom | 7,579 |
 | Scotland | 7,233 |
-| Germany | 5,408 |
-| Wales | 4,169 |
+| Germany | 5,434 |
+| Wales | 4,170 |
 | Ireland | 2,798 |
-| Prussia | 2,106 |
-| Netherlands | 1,817 |
-| Europe | 1,688 |
-| Deutschland | 1,616 |
+| Prussia | 2,125 |
+| Netherlands | 1,820 |
+| Europe | 1,699 |
+| Deutschland | 1,634 |
 | Hungary | 1,315 |
 
 ## Birthplaces of the new people, top 8
 
 | last part of the place | people |
 | --- | ---: |
-| Germany | 69 |
-| England | 30 |
-| Austria | 23 |
-| Danmark | 22 |
-| Poland | 22 |
-| Europe | 20 |
-| Denmark | 17 |
-| Sweden | 16 |
+| Germany | 26 |
+| Prussia | 19 |
+| Deutschland | 18 |
+| Europe | 11 |
+| Holy Roman Empire | 6 |
+| France | 5 |
+| Poland | 5 |
+| England | 4 |
 
 ## A sample of the new people
 
-- John Becard, born 1264, ancestor 23 generations up
-- Alice De Greystoke, born 1266, ancestor 23 generations up
-- Lady Butler, born 1278, ancestor 23 generations up
-- George Gregory Thornton Knight, born 1273, ancestor 23 generations up
-- Walter Clapham, born 1280, ancestor 23 generations up
-- Blanch Harrington, born 1280, ancestor 23 generations up
-- Walter de Calverley, born 1146, ancestor 23 generations up
-- Joan Swillingham, born 1154, ancestor 23 generations up
-- Molecastre, born unknown, ancestor 23 generations up
-- Sybil de Ross, born 1230, ancestor 23 generations up
-- William de Preston, born 1226, ancestor 23 generations up
-- Agnès De Longvilliers, born 1202, ancestor 23 generations up
+- Richenza von Northeim, born 1087, ancestor 22 generations up
+- Lothar III. von Supplinburg römisch-deutscher Kaiser und König, born 1075, ancestor 22 generations up
+- Meginhard IV. von Formbach Graf von Windberg, born 1015, ancestor 22 generations up
+- Mathilde von Reinhausen, born 1036, ancestor 22 generations up
+- Przecława Prawdzic, born 1045, ancestor 22 generations up
+- Geoffroy V 'Plantagenet' Comte d'Anjou, born 1113, ancestor 22 generations up
+- Poppo II. von Weimar-Orlamünde Markgraf von Istrien, born 1067, ancestor 22 generations up
+- Matilda of England Empress of the Holy Roman Empire, born 1102, ancestor 22 generations up
+- Richgard von Spanheim, born 1063, ancestor 22 generations up
+- Władysław I Herman Piastowie Książę Polski, born 1043, ancestor 22 generations up
+- Wulfhilde Billung von Sachsen, born 1076, ancestor 22 generations up
+- Magnus I. Billung von Sachsen, born 1045, ancestor 22 generations up
