@@ -1,4 +1,10 @@
-name: Pipeline when the account has been editing
+# ⛔ THE ONE WORKFLOW. Emma, 2027-01-01: "it's supposed to literally only have one workflow, maybe two ...
+# That just does everything. Rebuilds the synoptic tree and all this stuff, and is triggered by push, and
+# also occurs ... at midnight". On 2027-01-01 this repo had TWELVE workflow files; seven had not run since
+# September and were deleted, and `tree.yml`, `pages.yml` and `wikidata-refresh.yml` were folded in here as
+# the `rebuild`, `site`/`deploy` and `refresh` jobs. `ci.yml` -- the tests -- is the second of the two, kept
+# because tests run in CI or not at all. The old names appear in comments below to say where a job came from.
+name: "The pipeline: the tree, the batch, the site"
 
 # **The design, 2026-09-01:** every six hours it checks the time of the last contribution. If it
 # is under six hours old it does the full pipeline. Ledger refresh plus QuickStatements
@@ -40,6 +46,9 @@ on:
     # never makes that switch. Her standing rule: a schedule described as Pacific anywhere is wrong and is
     # corrected when touched. One zone, one hour, one cron, and no slot to guess.
     - cron: "0 7 * * *"
+    # Tuesday 15:00 BCDT = 22:00 UTC, the Wikidata item store refresh only (the `refresh` job below gates
+    # itself on this exact cron string). Emma, 2026-12-21, chose the hour as her least active.
+    - cron: "0 22 * * 2"
   # ⛔ `workflow_call`, so `redo-everything.yml` can chain this. A workflow dispatched
   # with GITHUB_TOKEN creates no run, so chaining cannot go through `gh workflow run`.
   workflow_call:
@@ -64,10 +73,24 @@ on:
         description: "Only rebuild the day batch (for the browser QuickStatements loop)"
         type: boolean
         default: false
+      skip_merge:
+        description: "Tree: reuse an existing out/merged.ged and rebuild only the derived layer"
+        type: boolean
+        default: false
+      limit:
+        description: "Wikidata refresh: cap how many NEW items the run attempts. Empty means no cap."
+        required: false
+        type: string
 
+# The union of what the four folded workflows each asked for. `pages: write` and `id-token: write` are the
+# deploy job's; `actions: read` lets the site download the synoptic tree artifact; `issues: write` is the
+# pipeline's daily-batch issue. A job may narrow this for itself, never widen it.
 permissions:
   contents: write
   issues: write
+  pages: write
+  id-token: write
+  actions: read
 
 # Never two pipelines at once, and never cancel one that is mid-push.
 concurrency:
@@ -80,6 +103,9 @@ jobs:
     timeout-minutes: 5
     outputs:
       run: ${{ steps.check.outputs.run }}
+      # Did this push touch the corpus? `tree.yml` used a `paths:` filter for this; one workflow cannot
+      # filter per job, so the answer is computed once here and the `rebuild` job reads it.
+      corpus: ${{ steps.corpus.outputs.corpus }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -101,6 +127,38 @@ jobs:
       # `force` included; nothing bypasses it. Fails closed: unreadable == held.
       # ⛔ SUSPENDED UNTIL 2026-10-05 (ruled 2026-09-25, scripts/wikidata-edit-run.py
       # NOTICEBOARD_RESUMES): before that date (UTC) the page is not read.
+      # **THE CORPUS PATHS THE TREE REBUILD USED TO BE FILTERED ON.** `exports/**` and
+      # `gedcom/familysearch/**` -- the second is there because the finished RootsMagic export
+      # (19efa81e0, 2026-09-30) sat unread by any rebuild until one was dispatched by hand the next
+      # day, since only `exports/` triggered. The compare API answers it without fetching history:
+      # a 94 GB clone cannot be deepened on a runner just to run `git diff`.
+      - id: corpus
+        if: ${{ github.event_name == 'push' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          before="${{ github.event.before }}"
+          # A new branch, or a force push, gives an all-zero before-sha and no comparable range.
+          if [[ -z "$before" || "$before" =~ ^0+$ ]]; then
+            echo "no comparable before-sha: treating the corpus as changed"
+            echo "corpus=true" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          files=$(gh api "repos/${{ github.repository }}/compare/$before...${{ github.sha }}" \
+                    --jq '.files[].filename' 2>/dev/null || echo "API-FAILED")
+          if [[ "$files" == "API-FAILED" ]]; then
+            echo "compare API failed: treating the corpus as changed rather than skipping a rebuild"
+            echo "corpus=true" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          if grep -qE '^(exports/|gedcom/familysearch/)' <<< "$files"; then
+            echo "the corpus changed in this push"
+            echo "corpus=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "no corpus paths in this push: the tree rebuild is skipped"
+            echo "corpus=false" >> "$GITHUB_OUTPUT"
+          fi
+
       - id: check
         run: |
           # The daylight-saving slot check that stood here is gone with the Pacific crons: one cron at
@@ -1108,24 +1166,575 @@ jobs:
   # gate exists to prevent.
   #
   # A called workflow does not inherit job-level permissions, so Pages needs its own here.
+
   site:
     needs: pipeline
     if: ${{ !inputs.batch_only }}
-    permissions:
-      contents: read
-      pages: write
-      id-token: write
-      # **`actions: read` is here because the CALLER must grant whatever the called workflow asks
-      # for.** `pages.yml` added `actions: read` to its own top-level permissions in 4649ad54df3
-      # (2026-12-29 21:19 BCDT) so it could download the synoptic tree that `tree.yml` builds. A
-      # reusable workflow may not request more than its caller grants, and GitHub rejects that as a
-      # workflow file issue BEFORE any job starts -- so every pipeline run from 21:20 BCDT that day
-      # ended in `startup_failure`, 26 of them, with no job log to say why. Keep this list a
-      # superset of `pages.yml`'s top-level `permissions:` block.
-      actions: read
-    uses: ./.github/workflows/pages.yml
-    # `needs:` orders the jobs; it does NOT move github.sha, which stays the commit that
-    # triggered the run. Passing the pushed sha explicitly is what makes the published page
-    # carry the batch this run just built rather than the previous one's.
-    with:
-      ref: ${{ needs.pipeline.outputs.sha }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          # `inputs` is null on the schedule, so this falls back to github.sha there.
+          ref: ${{ needs.pipeline.outputs.sha || github.sha }}
+          filter: blob:none
+          # The site is one file now, so the checkout is two paths plus the builder.
+          # It used to pull CLAUDE.md, src/, all of reports/, paths/ and exports/ because the
+          # page counted GEDCOMs and republished rules; none of that is on the page any more.
+          #
+          # **TWO batch files, not one.** `build-garborg-day.py --compose` runs the name-item
+          # generator as its own step and its output is NOT folded into the day batch, so it
+          # gets its own page -- which `pipeline.yml`'s issue body has linked all along, to a
+          # 404, because nothing built it. A source listed in `build-pages-site.BATCHES` and
+          # missing here is checked out by nobody and the page silently does not appear, which
+          # is the same trap the ALONGSIDE list carries a warning about.
+          #
+          # No inline comments inside the list: these lines become gitignore-style patterns in
+          # `.git/info/sparse-checkout`, and there is no reason to find out the hard way.
+          sparse-checkout: |
+            /scripts
+            /reports/wikidata-garborg-day.txt
+            /reports/wikidata-garborg-day-manual.txt
+            /reports/wikidata-garborg-name-items.txt
+            /reports/wikidata-familysearch-day.txt
+            /reports/wikidata-cometan-day.txt
+            /reports/wikidata-published-batch.txt
+            /reports/wikidata-cometan-day.txt
+            /reports/creation-candidates-summary.tsv
+            /reports/patronymic-audit.csv
+            /out/parent-review.html
+            /out/family-review.html
+            /out/pick-one-review.html
+            /out/patronymic-identifications.html
+            /out/duplicate-surnames.html
+            /out/duplicate-name-items-we-made.html
+            /reports/garborg-qids.tsv
+            /reports/derived-family.csv.gz
+            /reports/derived-facts.csv.gz
+            /reports/derived-labels.csv.gz
+            /reports/familysearch-positional-walk-pairs.tsv
+          sparse-checkout-cone-mode: false
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+
+      # The four big derived CSVs are committed gzipped -- GitHub refuses them at their real
+      # size. `--unpack` restores the plain files the generator reads. It is not fatal if this
+      # fails: `count_lines` falls back to reading the `.gz` directly, and the page then shows
+      # the same numbers.
+      - name: Unpack the derived tables
+        run: python scripts/pack-derived.py --unpack || echo "unpack skipped; the .gz fallback covers it"
+
+      - name: Build the site
+        run: PYTHONPATH=src python scripts/build-pages-site.py
+
+      # One page per person with a Wikidata item, adapted from order.life (queue, 2026-09-26).
+      # Built here at deploy time and never committed. A failure here must not hold back the
+      # batch page, which is still the site's front door.
+      # **Serve the synoptic tree.** Emma, 2026-12-21: it *"needs to be something that is
+      # downloadable from genealogy.order.life"*, because sessions *"don't have access to the
+      # synoptic tree"* and *"oftentimes tries to build weird workarounds to not having"* it.
+      # `tree.yml` uploads it; this fetches the newest successful one and drops it in the site.
+      #
+      # **Why this needs no git and no LFS, which is the whole reason it is simple.** Pages here
+      # publishes an ARTIFACT (`upload-pages-artifact` + `deploy-pages`), not a branch, so
+      # GitHub's 100 MB per-file limit never applies to it - her *"we can't really use LFS"* is
+      # answered by git not being involved at all. The binding limit is the ~1 GB published site,
+      # and the gzipped tree is about 145 MB.
+      #
+      # It is deliberately not fatal. A missing tree must not stop the batch page publishing,
+      # which is still the site's front door; the step says so in the log and the site goes out.
+      # ⛔ THE WORKFLOW NAMED HERE IS THIS ONE. It said `--workflow=tree.yml` until 2027-01-01, when the
+      # tree rebuild was folded in as the `rebuild` job and `tree.yml` was deleted. A lookup against a
+      # workflow that no longer exists returns nothing, and this step is deliberately non-fatal, so the
+      # site would have published WITHOUT the tree and said so only in a log nobody reads.
+      - name: Fetch the synoptic tree from the last tree build
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          run_id=$(gh run list --workflow=pipeline.yml --status=success --limit 1 \
+                     --json databaseId -q '.[0].databaseId' 2>/dev/null || true)
+          if [ -z "$run_id" ]; then
+            echo "no successful run of this workflow to take the synoptic tree from"
+            exit 0
+          fi
+          echo "taking the synoptic tree from run $run_id of this workflow"
+          mkdir -p out/site/synoptic
+          if gh run download "$run_id" -n synoptic-tree -D out/site/synoptic; then
+            ls -la out/site/synoptic
+          else
+            echo "run $run_id has no synoptic-tree artifact (built before it was published, or expired)"
+            rmdir out/site/synoptic 2>/dev/null || true
+          fi
+
+      - name: Check the page is not empty
+        run: |
+          test -s out/site/index.html
+          # The page IS the batch, so this is the thing to assert -- the old check looked for
+          # a heading from the landing page that no longer exists.
+          grep -q "CREATE" out/site/index.html
+          wc -c out/site/index.html
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: out/site
+
+  deploy:
+    needs: site
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
+
+  # **The synoptic tree, folded in from `tree.yml` on 2027-01-01.** It used to be its own workflow with a
+  # `paths:` filter, so a push rebuilt the tree only when `exports/` or `gedcom/familysearch/` changed. A
+  # single workflow cannot filter paths per job, so the gate job answers the same question through the
+  # compare API and this job reads it: without that, every push would start a 14-minute merge.
+  rebuild:
+    needs: gate
+    if: ${{ github.event_name != 'push' || needs.gate.outputs.corpus == 'true' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    # The corpus narrowed to the Moon work while it is the only part (genimerge/sources.py, 2026-11-30): Cometan's Geni
+    # Forest export and his RootsMagic FamilySearch trees, ~25 MB of 6.5 GB. Remove the line to build the whole corpus.
+    env:
+      GENIMERGE_CORPUS_ONLY: "cometan,familysearch/rootsmagic-PJ9Y-N11"
+    steps:
+      # **`wikidata/` STAYS IN, and the first run proved why.** It was excluded here on a
+      # wrong number -- "would not fit on ~14 GB of runner disk" -- and the runner's own log
+      # reads `DISK=79372MB free` on every sample. Disk was never the constraint; memory was.
+      # Step 3, display names, then died with
+      # `no store index at out/wikidata/store-index.sqlite3`, because it reads the store to
+      # label the 43,680 of our people who carry an item, and five later steps do the same.
+      #
+      # The 2,427 shards are tracked (4.3 GB); the index is derived and gitignored, so it is
+      # rebuilt below rather than committed. `paths_for_wikidata_isolates/` and the rest are
+      # genuinely unread here and stay out.
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout: |
+            /*
+            !/paths_for_wikidata_isolates
+            !/geni-scraping
+            !/geni_pages
+            !/orderlife
+            !/chats
+            !/exports/*
+            /exports/cometan/
+            /exports/familysearch/
+          sparse-checkout-cone-mode: false
+          # ^ Only the Moon corpus is checked out while GENIMERGE_CORPUS_ONLY is set (2026-11-30): the other 6.4 GB of
+          # exports/ is not read and took 20 of the build's 45 minutes to fetch. Nothing is deleted; drop the three
+          # lines with the env line above to build the whole corpus again.
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+
+      # The 12 GB swap of 2026-11-28 (the whole corpus peaked at 15,789 MB of 15,982) is gone: on the Moon corpus the
+      # rebuild peaks at 2,268 MB (run 46372470579, 2026-11-30). Emma, 2026-11-29: the swap was a stopgap; "make the
+      # data as small as you can while keeping all the functionality".
+      - name: Room to work
+        run: |
+          echo "MEMORY"; free -m
+          echo "DISK";   df -h / | tail -1
+          echo "CORPUS"; find exports -name '*.ged' | wc -l
+          echo "corpus bytes: $(du -sh exports | cut -f1)"
+
+      - name: Unpack the derived CSVs
+        run: python scripts/pack-derived.py --unpack || echo "nothing to unpack; a full rebuild writes them"
+
+      # ⛔ THE POSITIONAL WALK DOES THE FAMILYSEARCH WORK, AND IT RUNS BEFORE THE MERGE (ruled 2026-09-24).
+      # Bridge -> positional walk -> render, so the merge below reads a FamilySearch render keyed on the
+      # Geni ids this run found. The positional walk reads the derived CSVs just unpacked -- the previous
+      # tree -- which is the same one-run lag every other derived input has.
+      # The P2889 roster it reads is refreshed daily by pipeline.yml. A failure here keeps the
+      # previous render in exports/ and must not abandon the rebuild below.
+      - name: FamilySearch positional walk
+        continue-on-error: true
+        env:
+          PYTHONPATH: src
+        run: |
+          python scripts/bridge-familysearch-qids.py
+          # The positional walk is OUT (Emma, 2026-10-04: duplicates over reckless merging). The render
+          # puts a FamilySearch person on a Geni id only through the exact bridge, a verdict or a root.
+          python scripts/render-familysearch-gedcom.py --all
+
+      # One streaming pass over the shards -> a sqlite index of QID -> shard and Geni ID -> QID.
+      # Offline; it talks to nothing. Measured here on 2026-09-03: **23 minutes, 142 MB, 2,426,152
+      # items over 2,427 shards**, of which 516,595 carry a P2600. It is not committed because
+      # the shards are the truth and a tracked index would be a second copy that can disagree --
+      # `genimerge wikidata-index`'s own docstring says so, and it is over GitHub's file limit
+      # besides.
+      - name: Index the Wikidata store
+        env:
+          PYTHONPATH: src
+        run: python -m genimerge wikidata-index
+
+      # **Sampled every 30s so a kill is diagnosable.** A runner that runs out of memory reports
+      # `The runner has received a shutdown signal` and nothing else; the sampler is what turns
+      # that into a number. `rebuild-everything.py` stops at the first failing step by design.
+      - name: Rebuild
+        id: rebuild
+        env:
+          BOT_CONTACT: emma@order.life
+          PYTHONPATH: src
+        run: |
+          ( while true; do
+              echo "MEM $(date -u +%H:%M:%S) $(free -m | awk '/^Mem:/{print "used="$3"MB avail="$7"MB"}') DISK=$(df -m / | awk 'NR==2{print $4"MB free"}')"
+              sleep 30
+            done ) &
+          SAMPLER=$!
+          set +e
+          # **`--slim` is why this can run here at all.** Without it the merge peaks at
+          # 13.30 GB locally and was KILLED on this runner at 15,921 MB with 67 MB free
+          # (run 33808839371). With it: 8.79 GB in 7.7 min, for the same 1,451,993 people
+          # and 630,053 families, verified identical on INDI/FAM/CHIL/FAMC/NAME counts.
+          if [ "${{ inputs.skip_merge }}" = "true" ]; then
+            python scripts/rebuild-everything.py --skip-merge
+          else
+            python scripts/rebuild-everything.py --slim
+          fi
+          STATUS=$?
+          set -e
+          kill $SAMPLER 2>/dev/null || true
+          echo "peak-rss-note: see the MEM lines above for the high-water mark"
+          exit $STATUS
+
+      # **Hand the synoptic tree out, because otherwise this job throws it away.** Emma,
+      # 2026-12-21: the sessions *"don't have access to the synoptic tree ... and it oftentimes
+      # tries to build weird workarounds to not having the synoptic tree"*, and the fix is that
+      # it *"needs to be something that is downloadable from genealogy.order.life"*. `out/
+      # merged.ged` is gitignored and has never been committed, so every rebuild until now ended
+      # with the tree being deleted along with the runner. This uploads it instead, and
+      # `pages.yml` picks the artifact up and serves it.
+      #
+      # **gzip, not xz, and not raw.** gzip of the tree is 145 MB against 721 MB raw (measured
+      # 2026-12-29 and verified with `gzip -t`); anything can open it, and this repo already
+      # depends on concatenated gzip members elsewhere. An xz measurement the same day was
+      # retracted: the figure came from a truncated file.
+      #
+      # **The rosters go with it on purpose.** Her description of the synoptic tree includes "the
+      # entity resolution across Jenny and Family Search and Wikidata", and that correspondence is
+      # NOT inside the GEDCOM - it lives in these two TSVs. Shipping the GEDCOM alone would be
+      # handing over something narrower than what she asked for while calling it the same thing.
+      - name: Publish the synoptic tree as an artifact
+        if: ${{ hashFiles('out/merged.ged') != '' }}
+        run: |
+          mkdir -p out/download
+          gzip -6 -c out/merged.ged > out/download/merged.ged.gz
+          cp out/wikidata/p2600-all.tsv out/download/ 2>/dev/null || echo "no p2600-all.tsv"
+          cp out/wikidata/p2889-all.tsv out/download/ 2>/dev/null || echo "no p2889-all.tsv"
+          printf 'synoptic tree built %s from commit %s\n' "$(date -u +%FT%TZ)" "$GITHUB_SHA" \
+            > out/download/BUILT.txt
+          ls -la out/download
+
+      - uses: actions/upload-artifact@v4
+        if: ${{ hashFiles('out/download/merged.ged.gz') != '' }}
+        with:
+          name: synoptic-tree
+          path: out/download
+          retention-days: 90
+          compression-level: 0  # already gzipped; zipping it again only costs time
+
+      - name: What the rebuild produced
+        run: |
+          ls -la out/merged.ged 2>/dev/null || echo "no merged.ged"
+          for f in reports/display-names.csv reports/derived-labels.csv \
+                   reports/derived-family.csv reports/derived-facts.csv \
+                   out/family-structure.tsv; do
+            [ -f "$f" ] && printf '%-40s %s\n' "$f" "$(wc -c < "$f")"
+          done
+
+      # **The unconnected-`P2600` worklist, AFTER the tree build.** `docs/unconnected-worklist.md`
+      # § 6: the QID and the Geni id are fixed, the neighbourhood size and the membership are
+      # recalculated, and `last_attempted` is read from **the previous version of this same file**
+      # — which is the copy this checkout brought, carrying every date the collector stamped since
+      # the last run. ⛔ *THERE IS NO SECOND FILE*, so the step must run against the checked-out
+      # file and be committed below, in the same commit as the tree it was measured on.
+      #
+      # It runs here rather than as a step inside `rebuild-everything.py` for one reason: that
+      # script stops at the first failing step, so a failure here would abandon a merge that cost
+      # twenty minutes and the commit step would never run. `continue-on-error` shows the failure
+      # in red and lets the tree land; a stale worklist is recoverable and a lost rebuild is not.
+      #
+      # The graph is a union-find over `p2600-all.tsv`, `relations.tsv` and the freshly rebuilt
+      # `derived-family.csv` — a stand-in for measuring the neighbourhood on the merged tree,
+      # which waits on the Wikidata overlay being wired into the merge. The script's own docstring
+      # carries that, and the membership and the component size are the same either way.
+      # ⛔ **PULL NEW `P2600` HOLDERS FROM WIKIDATA BEFORE BUILDING THE WORKLIST.** Ruled
+      # 2026-09-14: *"I also want the CI/CD to check wikidata to see if there's any new IDs that
+      # have been added that are also disjoint or disconnected, and these will then be added
+      # into the queue."*
+      #
+      # `out/wikidata/p2600-all.tsv` is the master QID-to-Geni correspondence that forty scripts
+      # read, and **nothing regenerated it.** Workflows consumed it; none refreshed it. So a
+      # person given a `P2600` on Wikidata yesterday never entered the worklist, never got
+      # attempted, and never appeared anywhere as missing.
+      #
+      # The staleness is invisible by design, which is why it lasted — the script's own
+      # docstring: *"A join through a stale copy does not fail; it silently returns fewer rows."*
+      # The first refresh, 2026-08-30, moved `garborg-qids.tsv` from 258 of 849 items resolving
+      # to 849 of 849 while the row count moved only +1,124, so nothing looked wrong at any
+      # point.
+      #
+      # `continue-on-error` for the same reason as the worklist below it: a Wikidata outage must
+      # not abandon a merge that cost twenty minutes. A stale copy is recoverable; the rebuild
+      # is not.
+      - name: Refresh the P2600 population from live Wikidata
+        continue-on-error: true
+        env:
+          PYTHONPATH: src
+          BOT_CONTACT: emma@order.life
+        run: |
+          before=$(wc -l < out/wikidata/p2600-all.tsv 2>/dev/null || echo 0)
+          python scripts/refresh-p2600-all.py
+          after=$(wc -l < out/wikidata/p2600-all.tsv 2>/dev/null || echo 0)
+          echo "P2600 holders before: $before  after: $after  new: $((after - before))"
+
+      - name: The unconnected-P2600 worklist
+        continue-on-error: true
+        env:
+          PYTHONPATH: src
+        run: |
+          before=$(wc -l < reports/unconnected-p2600.tsv 2>/dev/null || echo 0)
+          python scripts/build-unconnected-worklist.py
+          echo "rows before: $before  after: $(wc -l < reports/unconnected-p2600.tsv)"
+          head -3 reports/unconnected-p2600.tsv
+
+      # ⛔ THE PARENTLESS-SIBLING WORKLIST, AND IT WAS NEVER WIRED TO ANYTHING.
+      #
+      # `scripts/sibling-pair-worklist.py` has existed since 2026-09-06 and no workflow had ever
+      # called it, so `reports/sibling-pair-worklist.tsv` was a photograph of that day: 2,130
+      # pairs, taken when the corpus held a few hundred paths against today's 13,000-plus.
+      # `CLAUDE.md` § *Code that is WRITTEN but never CALLED is not done* — and § *A page whose
+      # generator no workflow runs is published as a photograph*, which is exactly what it was.
+      #
+      # It belongs HERE rather than in `pipeline.yml` because it reads `exports/tiny-paths/`, and
+      # this is the workflow that fires when `exports/**` changes. A path GEDCOM writes a sibling
+      # pair as a family with two `CHIL` and no partners — Geni records no sibling edge, so a path
+      # can only say *these two are siblings* — and the parents arrive from the members' own
+      # profile pages. This list is who still needs that.
+      - name: The parentless-sibling worklist
+        continue-on-error: true
+        env:
+          PYTHONPATH: src
+        run: |
+          before=$(wc -l < reports/sibling-pair-worklist.tsv 2>/dev/null || echo 0)
+          python scripts/sibling-pair-worklist.py
+          echo "rows before: $before  after: $(wc -l < reports/sibling-pair-worklist.tsv)"
+
+      # `pack-derived.py` gzips the four CSVs that exceed GitHub's 100 MiB limit; the plain files
+      # are gitignored and the `.gz` are what is tracked. `out/merged.ged` is never committed.
+      - name: Commit the rebuilt tree
+        run: |
+          python scripts/pack-derived.py
+          # The newest protected-item gate from main, applied at commit time; see the same step in
+          # pipeline.yml (a run whose checkout predates a gate commits without it otherwise).
+          git fetch -q --depth=1 --filter=blob:none origin main
+          git show origin/main:scripts/wikidata_lockout.py > /tmp/wikidata_lockout.py
+          python - <<'EOF'
+          import glob, sys
+          sys.path.insert(0, "/tmp")
+          import wikidata_lockout as w
+          for path in sorted(set(glob.glob("reports/*.qs") + glob.glob("reports/*.txt"))):
+              lines = open(path, encoding="utf-8").read().split("\n")
+              keep = [l for l in lines if not w.refused_at_commit(l)]
+              if len(keep) != len(lines):
+                  open(path, "w", encoding="utf-8", newline="").write("\n".join(keep))
+                  print(f"{path}: {len(lines) - len(keep)} line(s) removed at commit (protected item, or a label in the wrong script for its language)")
+          EOF
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "nothing changed; not committing"
+            exit 0
+          fi
+          printf '%s\n' \
+            'rebuild the synoptic tree in Actions' \
+            '' \
+            'Full rebuild-everything.py run on a GitHub runner: the merge over every .ged' \
+            'under exports/, then the derived layer in its required order. The batch is' \
+            'composed by pipeline.yml, never here.' \
+            '' \
+            'This is the rebuild that used to need a local machine. out/merged.ged is not' \
+            'committed -- it is 409 MB and over the file limit -- but everything derived' \
+            'from it is, so the daily pipeline now reads a tree this run built rather than' \
+            'a photograph taken locally.' \
+            '' \
+            'reports/unconnected-p2600.tsv is regenerated in the same commit: membership and' \
+            'neighbourhood size recalculated against this tree, last_attempted carried forward' \
+            'from the version this run checked out.' \
+            > /tmp/msg.txt
+          git commit -F /tmp/msg.txt
+
+          # ⛔ THE REBUILD COLLIDES WITH ITS OWN OUTPUT, AND A BARE `git pull --rebase` THREW AWAY
+          # AN ENTIRE 90-MINUTE RUN. Run 34571724211 finished all 17 steps and then died here with
+          # conflicts in reports/garborg-live-items.json, garborg-live-labels.tsv,
+          # garborg-live-values.tsv, garborg-qids.tsv, label-edits-emitted.tsv,
+          # name-tokens-needed.tsv, wikidata-garborg-day.txt and wikidata-garborg-name-items.txt.
+          #
+          # `actions/checkout` takes the commit that TRIGGERED the run, not the tip of `main`, so
+          # any push landing during the rebuild leaves this commit replaying onto a base that has
+          # moved. Every conflicting path is GENERATED by construction: the commit being replayed
+          # holds only what the rebuild changed, and a conflict needs both sides to have touched
+          # the path.
+          #
+          # `pipeline.yml` has resolved this since 2026-09-06 and this workflow never did — the
+          # same sibling-inconsistency that had `build-parent-candidates.py` failing where
+          # `build-family-candidates.py` drops. The logic below is that one, unchanged.
+          #
+          # The newest rebuild is the right one: it ran the ledger refresh last. During a rebase
+          # git replays OUR commit onto upstream, so the version to keep is the confusingly-named
+          # `--theirs`.
+          for attempt in 1 2 3 4 5; do
+            if ! git pull --rebase origin main; then
+              unmerged="$(git diff --name-only --diff-filter=U)"
+              if [ -z "$unmerged" ]; then
+                echo "::error::rebase stopped with no conflicted paths -- not guessing"
+                git rebase --abort || true
+                exit 1
+              fi
+              echo "resolving in favour of this run's rebuild:"
+              printf '%s\n' "$unmerged"
+              # `git checkout --theirs` writes the WORKING TREE and leaves the index unmerged, so
+              # the `git add -A` below is what actually resolves it -- and it stages a
+              # delete/modify conflict correctly, since the file is simply absent. Reversing these
+              # two lines deletes every conflicted file instead of keeping it.
+              git checkout --theirs -- . 2>/dev/null || true
+              git add -A
+              if git diff --name-only --diff-filter=U | grep -q .; then
+                echo "::error::paths still unmerged after resolution"
+                git rebase --abort || true
+                exit 1
+              fi
+              # Committing a conflict marker is worse than the failure this replaces.
+              # Only the resolved paths: over the whole index this grep lazily downloads every
+              # blob of the `blob:none` clone -- the hang that timed pipeline runs out on
+              # 2026-09-24 (see the same check in pipeline.yml).
+              if printf '%s\n' "$unmerged" | timeout 120 xargs -r -d '\n' \
+                  git grep -qI -e '^<<<<<<< ' -e '^>>>>>>> ' --cached --; then
+                echo "::error::conflict markers survived resolution -- refusing to push"
+                git rebase --abort || true
+                exit 1
+              fi
+              # Resolving can leave the replayed commit identical to upstream, which is not an
+              # error and is not something --continue will accept.
+              if git diff --cached --quiet; then
+                GIT_EDITOR=true git rebase --skip || { git rebase --abort || true; exit 1; }
+              else
+                GIT_EDITOR=true git rebase --continue || { git rebase --abort || true; exit 1; }
+              fi
+            fi
+            if git push origin HEAD:main; then
+              break
+            fi
+            if [ "$attempt" = 5 ]; then
+              echo "::error::push still rejected after 5 attempts"
+              exit 1
+            fi
+          done
+
+      - name: Say what it cost
+        if: always()
+        run: |
+          echo "Rebuild step outcome: ${{ steps.rebuild.outcome }}"
+          echo "If this was killed, the MEM lines in the Rebuild log give the high-water mark."
+          echo "The shrinking levers, in measured order: notes+media are ~67% of corpus bytes"
+          echo "(CONT 31.8%, CONC 20.7%, FILE 7.3%, NOTE 4.5%, TEXT 1.5%); names ~6%."
+
+  # **The Wikidata item store refresh, folded in from `wikidata-refresh.yml` on 2027-01-01, KEEPING ITS
+  # WEEKLY CADENCE.** Emma, 2026-12-21: run it "for every Tuesday at 15:00", her least active hours --
+  # 22:00 UTC, because BC is UTC-7 all year. Folding it into the daily run would have made a 4.4 GB
+  # checkout and a ~20-minute fetch happen every day and on every push, which she did not ask for. So the
+  # workflow carries a second cron and this job runs only when THAT cron fired, or when dispatched by hand.
+  refresh:
+    if: ${{ github.event_name == 'workflow_dispatch' || github.event.schedule == '0 22 * * 2' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          # ⛔ Not negotiable: see the header. The history is 83 GiB of packs.
+          fetch-depth: 1
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+
+      - name: Disk and store before
+        run: |
+          df -h . | tail -1
+          echo "shards: $(ls wikidata/items | wc -l)"
+          du -sh wikidata/items
+
+      # `--rebuild-index` re-derives the index from the shards and then carries straight on with
+      # the fetch, so this is ONE step. Splitting it in two would run the fetch twice.
+      # ⛔ The downloader exits 0 even when every request it made failed, so the step has to read
+      # its summary line and fail on it. Measured on run 52662589525 (2026-12-29): the fetch
+      # reported "0 stored, 0 missing, 1 errored in 1 requests over 2s" and the job went GREEN.
+      # A weekly job that reports success having fetched nothing is worse than one that fails.
+      #
+      # ⛔ BUT FAILING ON THE ERROR COUNT ALONE IS WRONG, and the first version of this check did.
+      # The count is cumulative request failures, not lost work: a transient failure re-queues its
+      # QIDs and a later batch gets them. The 2026-12-29 CBDB run ended "344,138 stored, 43
+      # missing, 50 errored in 6,890 requests over 9,104s", and the index afterwards held
+      # 2,822,947 done, 58 missing and NOT ONE error row - every one of those 50 was recovered.
+      # Failing on `errored > 0` would therefore have failed a refresh that did its whole job.
+      # So the condition is: errors AND nothing stored. That is the hollow run, and nothing else.
+      - name: Rebuild the derived index, then fetch what the store does not hold
+        env:
+          # ⛔ Without this every request dies before it is sent. `genimerge.wikidata` refuses to
+          # fetch with an empty User-Agent, because that is what Wikimedia answers with 403:
+          # "BOT_CONTACT is not set, so the User-Agent would be empty". Run 52685183284 failed on
+          # exactly that, and it took adding a print to the downloader's error branch to find out
+          # - the error had been recorded only into the derived index, which the runner deletes.
+          # Same value as ci.yml and pipeline.yml; this workflow simply left it out.
+          BOT_CONTACT: emma@order.life
+        run: |
+          start=$(date +%s)
+          if [ -n "${{ inputs.limit }}" ]; then
+            PYTHONPATH=src python -m genimerge wikidata-download --rebuild-index --limit "${{ inputs.limit }}" 2>&1 | tee run.log
+          else
+            PYTHONPATH=src python -m genimerge wikidata-download --rebuild-index 2>&1 | tee run.log
+          fi
+          echo "rebuild and fetch took $(( $(date +%s) - start ))s"
+          summary=$(grep -E '[0-9,]+ stored, [0-9,]+ missing, [0-9,]+ errored in' run.log | tail -1)
+          errored=$(printf '%s' "$summary" | grep -oE '[0-9,]+ errored in' | tr -d ', ' | sed 's/erroredin//')
+          stored=$(printf '%s' "$summary" | grep -oE '^[0-9,]+ stored' | tr -d ', ' | sed 's/stored//')
+          errored=${errored:-0}; stored=${stored:-0}
+          echo "summary line: ${summary:-<none>}"
+          echo "stored=$stored errored=$errored"
+          if [ "$errored" -gt 0 ] && [ "$stored" -eq 0 ]; then
+            echo "::error::every request failed ($errored) and nothing was stored. The store was not refreshed." >&2
+            exit 1
+          fi
+          if [ "$errored" -gt 0 ]; then
+            echo "::warning::$errored request(s) failed but $stored item(s) were stored; transient failures re-queue, so this is not a failed refresh."
+          fi
+
+      - name: Commit the new shards
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add wikidata/items
+          if git diff --cached --quiet; then
+            echo "no new or changed shards; nothing to commit"
+            exit 0
+          fi
+          git commit \
+            -m "Wikidata store: the weekly refresh" \
+            -m "Ran by the refresh job of .github/workflows/pipeline.yml, the Tuesday 15:00 BCDT refresh. Fetches QIDs the store does not already hold and re-fetches nothing."
+          git push
+
+      - name: Store after
+        if: always()
+        run: |
+          df -h . | tail -1
+          du -sh wikidata/items

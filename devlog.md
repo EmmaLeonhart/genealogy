@@ -55344,3 +55344,41 @@ bad anchor (the continuation lines are indented two spaces, my replacement text 
 change that was not in the commit. `CLAUDE.md` is updated now, in its own commit: § *CI and the pipeline* carries
 the one-cron rule and her 2027-01-01 words, and § *SO DO NOT DO CI/CD's WORK BY HAND* no longer says the pipeline
 runs "daily at 03:00 Pacific".
+
+## 2027-01-02 00:15 BCST — twelve workflows became two
+
+Emma, 2027-01-01: "it's supposed to literally only have one workflow, maybe two ... That just does everything.
+Rebuilds the synoptic tree and all this stuff, and is triggered by push, and also occurs ... at midnight."
+
+`tree.yml`, `pages.yml` and `wikidata-refresh.yml` are folded into `pipeline.yml` and deleted. With the seven
+dead ones deleted earlier tonight, `.github/workflows/` holds **`pipeline.yml` and `ci.yml`** -- the second
+because tests run in CI or not at all, which is my reading of "maybe two" and is stated as a reading.
+
+    gate -> pipeline -> site -> deploy        the batch, then the published site (was pages.yml)
+    gate -> rebuild                           the synoptic tree (was tree.yml)
+    refresh                                   the Wikidata item store (was wikidata-refresh.yml)
+
+**What the fold had to solve, rather than paper over:**
+
+* **The site job CALLED `pages.yml` as a reusable workflow.** Deleting the file without inlining its two jobs
+  would have broken every run at startup. Inlined as `site` and `deploy`; `inputs.ref` became
+  `needs.pipeline.outputs.sha`, so the page still carries the batch this run built. All 21 of its
+  sparse-checkout paths are present, checked by comparing the two files rather than by eye -- the repo
+  invariant tests read that list to prove a published page is actually checked out.
+* **⛔ The site downloads the synoptic tree from the last successful `tree.yml` run.** That lookup would have
+  returned nothing for a workflow that no longer exists, and the step is deliberately non-fatal, so the site
+  would have published WITHOUT the tree and said so only in a log nobody reads. It now names this workflow.
+* **A push used to rebuild the tree only when `exports/` or `gedcom/familysearch/` changed**, through a
+  `paths:` filter. One workflow cannot filter paths per job, so the gate job asks the compare API which files
+  the push touched and the `rebuild` job reads that output. It fails OPEN -- an API failure or a force push
+  with no comparable before-sha rebuilds rather than skipping.
+* **The Wikidata refresh keeps its weekly cadence.** Emma, 2026-12-21, put it on "every Tuesday at 15:00", her
+  least active hours, and it does a 4.4 GB checkout and a ~20-minute fetch. Folding it into a daily
+  push-triggered workflow would have made that daily without her asking. So the workflow carries a second
+  cron, `0 22 * * 2`, and the `refresh` job runs only when that cron fired or when dispatched by hand.
+* **`tests/test_repo_invariants.py`** pointed at `tree.yml` and `pages.yml`: `RUNS_ON_PUSH` is now
+  `{ci.yml, pipeline.yml}` and the two Pages invariants read `pipeline.yml`.
+
+Top-level `permissions:` is the union of all four (`pages: write`, `id-token: write` and `actions: read` join
+`contents` and `issues`), because a job may narrow what the workflow grants but never widen it -- the failure
+`pipeline.yml`'s own comment records, 26 `startup_failure` runs on 2026-12-29.
