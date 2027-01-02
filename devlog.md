@@ -55236,3 +55236,28 @@ This repo's rule is labels only in English, Japanese, Chinese, Korean, `mul` and
 one addition, and one gate on the written batch drops any other -- except that her own hand labels pass,
 and this is her batch. So the lines are kept exactly as she wrote them and the fact is reported here rather
 than decided quietly. If the `nl` labels should go, that is one line in this script.
+
+## 2027-01-01 23:13 BCST — the reform's actual first step, which I had skipped
+
+The queue item's own words: "First step: genealogy's CLAUDE.md and docs/rules, rule by rule, each marked
+enforced, only written down or out of date, with counts and an example of each. Then a rewrite, not
+repairs." I went straight to the rewrite. Starting the first step now, beside the work already done.
+
+`scripts/rule_audit.py` (new) does the mechanical half -- finding every rule and where it lives -- so the
+judgement half is a list to work through rather than 6,915 lines to re-read. **175 rules** carry this repo's
+⛔ marker:
+
+    107  CLAUDE.md                     24  docs/rules/names.md
+     18  docs/rules/wikidata-editing.md 13  docs/rules/collector-and-browser.md
+      7  docs/rules/working-here.md      3  docs/rules/ci-and-pipeline.md
+      3  docs/rules/corpus-and-tree.md
+
+`reports/rule-audit.tsv` holds one row each, with the verdict, a count, an example and the evidence that
+decided it. **12 judged so far: 2 enforced, 9 written down only, 1 out of date.** 163 to go.
+
+**The one out of date is worth having found, because it cost today's work hours.**
+`docs/rules/ci-and-pipeline.md` § *A BURST OF PUSHES DOES NOT QUEUE* is half true, and the wrong half is
+load-bearing: `pipeline.yml` has `cancel-in-progress: false`, so its runs queue as the page says, but
+**`ci.yml` has `cancel-in-progress: true`**, so every push kills the test suite in progress. That is why 12
+CI runs were cancelled on 2027-01-01, and why two pushes had to be held about thirty minutes each to get one
+green result out of a suite that takes fifty.
