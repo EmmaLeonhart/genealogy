@@ -55382,3 +55382,25 @@ because tests run in CI or not at all, which is my reading of "maybe two" and is
 Top-level `permissions:` is the union of all four (`pages: write`, `id-token: write` and `actions: read` join
 `contents` and `issues`), because a job may narrow what the workflow grants but never widen it -- the failure
 `pipeline.yml`'s own comment records, 26 `startup_failure` runs on 2026-12-29.
+
+## 2027-01-02 00:31 BCST — the rule audit: a whole page of rules cannot be followed any more
+
+13 more rules judged (25 of 175; 150 to go). `reports/rule-audit.tsv`.
+
+**`docs/rules/collector-and-browser.md` is 365 lines and most of it is dead.** Geni is not accessed at all
+any more -- ruled 2026-12-29 in the private repo, where the reasons live -- and seven of its thirteen rules
+govern nothing but driving that site in a logged-in browser: both ties always, the redundancy being the point,
+the in-law backfill, anything odd going to a Forest export, the site being actively hostile, a private profile
+being a final answer, and the failure signature of its reader. None can be followed or broken, because the
+activity they govern does not happen; Geni ids come from the local exports.
+
+Two more on that page go with them: the ban on Playwright and headless was argued entirely from how that site
+reads traffic (and nothing in the repo imports Playwright anyway), and probing the Chrome extension's version
+before dispatch is about dispatching to an extension nothing dispatches to.
+
+Three are general browser-work rules and stand: an empty browser list is not a blocker, kill Chrome whenever
+you need to, a shortcut taken to unblock a session is not a law to enforce back. One is enforced:
+`scripts/start-chrome.ps1` exists and carries all four throttling flags -- though nothing enforces using the
+launcher instead of starting Chrome by hand, which is the half of that rule that has teeth.
+
+Running totals: **3 enforced, 12 written down only, 10 out of date.**
