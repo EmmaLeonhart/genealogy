@@ -55474,3 +55474,25 @@ The three older copies stay where they are for now and are recorded in `reports/
 `build-garborg-day.py`'s belongs to the frozen description logic, which is not improved even when it could be
 (ruled 2026-09-28), and touching the other two is pipeline behaviour change that belongs with the rewrite, not
 with an audit tick.
+
+## 2027-01-02 01:42 BCST — the rule audit, 67 of 175: every rule page done but CLAUDE.md itself
+
+24 more judged, all of `docs/rules/names.md`. Totals: **15 enforced, 35 written down only, 17 out of date**,
+108 to go -- and all but one of those are in `CLAUDE.md`, so the six rule PAGES are finished and only the file
+that links them is left.
+
+`names.md` is the page that holds up best: 9 of its 24 rules are genuinely enforced, and they are enforced in
+the one place the page itself names. The generation suffix, the birth marker, the nobiliary particles, the
+relative-in-a-name-field case all live in `scripts/namemodel.py` rather than in an emitter; `P1810` carries
+every abbreviation and nothing else does; the patronymic page's generator runs on the automatic path, which is
+what stops it being "published as a photograph"; and the duplicate check matches on label AND description,
+which is why the description logic is frozen.
+
+Eight of its rules are measurements rather than rules -- the refuted attestation floors, the two causes of the
+empty first `NAME` record, Korean having no attestation column in 38,376 rows. They are kept so the next
+session does not re-derive them or propose a refuted thing again, which is § *the stupider and more specific
+the instruction* working as intended. Counting them as "written down only" is not a criticism of them.
+
+The one out of date is § *A GUARD IN ONE EMITTER IS NOT A GUARD*, and it is the rule this session broke and
+then fixed tonight: it says "there are two emitters", and there are 15 importers of `namemodel` and, until a
+few minutes ago, four disagreeing copies of the `mul` guard.
