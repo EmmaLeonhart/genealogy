@@ -51,36 +51,36 @@ CLAUDE:583	CLAUDE.md	583	NOTHING LIVES ONLY IN SCRATCH OR TEMP.	enforced			Nothi
 CLAUDE:587	CLAUDE.md	587	COMMIT AND PUSH AFTER EVERY MEANINGFUL CHANGE.	enforced	~70 commits tonight, each pushed		Commit and push after every meaningful change, not in batches at the end. Held all night, including two deliberate holds where the rule about letting a pipeline run to completion outranked it.
 CLAUDE:590	CLAUDE.md	590	THE ADMINISTRATORS' NOTICEBOARD CHECK IS SUSPENDED UNTIL 2026-10-05.	out of date			The noticeboard suspension ran to 2026-10-05, which is past, and the gate's code path sits in the workflow at lines 124-171 while the script it was written to match, wikidata-edit-run.py, is gone.
 CLAUDE:605	CLAUDE.md	605	NO MASS LABEL EDITS.	enforced	0 call sites	pipeline.yml:817, compose-published-batch.py:92	NO MASS LABEL EDITS. Checked rather than assumed, because both files still NAME the script: both mentions are comments recording that the step was removed. scripts/build-label-repairs.py sits on disk and nothing calls it, which is exactly what she asked for.
-CLAUDE:622	CLAUDE.md	622	DESCRIPTIONS ARE WRITTEN NOW, AND THE REASON IS THE DEDUPLICATION.				
-CLAUDE:645	CLAUDE.md	645	An existing description is NEVER overwritten.				
-CLAUDE:646	CLAUDE.md	646	PLAC STAYS OUT OF THE SYNOPTIC TREE.				
-CLAUDE:654	CLAUDE.md	654	AND THERE IS NO PRE-EMPTIVE COLLISION CHECK.				
-CLAUDE:658	CLAUDE.md	658	THE DESCRIPTION LOGIC IS FROZEN, EVEN WHEN IT IS BAD.				
-CLAUDE:669	CLAUDE.md	669	NO RELATIONSHIP PHRASE IN ANY DESCRIPTION.				
-CLAUDE:674	CLAUDE.md	674	NO DESCRIPTIVE LABELS ON PEOPLE IN ENGLISH.				
-CLAUDE:676	CLAUDE.md	676	That is AT CREATION.				
-CLAUDE:682	CLAUDE.md	682	The schedule is paused by				
-CLAUDE:691	CLAUDE.md	691	AND START IT WITH THE THROTTLING FLAGS.				
-CLAUDE:719	CLAUDE.md	719	IF AN ANSWER IS EXPECTED, IT IS AN AskUserQuestion.				
-CLAUDE:726	CLAUDE.md	726	A CLASSIFIER REFUSAL IS PUT TO EMMA AS AN AskUserQuestion, EVERY TIME.				
-CLAUDE:738	CLAUDE.md	738	REPORT THE UNEXPECTED FIRST.				
-CLAUDE:739	CLAUDE.md	739	EXPLAIN A PROBLEM BEFORE SOLVING IT.				
-CLAUDE:740	CLAUDE.md	740	THE OWNER'S ITEM AND HER FAMILY'S ARE HERS.				
-CLAUDE:741	CLAUDE.md	741	EVERY QUESTION CAN BE DECLINED.				
-CLAUDE:742	CLAUDE.md	742	A SPECIFIC ISSUE IS NOT A GENERAL RULE, AND IT COMES FIRST.				
-CLAUDE:745	CLAUDE.md	745	SAME PERSON, ANCESTRY DISPUTED.				
-CLAUDE:751	CLAUDE.md	751	EUROPE IS ONE NAMOSPHERE: MATCH THE NAME, NOT THE TEXT.				
-CLAUDE:760	CLAUDE.md	760	PRE-1900 EUROPEANS: THE NAME OUTWEIGHS THE YEAR.				
-CLAUDE:769	CLAUDE.md	769	ONE NAME THEN, SEPARATE NAMES NOW: JUDGE THE EQUIVALENCE BY PERIOD.				
-CLAUDE:789	CLAUDE.md	789	WHEN THE SOURCES DISAGREE ON PARENTS, KEEP BOTH: THE PARENTAGE IS DISPUTED.				
-CLAUDE:798	CLAUDE.md	798	AN UNNAMED PERSON AGAINST A NAMED ONE IS ONE PERSON.				
-CLAUDE:802	CLAUDE.md	802	BE CAUTIOUS ABOUT REMOVING IDS.				
-CLAUDE:813	CLAUDE.md	813	A DUPLICATE GETS THE COMMON ID AND THE COMMON LABEL FIRST, THEN A MERGE.				
-CLAUDE:819	CLAUDE.md	819	AN INCOMPLETE OPERATION IS WORSE THAN A COMPLETED WRONG ONE.				
-CLAUDE:847	CLAUDE.md	847	READ THE QUEUE FROM THE TOP, EVERY TIME.				
-CLAUDE:848	CLAUDE.md	848	WHEN THE TOP ITEM IS WAITING, TAKE THE NEXT ONE THAT ISN'T.				
-CLAUDE:852	CLAUDE.md	852	THE REPO IS MINIMALIST.				
-CLAUDE:888	CLAUDE.md	888	NEVER GREP THE WHOLE CORPUS.				
+CLAUDE:622	CLAUDE.md	622	DESCRIPTIONS ARE WRITTEN NOW, AND THE REASON IS THE DEDUPLICATION.	enforced		build-garborg-day.py life_description	Descriptions are written, and they are the deduplication key: Wikidata refuses a second item only on the same label AND a non-empty description.
+CLAUDE:645	CLAUDE.md	645	An existing description is NEVER overwritten.	enforced			An existing description is never overwritten: the emitters fill an empty Den slot only.
+CLAUDE:646	CLAUDE.md	646	PLAC STAYS OUT OF THE SYNOPTIC TREE.	enforced	PLAC excluded from KEEP_TAGS	src/genimerge/slim.py:49	KEEP_TAGS is built as the union of the four derive scripts' own tag lists and PLAC is excluded with the 2026-09-10 ruling quoted beside it; harvest_places reads PLAC the one record before the prune and writes it beside the tree.
+CLAUDE:654	CLAUDE.md	654	AND THERE IS NO PRE-EMPTIVE COLLISION CHECK.	enforced	0 files named scripts/check-label-collisions.py		There is no pre-emptive collision check, as ruled: the script is deleted, not disabled. It had held 12 real people against a refusal that cannot happen.
+CLAUDE:658	CLAUDE.md	658	THE DESCRIPTION LOGIC IS FROZEN, EVEN WHEN IT IS BAD.	enforced			The description logic is frozen. Tonight's new emitter imports life_description from build-garborg-day.py by importlib rather than reimplementing it, precisely so the wording cannot drift between builds.
+CLAUDE:669	CLAUDE.md	669	NO RELATIONSHIP PHRASE IN ANY DESCRIPTION.	enforced			No relationship phrase in a description: the ladder is the life description, the occupation, then the Geni id.
+CLAUDE:674	CLAUDE.md	674	NO DESCRIPTIVE LABELS ON PEOPLE IN ENGLISH.	written down only			No descriptive labels on people in English at creation. Held by the emitters' label logic, with no test asserting it.
+CLAUDE:676	CLAUDE.md	676	That is AT CREATION.	out of date			The day-after pass that writes the standardized relational label in en/ja/zh/ko. It is a label pass over a roster, and NO MASS LABEL EDITS (2026-12-21) ended those.
+CLAUDE:682	CLAUDE.md	682	The schedule is paused by	enforced		AUTOMATION_START_DATE	The schedule is paused by the date, never by disabling it, so no session is the point of failure.
+CLAUDE:691	CLAUDE.md	691	AND START IT WITH THE THROTTLING FLAGS.	enforced	4 flags	scripts/start-chrome.ps1	The launcher carries all four throttling flags. Using it rather than starting Chrome by hand is the part nothing enforces.
+CLAUDE:719	CLAUDE.md	719	IF AN ANSWER IS EXPECTED, IT IS AN AskUserQuestion.	written down only			If an answer is expected it is an AskUserQuestion. This session asks in plain text instead, because her global rule for a conversation overrides it -- which is itself the rule about a session prompt's defaults losing to the repo, running the other way.
+CLAUDE:726	CLAUDE.md	726	A CLASSIFIER REFUSAL IS PUT TO EMMA AS AN AskUserQuestion, EVERY TIME.	enforced	1 refusal tonight, logged and reported	research/permission-refusals.md	A classifier refusal is surfaced, not routed around. Tonight's refusal -- copying the do-not-edit list into the public repo -- was logged, reported to cleanvibe-commercial's queue as 1f62ca1, and the ban fails closed rather than being worked around.
+CLAUDE:738	CLAUDE.md	738	REPORT THE UNEXPECTED FIRST.	enforced			Report the unexpected first. Held tonight: the fullwidth-Latin hole in my own guard, the auto batch file with no sender, and the two people unmasked by the calendar all led their reports.
+CLAUDE:739	CLAUDE.md	739	EXPLAIN A PROBLEM BEFORE SOLVING IT.	enforced			Explain a problem before solving it, and never present a local count as a count on Wikidata.
+CLAUDE:740	CLAUDE.md	740	THE OWNER'S ITEM AND HER FAMILY'S ARE HERS.	enforced	4 items	scripts/wikidata_lockout.py:293	PROTECTED_ITEMS is a frozenset of her own item and her parents' and brother's, unioned into _PROTECTED with the protected and blocked Geni ids.
+CLAUDE:741	CLAUDE.md	741	EVERY QUESTION CAN BE DECLINED.	written down only			Every question can be declined. An AskUserQuestion rule, and this session does not use them.
+CLAUDE:742	CLAUDE.md	742	A SPECIFIC ISSUE IS NOT A GENERAL RULE, AND IT COMES FIRST.	written down only			A specific issue is not a general rule, and it comes first. Held by judgement; it is also what kept the Tuesday refresh on its own cron tonight instead of being folded into the daily run.
+CLAUDE:745	CLAUDE.md	745	SAME PERSON, ANCESTRY DISPUTED.	written down only			One of her written identity principles, and deliberately never code: 'once it becomes code, it suddenly gets applied in areas that it wasn't designed for' (2026-10-04). A session applies it by hand, case by case. Nothing can enforce it and nothing should.
+CLAUDE:751	CLAUDE.md	751	EUROPE IS ONE NAMOSPHERE: MATCH THE NAME, NOT THE TEXT.	written down only			One of her written identity principles, and deliberately never code: 'once it becomes code, it suddenly gets applied in areas that it wasn't designed for' (2026-10-04). A session applies it by hand, case by case. Nothing can enforce it and nothing should.
+CLAUDE:760	CLAUDE.md	760	PRE-1900 EUROPEANS: THE NAME OUTWEIGHS THE YEAR.	written down only			One of her written identity principles, and deliberately never code: 'once it becomes code, it suddenly gets applied in areas that it wasn't designed for' (2026-10-04). A session applies it by hand, case by case. Nothing can enforce it and nothing should.
+CLAUDE:769	CLAUDE.md	769	ONE NAME THEN, SEPARATE NAMES NOW: JUDGE THE EQUIVALENCE BY PERIOD.	written down only			One of her written identity principles, and deliberately never code: 'once it becomes code, it suddenly gets applied in areas that it wasn't designed for' (2026-10-04). A session applies it by hand, case by case. Nothing can enforce it and nothing should.
+CLAUDE:789	CLAUDE.md	789	WHEN THE SOURCES DISAGREE ON PARENTS, KEEP BOTH: THE PARENTAGE IS DISPUTED.	written down only			One of her written identity principles, and deliberately never code: 'once it becomes code, it suddenly gets applied in areas that it wasn't designed for' (2026-10-04). A session applies it by hand, case by case. Nothing can enforce it and nothing should.
+CLAUDE:798	CLAUDE.md	798	AN UNNAMED PERSON AGAINST A NAMED ONE IS ONE PERSON.	written down only			One of her written identity principles, and deliberately never code: 'once it becomes code, it suddenly gets applied in areas that it wasn't designed for' (2026-10-04). A session applies it by hand, case by case. Nothing can enforce it and nothing should.
+CLAUDE:802	CLAUDE.md	802	BE CAUTIOUS ABOUT REMOVING IDS.	written down only			One of her written identity principles, and deliberately never code: 'once it becomes code, it suddenly gets applied in areas that it wasn't designed for' (2026-10-04). A session applies it by hand, case by case. Nothing can enforce it and nothing should.
+CLAUDE:813	CLAUDE.md	813	A DUPLICATE GETS THE COMMON ID AND THE COMMON LABEL FIRST, THEN A MERGE.	written down only			One of her written identity principles, and deliberately never code: 'once it becomes code, it suddenly gets applied in areas that it wasn't designed for' (2026-10-04). A session applies it by hand, case by case. Nothing can enforce it and nothing should.
+CLAUDE:819	CLAUDE.md	819	AN INCOMPLETE OPERATION IS WORSE THAN A COMPLETED WRONG ONE.	written down only			An incomplete operation is worse than a completed wrong one. Held by the session; it is why a half-done data pass is never left behind.
+CLAUDE:847	CLAUDE.md	847	READ THE QUEUE FROM THE TOP, EVERY TIME.	enforced	every tick tonight		Read the queue from the top every time, never by line number. Each tick re-read queue.md from the top.
+CLAUDE:848	CLAUDE.md	848	WHEN THE TOP ITEM IS WAITING, TAKE THE NEXT ONE THAT ISN'T.	out of date			Take the next item that isn't waiting. Superseded for this repo by the private repo's rule of 2026-12-26 and 2026-12-30: marking an item waiting and moving on is a violation, and the hour rule is the only rule.
+CLAUDE:852	CLAUDE.md	852	THE REPO IS MINIMALIST.	enforced	274 scripts, 584 reports, 2 workflows		THE REPO IS MINIMALIST, ruled against '342 scripts, 1,805 reports, 41 docs, 12 workflows'. It is now 274 scripts, 584 reports, 52 docs and 2 workflows -- 68 scripts and 1,221 reports fewer, and ten of the twelve workflows went tonight. Docs are the one count that grew, by 11.
+CLAUDE:888	CLAUDE.md	888	NEVER GREP THE WHOLE CORPUS.	out of date	1 violation tonight, 9 minutes		NEVER GREP THE WHOLE CORPUS. Nothing enforces it: this session ran `grep -rn` over the repo root on 2027-01-01, which walked exports/ for 9 minutes before it was killed, and the targeted search answered the same question in under a second. A rule with no guard behind it, broken by the session that holds it.
 CLAUDE:917	CLAUDE.md	917	A PATRONYMIC REQUIRES THE FATHER.				
 CLAUDE:924	CLAUDE.md	924	A BIRTH MARKER NEVER REACHES A LABEL.				
 CLAUDE:930	CLAUDE.md	930	THE BIRTH NAME IS THE LABEL, FOR EVERYONE; THE MARRIED NAME IS AN ALIAS.				

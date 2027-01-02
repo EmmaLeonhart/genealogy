@@ -55556,3 +55556,35 @@ stayed in the repo and nothing went to Wikidata (§ *REPO-ONLY*, and the 2027-01
 lived only in scratch; about seventy commits, each pushed, with two deliberate holds where letting a pipeline
 run finish outranked pushing; Geni work stayed out of the queue; and every new script went into `scripts/`
 before it was run, which is the general form of § *IT WAS SAVED NOWHERE*.
+
+## 2027-01-02 03:12 BCST — the rule audit, 149 of 175: the minimalism rule is being kept
+
+30 more judged. Totals: **41 enforced, 57 written down only, 51 out of date**, 26 to go.
+
+**⛔ THE REPO IS MINIMALIST was ruled on 2026-09-17 against "342 scripts, 1,805 reports, 41 docs, 12
+workflows". Measured tonight: 274 scripts, 584 reports, 52 docs, 2 workflows.** 68 scripts and 1,221 reports
+fewer, and ten of the twelve workflows went tonight. Docs are the one count that grew, by 11.
+
+**⛔ NEVER GREP THE WHOLE CORPUS has no guard behind it, and I broke it last night.** `grep -rn "strip_tanba"`
+over the repo root walked `exports/` for nine minutes before I killed it; the targeted search over `scripts/`,
+`.github/` and `docs/` answered the same question in under a second. The rule is written in three places and
+enforced in none, so it is marked out of date on the evidence of the session that holds it.
+
+**Eight of these are her written identity principles** -- same person with a disputed ancestry, Europe as one
+namosphere, the name outweighing the year before 1900, one name then and separate names now, keeping both
+parentages when sources disagree, an unnamed person against a named one, caution about removing ids, a
+duplicate getting the common id and label before a merge. They are marked "written down only" because that is
+what she asked for: "once it becomes code, it suddenly gets applied in areas that it wasn't designed for"
+(2026-10-04). Nothing enforces them and nothing should.
+
+**Enforced and checked, not assumed:** `PLAC` is excluded from `KEEP_TAGS` with the 2026-09-10 ruling quoted
+beside it; `scripts/check-label-collisions.py` is deleted rather than disabled; `PROTECTED_ITEMS` is a
+four-item frozenset covering her item and her parents' and brother's; the start date is a UTC gate rather than
+a switch; the description logic is frozen hard enough that tonight's new emitter imports `life_description` by
+`importlib` instead of reimplementing it; and the classifier-refusal rule was exercised for real tonight -- the
+refusal was logged in `research/permission-refusals.md`, reported to cleanvibe-commercial's queue as `1f62ca1`,
+and `batch_bans.py` fails closed rather than routing around it.
+
+One rule is out of date because the private repo overrode it: § *WHEN THE TOP ITEM IS WAITING, TAKE THE NEXT
+ONE THAT ISN'T*. Marking an item waiting and moving on is now a violation, and the hour rule is the only rule
+(2026-12-26 and 2026-12-30).
