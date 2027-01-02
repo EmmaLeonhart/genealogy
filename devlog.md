@@ -55496,3 +55496,32 @@ the instruction* working as intended. Counting them as "written down only" is no
 The one out of date is § *A GUARD IN ONE EMITTER IS NOT A GUARD*, and it is the rule this session broke and
 then fixed tonight: it says "there are two emitters", and there are 15 importers of `namemodel` and, until a
 few minutes ago, four disagreeing copies of the `mul` guard.
+
+## 2027-01-02 02:13 BCST — the rule audit, 93 of 175: a file built every day for a sender that is gone
+
+26 more judged, the first third of `CLAUDE.md`. Totals: **20 enforced, 40 written down only, 33 out of date**,
+82 to go.
+
+**⛔ `reports/wikidata-garborg-day-auto.txt` is composed on every run and nothing sends it.** § *AND THE EDITS
+ARE LIVE* says the schedule sends a third of the day's batch by itself at 08:07. The pipeline still builds the
+file -- lines 589, 617 and 701 append to it -- and the sender does not exist: `scripts/wikidata-edit-run.py` is
+not in the repo and `wikidata-edits.yml` was deleted. So every run spends its time composing an automatic
+half that has had no automatic half since the sender went.
+
+**Eight rules govern Geni browser work that no session does.** The default when nothing else is running (the
+266,201), the Monte Carlo round's lack of discretion, `Descendants` not `Forest`, the diminishing-returns
+stopping condition, the session-start QuickStatements loop, the daily audit-then-run loop, the talk-page cron,
+and a new batch being run as soon as it lands. Every script they name is still in `scripts/` -- `pathrun.js`,
+`daily-audit-sample.py`, `build-pathrun-batch.py`, `qs-loop-status.py`, `hold-live-creations.py` -- so a
+session that checks whether the machinery exists finds it and concludes the rule is live. It is not.
+
+**Three more are out of date by deletion:** the scale-back names `morning-batch.yml` as what builds the one
+batch a day, and § *CI CHAINS THE GENERATIONS* names `ring-watch.yml`; both were deleted 2026-12-13. And
+§ *WHAT A SESSION IS FOR: THE BROWSER WORK* divides the work in two and has lost the half it is named after.
+
+**What is enforced, and checked rather than assumed:** the loop feeds itself (`refresh-p2600-all.py` runs four
+times across the pipeline and the rebuild job, then the unconnected worklist is rebuilt from the fresh
+population); `scripts/qns.py` is the single place a namespaced Q is stripped; a root being a reachability claim
+is written down with its measurements in `docs/export-roots-agenda.md`; and two rules were enforced by this
+session tonight rather than merely quoted -- CI being red made the test failure the first item ahead of the
+queue, and pushes were held twice rather than doing by hand what a run was already doing.

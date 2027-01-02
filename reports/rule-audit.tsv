@@ -1,30 +1,30 @@
 id	file	line	rule	verdict	count	example	evidence
-CLAUDE:45	CLAUDE.md	45	REPOINTED 2026-10-19 (Emma, after the noticeboard pause; confirmed by AskUserQuestion): FAMILYSEARCH AND THE				
-CLAUDE:55	CLAUDE.md	55	THE FOUR OBJECTIVES ARE SPENT.				
-CLAUDE:61	CLAUDE.md	61	A ROOT IS A REACHABILITY CLAIM, AND ADAM'S CONE IS ONE TRADITION, NOT ANTIQUITY.				
-CLAUDE:111	CLAUDE.md	111	The practical barrier: entity resolution, and what a zipper merge is				
-CLAUDE:178	CLAUDE.md	178	Every Q carries its namespace (ruled 2026-11-28/29)				
-CLAUDE:200	CLAUDE.md	200	The default when nothing else is running				
-CLAUDE:220	CLAUDE.md	220	THE 266,201 ARE NOT A LAST RESORT AND THE COLLECTOR RUNS HAVE NOT BEEN SYSTEMATIC ENOUGH.				
-CLAUDE:226	CLAUDE.md	226	A LONG-HORIZON INSTRUCTION IS NOT ANSWERED FROM THE FIRST SLICE.				
-CLAUDE:232	CLAUDE.md	232	THE STOPPING CONDITION IS DIMINISHING RETURNS, NOT A COUNT.				
-CLAUDE:239	CLAUDE.md	239	Descendants, NOT Forest — this overrides both that file's fixed style and				
-CLAUDE:243	CLAUDE.md	243	AND THE ROUND ITSELF HAS NO DISCRETION IN IT — docs/monte-carlo-procedure.md.				
-CLAUDE:258	CLAUDE.md	258	WHAT A SESSION IS FOR: THE BROWSER WORK.				
-CLAUDE:283	CLAUDE.md	283	AND THE LOOP FEEDS ITSELF NOW.				
-CLAUDE:291	CLAUDE.md	291	SO DO NOT DO CI/CD's WORK BY HAND.				
-CLAUDE:296	CLAUDE.md	296	AND THE EDITS ARE LIVE.				
-CLAUDE:309	CLAUDE.md	309	THE WIKIDATA STRATEGY (Emma, 2026-09-30, by AskUserQuestion)				
-CLAUDE:313	CLAUDE.md	313	AT SESSION START: THE BROWSER QUICKSTATEMENTS LOOP				
-CLAUDE:315	CLAUDE.md	315	A QUEUE ITEM'S FIX BATCH OPENS A NEW TAB AT ONCE; NEVER WAIT FOR A RUN.				
-CLAUDE:317	CLAUDE.md	317	NO OTHER QUEUE ITEM WHILE CI IS RED.				
-CLAUDE:319	CLAUDE.md	319	EVERY EDIT GOES THROUGH QUICKSTATEMENTS.				
-CLAUDE:321	CLAUDE.md	321	SCALED BACK: ONE BATCH A DAY.				
-CLAUDE:333	CLAUDE.md	333	THE BATCH RUNS INSIDE THE DAILY AUDIT-THEN-RUN LOOP.				
-CLAUDE:344	CLAUDE.md	344	"A new batch is audited and run AS SOON AS IT LANDS (Emma, 2026-10-05): when a ""rebuild"				
-CLAUDE:349	CLAUDE.md	349	THE TALK PAGE IS READ ON A CRON, AND BEFORE EVERY NEW RUN.				
-CLAUDE:357	CLAUDE.md	357	WHAT THE LOOP IS FOR: THE RING.				
-CLAUDE:359	CLAUDE.md	359	(Superseded 2026-10-08 by the scale-back above: ring-watch.yml no longer dispatches a rebuild.) AND CI CHAINS THE GENERATIONS, NOT THE SESSION.				
+CLAUDE:45	CLAUDE.md	45	REPOINTED 2026-10-19 (Emma, after the noticeboard pause; confirmed by AskUserQuestion): FAMILYSEARCH AND THE	out of date			Describes the campaign's targets, which she called spent on 2026-12-21: 'the genealogy project is for the most part basically complete', and 'the Claude.md shouldn't necessarily treat itself as being that much like it anymore'.
+CLAUDE:55	CLAUDE.md	55	THE FOUR OBJECTIVES ARE SPENT.	out of date			Describes the campaign's targets, which she called spent on 2026-12-21: 'the genealogy project is for the most part basically complete', and 'the Claude.md shouldn't necessarily treat itself as being that much like it anymore'.
+CLAUDE:61	CLAUDE.md	61	A ROOT IS A REACHABILITY CLAIM, AND ADAM'S CONE IS ONE TRADITION, NOT ANTIQUITY.	enforced		docs/export-roots-agenda.md	A root being a reachability claim is checkable and is checked: the cones are written down with their measurements, and Fornjot's absence from the Adam export is recorded rather than re-discovered.
+CLAUDE:111	CLAUDE.md	111	The practical barrier: entity resolution, and what a zipper merge is	written down only		scripts/positional-walk.py	Says entity resolution is not being done well and that the positional walk is never called a zipper. The naming half holds -- the script is positional-walk.py and its source tag is positional-walk.
+CLAUDE:178	CLAUDE.md	178	Every Q carries its namespace (ruled 2026-11-28/29)	enforced		scripts/qns.py	Namespaced Qs with a single stripping point at the moment of sending. qns.py is that point.
+CLAUDE:200	CLAUDE.md	200	The default when nothing else is running	out of date			Governs Geni browser work, which no session does any more: Geni is not accessed at all (ruled 2026-12-29 in the private repo, where the reason lives). The script still sits in scripts/, so the rule reads as live to anyone who checks only that.
+CLAUDE:220	CLAUDE.md	220	THE 266,201 ARE NOT A LAST RESORT AND THE COLLECTOR RUNS HAVE NOT BEEN SYSTEMATIC ENOUGH.	out of date			Governs Geni browser work, which no session does any more: Geni is not accessed at all (ruled 2026-12-29 in the private repo, where the reason lives). The script still sits in scripts/, so the rule reads as live to anyone who checks only that.
+CLAUDE:226	CLAUDE.md	226	A LONG-HORIZON INSTRUCTION IS NOT ANSWERED FROM THE FIRST SLICE.	written down only			A judgement rule for the session, deliberately not code: 'once it becomes code, it suddenly gets applied in areas that it wasn't designed for' (2026-10-04).
+CLAUDE:232	CLAUDE.md	232	THE STOPPING CONDITION IS DIMINISHING RETURNS, NOT A COUNT.	out of date			Governs Geni browser work, which no session does any more: Geni is not accessed at all (ruled 2026-12-29 in the private repo, where the reason lives). The script still sits in scripts/, so the rule reads as live to anyone who checks only that.
+CLAUDE:239	CLAUDE.md	239	Descendants, NOT Forest — this overrides both that file's fixed style and	out of date			Governs Geni browser work, which no session does any more: Geni is not accessed at all (ruled 2026-12-29 in the private repo, where the reason lives). The script still sits in scripts/, so the rule reads as live to anyone who checks only that.
+CLAUDE:243	CLAUDE.md	243	AND THE ROUND ITSELF HAS NO DISCRETION IN IT — docs/monte-carlo-procedure.md.	out of date			Governs Geni browser work, which no session does any more: Geni is not accessed at all (ruled 2026-12-29 in the private repo, where the reason lives). The script still sits in scripts/, so the rule reads as live to anyone who checks only that.
+CLAUDE:258	CLAUDE.md	258	WHAT A SESSION IS FOR: THE BROWSER WORK.	out of date			The whole division of labour it sets out -- the session does the browser work, CI does the rest -- had the browser half removed with Geni. What is left is the CI half, which is the only half that still runs.
+CLAUDE:283	CLAUDE.md	283	AND THE LOOP FEEDS ITSELF NOW.	enforced	4 call sites	.github/workflows/pipeline.yml:283	The loop does feed itself: refresh-p2600-all.py runs in the pipeline (P2600, P2889 and P497) and again at 1496, and the rebuild job refreshes the population and rebuilds the unconnected worklist from it.
+CLAUDE:291	CLAUDE.md	291	SO DO NOT DO CI/CD's WORK BY HAND.	enforced			Do not do CI/CD's work by hand. The pipeline composes, splits, regenerates and publishes, and this session has twice held its own pushes rather than hand-build what a run was already doing.
+CLAUDE:296	CLAUDE.md	296	AND THE EDITS ARE LIVE.	out of date	0 senders	reports/wikidata-garborg-day-auto.txt	'The edits are live ... the schedule sends by itself, every day at 08:07.' The pipeline still COMPOSES the -auto file (lines 589, 617, 701) and nothing sends it: scripts/wikidata-edit-run.py does not exist and wikidata-edits.yml was deleted. A file built every day for a sender that is gone.
+CLAUDE:309	CLAUDE.md	309	THE WIKIDATA STRATEGY (Emma, 2026-09-30, by AskUserQuestion)	out of date			Describes the campaign's targets, which she called spent on 2026-12-21: 'the genealogy project is for the most part basically complete', and 'the Claude.md shouldn't necessarily treat itself as being that much like it anymore'.
+CLAUDE:313	CLAUDE.md	313	AT SESSION START: THE BROWSER QUICKSTATEMENTS LOOP	out of date			Governs Geni browser work, which no session does any more: Geni is not accessed at all (ruled 2026-12-29 in the private repo, where the reason lives). The script still sits in scripts/, so the rule reads as live to anyone who checks only that.
+CLAUDE:315	CLAUDE.md	315	A QUEUE ITEM'S FIX BATCH OPENS A NEW TAB AT ONCE; NEVER WAIT FOR A RUN.	written down only			About opening a fix batch in a new tab at once. Still the rule for any QuickStatements work, but nothing holds it, and editing is blocked to 2027-01-06.
+CLAUDE:317	CLAUDE.md	317	NO OTHER QUEUE ITEM WHILE CI IS RED.	enforced	2 held pushes, 1 red suite fixed first		NO OTHER QUEUE ITEM WHILE CI IS RED held tonight: the test_join_sanity failure was taken as the first item ahead of the queue, and no other item was worked until the suite went green.
+CLAUDE:319	CLAUDE.md	319	EVERY EDIT GOES THROUGH QUICKSTATEMENTS.	written down only			Every edit through QuickStatements, never the API. Nothing in the repo can enforce it; it is a rule about how a session acts in the browser.
+CLAUDE:321	CLAUDE.md	321	SCALED BACK: ONE BATCH A DAY.	out of date			The scale-back names morning-batch.yml as the thing that builds the one batch a day. That workflow was deleted on 2026-12-13, and as of 2027-01-01 there are two workflows in the repo.
+CLAUDE:333	CLAUDE.md	333	THE BATCH RUNS INSIDE THE DAILY AUDIT-THEN-RUN LOOP.	out of date			Governs Geni browser work, which no session does any more: Geni is not accessed at all (ruled 2026-12-29 in the private repo, where the reason lives). The script still sits in scripts/, so the rule reads as live to anyone who checks only that.
+CLAUDE:344	CLAUDE.md	344	"A new batch is audited and run AS SOON AS IT LANDS (Emma, 2026-10-05): when a ""rebuild"	out of date			Governs Geni browser work, which no session does any more: Geni is not accessed at all (ruled 2026-12-29 in the private repo, where the reason lives). The script still sits in scripts/, so the rule reads as live to anyone who checks only that.
+CLAUDE:349	CLAUDE.md	349	THE TALK PAGE IS READ ON A CRON, AND BEFORE EVERY NEW RUN.	out of date			Governs Geni browser work, which no session does any more: Geni is not accessed at all (ruled 2026-12-29 in the private repo, where the reason lives). The script still sits in scripts/, so the rule reads as live to anyone who checks only that.
+CLAUDE:357	CLAUDE.md	357	WHAT THE LOOP IS FOR: THE RING.	written down only			The ring being the limiting factor is the shape of the campaign, and the pick still builds rings -- but what it describes is the browser loop, which does not run.
+CLAUDE:359	CLAUDE.md	359	(Superseded 2026-10-08 by the scale-back above: ring-watch.yml no longer dispatches a rebuild.) AND CI CHAINS THE GENERATIONS, NOT THE SESSION.	out of date			Marked superseded in its own text and names ring-watch.yml, deleted 2026-12-13.
 CLAUDE:361	CLAUDE.md	361	NEVER navigate, reload or close a tab that is running a batch.				
 CLAUDE:366	CLAUDE.md	366	FIX BATCHES RUN WITHOUT WAITING FOR EMMA.				
 CLAUDE:368	CLAUDE.md	368	WHEN SOMETHING ABOUT THE BATCH IS UNCLEAR, DON'T STOP TO ASK: IMPLEMENT, REGENERATE, RUN.				
