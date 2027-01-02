@@ -55648,3 +55648,41 @@ somebody four links away through three existing items.
 offered at all. Today's fifty show it: 21 are three steps out, 12 two steps, 7 one step, 10 ring B.
 
 Nothing is sent: Wikidata editing is blocked until 2027-01-06, and today's file is a file.
+
+## 2027-01-02 05:13 BCST — the comparison says no: the old composer cannot be deleted
+
+Her condition for deleting the old code is that the new one's batch is compared with it first. Done, by
+`scripts/compare_batches.py`, written to `reports/batch-comparison.md`. **The answer is no, and it is not
+close.**
+
+The new batch creates a poorer person than the old one. Per created person:
+
+    property            old      new
+    Lmul                100%     100%
+    P31 Q5              100%     100%
+    Den                 100%      96%
+    P2889                21%     100%   <- the new one is better here
+    P2600                 0%       6%   <- and here
+    Len                 100%       0%
+    Lja / Lzh / Lko      98%       0%
+    P1705 native label   78%       0%
+    P282 writing system  78%       0%
+    P569 / P570 dates    21% / 7%   0%
+    P21 sex              21%       0%
+    P3373 sibling        17%       0%
+    P40 child / P26      1% / 1%    0%
+
+**⛔ One of those gaps breaks a rule the audit marked enforced.** § *A CREATED PERSON GETS EVERY RELATIONSHIP
+OUR TREE GIVES THEM, AT CREATION* (2026-10-02): "Father, mother, spouses, children and siblings, both
+directions." The new emitter writes `P22` and `P25` and nothing else. The data is in hand -- the pick's own
+three-step walk reads exactly those sibling, child and spouse links to find its candidates -- and the emission
+throws them away.
+
+**This is exactly what her condition was for.** Deleting the old composer today would have quietly stopped
+writing English labels, CJK labels, birth and death dates, sex and three of the five relationship kinds on
+every person created from then on, and **nothing in the new batch's own tests would have failed**: they check
+the cap, the provenance, the FamilySearch id, that no label is blanked and that every creation is a human.
+They do not check that a creation is as rich as the one it replaces. The comparison is the only thing that
+could have caught it, which is presumably why she made it the condition.
+
+Written into the epic as the work before deletion, rather than deleting anything.
