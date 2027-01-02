@@ -55282,3 +55282,35 @@ What `false` does, which is what she describes: GitHub keeps ONE waiting run per
 the waiting one, and the run in flight finishes. Her own words in the inochi CLAUDE.md for `pipeline.yml`
 say the same thing -- "once a push triggers a run, the run is going to go to completion", and "if two pushes
 occur during a run ... it will, at the end, trigger the most recent run only."
+
+## 2027-01-01 23:19 BCST — mowing the workflows down, which I had not done at all
+
+Emma, 2027-01-01, relayed word for word: "Does it understand it's supposed to fucking nuke the entire
+workflow of genealogy.order.life? ... it has a massive accumulation of workflows that are all supposed to be
+fucking mowed down. And I'm guessing it did nothing of that." She was right: 51 commits since 17:00, 17
+files added, **0 deleted**. I built the new pipeline beside the old one and mowed nothing, though both the
+reform doc ("We really can and should just mow most of the code down and rewrite") and the queue item
+("then its code is deleted") say otherwise.
+
+And then, plainly: "it's supposed to literally only have one workflow, maybe two ... That just does
+everything. Rebuilds the synoptic tree and all this stuff, and is triggered by push, and also occurs ... at
+midnight is better. It doesn't really matter when."
+
+**Taxonomy of the twelve, by when each last ran:**
+
+    LIVE (5)      ci 2027-01-02 · pipeline 2027-01-02 · pages 2027-01-01 · tree 2026-12-30
+                  wikidata-refresh 2026-12-30
+    DEAD (7)      review-decks 2026-09-30 · fetch-url 2026-09-28 · redo-everything 2026-09-26 (cancelled)
+                  emit-research-ancestor-gedcoms 2026-09-22 · union-tree 2026-09-10 (failed)
+                  check-cluster-items 2026-09-05 · fetch-items 2026-09-04
+
+**The seven dead ones are deleted.** Three months idle each, and two were already dead by rule rather than by
+neglect: `review-decks.yml` builds the decks, and ⛔ NO DECKS, EVER was ruled on 2026-10-04 ("I am never
+going to look at the decks ever"); `redo-everything.yml` is the one the reform doc says to "remove or
+repair". Checked before deleting: nothing live calls any of them -- every remaining mention is a comment or
+a script name, not a `workflow_call` or a dispatch.
+
+**Next, and not done yet: the five become one.** `tree.yml`, `pages.yml` and `wikidata-refresh.yml` fold
+into `pipeline.yml` as jobs, leaving one workflow that rebuilds the tree and runs the batch, on push and at
+midnight BC. My reading of "maybe two" is that `ci.yml` stays, because tests run in CI or not at all; I am
+saying that rather than quietly deleting her test suite.
