@@ -54835,3 +54835,39 @@ children on FamilySearch); queued watching the import by total individuals.
 - **15:13 PST, 2026-10-12:** queue item "Watch the import by total individuals" closed on Emma's word: "we're
   finished with all the roots magic stuff ... nothing is running there." Last Helena (G82L-CF5) snapshot:
   37,653 people (13:35); RootsMagic has been closed since 12:59.
+
+## 2027-01-01 17:00 BCST — pipeline reform, first piece: one entry-point list with the FamilySearch gate
+
+Emma ordered the pipeline reform worked first and the old pipeline burned down and rebuilt. The first
+piece is the entry points, because everything else grows from them.
+
+`scripts/build_entry_points.py` writes `reports/entry-points-reform.tsv`: **1,999 entry points** from the
+rosters she kept -- Bure 1,593, Tanba 179, Izumo 111, Samaritan high priests 14, Ethiopian emperors 98 --
+plus Emma, Cometan, Adam and Eve, whom she named one by one. Dropped at her word: the Japanese emperors,
+the 484 medieval nobles of `entry-points-now.tsv`, and the 134 she could not identify. One list in place of
+eight, which is what "the entry points themselves are kind of a mess" was about.
+
+Her rule 11 is the gate: "Entry points require continuous familysearch ids to work. If their item doesn't
+have a familysearch id on it then nothing goes through." Every row carries `has_p2889`.
+
+**The gate has to be a live read, and proving that was the useful part of the day.** Built first against the
+cached roster `out/wikidata/p2889-all.tsv`, then verified against Wikidata:
+
+    rows where the cached roster disagreed with Wikidata   145
+      of those, roster says an id exists and Wikidata does not   3
+      of those, Wikidata has an id the cache missed           142
+    pass the gate, live                                    477
+    pass the gate, by the cache                            338
+
+So the cache understated the gate by a third, and in three cases would have re-asserted a value that is no
+longer there. `refresh-p2600-all.py` says it itself: "A roster is a live read or nothing."
+
+⛔ **Emma's own item and Cometan's do not pass her gate, and she is the one who removed the id.**
+`Q140568870`'s history: `2026-12-29T20:03:36Z`, user 日巫女, `wbremoveclaims-remove: [[Property:P2889]]:
+PFR5-LDS`, a single removal outside any batch. The rule here is explicit -- "A CORRECTION ON WIKIDATA IS
+EVIDENCE, NOT A GAP ... Never re-send a value somebody changed" -- so the id is not re-added, and under her
+own rule her item starts nothing. Written into the list as `has_p2889 = no` so it is visible rather than
+silently absent.
+
+The API answered **HTTP 429** at 0.4s between calls; the pace is 1.5s with one backoff, about 70 seconds for
+the whole list.
