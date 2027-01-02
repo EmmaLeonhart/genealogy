@@ -54905,3 +54905,38 @@ sensitive information leakage. So in CI the ban is unavailable and the fail-clos
 is the safe direction but means no batch can be composed there until the list is supplied another way.
 
 None of the 1,999 entry points is banned by any of these.
+
+## 2027-01-01 17:20 BCST — pipeline reform, third piece: the pick, and the duplicate it nearly created
+
+`scripts/daily_batch_pick.py` picks the day's people from § *What it should do* 2 and 3: her hard cap
+of fifty, ring A ten, ring B ten, the rest of the fifty from the entry points, ordered most recently born
+first, an undated person sorted as thirty years before their eldest child — a year used only to sort and
+never written anywhere. The bans are asked first, as § 1 requires, and an entry point with no P2889 starts
+nothing.
+
+It is not called Garborg Day. Her name for it, § 5: "I would call it daily batch, yes".
+
+**Two defects it found in its own first runs, both of the same kind: people picked who cannot be created.**
+
+1. **Six of the first ten picks already had Wikidata items** — among them Cometan's father `Q142391974`
+   and Emma's grandmother `Q141223907`. The `qid` column of `derived-family.csv` names them, and nothing
+   was reading it before the pick. 124,681 people in the table already have items.
+
+2. ⛔ **And the `qid` column is not enough. The next run picked `FSG31Z4QT`, the FamilySearch-side record
+   of one of Emma's own direct ancestors** (`emma_ancestry @S7@`). It carries no `qid`, so it read as a new
+   person — but it shares authority UUID `d7279ecd-b692-4064-9a0a-343c73a78f06` with Geni
+   `6000000177921459078`, whose authority row already names **`wd:Q141224882`**. Creating it would have
+   made a second item for an ancestor who has had one all along.
+   So the picker now reads the authority tables in the order.life repo and drops any record whose *person*
+   has an item: **14,346 records are in that state — already a person on Wikidata, with no qid of their
+   own.** In ring B alone it raised the already-exists count from 1,663 to 3,662. Without the guard the
+   pipeline would create a duplicate for every one of them. It refuses to pick at all if the authority
+   tables are missing, since their absence makes a duplicate read as new.
+
+That is the duplicate-record defect measured earlier today — 9,436 people held as 31,492 records, 91% of
+them a Geni record beside a FamilySearch one — arriving in the pipeline, which is where it does damage.
+
+Today's pick, for the record: ten people born 1846 to 1964, all ancestors of Emma or Cometan, none of them
+already on Wikidata. Ring A is empty, because the roster of what the disconnected-wikidata-people session
+created is not in this repo, and Cometan's step-parents are not identified here; both are reported by the
+run rather than filled with a guess.
