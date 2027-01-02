@@ -1,14 +1,14 @@
 # Elizabeth ancestors
 
-Reading of 2027-01-01 17:02 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
+Reading of 2027-01-01 17:17 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
 
-- People: 119,837 (474 new, 0 gone since the previous version)
-- Families: 58,090
-- Direct ancestors: 46,774, 22 generations up
+- People: 120,324 (487 new, 0 gone since the previous version)
+- Families: 58,313
+- Direct ancestors: 47,025, 22 generations up
 - Descendants: 0, 0 generations down
-- Everyone else: 73,062
-- With no parent or child in the file: 27,277
-- Without a birth year: 11,712
+- Everyone else: 73,298
+- With no parent or child in the file: 27,352
+- Without a birth year: 11,748
 
 ## Ancestors by generation
 
@@ -35,8 +35,8 @@ Reading of 2027-01-01 17:02 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 18 | 5,643 | 1,380 |
 | 19 | 6,702 | 1,730 |
 | 20 | 7,645 | 2,293 |
-| 21 | 8,026 | 6,661 |
-| 22 | 1,761 | 1,727 |
+| 21 | 8,027 | 6,508 |
+| 22 | 2,011 | 1,970 |
 
 ## Births by century
 
@@ -45,15 +45,15 @@ Reading of 2027-01-01 17:02 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 100s | 4 |
 | 300s | 1 |
 | 800s | 5 |
-| 1000s | 41 |
-| 1100s | 1,810 |
-| 1200s | 19,155 |
-| 1300s | 32,628 |
+| 1000s | 43 |
+| 1100s | 1,893 |
+| 1200s | 19,461 |
+| 1300s | 32,664 |
 | 1400s | 29,548 |
 | 1500s | 18,372 |
 | 1600s | 5,168 |
-| 1700s | 1,105 |
-| 1800s | 270 |
+| 1700s | 1,125 |
+| 1800s | 274 |
 | 1900s | 17 |
 | 2000s | 1 |
 
@@ -61,43 +61,43 @@ Reading of 2027-01-01 17:02 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 
 | last part of the place | people |
 | --- | ---: |
-| England | 43,927 |
-| United Kingdom | 7,047 |
-| Scotland | 6,998 |
-| France | 6,819 |
+| England | 44,236 |
+| United Kingdom | 7,091 |
+| Scotland | 7,003 |
+| France | 6,838 |
 | Germany | 4,971 |
-| Wales | 3,321 |
-| Ireland | 2,681 |
+| Wales | 3,334 |
+| Ireland | 2,690 |
 | Prussia | 1,987 |
 | Netherlands | 1,605 |
 | Deutschland | 1,474 |
-| Europe | 1,299 |
+| Europe | 1,302 |
 | Hungary | 1,274 |
 
 ## Birthplaces of the new people, top 8
 
 | last part of the place | people |
 | --- | ---: |
-| England | 327 |
-| Scotland | 43 |
-| United Kingdom | 39 |
-| Switzerland | 9 |
-| England> | 5 |
-| Wales | 4 |
-| Europe | 3 |
-| Nottingham | 2 |
+| England | 309 |
+| United Kingdom | 44 |
+| France | 19 |
+| Wales | 13 |
+| Ireland | 9 |
+| Spain | 8 |
+| España | 6 |
+| Scotland | 5 |
 
 ## A sample of the new people
 
-- Malise de Logy, born 1268, ancestor 22 generations up
-- Malise de Logy of that Ilk, born 1268, ancestor 22 generations up
-- Henry Maule, born 1265, ancestor 22 generations up
-- Margaret Hay, born 1280, ancestor 22 generations up
-- Lawrence of Abernathy, born unknown, ancestor 22 generations up
-- Eugena Mac Donnchadh, born 1216, ancestor 22 generations up
-- Hunsberger, born unknown, ancestor 22 generations up
-- Hunsberger, born unknown, ancestor 22 generations up
-- Devorguilla de Galloway, born 1195, ancestor 22 generations up
-- Gary Lawrence Cooke, born 1230, ancestor 22 generations up
-- Ewan MacDougall, born 1202, ancestor 22 generations up
-- Stacie Kilpie, born 1244, ancestor 22 generations up
+- Aged De l'Isle, born 1119, ancestor 22 generations up
+- Gilbert Hubert le Blount Baron of Ixworth 4th Lord of Ixworth, born 1119, ancestor 22 generations up
+- Diego López de Velascuri, born 1230, ancestor 22 generations up
+- María Fernández de Rojas, born 1231, ancestor 22 generations up
+- Maria Sanz de Unza, born 1218, ancestor 22 generations up
+- Pedro Lopez de Ayala I, born 1217, ancestor 22 generations up
+- Isabella Basset, born 1176, ancestor 22 generations up
+- Waleran de Beaumont, 4th Earl of Warwick, born 1153, ancestor 22 generations up
+- Robert Mauduit, born 1171, ancestor 22 generations up
+- Alice de Harcourt, born 1175, ancestor 22 generations up
+- Isabel de Ferrers, born 1166, ancestor 22 generations up
+- Roger de Mortimer, born 1158, ancestor 22 generations up
