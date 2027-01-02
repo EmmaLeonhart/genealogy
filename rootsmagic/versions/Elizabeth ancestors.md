@@ -1,14 +1,14 @@
 # Elizabeth ancestors
 
-Reading of 2027-01-02 02:17 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
+Reading of 2027-01-02 02:32 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
 
-- People: 134,729 (71 new, 0 gone since the previous version)
-- Families: 65,167
-- Direct ancestors: 53,827, 23 generations up
+- People: 135,043 (314 new, 0 gone since the previous version)
+- Families: 65,329
+- Direct ancestors: 53,963, 23 generations up
 - Descendants: 0, 0 generations down
-- Everyone else: 80,901
-- With no parent or child in the file: 30,298
-- Without a birth year: 13,563
+- Everyone else: 81,079
+- With no parent or child in the file: 30,366
+- Without a birth year: 13,603
 
 ## Ancestors by generation
 
@@ -35,8 +35,8 @@ Reading of 2027-01-02 02:17 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 18 | 5,643 | 1,380 |
 | 19 | 6,702 | 1,730 |
 | 20 | 7,644 | 2,187 |
-| 21 | 8,215 | 2,863 |
-| 22 | 7,953 | 7,275 |
+| 21 | 8,215 | 2,776 |
+| 22 | 8,089 | 7,400 |
 | 23 | 673 | 662 |
 
 ## Births by century
@@ -48,10 +48,10 @@ Reading of 2027-01-02 02:17 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 700s | 1 |
 | 800s | 7 |
 | 900s | 2 |
-| 1000s | 181 |
-| 1100s | 4,681 |
-| 1200s | 26,709 |
-| 1300s | 34,818 |
+| 1000s | 182 |
+| 1100s | 4,778 |
+| 1200s | 26,872 |
+| 1300s | 34,831 |
 | 1400s | 29,643 |
 | 1500s | 18,478 |
 | 1600s | 5,201 |
@@ -65,42 +65,42 @@ Reading of 2027-01-02 02:17 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | last part of the place | people |
 | --- | ---: |
 | England | 48,065 |
-| France | 9,024 |
+| France | 9,145 |
 | United Kingdom | 7,579 |
 | Scotland | 7,235 |
-| Germany | 5,491 |
+| Germany | 5,493 |
 | Wales | 4,170 |
 | Ireland | 2,798 |
 | Prussia | 2,130 |
-| Netherlands | 1,829 |
-| Europe | 1,723 |
-| Deutschland | 1,646 |
+| Netherlands | 1,830 |
+| Europe | 1,741 |
+| Deutschland | 1,649 |
 | Hungary | 1,315 |
 
 ## Birthplaces of the new people, top 8
 
 | last part of the place | people |
 | --- | ---: |
-| Sweden | 22 |
-| Norway | 14 |
-| Sverige | 4 |
-| Danmark | 2 |
-| Europe | 2 |
-| Östergötland | 1 |
-| Austria | 1 |
-| Czechoslovakia | 1 |
+| France | 121 |
+| Portugal | 20 |
+| Europe | 18 |
+| Norway | 12 |
+| België | 11 |
+| Switzerland | 9 |
+| Belgium | 8 |
+| Spain | 4 |
 
 ## A sample of the new people
 
-- Cecilia Knutsdatter, born 1185, ancestor 22 generations up
-- Birger, stamfar Hjulsta och Ängsö, born 1175, ancestor 22 generations up
-- Nn, born unknown, ancestor 22 generations up
-- Petr von Diwischau, born 1176, ancestor 22 generations up
-- Anna Boskovic, born unknown, ancestor 22 generations up
-- Ulf, born 1180, ancestor 22 generations up
-- Kettil Karlsson, born 1180, ancestor 22 generations up
-- Brynjolf Siggtryggsson, born 1190, ancestor 22 generations up
-- Karlsdotter, born 1190, ancestor 22 generations up
-- Kunigunde von Schönhering, born 1172, ancestor 22 generations up
-- Johan Heer van Boskovic, born 1310, ancestor 22 generations up
-- Vitek Pan Of Klokot, born 1168, ancestor 22 generations up
+- Jon Thorbergsen, born 1153, ancestor 22 generations up
+- Astri Roesdatter Hróadóttir, born 1156, ancestor 22 generations up
+- Olav 'Smorkull' Håvardsen, born 1150, ancestor 22 generations up
+- Sverre Sigurdsson av Norge, born 1149, ancestor 22 generations up
+- Margarethe Bjørnsdatter, born 1162, ancestor 22 generations up
+- Burkard IV von Geroldseck, born 1170, ancestor 22 generations up
+- von Wildgrafin, born 1170, ancestor 22 generations up
+- Aubry de Rosieres, born 1145, ancestor 22 generations up
+- Anna von Pallant, born 1142, ancestor 22 generations up
+- Robert II VON ROLLIGNEN, born 1150, ancestor 22 generations up
+- Gaucher De Joigny, born 1161, ancestor 22 generations up
+- Amicie de Montfort, born 1200, ancestor 22 generations up
