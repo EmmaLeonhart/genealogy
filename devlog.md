@@ -55038,3 +55038,15 @@ the pipeline could see one half of each of those families.
 Still 9 resolve by nothing. They are the entry points with a `P2889` on Wikidata whose FamilySearch record
 is not in the synoptic tree at all, so there is no record of them here to walk from; that is a gap in the
 tree rather than in the keying, and it needs those people's FamilySearch trees downloaded.
+
+## 2027-01-01 19:31 BCST — requirement 12: the Tanba strip is out of the pipeline, and it was already broken
+
+Emma, 2026-12-22 (requirement 12, `research/pipeline-reform.md`): the step "No Tanba line in any day file"
+goes. It was a brake from when "I once had something run that I didn't want to run", and the Tanba clan are
+entry points now, so a step that removes every Tanba line removes the work the entry points are there to
+produce.
+
+**Reported rather than passed over: `scripts/strip_tanba_from_day_batch.py` does not exist.** It was deleted
+at some point while `pipeline.yml` line 646 still called it, so that step has been failing in every run that
+reached it. Nothing else in the repo references the script. The step is gone and a comment in its place says
+why, so the next session does not read the gap as an accident and restore it.

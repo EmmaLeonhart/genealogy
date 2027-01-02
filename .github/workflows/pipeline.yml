@@ -639,11 +639,11 @@ jobs:
           EOF
           fi
 
-      # ⛔ TANBA LAST. The composer drops Tanba lines, then the split and the appends above write
-      # all three day files again, and the site on 2026-09-24 still showed 178 Tanba QIDs from
-      # halves nothing re-checked. Dropped here, after every writer, comments included.
-      - name: No Tanba line in any day file
-        run: python scripts/strip_tanba_from_day_batch.py
+      # ⛔ THE TANBA STRIP IS GONE (Emma, 2026-12-22, requirement 12 of research/pipeline-reform.md in
+      # the inochi-no-michikyo repo): it was a brake from when "I once had something run that I didn't
+      # want to run", and the Tanba are entry points now, so removing their lines removes the work.
+      # `scripts/strip_tanba_from_day_batch.py` had already been deleted while this step still called
+      # it, so the step was failing here as well.
 
       # ⛔ **THE LOCALITY GATE, CHECKED ON THE WRITTEN BATCH, BEFORE ANYTHING PUBLISHES IT.**
       # ⛔ **AND BEFORE THE SITE SNAPSHOT (moved 2026-09-24).** The site was built from the batch
