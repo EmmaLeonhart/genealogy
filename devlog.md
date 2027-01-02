@@ -55314,3 +55314,24 @@ a script name, not a `workflow_call` or a dispatch.
 into `pipeline.yml` as jobs, leaving one workflow that rebuilds the tree and runs the batch, on push and at
 midnight BC. My reading of "maybe two" is that `ci.yml` stays, because tests run in CI or not at all; I am
 saying that rather than quietly deleting her test suite.
+
+## 2027-01-01 23:44 BCST — one cron, at midnight BC, and the Pacific machinery deleted
+
+Emma, 2027-01-01, on the one workflow: "triggered by push, and also occurs ... I think probably at midnight is
+better. It doesn't really matter when."
+
+`pipeline.yml` carried **two** daily crons, `0 10 * * *` and `0 11 * * *`, and ran the pipeline **twice every
+morning**. The pair existed only because "03:00 Pacific" is two different UTC hours either side of a
+daylight-saving switch, and BC never makes that switch. Both are now one cron, **`0 7 * * *` = midnight BC**.
+
+Deleted with them: the `pacific_slot` bash function in the gate job, a one-line reimplementation of the US
+daylight-saving rule whose only job was to work out which of the two crons to ignore, and the gate branch that
+called it. `tests/test_pacific_schedule.py`, which pinned the pair and the gate, is replaced by
+`tests/test_midnight_schedule.py`: one daily cron at 07:00 UTC, no slot gate left, and no clock time called
+Pacific.
+
+Two stale descriptions went with it -- the header's "one every day at 03:00 Pacific" and the gate's "The 03:00
+Pacific run is the day's one run" -- under her standing rule that a schedule described as Pacific anywhere is
+wrong and is corrected when touched. The word survives only in the paragraphs explaining why the pair was wrong,
+which is what those paragraphs are for. `CLAUDE.md`'s note that the duplicate cron was "recorded here rather than
+silently deleted, since ... she has not asked for that" is replaced: she has now asked.

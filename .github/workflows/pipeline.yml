@@ -28,16 +28,18 @@ on:
   # false` lets the running one finish, GitHub keeps ONE waiting run per group, and a newer push replaces the
   # waiting one. A waiting run shown as cancelled is that replacement, not a failure. This replaces the 2026-11-29
   # removal ("every push cancelled the pending run"). The pipeline's own commit is pushed with GITHUB_TOKEN, which
-  # starts no workflow, so a run does not start another. The daily run stays: one every day at 03:00 Pacific.
+  # starts no workflow, so a run does not start another. The daily run stays: one every day at MIDNIGHT BC (07:00 UTC).
   push:
     branches: [main]
   schedule:
-    # 03:00 Pacific. GitHub cron is UTC and ignores daylight saving, so both UTC hours are scheduled --
-    # 10:00 under PDT, 11:00 under PST -- and a scheduled run whose cron is the other daylight-saving slot
-    # stops at once (pacific_slot in the gate). It matches the CRON, not the clock, so a start GitHub delays
-    # past the hour still runs. Pinned by tests/test_pacific_schedule.py on both sides of the switch.
-    - cron: "0 10 * * *"
-    - cron: "0 11 * * *"
+    # Pinned by tests/test_midnight_schedule.py, which replaced tests/test_pacific_schedule.py.
+    # ⛔ MIDNIGHT IN BRITISH COLUMBIA, WHICH IS 07:00 UTC ALL YEAR. Emma, 2027-01-01: the one workflow is
+    # "triggered by push, and also occurs ... I think probably at midnight is better. It doesn't really
+    # matter when." This replaces the PAIR of crons that were here, 10:00 and 11:00 UTC, which existed only
+    # because "03:00 Pacific" is two different UTC hours either side of a daylight-saving switch -- and BC
+    # never makes that switch. Her standing rule: a schedule described as Pacific anywhere is wrong and is
+    # corrected when touched. One zone, one hour, one cron, and no slot to guess.
+    - cron: "0 7 * * *"
   # ⛔ `workflow_call`, so `redo-everything.yml` can chain this. A workflow dispatched
   # with GITHUB_TOKEN creates no run, so chaining cannot go through `gh workflow run`.
   workflow_call:
@@ -101,16 +103,8 @@ jobs:
       # NOTICEBOARD_RESUMES): before that date (UTC) the page is not read.
       - id: check
         run: |
-          # 2026-12-02: the slot no longer comes from `TZ=America/Los_Angeles date +%Z`. From 2026-12-01 every
-          # scheduled run stopped here, all four crons called "the other slot", because the runner no longer
-          # answered PST or PDT. The US rule (second Sunday of March 10:00 UTC to first Sunday of November
-          # 09:00 UTC) is worked out in UTC instead, so the runner's zone files do not matter.
-          pacific_slot() { local n=${NOW:-$(date +%s)} y d s e z; y=$(date -u -d "@$n" +%Y); for d in 08 09 10 11 12 13 14; do [ "$(date -u -d "$y-03-$d" +%w)" = 0 ] && s=$(date -u -d "$y-03-$d 10:00" +%s); done; for d in 01 02 03 04 05 06 07; do [ "$(date -u -d "$y-11-$d" +%w)" = 0 ] && e=$(date -u -d "$y-11-$d 09:00" +%s); done; if [ "$n" -ge "$s" ] && [ "$n" -lt "$e" ]; then z=PDT; else z=PST; fi; echo "Pacific time is $z; cron '$1'"; case "$z:$1" in "PDT:0 10 * * *"|"PST:0 11 * * *") return 0;; esac; return 1; }
-          if [[ "${{ github.event_name }}" == "schedule" ]] && ! pacific_slot "${{ github.event.schedule }}"; then
-            echo "cron '${{ github.event.schedule }}' is the other daylight-saving slot: not 03:00 Pacific today"
-            echo "run=false" >> "$GITHUB_OUTPUT"
-            exit 0
-          fi
+          # The daylight-saving slot check that stood here is gone with the Pacific crons: one cron at
+          # 07:00 UTC is midnight in BC every day of the year, so there is no wrong slot to skip.
           if [[ "$(date -u +%F)" < "2026-10-05" ]]; then
             echo "noticeboard check suspended until 2026-10-05"
             page="suspended"
@@ -124,7 +118,7 @@ jobs:
             echo "run=false" >> "$GITHUB_OUTPUT"
             exit 0
           fi
-          # The 03:00 Pacific run is the day's one run (Emma, 2026-11-29), so it is not gated on the account having
+          # The midnight BC run is the day's one run (Emma, 2026-11-29), so it is not gated on the account having
           # edited Wikidata in six hours; only the noticeboard hold above can stop it.
           if [ "${{ inputs.force }}" = "true" ] || [ "${{ github.event_name }}" = "schedule" ] || [ "${{ github.event_name }}" = "push" ]; then
             echo "forced: event=${{ github.event_name }} force=${{ inputs.force }}"
