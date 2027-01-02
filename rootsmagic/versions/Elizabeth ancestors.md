@@ -1,14 +1,14 @@
 # Elizabeth ancestors
 
-Reading of 2027-01-01 22:02 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
+Reading of 2027-01-01 22:17 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
 
-- People: 130,349 (192 new, 0 gone since the previous version)
-- Families: 63,103
-- Direct ancestors: 51,740, 22 generations up
+- People: 130,622 (273 new, 0 gone since the previous version)
+- Families: 63,239
+- Direct ancestors: 51,850, 22 generations up
 - Descendants: 0, 0 generations down
-- Everyone else: 78,608
-- With no parent or child in the file: 29,441
-- Without a birth year: 13,025
+- Everyone else: 78,771
+- With no parent or child in the file: 29,489
+- Without a birth year: 13,067
 
 ## Ancestors by generation
 
@@ -35,8 +35,8 @@ Reading of 2027-01-01 22:02 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 18 | 5,643 | 1,380 |
 | 19 | 6,702 | 1,730 |
 | 20 | 7,645 | 2,258 |
-| 21 | 8,088 | 3,573 |
-| 22 | 6,665 | 6,470 |
+| 21 | 8,088 | 3,486 |
+| 22 | 6,775 | 6,572 |
 
 ## Births by century
 
@@ -46,11 +46,11 @@ Reading of 2027-01-01 22:02 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 300s | 1 |
 | 800s | 7 |
 | 900s | 2 |
-| 1000s | 66 |
-| 1100s | 3,532 |
-| 1200s | 24,705 |
-| 1300s | 34,294 |
-| 1400s | 29,599 |
+| 1000s | 68 |
+| 1100s | 3,620 |
+| 1200s | 24,818 |
+| 1300s | 34,309 |
+| 1400s | 29,612 |
 | 1500s | 18,476 |
 | 1600s | 5,199 |
 | 1700s | 1,144 |
@@ -62,43 +62,43 @@ Reading of 2027-01-01 22:02 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 
 | last part of the place | people |
 | --- | ---: |
-| England | 47,053 |
-| France | 8,460 |
-| United Kingdom | 7,490 |
+| England | 47,067 |
+| France | 8,493 |
+| United Kingdom | 7,494 |
 | Scotland | 7,216 |
-| Germany | 5,195 |
-| Wales | 4,143 |
+| Germany | 5,235 |
+| Wales | 4,145 |
 | Ireland | 2,748 |
-| Prussia | 2,066 |
-| Netherlands | 1,768 |
-| Europe | 1,583 |
-| Deutschland | 1,562 |
+| Prussia | 2,080 |
+| Netherlands | 1,769 |
+| Europe | 1,593 |
+| Deutschland | 1,571 |
 | Hungary | 1,309 |
 
 ## Birthplaces of the new people, top 8
 
 | last part of the place | people |
 | --- | ---: |
-| France | 68 |
-| Germany | 29 |
-| Europe | 9 |
-| Prussia | 7 |
-| Switz. | 4 |
-| Switzerland | 3 |
-| Deutschland | 3 |
-| Spain | 3 |
+| Germany | 40 |
+| France | 33 |
+| Switzerland | 14 |
+| Prussia | 14 |
+| England | 14 |
+| Europe | 10 |
+| Deutschland | 9 |
+| Holy Roman Empire | 8 |
 
 ## A sample of the new people
 
-- Conrad von Tengen-Eglisau, born 1248, ancestor 22 generations up
-- Elisabeth von Hag, born unknown, ancestor 22 generations up
-- Sigfridus I de Frawnbergch, born unknown, ancestor 22 generations up
-- Heinrich I von Krenkingen, born unknown, ancestor 22 generations up
-- Alwig V. von Sulz, born 1195, ancestor 22 generations up
-- Udehilde von Regensberg, born 1205, ancestor 22 generations up
-- Berchtold von Eschenbach, born 1144, ancestor 22 generations up
-- Adelheid von Montfort, born 1203, ancestor 22 generations up
-- Mangold Graf von Nellenburg, born 1175, ancestor 22 generations up
-- Margarete von Holstein Schauenburg, born 1208, ancestor 22 generations up
-- von Grimmenberg, born unknown, ancestor 22 generations up
-- Friedrich von Grimmenberg, born 1210, ancestor 22 generations up
+- Agnès De Neufchâteau, born 1160, ancestor 22 generations up
+- Betha von Tegernfelden, born 1157, ancestor 22 generations up
+- Walter von Tegernfelden III, born 1148, ancestor 22 generations up
+- Anna von Klingen, born 1130, ancestor 22 generations up
+- Ulrich I. von Klingen, born 1119, ancestor 22 generations up
+- Tochter von Dillingen, born 1158, ancestor 22 generations up
+- Adelheid von Dachau-Valley Gräfin von Görz, born 1135, ancestor 22 generations up
+- Heilwig von Urach, born 1190, ancestor 22 generations up
+- Engelbert II von Görz, born 1115, ancestor 22 generations up
+- Frédéric , Comte de Ferrette, born 1171, ancestor 22 generations up
+- Hermann II von Froburg, born 1129, ancestor 22 generations up
+- Hedwig von Wittelsbach, born 1121, ancestor 22 generations up
