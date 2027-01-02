@@ -1,14 +1,14 @@
 # Elizabeth ancestors
 
-Reading of 2027-01-01 23:02 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
+Reading of 2027-01-01 23:17 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
 
-- People: 131,640 (461 new, 0 gone since the previous version)
-- Families: 63,709
-- Direct ancestors: 52,342, 23 generations up
+- People: 132,234 (594 new, 0 gone since the previous version)
+- Families: 63,996
+- Direct ancestors: 52,623, 23 generations up
 - Descendants: 0, 0 generations down
-- Everyone else: 79,297
-- With no parent or child in the file: 29,689
-- Without a birth year: 13,154
+- Everyone else: 79,610
+- With no parent or child in the file: 29,814
+- Without a birth year: 13,239
 
 ## Ancestors by generation
 
@@ -35,9 +35,9 @@ Reading of 2027-01-01 23:02 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 18 | 5,643 | 1,380 |
 | 19 | 6,702 | 1,730 |
 | 20 | 7,645 | 2,258 |
-| 21 | 8,088 | 3,383 |
-| 22 | 6,937 | 6,520 |
-| 23 | 330 | 323 |
+| 21 | 8,088 | 3,223 |
+| 22 | 7,206 | 6,764 |
+| 23 | 342 | 335 |
 
 ## Births by century
 
@@ -48,11 +48,11 @@ Reading of 2027-01-01 23:02 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 700s | 1 |
 | 800s | 7 |
 | 900s | 2 |
-| 1000s | 71 |
-| 1100s | 3,774 |
-| 1200s | 25,432 |
-| 1300s | 34,466 |
-| 1400s | 29,613 |
+| 1000s | 73 |
+| 1100s | 3,817 |
+| 1200s | 25,774 |
+| 1300s | 34,584 |
+| 1400s | 29,617 |
 | 1500s | 18,477 |
 | 1600s | 5,199 |
 | 1700s | 1,144 |
@@ -64,43 +64,43 @@ Reading of 2027-01-01 23:02 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 
 | last part of the place | people |
 | --- | ---: |
-| England | 47,505 |
-| France | 8,639 |
-| United Kingdom | 7,536 |
+| England | 47,577 |
+| France | 8,781 |
+| United Kingdom | 7,542 |
 | Scotland | 7,223 |
-| Germany | 5,245 |
+| Germany | 5,308 |
 | Wales | 4,164 |
 | Ireland | 2,794 |
-| Prussia | 2,080 |
-| Netherlands | 1,775 |
-| Europe | 1,612 |
-| Deutschland | 1,573 |
-| Hungary | 1,309 |
+| Prussia | 2,093 |
+| Netherlands | 1,806 |
+| Europe | 1,626 |
+| Deutschland | 1,584 |
+| Hungary | 1,311 |
 
 ## Birthplaces of the new people, top 8
 
 | last part of the place | people |
 | --- | ---: |
-| England | 185 |
-| France | 81 |
-| United Kingdom | 20 |
+| France | 142 |
+| England | 72 |
+| Germany | 63 |
+| Netherlands | 31 |
+| Europe | 14 |
+| Nederland | 14 |
+| Prussia | 13 |
 | Danmark | 12 |
-| Ireland | 11 |
-| Wales | 11 |
-| Europe | 11 |
-| Denmark | 6 |
 
 ## A sample of the new people
 
-- Essex Helion unconnected, born unknown, ancestor 23 generations up
-- Constance de Chilton, born unknown, ancestor 23 generations up
-- Wimond de Raleigh, born 1195, ancestor 23 generations up
-- Marjorie of Scotland, born 1220, ancestor 23 generations up
-- Alan Durward, born 1194, ancestor 23 generations up
-- Petronilla Bloet, born 1119, ancestor 23 generations up
-- Dermot Mór na Cill Bagh Mac Carthaigh, King of Desmond And Cork, born 1098, ancestor 23 generations up
-- Anne de Coleville, born 1240, ancestor 23 generations up
-- Thomas Weyland, born 1230, ancestor 23 generations up
-- William de Barry, born 1160, ancestor 23 generations up
-- William de Barry, born 1170, ancestor 23 generations up
-- Alan Beg, born unknown, ancestor 23 generations up
+- William de Hoton, born 1335, ancestor 23 generations up
+- Margaret Ann spouse of Lancaster, born 1315, ancestor 23 generations up
+- William de Warcop, born 1304, ancestor 23 generations up
+- William de Warcop, born 1300, ancestor 23 generations up
+- Christopher Lancaster of Sockbridge, born 1315, ancestor 23 generations up
+- Robert Tymparon, born 1302, ancestor 23 generations up
+- Robert De Tymparon, born 1307, ancestor 23 generations up
+- John Derwentwater II, born 1314, ancestor 23 generations up
+- Walter Wigglesworth, born unknown, ancestor 23 generations up
+- Walter Wigglesworth, born unknown, ancestor 23 generations up
+- Alexander Layton, born 1294, ancestor 23 generations up
+- Nicholas Sheffield, born unknown, ancestor 23 generations up
