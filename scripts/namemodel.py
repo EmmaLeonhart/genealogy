@@ -4118,3 +4118,34 @@ def latin_letters_only(text):
     letters = [c for c in unicodedata.normalize("NFD", text)
                if c.isalpha() and not script_neutral_letter(c)]
     return bool(letters) and all(unicodedata.name(c, "").startswith("LATIN") for c in letters)
+
+
+# ---------------------------------------------------------------------------------------------
+# ⛔ `mul` IS CATEGORICALLY LATIN, AND THE GUARD LIVES HERE. Emma, 2026-09-21: "Mul is categorically
+# only latin and any letter from any script should stop it from going through. Diacritics are okay
+# though."
+#
+# It is here because of this repo's own rule, `docs/rules/names.md` § *A GUARD IN ONE EMITTER IS NOT
+# A GUARD*: "There are two emitters; rules live in `namemodel`." On 2027-01-01 the audit found FOUR
+# separate definitions of this guard and none of them here -- `build-agreeing-latin-labels.py`,
+# `build-mul-labels.py`, `build-garborg-day.py` (as `is_latin_text`, for descriptions) and
+# `daily_batch_emit.py`, the last written that same night by the session doing the audit. They did
+# not agree: the newest tested `"LATIN" in unicodedata.name(ch)`, which passes FULLWIDTH LATIN
+# letters (`ｆｕｌｌｗｉｄｔｈ`) because their character names merely contain the word, so a fullwidth
+# name could have gone into a `mul` label that `build-mul-labels.py` would have refused.
+#
+# This is that refusal, copied from `build-mul-labels.py`, which `CLAUDE.md` names as the authority.
+# The three older copies are left where they are: `build-garborg-day.py`'s belongs to the FROZEN
+# description logic, which is not improved even when it could be. New emitters import this one.
+# ---------------------------------------------------------------------------------------------
+def is_latin(s: str) -> bool:
+    """True when every LETTER in `s` is a Latin-script letter. Diacritics and punctuation pass.
+
+    `unicodedata.normalize("NFD", ...)` splits a precomposed letter into its base and a combining
+    mark; a combining mark is category `Mn` and so is not `isalpha()`, which is what makes `é`,
+    `ø`, `æ` and `ß` pass while `Мономахиня`, `謝`, `이` and `ｆｕｌｌｗｉｄｔｈ` do not.
+    """
+    for ch in unicodedata.normalize("NFD", s):
+        if ch.isalpha() and not unicodedata.name(ch, "").startswith("LATIN"):
+            return False
+    return True

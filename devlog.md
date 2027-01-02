@@ -55439,3 +55439,38 @@ silently, is not in the repo either.
 people who GAIN a statement rather than people who reach the block, which is what line 242 asks for; name items
 carry their three `Den` strings from `DESCRIPTION_FOR`; and the 2026-09-01 start is a UTC date gate rather than
 a switch, so no session is the point of failure.
+
+## 2027-01-02 01:14 BCST — the audit found my own defect: four copies of the `mul` guard
+
+`docs/rules/names.md` § *A GUARD IN ONE EMITTER IS NOT A GUARD* says it plainly: "There are two emitters;
+rules live in `namemodel`." Auditing that rule, I went looking for the guard in `scripts/namemodel.py` and
+found **four separate definitions of it and none of them there**:
+
+    scripts/build-agreeing-latin-labels.py   is_latin
+    scripts/build-mul-labels.py              is_latin      <- CLAUDE.md names this one the authority
+    scripts/build-garborg-day.py             is_latin_text (descriptions; FROZEN logic)
+    scripts/daily_batch_emit.py              is_latin      <- written by me, 2027-01-01
+
+**And they did not agree.** Mine tested `"LATIN" in unicodedata.name(ch)`; the authority NFD-normalises and
+tests `startswith("LATIN")`. The difference is fullwidth Latin, which is exactly the kind of character this
+repo meets in CJK text -- a name's characters are called `FULLWIDTH LATIN SMALL LETTER A`, so the word is in
+there but not at the front:
+
+        'Aslak'        mine=True   authority=True
+        'Ørjan'        mine=True   authority=True
+        'ｆｕｌｌｗｉｄｔｈ'   mine=True   authority=False
+        '謝'            mine=False  authority=False
+
+So the daily batch's emitter would have written a `mul` label that `build-mul-labels.py` refuses. Nothing went
+out -- editing is blocked to 2027-01-06 -- and today's 50-person emission has no such label in it, but the hole
+was there.
+
+Fixed the way the rule says: the authority's implementation is now `namemodel.is_latin`, with a comment saying
+where it came from and why there were four, and `daily_batch_emit.py` imports it instead of defining its own.
+Checked by hand over eight strings: no disagreements, and the emitter's `is_latin` is the same object as
+`namemodel`'s.
+
+The three older copies stay where they are for now and are recorded in `reports/rule-audit.tsv` instead:
+`build-garborg-day.py`'s belongs to the frozen description logic, which is not improved even when it could be
+(ruled 2026-09-28), and touching the other two is pipeline behaviour change that belongs with the rewrite, not
+with an audit tick.

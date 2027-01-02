@@ -64,13 +64,12 @@ def life_description():
     return m.life_description
 
 
-def is_latin(s: str) -> bool:
-    """⛔ `mul` IS CATEGORICALLY LATIN (Emma, 2026-09-21): any letter of any other script stops it;
-    diacritics are fine."""
-    return all(
-        not ch.isalpha() or "LATIN" in unicodedata.name(ch, "")
-        for ch in s
-    )
+# ⛔ The `mul` guard is imported, not written again. `docs/rules/names.md` § *A GUARD IN ONE EMITTER IS
+# NOT A GUARD*: "rules live in `namemodel`". The copy that stood here tested `"LATIN" in
+# unicodedata.name(ch)`, which PASSES fullwidth Latin letters (`ｆｕｌｌｗｉｄｔｈ`) because their names
+# merely contain the word -- so this emitter would have written a `mul` label that
+# `build-mul-labels.py` refuses. Proven by hand on 2027-01-01 before it was replaced.
+from namemodel import is_latin  # noqa: E402
 
 
 def read_rows(path: Path, keys: set[str], want: tuple[str, ...]) -> dict[str, dict[str, str]]:
