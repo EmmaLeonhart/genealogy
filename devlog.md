@@ -55050,3 +55050,27 @@ produce.
 at some point while `pipeline.yml` line 646 still called it, so that step has been failing in every run that
 reached it. Nothing else in the repo references the script. The step is gone and a comment in its place says
 why, so the next session does not read the gap as an accident and restore it.
+
+## 2027-01-01 19:40 BCST — requirements 7 to 10: the ledger is a December window over both accounts
+
+`scripts/recent_edits.py` (new) reads `list=usercontribs` for both accounts back to 2026-12-01 and writes
+`reports/recent-edited-items.tsv` (qid, accounts, last_edit). That is the whole of requirement 7: the old
+ledger asked "what is the universe of this account's edits", which stopped having a cheap answer at 801,541
+and 344,871 edits, and this one asks "what has she touched lately", which still does.
+
+    36,970 distinct items since 2026-12-01, in 275 API calls
+      36,967  日巫女 only
+           2  both accounts
+           1  Immanuelle only
+
+So **Immanuelle has touched 3 items since December**, which matches her own account of it ("about 30 edits
+in December, by accident"). Requirement 8 says new work goes back to that account; this is the reading half
+of it, and nothing is sent anywhere while the editing block stands to 2027-01-06.
+
+**Requirement 10, measured rather than asserted:** 594 of the 1,999 entry points are in that window, and
+**465 of the 477 that pass her FamilySearch gate**. So "it spreads through my edits" already has a real
+join to work along, rather than a rule with nothing behind it.
+
+**HTTP 429 from the Wikidata API, 6 times**, at one second between calls; the backoff (20s, then 40s)
+carried it through and the run finished with exit code 0 in about 27 minutes. A slower pace would trade
+wall time for fewer retries; 275 calls is small enough that it is not worth tuning yet.
