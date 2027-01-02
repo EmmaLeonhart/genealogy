@@ -32,6 +32,7 @@ Stdlib only.
 import csv
 import datetime
 import importlib.util
+import os
 import sys
 import unicodedata
 from pathlib import Path
@@ -47,8 +48,12 @@ FACTS = REPORTS / "derived-facts.csv"
 PLACES = REPORTS / "derived-places.csv"
 FAMILY = REPORTS / "derived-family.csv"
 WANTED = REPORTS / "daily-batch-familysearch-wanted.tsv"
-AUTHORITY_TREE = ROOT.parent / "order.life" / "authority" / "tree-individuals.tsv.gz"
-AUTHORITY_PEOPLE = ROOT.parent / "order.life" / "authority" / "individuals.tsv"
+#: ⛔ WHERE THE AUTHORITY TABLES ARE. They live in the order.life repo, beside this one on Emma's machine.
+#: In Actions that repo is checked out INSIDE the workspace, so `ROOT.parent` is wrong there and the path
+#: is taken from `AUTHORITY_DIR` instead. Both repos are public; the tables are not secret.
+AUTHORITY_DIR = Path(os.environ.get("AUTHORITY_DIR") or (ROOT.parent / "order.life" / "authority"))
+AUTHORITY_TREE = AUTHORITY_DIR / "tree-individuals.tsv.gz"
+AUTHORITY_PEOPLE = AUTHORITY_DIR / "individuals.tsv"
 
 
 def life_description():

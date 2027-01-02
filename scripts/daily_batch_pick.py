@@ -50,6 +50,7 @@ import csv
 import datetime
 import gzip
 import random
+import os
 import sys
 from pathlib import Path
 
@@ -72,8 +73,12 @@ RING_CAP = 10
 #: The authority tables live in the order.life repo, which sits beside this one. Both are public.
 #: `tree-individuals.tsv.gz` maps a record's key to the UUID of the PERSON, so two records of one
 #: person share a UUID; `individuals.tsv` carries that person's Wikidata id.
-AUTHORITY_TREE = ROOT.parent / "order.life" / "authority" / "tree-individuals.tsv.gz"
-AUTHORITY_PEOPLE = ROOT.parent / "order.life" / "authority" / "individuals.tsv"
+#: ⛔ WHERE THE AUTHORITY TABLES ARE. They live in the order.life repo, beside this one on Emma's machine.
+#: In Actions that repo is checked out INSIDE the workspace, so `ROOT.parent` is wrong there and the path
+#: is taken from `AUTHORITY_DIR` instead. Both repos are public; the tables are not secret.
+AUTHORITY_DIR = Path(os.environ.get("AUTHORITY_DIR") or (ROOT.parent / "order.life" / "authority"))
+AUTHORITY_TREE = AUTHORITY_DIR / "tree-individuals.tsv.gz"
+AUTHORITY_PEOPLE = AUTHORITY_DIR / "individuals.tsv"
 
 #: Read live off their Wikidata items on 2027-01-01, not guessed: `P2600` on `Q140568870` and
 #: `Q142094657`. Ring B is "Cometon and his step parents and me".

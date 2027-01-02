@@ -313,6 +313,33 @@ jobs:
           kill $SAMPLER 2>/dev/null || true
           exit $STATUS
 
+      # ⛔ THE REBUILT PIPELINE (Emma, 2026-12-22, research/pipeline-reform.md in the private repo).
+      # The three scripts below are the rewrite of the day batch: her entry points, her bans asked before
+      # the pick, her hard cap of fifty, and the emission. They run BESIDE the old build for now rather
+      # than in place of it, so a bad day here cannot take the published batch with it; nothing they write
+      # is sent anywhere.
+      #
+      # They key on the authority UUIDs, which live in the order.life repo. On her machine that repo sits
+      # beside this one; here it is checked out into the workspace, so the path comes from AUTHORITY_DIR.
+      # Both repos are public and the tables hold no secret.
+      - name: The authority tables (order.life)
+        uses: actions/checkout@v4
+        with:
+          repository: EmmaLeonhart/order.life
+          path: order-life
+          filter: blob:none
+          sparse-checkout: /authority
+          sparse-checkout-cone-mode: false
+
+      - name: Daily batch -- entry points, the pick, the emission
+        env:
+          AUTHORITY_DIR: ${{ github.workspace }}/order-life/authority
+          PYTHONPATH: src
+        run: |
+          python scripts/build_entry_points.py --verify
+          python scripts/daily_batch_pick.py --out reports/daily-batch-pick.tsv
+          python scripts/daily_batch_emit.py
+
       # ⛔ **THE OTHER TWO GENERATORS THE BATCH NEEDS, which nothing ran until 2026-09-05.**
       #
       # Raised when both turned out to be standalone: they were assumed already folded in, and

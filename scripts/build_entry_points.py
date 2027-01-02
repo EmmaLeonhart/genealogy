@@ -47,6 +47,7 @@ from __future__ import annotations
 import argparse
 import csv
 import json
+import os
 import sys
 import time
 import urllib.error
@@ -58,7 +59,11 @@ ROOT = Path(__file__).resolve().parents[1]
 REPORTS = ROOT / "reports"
 OUT = REPORTS / "entry-points-reform.tsv"
 #: The authority table: one UUID per individual, the primary key everything else hangs off.
-AUTHORITY = ROOT.parent / "order.life" / "authority" / "individuals.tsv"
+#: ⛔ WHERE THE AUTHORITY TABLES ARE. They live in the order.life repo, beside this one on Emma's machine.
+#: In Actions that repo is checked out INSIDE the workspace, so `ROOT.parent` is wrong there and the path
+#: is taken from `AUTHORITY_DIR` instead. Both repos are public; the tables are not secret.
+AUTHORITY_DIR = Path(os.environ.get("AUTHORITY_DIR") or (ROOT.parent / "order.life" / "authority"))
+AUTHORITY = AUTHORITY_DIR / "individuals.tsv"
 P2889_ALL = ROOT / "out" / "wikidata" / "p2889-all.tsv"
 
 #: The four people she named one by one. Adam is Eve's `P26` on Wikidata, read from the item rather

@@ -55148,3 +55148,22 @@ groups cannot be emitted.
 
 Pushed for the pipeline to rebuild the report rather than rebuilt here: `CLAUDE.md` says not to do CI's work
 by hand, and a defect is the named exception -- fix the generator, push, let the pipeline run it.
+
+## 2027-01-01 21:13 BCST — the rebuilt pipeline is wired into CI (committed, push held)
+
+"Code that is WRITTEN but never CALLED is not done": the entry points, the pick and the emission ran only
+by hand. `pipeline.yml` now runs all three, as the step "Daily batch -- entry points, the pick, the
+emission", **beside the old `build-garborg-day.py --compose` rather than in place of it**, so a bad day in
+the new code cannot take the published batch with it. Nothing it writes is sent anywhere.
+
+**What it needed first:** the three scripts read the authority tables at `../order.life/authority`, which is
+right on her machine and wrong in Actions, where that repo is checked out inside the workspace. They now
+take the directory from `AUTHORITY_DIR`, defaulting to the path beside this repo, and the workflow checks
+out `EmmaLeonhart/order.life` sparsely (`/authority`) and points the variable at it. Both repos are public
+and the tables hold nothing secret. Checked: the default resolves to her local path, and the override
+resolves to whatever is given.
+
+The workflow parses (`yaml.safe_load`, 43 steps in the `pipeline` job, both new steps present).
+
+**The push is held, deliberately.** CI is in progress on `c3f15ad5b`, the fix for the red test, and a push
+cancels a run. `CLAUDE.md`: "If the pipeline has to complete, stop pushing and say so." This is said.
