@@ -55074,3 +55074,17 @@ join to work along, rather than a rule with nothing behind it.
 **HTTP 429 from the Wikidata API, 6 times**, at one second between calls; the backoff (20s, then 40s)
 carried it through and the run finished with exit code 0 in about 27 minutes. A slower pace would trade
 wall time for fewer retries; 275 calls is small enough that it is not worth tuning yet.
+
+## 2027-01-01 19:44 BCST — requirement 10 wired: the pick spreads through her December edits
+
+The ledger built an hour ago is now a source of seeds beside the entry points, which is what requirement 10
+asks for: "I want it to spread through my edits", so that the pipeline does not "turn into a thing that
+just kind of stops doing anything, even when it has a very large amount of Comaton related people in it".
+
+    seeds from the entry points            1,367
+    seeds from her December edits          9,772      (9,838 of the 36,970 items have a tree record)
+    relatives available to the fill       27,403      was 5,173, and 2,298 before the UUID keying
+
+The cap is what now decides the day's work rather than the reach: 50 of 27,403. That is the right way round
+-- her hard cap of fifty is a choice, where a pick of ten because nothing else could be found was the
+pipeline running out of surface area, which is the failure she described.

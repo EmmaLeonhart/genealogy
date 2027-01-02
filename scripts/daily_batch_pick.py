@@ -61,6 +61,10 @@ REPORTS = ROOT / "reports"
 FAMILY = REPORTS / "derived-family.csv"
 FACTS = REPORTS / "derived-facts.csv"
 ENTRY_POINTS = REPORTS / "entry-points-reform.tsv"
+#: Requirement 10, "I want it to spread through my edits": the items both her accounts have touched since
+#: December 2026, written by `scripts/recent_edits.py`. Without it the pick can only grow from the entry
+#: points, which is how it "could turn into a thing that just kind of stops doing anything".
+LEDGER = REPORTS / "recent-edited-items.tsv"
 
 DAILY_CAP = 50
 RING_CAP = 10
@@ -310,6 +314,16 @@ def main() -> None:
     # a descendant or an ancestor or something like that, or a spouse or whatever" -- so every kind
     # of link counts the same and the old child-then-spouse-then-parent ladder is gone.
     room = DAILY_CAP - len(picked)
+    # Requirement 10: her December edits are seeds beside the entry points. 9,838 of the 36,970 items she
+    # touched have a record in the synoptic tree, and those records have 66,508 relatives in it -- an order
+    # of magnitude more surface area than the entry points give on their own.
+    edited_seeds: list[str] = []
+    if LEDGER.exists():
+        with LEDGER.open(encoding="utf-8") as fh:
+            for r in csv.DictReader(fh, delimiter="\t"):
+                k = by_qid.get((r.get("qid") or "").strip())
+                if k:
+                    edited_seeds.append(k)
     seeds, unmapped, by_fs = [], 0, 0
     by_uuid_key = 0
     for q in gated:
@@ -333,7 +347,10 @@ def main() -> None:
             unmapped += 1
     pool: list[str] = []
     seen_pool: set[str] = set()
-    for s in seeds:
+    from_edits = 0
+    for s in seeds + edited_seeds:
+        if s in set(edited_seeds) and s not in seeds:
+            from_edits += 1
         for kin in relatives.get(s, ()):  # one step out from the entry point, any kind of link
             if kin and kin not in seen_pool and kin not in taken and kin not in have_item:
                 seen_pool.add(kin)
@@ -347,6 +364,8 @@ def main() -> None:
     for person in fill:
         taken.add(person)
         picked.append((person, "fill (one step from an entry point)"))
+    print(f"  seeds for the fill: {len(seeds):,} from the entry points, {len(edited_seeds):,} from her "
+          f"December edits")
     print(f"  fill: {len(fill)} of {len(allowed):,} relatives one step out "
           f"({len(blocked)} banned; {by_uuid_key} entry points reached by their authority UUID, "
           f"{by_fs} by a FamilySearch key the UUID does not yet cover, {unmapped} by none)")
