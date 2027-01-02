@@ -55186,3 +55186,25 @@ reads the committed copy and the suite stays red until it changes, and a red sui
 
 Pushed with it: the held wiring commit from 21:13 (the rebuilt daily batch running in `pipeline.yml`). The
 CI run it was waiting for has finished, so holding it no longer protects anything.
+
+## 2027-01-01 22:12 BCST — tests for the rebuilt daily batch (committed, push held again)
+
+The new pick and emission had no tests at all, so every rule of hers they implement was held by the code
+alone. `tests/test_daily_batch.py` (new, 90 lines) reads the pick and the emitted file and checks:
+
+  * the pick never exceeds her hard cap of fifty, and nobody is picked twice;
+  * every pick records which seed reached it -- without that, nothing about the day can be checked, and it
+    also stops the fill claiming an entry point for someone found through her own edits;
+  * **every creation carries a `P2889`** (Emma, 2026-12-06, "Everything needs a FamilySearch ID"), checked
+    on the emitted file rather than in the generator, because the generator is not what runs on the day;
+  * **no line ever blanks a label** -- `Lmul ""` is not a correction in any generator at any scale
+    (Emma, 2026-12-20);
+  * every creation states `P31 Q5`.
+
+Checked against today's real files by hand, not with pytest (tests run in CI or not at all): 50 creations,
+0 without `P2889`, 0 without `P31 Q5`, 0 blanking lines, 50 unique picks, every one with an origin.
+
+Also checked: the emitted batch parses with this repo's own `qs_v1.parse` -- 285 commands, 50 edit objects.
+
+**Push held again.** CI is in progress on `7fdbcccfc` and a push cancels it. That run carries the rebuilt
+report, which is what should finally turn the suite green, so cancelling it would throw away the answer.
