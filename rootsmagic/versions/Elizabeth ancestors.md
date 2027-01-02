@@ -1,14 +1,14 @@
 # Elizabeth ancestors
 
-Reading of 2027-01-02 04:32 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
+Reading of 2027-01-02 04:47 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
 
-- People: 137,523 (503 new, 0 gone since the previous version)
-- Families: 66,534
-- Direct ancestors: 55,239, 23 generations up
+- People: 138,060 (537 new, 0 gone since the previous version)
+- Families: 66,780
+- Direct ancestors: 55,529, 23 generations up
 - Descendants: 0, 0 generations down
-- Everyone else: 82,283
-- With no parent or child in the file: 30,820
-- Without a birth year: 13,815
+- Everyone else: 82,530
+- With no parent or child in the file: 30,896
+- Without a birth year: 13,871
 
 ## Ancestors by generation
 
@@ -36,8 +36,8 @@ Reading of 2027-01-02 04:32 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 19 | 6,702 | 1,730 |
 | 20 | 7,644 | 2,187 |
 | 21 | 8,215 | 2,601 |
-| 22 | 8,351 | 7,009 |
-| 23 | 1,687 | 1,656 |
+| 22 | 8,352 | 6,834 |
+| 23 | 1,976 | 1,942 |
 
 ## Births by century
 
@@ -48,15 +48,15 @@ Reading of 2027-01-02 04:32 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 700s | 1 |
 | 800s | 7 |
 | 900s | 2 |
-| 1000s | 205 |
-| 1100s | 5,459 |
-| 1200s | 28,150 |
-| 1300s | 35,090 |
-| 1400s | 29,658 |
+| 1000s | 211 |
+| 1100s | 5,653 |
+| 1200s | 28,394 |
+| 1300s | 35,101 |
+| 1400s | 29,659 |
 | 1500s | 18,489 |
-| 1600s | 5,201 |
-| 1700s | 1,144 |
-| 1800s | 279 |
+| 1600s | 5,209 |
+| 1700s | 1,160 |
+| 1800s | 280 |
 | 1900s | 17 |
 | 2000s | 1 |
 
@@ -64,16 +64,16 @@ Reading of 2027-01-02 04:32 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 
 | last part of the place | people |
 | --- | ---: |
-| England | 49,029 |
-| France | 9,280 |
-| United Kingdom | 7,718 |
-| Scotland | 7,604 |
+| England | 49,397 |
+| France | 9,295 |
+| United Kingdom | 7,755 |
+| Scotland | 7,609 |
 | Germany | 5,523 |
-| Wales | 4,193 |
-| Ireland | 2,822 |
+| Wales | 4,208 |
+| Ireland | 2,831 |
 | Prussia | 2,131 |
 | Netherlands | 1,832 |
-| Europe | 1,778 |
+| Europe | 1,781 |
 | Deutschland | 1,663 |
 | Hungary | 1,318 |
 
@@ -81,26 +81,26 @@ Reading of 2027-01-02 04:32 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 
 | last part of the place | people |
 | --- | ---: |
-| England | 328 |
-| Scotland | 58 |
-| United Kingdom | 36 |
-| Switzerland | 10 |
-| Wales | 7 |
-| France | 6 |
-| England. | 5 |
-| Europe | 3 |
+| England | 368 |
+| United Kingdom | 37 |
+| Wales | 15 |
+| France | 15 |
+| Ireland | 9 |
+| España | 5 |
+| Scotland | 5 |
+| Spain | 4 |
 
 ## A sample of the new people
 
-- Roger le Walkere, born 1250, ancestor 23 generations up
-- Agnes de Kynton, born 1261, ancestor 23 generations up
-- Richard de Kynton, born 1260, ancestor 23 generations up
-- John Travers, born 1280, ancestor 23 generations up
-- Unknown, born 1285, ancestor 23 generations up
-- Mrs Alice Barton, born 1255, ancestor 23 generations up
-- John Barton, born 1275, ancestor 23 generations up
-- Henry Keighley, born 1260, ancestor 23 generations up
-- Ellen Boteler, born 1260, ancestor 23 generations up
-- Robert Spigornel, born 1253, ancestor 23 generations up
-- Robert Spigornel, born 1253, ancestor 23 generations up
-- Anne Gashlyn, born 1247, ancestor 23 generations up
+- Sewallis de Eatington, born 1128, ancestor 23 generations up
+- Martha de Ridel, born 1132, ancestor 23 generations up
+- Idonea de Saye, born 1150, ancestor 23 generations up
+- Roger de Tenbury, born 1177, ancestor 23 generations up
+- John de Clinton, born 1149, ancestor 23 generations up
+- Margaret de Swynnerton, born 1153, ancestor 23 generations up
+- John De Botterell, born 1153, ancestor 23 generations up
+- Amice of Gloucester, born 1160, ancestor 23 generations up
+- Richard de Clare, 3rd Earl of Hertford, born 1153, ancestor 23 generations up
+- Nicholas de Morton, born 1195, ancestor 23 generations up
+- Agnes of Derbyshire, born 1212, ancestor 23 generations up
+- Elizabeth de Bakepuiz, born 1212, ancestor 23 generations up
