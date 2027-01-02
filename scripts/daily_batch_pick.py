@@ -347,14 +347,17 @@ def main() -> None:
             unmapped += 1
     pool: list[str] = []
     seen_pool: set[str] = set()
-    from_edits = 0
+    # Where each candidate came from is recorded, so the written pick does not claim an entry point for
+    # someone who was reached through one of her edits.
+    origin: dict[str, str] = {}
+    entry_seeds = set(seeds)
     for s in seeds + edited_seeds:
-        if s in set(edited_seeds) and s not in seeds:
-            from_edits += 1
-        for kin in relatives.get(s, ()):  # one step out from the entry point, any kind of link
+        tag = "an entry point" if s in entry_seeds else "her December edits"
+        for kin in relatives.get(s, ()):  # one step out from the seed, any kind of link
             if kin and kin not in seen_pool and kin not in taken and kin not in have_item:
                 seen_pool.add(kin)
                 pool.append(kin)
+                origin[kin] = tag
     allowed, blocked = bans.split(pool)
     # Random, as the old pick was, but seeded on the date so a run is reproducible on the day and a
     # second run the same day does not pick a different fifty.
@@ -363,7 +366,7 @@ def main() -> None:
     fill = allowed[:room]
     for person in fill:
         taken.add(person)
-        picked.append((person, "fill (one step from an entry point)"))
+        picked.append((person, f"fill (one step from {origin.get(person, 'a seed')})"))
     print(f"  seeds for the fill: {len(seeds):,} from the entry points, {len(edited_seeds):,} from her "
           f"December edits")
     print(f"  fill: {len(fill)} of {len(allowed):,} relatives one step out "

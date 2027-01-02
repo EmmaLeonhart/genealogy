@@ -55088,3 +55088,9 @@ just kind of stops doing anything, even when it has a very large amount of Comat
 The cap is what now decides the day's work rather than the reach: 50 of 27,403. That is the right way round
 -- her hard cap of fifty is a choice, where a pick of ten because nothing else could be found was the
 pipeline running out of surface area, which is the failure she described.
+
+**Corrected in the same tick:** the fill was labelling every pick "one step from an entry point" even when
+the seed was one of her edits, which would have made the written pick misreport where its people came from.
+Each candidate now carries its origin. Today's fifty: 10 ring B, **34 one step from her December edits, 6
+one step from an entry point**, 6 of them undated (sorted as thirty years before their eldest child, as her
+ordering rule says, never written anywhere).
