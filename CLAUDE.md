@@ -290,7 +290,7 @@ worklist, so new holders arrive on their own.
 
 **⛔ SO DO NOT DO CI/CD's WORK BY HAND.** Composing a batch, regenerating an inventory or
 rebuilding the site in a session is duplicated effort at best and a merge conflict at worst —
-`pipeline.yml` runs daily at 03:00 Pacific and does all three. The exception is a defect: fix the generator,
+`pipeline.yml` runs daily at midnight BC and does all three. The exception is a defect: fix the generator,
 push, and let the pipeline run it.
 
 **⛔ AND THE EDITS ARE LIVE.** `EDITS_HELD` was lifted the same evening. The schedule sends
@@ -1107,11 +1107,13 @@ noticed by Emma rather than by me: *"hold the fuck on, have you been requesting 
   is what the concurrency group already does (`cancel-in-progress: false`, one waiting run, newest replaces it). So
   the push-cancellation notes below are history for the PENDING-run case and not for this one. The 2026-11-29
   once-a-day-only rule and the 2026-12-04 dropping of the push trigger are both superseded. **The schedule is read in
-  BCDT, never Pacific** (Emma's standing rule; BC stays on UTC-7 all year). As it stands `pipeline.yml` carries TWO
-  crons, `0 10 * * *` and `0 11 * * *`, which is **03:00 and 04:00 BCDT** - the pair exists only because 10:00 and
-  11:00 UTC are what "3 a.m. Pacific" means on either side of a DST change, and BC never makes that change, so one
-  of the two is an artifact and the repo runs the pipeline twice each morning. Recorded here rather than silently
-  deleted, since removing a cron changes behaviour and she has not asked for that.
+  BCDT, never Pacific** (Emma's standing rule; BC stays on UTC-7 all year). **⛔ ONE CRON, AT MIDNIGHT BC (`0 7 * * *`). Emma, 2027-01-01:** the one
+  workflow is "triggered by push, and also occurs ... I think probably at midnight is better. It doesn't really
+  matter when." The TWO crons that stood here, `0 10 * * *` and `0 11 * * *` (03:00 and 04:00 BCDT), ran the
+  pipeline TWICE every morning; the pair existed only because 10:00 and 11:00 UTC are what "3 a.m. Pacific" means
+  on either side of a DST change, and BC never makes that change. Both are gone, and so is the `pacific_slot` gate
+  in the gate job, a reimplementation of the US daylight-saving rule whose only job was to drop whichever cron was
+  the wrong slot. Pinned by `tests/test_midnight_schedule.py`, which replaced `tests/test_pacific_schedule.py`.
 - **⛔ AND THE 45-MINUTE PATH TICK PUSHES, SO THE PIPELINE CAN NEVER REACH THE FRONT.** Measured
   2026-09-17: **0 green pipeline runs in 20 — 16 cancelled, 2 failed, 2 running.** Every stamp
   commit is a push, a push cancels the PENDING run, and the campaign ticks every 45 minutes. So

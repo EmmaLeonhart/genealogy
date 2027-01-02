@@ -55335,3 +55335,12 @@ Pacific run is the day's one run" -- under her standing rule that a schedule des
 wrong and is corrected when touched. The word survives only in the paragraphs explaining why the pair was wrong,
 which is what those paragraphs are for. `CLAUDE.md`'s note that the duplicate cron was "recorded here rather than
 silently deleted, since ... she has not asked for that" is replaced: she has now asked.
+
+## 2027-01-01 23:45 BCST — correction to the entry above
+
+The entry above said `CLAUDE.md`'s note about the duplicate cron had been replaced. It had not: that edit hit a
+bad anchor (the continuation lines are indented two spaces, my replacement text was not) and raised an
+`AssertionError`, while the commit went ahead with the workflow, the test and the devlog. The devlog claimed a
+change that was not in the commit. `CLAUDE.md` is updated now, in its own commit: § *CI and the pipeline* carries
+the one-cron rule and her 2027-01-01 words, and § *SO DO NOT DO CI/CD's WORK BY HAND* no longer says the pipeline
+runs "daily at 03:00 Pacific".
