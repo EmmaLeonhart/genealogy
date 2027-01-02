@@ -47,7 +47,9 @@ from __future__ import annotations
 
 import argparse
 import csv
+import datetime
 import gzip
+import random
 import sys
 from pathlib import Path
 
@@ -77,8 +79,8 @@ COMETAN_GENI = "6000000124984115974"
 csv.field_size_limit(10 ** 8)
 
 
-def load_parents() -> tuple[dict[str, tuple[str, str]], set[str]]:
-    """`{geni_id: (father, mother)}` and everyone who already has a Wikidata item.
+def load_parents() -> tuple[dict[str, tuple[str, str]], set[str], dict[str, str], dict[str, list[str]]]:
+    """The parent links, everyone who already has an item, `qid -> geni_id`, and every kind of relative.
 
     The derived CSVs are the indexed form of the tree and the only thing that may be swept:
     `genealogy/CLAUDE.md`, *"Use the derived CSVs ... or a single named file"*, never the corpus.
@@ -91,16 +93,30 @@ def load_parents() -> tuple[dict[str, tuple[str, str]], set[str]]:
     """
     out: dict[str, tuple[str, str]] = {}
     have_item: set[str] = set()
+    by_qid: dict[str, str] = {}
+    relatives: dict[str, list[str]] = {}
     with FAMILY.open(encoding="utf-8", newline="") as fh:
         for row in csv.DictReader(fh):
             gid = (row.get("geni_id") or "").strip()
-            if (row.get("qid") or "").strip():
+            qid = (row.get("qid") or "").strip()
+            if qid:
                 have_item.add(gid)
+                by_qid.setdefault(qid if qid.startswith("wd:") else "wd:" + qid, gid)
             f = (row.get("father") or "").strip()
             m = (row.get("mother") or "").strip()
             if f or m:
                 out[gid] = (f, m)
-    return out, have_item
+            # § 4: "Everyone else is simply a relative; no managing which kind" -- so the fill reads
+            # every kind of link and does not sort them into children, spouses and parents the way
+            # the old pick did. The multi-value columns separate with " | ", spaces included.
+            kin: list[str] = [x for x in (f, m) if x]
+            for col in ("spouses", "children"):
+                cell = (row.get(col) or "").strip()
+                if cell:
+                    kin += [v.strip() for v in cell.split(" | ") if v.strip()]
+            if kin:
+                relatives[gid] = kin
+    return out, have_item, by_qid, relatives
 
 
 def already_a_person_on_wikidata() -> tuple[set[str], bool]:
@@ -223,7 +239,7 @@ def main() -> None:
     print(f"bans: {len(bans.dated)} dated, {len(bans.cjk)} CJK clan, {len(bans.kluge)} universe block")
 
     print("reading the indexed family table ...")
-    parents, have_item = load_parents()
+    parents, have_item, by_qid, relatives = load_parents()
     by_uuid, authority_found = already_a_person_on_wikidata()
     if not authority_found:
         sys.exit(f"missing {AUTHORITY_TREE} or {AUTHORITY_PEOPLE}: refusing to pick, because without "
@@ -269,8 +285,34 @@ def main() -> None:
     print(f"  entry points passing her FamilySearch gate: {len(gated)} "
           f"({ungated} start nothing for want of an id, {ep_banned} banned)")
 
+    # ---- the fill (§ 3: the rest of the fifty; § 4: they are simply relatives) ----------------
+    # Her words, § 3: the two rings "would end up being essentially capped down to like 30 actual
+    # random ones" from the entry points. § 4: "we don't have to micromanage like whether making it
+    # a descendant or an ancestor or something like that, or a spouse or whatever" -- so every kind
+    # of link counts the same and the old child-then-spouse-then-parent ladder is gone.
     room = DAILY_CAP - len(picked)
-    print(f"\n  picked {len(picked)} from the rings; {room} places left of the {DAILY_CAP} cap")
+    seeds = [by_qid[q] for q in gated if q in by_qid]
+    unmapped = len(gated) - len(seeds)
+    pool: list[str] = []
+    seen_pool: set[str] = set()
+    for s in seeds:
+        for kin in relatives.get(s, ()):  # one step out from the entry point, any kind of link
+            if kin and kin not in seen_pool and kin not in taken and kin not in have_item:
+                seen_pool.add(kin)
+                pool.append(kin)
+    allowed, blocked = bans.split(pool)
+    # Random, as the old pick was, but seeded on the date so a run is reproducible on the day and a
+    # second run the same day does not pick a different fifty.
+    rng = random.Random(datetime.date.today().isoformat())
+    rng.shuffle(allowed)
+    fill = allowed[:room]
+    for person in fill:
+        taken.add(person)
+        picked.append((person, "fill (one step from an entry point)"))
+    print(f"  fill: {len(fill)} of {len(allowed):,} relatives one step out "
+          f"({len(blocked)} banned, {unmapped} entry points have no Geni id in the table)")
+
+    print(f"\n  picked {len(picked)} of the {DAILY_CAP} cap")
     if args.out:
         out = Path(args.out)
         with out.open("w", newline="", encoding="utf-8") as fh:

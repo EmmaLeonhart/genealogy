@@ -54940,3 +54940,29 @@ Today's pick, for the record: ten people born 1846 to 1964, all ancestors of Emm
 already on Wikidata. Ring A is empty, because the roster of what the disconnected-wikidata-people session
 created is not in this repo, and Cometan's step-parents are not identified here; both are reported by the
 run rather than filled with a guess.
+
+## 2027-01-01 17:42 BCST — pipeline reform: the pick reaches fifty
+
+The fill is built, so `daily_batch_pick.py` now produces a whole day's pick for the first time:
+
+    ring A (the session's creations)                      0    no roster in this repo
+    ring B (Cometan, his step-parents, Emma)             10    of 21,015 above the seeds
+    fill, one step out from the gated entry points       40    of 2,276 available
+                                                         --
+                                                         50    her cap, exactly
+
+§ 4 is what makes the fill short: "we don't have to micromanage like whether making it a descendant or an
+ancestor or something like that, or a spouse or whatever." So every kind of link counts the same and the
+old ladder — one missing child each, then a spouse if no child, then one parent each, then second parents —
+is gone. The fill is everyone one step out from an entry point who has no item, banned people dropped,
+shuffled.
+
+The shuffle is seeded on the date. The old pick was random with no seed, so two runs on one day picked two
+different sets and neither could be checked against the other; seeding on the date makes a day's pick
+reproducible while keeping it random across days.
+
+17 of the 477 gated entry points have no Geni id in `derived-family.csv`, so they contribute no relatives:
+they pass her FamilySearch gate but the tree cannot be walked from them. Reported by the run.
+
+The fill spans 1555 to 1929 with one undated person, which is the ordering rule doing its work — an undated
+person sorts last rather than being dropped.
