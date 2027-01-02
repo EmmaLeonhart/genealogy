@@ -54871,3 +54871,37 @@ silently absent.
 
 The API answered **HTTP 429** at 0.4s between calls; the pace is 1.5s with one backoff, about 70 seconds for
 the whole list.
+
+## 2027-01-01 17:13 BCST — pipeline reform, second piece: the bans are asked BEFORE the pick
+
+Emma, 2026-12-22, § *What it should do* 1: "the first thing is dropping all the banned stuff ... It was
+supposed to drop anything banned. As like between 3 and 4, and that got written down and never implemented."
+
+What was wrong: every ban ran at the END, on finished QuickStatements lines. `still_to_do()` drops what
+Wikidata already holds, `no_names()` drops name items, `familysearch_required()` drops a CREATE with no
+P2889, and the day builder drops any line naming an excluded id. So the day's picks were made from people
+who could not be added, which is why **70 were picked and 20 published on 2026-12-21**.
+
+`scripts/batch_bans.py` is the same question asked of a person, early. Read once, asked per person:
+
+    do-not-edit list (dated, lapses by itself)    52 items blocked today
+    CJK clan block                               177
+    KLUGE_UNIVERSE_BLOCK                           3
+    KLUGE_ENTITY_RESOLUTION_ASIA                   0   retired today at her word
+
+⛔ **The Asia brake is retired, and it was blocking an entry point she had just approved.** § 12: that step
+"was a brake from when I once had something run that I didn't want to run ... And that thing in the Tomba
+stuff needs to be done away with." It held five items, among them `Q10940685` Ame no Hohi — and
+`build-garborg-day.py`'s own comment calls him "the ancestor the Izumo line descends from, so he is the
+doorway the Kitajima people would be reached through." So all 111 Izumo entry points could not spread at
+all, because their founding ancestor was on a block list. The tuple is kept in the file, named and empty,
+so nobody restores it by accident.
+
+⛔ **The dated list lives in a private repo and this one is public, so CI cannot read it.** `batch_bans.py`
+takes the path from `WIKIDATA_DO_NOT_EDIT`, then a local copy, then the private path beside this repo, and
+**fails closed**: with no copy it says so and a batch must not be built. Keeping a copy of the list in this
+repo would let CI enforce the ban, and that is not done: Claude Code's permission check refused it as
+sensitive information leakage. So in CI the ban is unavailable and the fail-closed path is what runs, which
+is the safe direction but means no batch can be composed there until the list is supplied another way.
+
+None of the 1,999 entry points is banned by any of these.
