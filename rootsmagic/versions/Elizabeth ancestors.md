@@ -1,14 +1,14 @@
 # Elizabeth ancestors
 
-Reading of 2027-01-01 21:32 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
+Reading of 2027-01-01 21:47 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
 
-- People: 129,962 (1,060 new, 0 gone since the previous version)
-- Families: 62,906
-- Direct ancestors: 51,574, 22 generations up
+- People: 130,157 (195 new, 0 gone since the previous version)
+- Families: 63,009
+- Direct ancestors: 51,655, 22 generations up
 - Descendants: 0, 0 generations down
-- Everyone else: 78,387
-- With no parent or child in the file: 29,350
-- Without a birth year: 12,975
+- Everyone else: 78,501
+- With no parent or child in the file: 29,387
+- Without a birth year: 12,999
 
 ## Ancestors by generation
 
@@ -34,9 +34,9 @@ Reading of 2027-01-01 21:32 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 17 | 4,636 | 1,037 |
 | 18 | 5,643 | 1,380 |
 | 19 | 6,702 | 1,730 |
-| 20 | 7,645 | 2,260 |
-| 21 | 8,084 | 3,681 |
-| 22 | 6,503 | 6,313 |
+| 20 | 7,645 | 2,258 |
+| 21 | 8,088 | 3,638 |
+| 22 | 6,580 | 6,388 |
 
 ## Births by century
 
@@ -47,9 +47,9 @@ Reading of 2027-01-01 21:32 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 800s | 7 |
 | 900s | 2 |
 | 1000s | 66 |
-| 1100s | 3,479 |
-| 1200s | 24,479 |
-| 1300s | 34,236 |
+| 1100s | 3,495 |
+| 1200s | 24,590 |
+| 1300s | 34,280 |
 | 1400s | 29,599 |
 | 1500s | 18,476 |
 | 1600s | 5,199 |
@@ -63,42 +63,42 @@ Reading of 2027-01-01 21:32 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | last part of the place | people |
 | --- | ---: |
 | England | 47,052 |
-| France | 8,350 |
+| France | 8,392 |
 | United Kingdom | 7,490 |
 | Scotland | 7,216 |
-| Germany | 5,161 |
+| Germany | 5,166 |
 | Wales | 4,143 |
 | Ireland | 2,748 |
 | Prussia | 2,059 |
-| Netherlands | 1,745 |
-| Europe | 1,566 |
-| Deutschland | 1,553 |
+| Netherlands | 1,768 |
+| Europe | 1,574 |
+| Deutschland | 1,559 |
 | Hungary | 1,309 |
 
 ## Birthplaces of the new people, top 8
 
 | last part of the place | people |
 | --- | ---: |
-| France | 380 |
-| España | 70 |
-| Europe | 50 |
-| Netherlands | 38 |
-| Spain | 35 |
-| Portugal | 15 |
-| Austria | 14 |
-| Nederland | 14 |
+| France | 42 |
+| Netherlands | 23 |
+| Nederland | 22 |
+| België | 18 |
+| Belgium | 8 |
+| Europe | 8 |
+| Deutschland | 6 |
+| Germany | 5 |
 
 ## A sample of the new people
 
-- Guillaume d'Apchon I, born unknown, ancestor 22 generations up
-- Carbonnel de LUPPÉ, born 1270, ancestor 22 generations up
-- Archambaud de Comborn VII, born 1220, ancestor 22 generations up
-- Elisabeth De Noyers, born 1220, ancestor 22 generations up
-- Hugues DE SAINT VERAIN II, born 1228, ancestor 22 generations up
-- Isabeau de Crux, born 1230, ancestor 22 generations up
-- Guiburge Palesteau de Saint-Sévère, born 1215, ancestor 22 generations up
-- Hugues I de Brosse Vizconde de Brosse, born 1205, ancestor 22 generations up
-- Marguerite d’Huriel, born 1205, ancestor 22 generations up
-- Ebles de Déols III, born 1210, ancestor 22 generations up
-- Bertrand de Bruniquel, born 1230, ancestor 22 generations up
-- Guy V de Sévérac Chevalier Croisé, born 1210, ancestor 22 generations up
+- Wauthier d'Ochain, born 1245, ancestor 22 generations up
+- Maria van Diest, born 1212, ancestor 22 generations up
+- Anne de Rosay, born unknown, ancestor 22 generations up
+- Joye Yolande De Condé, born 1241, ancestor 22 generations up
+- Thierry de Walcourt, born 1225, ancestor 22 generations up
+- Beatrijs de Greeff, born 1230, ancestor 22 generations up
+- Hendrik II Berthout van Duffel van Gheel, born 1205, ancestor 22 generations up
+- Beatrijs van Forvie Forviest, born 1240, ancestor 22 generations up
+- Arnoud Arnoud, MIN-Br van Rotselaer V, born 1230, ancestor 22 generations up
+- Olivia van CHAAM, born 1205, ancestor 22 generations up
+- Gilles van ALPHEN, born 1200, ancestor 22 generations up
+- Sigbodo von Höngen, born 1184, ancestor 22 generations up
