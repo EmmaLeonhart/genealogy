@@ -1,14 +1,14 @@
 # Elizabeth ancestors
 
-Reading of 2027-01-02 02:02 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
+Reading of 2027-01-02 02:17 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
 
-- People: 134,658 (221 new, 0 gone since the previous version)
-- Families: 65,139
-- Direct ancestors: 53,786, 23 generations up
+- People: 134,729 (71 new, 0 gone since the previous version)
+- Families: 65,167
+- Direct ancestors: 53,827, 23 generations up
 - Descendants: 0, 0 generations down
-- Everyone else: 80,871
-- With no parent or child in the file: 30,288
-- Without a birth year: 13,551
+- Everyone else: 80,901
+- With no parent or child in the file: 30,298
+- Without a birth year: 13,563
 
 ## Ancestors by generation
 
@@ -35,8 +35,8 @@ Reading of 2027-01-02 02:02 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 18 | 5,643 | 1,380 |
 | 19 | 6,702 | 1,730 |
 | 20 | 7,644 | 2,187 |
-| 21 | 8,215 | 2,888 |
-| 22 | 7,912 | 7,238 |
+| 21 | 8,215 | 2,863 |
+| 22 | 7,953 | 7,275 |
 | 23 | 673 | 662 |
 
 ## Births by century
@@ -48,10 +48,10 @@ Reading of 2027-01-02 02:02 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 700s | 1 |
 | 800s | 7 |
 | 900s | 2 |
-| 1000s | 180 |
-| 1100s | 4,658 |
-| 1200s | 26,676 |
-| 1300s | 34,816 |
+| 1000s | 181 |
+| 1100s | 4,681 |
+| 1200s | 26,709 |
+| 1300s | 34,818 |
 | 1400s | 29,643 |
 | 1500s | 18,478 |
 | 1600s | 5,201 |
@@ -73,7 +73,7 @@ Reading of 2027-01-02 02:02 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | Ireland | 2,798 |
 | Prussia | 2,130 |
 | Netherlands | 1,829 |
-| Europe | 1,721 |
+| Europe | 1,723 |
 | Deutschland | 1,646 |
 | Hungary | 1,315 |
 
@@ -81,26 +81,26 @@ Reading of 2027-01-02 02:02 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 
 | last part of the place | people |
 | --- | ---: |
-| Italy | 37 |
-| Sweden | 25 |
-| Germany | 20 |
-| Itália | 20 |
-| Italia | 19 |
-| Europe | 12 |
-| Switzerland | 6 |
-| Denmark | 6 |
+| Sweden | 22 |
+| Norway | 14 |
+| Sverige | 4 |
+| Danmark | 2 |
+| Europe | 2 |
+| Östergötland | 1 |
+| Austria | 1 |
+| Czechoslovakia | 1 |
 
 ## A sample of the new people
 
-- von Albeck, born 1127, ancestor 22 generations up
-- Sibeto Von Albeck, born 1125, ancestor 22 generations up
-- Mathilde von Bayern, born 1180, ancestor 22 generations up
-- Rapoto II. von Ortenburg Pfalzgraf von Bayern, born 1154, ancestor 22 generations up
-- Gero von Heunburg II, Herr von Heunburg, born 1167, ancestor 22 generations up
-- Elisabeth von Ortenburg Herrin von Heunburg, born 1172, ancestor 22 generations up
-- Benedikta, born 1160, ancestor 22 generations up
-- Konrad II von Moosburg, born 1160, ancestor 22 generations up
-- Adelheid von Wangen, born 1165, ancestor 22 generations up
-- Egino von Mätsch II, born 1193, ancestor 22 generations up
-- Heilika von RIDENEGG, born unknown, ancestor 22 generations up
-- Rudolf von Rapperswil VII, Lord of Rapperswil, born 1158, ancestor 22 generations up
+- Cecilia Knutsdatter, born 1185, ancestor 22 generations up
+- Birger, stamfar Hjulsta och Ängsö, born 1175, ancestor 22 generations up
+- Nn, born unknown, ancestor 22 generations up
+- Petr von Diwischau, born 1176, ancestor 22 generations up
+- Anna Boskovic, born unknown, ancestor 22 generations up
+- Ulf, born 1180, ancestor 22 generations up
+- Kettil Karlsson, born 1180, ancestor 22 generations up
+- Brynjolf Siggtryggsson, born 1190, ancestor 22 generations up
+- Karlsdotter, born 1190, ancestor 22 generations up
+- Kunigunde von Schönhering, born 1172, ancestor 22 generations up
+- Johan Heer van Boskovic, born 1310, ancestor 22 generations up
+- Vitek Pan Of Klokot, born 1168, ancestor 22 generations up
