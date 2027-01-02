@@ -25,32 +25,32 @@ CLAUDE:344	CLAUDE.md	344	"A new batch is audited and run AS SOON AS IT LANDS (Em
 CLAUDE:349	CLAUDE.md	349	THE TALK PAGE IS READ ON A CRON, AND BEFORE EVERY NEW RUN.	out of date			Governs Geni browser work, which no session does any more: Geni is not accessed at all (ruled 2026-12-29 in the private repo, where the reason lives). The script still sits in scripts/, so the rule reads as live to anyone who checks only that.
 CLAUDE:357	CLAUDE.md	357	WHAT THE LOOP IS FOR: THE RING.	written down only			The ring being the limiting factor is the shape of the campaign, and the pick still builds rings -- but what it describes is the browser loop, which does not run.
 CLAUDE:359	CLAUDE.md	359	(Superseded 2026-10-08 by the scale-back above: ring-watch.yml no longer dispatches a rebuild.) AND CI CHAINS THE GENERATIONS, NOT THE SESSION.	out of date			Marked superseded in its own text and names ring-watch.yml, deleted 2026-12-13.
-CLAUDE:361	CLAUDE.md	361	NEVER navigate, reload or close a tab that is running a batch.				
-CLAUDE:366	CLAUDE.md	366	FIX BATCHES RUN WITHOUT WAITING FOR EMMA.				
-CLAUDE:368	CLAUDE.md	368	WHEN SOMETHING ABOUT THE BATCH IS UNCLEAR, DON'T STOP TO ASK: IMPLEMENT, REGENERATE, RUN.				
-CLAUDE:370	CLAUDE.md	370	FIRST OF ALL, THE FAMILYSEARCH POSITIONAL WALK — ABOVE THE DECKS				
-CLAUDE:398	CLAUDE.md	398	THE HAND WORK IS ON EMMA'S DIRECT ANCESTORS ONLY.				
-CLAUDE:408	CLAUDE.md	408	AND EVERY SESSION STARTS WITH THE IDENTITY DECKS, THE SAME WAY				
-CLAUDE:410	CLAUDE.md	410	SUPERSEDED: NO DECKS, EVER.				
-CLAUDE:430	CLAUDE.md	430	NOT WHILE A PIPELINE RUN IS IN PROGRESS.				
-CLAUDE:454	CLAUDE.md	454	THE FIRST THING IN EVERY SESSION: TURN THE RELATIONSHIP REQUESTING ON				
-CLAUDE:470	CLAUDE.md	470	AND ok IS NOT AN INSTRUMENT.				
-CLAUDE:482	CLAUDE.md	482	/paths IS NOT THE INSTRUMENT FOR IS IT RUNNING, AND READING IT AS ONE COSTS AN HOUR.				
-CLAUDE:488	CLAUDE.md	488	RESTARTING IT TWICE RUNS IT TWICE.				
-CLAUDE:493	CLAUDE.md	493	CHECK IT EVERY 45 MINUTES, AND THE CHECK IS health()				
-CLAUDE:506	CLAUDE.md	506	THE CHECK IS EVERY SIX HOURS, NOT 45 MINUTES.				
-CLAUDE:512	CLAUDE.md	512	AND THE BATCH MUST OUTLAST THE GAP, OR THE CHECK INTERVAL BECOMES THE THROUGHPUT.				
-CLAUDE:530	CLAUDE.md	530	THE PATH CAMPAIGN RUNS IN EVERY SESSION, NO MATTER WHAT				
-CLAUDE:541	CLAUDE.md	541	IT DIES SILENTLY AND NOTHING TELLS YOU.				
-CLAUDE:548	CLAUDE.md	548	AND IT WAS SAVED NOWHERE, WHICH IS WHY THESE TWO FILES EXIST.				
-CLAUDE:555	CLAUDE.md	555	A DRAINED BATCH IS THE SAME AS A DEAD RUNNER, AND IT LOOKS LIKE SUCCESS.				
-CLAUDE:564	CLAUDE.md	564	The hard ones				
-CLAUDE:566	CLAUDE.md	566	GENI WORK IS NOT IN THE QUEUE.				
-CLAUDE:576	CLAUDE.md	576	REPO-ONLY UNTIL EMMA SAYS OTHERWISE.				
-CLAUDE:583	CLAUDE.md	583	NOTHING LIVES ONLY IN SCRATCH OR TEMP.				
-CLAUDE:587	CLAUDE.md	587	COMMIT AND PUSH AFTER EVERY MEANINGFUL CHANGE.				
-CLAUDE:590	CLAUDE.md	590	THE ADMINISTRATORS' NOTICEBOARD CHECK IS SUSPENDED UNTIL 2026-10-05.				
-CLAUDE:605	CLAUDE.md	605	NO MASS LABEL EDITS.				
+CLAUDE:361	CLAUDE.md	361	NEVER navigate, reload or close a tab that is running a batch.	out of date			Governs Geni browser work or the Geni path runner, which no session does: Geni is not accessed at all. The scripts are still in scripts/, so the rule reads as live to anyone who checks only that.
+CLAUDE:366	CLAUDE.md	366	FIX BATCHES RUN WITHOUT WAITING FOR EMMA.	written down only			Fix batches running without waiting is still the rule for queue-driven QuickStatements work; nothing in the repo holds it, and editing is blocked to 2027-01-06.
+CLAUDE:368	CLAUDE.md	368	WHEN SOMETHING ABOUT THE BATCH IS UNCLEAR, DON'T STOP TO ASK: IMPLEMENT, REGENERATE, RUN.	written down only			Implement, regenerate, run rather than stopping to ask. Held by the session, not by code -- and followed tonight: the pick's FamilySearch requirement was moved before the rings rather than asked about.
+CLAUDE:370	CLAUDE.md	370	FIRST OF ALL, THE FAMILYSEARCH POSITIONAL WALK — ABOVE THE DECKS	enforced	1 step	.github/workflows/pipeline.yml rebuild job, 'FamilySearch positional walk'	The walk runs on the automatic path inside the rebuild job, which is where this rule puts it. The half that is dead is 'above the decks', since the decks are.
+CLAUDE:398	CLAUDE.md	398	THE HAND WORK IS ON EMMA'S DIRECT ANCESTORS ONLY.	written down only		reports/owner-ancestors.tsv	The hand work being on her direct ancestors only. The ancestor rosters exist; what enforced it was the deck builder's card filter, and no hand work is being done.
+CLAUDE:408	CLAUDE.md	408	AND EVERY SESSION STARTS WITH THE IDENTITY DECKS, THE SAME WAY	out of date	3 deck steps still in the pipeline	.github/workflows/pipeline.yml:479	Depends on the decks, ended by NO DECKS, EVER (2026-10-04), which the pipeline still contradicts.
+CLAUDE:410	CLAUDE.md	410	SUPERSEDED: NO DECKS, EVER.	out of date	3 deck steps still in the pipeline	.github/workflows/pipeline.yml:479	Depends on the decks, ended by NO DECKS, EVER (2026-10-04), which the pipeline still contradicts.
+CLAUDE:430	CLAUDE.md	430	NOT WHILE A PIPELINE RUN IS IN PROGRESS.	out of date	3 deck steps still in the pipeline	.github/workflows/pipeline.yml:479	Depends on the decks, ended by NO DECKS, EVER (2026-10-04), which the pipeline still contradicts.
+CLAUDE:454	CLAUDE.md	454	THE FIRST THING IN EVERY SESSION: TURN THE RELATIONSHIP REQUESTING ON	out of date			Governs Geni browser work or the Geni path runner, which no session does: Geni is not accessed at all. The scripts are still in scripts/, so the rule reads as live to anyone who checks only that.
+CLAUDE:470	CLAUDE.md	470	AND ok IS NOT AN INSTRUMENT.	out of date			A measurement of the Geni path runner's throughput or failure modes. Kept as reasoning, but the runner does not run: Geni is not accessed at all.
+CLAUDE:482	CLAUDE.md	482	/paths IS NOT THE INSTRUMENT FOR IS IT RUNNING, AND READING IT AS ONE COSTS AN HOUR.	out of date			A measurement of the Geni path runner's throughput or failure modes. Kept as reasoning, but the runner does not run: Geni is not accessed at all.
+CLAUDE:488	CLAUDE.md	488	RESTARTING IT TWICE RUNS IT TWICE.	out of date			Governs Geni browser work or the Geni path runner, which no session does: Geni is not accessed at all. The scripts are still in scripts/, so the rule reads as live to anyone who checks only that.
+CLAUDE:493	CLAUDE.md	493	CHECK IT EVERY 45 MINUTES, AND THE CHECK IS health()	out of date			Governs Geni browser work or the Geni path runner, which no session does: Geni is not accessed at all. The scripts are still in scripts/, so the rule reads as live to anyone who checks only that.
+CLAUDE:506	CLAUDE.md	506	THE CHECK IS EVERY SIX HOURS, NOT 45 MINUTES.	out of date			Governs Geni browser work or the Geni path runner, which no session does: Geni is not accessed at all. The scripts are still in scripts/, so the rule reads as live to anyone who checks only that.
+CLAUDE:512	CLAUDE.md	512	AND THE BATCH MUST OUTLAST THE GAP, OR THE CHECK INTERVAL BECOMES THE THROUGHPUT.	out of date			A measurement of the Geni path runner's throughput or failure modes. Kept as reasoning, but the runner does not run: Geni is not accessed at all.
+CLAUDE:530	CLAUDE.md	530	THE PATH CAMPAIGN RUNS IN EVERY SESSION, NO MATTER WHAT	out of date			Governs Geni browser work or the Geni path runner, which no session does: Geni is not accessed at all. The scripts are still in scripts/, so the rule reads as live to anyone who checks only that.
+CLAUDE:541	CLAUDE.md	541	IT DIES SILENTLY AND NOTHING TELLS YOU.	out of date			A measurement of the Geni path runner's throughput or failure modes. Kept as reasoning, but the runner does not run: Geni is not accessed at all.
+CLAUDE:548	CLAUDE.md	548	AND IT WAS SAVED NOWHERE, WHICH IS WHY THESE TWO FILES EXIST.	enforced	2 files committed	scripts/pathrun.js	The rule that anything driving the browser for hours is committed BEFORE it is run. Both files it exists for are in scripts/, and it is the general rule this session followed tonight in putting every new script in scripts/ before running it.
+CLAUDE:555	CLAUDE.md	555	A DRAINED BATCH IS THE SAME AS A DEAD RUNNER, AND IT LOOKS LIKE SUCCESS.	out of date			A measurement of the Geni path runner's throughput or failure modes. Kept as reasoning, but the runner does not run: Geni is not accessed at all.
+CLAUDE:564	CLAUDE.md	564	The hard ones	written down only			A section heading over the hard cases.
+CLAUDE:566	CLAUDE.md	566	GENI WORK IS NOT IN THE QUEUE.	enforced	0 Geni items in queue.md	docs/queue-archive/geni-blocked-campaigns-2026-09-cont.md	Geni work is not in the queue and the archive holds those campaigns. It has held: nothing Geni-gated has come back into queue.md.
+CLAUDE:576	CLAUDE.md	576	REPO-ONLY UNTIL EMMA SAYS OTHERWISE.	enforced			Repo-only until she says otherwise. Everything tonight stayed in the repo; nothing was sent to Wikidata, which is also what the 2027-01-06 block requires.
+CLAUDE:583	CLAUDE.md	583	NOTHING LIVES ONLY IN SCRATCH OR TEMP.	enforced			Nothing lives only in scratch or temp. Every script and report this session made is in scripts/ and reports/ and pushed; the one temp file tonight was a download log, and its output was committed.
+CLAUDE:587	CLAUDE.md	587	COMMIT AND PUSH AFTER EVERY MEANINGFUL CHANGE.	enforced	~70 commits tonight, each pushed		Commit and push after every meaningful change, not in batches at the end. Held all night, including two deliberate holds where the rule about letting a pipeline run to completion outranked it.
+CLAUDE:590	CLAUDE.md	590	THE ADMINISTRATORS' NOTICEBOARD CHECK IS SUSPENDED UNTIL 2026-10-05.	out of date			The noticeboard suspension ran to 2026-10-05, which is past, and the gate's code path sits in the workflow at lines 124-171 while the script it was written to match, wikidata-edit-run.py, is gone.
+CLAUDE:605	CLAUDE.md	605	NO MASS LABEL EDITS.	enforced	0 call sites	pipeline.yml:817, compose-published-batch.py:92	NO MASS LABEL EDITS. Checked rather than assumed, because both files still NAME the script: both mentions are comments recording that the step was removed. scripts/build-label-repairs.py sits on disk and nothing calls it, which is exactly what she asked for.
 CLAUDE:622	CLAUDE.md	622	DESCRIPTIONS ARE WRITTEN NOW, AND THE REASON IS THE DEDUPLICATION.				
 CLAUDE:645	CLAUDE.md	645	An existing description is NEVER overwritten.				
 CLAUDE:646	CLAUDE.md	646	PLAC STAYS OUT OF THE SYNOPTIC TREE.				

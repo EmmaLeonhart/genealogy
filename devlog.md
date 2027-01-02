@@ -55525,3 +55525,34 @@ population); `scripts/qns.py` is the single place a namespaced Q is stripped; a 
 is written down with its measurements in `docs/export-roots-agenda.md`; and two rules were enforced by this
 session tonight rather than merely quoted -- CI being red made the test failure the first item ahead of the
 queue, and pushes were held twice rather than doing by hand what a run was already doing.
+
+## 2027-01-02 02:42 BCST — the rule audit, 119 of 175, and the merged workflow proved itself on a real run
+
+26 more judged. Totals: **27 enforced, 44 written down only, 48 out of date**, 56 to go.
+
+**The one-workflow fold ran its jobs for the first time, and the two gates I had to invent both behaved:**
+
+    gate      success
+    refresh   skipped     not the Tuesday cron -- the weekly cadence held instead of going daily
+    rebuild   skipped     the push touched no corpus paths -- the compare API replaced the paths: filter
+    pipeline  in_progress
+
+Those two skips are the whole risk of the fold: a `refresh` that went daily would have added a 4.4 GB checkout
+to every push, and a `rebuild` that could not see changed paths would have started a 14-minute merge on every
+push. Run 53276968881.
+
+**⛔ NO MASS LABEL EDITS is enforced, and I checked instead of assuming.** Both `pipeline.yml` and
+`compose-published-batch.py` still NAME `scripts/build-label-repairs.py`, which looked like the banned pass
+still wired in. Both mentions are comments recording its removal: the step is gone, the script sits on disk,
+nothing calls it. That is exactly what she asked for on 2026-12-21.
+
+**Nine more rules are dead because Geni is not accessed** -- the whole path-runner section, which is six of
+them, plus never navigating a tab that is running a batch, checking `health()` on a cadence, and the path
+campaign running in every session "no matter what". Their measurements were good ones (1,040 people an hour,
+the 78% duty cycle, `ok` counting the wrong thing) and they measure a thing that no longer runs.
+
+**What is enforced here is mostly what this session did tonight rather than what code holds:** everything
+stayed in the repo and nothing went to Wikidata (§ *REPO-ONLY*, and the 2027-01-06 block); no script or report
+lived only in scratch; about seventy commits, each pushed, with two deliberate holds where letting a pipeline
+run finish outranked pushing; Geni work stayed out of the queue; and every new script went into `scripts/`
+before it was run, which is the general form of § *IT WAS SAVED NOWHERE*.
