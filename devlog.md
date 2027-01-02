@@ -54966,3 +54966,30 @@ they pass her FamilySearch gate but the tree cannot be walked from them. Reporte
 
 The fill spans 1555 to 1929 with one undated person, which is the ordering rule doing its work — an undated
 person sorts last rather than being dropped.
+
+## 2027-01-01 17:52 BCST — the 17 unwalkable entry points were a keying error, and she called it
+
+I reported that 17 of the 477 gated entry points "contribute nobody" because they have no Geni id in
+`derived-family.csv`. Emma, 2027-01-01: "Uhh LMFAO why the fuck can't they? What the fuck is this thing is
+it doing key retardation?"
+
+It was. The lookup was Geni-keyed only. Every one of those 17 passed her FamilySearch gate, so Wikidata
+gives each a `P2889`, and the tree holds FamilySearch-derived records keyed `FS<id without the dash>`.
+Checked: **8 of the 17 are in the tree under that key**, with 2 to 10 relatives each —
+
+    FSG4MWZTX  wd:Q131727221   5        FSLW2WJ38  wd:Q127270432   8
+    FSGMN82Q8  wd:Q127270433   8        FSLYFFNL3  wd:Q109835558   2
+    FSGYF2DQ3  wd:Q16649300    9        FSM23FJ3Z  wd:Q18246625   10
+    FSLH6P5NC  wd:Q121204047   7        FSM6FSJHH  wd:Q16649271    2
+
+So `build_entry_points.py` now keeps the FamilySearch id itself rather than only the fact of one, and the
+picker resolves an entry point by the Geni key or the FamilySearch key. **8 reached by the FamilySearch key,
+9 reachable by neither**, and the candidate pool grew from 2,276 to 2,298.
+
+This is the reform item that has been open since October in this repo's own list: "FamilySearch as the main
+id (since 2026-10-19) — still keyed on Geni ids", beside `CLAUDE.md`'s standing rule that "The Geni profile
+ID is the primary key for everything". The second is what the code does; the first is what she asked for,
+and the 17 are what the gap costs. Fixed here for the pick; the rest of the pipeline is still Geni-keyed.
+
+None of the 17 is in `order.life/authority/individuals.tsv`, so the authority file could not have resolved
+them either — the FamilySearch id had to come from Wikidata itself.

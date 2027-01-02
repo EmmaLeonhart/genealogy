@@ -211,19 +211,27 @@ class Sorter:
         return sorted(people, key=lambda p: (self.year(p) is None, -(self.year(p) or 0), p))
 
 
-def entry_point_geni_ids(bans: Bans) -> tuple[list[str], int, int]:
-    """The entry points that pass her FamilySearch gate and are not banned."""
+def entry_point_geni_ids(bans: Bans) -> tuple[list[str], int, int, dict[str, str]]:
+    """The entry points that pass her gate and are not banned, with each one's FamilySearch id.
+
+    The id is carried because **the tree can be walked from it**. Keying the walk on the Geni id
+    alone left 17 gated entry points contributing nobody, and 8 of those 17 were in the tree under
+    their FamilySearch key. Emma, 2027-01-01: *"why the fuck can't they? What the fuck is this thing
+    is it doing key retardation?"* -- and this repo's own reform list has had *"FamilySearch as the
+    main id (since 2026-10-19) -- still keyed on Geni ids"* open since October.
+    """
     if not ENTRY_POINTS.exists():
         sys.exit(f"missing {ENTRY_POINTS}: run scripts/build_entry_points.py --verify first")
-    gated, ungated = [], 0
+    gated, ungated, fs_of = [], 0, {}
     with ENTRY_POINTS.open(encoding="utf-8") as fh:
         for r in csv.DictReader(fh, delimiter="\t"):
             if (r.get("has_p2889") or "").strip() == "yes":
                 gated.append(r["qid"])
+                fs_of[r["qid"]] = (r.get("fs_id") or "").strip()
             else:
                 ungated += 1
     allowed, blocked = bans.split(gated)
-    return allowed, ungated, len(blocked)
+    return allowed, ungated, len(blocked), fs_of
 
 
 def main() -> None:
@@ -281,7 +289,7 @@ def main() -> None:
         print(f"  {name}: {len(chosen)} picked of {len(above):,} above the seeds "
               f"({exists:,} already on Wikidata, {len(blocked)} banned)")
 
-    gated, ungated, ep_banned = entry_point_geni_ids(bans)
+    gated, ungated, ep_banned, fs_of = entry_point_geni_ids(bans)
     print(f"  entry points passing her FamilySearch gate: {len(gated)} "
           f"({ungated} start nothing for want of an id, {ep_banned} banned)")
 
@@ -291,8 +299,20 @@ def main() -> None:
     # a descendant or an ancestor or something like that, or a spouse or whatever" -- so every kind
     # of link counts the same and the old child-then-spouse-then-parent ladder is gone.
     room = DAILY_CAP - len(picked)
-    seeds = [by_qid[q] for q in gated if q in by_qid]
-    unmapped = len(gated) - len(seeds)
+    seeds, unmapped, by_fs = [], 0, 0
+    for q in gated:
+        if q in by_qid:
+            seeds.append(by_qid[q])
+            continue
+        # § *FamilySearch as the main id*: the tree keys a FamilySearch-derived record
+        # `FS<id without the dash>`, so an entry point with no Geni id is still reachable.
+        fid = fs_of.get(q, "")
+        key = "FS" + fid.replace("-", "") if fid else ""
+        if key and key in relatives:
+            seeds.append(key)
+            by_fs += 1
+        else:
+            unmapped += 1
     pool: list[str] = []
     seen_pool: set[str] = set()
     for s in seeds:
@@ -310,7 +330,8 @@ def main() -> None:
         taken.add(person)
         picked.append((person, "fill (one step from an entry point)"))
     print(f"  fill: {len(fill)} of {len(allowed):,} relatives one step out "
-          f"({len(blocked)} banned, {unmapped} entry points have no Geni id in the table)")
+          f"({len(blocked)} banned; {by_fs} entry points reached by their FamilySearch key, "
+          f"{unmapped} reachable by neither key)")
 
     print(f"\n  picked {len(picked)} of the {DAILY_CAP} cap")
     if args.out:

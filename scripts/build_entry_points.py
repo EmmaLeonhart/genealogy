@@ -102,13 +102,19 @@ def p2889_qids() -> set[str]:
 UA = {"User-Agent": "inochi-genealogy-entrypoints/1.0"}
 
 
-def live_p2889(qids: list[str]) -> set[str]:
-    """Which of these QIDs Wikidata carries a `P2889` on **right now**.
+def live_p2889(qids: list[str]) -> dict[str, str]:
+    """`{qid: familysearch_id}` for the QIDs Wikidata carries a `P2889` on **right now**.
+
+    The id itself is kept, not just the fact of it: the tree holds FamilySearch-derived records
+    keyed `FS<id without the dash>`, and an entry point with no Geni id can still be walked from
+    through that key. Emma, 2027-01-01, on 17 entry points reported as unwalkable: *"why the fuck
+    can't they? What the fuck is this thing is it doing key retardation?"* -- it was: the lookup was
+    Geni-keyed only, and 8 of the 17 were in the tree under their FamilySearch key all along.
 
     Reading Wikidata is always allowed; only editing is gated. 45 ids a call, which is what
     `wbgetentities` takes, with a pause between calls to stay polite.
     """
-    have: set[str] = set()
+    have: dict[str, str] = {}
     bare = [q[3:] if q.startswith("wd:") else q for q in qids]
     for i in range(0, len(bare), 45):
         chunk = bare[i:i + 45]
@@ -134,8 +140,9 @@ def live_p2889(qids: list[str]) -> set[str]:
         for q, ent in (data.get("entities") or {}).items():
             claims = (ent or {}).get("claims") or {}
             for c in claims.get("P2889", []):
-                if c.get("mainsnak", {}).get("datavalue"):
-                    have.add("wd:" + q)
+                dv = c.get("mainsnak", {}).get("datavalue")
+                if dv:
+                    have["wd:" + q] = str(dv["value"])
                     break
         print(f"    verified {min(i + 45, len(bare))}/{len(bare)}", end="\r", file=sys.stderr)
         time.sleep(1.5)
@@ -165,6 +172,7 @@ def main() -> None:
             "label": (label or "").strip(),
             "group": group,
             "has_p2889": "yes" if qid in gated else "no",
+            "fs_id": "",
         }
 
     for group, fname, qcol, lcol in ROSTERS:
@@ -190,6 +198,7 @@ def main() -> None:
         have = live_p2889(list(rows))
         changed = 0
         for qid, r in rows.items():
+            r["fs_id"] = have.get(qid, "")
             now = "yes" if qid in have else "no"
             if now != r["has_p2889"]:
                 changed += 1
@@ -203,7 +212,7 @@ def main() -> None:
 
     ordered = sorted(rows.values(), key=lambda r: (r["group"], int(r["qid"][4:]) if r["qid"][4:].isdigit() else 0))
     with OUT.open("w", newline="", encoding="utf-8") as fh:
-        w = csv.DictWriter(fh, fieldnames=["qid", "label", "group", "has_p2889"], delimiter="\t")
+        w = csv.DictWriter(fh, fieldnames=["qid", "label", "group", "has_p2889", "fs_id"], delimiter="\t")
         w.writeheader()
         w.writerows(ordered)
 
