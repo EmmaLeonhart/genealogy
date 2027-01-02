@@ -1,14 +1,14 @@
 # Elizabeth ancestors
 
-Reading of 2027-01-01 17:32 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
+Reading of 2027-01-01 17:47 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
 
-- People: 120,993 (669 new, 0 gone since the previous version)
-- Families: 58,619
-- Direct ancestors: 47,353, 22 generations up
+- People: 122,068 (1,075 new, 0 gone since the previous version)
+- Families: 59,137
+- Direct ancestors: 47,829, 22 generations up
 - Descendants: 0, 0 generations down
-- Everyone else: 73,639
-- With no parent or child in the file: 27,455
-- Without a birth year: 11,792
+- Everyone else: 74,238
+- With no parent or child in the file: 27,690
+- Without a birth year: 12,089
 
 ## Ancestors by generation
 
@@ -34,9 +34,9 @@ Reading of 2027-01-01 17:32 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 17 | 4,636 | 1,037 |
 | 18 | 5,643 | 1,380 |
 | 19 | 6,702 | 1,730 |
-| 20 | 7,645 | 2,293 |
-| 21 | 8,027 | 6,286 |
-| 22 | 2,339 | 2,285 |
+| 20 | 7,645 | 2,282 |
+| 21 | 8,044 | 5,994 |
+| 22 | 2,798 | 2,732 |
 
 ## Births by century
 
@@ -46,15 +46,15 @@ Reading of 2027-01-01 17:32 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 300s | 1 |
 | 800s | 5 |
 | 900s | 2 |
-| 1000s | 43 |
-| 1100s | 2,072 |
-| 1200s | 19,848 |
-| 1300s | 32,721 |
-| 1400s | 29,548 |
+| 1000s | 45 |
+| 1100s | 2,197 |
+| 1200s | 20,296 |
+| 1300s | 32,912 |
+| 1400s | 29,558 |
 | 1500s | 18,372 |
-| 1600s | 5,168 |
+| 1600s | 5,169 |
 | 1700s | 1,125 |
-| 1800s | 274 |
+| 1800s | 275 |
 | 1900s | 17 |
 | 2000s | 1 |
 
@@ -62,43 +62,43 @@ Reading of 2027-01-01 17:32 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 
 | last part of the place | people |
 | --- | ---: |
-| England | 44,688 |
-| United Kingdom | 7,125 |
-| Scotland | 7,021 |
-| France | 6,857 |
-| Germany | 4,971 |
-| Wales | 3,341 |
+| England | 44,962 |
+| United Kingdom | 7,151 |
+| Scotland | 7,022 |
+| France | 6,865 |
+| Germany | 4,972 |
+| Wales | 3,445 |
 | Ireland | 2,709 |
 | Prussia | 1,987 |
 | Netherlands | 1,605 |
 | Deutschland | 1,474 |
-| Europe | 1,307 |
-| Hungary | 1,280 |
+| Europe | 1,323 |
+| Hungary | 1,307 |
 
 ## Birthplaces of the new people, top 8
 
 | last part of the place | people |
 | --- | ---: |
-| England | 452 |
-| United Kingdom | 34 |
-| Ireland | 19 |
-| France | 19 |
-| Scotland | 18 |
-| Italy | 12 |
-| Wales | 7 |
-| England. | 7 |
+| England | 274 |
+| Wales | 104 |
+| Italia | 30 |
+| Hungary | 27 |
+| United Kingdom | 26 |
+| Austria | 22 |
+| Europe | 16 |
+| Greece | 15 |
 
 ## A sample of the new people
 
-- Ralph de Tosny VI, born 1190, ancestor 22 generations up
-- Gilbert de Clare, 5th Earl of Hertford, born 1180, ancestor 22 generations up
-- Isabel Marshal, born 1200, ancestor 22 generations up
-- Egidia de Lacy, born 1196, ancestor 22 generations up
-- Richard MÓR DE BURGH, born 1194, ancestor 22 generations up
-- Mahaut de Fiennes, born 1205, ancestor 22 generations up
-- Isabel de Huntingdon, born 1196, ancestor 22 generations up
-- Robert IV De Brus 4th Lord of Annandale, born 1195, ancestor 22 generations up
-- Baudouin de Guines III, born 1198, ancestor 22 generations up
-- Marie de Montmirail, born 1192, ancestor 22 generations up
-- Theobald le Boteler II, born 1223, ancestor 22 generations up
-- Enguerrand III De Boves de Coucy Lord of Marle, Boves and Coucy, born 1182, ancestor 22 generations up
+- Иван Юрьевич, born 1166, ancestor 22 generations up
+- Alice Fosse, born 1254, ancestor 22 generations up
+- Nána Nánabeszter, born unknown, ancestor 22 generations up
+- Iváncs Hontpázmány, born 1135, ancestor 22 generations up
+- Boraqchin Khatun, born 1200, ancestor 22 generations up
+- Davidovna Princess Of Smolensk, born 1143, ancestor 22 generations up
+- Vasilko II Bryacheislavich Duke Of Vitebsk &Polotsk twin], born 1142, ancestor 22 generations up
+- Batu Khan of the Golden Horde, born 1205, ancestor 22 generations up
+- Bulaghan Noyan, born 1212, ancestor 22 generations up
+- Qunduz Egachi, born 1215, ancestor 22 generations up
+- Peter Atte Wode, born 1245, ancestor 22 generations up
+- Martonos Agárd nb, born 1250, ancestor 22 generations up
