@@ -1,14 +1,14 @@
 # Elizabeth ancestors
 
-Reading of 2027-01-01 16:47 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
+Reading of 2027-01-01 17:02 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
 
-- People: 119,363 (386 new, 0 gone since the previous version)
-- Families: 57,877
-- Direct ancestors: 46,534, 22 generations up
+- People: 119,837 (474 new, 0 gone since the previous version)
+- Families: 58,090
+- Direct ancestors: 46,774, 22 generations up
 - Descendants: 0, 0 generations down
-- Everyone else: 72,828
-- With no parent or child in the file: 27,193
-- Without a birth year: 11,692
+- Everyone else: 73,062
+- With no parent or child in the file: 27,277
+- Without a birth year: 11,712
 
 ## Ancestors by generation
 
@@ -34,9 +34,9 @@ Reading of 2027-01-01 16:47 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 17 | 4,636 | 1,037 |
 | 18 | 5,643 | 1,380 |
 | 19 | 6,702 | 1,730 |
-| 20 | 7,645 | 2,294 |
-| 21 | 8,024 | 6,809 |
-| 22 | 1,523 | 1,492 |
+| 20 | 7,645 | 2,293 |
+| 21 | 8,026 | 6,661 |
+| 22 | 1,761 | 1,727 |
 
 ## Births by century
 
@@ -46,11 +46,11 @@ Reading of 2027-01-01 16:47 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 300s | 1 |
 | 800s | 5 |
 | 1000s | 41 |
-| 1100s | 1,765 |
-| 1200s | 18,844 |
-| 1300s | 32,544 |
-| 1400s | 29,547 |
-| 1500s | 18,359 |
+| 1100s | 1,810 |
+| 1200s | 19,155 |
+| 1300s | 32,628 |
+| 1400s | 29,548 |
+| 1500s | 18,372 |
 | 1600s | 5,168 |
 | 1700s | 1,105 |
 | 1800s | 270 |
@@ -61,43 +61,43 @@ Reading of 2027-01-01 16:47 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 
 | last part of the place | people |
 | --- | ---: |
-| England | 43,600 |
-| United Kingdom | 7,008 |
-| Scotland | 6,955 |
-| France | 6,818 |
-| Germany | 4,970 |
-| Wales | 3,317 |
+| England | 43,927 |
+| United Kingdom | 7,047 |
+| Scotland | 6,998 |
+| France | 6,819 |
+| Germany | 4,971 |
+| Wales | 3,321 |
 | Ireland | 2,681 |
 | Prussia | 1,987 |
 | Netherlands | 1,605 |
 | Deutschland | 1,474 |
-| Europe | 1,296 |
+| Europe | 1,299 |
 | Hungary | 1,274 |
 
 ## Birthplaces of the new people, top 8
 
 | last part of the place | people |
 | --- | ---: |
-| England | 154 |
-| Scotland | 121 |
-| United Kingdom | 29 |
-| France | 22 |
-| Wales | 20 |
-| Belgium | 5 |
-| Ireland | 3 |
-| England. | 1 |
+| England | 327 |
+| Scotland | 43 |
+| United Kingdom | 39 |
+| Switzerland | 9 |
+| England> | 5 |
+| Wales | 4 |
+| Europe | 3 |
+| Nottingham | 2 |
 
 ## A sample of the new people
 
-- Nicholas de Barrington II, born 1248, ancestor 22 generations up
-- Agnes Chetwynd, born 1250, ancestor 22 generations up
-- Henry Bacon, born 1266, ancestor 22 generations up
-- Henry Ludham, born 1255, ancestor 22 generations up
-- Henry Ludham, born 1255, ancestor 22 generations up
-- Murdoch 'Na H'Uagh' MacKenzie, born 1335, ancestor 22 generations up
-- Henry Cloward, born 1330, ancestor 22 generations up
-- Julia Henry, born 1330, ancestor 22 generations up
-- Sir Henry Bacon, born 1265, ancestor 22 generations up
-- Agnes de la Hull, born 1317, ancestor 22 generations up
-- Edward de Burton, born 1317, ancestor 22 generations up
-- Isabel MacAulay of Lochbroom, born 1344, ancestor 22 generations up
+- Malise de Logy, born 1268, ancestor 22 generations up
+- Malise de Logy of that Ilk, born 1268, ancestor 22 generations up
+- Henry Maule, born 1265, ancestor 22 generations up
+- Margaret Hay, born 1280, ancestor 22 generations up
+- Lawrence of Abernathy, born unknown, ancestor 22 generations up
+- Eugena Mac Donnchadh, born 1216, ancestor 22 generations up
+- Hunsberger, born unknown, ancestor 22 generations up
+- Hunsberger, born unknown, ancestor 22 generations up
+- Devorguilla de Galloway, born 1195, ancestor 22 generations up
+- Gary Lawrence Cooke, born 1230, ancestor 22 generations up
+- Ewan MacDougall, born 1202, ancestor 22 generations up
+- Stacie Kilpie, born 1244, ancestor 22 generations up
