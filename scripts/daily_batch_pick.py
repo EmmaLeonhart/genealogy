@@ -164,6 +164,33 @@ def already_a_person_on_wikidata(wanted: set[str] | None = None) -> tuple[set[st
     return keys, True, owned
 
 
+def creatable() -> set[str]:
+    """The Geni-keyed records whose PERSON has a FamilySearch id, so they can actually be created.
+
+    ⛔ A FAMILYSEARCH ID IS NECESSARY FOR EVERY SINGLE CREATION (Emma, 2026-12-06): "Everything needs a
+    FamilySearch ID"; a Geni id or a GEDCOM line is not enough. The old pipeline enforced that at the end,
+    in `compose-published-batch.py`, which is why the first emission of the rebuilt pick turned fifty
+    people into eighteen -- 32 of them had no FamilySearch id and were never creatable. Her requirement 1
+    puts the drops BEFORE the pick, so the fifty are fifty.
+
+    A record keyed `FS…` carries the id in its key. For a Geni-keyed record the id belongs to the person,
+    not the record, so it is read off the authority row -- which is the keying working: the FamilySearch
+    side of the same person supplies what the Geni side lacks.
+    """
+    out: set[str] = set()
+    if not AUTHORITY_PEOPLE.exists():
+        return out
+    with AUTHORITY_PEOPLE.open(encoding="utf-8") as fh:
+        for row in csv.DictReader(fh, delimiter="\t"):
+            if not (row.get("familysearch") or "").strip():
+                continue
+            for one in (row.get("geni") or "").split("|"):
+                one = one.strip()
+                if one:
+                    out.add(one)
+    return out
+
+
 def load_birth_years() -> dict[str, int]:
     out: dict[str, int] = {}
     with FACTS.open(encoding="utf-8", newline="") as fh:
@@ -269,6 +296,9 @@ def main() -> None:
         sys.exit(f"missing {AUTHORITY_TREE} or {AUTHORITY_PEOPLE}: refusing to pick, because without "
                  "the authority tables a record that duplicates an existing person reads as new")
     have_item |= by_uuid
+    with_fs = creatable()
+    print(f"  {len(with_fs):,} Geni-keyed records whose person has a FamilySearch id (an FS-keyed record "
+          f"carries one in its key)")
     years = load_birth_years()
     print(f"  {len(parents):,} people with a parent, {len(years):,} with a birth year, "
           f"{len(have_item):,} already on Wikidata (of them {len(by_uuid):,} found only through "
@@ -297,13 +327,18 @@ def main() -> None:
         above = [p for p in ancestors(seeds, parents) if p not in taken]
         cands = [p for p in above if p not in have_item]
         exists = len(above) - len(cands)
+        # A ring person with no FamilySearch id cannot be created either (Emma, 2026-12-06), so the ring is
+        # gated the same way the fill is -- before the pick, not after it.
+        no_fs = [p for p in cands if not (p.startswith("FS") or p in with_fs)]
+        cands = [p for p in cands if p.startswith("FS") or p in with_fs]
         allowed, blocked = bans.split(cands)
         chosen = sorter.order(allowed)[:RING_CAP]
         for p in chosen:
             taken.add(p)
             picked.append((p, name))
         print(f"  {name}: {len(chosen)} picked of {len(above):,} above the seeds "
-              f"({exists:,} already on Wikidata, {len(blocked)} banned)")
+              f"({exists:,} already on Wikidata, {len(no_fs):,} with no FamilySearch id, "
+              f"{len(blocked)} banned)")
 
     print(f"  entry points passing her FamilySearch gate: {len(gated)} "
           f"({ungated} start nothing for want of an id, {ep_banned} banned)")
@@ -354,7 +389,8 @@ def main() -> None:
     for s in seeds + edited_seeds:
         tag = "an entry point" if s in entry_seeds else "her December edits"
         for kin in relatives.get(s, ()):  # one step out from the seed, any kind of link
-            if kin and kin not in seen_pool and kin not in taken and kin not in have_item:
+            if (kin and kin not in seen_pool and kin not in taken and kin not in have_item
+                    and (kin.startswith("FS") or kin in with_fs)):
                 seen_pool.add(kin)
                 pool.append(kin)
                 origin[kin] = tag

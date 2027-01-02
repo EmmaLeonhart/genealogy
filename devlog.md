@@ -55094,3 +55094,33 @@ the seed was one of her edits, which would have made the written pick misreport 
 Each candidate now carries its origin. Today's fifty: 10 ring B, **34 one step from her December edits, 6
 one step from an entry point**, 6 of them undated (sorted as thirty years before their eldest child, as her
 ordering rule says, never written anywhere).
+
+## 2027-01-01 20:16 BCST — the emission step, and the fifty that were really eighteen
+
+`scripts/daily_batch_emit.py` (new) turns the day's pick into QuickStatements. It writes a file and sends
+nothing: editing is blocked to 2027-01-06, and every edit goes through QuickStatements in the browser with
+Run anyway.
+
+**It imports `life_description` from `build-garborg-day.py` rather than reimplementing it.** ⛔ The
+description logic is frozen (Emma, 2026-09-28) because a description is the deduplication key: Wikibase
+refuses a second item only when the label AND description both match, and on 2026-09-27 the same 136 people
+were created twice because the wording changed between builds. A tidier copy would be the same defect. The
+import costs 0.7s, since that file's work is all inside `main()`.
+
+**What the first run found: 32 of the 50 picked people had no FamilySearch id**, so the day's fifty was
+really eighteen. Her rule is that every single creation needs one (2026-12-06), and the old pipeline
+enforced it at the very end, in `compose-published-batch.py` -- after the pick, where it silently shrinks
+the day's work. Requirement 1 says the drops come first, so the pick now requires it, of the rings and of
+the fill alike:
+
+    candidates available to the fill      27,403 -> 8,845   (only people who can actually be created)
+    emitted                                   18 ->    50
+    dropped for want of a FamilySearch id      32 ->     0
+
+An `FS`-keyed record carries the id in its key; a Geni-keyed record gets it off the authority row, which is
+the keying doing real work -- the FamilySearch side of a person supplying what the Geni side lacks.
+
+Today's file is `reports/daily-batch-2027-01-01.txt`, 285 lines: `CREATE`, `Lmul`, the frozen `Den`,
+`P31 Q5`, `P2889`, `P2600` where there is one, and a parent link only where that parent already has an item
+and is not banned. `Lmul ""` is never emitted: a person with no Latin label is dropped instead, per her
+2026-12-20 ruling.
