@@ -46,6 +46,7 @@ Run: python scripts/daily_batch_pick.py            (prints the pick, writes noth
 from __future__ import annotations
 
 import argparse
+import collections
 import csv
 import datetime
 import gzip
@@ -69,6 +70,13 @@ LEDGER = REPORTS / "recent-edited-items.tsv"
 
 DAILY_CAP = 50
 RING_CAP = 10
+#: ⛔ How many links the fill walks out from a seed (requirement 6). One step reaches a seed's immediate
+#: family and stops; three reaches the cousins and in-laws a clan is made of. Raising it costs work, not
+#: correctness: every candidate still has to be creatable and unbanned.
+GROWTH_STEPS = 3
+#: The most people the walk will visit before it stops. The synoptic tree holds 1.9 million people with a
+#: parent, so a walk from every seed with no ceiling is a walk over the whole tree.
+WALK_CAP = 400_000
 
 #: The authority tables live in the order.life repo, which sits beside this one. Both are public.
 #: `tree-individuals.tsv.gz` maps a record's key to the UUID of the PERSON, so two records of one
@@ -391,14 +399,43 @@ def main() -> None:
     # someone who was reached through one of her edits.
     origin: dict[str, str] = {}
     entry_seeds = set(seeds)
-    for s in seeds + edited_seeds:
-        tag = "an entry point" if s in entry_seeds else "her December edits"
-        for kin in relatives.get(s, ()):  # one step out from the seed, any kind of link
-            if (kin and kin not in seen_pool and kin not in taken and kin not in have_item
+    # ⛔ REQUIREMENT 6: THE BATCH GROWS FROM THE ENTRY POINTS, AND "WHOLE CLANS ARE ENTRY POINTS".
+    #
+    # This was one step out for its first week, and one step cannot reach a clan. A clan is reached by
+    # walking THROUGH the people in it who already have items: they are not candidates -- they exist --
+    # but they are the only bridge to the cousins, in-laws and grandchildren beyond them who do not. A
+    # one-step pool can only ever offer the seed's immediate family, so the same surface is offered every
+    # day until it is exhausted and then the pool thins, which is exactly what "it spreads through her
+    # edits" is not.
+    #
+    # So the walk traverses every relative regardless of whether they have an item, and COLLECTS only
+    # those who do not have one and can be created (requirement: a FamilySearch id, checked before the
+    # pick rather than after it). `GROWTH_STEPS` bounds it and `WALK_CAP` bounds the work: the synoptic
+    # tree has 1.9 million people with a parent, so an unbounded walk from 11,837 seeds is the whole tree.
+    #
+    # The step each person was found at is recorded, because the written pick must not claim an entry
+    # point's own child when the person is actually four links away through three existing items.
+    frontier = [(s, 0) for s in seeds + edited_seeds]
+    seen_walk: set[str] = set(s for s, _ in frontier)
+    step_of: dict[str, int] = {}
+    while frontier and len(seen_walk) < WALK_CAP:
+        person, step = frontier.pop()
+        if step >= GROWTH_STEPS:
+            continue
+        for kin in relatives.get(person, ()):
+            if not kin or kin in seen_walk:
+                continue
+            seen_walk.add(kin)
+            # Walk on through them whether or not they are a candidate -- an existing item is a bridge.
+            frontier.append((kin, step + 1))
+            if (kin not in taken and kin not in have_item
                     and (kin.startswith("FS") or kin in with_fs)):
                 seen_pool.add(kin)
                 pool.append(kin)
-                origin[kin] = tag
+                step_of[kin] = step + 1
+                root = person if person in entry_seeds or person in set(edited_seeds) else ""
+                origin[kin] = ("an entry point" if (root in entry_seeds or person in entry_seeds)
+                               else "her December edits")
     allowed, blocked = bans.split(pool)
     # Random, as the old pick was, but seeded on the date so a run is reproducible on the day and a
     # second run the same day does not pick a different fifty.
@@ -407,10 +444,15 @@ def main() -> None:
     fill = allowed[:room]
     for person in fill:
         taken.add(person)
-        picked.append((person, f"fill (one step from {origin.get(person, 'a seed')})"))
+        steps = step_of.get(person)
+        how = f"{steps} step{'s' if steps != 1 else ''} from" if steps else "from"
+        picked.append((person, f"fill ({how} {origin.get(person, 'a seed')})"))
     print(f"  seeds for the fill: {len(seeds):,} from the entry points, {len(edited_seeds):,} from her "
           f"December edits")
-    print(f"  fill: {len(fill)} of {len(allowed):,} relatives one step out "
+    spread = collections.Counter(step_of.get(x, 0) for x in allowed)
+    print(f"  the walk visited {len(seen_walk):,} people to {GROWTH_STEPS} steps; candidates by step: "
+          + ", ".join(f"{s}: {n:,}" for s, n in sorted(spread.items()) if s))
+    print(f"  fill: {len(fill)} of {len(allowed):,} candidates within {GROWTH_STEPS} steps "
           f"({len(blocked)} banned; {by_uuid_key} entry points reached by their authority UUID, "
           f"{by_fs} by a FamilySearch key the UUID does not yet cover, {unmapped} by none)")
 

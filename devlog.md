@@ -55620,3 +55620,31 @@ the single place the page itself names. `collector-and-browser.md` is the opposi
 
 Now the rewrite has what it needs: the 57 enforced rules are the ones whose code carries a rule, so deleting
 that code deletes the rule, and they are the list to carry over deliberately.
+
+## 2027-01-02 04:43 BCST — requirement 6: the batch grows by three steps, not one
+
+Her requirement 6 is that the batch "always grows from the entry points" and that "whole clans are entry
+points". The pick reached exactly one step for its first week, and one step cannot reach a clan.
+
+**What was wrong.** The fill walked `relatives.get(seed)` and stopped. People who already have items were
+excluded from the pool, correctly -- they exist -- but the walk stopped at them too, and they are the only
+bridge to the cousins, in-laws and grandchildren beyond them who do NOT have items. So the pool could only
+ever offer a seed's immediate family, the same surface every day until it thinned.
+
+**The fix.** The walk now traverses every relative whether or not they have an item, and collects only those
+who have none and can be created. `GROWTH_STEPS = 3`, `WALK_CAP = 400,000` -- the tree holds 1.9 million
+people with a parent, so an unbounded walk from 11,139 seeds is a walk over the whole tree. The step each
+candidate was found at is recorded, because the written pick must not claim an entry point's own child for
+somebody four links away through three existing items.
+
+**Measured on today's run:**
+
+    candidate pool      8,845  ->  47,065
+    by step             1: 7,328    2: 14,492    3: 25,245
+    walk visited        194,537 people
+    picked              50 of 50, emitted 50, dropped 0, 257 lines
+
+**Two thirds of the candidates are beyond one step** -- 39,737 of 47,065 people the old pick could not have
+offered at all. Today's fifty show it: 21 are three steps out, 12 two steps, 7 one step, 10 ring B.
+
+Nothing is sent: Wikidata editing is blocked until 2027-01-06, and today's file is a file.
