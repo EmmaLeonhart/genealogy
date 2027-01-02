@@ -55404,3 +55404,38 @@ you need to, a shortcut taken to unblock a session is not a law to enforce back.
 launcher instead of starting Chrome by hand, which is the half of that rule that has teeth.
 
 Running totals: **3 enforced, 12 written down only, 10 out of date.**
+
+## 2027-01-02 00:42 BCST — the rule audit, 43 of 175: the decks are still being built
+
+18 more rules judged from `docs/rules/wikidata-editing.md`. Totals: **7 enforced, 20 written down only, 16 out
+of date**, 132 to go. `reports/rule-audit.tsv`.
+
+**⛔ The pipeline still builds three decks, sixteen months after "NO DECKS, EVER".** Ruled 2026-10-04: *"I am
+never going to look at the decks ever ... looking at them is the cause of more issues than it helps."* What the
+code does instead:
+
+    .github/workflows/pipeline.yml:479   - name: Rebuild the parent deck
+    .github/workflows/pipeline.yml:489   - name: Rebuild the child and sibling deck
+    .github/workflows/pipeline.yml:503   - name: Rebuild the pick-one deck
+    .github/workflows/pipeline.yml:1204  the site publishes /out/parent-review.html and /out/family-review.html
+    .github/workflows/pipeline.yml:1131  the daily-batch issue links one as the "adjudication deck"
+    scripts/rebuild-everything.py:177    calls build-parent-candidates.py
+    scripts/build-daily-batch.py:221     calls build-parent-candidates.py
+
+The pipeline's own comment says the child-and-sibling deck is "where the label fetch actually costs minutes",
+so this is minutes of every run spent building something she has ruled she will never look at, plus two pages
+published and one linked from the issue. Not ripped out in this tick: it crosses the workflow, the site, the
+issue body and two scripts, and the queue item puts the audit before the rewrite. Recorded with its counts so
+the rewrite has the list.
+
+**And `scripts/wikidata-edit-run.py` does not exist.** Three rules govern it and `CLAUDE.md` cites it
+repeatedly -- the noticeboard gate, `NOTICEBOARD_RESUMES`, `EDITS_HELD`, and reading
+`out/wikidata/edit-universe.json` so that "a gate that lives only in the composer is one stale artifact away
+from being no gate". The file is not in the repo. `reports/bio-qids.tsv`, whose rule is that it goes stale
+silently, is not in the repo either.
+
+**What is genuinely enforced here:** the five caps are live constants with counters behind them (`SIBLING_CAP`
+60, `MANUAL_P2600_PER_RUN` 30, `LABEL_EDIT_CAP` 90, `NAME_ADD_CAP` 50, `P2600_LEAD_CAP` 60); the cap counts
+people who GAIN a statement rather than people who reach the block, which is what line 242 asks for; name items
+carry their three `Den` strings from `DESCRIPTION_FOR`; and the 2026-09-01 start is a UTC date gate rather than
+a switch, so no session is the point of failure.
