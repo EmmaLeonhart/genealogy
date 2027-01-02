@@ -55018,3 +55018,23 @@ which rewrote the file from the cached gate and emptied `fs_id` (477 gated becam
 `--verify` reads `P2889` back off Wikidata — and the rebuilt file is correct: 1,999 rows, 477 gated, 477
 with a FamilySearch id, 0 without a UUID. The builder should refuse to overwrite a verified file from the
 cache; it does not, and that is a defect to fix rather than a habit to work around.
+
+## 2027-01-01 18:47 BCST — the keying lands: 446 of 477 entry points resolve by their UUID
+
+The repair earlier this evening made 1,073 of the entry points' UUIDs *redirect* to the older UUID the tree
+was already keyed on, so the UUID written on an entry point was no longer the one anything looks up.
+`build_entry_points.py` now follows the `redirect` column to the end ("a UUID can redirect to another") and
+writes the canonical UUID. Nothing else changed.
+
+    entry points reached by their authority UUID      1  ->  446
+    reached by a FamilySearch key the UUID misses     8  ->    0
+    reached by neither                               9  ->    9
+    relatives available to the fill              2,298  ->  5,173
+
+The pool more than doubling is the point of the keying, not a side effect: a UUID names every record of a
+person, so a person's Geni-side and FamilySearch-side relatives both count as theirs. Keyed on a Geni id
+the pipeline could see one half of each of those families.
+
+Still 9 resolve by nothing. They are the entry points with a `P2889` on Wikidata whose FamilySearch record
+is not in the synoptic tree at all, so there is no record of them here to walk from; that is a gap in the
+tree rather than in the keying, and it needs those people's FamilySearch trees downloaded.

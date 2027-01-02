@@ -221,17 +221,34 @@ def main() -> None:
     # worked on by a Geni, FamilySearch or Wikidata number, which is the error the glossary records under
     # "What sessions have got wrong".
     auth: dict[str, str] = {}
+    redirect: dict[str, str] = {}
     if AUTHORITY.exists():
         with AUTHORITY.open(encoding="utf-8") as fh:
             for row in csv.DictReader(fh, delimiter="\t"):
+                tgt = (row.get("redirect") or "-").strip()
+                if tgt and tgt != "-":
+                    redirect[row["uuid"]] = tgt
                 for col in ("wikidata", "familysearch"):
                     for one in (row.get(col) or "").split("|"):
                         one = one.strip()
                         if one:
                             auth.setdefault(one, row["uuid"])
+
+    def canonical(u: str) -> str:
+        """Follow the `redirect` column to the UUID the rest of the system is keyed on.
+
+        A UUID can redirect to another, and 1,073 of the entry points' own UUIDs were made to redirect on
+        2027-01-01, when minting gave people a second UUID beside the one `tree-individuals.tsv.gz`
+        already held. The row's own UUID is not the key; the one at the end of its redirects is.
+        """
+        seen = {u}
+        while u in redirect and redirect[u] not in seen:
+            u = redirect[u]
+            seen.add(u)
+        return u
     no_uuid = 0
     for qid, r in rows.items():
-        r["uuid"] = auth.get(qid) or auth.get(r.get("fs_id") or "", "")
+        r["uuid"] = canonical(auth.get(qid) or auth.get(r.get("fs_id") or "", ""))
         if not r["uuid"]:
             no_uuid += 1
     if no_uuid:
