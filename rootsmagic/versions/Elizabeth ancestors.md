@@ -1,14 +1,14 @@
 # Elizabeth ancestors
 
-Reading of 2027-01-01 20:02 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
+Reading of 2027-01-01 20:17 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
 
-- People: 126,547 (319 new, 0 gone since the previous version)
-- Families: 61,186
-- Direct ancestors: 50,033, 22 generations up
+- People: 127,277 (730 new, 0 gone since the previous version)
+- Families: 61,581
+- Direct ancestors: 50,382, 22 generations up
 - Descendants: 0, 0 generations down
-- Everyone else: 76,513
-- With no parent or child in the file: 28,625
-- Without a birth year: 12,535
+- Everyone else: 76,894
+- With no parent or child in the file: 28,779
+- Without a birth year: 12,597
 
 ## Ancestors by generation
 
@@ -35,8 +35,8 @@ Reading of 2027-01-01 20:02 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 18 | 5,643 | 1,380 |
 | 19 | 6,702 | 1,730 |
 | 20 | 7,645 | 2,279 |
-| 21 | 8,058 | 4,677 |
-| 22 | 4,988 | 4,857 |
+| 21 | 8,058 | 4,437 |
+| 22 | 5,337 | 5,195 |
 
 ## Births by century
 
@@ -47,9 +47,9 @@ Reading of 2027-01-01 20:02 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 800s | 7 |
 | 900s | 2 |
 | 1000s | 54 |
-| 1100s | 2,717 |
-| 1200s | 22,698 |
-| 1300s | 33,830 |
+| 1100s | 2,901 |
+| 1200s | 23,129 |
+| 1300s | 33,883 |
 | 1400s | 29,586 |
 | 1500s | 18,476 |
 | 1600s | 5,199 |
@@ -62,43 +62,43 @@ Reading of 2027-01-01 20:02 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 
 | last part of the place | people |
 | --- | ---: |
-| England | 46,982 |
-| United Kingdom | 7,484 |
-| Scotland | 7,215 |
-| France | 7,176 |
-| Germany | 4,992 |
+| England | 47,009 |
+| France | 7,626 |
+| United Kingdom | 7,486 |
+| Scotland | 7,216 |
+| Germany | 4,998 |
 | Wales | 4,142 |
 | Ireland | 2,746 |
-| Prussia | 2,000 |
-| Netherlands | 1,622 |
-| Deutschland | 1,485 |
-| Europe | 1,375 |
+| Prussia | 2,003 |
+| Netherlands | 1,629 |
+| Deutschland | 1,489 |
+| Europe | 1,407 |
 | Hungary | 1,307 |
 
 ## Birthplaces of the new people, top 8
 
 | last part of the place | people |
 | --- | ---: |
-| France | 136 |
-| Germany | 18 |
-| Europe | 18 |
-| England | 13 |
-| Prussia | 13 |
-| Deutschland | 10 |
-| Belgium | 10 |
-| Europa | 7 |
+| France | 450 |
+| Europe | 32 |
+| England | 27 |
+| Francia | 13 |
+| França | 11 |
+| Netherlands | 7 |
+| Frankrijk | 6 |
+| Belgique | 6 |
 
 ## A sample of the new people
 
-- Piers d'Oyré, born 1244, ancestor 22 generations up
-- Dorothy Nan Briggs, born 1245, ancestor 22 generations up
-- Daniel Dennett Tontz, born 1240, ancestor 22 generations up
-- Robert Baynard, born 1225, ancestor 22 generations up
-- Robert Baynard II, born 1220, ancestor 22 generations up
-- Atte Eshe, born 1252, ancestor 22 generations up
-- Stephen de Thorpe III, born 1230, ancestor 22 generations up
-- Robert Atte Eshe, born 1248, ancestor 22 generations up
-- Agnes de Saint Quintin, born 1233, ancestor 22 generations up
-- unbekannte Ehefrau, born 1162, ancestor 22 generations up
-- Antigone, born 1160, ancestor 22 generations up
-- Hermann II. von Rüdenberg-Stromberg, born 1155, ancestor 22 generations up
+- Alexandre de Conty, born 1221, ancestor 22 generations up
+- Nelly de Saveuse, born 1236, ancestor 22 generations up
+- Hermine De Sarcus, born 1228, ancestor 22 generations up
+- Hugues De Gisors, born 1225, ancestor 22 generations up
+- Jeanne de Fumechon, born 1220, ancestor 22 generations up
+- Jeanne de Courcy, born 1228, ancestor 22 generations up
+- Thomasse de la Guerche, born 1215, ancestor 22 generations up
+- Robert II de Bigars, born 1225, ancestor 22 generations up
+- Guillaume de Paynel IV, born 1215, ancestor 22 generations up
+- Tiphaine Paynel I, born 1212, ancestor 22 generations up
+- Jean De Villiers, born 1210, ancestor 22 generations up
+- Marie Le Seigneur, born 1170, ancestor 22 generations up
