@@ -1,8 +1,8 @@
 # Elizabeth ancestors
 
-Reading of 2027-01-02 01:17 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
+Reading of 2027-01-02 01:32 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
 
-- People: 134,391 (195 new, 0 gone since the previous version)
+- People: 134,391 (0 new, 0 gone since the previous version)
 - Families: 65,023
 - Direct ancestors: 53,673, 23 generations up
 - Descendants: 0, 0 generations down
@@ -76,31 +76,3 @@ Reading of 2027-01-02 01:17 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | Europe | 1,704 |
 | Deutschland | 1,645 |
 | Hungary | 1,315 |
-
-## Birthplaces of the new people, top 8
-
-| last part of the place | people |
-| --- | ---: |
-| France | 41 |
-| Germany | 33 |
-| Nederland | 17 |
-| Deutschland | 11 |
-| Netherlands | 9 |
-| Holy Roman Empire | 6 |
-| Prussia | 5 |
-| Europe | 5 |
-
-## A sample of the new people
-
-- Kunigunde Von Versfleth, born 1120, ancestor 22 generations up
-- Christian I von Oldenburg, born 1123, ancestor 22 generations up
-- Bertha von Putelendorf Gräfin von Henneberg, born 1110, ancestor 22 generations up
-- Berthold von Henneberg I, Burggraf von Würzburg, born 1109, ancestor 22 generations up
-- Friedrich II. von Sommerschenburg Pfalzgraf von Sachsen, born 1092, ancestor 22 generations up
-- Liutgard von Stade, born 1110, ancestor 22 generations up
-- Gertrud von Zündorf, born 1180, ancestor 22 generations up
-- Gerhard von Bachem zu Köln Deutschordensritter, born 1200, ancestor 22 generations up
-- Werner II van Pallandt, born 1195, ancestor 22 generations up
-- Apolonia van Binsfeld, born 1200, ancestor 22 generations up
-- Johann de Gude, born unknown, ancestor 22 generations up
-- Krafto von Grafschaft, born unknown, ancestor 22 generations up
