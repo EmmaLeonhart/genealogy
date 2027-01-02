@@ -1,14 +1,14 @@
 # Elizabeth ancestors
 
-Reading of 2027-01-02 02:47 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
+Reading of 2027-01-02 03:02 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
 
-- People: 135,464 (421 new, 0 gone since the previous version)
-- Families: 65,542
-- Direct ancestors: 54,136, 23 generations up
+- People: 135,636 (172 new, 0 gone since the previous version)
+- Families: 65,631
+- Direct ancestors: 54,199, 23 generations up
 - Descendants: 0, 0 generations down
-- Everyone else: 81,327
-- With no parent or child in the file: 30,452
-- Without a birth year: 13,645
+- Everyone else: 81,436
+- With no parent or child in the file: 30,499
+- Without a birth year: 13,654
 
 ## Ancestors by generation
 
@@ -35,8 +35,8 @@ Reading of 2027-01-02 02:47 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 18 | 5,643 | 1,380 |
 | 19 | 6,702 | 1,730 |
 | 20 | 7,644 | 2,187 |
-| 21 | 8,215 | 2,660 |
-| 22 | 8,262 | 7,560 |
+| 21 | 8,215 | 2,616 |
+| 22 | 8,325 | 7,612 |
 | 23 | 673 | 662 |
 
 ## Births by century
@@ -48,9 +48,9 @@ Reading of 2027-01-02 02:47 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 700s | 1 |
 | 800s | 7 |
 | 900s | 2 |
-| 1000s | 186 |
-| 1100s | 4,968 |
-| 1200s | 27,042 |
+| 1000s | 195 |
+| 1100s | 5,061 |
+| 1200s | 27,103 |
 | 1300s | 34,844 |
 | 1400s | 29,645 |
 | 1500s | 18,478 |
@@ -64,8 +64,8 @@ Reading of 2027-01-02 02:47 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 
 | last part of the place | people |
 | --- | ---: |
-| England | 48,065 |
-| France | 9,170 |
+| England | 48,066 |
+| France | 9,230 |
 | United Kingdom | 7,579 |
 | Scotland | 7,235 |
 | Germany | 5,515 |
@@ -73,34 +73,34 @@ Reading of 2027-01-02 02:47 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | Ireland | 2,798 |
 | Prussia | 2,131 |
 | Netherlands | 1,830 |
-| Europe | 1,754 |
+| Europe | 1,759 |
 | Deutschland | 1,658 |
-| Hungary | 1,316 |
+| Hungary | 1,318 |
 
 ## Birthplaces of the new people, top 8
 
 | last part of the place | people |
 | --- | ---: |
-| Portugal | 90 |
-| Spain | 38 |
-| España | 27 |
-| France | 25 |
-| Germany | 22 |
-| Europe | 13 |
-| Bavaria | 10 |
-| Deutschland | 9 |
+| France | 60 |
+| Russia | 11 |
+| Ukraine | 5 |
+| Kievan Rus’ | 5 |
+| Europe | 5 |
+| Byzantine Empire | 5 |
+| Turkey | 5 |
+| Francia | 5 |
 
 ## A sample of the new people
 
-- Elvira Gonçalves de Toronho, born 1160, ancestor 22 generations up
-- Garcia Mendes de Sousa, born 1175, ancestor 22 generations up
-- Teresa Rodrigues Ribeiro, born 1295, ancestor 22 generations up
-- Joana Martins de Parada, born 1285, ancestor 22 generations up
-- Martim Pires Botelho, born 1290, ancestor 22 generations up
-- Vasco Martins de Resende, born 1285, ancestor 22 generations up
-- Maria Rodrigues de Chacim, born 1250, ancestor 22 generations up
-- Aldara Gomes Frade, born 1243, ancestor 22 generations up
-- Martim Fernandes Barreto, born 1240, ancestor 22 generations up
-- Afonso Pires Alcoforado, born 1212, ancestor 22 generations up
-- Maria Vicente de Urgueses, born 1220, ancestor 22 generations up
-- Martim Peres Zote, born 1218, ancestor 22 generations up
+- Leopold III. 'der Fromme' Markgraf von Österreich, born 1073, ancestor 22 generations up
+- Agnes von Waiblingen Herzogin von Schwaben und Markgräfin von Österreich, born 1072, ancestor 22 generations up
+- Rostislav Yurevich Prince of Pereyaslavskii and Novgorodskii, born 1112, ancestor 22 generations up
+- Yuri Yaroslavich Prince of Turov, born 1109, ancestor 22 generations up
+- Anna Vsevelodkovna Princess of Turov, born 1122, ancestor 22 generations up
+- Mariya Vasilkovna, born 1129, ancestor 22 generations up
+- Святослав Всеволодович, born 1120, ancestor 22 generations up
+- Fevroniya Evrosiniya, born 1174, ancestor 22 generations up
+- David Petr Yurevich, born 1170, ancestor 22 generations up
+- Мстислава Романович, born 1167, ancestor 22 generations up
+- Mstislav Boris Prince Of Kiev III, born 1154, ancestor 22 generations up
+- Helena znojemska Přemyslovna, born 1145, ancestor 22 generations up
