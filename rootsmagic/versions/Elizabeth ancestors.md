@@ -1,14 +1,14 @@
 # Elizabeth ancestors
 
-Reading of 2027-01-01 20:17 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
+Reading of 2027-01-01 20:32 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
 
-- People: 127,277 (730 new, 0 gone since the previous version)
-- Families: 61,581
-- Direct ancestors: 50,382, 22 generations up
+- People: 127,554 (277 new, 0 gone since the previous version)
+- Families: 61,717
+- Direct ancestors: 50,499, 22 generations up
 - Descendants: 0, 0 generations down
-- Everyone else: 76,894
-- With no parent or child in the file: 28,779
-- Without a birth year: 12,597
+- Everyone else: 77,054
+- With no parent or child in the file: 28,829
+- Without a birth year: 12,612
 
 ## Ancestors by generation
 
@@ -35,8 +35,8 @@ Reading of 2027-01-01 20:17 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 18 | 5,643 | 1,380 |
 | 19 | 6,702 | 1,730 |
 | 20 | 7,645 | 2,279 |
-| 21 | 8,058 | 4,437 |
-| 22 | 5,337 | 5,195 |
+| 21 | 8,058 | 4,349 |
+| 22 | 5,454 | 5,310 |
 
 ## Births by century
 
@@ -46,10 +46,10 @@ Reading of 2027-01-01 20:17 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 300s | 1 |
 | 800s | 7 |
 | 900s | 2 |
-| 1000s | 54 |
-| 1100s | 2,901 |
-| 1200s | 23,129 |
-| 1300s | 33,883 |
+| 1000s | 55 |
+| 1100s | 3,035 |
+| 1200s | 23,255 |
+| 1300s | 33,884 |
 | 1400s | 29,586 |
 | 1500s | 18,476 |
 | 1600s | 5,199 |
@@ -62,43 +62,43 @@ Reading of 2027-01-01 20:17 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 
 | last part of the place | people |
 | --- | ---: |
-| England | 47,009 |
-| France | 7,626 |
+| England | 47,014 |
+| France | 7,657 |
 | United Kingdom | 7,486 |
 | Scotland | 7,216 |
-| Germany | 4,998 |
+| Germany | 5,031 |
 | Wales | 4,142 |
 | Ireland | 2,746 |
-| Prussia | 2,003 |
-| Netherlands | 1,629 |
-| Deutschland | 1,489 |
-| Europe | 1,407 |
-| Hungary | 1,307 |
+| Prussia | 2,011 |
+| Netherlands | 1,666 |
+| Deutschland | 1,501 |
+| Europe | 1,412 |
+| Hungary | 1,308 |
 
 ## Birthplaces of the new people, top 8
 
 | last part of the place | people |
 | --- | ---: |
-| France | 450 |
-| Europe | 32 |
-| England | 27 |
-| Francia | 13 |
-| França | 11 |
-| Netherlands | 7 |
-| Frankrijk | 6 |
-| Belgique | 6 |
+| Netherlands | 37 |
+| Germany | 33 |
+| Nederland | 32 |
+| France | 31 |
+| Deutschland | 12 |
+| Italy | 9 |
+| Prussia | 8 |
+| Belgium | 7 |
 
 ## A sample of the new people
 
-- Alexandre de Conty, born 1221, ancestor 22 generations up
-- Nelly de Saveuse, born 1236, ancestor 22 generations up
-- Hermine De Sarcus, born 1228, ancestor 22 generations up
-- Hugues De Gisors, born 1225, ancestor 22 generations up
-- Jeanne de Fumechon, born 1220, ancestor 22 generations up
-- Jeanne de Courcy, born 1228, ancestor 22 generations up
-- Thomasse de la Guerche, born 1215, ancestor 22 generations up
-- Robert II de Bigars, born 1225, ancestor 22 generations up
-- Guillaume de Paynel IV, born 1215, ancestor 22 generations up
-- Tiphaine Paynel I, born 1212, ancestor 22 generations up
-- Jean De Villiers, born 1210, ancestor 22 generations up
-- Marie Le Seigneur, born 1170, ancestor 22 generations up
+- Nicolaes van Borsele, born 1180, ancestor 22 generations up
+- Nn, born 1185, ancestor 22 generations up
+- Heinrich von Werth, born 1195, ancestor 22 generations up
+- Nn, born 1211, ancestor 22 generations up
+- Hugo van Teylingen, born 1203, ancestor 22 generations up
+- Willem II van Strijen, born 1205, ancestor 22 generations up
+- Albrecht van Velsen, born 1160, ancestor 22 generations up
+- Hildegonde van Noordwijk, born 1170, ancestor 22 generations up
+- Othilde van Smitshuijsen, born 1185, ancestor 22 generations up
+- Folpert II. van der Lecke, born 1180, ancestor 22 generations up
+- Agnes Simonsdr van Haerlem en Bergen, born 1154, ancestor 22 generations up
+- Jan van Persijn van Waterland I, born 1145, ancestor 22 generations up
