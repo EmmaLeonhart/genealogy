@@ -1,14 +1,14 @@
 # Elizabeth ancestors
 
-Reading of 2027-01-02 01:47 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
+Reading of 2027-01-02 02:02 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
 
-- People: 134,437 (46 new, 0 gone since the previous version)
-- Families: 65,041
-- Direct ancestors: 53,694, 23 generations up
+- People: 134,658 (221 new, 0 gone since the previous version)
+- Families: 65,139
+- Direct ancestors: 53,786, 23 generations up
 - Descendants: 0, 0 generations down
-- Everyone else: 80,742
-- With no parent or child in the file: 30,242
-- Without a birth year: 13,513
+- Everyone else: 80,871
+- With no parent or child in the file: 30,288
+- Without a birth year: 13,551
 
 ## Ancestors by generation
 
@@ -35,8 +35,8 @@ Reading of 2027-01-02 01:47 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 18 | 5,643 | 1,380 |
 | 19 | 6,702 | 1,730 |
 | 20 | 7,644 | 2,187 |
-| 21 | 8,214 | 2,945 |
-| 22 | 7,821 | 7,152 |
+| 21 | 8,215 | 2,888 |
+| 22 | 7,912 | 7,238 |
 | 23 | 673 | 662 |
 
 ## Births by century
@@ -48,15 +48,15 @@ Reading of 2027-01-02 01:47 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 700s | 1 |
 | 800s | 7 |
 | 900s | 2 |
-| 1000s | 176 |
-| 1100s | 4,568 |
-| 1200s | 26,592 |
-| 1300s | 34,812 |
+| 1000s | 180 |
+| 1100s | 4,658 |
+| 1200s | 26,676 |
+| 1300s | 34,816 |
 | 1400s | 29,643 |
 | 1500s | 18,478 |
 | 1600s | 5,201 |
 | 1700s | 1,144 |
-| 1800s | 277 |
+| 1800s | 278 |
 | 1900s | 17 |
 | 2000s | 1 |
 
@@ -65,15 +65,15 @@ Reading of 2027-01-02 01:47 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | last part of the place | people |
 | --- | ---: |
 | England | 48,065 |
-| France | 9,022 |
+| France | 9,024 |
 | United Kingdom | 7,579 |
 | Scotland | 7,235 |
-| Germany | 5,471 |
+| Germany | 5,491 |
 | Wales | 4,170 |
 | Ireland | 2,798 |
 | Prussia | 2,130 |
 | Netherlands | 1,829 |
-| Europe | 1,709 |
+| Europe | 1,721 |
 | Deutschland | 1,646 |
 | Hungary | 1,315 |
 
@@ -81,26 +81,26 @@ Reading of 2027-01-02 01:47 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 
 | last part of the place | people |
 | --- | ---: |
-| Europa | 8 |
-| Europe | 5 |
-| Austria | 5 |
-| Germany | 4 |
-| Turkey | 2 |
-| Deutschland | 1 |
-| Switzerland | 1 |
-| Duitsland | 1 |
+| Italy | 37 |
+| Sweden | 25 |
+| Germany | 20 |
+| Itália | 20 |
+| Italia | 19 |
+| Europe | 12 |
+| Switzerland | 6 |
+| Denmark | 6 |
 
 ## A sample of the new people
 
-- Werner von Toggenburg III, born 1180, ancestor 22 generations up
-- Heinrich, born unknown, ancestor 22 generations up
-- Heinrich II Grumbach Count, born 1184, ancestor 22 generations up
-- Gertrud Albrecht, born 1162, ancestor 22 generations up
-- Albertus Von Frohburg, born 1163, ancestor 22 generations up
-- Gertrud, born 1172, ancestor 22 generations up
-- Mathilde di Gando, born 1245, ancestor 22 generations up
-- Federico d' Arco l, born 1229, ancestor 22 generations up
-- Sinibaldo di Castelcorno, born 1185, ancestor 22 generations up
-- Azzone von Castellbarco, born unknown, ancestor 22 generations up
-- Meinhard von Görz, born 1250, ancestor 22 generations up
-- Heinrich von Reichenberg, born unknown, ancestor 22 generations up
+- von Albeck, born 1127, ancestor 22 generations up
+- Sibeto Von Albeck, born 1125, ancestor 22 generations up
+- Mathilde von Bayern, born 1180, ancestor 22 generations up
+- Rapoto II. von Ortenburg Pfalzgraf von Bayern, born 1154, ancestor 22 generations up
+- Gero von Heunburg II, Herr von Heunburg, born 1167, ancestor 22 generations up
+- Elisabeth von Ortenburg Herrin von Heunburg, born 1172, ancestor 22 generations up
+- Benedikta, born 1160, ancestor 22 generations up
+- Konrad II von Moosburg, born 1160, ancestor 22 generations up
+- Adelheid von Wangen, born 1165, ancestor 22 generations up
+- Egino von Mätsch II, born 1193, ancestor 22 generations up
+- Heilika von RIDENEGG, born unknown, ancestor 22 generations up
+- Rudolf von Rapperswil VII, Lord of Rapperswil, born 1158, ancestor 22 generations up
