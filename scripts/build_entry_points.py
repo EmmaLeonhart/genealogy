@@ -57,6 +57,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 REPORTS = ROOT / "reports"
 OUT = REPORTS / "entry-points-reform.tsv"
+#: The authority table: one UUID per individual, the primary key everything else hangs off.
+AUTHORITY = ROOT.parent / "order.life" / "authority" / "individuals.tsv"
 P2889_ALL = ROOT / "out" / "wikidata" / "p2889-all.tsv"
 
 #: The four people she named one by one. Adam is Eve's `P26` on Wikidata, read from the item rather
@@ -211,8 +213,33 @@ def main() -> None:
         print("  !! gate taken from the CACHED roster; run with --verify before trusting it")
 
     ordered = sorted(rows.values(), key=lambda r: (r["group"], int(r["qid"][4:]) if r["qid"][4:].isdigit() else 0))
+    # ⛔ THE UUID IS THE PRIMARY KEY (Emma, 2026-12-30, `inochi-no-michikyo/wiki/glossary.md`, *the
+    # authority control system*): "Our UUIDs are the primary key, and everything is keyed off of it", and
+    # nothing "should never touch an item except while using the UUID of it". So an entry point is written
+    # with its UUID; the external ids beside it are how it was resolved, not what it is. A person the
+    # authority file does not hold is GIVEN a UUID by `order.life/authority/mint_missing.py` -- never
+    # worked on by a Geni, FamilySearch or Wikidata number, which is the error the glossary records under
+    # "What sessions have got wrong".
+    auth: dict[str, str] = {}
+    if AUTHORITY.exists():
+        with AUTHORITY.open(encoding="utf-8") as fh:
+            for row in csv.DictReader(fh, delimiter="\t"):
+                for col in ("wikidata", "familysearch"):
+                    for one in (row.get(col) or "").split("|"):
+                        one = one.strip()
+                        if one:
+                            auth.setdefault(one, row["uuid"])
+    no_uuid = 0
+    for qid, r in rows.items():
+        r["uuid"] = auth.get(qid) or auth.get(r.get("fs_id") or "", "")
+        if not r["uuid"]:
+            no_uuid += 1
+    if no_uuid:
+        print(f"  !! {no_uuid} entry points have no UUID: mint one each with "
+              f"order.life/authority/mint_missing.py reports/{OUT.name} --write")
+
     with OUT.open("w", newline="", encoding="utf-8") as fh:
-        w = csv.DictWriter(fh, fieldnames=["qid", "label", "group", "has_p2889", "fs_id"], delimiter="\t")
+        w = csv.DictWriter(fh, fieldnames=["uuid", "qid", "label", "group", "has_p2889", "fs_id"], delimiter="\t")
         w.writeheader()
         w.writerows(ordered)
 

@@ -119,7 +119,7 @@ def load_parents() -> tuple[dict[str, tuple[str, str]], set[str], dict[str, str]
     return out, have_item, by_qid, relatives
 
 
-def already_a_person_on_wikidata() -> tuple[set[str], bool]:
+def already_a_person_on_wikidata(wanted: set[str] | None = None) -> tuple[set[str], bool, dict[str, list[str]]]:
     """Every record key whose PERSON already has a Wikidata item, through the authority UUID.
 
     ⛔ **Why the `qid` column is not enough.** The first run of this picker chose `FSG31Z4QT`, which
@@ -135,20 +135,29 @@ def already_a_person_on_wikidata() -> tuple[set[str], bool]:
     they were not, because a missing table here means creating duplicates.
     """
     if not (AUTHORITY_TREE.exists() and AUTHORITY_PEOPLE.exists()):
-        return set(), False
+        return set(), False, {}
     with_item: set[str] = set()
     with AUTHORITY_PEOPLE.open(encoding="utf-8") as fh:
         for row in csv.DictReader(fh, delimiter="\t"):
             if (row.get("wikidata") or "").strip():
                 with_item.add((row.get("uuid") or "").strip())
     keys: set[str] = set()
+    # ⛔ AND THE SAME PASS ANSWERS *WHICH RECORDS IS THIS PERSON*, BY UUID. That is the keying the
+    # authority system exists for: one person, one UUID, every record of them underneath it -- Geni-keyed
+    # and FamilySearch-keyed alike. Resolving an entry point by its Geni id alone left 17 of the 477 gated
+    # ones walking nowhere on 2027-01-01; resolving it by its FamilySearch id instead was the same mistake
+    # with a different column.
+    owned: dict[str, list[str]] = {}
     with gzip.open(AUTHORITY_TREE, "rt", encoding="utf-8") as fh:
         next(fh, None)
         for line in fh:
             parts = line.rstrip("\n").split("\t")
-            if len(parts) >= 3 and parts[0] and parts[2] in with_item:
-                keys.add(parts[0])
-    return keys, True
+            if len(parts) >= 3 and parts[0]:
+                if parts[2] in with_item:
+                    keys.add(parts[0])
+                if wanted and parts[2] in wanted:
+                    owned.setdefault(parts[2], []).append(parts[0])
+    return keys, True, owned
 
 
 def load_birth_years() -> dict[str, int]:
@@ -211,7 +220,7 @@ class Sorter:
         return sorted(people, key=lambda p: (self.year(p) is None, -(self.year(p) or 0), p))
 
 
-def entry_point_geni_ids(bans: Bans) -> tuple[list[str], int, int, dict[str, str]]:
+def entry_point_geni_ids(bans: Bans) -> tuple[list[str], int, int, dict[str, str], dict[str, str]]:
     """The entry points that pass her gate and are not banned, with each one's FamilySearch id.
 
     The id is carried because **the tree can be walked from it**. Keying the walk on the Geni id
@@ -222,16 +231,17 @@ def entry_point_geni_ids(bans: Bans) -> tuple[list[str], int, int, dict[str, str
     """
     if not ENTRY_POINTS.exists():
         sys.exit(f"missing {ENTRY_POINTS}: run scripts/build_entry_points.py --verify first")
-    gated, ungated, fs_of = [], 0, {}
+    gated, ungated, fs_of, uuid_of = [], 0, {}, {}
     with ENTRY_POINTS.open(encoding="utf-8") as fh:
         for r in csv.DictReader(fh, delimiter="\t"):
             if (r.get("has_p2889") or "").strip() == "yes":
                 gated.append(r["qid"])
                 fs_of[r["qid"]] = (r.get("fs_id") or "").strip()
+                uuid_of[r["qid"]] = (r.get("uuid") or "").strip()
             else:
                 ungated += 1
     allowed, blocked = bans.split(gated)
-    return allowed, ungated, len(blocked), fs_of
+    return allowed, ungated, len(blocked), fs_of, uuid_of
 
 
 def main() -> None:
@@ -247,8 +257,10 @@ def main() -> None:
     print(f"bans: {len(bans.dated)} dated, {len(bans.cjk)} CJK clan, {len(bans.kluge)} universe block")
 
     print("reading the indexed family table ...")
+    gated, ungated, ep_banned, fs_of, uuid_of = entry_point_geni_ids(bans)
     parents, have_item, by_qid, relatives = load_parents()
-    by_uuid, authority_found = already_a_person_on_wikidata()
+    by_uuid, authority_found, owned = already_a_person_on_wikidata(
+        {u for u in uuid_of.values() if u})
     if not authority_found:
         sys.exit(f"missing {AUTHORITY_TREE} or {AUTHORITY_PEOPLE}: refusing to pick, because without "
                  "the authority tables a record that duplicates an existing person reads as new")
@@ -289,7 +301,6 @@ def main() -> None:
         print(f"  {name}: {len(chosen)} picked of {len(above):,} above the seeds "
               f"({exists:,} already on Wikidata, {len(blocked)} banned)")
 
-    gated, ungated, ep_banned, fs_of = entry_point_geni_ids(bans)
     print(f"  entry points passing her FamilySearch gate: {len(gated)} "
           f"({ungated} start nothing for want of an id, {ep_banned} banned)")
 
@@ -300,7 +311,14 @@ def main() -> None:
     # of link counts the same and the old child-then-spouse-then-parent ladder is gone.
     room = DAILY_CAP - len(picked)
     seeds, unmapped, by_fs = [], 0, 0
+    by_uuid_key = 0
     for q in gated:
+        # The UUID first: it names every record of the person, whichever side of the tree they sit on.
+        mine = [k for k in owned.get(uuid_of.get(q, ""), ()) if k in relatives]
+        if mine:
+            seeds.extend(mine)
+            by_uuid_key += 1
+            continue
         if q in by_qid:
             seeds.append(by_qid[q])
             continue
@@ -330,8 +348,8 @@ def main() -> None:
         taken.add(person)
         picked.append((person, "fill (one step from an entry point)"))
     print(f"  fill: {len(fill)} of {len(allowed):,} relatives one step out "
-          f"({len(blocked)} banned; {by_fs} entry points reached by their FamilySearch key, "
-          f"{unmapped} reachable by neither key)")
+          f"({len(blocked)} banned; {by_uuid_key} entry points reached by their authority UUID, "
+          f"{by_fs} by a FamilySearch key the UUID does not yet cover, {unmapped} by none)")
 
     print(f"\n  picked {len(picked)} of the {DAILY_CAP} cap")
     if args.out:

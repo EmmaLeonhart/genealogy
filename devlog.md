@@ -54993,3 +54993,28 @@ and the 17 are what the gap costs. Fixed here for the pick; the rest of the pipe
 
 None of the 17 is in `order.life/authority/individuals.tsv`, so the authority file could not have resolved
 them either — the FamilySearch id had to come from Wikidata itself.
+
+## 2027-01-01 18:11 BCST — the entry points and the pick are keyed on the authority UUID
+
+Emma, 2027-01-01: "Everything needs to be keyed to uuids bitch doesn't the llm wiki say that". It does
+(`inochi-no-michikyo/wiki/glossary.md`, *the authority control system*, 2026-12-30): "Our UUIDs are the
+primary key, and everything is keyed off of it". Keying the pick on the Geni id was the error she caught an
+hour earlier; resolving it by the FamilySearch id instead was the same error in another column.
+
+  - `reports/entry-points-reform.tsv` now leads with a `uuid` column. **All 1,999 carry one; 1,980 of them
+    were minted tonight** by `order.life/authority/mint_missing.py`, since only 19 had one before (2 of the
+    477 gated). The Q and the FamilySearch id stay beside it as how the person was resolved, not as what
+    they are.
+  - `daily_batch_pick.py` resolves an entry point through its UUID first, which names every record of that
+    person, Geni-keyed and FamilySearch-keyed alike, and only then falls back to an external id.
+
+**What that does not yet fix, said plainly: 1 of the 17 resolves by UUID and 8 still need the FamilySearch
+fallback**, because `order.life/authority/tree-individuals.tsv.gz` — the 2,484,435 record-to-UUID keys —
+**has no generator in either repo** and so does not know tonight's UUIDs. Until that resolver is written the
+UUID keying is real for the people already in that table and nominal for the rest.
+
+**A mistake of mine in the same stretch:** I ran `build_entry_points.py` without `--verify` while testing,
+which rewrote the file from the cached gate and emptied `fs_id` (477 gated became 338). Nothing was lost —
+`--verify` reads `P2889` back off Wikidata — and the rebuilt file is correct: 1,999 rows, 477 gated, 477
+with a FamilySearch id, 0 without a UUID. The builder should refuse to overwrite a verified file from the
+cache; it does not, and that is a defect to fix rather than a habit to work around.
