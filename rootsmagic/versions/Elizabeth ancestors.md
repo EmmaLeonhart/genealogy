@@ -1,14 +1,14 @@
 # Elizabeth ancestors
 
-Reading of 2027-01-01 22:17 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
+Reading of 2027-01-01 22:32 BCDT. Counted from Elizabeth II Alexandra Mary Windsor of the United Kingdom, the first person in the file.
 
-- People: 130,622 (273 new, 0 gone since the previous version)
-- Families: 63,239
-- Direct ancestors: 51,850, 22 generations up
+- People: 130,794 (172 new, 0 gone since the previous version)
+- Families: 63,329
+- Direct ancestors: 51,907, 22 generations up
 - Descendants: 0, 0 generations down
-- Everyone else: 78,771
-- With no parent or child in the file: 29,489
-- Without a birth year: 13,067
+- Everyone else: 78,886
+- With no parent or child in the file: 29,523
+- Without a birth year: 13,085
 
 ## Ancestors by generation
 
@@ -35,8 +35,8 @@ Reading of 2027-01-01 22:17 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 18 | 5,643 | 1,380 |
 | 19 | 6,702 | 1,730 |
 | 20 | 7,645 | 2,258 |
-| 21 | 8,088 | 3,486 |
-| 22 | 6,775 | 6,572 |
+| 21 | 8,088 | 3,448 |
+| 22 | 6,832 | 6,622 |
 
 ## Births by century
 
@@ -47,9 +47,9 @@ Reading of 2027-01-01 22:17 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 | 800s | 7 |
 | 900s | 2 |
 | 1000s | 68 |
-| 1100s | 3,620 |
-| 1200s | 24,818 |
-| 1300s | 34,309 |
+| 1100s | 3,663 |
+| 1200s | 24,918 |
+| 1300s | 34,320 |
 | 1400s | 29,612 |
 | 1500s | 18,476 |
 | 1600s | 5,199 |
@@ -62,16 +62,16 @@ Reading of 2027-01-01 22:17 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 
 | last part of the place | people |
 | --- | ---: |
-| England | 47,067 |
-| France | 8,493 |
+| England | 47,070 |
+| France | 8,543 |
 | United Kingdom | 7,494 |
 | Scotland | 7,216 |
-| Germany | 5,235 |
+| Germany | 5,239 |
 | Wales | 4,145 |
 | Ireland | 2,748 |
 | Prussia | 2,080 |
 | Netherlands | 1,769 |
-| Europe | 1,593 |
+| Europe | 1,600 |
 | Deutschland | 1,571 |
 | Hungary | 1,309 |
 
@@ -79,26 +79,26 @@ Reading of 2027-01-01 22:17 BCDT. Counted from Elizabeth II Alexandra Mary Winds
 
 | last part of the place | people |
 | --- | ---: |
-| Germany | 40 |
-| France | 33 |
-| Switzerland | 14 |
-| Prussia | 14 |
-| England | 14 |
-| Europe | 10 |
-| Deutschland | 9 |
-| Holy Roman Empire | 8 |
+| France | 50 |
+| Portugal | 18 |
+| Spain | 12 |
+| Belgique | 10 |
+| Europe | 7 |
+| Francia | 5 |
+| España | 5 |
+| Germany | 4 |
 
 ## A sample of the new people
 
-- Agnès De Neufchâteau, born 1160, ancestor 22 generations up
-- Betha von Tegernfelden, born 1157, ancestor 22 generations up
-- Walter von Tegernfelden III, born 1148, ancestor 22 generations up
-- Anna von Klingen, born 1130, ancestor 22 generations up
-- Ulrich I. von Klingen, born 1119, ancestor 22 generations up
-- Tochter von Dillingen, born 1158, ancestor 22 generations up
-- Adelheid von Dachau-Valley Gräfin von Görz, born 1135, ancestor 22 generations up
-- Heilwig von Urach, born 1190, ancestor 22 generations up
-- Engelbert II von Görz, born 1115, ancestor 22 generations up
-- Frédéric , Comte de Ferrette, born 1171, ancestor 22 generations up
-- Hermann II von Froburg, born 1129, ancestor 22 generations up
-- Hedwig von Wittelsbach, born 1121, ancestor 22 generations up
+- Hugues III de Vaudémont, born 1190, ancestor 22 generations up
+- Agnès De Bruyères, born 1215, ancestor 22 generations up
+- Guy Ier de la Roche, born 1205, ancestor 22 generations up
+- Bernard d'Châumont-en-Vexin, born 1180, ancestor 22 generations up
+- Aélis de Gisors, born 1193, ancestor 22 generations up
+- Baudouin de Beauvoir I, born 1192, ancestor 22 generations up
+- Jean de Péronne Châtelain de Péronne puis de Lille, born 1205, ancestor 22 generations up
+- Mahaut de Béthune, born 1194, ancestor 22 generations up
+- Agnès de Dampierre, born 1140, ancestor 22 generations up
+- Narjot de Toucy II, born 1135, ancestor 22 generations up
+- Blanca de Navarra Condesa de Champagne, born 1177, ancestor 22 generations up
+- Thibaut III de Champagne, born 1179, ancestor 22 generations up
